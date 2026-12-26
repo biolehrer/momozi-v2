@@ -653,7 +653,6 @@
         pinyinMissing: (keys) => app.settings.pinyin === 'automatisch' && keys.some((k) => !showsPinyin(pinyin, k)),
         strict: isStrict(contentLevel),
         sentenceWords: (id) => data.sentences.get(id)?.words,
-        ios: /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1),
         toneShift: (k) => {
           const w = data.words.get(k)
           return !!w?.n && wordSyllables(w.s, w.n).some(marked)
