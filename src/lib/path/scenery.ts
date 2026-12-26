@@ -8,6 +8,7 @@
 import { rollRng, type Pt, type RollLayout } from './roll'
 import { add, archBridge, foreBank, archMirror, archRail, auditorium, badmintonNet, bankHall, banquetHall, barePoplar, bareTree, bareWillow, beachUmbrella, bench, between, bicycle, bigDrum, birdcage, boats, busStop, cedar, chessGroup, circle, cityGate, cloudStroke, coastRock, coatPerson, columnCypress, commuter, controlTower, cornerTower, couple, courtyard, crapeMyrtle, crescent, crestAt, type Ctx, cumulus, cyclist, dagoba, dancer, donkeyCart, dryingRack, estateGate, f, fan, farmyard, festiveDoor, firecrackers, firework, flagpole, flakes, floodlight, folds, fountainJets, free, fruitStand, fullMoon, gableHouse, gardenPavilion, geese, ginkgo, glassTower, gourd, grandstand, greatWall, gull, hangLantern, herbRack, highrises, hiker, hills, hospital, hutongHouse, iceCart, iceSled, type InkShape, inscriptionStone, jasmine, jianbingCart, junk, kite, lampAt, lantern, lanternString, library, lightString, longPier, loopTower, lotus, lowOrder, lowSpots, magpie, mainBuilding, mandarinDuck, marketHall, massifs, melonCart, metroEntrance, mist, moonTable, mountains, movingTruck, multiArchBridge, nest, osmanthus, pagoda, paifang, parasolTree, pavilion, peachTree, type Peak, type PeakStyle, pennants, persimmonTree, person, plane, planeTree, planter, plumBranch, podium, pomegranate, poplar, potatoStove, rect, redArch, reeds, roof, roseFence, scholarTree, shophouse, shopper, shoreTemple, shoulderPole, signGantry, skater, sky, skyline, slabBlock, slabBridge, snowCaps, snowman, sofaCarry, sportsHall, stall, steam, streetBuilding, summerWillow, swallow, taihuRock, tanghulu, teahouse, teaPicker, terraces, tileHouse, tourBoat, tower, towerCrane, trafficLight, train, traveller, tree, viaduct, water, waterBand, weddingCar, welcomeTent, wheelchair, youngTree, zebra } from './ink'
 
+import { DRAW_HSK1 } from './scenery-hsk1'
 import { DRAW_HSK4, miniHsk4, SCENES_HSK4, type Hsk4Scene } from './scenery-hsk4'
 import { DRAW_HSK5, isHsk5Scene, miniHsk5, SCENES_HSK5 } from './scenery-hsk5'
 
@@ -2405,14 +2406,7 @@ function jahresende(c: Ctx) {
 
 
 const DRAW: Record<SceneKind, (c: Ctx) => void> = {
-  ankunft,
-  zuhause,
-  peking,
-  reisfelder,
-  tageslauf,
-  wasserstadt,
-  park,
-  mauer,
+  ...DRAW_HSK1,
   'stadt-schnee': stadtSchnee,
   einkaufsstrasse,
   eissee,

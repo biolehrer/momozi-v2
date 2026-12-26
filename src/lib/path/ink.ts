@@ -2,7 +2,7 @@
 // eine Rolle aufbauen (Himmel, Berge, Nebel, Stellen zwischen den Stationen). Jede Form ist ein SVG-Pfad mit einer Klasse;
 // die Farben setzt das CSS. Rein rechnend.
 
-import type { Pt } from './roll'
+import { rollRng, type Pt } from './roll'
 
 /**
  * Klasse einer Form, von hinten nach vorn: ferne Gipfel (`far2` noch blasser, `far`), Linien darin (`farline`), Bauten
@@ -111,6 +111,69 @@ export function folds(main: Peak[], base: number, style: PeakStyle): string {
     }
   }
   return d
+}
+
+/** eigener Zufall für Pinselspuren aus festen Zahlen, damit Zierstriche den Zufall der Rolle nicht verschieben */
+export function markRng(...ns: number[]): () => number {
+  let h = 2166136261
+  for (const n of ns) h = Math.imul(h ^ Math.round(n * 10), 16777619)
+  return rollRng((h >>> 0) % 2147483646 + 1)
+}
+
+/**
+ * Pinselspuren (皴) und Moospunkte (点苔) einer Bergkette, wie ein Maler sie über die Fläche legt: an runden Hügeln lange,
+ * leicht gebogene Hanffaserstriche (披麻皴) die Flanke hinab, an steilen Gipfeln kantige Axthiebe (斧劈皴), an Karstkegeln
+ * Adern wie auf einem Lotosblatt (荷叶皴). Mehr Striche auf der Schattenseite rechts, Moospunkte in Gruppen am Kamm
+ */
+export function cunMarks(peaks: Peak[], main: Peak[], base: number, H: number, style: PeakStyle): { cun: string; moss: string } {
+  const r = markRng(base, peaks.length, ...main.slice(0, 4).map((p) => p.x + p.y))
+  let cun = ''
+  let moss = ''
+  for (const p of peaks) {
+    const rise = base - p.y
+    if (rise < H * 0.05) continue
+    const big = main.includes(p)
+    // Gruppen aus zwei bis vier fast parallelen Strichen, oben dichter, nach unten auslaufend
+    const groups = Math.round(((big ? 3 : 1) + r() * (big ? 3 : 2) + (p.w / H) * 1.5) * (style === 'karst' ? 0.6 : 1))
+    for (let g = 0; g < groups; g++) {
+      const side = r() < 0.66 ? 1 : -1
+      const t0 = style === 'karst' ? 0.05 + r() * 0.45 : 0.08 + r() * 0.55
+      const gx = p.x + side * p.w * t0
+      const top = crestAt(peaks, base, gx, style)
+      const room = base - top
+      if (room < H * 0.04) continue
+      const n = (style === 'karst' ? 1 : 2) + Math.floor(r() * (style === 'karst' ? 2 : 3))
+      const len0 = room * (style === 'karst' ? 0.35 + r() * 0.3 : 0.2 + r() * 0.2)
+      for (let k = 0; k < n; k++) {
+        const x0 = gx + side * k * H * 0.012
+        const y0 = crestAt(peaks, base, x0, style) + H * 0.008 + k * H * 0.006
+        const len = len0 * (1 - k * 0.18)
+        if (style === 'sanft') {
+          const dx = side * len * 0.5
+          cun += `M${f(x0)} ${f(y0)} q${f(dx * 0.2)} ${f(len * 0.5)} ${f(dx)} ${f(len)}`
+        } else if (style === 'steil') {
+          const a = len * 0.55
+          cun += `M${f(x0)} ${f(y0)} l${f(side * a * 0.3)} ${f(a)} l${f(side * a * 0.5)} ${f(a * 0.3)}`
+        } else {
+          const dx = side * len * (0.12 + t0 * 0.4)
+          cun += `M${f(x0)} ${f(y0)} q${f(dx * 0.9)} ${f(len * 0.35)} ${f(dx)} ${f(len)}`
+        }
+      }
+    }
+    // Moospunkte: kleine Gruppen auf dem Kamm und an den Schultern
+    const mossGroups = big ? 2 + Math.floor(r() * 2) : r() < 0.5 ? 1 : 0
+    for (let g = 0; g < mossGroups; g++) {
+      const gx = p.x + (r() - 0.35) * p.w * 0.9
+      const gy = crestAt(peaks, base, gx, style)
+      if (base - gy < H * 0.04) continue
+      for (let k = 0; k < 3 + Math.floor(r() * 4); k++) {
+        const x = gx + (r() - 0.5) * H * 0.05
+        const y = crestAt(peaks, base, x, style) + H * (0.006 + r() * 0.02)
+        moss += `M${f(x)} ${f(y)} h${f(1 + r() * 1.5)}`
+      }
+    }
+  }
+  return { cun, moss }
 }
 
 /**
@@ -1188,7 +1251,7 @@ export function swallow(x: number, y: number, s: number, dir = 1): string {
 export type Pose = 'geh' | 'steh' | 'sitz' | 'taiji' | 'trag' | 'schieb' | 'schau' | 'lauf' | 'jubel'
 
 /** Kleine Figur, Füße auf y, Größe s, Blick nach `dir`. Gibt Striche, Kopf und die Hand (für Dinge in der Hand) zurück */
-export function figure(x: number, y: number, s: number, dir = 1, pose: Pose = 'steh'): { body: string; head: string; hand: Pt } {
+export function figure(x: number, y: number, s: number, dir = 1, pose: Pose = 'steh'): { body: string; head: string; hand: Pt; torso: string } {
   const d = dir
   const hipY = pose === 'sitz' ? y - s * 0.36 : y - s * 0.5
   const neck = { x: x + d * s * (pose === 'lauf' ? 0.12 : 0.03), y: hipY - s * 0.42 }
@@ -1233,14 +1296,25 @@ export function figure(x: number, y: number, s: number, dir = 1, pose: Pose = 's
   }
   const tilt = pose === 'schau' ? -s * 0.02 : 0
   const head = circle(neck.x + d * s * (pose === 'schau' ? 0.05 : 0.02), neck.y - s * 0.12 + tilt, s * 0.11)
-  return { body, head, hand }
+  // Jacke: Schultern bis knapp unter die Hüfte, unten etwas weiter, im Sitzen kürzer
+  const hem = pose === 'sitz' ? hipY + s * 0.02 : hipY + s * 0.08
+  const sw = s * 0.08
+  const torso = smooth(
+    [
+      [neck.x - sw, neck.y + s * 0.05],
+      [neck.x + sw, neck.y + s * 0.05],
+      [x + sw * 1.25, hem, 1],
+      [x - sw * 1.25, hem, 1],
+    ].map(([a, b, k]) => [a, b, k] as Q),
+  )
+  return { body, head, hand, torso }
 }
 
 /** Figur in eine Rolle setzen: Striche, Kopf, auf Wunsch ein Kleidungsstück in Farbe (Rock, Jacke) */
 export function person(c: Ctx, x: number, s: number, dir: number, pose: Pose, y = c.H * 0.975) {
   const p = figure(x, y, s, dir, pose)
   add(c.out, 'ink', p.body)
-  add(c.out, 'inkfill', p.head)
+  add(c.out, 'inkfill', p.torso + p.head)
   return p.hand
 }
 
@@ -2867,6 +2941,11 @@ export function mountains(
   })
   add(out, layer, skyline(m.peaks, H * o.base, H, style))
   if (o.folds) add(out, 'farline', folds(m.main, H * o.base, style))
+  if (layer === 'far') {
+    const t = cunMarks(m.peaks, m.main, H * o.base, H, style)
+    add(out, 'farline', t.cun)
+    add(out, 'twig', t.moss)
+  }
   return m.peaks
 }
 

@@ -37,10 +37,11 @@ describe('rollLandscape', () => {
 
   it('hat in Einheit 2 drei verschiedene Höfe, nicht dreimal denselben', () => {
     const shapes = rollLandscape(2, rollLayout(12, 330, 2))
-    // Tor mit Laternen, Mondtor (Kreis als Wand), Bauernhaus mit Rauch
-    expect(shapes.filter((s) => s.c === 'wall')).toHaveLength(1)
-    expect(shapes.filter((s) => s.c === 'leaf')).toHaveLength(1)
-    expect(shapes.some((s) => s.c === 'ink' && s.d.includes('t0 -12'))).toBe(true)
+    // Tor mit roten Flügeln, Mondtor mit Zierfenstern, Bauernhaus mit Rauch aus dem Schornstein
+    const accent = shapes.filter((s) => s.c === 'accent').map((s) => s.d).join(' ')
+    expect(accent).toMatch(/h\d/)
+    expect(shapes.some((s) => s.c === 'ground' && s.d.includes(' a'))).toBe(true)
+    expect(shapes.some((s) => s.c === 'twig' && s.d.includes('t0 -12'))).toBe(true)
   })
 
   it('stellt Schilf, Boote und Steine unten zwischen die Stationen, nicht genau unter eine', () => {
