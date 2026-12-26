@@ -13,13 +13,17 @@
 //   steht nur einmal in der Datei.
 // - Hat die erste Gebrauchszeile des Wortes (word-usage.json) schon einen übersetzten Beispielsatz, steht auf der Karte
 //   keiner von Hand daneben; Sätze zu weiteren Bedeutungen gehen trotzdem.
+// - Zeigt ein Satz eine der weiteren Bedeutungen, die die Karte aus der Wortliste nennt (die ersten LISTED_MEANINGS
+//   aus `x`), heißt seine Bedeutung wie dort, ohne das Kurzbeispiel: Dann ersetzt er den Eintrag beim Aufklappen,
+//   statt ihn zu wiederholen (listedMeanings). Erkannt wird das am Kurzbeispiel im Satz („frei haben (我今天休息 = …)“
+//   bei 我今天休息。) und an Bedeutungen, die Wort für Wort mit der anderen anfangen („da sein“, „da sein, am Leben sein“).
 // - Vollständigkeit: Jedes Wort, das der Pfad dieser Stufe einführt, hat einen Beispielsatz, hier oder in der ersten
 //   Gebrauchszeile. Ausgenommen sind Namen und die allerersten Wörter des Pfads, mit denen sich noch kein eigener Satz
 //   bauen lässt (weniger als EARLY bekannte Wörter); dort darf ein Satz auch einem Lernsatz gleichen.
 import { partsOf, type Sentence } from '../../src/lib/content.ts'
 import { plainHanzi } from '../../src/lib/sentence.ts'
 import type { Word } from '../../src/lib/types.ts'
-import { EXAMPLES_PER_WORD } from '../../src/lib/word-examples.ts'
+import { EXAMPLES_PER_WORD, LISTED_MEANINGS, inlineHanzi, meaningLabel, sameMeaning } from '../../src/lib/word-examples.ts'
 import { WordsWithForms } from '../../src/lib/word-forms.ts'
 import { introOrder, usageParts, usageView, type UsageIndex } from '../../src/lib/word-usage.ts'
 import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
@@ -103,6 +107,15 @@ export function checkWordExamples(file: string, data: unknown, ctx: ExampleConte
   /** die allerersten Wörter des Pfads: bis zur eigenen Karte noch keine EARLY Wörter */
   const isEarly = (at: number) => at + 1 < EARLY
   const label = (k: string) => ctx.words.get(k)?.s ?? k
+  /** weitere Bedeutungen der Wortliste, die die Karte beim Aufklappen nennt */
+  const listedOf = (k: string) => (ctx.words.get(k)?.x ?? '').split(' / ').filter(Boolean).slice(0, LISTED_MEANINGS)
+  /** fängt eine Bedeutung Wort für Wort mit der anderen an („da sein“ und „da sein, am Leben sein“)? */
+  const nested = (a: string, b: string) => {
+    const words = (s: string) => s.toLowerCase().split(/[\s,;:()„“”"'’.]+/u).filter(Boolean)
+    const [x, y] = [words(a), words(b)]
+    const [short, long] = x.length <= y.length ? [x, y] : [y, x]
+    return short.length > 0 && short.every((w, i) => w === long[i])
+  }
 
   const seen = new Map<string, string>()
   const checked: { key: string; zh: string; words: string[] }[] = []
@@ -157,6 +170,13 @@ export function checkWordExamples(file: string, data: unknown, ctx: ExampleConte
           if ([...sense].some(isHan)) p(`${at2}: sense ohne chinesische Zeichen`)
           if (senses.has(sense)) p(`${at2}: sense „${sense}“ steht schon bei einem anderen Satz des Wortes`)
           senses.add(sense)
+          // eine Bedeutung aus der Wortliste heißt wie dort: Dann ersetzt der Satz beim Aufklappen ihr Kurzbeispiel
+          for (const m of listedOf(key)) {
+            if (sameMeaning(sense, m)) continue
+            const inline = inlineHanzi(m)
+            if ((inline && typeof e.zh === 'string' && plainHanzi(e.zh).includes(inline)) || nested(sense, meaningLabel(m)))
+              p(`${at2}: zeigt die weitere Bedeutung „${m}“ aus der Wortliste: sense genau „${meaningLabel(m)}“ nennen, dann ersetzt der Satz sie beim Aufklappen`)
+          }
         }
         more++
       }

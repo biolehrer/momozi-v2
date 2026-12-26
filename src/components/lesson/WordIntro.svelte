@@ -14,7 +14,8 @@
   // Jedes Wort bringt dazu einen kurzen Beispielsatz zur obersten Bedeutung mit (content/hskN/word-examples.json,
   // lib/word-examples.ts): im selben Kasten, der dann „Beispiel“ heißt, oder unter der Gebrauchszeile, wenn diese keinen
   // eigenen Satz hat. Sätze zu weiteren Bedeutungen (爱 „gern tun“) stehen mit ihrer Bedeutung beim Aufklappen von
-  // „Weitere Bedeutungen“, vor den seltenen Bedeutungen aus der Liste.
+  // „Weitere Bedeutungen“, vor den übrigen Bedeutungen aus der Liste; eine Bedeutung der Liste, zu der ein Satz dasteht,
+  // fällt dort weg (listedMeanings).
   // Bringt das Wort ein bekanntes Zeichen mit neuer Lesung (方便 biàn, wo man 便 aus 便宜 als pián kennt), sagt eine
   // Zeile unter der Bedeutung, wie man es hier liest (lib/pinyin/new-reading.ts).
   import { onMount } from 'svelte'
@@ -28,7 +29,7 @@
   import { course, zhReaderFor } from '../../lib/course.svelte'
   import { app } from '../../lib/state.svelte'
   import { usageParts, usageView } from '../../lib/word-usage'
-  import { cardExamples, type WordExample } from '../../lib/word-examples'
+  import { cardExamples, listedMeanings, type WordExample } from '../../lib/word-examples'
   import { readingHint } from '../../lib/pinyin/new-reading'
   import { newReadingsOf } from '../../lib/pinyin/pinyin-mode.svelte'
   import type { PinyinShow } from '../../lib/pinyin/pinyin-mode'
@@ -39,11 +40,12 @@
   const data = course.data!
   const w = $derived(data.words.get(key)!)
   const level = $derived(data.wordLevel.get(key))
-  const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
-  let alsoOpen = $state(false)
-  let usageOpen = $state(false)
   const view = $derived(usageView(key, data.usage, data.wordOrder))
   const ex = $derived(cardExamples(key, data.examples))
+  /** weitere Bedeutungen der Liste, ohne die, zu denen ein Satz dasteht */
+  const also = $derived(listedMeanings(w.x, ex.more).join(' · '))
+  let alsoOpen = $state(false)
+  let usageOpen = $state(false)
   const readings = $derived(newReadingsOf(key).map(readingHint))
   const reader = $derived(zhReaderFor(level ?? lessonLevel ?? 1))
   // Pinyin über chinesischen Stellen wie auf den Grammatikkarten: bis HSK 2 außer bei „Aus“ überall, ab HSK 3 nach der

@@ -236,3 +236,51 @@ export function cardExamples(key: string, index: ReadonlyMap<string, readonly Wo
   const top = list.find((e) => !e.sense)
   return { ...(top ? { top } : {}), more: list.filter((e) => e.sense) }
 }
+
+/** so viele weitere Bedeutungen aus der Wortliste (`x`, getrennt durch „ / “) stehen beim Aufklappen unter den Sätzen */
+export const LISTED_MEANINGS = 2
+
+/** Klammer am Ende einer weiteren Bedeutung, oft mit Kurzbeispiel: „frei haben (我今天休息 = ich habe heute frei)“ */
+const TAIL = /\s*\(([^()]*)\)\s*$/u
+
+/**
+ * Eine weitere Bedeutung der Wortliste ohne ihr Kurzbeispiel: „frei haben (我今天休息 = ich habe heute frei)“ wird
+ * „frei haben“, „gut (Film, Buch: 这本书很好看 = …)“ wird „gut (Film, Buch)“; Klammern ohne Zeichen bleiben
+ * („abfahren (Zug, Bus)“).
+ */
+export function meaningLabel(meaning: string): string {
+  return meaning
+    .replace(TAIL, (all, inner: string) => {
+      const cut = inner.search(/[\p{Script=Han}=]/u)
+      if (cut < 0) return all
+      const rest = inner.slice(0, cut).replace(/[\s:;,]+$/u, '')
+      return rest ? ` (${rest})` : ''
+    })
+    .trim()
+}
+
+/** Zeichen im Kurzbeispiel einer weiteren Bedeutung („我今天休息“), ohne Kurzbeispiel leer */
+export function inlineHanzi(meaning: string): string {
+  const inner = meaning.match(TAIL)?.[1] ?? ''
+  return [...inner.split('=')[0]].filter((ch) => /\p{Script=Han}/u.test(ch)).join('')
+}
+
+const norm = (s: string) => s.toLowerCase().replace(/\s+/gu, ' ').trim()
+
+/**
+ * Nennt ein Satz zu einer weiteren Bedeutung (`sense`) eine Bedeutung der Wortliste? Gleich zählt der ganze Eintrag,
+ * der Eintrag ohne Kurzbeispiel (meaningLabel) und der Eintrag ohne die Klammer am Ende.
+ */
+export function sameMeaning(sense: string, meaning: string): boolean {
+  const s = norm(sense)
+  return s === norm(meaning) || s === norm(meaningLabel(meaning)) || s === norm(meaning.replace(TAIL, ''))
+}
+
+/**
+ * Weitere Bedeutungen der Wortliste, die beim Aufklappen unter den Sätzen stehen: die ersten LISTED_MEANINGS ohne die,
+ * zu denen schon ein Satz dasteht. So steht jede Bedeutung nur einmal da, und der ganze Satz mit Pinyin und
+ * Übersetzung ersetzt das Kurzbeispiel der Liste.
+ */
+export function listedMeanings(x: string | undefined, more: readonly WordExample[]): string[] {
+  return (x ? x.split(' / ') : []).slice(0, LISTED_MEANINGS).filter((m) => !more.some((e) => e.sense && sameMeaning(e.sense, m)))
+}

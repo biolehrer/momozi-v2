@@ -114,6 +114,30 @@ describe('checkWordExamples', () => {
     ])
   })
 
+  it('eine weitere Bedeutung der Wortliste heißt wie dort, damit der Satz sie beim Aufklappen ersetzt', () => {
+    const before = words.get('不|bu4')!
+    words.set('不|bu4', { ...before, x: 'nein (不，我不是 = nein, ich bin es nicht) / nicht (vor Verben) / un- (不好)' })
+    try {
+      const d = valid()
+      d.examples['他|ta1'].pop()
+      d.examples['不|bu4'].push({ sense: 'nein (als Antwort)', zh: '不，我不是学生。', de: 'Nein, ich bin kein Student.', words: ['不|bu4', '我|wo3', '不|bu4', '是|shi4', '学生|xue2 sheng1'] })
+      expect(checkWordExamples(FILE, d, ctx).problems).toEqual([
+        `${FILE}: 不 (不|bu4) 2: zeigt die weitere Bedeutung „nein (不，我不是 = nein, ich bin es nicht)“ aus der Wortliste: sense genau „nein“ nennen, dann ersetzt der Satz sie beim Aufklappen`,
+      ])
+      // so genannt ersetzt der Satz den Eintrag; „nicht“ ist der zweite Eintrag ohne seine Klammer
+      d.examples['不|bu4'][1].sense = 'nein'
+      d.examples['不|bu4'].push({ sense: 'nicht', zh: '他不好。', de: 'Ihm geht es nicht gut.', words: ['他|ta1', '不|bu4', '好|hao3'] })
+      expect(checkWordExamples(FILE, d, ctx).problems).toEqual([])
+      // Wort für Wort derselbe Anfang: auch ohne Kurzbeispiel im Satz
+      d.examples['不|bu4'][2].sense = 'nicht (vor Verben und Adjektiven)'
+      expect(checkWordExamples(FILE, d, ctx).problems).toEqual([
+        `${FILE}: 不 (不|bu4) 3: zeigt die weitere Bedeutung „nicht (vor Verben)“ aus der Wortliste: sense genau „nicht (vor Verben)“ nennen, dann ersetzt der Satz sie beim Aufklappen`,
+      ])
+    } finally {
+      words.set('不|bu4', before)
+    }
+  })
+
   it('verlangt einen Satz für jedes Wort der Stufe außer Namen und den allerersten Wörtern', () => {
     const d = valid()
     d.examples['他|ta1'].pop()
