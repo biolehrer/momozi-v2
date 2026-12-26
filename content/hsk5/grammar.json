@@ -2393,6 +2393,170 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g570",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 346",
+      "title": "Wie oft: 老是, 通常, 时常 (lǎoshì, tōngcháng, shícháng)",
+      "summary": "Drei Wörter sagen, wie oft etwas geschieht: 通常 (tōngcháng) „normalerweise, in der Regel“, 时常 (shícháng) „oft, immer wieder“ und 老是 (lǎoshì) „ständig“. Sie stehen vor dem Verb, 通常 auch am Satzanfang.",
+      "explain": [
+        "通常 nennt, was die Regel ist: 马师傅通常四点开始 (Mǎ shīfu tōngcháng sì diǎn kāishǐ) „Meister Ma fängt normalerweise um vier an“. Oft folgt eine Ausnahme mit 可是 (kěshì) oder 今天 (jīntiān).",
+        "时常 heißt wie 常常 (chángcháng) „oft“, klingt aber schriftlicher. 老是 kennst du schon: Es heißt „immer wieder, ständig“ und klingt meist nach Klage: 你老是看手机 (nǐ lǎoshì kàn shǒujī) „du schaust ständig aufs Handy“."
+      ],
+      "patterns": [
+        {
+          "form": "通常 + Verb",
+          "de": "normalerweise, in der Regel"
+        },
+        {
+          "form": "时常 + Verb",
+          "de": "oft, immer wieder (eher schriftlich)"
+        },
+        {
+          "form": "老是 + Verb",
+          "de": "ständig (oft mit Ärger)"
+        }
+      ],
+      "examples": [
+        "h5-l92-s19",
+        "h5-l92-s20",
+        "h5-l92-s23"
+      ],
+      "pitfalls": [
+        "通常 steht auch vor einem Nomen: 通常的做法 (tōngcháng de zuòfǎ) „das übliche Vorgehen“. 时常 und 老是 können das nicht.",
+        "老是 klingt fast immer nach Ärger. Für etwas Schönes sagt man lieber 常常 oder 时常."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g571",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Hygiene-Noten für Restaurants",
+      "summary": "An vielen Restaurants und Imbissen in China hängt am Eingang ein Schild mit einem Gesicht. Es zeigt, wie die letzte Kontrolle der Behörde ausgefallen ist: Ein lachendes Gesicht heißt „sehr gut“, ein lächelndes „gut“, ein ernstes „ausreichend“.",
+      "explain": [
+        "Das System gibt es seit 2012. Nach jeder Kontrolle bekommt der Betrieb eine von drei Stufen: 优秀 (yōuxiù) „ausgezeichnet“, 良好 (liánghǎo) „gut“ oder 一般 (yìbān) „mittelmäßig“, gezeigt als lachendes, lächelndes und ernstes Gesicht.",
+        "Dazu kommt eine Note für das ganze Jahr mit den Buchstaben A, B und C. Beide müssen gut sichtbar am Eingang oder im Gastraum hängen und dürfen weder verändert noch verdeckt werden.",
+        "Wer neu eröffnet hat, bekommt in den ersten drei Monaten noch kein Gesicht. Geprüft werden etwa die Küche, die Kühlschränke, das Haltbarkeitsdatum der Waren und ob alle Mitarbeiter gesund sind."
+      ],
+      "patterns": [
+        {
+          "form": "门口贴着一张笑脸 (ménkǒu tiē zhe yì zhāng xiàoliǎn)",
+          "de": "am Eingang klebt ein lachendes Gesicht"
+        },
+        {
+          "form": "检查得很严格 (jiǎnchá de hěn yángé)",
+          "de": "es wird streng kontrolliert"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g572",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 399",
+      "title": "Falls doch: 万一 …，就 … (wànyī …, jiù …)",
+      "summary": "Mit 万一 (wànyī) „falls doch, für den Fall, dass“ spricht man von etwas, das wohl nicht geschieht, aber geschehen könnte, meist etwas Unerwünschtes. Danach sagt man, was dann zu tun ist, oft mit 就 (jiù).",
+      "explain": [
+        "万一 kennst du schon als Wort. Am Satzanfang leitet es einen Fall ein: 万一顾客不在家，就先打电话 (wànyī gùkè bú zài jiā, jiù xiān dǎdiànhuà) „falls der Kunde doch nicht zu Hause ist, ruft man zuerst an“.",
+        "Anders als 如果 (rúguǒ) „wenn“ rechnet 万一 kaum mit dem Fall, will aber darauf vorbereitet sein. Darum passt es zu Vorsicht, Plänen und Regeln. Statt 就 steht oft 要 (yào) oder 得 (děi): 万一下雨，我们得带伞 (wànyī xiàyǔ wǒmen děi dài sǎn)."
+      ],
+      "patterns": [
+        {
+          "form": "万一 + Fall，就 + Folge",
+          "de": "falls doch …, dann …"
+        },
+        {
+          "form": "万一 + Fall，怎么办？",
+          "de": "und falls doch …, was dann?"
+        }
+      ],
+      "examples": [
+        "h5-l95-s29",
+        "h5-l95-s30",
+        "h5-l95-s31"
+      ],
+      "pitfalls": [
+        "Für einen ganz gewöhnlichen Fall nimmt man 如果, nicht 万一: 如果你明天不忙，就来吧 (rúguǒ nǐ míngtiān bù máng, jiù lái ba) „wenn du Zeit hast, komm doch“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g573",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 399",
+      "title": "Gegenüberstellung: 如果 oder 万一?",
+      "summary": "Beide leiten einen Fall ein, und oft folgt 就 (jiù). 如果 (rúguǒ) ist das gewöhnliche „wenn“. 万一 (wànyī) nennt einen Fall, mit dem man kaum rechnet, auf den man aber gefasst sein will.",
+      "explain": [
+        "如果 (Lektion {lektion:h3-g33}) passt zu jedem Fall, ob erwünscht oder nicht, ob wahrscheinlich oder nicht: eine Einladung, ein Plan, eine Bedingung.",
+        "万一 (Lektion {lektion:h5-g572}) sagt dazu: Es wird wohl nicht passieren, aber falls doch … Darum steht es bei Vorsicht und Vorsorge, meist bei etwas Unangenehmem."
+      ],
+      "patterns": [
+        {
+          "form": "如果 + Fall，就 …",
+          "de": "wenn …, dann …"
+        },
+        {
+          "form": "万一 + Fall，就 …",
+          "de": "falls doch …, dann …"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "如果",
+            "text": "Das gewöhnliche „wenn“, für jeden Fall, auch für Einladungen und Pläne.",
+            "sentence": "h5-l96-s40"
+          },
+          {
+            "label": "万一",
+            "text": "Ein Fall, mit dem man kaum rechnet, auf den man aber vorbereitet sein will.",
+            "sentence": "h5-l96-s41"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Haoran lädt Paul ein, am Wochenende vorbeizukommen, wenn er Zeit hat.",
+            "answer": "h5-l96-s40",
+            "wrong": [
+              "h5-l96-s41"
+            ],
+            "why": "Eine ganz gewöhnliche Einladung: Das sagt 如果. 万一 rechnet mit etwas Unangenehmem, auf das man sich vorbereitet."
+          },
+          {
+            "situation": "Xiao Zhou denkt an die nächste Kontrolle und will auf alles gefasst sein.",
+            "answer": "h5-l96-s41",
+            "wrong": [
+              "h5-l96-s40"
+            ],
+            "why": "Hoffentlich geht alles gut, aber falls doch nicht: Für so einen unerwünschten Fall steht 万一."
+          },
+          {
+            "situation": "Meister Ma überlegt, was sie tun, falls der große Kühlschrank doch einmal kaputtgeht.",
+            "answer": "h5-l96-s43",
+            "wrong": [
+              "h5-l96-s42"
+            ],
+            "why": "Mit einem kaputten Kühlschrank rechnet keiner, man will nur vorbereitet sein: 万一. Der Satz mit 如果 spricht von kühlerem Wetter."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
