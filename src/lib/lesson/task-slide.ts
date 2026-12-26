@@ -1,20 +1,19 @@
-// „Weiter“ in einem Takt (Lektion, Töne und Pinyin üben): Die alte Aufgabe gleitet nach links hinaus, zusammen mit der
-// Rückmeldung (components/FeedbackSheet.svelte, alles verlässt den Bildschirm in dieselbe Richtung); die neue kommt kurz
-// danach von rechts herein, wenn die alte schon fast weg ist, damit sich beide kaum überdecken. Die Knöpfe unten (.dock)
-// sind fest am Bildschirm, ein verschobener Vorfahr würde sie mitnehmen. Darum bewegen sich die Teile der Aufgabe, in
-// denen kein .dock steckt, und der Inhalt der Leiste (.dock-inner) für sich. Die alte Aufgabe verlässt sofort den Fluss
-// (absolut an ihrem Platz), damit die neue gleich dort steht, wo sie hingehört. Svelte-Übergänge für {#key} in views/Lesson.svelte.
+// „Weiter“ in einem Takt (Lektion, Töne und Pinyin üben): Die alte Aufgabe gleitet nach links hinaus; die neue kommt kurz
+// danach von rechts herein, wenn die alte schon fast weg ist, damit sich beide kaum überdecken. Die Rückmeldung zieht
+// sich dabei in ihre Taste zurück, und die Knöpfe unten bleiben, teilen sich oder gehen mit, je nachdem, was die neue
+// Aufgabe an derselben Stelle hat (lib/lesson/dock-handoff.ts). Die Knöpfe (.dock) sind fest am Bildschirm, ein
+// verschobener Vorfahr würde sie mitnehmen. Darum bewegen sich die Teile der Aufgabe, in denen kein .dock steckt. Die
+// alte Aufgabe verlässt sofort den Fluss (absolut an ihrem Platz), damit die neue gleich dort steht, wo sie hingehört.
+// Svelte-Übergänge für {#key} in views/Lesson.svelte.
 import type { TransitionConfig } from 'svelte/transition'
 import { CALM, EXIT_MS, FADE_MS, cssEase, still } from '../motion'
 import { holdFor } from '../page-motion'
+import { notePageIn, notePageOut } from './dock-handoff'
 
 /** die neue Aufgabe beginnt so viel (ms) nach der alten: wenn die alte gut zwei Drittel ihres Wegs hinter sich hat */
 export const IN_DELAY = 120
 /** so lange nach ihrem Start steht die neue Aufgabe fast (ruhige Feder bei rund 90 %): dann erst Ton und Strichfolge */
 export const SETTLE_MS = 220
-
-/** so lange (ms) blenden die Knöpfe unten von der alten zur neuen Aufgabe über (sie gleiten nicht mit) */
-export const DOCK_FADE_MS = 180
 
 /** so weit (px) gleiten die Aufgaben: die halbe Breite, höchstens 240 px */
 export function slideDistance(width: number): number {
@@ -38,16 +37,14 @@ function animateAll(els: HTMLElement[], frames: Keyframe[], opts: KeyframeAnimat
 
 /** neue Aufgabe: von rechts herein (ruhige Feder) */
 export function taskIn(node: HTMLElement): TransitionConfig {
-  // die Knöpfe unten (.dock-inner) bleiben, wo der Daumen wartet, und blenden nur über: Ein zweiter schneller Tipp
-  // trifft so die neue Taste und nie ins Leere
   const els = movers(node)
-  const docks = [...node.querySelectorAll<HTMLElement>('.dock-inner')]
   if (still()) {
-    animateAll([...els, ...docks], [{ opacity: 0 }, { opacity: 1 }], { duration: FADE_MS })
+    animateAll([...els, ...node.querySelectorAll<HTMLElement>('.dock-inner')], [{ opacity: 0 }, { opacity: 1 }], { duration: FADE_MS })
     return { duration: FADE_MS }
   }
-  animateAll(docks, [{ opacity: 0 }, { opacity: 1 }], { duration: DOCK_FADE_MS, delay: IN_DELAY, easing: 'ease-out' })
-  setTimeout(() => docks.forEach((el) => el.getAnimations().forEach((a) => a.cancel())), IN_DELAY + DOCK_FADE_MS + 20)
+  // die Knöpfe unten bleiben, teilen sich oder kommen mit der Aufgabe, je nachdem, was vorher dort stand
+  // (lib/lesson/dock-handoff.ts)
+  notePageIn(node)
   const d = slideDistance(node.offsetWidth)
   // Ton und Strichfolge der neuen Aufgabe warten, bis sie fast steht (lib/page-motion.ts, settled)
   holdFor(IN_DELAY + SETTLE_MS)
@@ -86,7 +83,7 @@ export function screenIn(node: HTMLElement): TransitionConfig {
 /** Kurve des Hinausgleitens: beschleunigt (Aufgabe und Rückmeldung gleich) */
 export const OUT_EASE = 'cubic-bezier(0.4, 0, 0.9, 0.5)'
 
-/** alte Aufgabe: verlässt den Fluss und gleitet zügig nach links hinaus; ihre Knöpfe verschwinden sofort */
+/** alte Aufgabe: verlässt den Fluss und gleitet zügig nach links hinaus */
 export function taskOut(node: HTMLElement): TransitionConfig {
   const top = node.offsetTop
   const left = node.offsetLeft
@@ -108,12 +105,14 @@ export function taskOut(node: HTMLElement): TransitionConfig {
     margin: '0',
     pointerEvents: 'none',
   })
-  node.querySelectorAll<HTMLElement>('.dock').forEach((el) => (el.style.visibility = 'hidden'))
   const els = movers(node)
   if (still()) {
+    node.querySelectorAll<HTMLElement>('.dock').forEach((el) => (el.style.visibility = 'hidden'))
     animateAll(els, [{ opacity: 1 }, { opacity: 0 }], { duration: FADE_MS })
     return { duration: FADE_MS }
   }
+  // die Knöpfe unten gehen mit, bleiben oder teilen sich, je nach nächster Aufgabe (lib/lesson/dock-handoff.ts)
+  notePageOut(node)
   const d = slideDistance(width)
   animateAll(els, [{ transform: 'none', opacity: 1 }, { transform: `translateX(${-d}px)`, opacity: 0 }], {
     duration: EXIT_MS,
