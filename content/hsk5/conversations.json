@@ -18596,12 +18596,12 @@
             "让|rang4",
             "敌人|di2 ren2",
             "进来|jin4 lai2",
-            "只|zhi1",
+            "只|zhi3",
             "让|rang4",
             "客人|ke4 ren2",
             "进来|jin4 lai2"
           ],
-          "spoken": "na4/ta1/xian4 zai4/jiu4/zai4/bei3 jing1/bao3 hu4/bao1 zi5 , bu2/rang4/di2 ren2/jin4 lai5 , zhi1/rang4/ke4 ren2/jin4 lai5 !",
+          "spoken": "na4/ta1/xian4 zai4/jiu4/zai4/bei3 jing1/bao3 hu4/bao1 zi5 , bu2/rang4/di2 ren2/jin4 lai5 , zhi3/rang4/ke4 ren2/jin4 lai5 !",
           "de": "Dann beschützt er heute in Peking Baozi: Feinde lässt er nicht herein, nur Kunden!",
           "lit": "Dann beschützt er jetzt in Peking Baozi, lässt keine Feinde herein, lässt nur Gäste herein!"
         },
@@ -24236,14 +24236,14 @@
                 "words": [
                   "因为|yin1 wei4",
                   "我们|wo3 men5",
-                  "倒|dao3",
+                  "倒|dao4",
                   "的|de5",
                   "水|shui3",
                   "太|tai4",
                   "少|shao3",
                   "了|le5"
                 ],
-                "spoken": "yin1 wei4/wo3 men5/dao3/de5/shui3/tai4/shao3/le5 .",
+                "spoken": "yin1 wei4/wo3 men5/dao4/de5/shui3/tai4/shao3/le5 .",
                 "de": "Weil wir zu wenig Wasser hineingegossen haben.",
                 "why": "In jeden Topf kam gleich viel Wasser."
               }
@@ -27165,12 +27165,13 @@
               "zh": "每天上八节课。",
               "words": [
                 "每|mei3",
-                "天上|tian1 shang4",
+                "天|tian1",
+                "上|shang4",
                 "八|ba1",
                 "节|jie2",
                 "课|ke4"
               ],
-              "spoken": "mei3/tian1 shang4/ba1/jie2/ke4 .",
+              "spoken": "mei3/tian1/shang4/ba1/jie2/ke4 .",
               "de": "Jeden Tag acht Stunden unterrichten."
             }
           ],
