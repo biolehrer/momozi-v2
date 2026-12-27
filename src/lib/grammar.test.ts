@@ -10,6 +10,7 @@ import {
   rulesByUnit,
   ruleSentences,
   ruleSources,
+  searchRules,
   type PartsDone,
   type RuleUnit,
 } from './grammar'
@@ -275,5 +276,22 @@ describe('Verstehen und Bilden verzahnen', () => {
   it('was keinen Platz hat, kommt ans Ende', () => {
     expect(show(interleave([R('a')], [B('a'), B('b'), B('c')]))).toEqual(['Ra', 'Bb', 'Ba', 'Bc'])
     expect(show(interleave([], [B('a')]))).toEqual(['Ba'])
+  })
+})
+
+describe('searchRules', () => {
+  const text: Record<string, { title: string; summary: string }> = {
+    a: { title: 'Zählwörter', summary: '他买了一辆车。' },
+    b: { title: 'V不了', summary: 'etwas nicht schaffen' },
+    c: { title: '了 am Satzende', summary: 'eine Änderung' },
+    d: { title: '把', summary: 'das Objekt nach vorn' },
+  }
+  const rules = Object.keys(text).map((id) => ({ id }))
+  const find = (q: string) => searchRules(rules, q, (id) => text[id]).map((r) => r.id)
+  it('findet Zeichen und deutsche Stichwörter, alle Wörter der Suche, Treffer im Titel zuerst', () => {
+    expect(find('了')).toEqual(['b', 'c', 'a'])
+    expect(find('了 satzende')).toEqual(['c'])
+    expect(find('OBJEKT')).toEqual(['d'])
+    expect(find('  ')).toEqual([])
   })
 })

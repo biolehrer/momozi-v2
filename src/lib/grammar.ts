@@ -193,3 +193,27 @@ export function ruleSentences(
 ): string[] {
   return [...new Set([...point.examples, ...more])].filter((id) => learned.sentences.has(id) && buildable(id))
 }
+
+/**
+ * Regeln, deren Titel oder Kurzfassung die Suche enthält, ohne Groß- und Kleinschreibung; mehrere Wörter müssen alle
+ * vorkommen („了 Satzende“). Treffer im Titel zuerst: 了 steht in vielen Beispielsätzen, gesucht ist meist die Regel zu
+ * 了. Sonst in der Reihenfolge von `rules`. Leere Suche: keine.
+ */
+export function searchRules<R extends { id: string }>(
+  rules: readonly R[],
+  query: string,
+  text: (id: string) => { title: string; summary: string },
+): R[] {
+  const terms = query.toLowerCase().split(/\s+/).filter(Boolean)
+  if (!terms.length) return []
+  const inTitle: R[] = []
+  const inText: R[] = []
+  for (const r of rules) {
+    const { title, summary } = text(r.id)
+    const t = title.toLowerCase()
+    const all = `${t} ${summary.toLowerCase()}`
+    if (terms.every((q) => t.includes(q))) inTitle.push(r)
+    else if (terms.every((q) => all.includes(q))) inText.push(r)
+  }
+  return [...inTitle, ...inText]
+}

@@ -328,6 +328,15 @@
   const viewIndex = $derived(head ? shownUnits.indexOf(head) : -1)
   /** Teile der angezeigten Stufe (ab HSK 5): je Teil seine Rollen; sonst eine Gruppe mit allen */
   const shownParts = $derived(byTeil(shownUnits))
+  /** Siegel einer Stufe für die Stufenwahl, je Teil (auch für eine nur angetippte) */
+  function pickerSeals(level: number) {
+    const units = levels.find((l) => l.level === level)?.units ?? []
+    if (!units.some((u) => data.recaps.has(u.id))) return []
+    return byTeil(units).map((g) => ({
+      teil: g.teil,
+      units: g.units.map((u) => ({ id: u.id, number: u.number, title: u.title, icon: u.icon, level: u.level, on: sealed.has(u.id), hanzi: data.recaps.get(u.id)?.hanzi })),
+    }))
+  }
   /** Teil der Rolle im Kopf; in einer Stufe ohne Teile die ganze Stufe */
   const headPart = $derived(shownParts.find((g) => head && g.units.includes(head)))
   const prevUnit = $derived(viewIndex > 0 ? shownUnits[viewIndex - 1] : undefined)
@@ -1713,12 +1722,7 @@
       {shown}
       {later}
       onpick={pick}
-      seals={shownUnits.some((u) => data.recaps.has(u.id))
-        ? shownParts.map((g) => ({
-            teil: g.teil,
-            units: g.units.map((u) => ({ id: u.id, number: u.number, title: u.title, icon: u.icon, level: u.level, on: sealed.has(u.id), hanzi: data.recaps.get(u.id)?.hanzi })),
-          }))
-        : []}
+      sealsOf={pickerSeals}
     />
   </Popup>
 {/if}

@@ -10,6 +10,7 @@ import {
   levelSummaries,
   momoIndex,
   nextLesson,
+  partsShare,
   partsDone,
   stepStates,
   unitJustDone,
@@ -427,5 +428,16 @@ describe('Momos Station: dort, wo man zuletzt Neues geschafft hat', () => {
     expect(stepStates(steps, done, false, -1, momo)).toEqual(['done', 'open', 'open', 'done', 'current', 'locked', 'locked', 'locked'])
     // Momo auf einem gesperrten Schritt: zurück zum ersten offenen
     expect(stepStates(steps, new Set(['a1']), false, -1, 6)).toEqual(stepStates(steps, new Set(['a1'])))
+  })
+})
+
+describe('partsShare', () => {
+  it('gewichtet jede Lektion nach ihren Teilen', () => {
+    // 1 von 6 Teilen der ersten Lektion, die zweite (3 Teile) ganz: 4 von 9
+    expect(partsShare([{ done: 1, total: 6 }, { done: 3, total: 3 }])).toBeCloseTo(4 / 9)
+  })
+  it('ohne Lektionen 0, mehr geschaffte als vorhandene Teile zählen nur bis zum Ende', () => {
+    expect(partsShare([])).toBe(0)
+    expect(partsShare([{ done: 5, total: 4 }])).toBe(1)
   })
 })

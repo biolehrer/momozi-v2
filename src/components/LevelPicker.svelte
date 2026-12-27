@@ -2,9 +2,9 @@
   // Inhalt des Fensters „HSK-Stufe“ im Lernpfad (views/Path.svelte): die Stufen als Treppe, jede Stufe eine Säule, die
   // nach rechts höher wird und sich mit den XP der Stufe von unten füllt. Geschaffte Stufen tragen einen kleinen roten
   // Stempel, Stufen mit zwei Teilen (ab HSK 5) eine feine Linie an der Grenze von Teil 1, Stufen ohne Lektionen stehen
-  // gestrichelt mit Schloss da. Antippen wählt die Stufe. Darunter nur für die angezeigte Stufe die Zahlen (Anteil,
-  // Balken je Teil, Lektionen, XP) und ihre Siegel, klein, acht in einer Reihe. So bleibt das Fenster auch mit vielen
-  // Stufen und Einheiten kurz.
+  // gestrichelt mit Schloss da. Antippen zeigt erst nur die Zahlen der Stufe darunter (Anteil, Balken je Teil,
+  // Lektionen, XP) und ihre Siegel, klein, acht in einer Reihe; gewechselt wird erst mit dem Knopf „Zu HSK N wechseln“.
+  // So kann man in andere Stufen hineinschauen, ohne den Lernpfad zu verlassen, und das Fenster bleibt kurz.
   import Icon from './Icon.svelte'
   import UnitSeal from './momo/UnitSeal.svelte'
   import { isIconName } from '../lib/icons'
@@ -17,7 +17,7 @@
     shown,
     later,
     onpick,
-    seals,
+    sealsOf,
   }: {
     summaries: LevelSummary[]
     /** angezeigte Stufe */
@@ -25,8 +25,8 @@
     /** Stufen ohne Lektionen */
     later: number[]
     onpick: (level: number) => void
-    /** Siegel der angezeigten Stufe je Teil (ohne Teile eine Gruppe); leer: keine Siegel-Sammlung */
-    seals: { teil?: number; units: SealUnit[] }[]
+    /** Siegel einer Stufe je Teil (ohne Teile eine Gruppe); leer: keine Siegel-Sammlung */
+    sealsOf: (level: number) => { teil?: number; units: SealUnit[] }[]
   } = $props()
 
   /** niedrigste und höchste Säule (px) */
@@ -42,7 +42,11 @@
     ...later.map((level) => ({ level, x: undefined })),
   ])
   const height = (i: number) => LOW + (i * (HIGH - LOW)) / Math.max(1, steps.length - 1)
-  const cur = $derived(summaries.find((x) => x.level === shown && x.lessons))
+  /** angetippte Säule: zeigt ihre Zahlen und Siegel; ohne Tipp die angezeigte Stufe */
+  let peek = $state<number | null>(null)
+  const looked = $derived(peek ?? shown)
+  const cur = $derived(summaries.find((x) => x.level === looked && x.lessons))
+  const seals = $derived(sealsOf(looked))
   const sealCount = $derived(seals.reduce((n, g) => n + g.units.filter((u) => u.on).length, 0))
   const sealTotal = $derived(seals.reduce((n, g) => n + g.units.length, 0))
 </script>
@@ -54,9 +58,10 @@
       <button
         class="step"
         class:on
-        aria-pressed={on}
+        class:peek={level === looked && !on}
+        aria-pressed={level === looked}
         aria-label="HSK {level}, {finished(x) ? 'geschafft' : `${percent(x)} Prozent`}"
-        onclick={() => onpick(level)}
+        onclick={() => (peek = level)}
       >
         <span class="col" style:height="{height(i)}px">
           <span class="fill" style:height="{100 * pct(x)}%"></span>
@@ -96,6 +101,9 @@
       <span class="bar" aria-hidden="true"><span style="width: {100 * pct(cur)}%"></span></span>
     {/if}
     <span class="d-facts">{cur.done} von {cur.lessons} Lektionen · {cur.xp} XP</span>
+    {#if cur.level !== shown}
+      <button class="btn primary go" onclick={() => onpick(cur.level)}>Zu HSK {cur.level} wechseln</button>
+    {/if}
   </div>
 {/if}
 
@@ -169,6 +177,15 @@
   .step.on .col {
     outline: 2.5px solid var(--accent);
     outline-offset: 2px;
+  }
+  /* angetippt, aber nicht die angezeigte Stufe */
+  .step.peek .col {
+    outline: 2.5px dashed var(--accent);
+    outline-offset: 2px;
+  }
+  .go {
+    margin-top: 12px;
+    width: 100%;
   }
   /* Grenze zwischen Teil 1 und Teil 2 */
   .tick {

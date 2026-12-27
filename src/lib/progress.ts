@@ -43,6 +43,12 @@ export function partsDone(p: Pick<LessonProgress, 'parts' | 'doneAt'> | undefine
   return Math.min(p.parts ?? 0, total)
 }
 
+/** Anteil der geschafften Teile über mehrere Lektionen (etwa die einer Rolle), jede Lektion nach ihren Teilen gewichtet */
+export function partsShare(lessons: readonly { done: number; total: number }[]): number {
+  const all = lessons.reduce((n, l) => n + l.total, 0)
+  return all ? lessons.reduce((n, l) => n + Math.min(l.done, l.total), 0) / all : 0
+}
+
 /** Ergebnis einer Runde zu einer Lektion für den Lernstand */
 export interface PartResult {
   /** neuer Eintrag der Lektion */
