@@ -50,7 +50,7 @@ import {
   smooth,
   type Q,
 } from './ink'
-import { bambooGrove, type Bag, bellTower, emit, pine, put, rock, taihu, village, willowTree } from './scenery-hsk1'
+import { arrowTower, bambooGrove, type Bag, bellTower, emit, pine, put, rock, taihu, village, willowTree } from './scenery-hsk1'
 import { bikeRider, farPine, snowRoof } from './scenery-hsk2'
 import type { MiniKit } from './scenery-hsk4'
 import { scaled } from './scenery-hsk5-1'
@@ -2116,6 +2116,215 @@ function grueneMauer(c: Ctx) {
   })
 }
 
+/**
+ * Hölzernes Ehrentor mit fünf Durchgängen und sechs Säulen (五牌楼 vor dem Qianmen): rote Säulen auf Steinfüßen, bunte
+ * Balken, fünf Dächlein (das mittlere höher), in der Mitte die goldene Tafel; Boden bei y, Breite w
+ */
+function fiveArch(b: Bag, cx: number, y: number, w: number) {
+  const h = w * 0.42
+  let posts = ''
+  let feet = ''
+  for (let k = 0; k < 6; k++) {
+    const px = cx - w * 0.47 + (k * w * 0.94) / 5
+    posts += rect(px - w * 0.011, y - h, w * 0.022, h)
+    feet += rect(px - w * 0.022, y - h * 0.1, w * 0.044, h * 0.1)
+  }
+  put(b, 'accent', posts)
+  put(b, 'wall', feet)
+  put(b, 'leaf', rect(cx - w * 0.49, y - h * 0.76, w * 0.98, h * 0.06) + rect(cx - w * 0.49, y - h * 0.92, w * 0.98, h * 0.08))
+  put(b, 'glow', rect(cx - w * 0.49, y - h * 0.735, w * 0.98, h * 0.012) + rect(cx - w * 0.49, y - h * 0.885, w * 0.98, h * 0.014))
+  // Tafel „正阳桥“ als goldenes Feld mit Rahmen
+  put(b, 'leaf', rect(cx - w * 0.07, y - h * 1.0, w * 0.14, h * 0.1))
+  put(b, 'glow', rect(cx - w * 0.06, y - h * 0.99, w * 0.12, h * 0.08))
+  for (let k = 0; k < 5; k++) {
+    const bx = cx - w * 0.376 + (k * w * 0.94) / 5
+    const lift = k === 2 ? h * 0.2 : k === 1 || k === 3 ? h * 0.1 : 0
+    const r1 = hallRoof(bx, y - h * 0.92 - lift, w * 0.22, w * 0.06)
+    put(b, 'roof', r1.tiles)
+    put(b, 'inkfill', r1.ridge)
+    if (lift) put(b, 'accent', rect(bx - w * 0.06, y - h * 0.92 - lift, w * 0.12, lift))
+  }
+  put(b, 'farline', `M${f(cx - w * 0.47)} ${f(y - h * 0.6)} v${f(h * 0.5)}`)
+}
+
+/**
+ * Altes Ladenhaus (老字号) an der Qianmen-Straße: zweistöckig, Front mit geschnitztem, vergoldetem Gitterwerk, oben
+ * Ladenbalkon, senkrechtes Schild, Brokatfahnen mit Quasten; `v` wechselt Dachform (Ziegel, Zierattika, Stufengiebel) und
+ * ob im Fenster der Entenbratofen glüht. Boden bei y, Breite w, Höhe h
+ */
+function oldShop(b: Bag, x: number, y: number, w: number, h: number, v: number) {
+  put(b, v % 2 ? 'arch-far' : 'wall', rect(x, y - h, w, h))
+  // Erdgeschoss: Fenster mit goldenem Gitter
+  let lat = ''
+  const bays = 3 + (v % 2)
+  const bw = w / bays
+  for (let k = 0; k < bays; k++) {
+    const wx = x + k * bw + bw * 0.1
+    const ww = bw * 0.8
+    const wy = y - h * 0.46
+    lat += rect(wx, wy, ww, h * 0.42)
+    for (let q = 1; q < 3; q++) lat += `M${f(wx + (ww * q) / 3)} ${f(wy)} V${f(wy + h * 0.42)}`
+    lat += `M${f(wx)} ${f(wy + h * 0.14)} H${f(wx + ww)}`
+  }
+  put(b, 'glow', lat.replace(/M([\d.-]+) ([\d.-]+) V/g, 'M$1 $2 V'))
+  put(b, 'twig', lat)
+  // Balken, Balkon mit Geländer, Obergeschoss
+  put(b, 'accent', rect(x - w * 0.02, y - h * 0.52, w * 1.04, h * 0.06))
+  let rail = `M${f(x)} ${f(y - h * 0.62)} H${f(x + w)}`
+  for (let xx = x + w * 0.04; xx < x + w; xx += w * 0.06) rail += `M${f(xx)} ${f(y - h * 0.62)} V${f(y - h * 0.52)}`
+  put(b, 'twig', rail)
+  let up = ''
+  for (let k = 0; k < bays; k++) up += rect(x + k * bw + bw * 0.2, y - h * 0.88, bw * 0.6, h * 0.22)
+  put(b, 'glow', up)
+  put(b, 'twig', up)
+  // Dach
+  const kind = v % 3
+  if (kind === 0) {
+    put(b, 'roof', roof(x + w / 2, y - h + h * 0.02, w * 1.12, h * 0.22))
+  } else if (kind === 1) {
+    // Zierattika mit vergoldeten Schnitzereien (冲天牌楼式)
+    put(b, 'accent', rect(x - w * 0.02, y - h * 1.12, w * 1.04, h * 0.14))
+    let carve = ''
+    for (let xx = x + w * 0.05; xx < x + w * 0.95; xx += w * 0.1) carve += circle(xx, y - h * 1.05, h * 0.025)
+    put(b, 'glow', carve)
+    for (const px of [x, x + w]) put(b, 'roof', `M${f(px - w * 0.03)} ${f(y - h * 1.12)} h${f(w * 0.06)} l${f(-w * 0.03)} ${f(-h * 0.08)} Z`)
+  } else {
+    put(b, 'roof', `M${f(x - w * 0.02)} ${f(y - h)} H${f(x + w * 1.02)} V${f(y - h * 1.08)} H${f(x + w * 0.85)} V${f(y - h * 1.16)} H${f(x + w * 0.15)} V${f(y - h * 1.08)} H${f(x - w * 0.02)} Z`)
+  }
+  // senkrechtes Schild und Brokatfahnen
+  const sx = x + w * (v % 2 ? 0.06 : 0.86)
+  put(b, 'accent', rect(sx, y - h * 0.94, w * 0.08, h * 0.4))
+  put(b, 'glow', rect(sx + w * 0.015, y - h * 0.92, w * 0.05, h * 0.36))
+  const fx = x + w * (v % 2 ? 0.8 : 0.16)
+  put(b, 'ink', `M${f(fx)} ${f(y - h * 0.52)} h${f(w * 0.08)}`)
+  put(b, 'accent', `M${f(fx + w * 0.04)} ${f(y - h * 0.52)} h${f(w * 0.05)} v${f(h * 0.2)} l${f(-w * 0.025)} ${f(h * 0.05)} l${f(-w * 0.025)} ${f(-h * 0.05)} Z`)
+  put(b, 'glow', rect(fx + w * 0.04, y - h * 0.48, w * 0.05, h * 0.02))
+  if (v % 4 === 1) {
+    // Entenbratofen: Bogen mit Glut, Enten an Haken
+    const ox = x + w * 0.5
+    put(b, 'glow', `M${f(ox - w * 0.1)} ${f(y - h * 0.05)} V${f(y - h * 0.24)} A${f(w * 0.1)} ${f(w * 0.1)} 0 0 1 ${f(ox + w * 0.1)} ${f(y - h * 0.24)} V${f(y - h * 0.05)} Z`)
+    let ducks = ''
+    for (const dxx of [-0.05, 0, 0.05]) ducks += smooth([[ox + w * dxx, y - h * 0.3], [ox + w * (dxx + 0.018), y - h * 0.24], [ox + w * dxx, y - h * 0.16], [ox + w * (dxx - 0.018), y - h * 0.24]])
+    put(b, 'accent', ducks)
+  }
+}
+
+/** Alte rote Straßenbahn (铛铛车) mit Stromabnehmer am Fahrdraht; Schienen bei y, Länge s */
+function oldTram(c: Ctx, x: number, y: number, s: number, wireY: number) {
+  const { out } = c
+  const h = s * 0.34
+  add(out, 'accent', `M${f(x)} ${f(y - s * 0.03)} V${f(y - h)} Q${f(x)} ${f(y - h * 1.12)} ${f(x + s * 0.06)} ${f(y - h * 1.12)} H${f(x + s * 0.94)} Q${f(x + s)} ${f(y - h * 1.12)} ${f(x + s)} ${f(y - h)} V${f(y - s * 0.03)} Z`)
+  add(out, 'wall', rect(x, y - h * 0.5, s, h * 0.08))
+  let win = ''
+  for (let k = 0; k < 6; k++) win += rect(x + s * (0.06 + k * 0.15), y - h * 0.92, s * 0.1, h * 0.34)
+  add(out, 'wall', win)
+  add(out, 'twig', win)
+  add(out, 'roof', rect(x + s * 0.1, y - h * 1.2, s * 0.8, h * 0.08))
+  add(out, 'inkfill', circle(x + s * 0.2, y - s * 0.02, s * 0.03) + circle(x + s * 0.8, y - s * 0.02, s * 0.03))
+  add(out, 'ink', `M${f(x + s * 0.4)} ${f(y - h * 1.2)} L${f(x + s * 0.55)} ${f(wireY)} L${f(x + s * 0.65)} ${f(y - h * 1.2)}`)
+  add(out, 'roof', rect(x + s * 0.06, y - h * 0.32, s * 0.06, h * 0.2))
+}
+
+/**
+ * HSK 6, Das Angebot: die Qianmen-Straße im März. In der Mitte das hölzerne Ehrentor mit fünf Durchgängen, dahinter der
+ * Pfeilturm; zu beiden Seiten alte Läden mit vergoldeten Fronten, Schildern und Brokatfahnen, ein Entenbratofen, Weiden
+ * mit erstem Grün. Die rote alte Straßenbahn fährt am Fahrdraht; rechts gegenüber die glatte Filiale der Kette mit
+ * Glasfront. Unten Spaziergänger, eine Rikscha, Lena vor dem Laden mit der Mappe
+ */
+function qianmen(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * (0.2 + r() * 0.1), 0.08)
+  const y0 = H * 0.48
+  const mx = between(c, W * (0.42 + r() * 0.06))
+  const chainX = Math.max(mx + H * 1.4, W - H * 0.9)
+  // ferne Stadt, der Pfeilturm hinter dem Tor
+  let far = ''
+  for (let x = -20 + r() * 30; x < W; x += H * (0.1 + r() * 0.06)) {
+    const w = H * (0.08 + r() * 0.05)
+    far += roof(x + w / 2, y0 - H * 0.14, w, H * 0.04) + rect(x + w * 0.1, y0 - H * 0.14, w * 0.8, H * 0.14)
+  }
+  add(out, 'far', far)
+  const tb: Bag = {}
+  arrowTower(tb, mx + H * 0.04, y0 - H * 0.07, H * 0.4)
+  emit(c, tb, ['arch-far', 'roof', 'wall', 'arch', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'accent', 'glow'])
+  mist(c, 0.36, 0.1)
+  const b: Bag = {}
+  let x = -H * 0.05 + r() * H * 0.08
+  let v = Math.floor(r() * 4)
+  let i = 0
+  while (x < chainX - H * 0.4) {
+    if (x + H * 0.36 > mx - H * 0.5 && x < mx + H * 0.5) {
+      x = mx + H * 0.52
+      continue
+    }
+    if (i++ % 3 === 2) {
+      willowTree(b, x + H * 0.06, y0, H * (0.26 + r() * 0.06), r)
+      x += H * 0.16
+      continue
+    }
+    const w = H * (0.26 + r() * 0.12)
+    const h = H * (0.18 + r() * 0.06)
+    oldShop(b, x, y0, w, h, v++)
+    x += w + H * 0.02
+  }
+  // die Filiale der Kette: glatte Glasfront, Logo, Topfbäumchen
+  {
+    const cw = W - chainX + H * 0.1
+    const ch = H * 0.22
+    put(b, 'arch-far', rect(chainX, y0 - ch, cw, ch))
+    let gl = ''
+    for (let xx = chainX + H * 0.02; xx < W; xx += H * 0.06) gl += `M${f(xx)} ${f(y0 - ch * 0.8)} V${f(y0)}`
+    put(b, 'farline', gl + `M${f(chainX)} ${f(y0 - ch * 0.8)} H${f(W + 20)}`)
+    put(b, 'glow', rect(chainX + H * 0.04, y0 - ch * 0.96, H * 0.18, ch * 0.12))
+    put(b, 'accent', circle(chainX + H * 0.025, y0 - ch * 0.9, ch * 0.05))
+  }
+  fiveArch(b, mx, y0, H * 0.74)
+  emit(c, b)
+  // Fahrdraht über der Straße, Masten, die Straßenbahn
+  const wireY = y0 - H * 0.24
+  const wireEnd = mx - H * 0.42
+  let wire = `M-20 ${f(wireY)} H${f(wireEnd)}`
+  for (let x2 = H * 0.3; x2 < wireEnd; x2 += H * 0.9) wire += `M${f(x2)} ${f(y0)} V${f(wireY - H * 0.02)} h${f(H * 0.03)}`
+  add(out, 'ink', wire)
+  const tx = Math.max(H * 0.1, mx - H * 1.3 - r() * H * 0.4)
+  add(out, 'farline', `M-20 ${f(y0 + H * 0.004)} H${f(W + 20)} M-20 ${f(y0 + H * 0.012)} H${f(W + 20)}`)
+  oldTram(c, tx, y0 + H * 0.004, H * 0.42, wireY)
+  mist(c, 0.5, 0.12)
+  foreBank(c, 'wiese')
+  // unten: Spaziergänger, Rikscha, Lena mit Mappe, Kind mit Zuckerfigur
+  const Y = H * 0.975
+  lowSpots(c, 110 + r() * 60, 170, 36).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3], [1, 3, 0, 2])
+    if (k === 0) {
+      // Rikscha mit Fahrer und Gast
+      const hand = person(c, x, H * 0.12, 1, 'schieb')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} L${f(hand.x - H * 0.12)} ${f(Y - H * 0.05)}`)
+      add(out, 'ink', circle(x - H * 0.1, Y - H * 0.03, H * 0.03))
+      add(out, 'accent', `M${f(x - H * 0.16)} ${f(Y - H * 0.05)} h${f(H * 0.08)} v${f(-H * 0.05)} q${f(-H * 0.04)} ${f(-H * 0.06)} ${f(-H * 0.08)} 0 Z`)
+      const g = figure(x - H * 0.12, Y - H * 0.05, H * 0.08, 1, 'sitz')
+      add(out, 'ink', g.body)
+      add(out, 'inkfill', g.torso + g.head)
+    } else if (k === 1) {
+      // Lena mit Mappe, Haoran zeigt auf die Läden
+      const hand = person(c, x, H * 0.115, 1, 'trag')
+      add(out, 'inkfill', rect(hand.x - H * 0.004, hand.y - H * 0.03, H * 0.026, H * 0.034))
+      person(c, x + H * 0.08, H * 0.12, -1, 'schau')
+    } else if (k === 2) {
+      // Paar mit Tüten
+      const hand = person(c, x, H * 0.115, 1, 'geh')
+      add(out, 'accent', rect(hand.x - H * 0.01, hand.y, H * 0.02, H * 0.026))
+      person(c, x + H * 0.06, H * 0.11, 1, 'geh')
+    } else {
+      // Tourist mit Fähnchen
+      const hand = person(c, x, H * 0.12, -1, 'jubel')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} v${f(-H * 0.03)}`)
+      add(out, 'accent', `M${f(hand.x)} ${f(hand.y - H * 0.03)} h${f(H * 0.02)} l${f(-H * 0.006)} ${f(H * 0.007)} l${f(H * 0.006)} ${f(H * 0.007)} h${f(-H * 0.02)} Z`)
+      person(c, x + H * 0.05, H * 0.1, -1, 'geh')
+      person(c, x + H * 0.1, H * 0.11, -1, 'geh')
+    }
+  })
+}
+
 export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   laba,
   buecherturm,
@@ -2124,7 +2333,7 @@ export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   laternenraetsel,
   chengyu,
   'gruene-mauer': grueneMauer,
-  qianmen: sketch,
+  qianmen,
   qingming: sketch,
   ditan: sketch,
 }
@@ -2242,6 +2451,19 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
       add(out, 'accent', rect(68, y - 10, 1, 6) + rect(71, y - 10, 1, 6))
       add(out, 'ink', `M80 ${f(y)} V${f(y - 14)} M80 ${f(y - 8)} l-3 -3 M80 ${f(y - 10)} l3 -3`)
       add(out, 'accent', rect(79.4, y - 7, 1.4, 1))
+      ground(0.86)
+      return true
+    }
+    case 'qianmen': {
+      hills2(0.72, 'sanft', 0.56, [50, 70], [-8, 6])
+      scaled(k, 60, (c) => {
+        const b: Bag = {}
+        oldShop(b, 0, y, 18, 13, 1)
+        fiveArch(b, 46, y, 40)
+        oldShop(b, 70, y, 16, 12, 2)
+        emit(c, b)
+        oldTram(c, 8, y + 1, 22, y - 14)
+      })
       ground(0.86)
       return true
     }
