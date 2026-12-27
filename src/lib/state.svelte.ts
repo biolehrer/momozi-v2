@@ -25,6 +25,7 @@ const DEFAULT_SETTINGS: Settings = {
   cueSounds: true,
   strokeIntro: true,
   zeichenInPath: true,
+  reviewZeichen: false,
   keyboard: 'qwertz',
   podcastRate: 1,
   unlockAll: false,

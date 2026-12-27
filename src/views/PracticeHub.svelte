@@ -15,6 +15,10 @@
   // in den Runden; die Versuchsseite (#/sprechen) liegt bei den Test-Schaltern in den Optionen. Der Bereich mit Clips
   // echter Sprecher (#/clips, lib/clips.ts) ruht und hat vorerst keinen Eintrag. Jede Kachel und Zeile hat eine der Farben
   // der Einheiten, die Seite selbst bleibt in Tusche.
+  // Gedrückt halten auf „Wiederholen“ (oder Rechtsklick) öffnet ein Fenster: nur aus dem Lernpfad wiederholen oder die
+  // fälligen Zeichen aus „Zeichen üben“ mit einmischen (Einstellung reviewZeichen, Mischung in lib/lesson/writing.ts,
+  // mixDueWriting). Ist es an, sitzt ein kleines 字 am Kreis, und Zahl und Zeile zählen die Zeichen mit. Es gibt bewusst
+  // nur diese eine Karte, keine zweite für Zeichen.
   // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
   // Unter „Wiederholen“ steht, sobald sich etwas abzeichnet, welcher Bereich gerade am schwersten fällt
   // (lib/weak-areas.ts), etwa „Hören“: ein Hinweis, kein Knopf.
@@ -22,6 +26,11 @@
   // einen eigenen Plan hat (Hinweis „ueben“, lib/momo/hints.ts); der Knopf „Wiederholen“ bleibt scharf.
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
+  import Popup from '../components/Popup.svelte'
+  import { app, saveSettings } from '../lib/state.svelte'
+  import { hold } from '../lib/hold'
+  import { dueWriting, type WriteCardState } from '../lib/lesson/writing'
+  import { BOUNCY, enter, leave } from '../lib/motion'
   import { course } from '../lib/course.svelte'
   import { reachedBausteine } from '../lib/zeichen/reached.svelte'
   import { dueSummary } from '../lib/memory'
@@ -48,10 +57,32 @@
   const toneLine = $derived(data.tones?.units?.length ? pathLine({ units: data.tones.units }, toneProgress.value) : null)
 
   const summary = $derived(dueSummary(progress.items.values(), Date.now()))
-  const due = $derived(summary.words + summary.sentences)
   const hasItems = $derived(progress.items.size > 0)
-
   const preview = inPreview()
+
+  // Zeichen mit einmischen: wie viele Schreibkarten aus „Zeichen üben“ fällig sind (dieselbe Auswahl wie in der Runde)
+  const mix = $derived(app.settings.reviewZeichen)
+  let zeichenDue = $state(0)
+  if (!preview)
+    void import('../lib/zeichen/srs')
+      .then(async ({ allCards, retrievability }) => {
+        const now = new Date()
+        const cards = new Map<string, WriteCardState>()
+        for (const c of await allCards())
+          if (c.type === 'write') cards.set(c.wordKey, { due: new Date(c.fsrs.due).getTime(), retrievability: retrievability(c, now) })
+        zeichenDue = dueWriting(cards, now.getTime(), (k) => data.words.has(k) && !data.names?.has(k)).length
+      })
+      .catch(() => {})
+  const zeichen = $derived(mix ? zeichenDue : 0)
+  const due = $derived(summary.words + summary.sentences + zeichen)
+
+  let choosing = $state(false)
+  async function chooseMix(on: boolean) {
+    choosing = false
+    if (app.settings.reviewZeichen === on) return
+    app.settings.reviewZeichen = on
+    await saveSettings()
+  }
   $effect(() => {
     if (!hasItems || preview) return
     return queueMomo(['ueben'], { spot: () => document.querySelector('.hub .review') })
@@ -122,8 +153,10 @@
       const parts = [
         summary.words ? count(summary.words, 'Wort', 'Wörter') : '',
         summary.sentences ? count(summary.sentences, 'Satz', 'Sätze') : '',
+        zeichen ? count(zeichen, 'Zeichen', 'Zeichen') : '',
       ].filter(Boolean)
-      return `${parts.join(' und ')} ${due === 1 ? 'ist' : 'sind'} fällig.`
+      const list = parts.length > 2 ? `${parts.slice(0, -1).join(', ')} und ${parts.at(-1)}` : parts.join(' und ')
+      return `${list} ${due === 1 ? 'ist' : 'sind'} fällig.`
     }
     const when = summary.nextInDays === 1 ? 'morgen' : `in ${summary.nextInDays} Tagen`
     return `Gerade ist nichts fällig, das Nächste ${when}. Üben kannst du trotzdem.`
@@ -154,14 +187,53 @@
 <div class="page no-dock hub-page" class:compact class:lean class:tiny bind:this={pageEl}>
   <div class="hub">
     <!-- großer Knopf: Wiederholung der Lernkartei; ohne Fälliges ruhiger, ohne Einträge gesperrt -->
-    <button class="review tint hue-5" class:quiet={!due} disabled={!hasItems} onclick={() => go('/wiederholen')}>
-      <span class="review-icon" aria-hidden="true"><Icon name={hasItems ? 'replay' : 'lock'} size={hasItems ? 30 : 24} /></span>
+    <!-- gedrückt halten (oder Rechtsklick): wählen, ob Zeichen mit hineinkommen; das 字 am Kreis zeigt, dass sie es tun -->
+    <button
+      class="review tint hue-5"
+      class:quiet={!due}
+      disabled={!hasItems}
+      onclick={() => go('/wiederholen')}
+      oncontextmenu={() => hasItems && (choosing = true)}
+      {@attach hold(() => hasItems && (choosing = true))}
+    >
+      <span class="review-icon" aria-hidden="true"
+        ><Icon name={hasItems ? 'replay' : 'lock'} size={hasItems ? 30 : 24} />{#if mix && hasItems}<span
+            class="mix-badge zh"
+            lang="zh-Hans"
+            in:enter={{ scale: 0.3, spring: BOUNCY, delay: 120 }}
+            out:leave={{ scale: 0.5 }}>字</span
+          >{/if}</span
+      >
       <span class="review-text">
         <span class="review-title">Wiederholen</span>
         <span class="review-sub">{dueLine}</span>
+        {#if hasItems}<span class="sr-only">{mix ? 'Zeichen werden mit wiederholt. ' : ''}Gedrückt halten zum Umstellen.</span>{/if}
       </span>
       {#if due}<span class="review-count" aria-hidden="true">{due}</span>{/if}
     </button>
+    {#if choosing}
+      <Popup title="Wiederholen" sheet onclose={() => (choosing = false)}>
+        <div class="mix-options" role="radiogroup" aria-label="Was wiederholt wird">
+          <button class="mix-option" role="radio" aria-checked={!mix} onclick={() => chooseMix(false)}>
+            <span class="mix-mark" aria-hidden="true"><Icon name="replay" size={22} /></span>
+            <span class="mix-text">
+              <span class="mix-title">Nur aus dem Lernpfad</span>
+              <span class="mix-sub">Wörter und Sätze aus deinen Lektionen</span>
+            </span>
+          </button>
+          <button class="mix-option" role="radio" aria-checked={mix} onclick={() => chooseMix(true)}>
+            <span class="mix-mark zh" lang="zh-Hans" aria-hidden="true">字</span>
+            <span class="mix-text">
+              <span class="mix-title">Zeichen mit einmischen</span>
+              <span class="mix-sub"
+                >Dazu Zeichen schreiben aus „Zeichen üben“{zeichenDue ? `, ${count(zeichenDue, 'Zeichen', 'Zeichen')} fällig` : ''}</span
+              >
+            </span>
+          </button>
+        </div>
+        <p class="mix-hint">Halte „Wiederholen“ gedrückt, um das wieder zu ändern.</p>
+      </Popup>
+    {/if}
     {#if weak.length}
       <p class="weak-line">
         <span class="weak-icon" aria-hidden="true"><Icon name="bulb" size={18} /></span>
@@ -292,6 +364,97 @@
     align-items: center;
     justify-content: center;
     background: var(--unit-veil);
+  }
+  .review {
+    -webkit-touch-callout: none;
+    user-select: none;
+  }
+  .review-icon {
+    position: relative;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  /* „Zeichen mit einmischen“ ist an: kleines 字 unten rechts am Kreis */
+  .mix-badge {
+    position: absolute;
+    right: -3px;
+    bottom: -3px;
+    width: 40%;
+    height: 40%;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface);
+    color: var(--u);
+    font-size: 0.82rem;
+    line-height: 1;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+  }
+  .mix-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .mix-option {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    padding: 12px 14px;
+    border: 1.5px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    text-align: left;
+    transition:
+      border-color 0.2s,
+      background-color 0.2s;
+  }
+  .mix-option[aria-checked='true'] {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+  }
+  .mix-mark {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-soft, color-mix(in srgb, var(--ink) 6%, var(--surface)));
+    color: var(--muted);
+    font-size: 1.15rem;
+  }
+  .mix-option[aria-checked='true'] .mix-mark {
+    background: var(--accent);
+    color: #fff;
+  }
+  .mix-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .mix-title {
+    font-weight: 700;
+  }
+  .mix-sub {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+  .mix-hint {
+    margin: 12px 4px 0;
+    color: var(--muted);
+    font-size: 0.85rem;
   }
   .review.quiet .review-icon {
     background: var(--surface);

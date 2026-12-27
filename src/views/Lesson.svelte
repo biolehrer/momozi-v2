@@ -76,7 +76,7 @@
   import { recordBausteinAnswers } from '../lib/zeichen/baustein-weak.svelte'
   import { reachedBausteine } from '../lib/zeichen/reached.svelte'
   import type { BausteinCard } from '../lib/zeichen/bausteine'
-  import { addWriting, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules, type WriteCardState } from '../lib/lesson/writing'
+  import { addWriting, dueWriting, mixDueWriting, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules, type WriteCardState } from '../lib/lesson/writing'
   import { addGapWriting, GAP_WRITE_MIN_LEVEL, GAP_WRITE_PER_PART, GAP_WRITE_PER_ROUND, gapChar, writtenChars } from '../lib/lesson/write-gap'
   import WriteGap from '../components/lesson/WriteGap.svelte'
   import { lessonHints, type MomoHintId } from '../lib/momo/hints'
@@ -272,8 +272,10 @@
         ? planned
         : addTyping(planned, canTypeWord, makeRng(seed + 2), isMastery ? MASTERY_TYPING : undefined, typeNeed, stage === 'sentences' ? canTypeSentence : undefined)
     // Zeichen schreiben: Wörter der Runde, die man schon einmal geschrieben hat; nicht im Einstufungstest, nicht beim
-    // Üben einer Grammatikregel und nicht, wenn „Zeichen schreiben im Lernpfad“ aus ist. Fälliges zuerst
-    if (app.settings.zeichenInPath && !isPlacement && !isGrammar) {
+    // Üben einer Grammatikregel und nicht, wenn „Zeichen schreiben im Lernpfad“ aus ist. Fälliges zuerst. Die freie
+    // Wiederholung mit Zeichen (reviewZeichen, gedrückt halten auf „Wiederholen“) braucht die Karten auch so
+    const mixZeichen = isReview && app.settings.reviewZeichen
+    if ((app.settings.zeichenInPath || mixZeichen) && !isPlacement && !isGrammar) {
       try {
         const { allCards, retrievability } = await loadSrs()
         const now = new Date()
@@ -284,22 +286,20 @@
         // Lernstand von „Zeichen üben“ nicht lesbar: dann eben ohne Schreiben
       }
     }
-    const withWriting = writeCards.size
-      ? addWriting(
-          withTyping,
-          (k) => writeable(writeCards.get(k), !!data.names?.has(k)) && data.words.has(k),
-          makeRng(seed + 3),
-          lesson ? WRITE_PER_PART : WRITE_PER_ROUND,
-          (k) => writeNeed(writeCards.get(k), Date.now()),
-        )
-      : withTyping
+    const canWrite = (k: string) => writeable(writeCards.get(k), !!data.names?.has(k)) && data.words.has(k)
+    const withPathWriting =
+      writeCards.size && app.settings.zeichenInPath
+        ? addWriting(withTyping, canWrite, makeRng(seed + 3), lesson ? WRITE_PER_PART : WRITE_PER_ROUND, (k) => writeNeed(writeCards.get(k), Date.now()))
+        : withTyping
+    // Wiederholen mit Zeichen: dazu die fälligen Schreibkarten aus „Zeichen üben“, über die Runde verteilt
+    const withWriting = mixZeichen ? mixDueWriting(withPathWriting, dueWriting(writeCards, Date.now(), canWrite)) : withPathWriting
     // Lektion, nach deren HSK-Stufe sich richtet, welche Zeichenübungen dazukommen
     const here = at >= 0 ? data.path[Math.min(at, data.path.length - 1)] : undefined
     // Zeichen in die Lücke schreiben: ab HSK 3, nur Zeichen aus Wörtern, die man schon geschrieben hat (dieselben Karten
     // wie beim Schreiben), Fälliges und Zeichen der eigenen Stufe zuerst; nicht im Einstufungstest, nicht beim Üben einer
     // Grammatikregel, nicht in der Meisterprüfung
     const handChars = writtenChars(
-      [...writeCards]
+      [...(app.settings.zeichenInPath ? writeCards : [])]
         .filter(([k, c]) => writeable(c, !!data.names?.has(k)) && data.words.has(k))
         .map(([k, c]) => [k, writeNeed(c, Date.now()), data.wordLevel.get(k) === here?.level] as [string, number, boolean]),
     )

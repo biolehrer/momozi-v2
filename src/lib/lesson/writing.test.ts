@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import { isGraded, itemsOf, formOf, remixed, type Exercise } from './exercises'
 import { answer, startSession } from './session'
-import { addWriting, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules } from './writing'
+import { addWriting, dueWriting, mixDueWriting, REVIEW_WRITE_MAX, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules } from './writing'
 
 const q = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [key] })
 const build: Exercise = { kind: 'build', id: 's1', prompt: 'de', tiles: [] }
@@ -111,5 +111,38 @@ describe('Lernstand von „Zeichen üben“', () => {
     expect(writeSchedules(later, 1, true, now)).toBe(true)
     expect(writeSchedules(due, 1, false, now)).toBe(false)
     expect(writeSchedules(undefined, 2, true, now)).toBe(true)
+  })
+})
+
+describe('Wiederholen mit Zeichen', () => {
+  const now = 1_000_000
+  const cards = new Map([
+    ['好|hao3', { due: now - 10, retrievability: 0.9 }],
+    ['茶|cha2', { due: now - 10, retrievability: 0.4 }],
+    ['你|ni3', { due: now + 10, retrievability: 0.2 }],
+    ['保罗|Bao3 luo2', { due: now - 10, retrievability: 0.1 }],
+  ])
+  it('nimmt nur fällige Karten, die in Frage kommen, die vergessenste zuerst', () => {
+    expect(dueWriting(cards, now, (k) => !k.startsWith('保罗'))).toEqual(['茶|cha2', '好|hao3'])
+  })
+  it('verteilt die Schreibübungen gleichmäßig und schreibt kein Wort doppelt', () => {
+    const plan: Exercise[] = [q('a'), q('b'), { kind: 'write', key: '好|hao3' }, q('c'), q('d')]
+    const out = mixDueWriting(plan, ['茶|cha2', '好|hao3', '你|ni3'])
+    expect(out).toHaveLength(7)
+    expect(writes(out).map((w) => w.key).sort()).toEqual(['你|ni3', '好|hao3', '茶|cha2'])
+    // nicht am Stück: zwischen zwei Schreibübungen steht immer eine andere Übung
+    const at = writes(out).map((w) => w.i)
+    for (let i = 1; i < at.length; i++) expect(at[i] - at[i - 1]).toBeGreaterThan(1)
+  })
+  it('setzt keine Schreibübung direkt neben eine, die schon im Plan steht', () => {
+    const plan: Exercise[] = [q('a'), q('b'), { kind: 'write', key: '好|hao3' }, q('c'), q('d'), q('e')]
+    const out = mixDueWriting(plan, ['茶|cha2'])
+    const i = out.findIndex((e) => e.kind === 'write' && e.key === '茶|cha2')
+    expect(out[i - 1]?.kind).not.toBe('write')
+    expect(out[i + 1]?.kind).not.toBe('write')
+  })
+  it('höchstens REVIEW_WRITE_MAX, auch in einer leeren Runde', () => {
+    const many = Array.from({ length: REVIEW_WRITE_MAX + 5 }, (_, i) => `w${i}|`)
+    expect(mixDueWriting([], many)).toHaveLength(REVIEW_WRITE_MAX)
   })
 })
