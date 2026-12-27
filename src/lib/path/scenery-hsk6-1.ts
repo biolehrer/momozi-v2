@@ -2906,10 +2906,10 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
       hills2(0.5, 'sanft', 0.3, [40, 70], [-6, 6])
       scaled(k, 64, (c) => {
         const b: Bag = {}
-        chestnut(b, 12, y, 24, seeded(5))
-        paulownia(b, 76, y, 18, seeded(6))
+        chestnut(b, 6, y, 24, seeded(5))
+        paulownia(b, 67, y, 16, seeded(6))
         emit(c, b, ['leaf', 'inkfill', 'ink', 'blossom', 'snow'])
-        earthAltar(c, 40, y, 50)
+        earthAltar(c, 36, y, 48)
       })
       ground(0.86)
       return true
