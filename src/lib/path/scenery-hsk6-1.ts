@@ -42,7 +42,7 @@ import {
   smooth,
   type Q,
 } from './ink'
-import { bambooGrove, type Bag, bellTower, emit, pine, put, taihu } from './scenery-hsk1'
+import { bambooGrove, type Bag, bellTower, emit, pine, put, rock, taihu, village, willowTree } from './scenery-hsk1'
 import { bikeRider, farPine, snowRoof } from './scenery-hsk2'
 import type { MiniKit } from './scenery-hsk4'
 import { scaled } from './scenery-hsk5-1'
@@ -1661,13 +1661,262 @@ function laternenraetsel(c: Ctx) {
   })
 }
 
+/** Hase von der Seite, sitzend oder (`lying`) nach dem Aufprall liegend; Boden bei y, Länge s */
+function hare(x: number, y: number, s: number, dir: number, lying = false): { body: string; eye: string } {
+  const P = (u: number, v: number): Q => (lying ? [x + dir * u * s, y - v * s * 0.55 - s * 0.02] : [x + dir * u * s, y - v * s])
+  const pts: Q[] = lying
+    ? [P(-0.5, 0.1), P(-0.46, 0.3), P(-0.2, 0.42), P(0.12, 0.4), P(0.3, 0.32), P(0.42, 0.36), P(0.56, 0.34), P(0.6, 0.2), P(0.5, 0.08), P(0.1, 0.02), P(-0.3, 0.02)]
+    : [P(-0.48, 0.04), P(-0.52, 0.26), P(-0.42, 0.5), P(-0.18, 0.6), P(0.06, 0.62), P(0.2, 0.74), P(0.34, 0.8), P(0.46, 0.74), P(0.5, 0.62), P(0.38, 0.5), P(0.3, 0.36), P(0.26, 0.06), P(0.12, 0), P(-0.3, 0)]
+  let body = smooth(pts)
+  // Ohren
+  body += lying
+    ? smooth([P(0.4, 0.4), P(0.3, 0.6), P(0.1, 0.7), P(0.16, 0.56), P(0.34, 0.36)])
+    : smooth([P(0.3, 0.78), P(0.18, 1.0), P(0.08, 1.12), P(0.12, 0.96), P(0.24, 0.76)]) + smooth([P(0.36, 0.8), P(0.3, 1.04), P(0.24, 1.16), P(0.3, 0.98), P(0.4, 0.78)])
+  // Schwanz und Hinterlauf
+  body += lying ? circle(...(P(-0.52, 0.2) as [number, number]), s * 0.06) : circle(...(P(-0.52, 0.2) as [number, number]), s * 0.07) + smooth([P(-0.3, 0), P(-0.1, -0.01), P(0.02, 0.04), P(-0.14, 0.08)])
+  const ep = lying ? P(0.48, 0.24) : P(0.4, 0.68)
+  const eye = circle(ep[0], ep[1], s * 0.025)
+  return { body, eye }
+}
+
+/** Frosch von der Seite, sitzend; Boden bei y, Länge s */
+function frog(x: number, y: number, s: number, dir: number): { body: string; eye: string } {
+  const P = (u: number, v: number): Q => [x + dir * u * s, y - v * s]
+  let body = smooth([P(-0.5, 0.1), P(-0.42, 0.36), P(-0.1, 0.56), P(0.24, 0.6), P(0.46, 0.5), P(0.52, 0.34), P(0.4, 0.22), P(0.2, 0.12), P(-0.1, 0.04)])
+  // gefaltetes Hinterbein, Vorderbein
+  body += smooth([P(-0.46, 0.24), P(-0.2, 0.36), P(0.04, 0.2), P(-0.04, 0.02), P(0.2, 0.0), P(0.24, 0.04), P(-0.08, 0.06), P(-0.36, 0.06)])
+  body += smooth([P(0.26, 0.2), P(0.32, 0.04), P(0.42, 0.0), P(0.36, 0.06), P(0.32, 0.2)])
+  body += circle(...(P(0.3, 0.6) as [number, number]), s * 0.09)
+  const ep = P(0.31, 0.62)
+  const eye = circle(ep[0], ep[1], s * 0.04)
+  return { body, eye }
+}
+
+/** Rind von der Seite, grasend (Kopf unten); Widerristhöhe s, Hufe auf y */
+function ox(x: number, y: number, s: number, dir: number): { near: string; far: string; horn: string; tail: string } {
+  const P = (u: number, v: number): Q => [x + dir * u * s, y - v * s]
+  const L = (u: number, v: number, w: number): [number, number, number] => [x + dir * u * s, y - v * s, w * s]
+  const body = smooth([
+    P(0.28, 1.02), P(0.0, 0.98), P(-0.4, 1.0), P(-0.64, 0.96), P(-0.72, 0.8), P(-0.7, 0.56), P(-0.5, 0.44), P(-0.1, 0.4),
+    P(0.22, 0.44), P(0.42, 0.5), P(0.56, 0.44), P(0.7, 0.22), P(0.82, 0.12), P(0.9, 0.18), P(0.86, 0.34), P(0.74, 0.56), P(0.6, 0.8), P(0.48, 0.96),
+  ])
+  const leg = (u: number, w: number, back: boolean) =>
+    back ? limbShape([L(u, 0.6, 0.2 * w), L(u - 0.05, 0.3, 0.1 * w), L(u, 0.06, 0.08 * w), L(u + 0.02, 0.0, 0.1 * w)]) : limbShape([L(u, 0.56, 0.16 * w), L(u + 0.01, 0.28, 0.09 * w), L(u + 0.02, 0.05, 0.08 * w), L(u + 0.04, 0.0, 0.1 * w)])
+  const near = body + leg(0.34, 1, false) + leg(-0.58, 1, true)
+  const far = leg(0.22, 0.9, false) + leg(-0.46, 0.9, true)
+  const horn = smooth([P(0.66, 0.5), P(0.6, 0.62), P(0.52, 0.66), P(0.58, 0.6), P(0.62, 0.48)])
+  const tail = smooth([P(-0.7, 0.94), P(-0.78, 0.7), P(-0.8, 0.4), P(-0.84, 0.32), P(-0.76, 0.34), P(-0.76, 0.66)])
+  return { near, far, horn, tail }
+}
+
+/**
+ * HSK 6, Ein Buch für Kinder: Flusslandschaft wie eine alte Erzählrolle, in der nacheinander fünf Chengyu spielen: der
+ * Bauer am Baumstumpf mit dem Hasen (守株待兔), der Mann, der die Bootswand markiert (刻舟求剑), der Bauer, der an den
+ * Setzlingen zieht (揠苗助长), der Frosch im Brunnen (井底之蛙) und der Zitherspieler vor dem Ochsen (对牛弹琴); dazwischen
+ * Dörfer, Kiefern, Weiden und Brücken, dahinter steile Berge in Herrn Bais Pinselstil
+ */
+function chengyu(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * (0.1 + r() * 0.1), 0.06)
+  mountains(c, 'far2', 'steil', { base: 0.42, top: 0.14, vary: 0.08, wide: [0.8, 1.4], gap: [-0.1, 0.4], shoulders: 2 })
+  mountains(c, 'far', 'steil', { base: 0.46, top: 0.24, vary: 0.08, wide: [0.6, 1.1], gap: [0, 0.6], shoulders: 2 })
+  const y0 = H * 0.46
+  // der Fluss vor allem: Uferlinie, Wasser bis unter die Mitte
+  add(out, 'water', `M-20 ${f(y0 + H * 0.01)} H${f(W + 20)} V${f(y0 + H * 0.1)} H-20 Z`)
+  let rip = ''
+  for (let k = 0; k < W / 30; k++) rip += `M${f(r() * W)} ${f(y0 + H * (0.025 + r() * 0.06))} h${f(H * (0.03 + r() * 0.06))}`
+  add(out, 'ripple', rip)
+  // Episoden in fester Folge, dazwischen Landschaft
+  const at: number[] = []
+  const n = 5
+  for (let k = 0; k < n; k++) at.push(between(c, W * (0.08 + (k * 0.66) / (n - 1))))
+  const b: Bag = {}
+  const busy = (x: number, m: number) => at.some((a) => Math.abs(a - x) < m)
+  // Landschaft zwischen den Episoden: Dörfer, Kiefern, Weiden, Felsen, Brücken
+  let x = -H * 0.05
+  let i = 0
+  while (x < W + H * 0.1) {
+    if (busy(x + H * 0.15, H * 0.42)) {
+      x += H * 0.08
+      continue
+    }
+    const kind = i++ % 4
+    if (kind === 0) {
+      village(b, x + H * 0.2, y0 + H * 0.005, H * 0.4, r, H, false, 'bluete')
+      x += H * 0.46
+    } else if (kind === 1) {
+      pine(b, x + H * 0.06, y0 + H * 0.01, H * (0.3 + r() * 0.08), r, 1)
+      rock(b, x + H * 0.14, y0 + H * 0.015, H * 0.1, r)
+      x += H * 0.22
+    } else if (kind === 2) {
+      put(b, 'wall', archBridge(x + H * 0.14, y0 + H * 0.05, H * 0.28))
+      put(b, 'farline', archRail(x + H * 0.14, y0 + H * 0.05, H * 0.28))
+      x += H * 0.3
+    } else {
+      willowTree(b, x + H * 0.08, y0 + H * 0.01, H * (0.3 + r() * 0.06), r)
+      x += H * 0.2
+    }
+  }
+  emit(c, b)
+  // die fünf Geschichten
+  const s = H * 0.15
+  const fig = (px: number, py: number, sz: number, dir: number, pose: Parameters<typeof figure>[4], coat: InkClass = 'inkfill') => {
+    const p = figure(px, py, sz, dir, pose)
+    add(out, 'ink', p.body)
+    add(out, coat, p.torso)
+    add(out, 'inkfill', p.head)
+    return p
+  }
+  const bank = (cx: number, w: number) => {
+    add(out, 'ground', smooth([[cx - w / 2, y0 + H * 0.03, 1], [cx - w * 0.42, y0 - H * 0.01], [cx, y0 - H * 0.02], [cx + w * 0.42, y0 - H * 0.01], [cx + w / 2, y0 + H * 0.03, 1]]))
+  }
+  // 1 守株待兔: Bauer lehnt auf der Hacke am Stumpf, daneben der Hase; das Feld hinter ihm verwildert
+  {
+    const cx = at[0]
+    bank(cx, H * 0.7)
+    let weeds = ''
+    for (let k = 0; k < 14; k++) {
+      const wx = cx - H * 0.3 + k * H * 0.02
+      weeds += `M${f(wx)} ${f(y0 - H * 0.01)} l${f(-H * 0.008)} ${f(-H * (0.03 + r() * 0.03))} M${f(wx)} ${f(y0 - H * 0.01)} l${f(H * 0.006)} ${f(-H * (0.02 + r() * 0.03))}`
+    }
+    add(out, 'twig', weeds)
+    add(out, 'arch', `M${f(cx - H * 0.035)} ${f(y0 - H * 0.012)} L${f(cx - H * 0.03)} ${f(y0 - H * 0.07)} L${f(cx - H * 0.01)} ${f(y0 - H * 0.08)} L${f(cx + H * 0.012)} ${f(y0 - H * 0.066)} L${f(cx + H * 0.03)} ${f(y0 - H * 0.074)} L${f(cx + H * 0.035)} ${f(y0 - H * 0.012)} Z`)
+    add(out, 'farline', `M${f(cx - H * 0.02)} ${f(y0 - H * 0.074)} q${f(H * 0.02)} ${f(H * 0.008)} ${f(H * 0.04)} 0`)
+    const hr = hare(cx + H * 0.07, y0 - H * 0.012, H * 0.075, -1)
+    add(out, 'arch', hr.body)
+    add(out, 'inkfill', hr.eye)
+    add(out, 'arch', smooth([[cx - H * 0.14, y0 - H * 0.01, 1], [cx - H * 0.135, y0 - s * 0.36], [cx - H * 0.1, y0 - s * 0.4], [cx - H * 0.07, y0 - s * 0.36], [cx - H * 0.065, y0 - H * 0.01, 1]]))
+    const p = fig(cx - H * 0.1, y0 - H * 0.012, s, 1, 'sitz')
+    add(out, 'ink', `M${f(p.hand.x)} ${f(p.hand.y)} L${f(p.hand.x - H * 0.03)} ${f(y0 - H * 0.01)} M${f(p.hand.x + H * 0.01)} ${f(p.hand.y - H * 0.06)} L${f(p.hand.x - H * 0.03)} ${f(y0 - H * 0.01)}`)
+    add(out, 'roof', `M${f(p.hand.x + H * 0.004)} ${f(p.hand.y - H * 0.07)} l${f(H * 0.03)} ${f(-H * 0.004)} l${f(-H * 0.006)} ${f(H * 0.02)} Z`)
+    // Hut aus Stroh
+    add(out, 'glow', `M${f(cx - H * 0.1 - H * 0.04)} ${f(y0 - H * 0.012 - s * 0.95)} L${f(cx - H * 0.1)} ${f(y0 - H * 0.012 - s * 1.05)} L${f(cx - H * 0.1 + H * 0.045)} ${f(y0 - H * 0.012 - s * 0.95)} Z`)
+  }
+  // 2 刻舟求剑: Boot auf dem Fluss, der Mann ritzt die Bordwand, unter Wasser das Schwert
+  {
+    const cx = at[1]
+    const by = y0 + H * 0.05
+    const L = H * 0.34
+    add(out, 'roof', `M${f(cx - L / 2)} ${f(by - H * 0.03)} Q${f(cx - L * 0.3)} ${f(by + H * 0.02)} ${f(cx)} ${f(by + H * 0.02)} Q${f(cx + L * 0.3)} ${f(by + H * 0.02)} ${f(cx + L / 2)} ${f(by - H * 0.035)} L${f(cx + L * 0.44)} ${f(by - H * 0.01)} H${f(cx - L * 0.44)} Z`)
+    add(out, 'glow', rect(cx - L * 0.4, by - H * 0.012, L * 0.8, H * 0.004))
+    // Schnittmarke rot
+    add(out, 'accent', `M${f(cx + L * 0.08)} ${f(by - H * 0.008)} l${f(H * 0.006)} ${f(H * 0.014)}`)
+    add(out, 'accent', rect(cx + L * 0.075, by - H * 0.006, H * 0.008, H * 0.012))
+    const p = fig(cx + L * 0.12, by - H * 0.012, s * 0.95, -1, 'schau', 'leaf')
+    add(out, 'ink', `M${f(p.hand.x)} ${f(p.hand.y)} L${f(cx + L * 0.085)} ${f(by - H * 0.006)}`)
+    // Bootsmann mit Stange am Heck, ein Fahrgast sitzt
+    fig(cx - L * 0.36, by - H * 0.012, s * 0.9, 1, 'schieb')
+    add(out, 'ink', `M${f(cx - L * 0.36 + s * 0.3)} ${f(by - s * 0.5)} L${f(cx - L * 0.1)} ${f(by + H * 0.05)}`)
+    fig(cx - L * 0.1, by - H * 0.012, s * 0.8, 1, 'sitz')
+    // Schwert sinkt weit hinter dem Boot
+    add(out, 'farline', `M${f(cx - L * 0.8)} ${f(by + H * 0.03)} l${f(H * 0.07)} ${f(H * 0.012)}`)
+    add(out, 'ripple', `M${f(cx - L * 0.86)} ${f(by - H * 0.004)} q${f(H * 0.03)} ${f(-H * 0.012)} ${f(H * 0.06)} 0 M${f(cx - L * 0.9)} ${f(by + H * 0.006)} q${f(H * 0.05)} ${f(-H * 0.012)} ${f(H * 0.1)} 0`)
+  }
+  // 3 揠苗助长: Reisfeld, der Bauer zieht die Setzlinge hoch, sie welken
+  {
+    const cx = at[2]
+    bank(cx, H * 0.76)
+    let rice = ''
+    let wilt = ''
+    for (let row = 0; row < 3; row++)
+      for (let k = 0; k < 10; k++) {
+        const sx = cx - H * 0.3 + k * H * 0.028 + row * H * 0.012
+        const sy = y0 - H * 0.012 - row * H * 0.012
+        if (k > 5) wilt += `M${f(sx)} ${f(sy - H * 0.01)} q${f(H * 0.002)} ${f(-H * 0.04)} ${f(H * 0.02)} ${f(-H * 0.03)} M${f(sx)} ${f(sy - H * 0.01)} v${f(H * 0.01)}`
+        else rice += `M${f(sx)} ${f(sy)} l${f(-H * 0.008)} ${f(-H * 0.03)} M${f(sx)} ${f(sy)} l${f(H * 0.006)} ${f(-H * 0.034)} M${f(sx)} ${f(sy)} v${f(-H * 0.036)}`
+      }
+    add(out, 'leaf', rice.replace(/l/g, 'l'))
+    add(out, 'ink', rice)
+    add(out, 'twig', wilt)
+    const p = fig(cx + H * 0.05, y0 - H * 0.012, s, -1, 'schieb')
+    add(out, 'ink', `M${f(p.hand.x)} ${f(p.hand.y)} l${f(-H * 0.002)} ${f(H * 0.03)} l${f(-H * 0.012)} ${f(-H * 0.04)} M${f(p.hand.x)} ${f(p.hand.y + H * 0.03)} l${f(H * 0.01)} ${f(-H * 0.035)}`)
+    add(out, 'glow', `M${f(cx + H * 0.01)} ${f(y0 - H * 0.012 - s * 0.95)} L${f(cx + H * 0.045)} ${f(y0 - H * 0.012 - s * 1.05)} L${f(cx + H * 0.09)} ${f(y0 - H * 0.012 - s * 0.95)} Z`)
+    // die Sonne steht hoch, Sohn rennt herbei
+    fig(cx + H * 0.24, y0 - H * 0.012, s * 0.7, -1, 'lauf')
+  }
+  // 4 井底之蛙: Steinbrunnen mit Holzgestell, der Frosch sitzt drinnen auf einem Stein und schaut zum runden Himmel
+  {
+    const cx = at[3]
+    bank(cx, H * 0.6)
+    const ww = H * 0.18
+    const wh = H * 0.1
+    const wy = y0 - H * 0.012
+    add(out, 'wall', rect(cx - ww / 2, wy - wh, ww, wh))
+    let st = ''
+    for (let yy = wy - wh * 0.33; yy > wy - wh; yy -= wh * 0.33) st += `M${f(cx - ww / 2)} ${f(yy)} H${f(cx + ww / 2)}`
+    for (const [yy, o] of [[wy, 0], [wy - wh * 0.33, 0.5], [wy - wh * 0.66, 0]] as const)
+      for (let q = o; q < 4; q++) st += `M${f(cx - ww / 2 + q * ww * 0.25)} ${f(yy)} v${f(-wh * 0.33)}`
+    add(out, 'farline', st)
+    add(out, 'arch', `M${f(cx - ww * 0.56)} ${f(wy - wh)} H${f(cx + ww * 0.56)} v${f(-H * 0.012)} H${f(cx - ww * 0.56)} Z`)
+    // Gestell mit Kurbel und Dächlein
+    add(out, 'ink', `M${f(cx - ww * 0.4)} ${f(wy - wh)} V${f(wy - wh - H * 0.12)} M${f(cx + ww * 0.4)} ${f(wy - wh)} V${f(wy - wh - H * 0.12)} M${f(cx - ww * 0.42)} ${f(wy - wh - H * 0.09)} H${f(cx + ww * 0.42)} M${f(cx)} ${f(wy - wh - H * 0.09)} V${f(wy - wh - H * 0.04)}`)
+    add(out, 'roof', roof(cx, wy - wh - H * 0.12, ww * 1.1, H * 0.04))
+    add(out, 'wall', `M${f(cx - H * 0.01)} ${f(wy - wh - H * 0.04)} h${f(H * 0.02)} l${f(H * 0.004)} ${f(H * 0.025)} h${f(-H * 0.028)} Z`)
+    // Frosch auf dem Rand, großer Kopf nach oben
+    const fr = frog(cx + ww * 0.24, wy - wh - H * 0.012, H * 0.05, -1)
+    add(out, 'leaf', fr.body)
+    add(out, 'inkfill', fr.eye)
+    // Schildkröte vom Meer, die ihm erzählt (Fassung des Zhuangzi)
+    add(out, 'arch', `M${f(cx + ww * 0.7)} ${f(wy)} q${f(H * 0.03)} ${f(-H * 0.05)} ${f(H * 0.07)} 0 Z` + circle(cx + ww * 0.7 + H * 0.08, wy - H * 0.012, H * 0.01))
+    add(out, 'farline', `M${f(cx + ww * 0.7 + H * 0.015)} ${f(wy - H * 0.02)} l${f(H * 0.02)} ${f(H * 0.015)} l${f(H * 0.02)} ${f(-H * 0.015)}`)
+  }
+  // 5 对牛弹琴: Gelehrter unter der Kiefer spielt die Zither, der Ochse grast ungerührt
+  {
+    const cx = at[4]
+    bank(cx, H * 0.8)
+    const pb: Bag = {}
+    pine(pb, cx - H * 0.28, y0 - H * 0.012, H * 0.34, r, 1)
+    emit(c, pb)
+    add(out, 'glow', `M${f(cx - H * 0.24)} ${f(y0 - H * 0.012)} h${f(H * 0.16)} l${f(-H * 0.01)} ${f(-H * 0.008)} h${f(-H * 0.14)} Z`)
+    add(out, 'arch', smooth([[cx - H * 0.22, y0 - H * 0.012, 1], [cx - H * 0.215, y0 - s * 0.36], [cx - H * 0.18, y0 - s * 0.4], [cx - H * 0.145, y0 - s * 0.36], [cx - H * 0.14, y0 - H * 0.012, 1]]))
+    const p = fig(cx - H * 0.18, y0 - H * 0.02, s * 0.95, 1, 'sitz', 'leaf')
+    add(out, 'roof', `M${f(p.hand.x - H * 0.02)} ${f(p.hand.y + H * 0.004)} L${f(p.hand.x + H * 0.09)} ${f(p.hand.y - H * 0.006)} l${f(H * 0.002)} ${f(H * 0.008)} L${f(p.hand.x - H * 0.02)} ${f(p.hand.y + H * 0.012)} Z`)
+    add(out, 'twig', `M${f(p.hand.x - H * 0.01)} ${f(p.hand.y + H * 0.002)} L${f(p.hand.x + H * 0.08)} ${f(p.hand.y - H * 0.006)}`)
+    // Notenwölkchen
+    add(out, 'farline', `M${f(p.hand.x + H * 0.04)} ${f(p.hand.y - H * 0.04)} q${f(H * 0.02)} ${f(-H * 0.02)} ${f(H * 0.04)} 0 t${f(H * 0.04)} 0`)
+    const o = ox(cx + H * 0.14, y0 - H * 0.012, H * 0.11, 1)
+    add(out, 'inkfill', o.far)
+    add(out, 'arch', o.near)
+    add(out, 'roof', o.horn + o.tail)
+    let grass = ''
+    for (let k = 0; k < 6; k++) grass += `M${f(cx + H * 0.22 + k * H * 0.008)} ${f(y0 - H * 0.012)} l${f((k - 3) * H * 0.003)} ${f(-H * 0.025)}`
+    add(out, 'twig', grass)
+  }
+  mist(c, 0.5, 0.12)
+  foreBank(c, 'ufer')
+  // unten: Kinder lesen das Bilderbuch, Lena und Herr Bai, Spaziergänger am Ufer
+  const Y = H * 0.975
+  lowSpots(c, 110 + r() * 60, 190, 36).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2], [2, 0, 1])
+    if (k === 0) {
+      // Kind auf der Bank mit offenem Buch
+      add(out, 'ink', `M${f(x - H * 0.06)} ${f(Y - H * 0.04)} h${f(H * 0.14)} M${f(x - H * 0.05)} ${f(Y - H * 0.04)} v${f(H * 0.04)} M${f(x + H * 0.07)} ${f(Y - H * 0.04)} v${f(H * 0.04)}`)
+      const kid = figure(x, Y - H * 0.04, H * 0.08, 1, 'sitz')
+      add(out, 'ink', kid.body)
+      add(out, 'accent', kid.torso)
+      add(out, 'inkfill', kid.head)
+      add(out, 'glow', `M${f(kid.hand.x - H * 0.012)} ${f(kid.hand.y)} l${f(H * 0.012)} ${f(H * 0.005)} l${f(H * 0.012)} ${f(-H * 0.005)} v${f(-H * 0.016)} l${f(-H * 0.012)} ${f(H * 0.005)} l${f(-H * 0.012)} ${f(-H * 0.005)} Z`)
+    } else if (k === 1) {
+      // Lena mit der Mappe, Herr Bai mit Pinsel
+      const hand = person(c, x, H * 0.115, 1, 'trag')
+      add(out, 'wall', rect(hand.x - H * 0.01, hand.y - H * 0.03, H * 0.03, H * 0.03))
+      const h2 = person(c, x + H * 0.08, H * 0.12, -1, 'schau')
+      add(out, 'ink', `M${f(h2.x)} ${f(h2.y)} l${f(-H * 0.012)} ${f(-H * 0.025)}`)
+    } else {
+      // Fischer mit Angel am Ufer
+      const hand = person(c, x, H * 0.11, 1, 'sitz')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} Q${f(hand.x + H * 0.08)} ${f(hand.y - H * 0.1)} ${f(hand.x + H * 0.16)} ${f(hand.y - H * 0.08)} M${f(hand.x + H * 0.16)} ${f(hand.y - H * 0.08)} V${f(Y - H * 0.01)}`)
+    }
+  })
+}
+
 export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   laba,
   buecherturm,
   eisfest,
   yangge,
   laternenraetsel,
-  chengyu: sketch,
+  chengyu,
   'gruene-mauer': sketch,
   qianmen: sketch,
   qingming: sketch,
@@ -1749,6 +1998,25 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
         riddleLine(c, 6, y - 10, 30, y - 12, 5)
       })
       ground(0.86)
+      return true
+    }
+    case 'chengyu': {
+      hills2(0.7, 'steil', 0.3, [30, 46], [-6, 10])
+      add(out, 'water', `M0 ${f(y - 4)} H${k.W} V${H} H0 Z`)
+      scaled(k, 60, (c) => {
+        const b: Bag = {}
+        pine(b, 12, y - 3, 26, seeded(7), 1)
+        emit(c, b)
+      })
+      add(out, 'roof', `M30 ${f(y - 3)} Q36 ${f(y + 1)} 44 ${f(y + 1)} Q52 ${f(y + 1)} 58 ${f(y - 4)} L56 ${f(y - 2)} H32 Z`)
+      const p = figure(48, y - 2, 9, -1, 'schau')
+      add(out, 'ink', p.body)
+      add(out, 'inkfill', p.torso + p.head)
+      add(out, 'ground', `M62 ${f(y - 3)} H${k.W} V${H} H62 Z`)
+      const o = ox(70, y - 3, 9, 1)
+      add(out, 'inkfill', o.far)
+      add(out, 'arch', o.near)
+      add(out, 'roof', o.horn + o.tail)
       return true
     }
     default:
