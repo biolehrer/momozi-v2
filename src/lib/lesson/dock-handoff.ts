@@ -214,6 +214,7 @@ function sheetMorph(
   const own = cornersOf(sheet, win.width, win.height);
   const start = morphStart(btn.box, win, btn.radius, own[0]);
   const skin = document.createElement("span");
+  skin.dataset.skin = "";
   Object.assign(skin.style, {
     position: "absolute",
     inset: "-1px",
@@ -276,6 +277,7 @@ function sheetMorph(
 
 /** wie das Bewertungsfenster erscheint (FeedbackSheet, in:): aus der Taste, die es geöffnet hat; null: von unten wie bisher */
 export function sheetIn(node: HTMLElement): number | null {
+  clearOut(node);
   const from = pressed;
   pressed = null;
   if (still() || !from || performance.now() - from.at > 900) return null;
@@ -287,6 +289,22 @@ export function sheetIn(node: HTMLElement): number | null {
     false,
   );
   return CALM.ms;
+}
+
+/**
+ * Kommt eine Antwort, während das alte Fenster noch geht (gleich nach „Weiter“), nimmt Svelte denselben Knoten wieder
+ * auf, statt einen neuen zu bauen. Was das Zurückziehen hinterlassen hat, muss dann weg: Seine Bilder bleiben stehen
+ * (fill forwards), sonst stünde das Fenster nach dem Kommen wieder klein und unsichtbar da, und die Taste darin bliebe
+ * ausgeblendet. CSS-Animationen (das Häkchen) bleiben.
+ */
+export function clearOut(node: HTMLElement) {
+  if (pend?.sheet === node) delete pend.sheet;
+  for (const a of node.getAnimations?.({ subtree: true }) ?? [])
+    if (!("animationName" in a) && !("transitionProperty" in a)) a.cancel();
+  node.querySelectorAll(":scope > [data-skin]").forEach((s) => s.remove());
+  node
+    .querySelectorAll<HTMLElement>(".btn")
+    .forEach((b) => (b.style.opacity = ""));
 }
 
 function resolve() {
