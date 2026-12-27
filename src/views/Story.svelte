@@ -791,6 +791,9 @@
   // wählen kann. Gemessen an der Endlage des Fensters, nicht an seinem Bild während des Kommens
   $effect(() => {
     if (!wrongNow || !bodyEl) return
+    // nach jedem weiteren Fehlgriff noch einmal (die nächste Antwort kann tiefer stehen)
+    const tried = answers[current]
+    void [tried?.wrong.length, tried?.wrongKeys.length]
     const body = bodyEl
     const frame = requestAnimationFrame(() => {
       const sheet = document.querySelector<HTMLElement>('.feedback')
@@ -1591,7 +1594,7 @@
   }
   /* Rückmeldung nach einer falschen Antwort: höher als der Knopf, die Antworten bleiben darüber erreichbar */
   .body.sheet {
-    padding-bottom: calc(190px + var(--safe-bottom));
+    padding-bottom: calc(210px + var(--safe-bottom));
   }
   .fb-text {
     margin: 0;
