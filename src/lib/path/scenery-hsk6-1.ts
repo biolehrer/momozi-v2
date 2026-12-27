@@ -8,6 +8,9 @@ import {
   crescent,
   firecrackers,
   flakes,
+  gableHouse,
+  kite,
+  peachTree,
   barePoplar,
   gardenPavilion,
   highrises,
@@ -50,8 +53,8 @@ import {
   smooth,
   type Q,
 } from './ink'
-import { arrowTower, bambooGrove, type Bag, bellTower, emit, pine, put, rock, taihu, village, willowTree } from './scenery-hsk1'
-import { bikeRider, farPine, snowRoof } from './scenery-hsk2'
+import { arrowTower, bambooGrove, type Bag, bellTower, dotTree, emit, pine, put, rock, taihu, village, willowTree } from './scenery-hsk1'
+import { bikeRider, farPine, snowRoof, walker } from './scenery-hsk2'
 import type { MiniKit } from './scenery-hsk4'
 import { scaled } from './scenery-hsk5-1'
 
@@ -2325,6 +2328,239 @@ function qianmen(c: Ctx) {
   })
 }
 
+/**
+ * Ahnenhalle (祠堂) eines Bergdorfs: weiße Mauer mit gestuften Pferdekopfgiebeln, in der Mitte der hohe Torbau mit
+ * schwarzen Ziegeln, Schnitzbalken und Namenstafel, Steinschwelle mit Stufen, zwei Steintrommeln, davor die Fahnenmast-
+ * steine und der halbrunde Teich; Boden bei y, Breite w
+ */
+function ancestralHall(b: Bag, cx: number, y: number, w: number) {
+  const h = w * 0.3
+  const step = h * 0.16
+  // Mauer mit drei Stufen je Seite
+  let wall = `M${f(cx - w / 2)} ${f(y)} V${f(y - h)}`
+  let caps = ''
+  const seg = (w * 0.5 - w * 0.14) / 3
+  for (let k = 0; k < 3; k++) {
+    const x0 = cx - w / 2 + k * seg
+    const yy = y - h - k * step
+    wall += ` V${f(yy)} H${f(x0 + seg)}`
+    caps += `M${f(x0 - w * 0.008)} ${f(yy)} L${f(x0)} ${f(yy - w * 0.014)} H${f(x0 + seg)} L${f(x0 + seg + w * 0.008)} ${f(yy)} Z`
+    caps += `M${f(x0 - w * 0.006)} ${f(yy - w * 0.012)} l${f(-w * 0.012)} ${f(-w * 0.012)} l${f(w * 0.016)} ${f(w * 0.006)} Z`
+  }
+  wall += ` V${f(y - h - step * 3)} H${f(cx + w * 0.14)}`
+  for (let k = 2; k >= 0; k--) {
+    const x1 = cx + w / 2 - k * seg
+    const yy = y - h - k * step
+    wall += ` V${f(yy)} H${f(x1)}`
+    caps += `M${f(x1 - seg - w * 0.008)} ${f(yy)} L${f(x1 - seg)} ${f(yy - w * 0.014)} H${f(x1)} L${f(x1 + w * 0.008)} ${f(yy)} Z`
+    caps += `M${f(x1 + w * 0.006)} ${f(yy - w * 0.012)} l${f(w * 0.012)} ${f(-w * 0.012)} l${f(-w * 0.016)} ${f(w * 0.006)} Z`
+  }
+  wall += ` V${f(y)} Z`
+  put(b, 'wall', wall)
+  put(b, 'roof', caps)
+  // Torbau: höher, mit doppeltem Dach
+  const gw = w * 0.3
+  const gh = h * 1.5
+  put(b, 'wall', rect(cx - gw / 2, y - gh, gw, gh))
+  put(b, 'leaf', rect(cx - gw * 0.46, y - gh * 0.84, gw * 0.92, gh * 0.06) + rect(cx - gw * 0.4, y - gh * 0.72, gw * 0.8, gh * 0.05))
+  put(b, 'glow', rect(cx - gw * 0.12, y - gh * 0.94, gw * 0.24, gh * 0.08))
+  put(b, 'inkfill', rect(cx - gw * 0.2, y - gh * 0.62, gw * 0.4, gh * 0.62))
+  put(b, 'accent', rect(cx - gw * 0.19, y - gh * 0.6, gw * 0.18, gh * 0.58) + rect(cx + gw * 0.01, y - gh * 0.6, gw * 0.18, gh * 0.58))
+  const r1 = hallRoof(cx, y - gh, gw * 1.25, h * 0.28)
+  const r2 = hallRoof(cx, y - gh - h * 0.3, gw * 0.9, h * 0.26)
+  put(b, 'roof', r1.tiles + r1.ridge + r2.tiles + r2.ridge)
+  put(b, 'wall', rect(cx - gw * 0.36, y - gh - h * 0.3, gw * 0.72, h * 0.08))
+  // Schwelle, Stufen, Steintrommeln
+  put(b, 'arch', rect(cx - gw * 0.5, y - h * 0.04, gw, h * 0.04) + rect(cx - gw * 0.6, y - h * 0.01, gw * 1.2, h * 0.04))
+  put(b, 'arch', circle(cx - gw * 0.32, y - h * 0.1, h * 0.06) + circle(cx + gw * 0.32, y - h * 0.1, h * 0.06))
+  // kleine Fenster in der Mauer
+  let win = ''
+  for (const t of [-0.36, -0.26, 0.26, 0.36]) win += rect(cx + t * w - w * 0.015, y - h * 0.7, w * 0.03, h * 0.12)
+  put(b, 'inkfill', win)
+  // Fahnenmaststeine
+  let posts = ''
+  for (const t of [-0.42, -0.36, 0.36, 0.42]) posts += rect(cx + t * w - w * 0.004, y - h * 0.5, w * 0.008, h * 0.5)
+  put(b, 'arch', posts)
+}
+
+/** Grabhügel am Hang mit kleinem Stein und weißen Papierstreifen (挂纸); Boden bei y, Breite w */
+function graveMound(b: Bag, x: number, y: number, w: number) {
+  put(b, 'arch', `M${f(x - w / 2)} ${f(y)} Q${f(x)} ${f(y - w * 0.7)} ${f(x + w / 2)} ${f(y)} Z`)
+  put(b, 'wall', rect(x - w * 0.08, y - w * 0.3, w * 0.16, w * 0.3))
+  let strips = ''
+  for (let k = 0; k < 4; k++) strips += rect(x - w * 0.24 + k * w * 0.14, y - w * 0.34 + Math.abs(k - 1.5) * w * 0.06, w * 0.035, w * 0.16)
+  put(b, 'snow', strips)
+}
+
+/** Terrassenhang mit Raps und jungem Reis: unregelmäßiger Hang, die Stufen folgen den Höhenlinien, manche gelb blühend; Fuß bei y */
+function terraceSlope(b: Bag, cx: number, y: number, w: number, h: number, r: () => number) {
+  const peak = cx - w * 0.5 + w * (0.3 + r() * 0.3)
+  const prof = (x: number) => {
+    const t = x < peak ? (x - (cx - w / 2)) / (peak - (cx - w / 2)) : 1 - (x - peak) / (cx + w / 2 - peak)
+    return h * Math.sin((Math.max(0, Math.min(1, t)) * Math.PI) / 2) ** 1.4
+  }
+  const hill: Q[] = []
+  for (let k = 0; k <= 12; k++) {
+    const x = cx - w / 2 + (k * w) / 12
+    hill.push([x, y - prof(x) - (k > 0 && k < 12 ? (r() - 0.5) * h * 0.06 : 0)])
+  }
+  put(b, 'mid', smooth([...hill, [cx + w / 2, y, 1], [cx - w / 2, y, 1]]))
+  const n = 6
+  let lines = ''
+  let rape = ''
+  let green = ''
+  for (let i = 1; i <= n; i++) {
+    const lv = (i / (n + 1)) * h
+    const lv2 = ((i + 0.8) / (n + 1)) * h
+    // Punkte auf dem Hang, wo die Höhe lv erreicht ist
+    const pts: [number, number][] = []
+    for (let k = 0; k <= 40; k++) {
+      const x = cx - w / 2 + (k * w) / 40
+      if (prof(x) >= lv) pts.push([x, y - lv + Math.sin(k * 0.9 + i) * h * 0.012])
+    }
+    if (pts.length < 2) continue
+    const top: [number, number][] = []
+    for (let k = 0; k <= 40; k++) {
+      const x = cx - w / 2 + (k * w) / 40
+      if (prof(x) >= lv2) top.push([x, y - lv2 + Math.sin(k * 0.9 + i + 1) * h * 0.012])
+    }
+    const edge = 'M' + pts.map(([px, py]) => `${f(px)} ${f(py)}`).join(' L')
+    lines += edge
+    if (top.length > 1) {
+      const band = edge + ' L' + top.reverse().map(([px, py]) => `${f(px)} ${f(py)}`).join(' L') + ' Z'
+      if (r() < 0.4) rape += band
+      else green += band
+    }
+  }
+  put(b, 'glow', rape)
+  put(b, 'leaf', green)
+  put(b, 'farline', lines)
+}
+
+/**
+ * HSK 6, Qingming im Dorf: Bergdorf am Fluss im Nieselregen. Steile grüne Berge mit Terrassen, gelber Raps, Steinhäuser
+ * mit Pferdekopfgiebeln am Hang, Pfirsichblüte, Weiden mit frischem Grün, Grabhügel mit weißen Papierstreifen am Hang;
+ * in der Mitte die Ahnenhalle mit Torbau und Teich, eine Steinbrücke über den Fluss. Unten Leute mit Schirmen und Körben
+ * auf dem Weg zu den Gräbern, ein Bauer pflügt mit dem Ochsen, Kinder lassen einen Drachen steigen
+ */
+function qingming(c: Ctx) {
+  const { W, H, r, out } = c
+  let haze = ''
+  for (let x = 100 + r() * 100; x < W; x += 300 + r() * 200) haze += cloudStroke(x, H * (0.06 + r() * 0.12), 90 + r() * 60)
+  add(out, 'cloud', haze)
+  mountains(c, 'far2', 'steil', { base: 0.4, top: 0.12, vary: 0.08, wide: [0.8, 1.3], gap: [-0.1, 0.3], shoulders: 2 })
+  mountains(c, 'far', 'steil', { base: 0.46, top: 0.22, vary: 0.08, wide: [0.7, 1.1], gap: [0, 0.4], shoulders: 2 })
+  mist(c, 0.3, 0.1)
+  const y0 = H * 0.48
+  const mx = between(c, W * (0.48 + r() * 0.06))
+  const b: Bag = {}
+  type Item = 'terrasse' | 'haeuser' | 'graeber' | 'pfirsich' | 'weide' | 'bruecke'
+  const seq: Item[] = ['terrasse', 'haeuser', 'pfirsich', 'graeber', 'weide', 'terrasse', 'bruecke', 'haeuser', 'graeber', 'pfirsich', 'weide']
+  let x = -H * 0.05 + r() * H * 0.08
+  let i = 0
+  while (x < W + H * 0.1) {
+    if (x + H * 0.4 > mx - H * 0.58 && x < mx + H * 0.56) {
+      x = mx + H * 0.58
+      continue
+    }
+    const it = seq[i++ % seq.length]
+    if (it === 'terrasse') {
+      terraceSlope(b, x + H * 0.36, y0, H * 0.72, H * 0.22, r)
+      x += H * 0.7
+    } else if (it === 'haeuser') {
+      // Steinhäuser am Hang, gestaffelt, mit Pferdekopfgiebeln
+      for (let k = 0; k < 3; k++) {
+        const hw = H * (0.13 + r() * 0.05)
+        const hh = hw * (0.6 + r() * 0.2)
+        const hx = x + k * H * 0.12
+        const hy = y0 - (k % 2) * H * 0.05
+        if (k % 2) put(b, 'mid', `M${f(hx - H * 0.04)} ${f(y0)} L${f(hx)} ${f(hy)} H${f(hx + hw)} L${f(hx + hw + H * 0.04)} ${f(y0)} Z`)
+        const g = gableHouse(hx, hy, hw, hh)
+        put(b, 'wall', g.wall)
+        put(b, 'roof', g.caps)
+      }
+      x += H * 0.42
+    } else if (it === 'graeber') {
+      put(b, 'mid', `M${f(x)} ${f(y0)} Q${f(x + H * 0.12)} ${f(y0 - H * 0.14)} ${f(x + H * 0.3)} ${f(y0 - H * 0.12)} T${f(x + H * 0.5)} ${f(y0)} Z`)
+      graveMound(b, x + H * 0.16, y0 - H * 0.07, H * 0.07)
+      graveMound(b, x + H * 0.3, y0 - H * 0.08, H * 0.06)
+      pine(b, x + H * 0.42, y0 - H * 0.03, H * 0.18, r, -1)
+      x += H * 0.52
+    } else if (it === 'pfirsich') {
+      const p = peachTree(x + H * 0.08, y0, H * (0.22 + r() * 0.06), r)
+      put(b, 'ink', p.branches)
+      put(b, 'blossom', p.blossoms)
+      x += H * 0.2
+    } else if (it === 'weide') {
+      willowTree(b, x + H * 0.08, y0, H * (0.28 + r() * 0.05), r)
+      x += H * 0.2
+    } else {
+      put(b, 'water', `M${f(x)} ${f(y0 + H * 0.005)} H${f(x + H * 0.4)} V${f(y0 + H * 0.06)} H${f(x)} Z`)
+      put(b, 'wall', archBridge(x + H * 0.2, y0 + H * 0.04, H * 0.34))
+      put(b, 'farline', archRail(x + H * 0.2, y0 + H * 0.04, H * 0.34))
+      x += H * 0.44
+    }
+  }
+  // Ahnenhalle mit halbrundem Teich und zwei alten Kampferbäumen
+  const tb: Bag = {}
+  const ct = dotTreeAt(tb, mx - H * 0.5, y0, H * 0.34, r)
+  void ct
+  dotTreeAt(tb, mx + H * 0.5, y0, H * 0.3, r)
+  emit(c, tb)
+  emit(c, b, ['mid', 'water', 'arch-far', 'roof', 'wall', 'arch', 'glow', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'blossom', 'accent', 'snow'])
+  const hb: Bag = {}
+  ancestralHall(hb, mx, y0 - H * 0.01, H * 0.72)
+  emit(c, hb)
+  add(out, 'water', `M${f(mx - H * 0.3)} ${f(y0 + H * 0.005)} H${f(mx + H * 0.3)} Q${f(mx + H * 0.28)} ${f(y0 + H * 0.06)} ${f(mx)} ${f(y0 + H * 0.065)} Q${f(mx - H * 0.28)} ${f(y0 + H * 0.06)} ${f(mx - H * 0.3)} ${f(y0 + H * 0.005)} Z`)
+  add(out, 'ripple', `M${f(mx - H * 0.12)} ${f(y0 + H * 0.03)} h${f(H * 0.08)} M${f(mx + H * 0.04)} ${f(y0 + H * 0.045)} h${f(H * 0.1)}`)
+  // Nieselregen über allem
+  let rain = ''
+  const n = Math.round((W * H * 0.55) / 1400)
+  for (let k = 0; k < n; k++) rain += `M${f(r() * W)} ${f(H * (0.02 + r() * 0.92))} l-2 7`
+  mist(c, 0.5, 0.12)
+  foreBank(c, 'feld')
+  add(out, 'rain', rain)
+  // unten: Leute mit Schirmen und Körben, Bauer mit Pflug und Ochse, Drachen
+  const Y = H * 0.975
+  lowSpots(c, 110 + r() * 60, 175, 36).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3], [1, 3, 2, 0])
+    if (k === 0) {
+      // Bauer mit Pflug hinter dem Ochsen
+      const o = ox(x + H * 0.04, Y, H * 0.085, 1)
+      add(out, 'inkfill', o.far)
+      add(out, 'arch', o.near.replace(/^/, ''))
+      add(out, 'roof', o.horn + o.tail)
+      add(out, 'ink', `M${f(x - H * 0.02)} ${f(Y - H * 0.055)} L${f(x - H * 0.12)} ${f(Y - H * 0.03)} L${f(x - H * 0.1)} ${f(Y)} M${f(x - H * 0.12)} ${f(Y - H * 0.03)} L${f(x - H * 0.14)} ${f(Y - H * 0.06)}`)
+      const hand = person(c, x - H * 0.18, H * 0.11, 1, 'schieb')
+      add(out, 'glow', `M${f(hand.x - H * 0.06)} ${f(Y - H * 0.105)} L${f(hand.x - H * 0.025)} ${f(Y - H * 0.125)} L${f(hand.x + H * 0.01)} ${f(Y - H * 0.105)} Z`)
+    } else if (k === 1) {
+      // Familie mit Schirmen und Korb mit Opfergaben
+      walker(c, x, H * 0.12, 1, 'schirm')
+      const hand = person(c, x + H * 0.08, H * 0.115, 1, 'trag')
+      add(out, 'roof', `M${f(hand.x - H * 0.018)} ${f(hand.y)} h${f(H * 0.036)} l${f(-H * 0.005)} ${f(H * 0.022)} h${f(-H * 0.026)} Z`)
+      add(out, 'snow', rect(hand.x - H * 0.01, hand.y - H * 0.008, H * 0.02, H * 0.008))
+    } else if (k === 2) {
+      // Kinder mit Drachen über dem Feld
+      const hand = person(c, x, H * 0.08, 1, 'jubel')
+      const kt = kite(hand.x + H * 0.14, Y - H * 0.3, H * 0.022)
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} Q${f(hand.x + H * 0.08)} ${f(Y - H * 0.16)} ${f(hand.x + H * 0.14)} ${f(Y - H * 0.3 + H * 0.026)}` + kt.tail)
+      add(out, 'accent', kt.body)
+      person(c, x + H * 0.06, H * 0.075, 1, 'lauf')
+    } else {
+      // Lena unter dem Schirm, Oma mit Weidenzweig an der Tür
+      walker(c, x, H * 0.115, 1, 'schirm')
+      const hand = person(c, x + H * 0.07, H * 0.11, -1, 'trag')
+      add(out, 'leaf', `M${f(hand.x)} ${f(hand.y)} q${f(H * 0.01)} ${f(-H * 0.04)} ${f(H * 0.03)} ${f(-H * 0.05)} M${f(hand.x)} ${f(hand.y)} q${f(H * 0.02)} ${f(-H * 0.02)} ${f(H * 0.04)} ${f(-H * 0.02)}`)
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} q${f(H * 0.01)} ${f(-H * 0.04)} ${f(H * 0.03)} ${f(-H * 0.05)} M${f(hand.x)} ${f(hand.y)} q${f(H * 0.02)} ${f(-H * 0.02)} ${f(H * 0.04)} ${f(-H * 0.02)}`)
+    }
+  })
+}
+
+/** Kampferbaum am Dorfeingang: dicker Stamm, breite runde Krone aus Laubballen; Boden bei y */
+function dotTreeAt(b: Bag, x: number, y: number, h: number, r: () => number) {
+  dotTree(b, x, y, h, r)
+}
+
 export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   laba,
   buecherturm,
@@ -2334,7 +2570,7 @@ export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   chengyu,
   'gruene-mauer': grueneMauer,
   qianmen,
-  qingming: sketch,
+  qingming,
   ditan: sketch,
 }
 
@@ -2463,6 +2699,22 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
         oldShop(b, 70, y, 16, 12, 2)
         emit(c, b)
         oldTram(c, 8, y + 1, 22, y - 14)
+      })
+      ground(0.86)
+      return true
+    }
+    case 'qingming': {
+      hills2(0.7, 'steil', 0.36, [34, 50], [-6, 8])
+      scaled(k, 60, (c) => {
+        const b: Bag = {}
+        terraceSlope(b, 14, y, 30, 12, seeded(3))
+        const p = peachTree(32, y, 16, seeded(4))
+        put(b, 'ink', p.branches)
+        put(b, 'blossom', p.blossoms)
+        emit(c, b, ['mid', 'glow', 'leaf', 'farline', 'ink', 'blossom'])
+        const hb: Bag = {}
+        ancestralHall(hb, 58, y, 38)
+        emit(c, hb)
       })
       ground(0.86)
       return true
