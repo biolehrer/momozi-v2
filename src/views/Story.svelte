@@ -786,6 +786,23 @@
     if (a.solved) return false
     return !!(a.wrong.length || a.wrongKeys.length || (tasks[current].type === 'order' && a.missed && (a.shake || !a.picked.length)))
   })
+  // Nach einer falschen Antwort liegt das Fenster „Nicht ganz.“ unten über der Aufgabe. Stehen die übrigen Antworten
+  // darunter (etwa die dritte Person bei „Wer sagt das?“), rückt die Aufgabe so weit hoch, dass man gleich noch einmal
+  // wählen kann. Gemessen an der Endlage des Fensters, nicht an seinem Bild während des Kommens
+  $effect(() => {
+    if (!wrongNow || !bodyEl) return
+    const body = bodyEl
+    const frame = requestAnimationFrame(() => {
+      const sheet = document.querySelector<HTMLElement>('.feedback')
+      const open = body.querySelectorAll<HTMLElement>('.option:not(:disabled)')
+      const last = open[open.length - 1]
+      if (!sheet || !last) return
+      const top = window.innerHeight - (parseFloat(getComputedStyle(sheet).bottom) || 0) - sheet.offsetHeight
+      const over = last.getBoundingClientRect().bottom + 12 - top
+      if (over > 0) body.scrollBy({ top: over, behavior: still() ? 'auto' : 'smooth' })
+    })
+    return () => cancelAnimationFrame(frame)
+  })
   const share = $derived(
     readingShare(current >= 0, solved, tasks.length, choiceLines.filter((l) => turns[l.id].chosen).length, choiceLines.length),
   )
