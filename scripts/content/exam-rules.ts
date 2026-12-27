@@ -54,6 +54,10 @@
 //   - Absätze ordnen (readOrder, HSK 5 Lesen 2, ohne Beispiel): fünf Absätze (`paras`, je eine bis
 //     EXAM_ORDER_PARA_LINES Zeilen); die fünf Aufgaben nennen der Reihe nach den Absatz an Stelle 1 bis 5, jeder kommt
 //     genau einmal vor, und die Absätze stehen nicht schon in der richtigen Reihenfolge da
+//   - HSK 6: Hören 1 ohne Frage (ExamPart.noAsk: kein `ask`, die Wahlen sind Aussagen), Hören 2 und 3 sowie Lesen 3 mit
+//     vier Fragen je Text; Gespräche in Hören 3 EXAM_LONG_TALK_LINES_HSK6 Zeilen, Texte in Lesen 3 bis
+//     EXAM_TEXT_LINES_HSK6; Lesen 2 (readFill mit ExamPart.spare) hat einen Satz mehr als Lücken, jeder passt höchstens
+//     einmal
 import type { Word } from '../../src/lib/types.ts'
 import { VARIANTS } from './zerlegung.ts'
 import { blockSize, EXAM_FORMS, examLayout, hasExample, partSize, type ExamForm, type ExamPart } from '../../src/lib/exam.ts'
@@ -123,6 +127,9 @@ export const EXAM_DIALOG_LINES_HSK5 = { min: 3, max: 4 } as const
 export const EXAM_LONG_TALK_LINES = { min: 5, max: 10 } as const
 /** Zeilen je Text in HSK 5 Lesen 3 (lange Texte in Absätzen) */
 export const EXAM_TEXT_LINES_HSK5 = 12
+/** HSK 6: lange Gespräche in Hören 3 und Texte in Lesen 3 (je vier Fragen) */
+export const EXAM_LONG_TALK_LINES_HSK6 = { min: 8, max: 16 } as const
+export const EXAM_TEXT_LINES_HSK6 = 16
 /** HSK 5 Lesen 2: Absätze je Satz und Zeilen je Absatz */
 export const EXAM_ORDER_PARAS = 5
 export const EXAM_ORDER_PARA_LINES = 4
@@ -258,6 +265,12 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       )
   }
 
+  /** wie eachOnce, aber es bleiben Wahlen übrig (HSK 6 Lesen 2: sechs Sätze für fünf Lücken) */
+  function atMostOnce(picks: (number | undefined)[], n: number, where: string, what: string) {
+    if (picks.some((a) => a === undefined || a < 0 || a >= n)) problems.push(`${where}: answer muss die Stelle ${what} sein (0 bis ${n - 1})`)
+    else if (new Set(picks).size !== picks.length) problems.push(`${where}: Jede Wahl passt höchstens zu einer Lücke`)
+  }
+
   /**
    * Gespräch aus zwei (oder `n` bis `max`) Zeilen, die Stimmen wechseln sich ab (Hören 3; HSK 2 Hören 2 und 3; HSK 3
    * Hören 1 und 2; HSK 4 Hören 1)
@@ -368,6 +381,12 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         // weitere Frage zum selben Text: nur in Blöcken mit Gruppen (die Abfolge prüft groups)
         const second = it.say === undefined && !!groupOf(part, block) && isObj(prev)
         const say = second ? (isObj(prev) && isObj(prev.say) ? prev.say : undefined) : line(it.say, `${where} say`, true)
+        // HSK 6 Hören 1 (noAsk): keine Frage, die Wahlen sind Aussagen zum Gehörten
+        if (part.noAsk?.[block - 1]) {
+          if (it.ask !== undefined) problems.push(`${where}: In diesem Block kommt keine Frage (ask weglassen); die Wahlen sind Aussagen`)
+          ownOptions(it, where, part.choices)
+          return undefined
+        }
         const ask = question(it.ask, where)
         if (say && ask && say.voice && say.voice === ask.voice) problems.push(`${where}: Aussage und Frage sprechen wie in der Prüfung verschiedene Stimmen`)
         ownOptions(it, where, part.choices)
@@ -377,7 +396,8 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         // weitere Frage zum selben Gespräch (HSK 5, zweiter Block; die Abfolge prüft groups)
         if (it.lines === undefined && groupOf(part, block) && isObj(prev)) {
           // nichts zu hören außer der Frage
-        } else if (level >= 5 && block === 2) dialog(it, where, EXAM_LONG_TALK_LINES.min, EXAM_LONG_TALK_LINES.max)
+        } else if (level >= 6) dialog(it, where, EXAM_LONG_TALK_LINES_HSK6.min, EXAM_LONG_TALK_LINES_HSK6.max)
+        else if (level >= 5 && block === 2) dialog(it, where, EXAM_LONG_TALK_LINES.min, EXAM_LONG_TALK_LINES.max)
         else if (level >= 5) dialog(it, where, EXAM_DIALOG_LINES_HSK5.min, EXAM_DIALOG_LINES_HSK5.max)
         else if (level >= 4) dialog(it, where, EXAM_DIALOG_LINES_HSK4.min, EXAM_DIALOG_LINES_HSK4.max)
         else dialog(it, where, level >= 3 && block === 2 ? EXAM_LONG_DIALOG_LINES : EXAM_DIALOG_LINES)
@@ -472,7 +492,7 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
           else if (!groupOf(part, block) && (!isObj(prev) || prev.text === undefined)) problems.push(`${where}: Ohne text gilt der Text der Aufgabe davor; die muss einen haben (zwei Fragen je Text)`)
         } else {
           const text = Array.isArray(it.text) ? it.text : []
-          const max = level >= 5 ? EXAM_TEXT_LINES_HSK5 : level >= 4 ? EXAM_TEXT_LINES_LONG : EXAM_TEXT_LINES
+          const max = level >= 6 ? EXAM_TEXT_LINES_HSK6 : level >= 5 ? EXAM_TEXT_LINES_HSK5 : level >= 4 ? EXAM_TEXT_LINES_LONG : EXAM_TEXT_LINES
           if (text.length < 1 || text.length > max) problems.push(`${where}: text hat 1 bis ${max} Zeilen, nicht ${text.length}`)
           text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
         }
@@ -483,17 +503,22 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     }
   }
 
-  /** Lesen 3 in HSK 4: Text in Stücken, Lücken an aufsteigenden Stellen, je Lücke genau einer der Satzteile */
-  function checkFill(s: Obj, items: unknown[], picks: (number | undefined)[], size: number, where: string) {
+  /**
+   * Lesen 3 in HSK 4: Text in Stücken, Lücken an aufsteigenden Stellen, je Lücke genau einer der Satzteile. HSK 6 Lesen 2
+   * (ExamPart.spare): ein Satz mehr, als Lücken da sind, der übrig bleibt
+   */
+  function checkFill(s: Obj, items: unknown[], picks: (number | undefined)[], size: number, where: string, spare = 0) {
     const text = Array.isArray(s.text) ? s.text : []
     if (!text.length) problems.push(`${where}: text fehlt (die Stücke des Texts ohne die Lücken)`)
     text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
     const opts = Array.isArray(s.options) ? s.options : []
-    if (opts.length !== size) problems.push(`${where}: genau ${size} Satzteile (options), so viele wie Lücken, nicht ${opts.length}`)
+    if (opts.length !== size + spare)
+      problems.push(`${where}: genau ${size + spare} Satzteile (options), ${spare ? `${spare} mehr als Lücken` : 'so viele wie Lücken'}, nicht ${opts.length}`)
     const zh = opts.map((o, j) => line(o, `${where} options[${j}]`, false)?.zh)
     if (new Set(zh).size !== zh.length) problems.push(`${where}: zwei Satzteile lauten gleich`)
     gapsInOrder(text, items, where)
-    eachOnce(picks, opts.length, where, 'des passenden Satzteils in options')
+    if (spare) atMostOnce(picks, opts.length, where, 'des passenden Satzes in options')
+    else eachOnce(picks, opts.length, where, 'des passenden Satzteils in options')
     if (picks.length > 1 && picks.every((a, j) => a === j)) problems.push(`${where}: Die Lösungen stehen der Reihe nach (A, B, C …); die Satzteile mischen`)
   }
 
@@ -589,7 +614,7 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       const picks = all.map((it, j) => item(form, it, `${where} ${label(j)}`, block as number, part, j > ex ? all[j - 1] : undefined))
       const grouped = groupOf(part, block as number)
       if (grouped) groups(items, form === 'hearQuestion' ? 'say' : form === 'hearTalk' ? 'lines' : 'text', grouped, where)
-      if (form === 'readFill') checkFill(s, items, picks, size, where)
+      if (form === 'readFill') checkFill(s, items, picks, size, where, part.spare)
       if (form === 'readCloze') checkCloze(s, items, picks, where)
       if (form === 'readOrder') checkOrder(s, picks, size, where)
 

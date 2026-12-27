@@ -283,7 +283,7 @@ describe('Abschlusstest HSK 2: Prüfregeln', () => {
     expect(changed2((d) => Object.assign(d, { hearReply: [] }))).toContain('Form „hearReply“ gehört nicht zum Abschlusstest von HSK 2')
     expect(changed2((d) => d.hearTalk.pop()).some((p) => p.startsWith('hearTalk: mindestens 2 Sätze'))).toBe(true)
     expect(checkExamFile({ ...valid(), writeChar: [] }, 1, ctx).problems).toContain('Form „writeChar“ gehört nicht zum Abschlusstest von HSK 1')
-    expect(checkExamFile(valid2(), 6, ctx).problems[0]).toContain('HSK 6 hat noch keinen Aufbau')
+    expect(checkExamFile(valid2(), 7, ctx).problems[0]).toContain('HSK 7 hat noch keinen Aufbau')
   })
 
   it('Gespräch und Frage: zwei Stimmen, Frage mit „问：“, drei Antworten', () => {
@@ -627,5 +627,86 @@ describe('Zwischentest nach Teil 1 (Sätze mit teil 1)', () => {
 
   it('fileOnly prüft nur die Datei, keine Sätze', () => {
     expect(checkExamFile({ ...mid(), level: 2 }, 1, { ...ctx, fileOnly: true }).problems).toEqual(['level 2 passt nicht zum Ordner (HSK 1)'])
+  })
+})
+
+describe('Abschlusstest HSK 6: neue Formen', () => {
+  const four = (id: string) => ['a', 'b', 'c', 'd'].map((c) => line(`${id}${c}`))
+  const only = (form: string, d: unknown) => checkExamFile(d, 6, ctx).problems.filter((p) => p.startsWith(form))
+
+  describe('Hören 1 ohne Frage, Hören 2 mit vier Fragen je Text', () => {
+    const q = (id: string, say: boolean, ask: boolean) => ({
+      ...(say ? { say: heard(`${id}s`) } : {}),
+      ...(ask ? { ask: heard(`${id}q`, 'm', '问：好吗？') } : {}),
+      options: four(id),
+      answer: 2,
+    })
+    const sets = (edit: (b1: { items: Record<string, unknown>[] }) => void = () => {}) => {
+      const b1 = {
+        id: 'h6-pt-hq1',
+        block: 1,
+        example: q('h6-pt-hq1-0', true, false),
+        items: Array.from({ length: 8 }, (_, i) => q(`h6-pt-hq1-${i + 1}`, true, false)) as Record<string, unknown>[],
+        reviewed: R,
+      }
+      const long = (b: number, n: number) => ({
+        id: `h6-pt-hq${b}`,
+        block: b,
+        example: q(`h6-pt-hq${b}-0`, true, true),
+        items: Array.from({ length: n }, (_, i) => q(`h6-pt-hq${b}-${i + 1}`, i % 4 === 0, true)),
+        reviewed: R,
+      })
+      edit(b1)
+      return { level: 6, hearQuestion: [b1, long(2, 12), long(3, 8)] }
+    }
+
+    it('gültig: Block 1 Aussagen ohne Frage, Blöcke 2 und 3 je vier Fragen zu einem Text', () => {
+      expect(only('hearQuestion', sets())).toEqual([])
+    })
+
+    it('in Block 1 keine Frage', () => {
+      expect(only('hearQuestion', sets((b) => (b.items[0].ask = heard('x', 'm', '问：好吗？'))))).toContain(
+        'hearQuestion h6-pt-hq1 items[0]: In diesem Block kommt keine Frage (ask weglassen); die Wahlen sind Aussagen',
+      )
+    })
+  })
+
+  it('Hören 3: lange Gespräche mit acht bis sechzehn Zeilen', () => {
+    const talk = (id: string, n: number) => Array.from({ length: n }, (_, k) => heard(`${id}l${k}`, k % 2 ? 'm' : 'f'))
+    const q = (id: string, lines: number) => ({ ...(lines ? { lines: talk(id, lines) } : {}), ask: heard(`${id}q`, 'm', '问：好吗？'), options: four(id), answer: 1 })
+    const set = (n: number) => ({
+      id: 'h6-pt-ht1',
+      example: q('h6-pt-ht1-0', n),
+      items: Array.from({ length: 12 }, (_, i) => q(`h6-pt-ht1-${i + 1}`, i % 4 === 0 ? n : 0)),
+      reviewed: R,
+    })
+    expect(only('hearTalk', { level: 6, hearTalk: [set(10)] })).toEqual([])
+    expect(only('hearTalk', { level: 6, hearTalk: [set(6)] }).join('\n')).toContain('ein Gespräch hat 8 bis 16 Zeilen (lines), nicht 6')
+  })
+
+  describe('Lesen 2: sechs Sätze für fünf Lücken', () => {
+    const fill = (edit: (s: Record<string, any>) => void = () => {}) => {
+      const s: Record<string, any> = {
+        id: 'h6-pt-lf1',
+        text: Array.from({ length: 6 }, (_, k) => line(`h6-pt-lf1-t${k}`)),
+        options: 'abcdef'.split('').map((c) => line(`h6-pt-lf1-o${c}`)),
+        items: [3, 0, 5, 1, 4].map((answer, j) => ({ at: j + 1, answer })),
+        reviewed: R,
+      }
+      edit(s)
+      const t = JSON.parse(JSON.stringify(s))
+      t.id = 'h6-pt-lf2'
+      return { level: 6, readFill: [s, t] }
+    }
+    const problems = (d: unknown) => only('readFill', d).filter((p) => !p.startsWith('readFill h6-pt-lf2'))
+
+    it('gültig: ein Satz bleibt übrig', () => {
+      expect(problems(fill())).toEqual([])
+    })
+
+    it('sechs Sätze, jeder höchstens einmal', () => {
+      expect(problems(fill((s) => s.options.pop()))).toContain('readFill h6-pt-lf1: genau 6 Satzteile (options), 1 mehr als Lücken, nicht 5')
+      expect(problems(fill((s) => (s.items[1].answer = 3)))).toContain('readFill h6-pt-lf1: Jede Wahl passt höchstens zu einer Lücke')
+    })
   })
 })
