@@ -88,7 +88,7 @@
       <span class="part-bars" aria-hidden="true">
         {#each cur.parts as part (part.teil)}
           <span class="part-bar" style:flex-grow={part.maxXp}
-            ><span class="bar"><span style="width: {100 * pct(part)}%"></span></span><span class="part-label">Teil {part.teil}</span></span
+            ><span class="bar"><span style="width: {100 * pct(part)}%"></span></span><span class="part-label">Band {part.teil}</span></span
           >
         {/each}
       </span>
@@ -106,13 +106,13 @@
       <span class="seals-count">{sealCount} von {sealTotal}</span>
     </div>
     {#each seals as g (g.teil ?? 0)}
-      {#if g.teil}<p class="seals-part">Teil {g.teil}</p>{/if}
+      {#if g.teil}<p class="seals-part">Band {g.teil}</p>{/if}
       <ul>
         {#each g.units as u (u.id)}
           <li
             class={unitHue(u.number, u.level)}
             class:off={!u.on}
-            aria-label="Einheit {u.number}, {u.title}: {u.on ? `geschafft${u.hanzi ? `, Zeichen ${u.hanzi}` : ''}` : 'noch offen'}"
+            aria-label="Rolle {u.number}, {u.title}: {u.on ? `geschafft${u.hanzi ? `, Zeichen ${u.hanzi}` : ''}` : 'noch offen'}"
           >
             <span class="sq" aria-hidden="true">
               {#if u.on}<UnitSeal number={u.number} icon={u.icon} />{:else if isIconName(u.icon)}<Icon name={u.icon} size={16} />{/if}

@@ -405,7 +405,7 @@
     <button class="list-item" onclick={() => go('/lehrplan')}>
       <span class="grow">
         <span class="label block">Lehrplan</span>
-        <span class="muted small block">Was in welcher Einheit und Lektion drankommt</span>
+        <span class="muted small block">Was in welcher Rolle und Lektion drankommt</span>
       </span>
       <Icon name="chevron" size={20} />
     </button>

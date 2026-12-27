@@ -7,7 +7,7 @@
   // Papierschnipseln (das einzige Konfetti der App neben dem Ende einer Stufe; ohne Bewegung gar keins). Hat die Einheit
   // einen Abschluss in recap.json (lib/recap.ts), schreibt stattdessen Momo ihr Zeichen und stempelt ihr Siegel
   // (momo/UnitBrush.svelte), und „Weiter“ führt erst zu „Das kannst du jetzt“ (UnitRecap.svelte), dort dann die
-  // üblichen Knöpfe. Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
+  // üblichen Knöpfe. Geschichte und Gespräch: dazu, wie viele Wörter nachgeschlagen wurden (note), und
   // der Weg zum Nachlesen mit Übersetzung (extra).
   import { untrack } from 'svelte'
   import CountUp from '../CountUp.svelte'
@@ -121,7 +121,7 @@
       </div>
     {/if}
     {#if unit}
-      <h1 class="rise" style="--d: 0.25s">Einheit {unit.number} geschafft!</h1>
+      <h1 class="rise" style="--d: 0.25s">Rolle {unit.number} geschafft!</h1>
       <p class="unit-title rise" style="--d: 0.3s">{unit.title}</p>
     {:else}
       <h1 class="rise" style="--d: 0.25s">{title}</h1>

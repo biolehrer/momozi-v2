@@ -51,7 +51,7 @@
       <span class="mini-seal"><UnitSeal number={unit.number} icon={unit.icon} /></span>
     </div>
     <div>
-      <p class="muted">Einheit {unit.number} · {unit.title}</p>
+      <p class="muted">Rolle {unit.number} · {unit.title}</p>
       <h1>Das kannst du jetzt</h1>
     </div>
   </header>
@@ -73,7 +73,7 @@
     {/each}
   </ul>
 
-  {#if count}<p class="count muted">Neu in dieser Einheit: {countLine(count)}</p>{/if}
+  {#if count}<p class="count muted">Neu in dieser Rolle: {countLine(count)}</p>{/if}
 </div>
 
 <style>

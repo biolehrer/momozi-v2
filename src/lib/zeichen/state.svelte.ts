@@ -3,7 +3,7 @@
 // wartet. Die Regeln für die Einstellungen stehen in settings.ts.
 //
 // Decks:
-//  - „Aus deinen Lektionen“ (LESSONS): alle neuen Wörter der abgeschlossenen Lektionen ohne Namen (lessonDeckKeys in
+//  - „Aus deinen Lektionen“ (LESSONS): alle neuen Wörter der geschafften Lektionen und Teile ohne Namen (lessonDeckKeys in
 //    settings.ts), in der Reihenfolge des Lernpfads; anfangs das, was „Üben starten“ übt
 //  - HSK 1 bis 6: die geprüften Wortlisten (public/data/words/)
 //  - „Markiert“ (FLAGGED): alle Wörter mit ⚑, übt alle Karten auf einmal, nur einzeln zu üben
@@ -16,7 +16,7 @@ import { changedKeys, noteDeletedDeck, stampChanges, ZEICHEN_SETTINGS_AT_META } 
 import { course } from '../course.svelte'
 import { loadWordList } from '../data'
 import { unitStart } from '../path/placement'
-import { doneLessons, progress } from '../progress.svelte'
+import { doneLessons, partsDoneOf, progress } from '../progress.svelte'
 import { app } from '../state.svelte'
 import { wordKey, type Word } from '../types'
 import { flaggedWords, loadMarks } from './marks.svelte'
@@ -162,9 +162,9 @@ export function deckName(id: string): string {
 }
 
 /**
- * Wörter des Decks „Aus deinen Lektionen“: alle neuen Wörter der abgeschlossenen Lektionen, in der Reihenfolge des Pfads,
- * dazu die der Lektionen, die man beim Vorspringen übersprungen hat (alles vor der Einheit des Sprungs): Wer zu HSK 2
- * springt, kann HSK 1 und übt dessen Zeichen hier mit.
+ * Wörter des Decks „Aus deinen Lektionen“: alle neuen Wörter der abgeschlossenen Lektionen und der geschafften Teile
+ * begonnener, in der Reihenfolge des Pfads, dazu die der Lektionen, die man beim Vorspringen übersprungen hat (alles vor
+ * der Einheit des Sprungs): Wer zu HSK 2 springt, kann HSK 1 und übt dessen Zeichen hier mit.
  */
 export function lessonWords(): Word[] {
   void progress.lessons
@@ -172,7 +172,7 @@ export function lessonWords(): Word[] {
   if (!data) return []
   const jumpAt = progress.jump ? unitStart(data.path, progress.jump) : -1
   const done = new Set([...doneLessons(), ...data.path.slice(0, Math.max(0, jumpAt)).map((l) => l.id)])
-  return lessonDeckKeys(data.path, done, data.names ?? new Set()).flatMap((k) => data.words.get(k) ?? [])
+  return lessonDeckKeys(data.path, done, data.names ?? new Set(), partsDoneOf).flatMap((k) => data.words.get(k) ?? [])
 }
 
 // steht in einem eigenen kleinen Modul, damit auch die Seite „Üben“ (Unterzeile der Kachel „Zeichen üben“) es ohne diesen Bereich laden kann

@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Reiter „Decks“ (#/zeichen/decks), aus Momozì. Automatisch: alle neuen Wörter der abgeschlossenen Lektionen (übt
+  // Reiter „Decks“ (#/zeichen/decks), aus Momozì. Automatisch: alle neuen Wörter der geschafften Lektionen und Teile (übt
   // „Üben starten“ unter „Aus deinen Lektionen“) und alle markierten Wörter (⚑, nur einzeln). Dazu die eigenen Decks (Wörter aus
   // der Suche) und die HSK-Listen 1–6. Ihr Schalter nimmt ein Deck unter „Meine Decks“ auf, zum gezielten Lernen; von
   // sich aus ist keins eingeschaltet. Jedes Deck lässt sich auch einzeln üben.
@@ -90,7 +90,7 @@
       <button class="grow open with-chevron" onclick={() => go(`/zeichen/deck?id=${LESSONS}`)}>
         <span class="grow">
           <span class="block"><strong>Aus deinen Lektionen</strong> <span class="muted small">· {count(fromLessons)}</span></span>
-          <span class="muted small block">Alle neuen Wörter deiner abgeschlossenen Lektionen, ohne Namen</span>
+          <span class="muted small block">Alle neuen Wörter deiner geschafften Lektionen und Teile, ohne Namen</span>
         </span>
         <Icon name="chevron" size={18} />
       </button>

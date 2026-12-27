@@ -125,20 +125,20 @@ describe('Vorspringen', () => {
 
 describe('Sprung über Stufen hinweg', () => {
   it('nennt Einheiten einer anderen Stufe mit ihrer Stufe', () => {
-    expect(unitLabel({ number: 3, level: 1 }, 1)).toBe('Einheit 3')
-    expect(unitLabel({ number: 1, level: 2 }, 1)).toBe('HSK 2, Einheit 1')
+    expect(unitLabel({ number: 3, level: 1 }, 1)).toBe('Rolle 3')
+    expect(unitLabel({ number: 1, level: 2 }, 1)).toBe('HSK 2, Rolle 1')
   })
 
   it('fasst die übersprungenen Einheiten je Stufe zusammen', () => {
     const u = (level: number, ...numbers: number[]) => numbers.map((number) => ({ number, level }))
-    expect(skippedRange(u(1, 2), 1)).toBe('Einheit 2')
-    expect(skippedRange(u(1, 2, 3), 1)).toBe('Einheit 2 und 3')
-    expect(skippedRange(u(1, 1, 2, 3, 4), 1)).toBe('Einheit 1 bis 4')
-    expect(skippedRange([...u(1, 3, 4, 5, 6, 7, 8), ...u(2, 1)], 1)).toBe('HSK 1, Einheit 3 bis 8, und HSK 2, Einheit 1')
-    expect(skippedRange([...u(1, 8), ...u(2, 1, 2, 3), ...u(3, 1)], 1)).toBe('HSK 1, Einheit 8, HSK 2, Einheit 1 bis 3, und HSK 3, Einheit 1')
-    expect(skippedRange(u(2, 1, 2), 1)).toBe('HSK 2, Einheit 1 und 2')
+    expect(skippedRange(u(1, 2), 1)).toBe('Rolle 2')
+    expect(skippedRange(u(1, 2, 3), 1)).toBe('Rollen 2 und 3')
+    expect(skippedRange(u(1, 1, 2, 3, 4), 1)).toBe('Rollen 1 bis 4')
+    expect(skippedRange([...u(1, 3, 4, 5, 6, 7, 8), ...u(2, 1)], 1)).toBe('HSK 1, Rollen 3 bis 8, und HSK 2, Rolle 1')
+    expect(skippedRange([...u(1, 8), ...u(2, 1, 2, 3), ...u(3, 1)], 1)).toBe('HSK 1, Rolle 8, HSK 2, Rollen 1 bis 3, und HSK 3, Rolle 1')
+    expect(skippedRange(u(2, 1, 2), 1)).toBe('HSK 2, Rollen 1 und 2')
     // Sprung zu HSK 2: Die Stufe des Ziels zählt, sonst läse man „Einheit 1 bis 8“ als Einheiten von HSK 2
-    expect(skippedRange(u(1, 1, 2, 3, 4, 5, 6, 7, 8), 2)).toBe('HSK 1, Einheit 1 bis 8')
+    expect(skippedRange(u(1, 1, 2, 3, 4, 5, 6, 7, 8), 2)).toBe('HSK 1, Rollen 1 bis 8')
   })
 
   it('übersprungene Wörter in Pfad-Reihenfolge, ohne die Einheiten ab dem Ziel', () => {

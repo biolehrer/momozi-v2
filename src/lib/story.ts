@@ -2,9 +2,9 @@
 // Reihenfolge der Daten (Verständnisfragen, Lücke, Reihenfolge, Wortpaare, im Gespräch und im Podcast auch „Was hörst du?“
 // und „Wer sagt das?“); im Gespräch je Sprecher eine Seite für die
 // Sprechblasen. Beim Lesen deckt Antippen eines Wortes erst sein fehlendes Pinyin auf, dann seine Bedeutung: nur
-// wenige Worthilfen je Text (wordHelps), jede zählt als Fehler. Ganze Sätze übersetzt gibt es erst nach den Aufgaben zum
-// Nachlesen (Antippen einer Zeile). Im Rollenspiel wählen die Lernenden an Zeilen ihrer Rolle aus drei Antworten, was
-// sie sagen (choiceDeck, shownLine, otherFitting). Reine Rechenlogik für views/Story.svelte.
+// wenige Worthilfen je Text (wordHelps), kein Fehler, ihr Wort kommt in die Wiederholung. Ganze Sätze übersetzt gibt
+// es erst nach den Aufgaben zum Nachlesen (Antippen einer Zeile). Im Rollenspiel wählen die Lernenden an Zeilen ihrer
+// Rolle aus drei Antworten, was sie sagen (choiceDeck, shownLine, otherFitting). Reine Rechenlogik für views/Story.svelte.
 import type { ReadingText, TextForm, TextGap, TextLine, TextLook } from './content.ts'
 import type { IconName } from './icons.ts'
 import { wordItem, type ItemId } from './memory.ts'
@@ -93,7 +93,7 @@ export function orderPick(picked: readonly string[], id: string): string[] {
 }
 
 /**
- * so viele Wörter darf man beim Lesen eines Texts aufdecken (ihre Bedeutung), jedes zählt als Fehler: der Grundwert;
+ * so viele Wörter darf man beim Lesen eines Texts aufdecken (ihre Bedeutung): der Grundwert;
  * je Stufe gilt wordHelps (lib/text-shape.ts), ab HSK 3 sind es mehr, weil die Texte länger sind
  */
 export const WORD_HELPS = wordHelps(1)
@@ -116,9 +116,9 @@ export function wordTap(key: string, pinyinShown: boolean, helped: readonly stri
 }
 
 /**
- * Ergebnis eines Texts für den Lernstand: richtig sind die Aufgaben, die beim ersten Versuch stimmten; jede Worthilfe
- * zählt als Fehler und bringt ihr Wort als nicht gewusst in die Lernkartei, ebenso `missed` (Wörter einer verfehlten
- * Lücke oder falsch zugeordneter Paare)
+ * Ergebnis eines Texts für den Lernstand: richtig sind die Aufgaben, die beim ersten Versuch stimmten. Eine Worthilfe ist
+ * kein Fehler (Nachschlagen soll nicht abschrecken, sonst wird geraten), bringt ihr Wort aber als nicht gewusst in die
+ * Lernkartei, ebenso `missed` (Wörter einer verfehlten Lücke oder falsch zugeordneter Paare)
  */
 export function readingResult(
   firstTry: number,
@@ -127,7 +127,7 @@ export function readingResult(
   missed: readonly ItemId[] = [],
 ): { first: Record<ItemId, boolean>; correct: number; answered: number } {
   const first = Object.fromEntries([...helped.map(wordItem), ...missed].map((id) => [id, false]))
-  return { first, correct: firstTry, answered: tasks + helped.length }
+  return { first, correct: firstTry, answered: tasks }
 }
 
 /** Hilfe zu einer Zeile beim Nachlesen: keine, fehlendes Pinyin aufgedeckt, dazu die Übersetzung */

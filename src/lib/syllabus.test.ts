@@ -53,7 +53,11 @@ describe('Lehrplan', () => {
         ],
       },
     ]
-    const [lv] = syllabus(buildPath(parted), [5], new Map([['你|ni3', {}], ['好|hao3', {}], ['是|shi4', {}]]), new Map())
+    const [lv] = syllabus(buildPath(parted), [5], new Map([['你|ni3', {}], ['好|hao3', {}], ['是|shi4', {}]]), new Map(), (k) =>
+      k === '是|shi4' ? undefined : 5,
+    )
+    // HSK-Wörter wie im Deck „HSK 5“, der Rest Zusatzwörter
+    expect([lv.words, lv.hsk]).toEqual([3, 2])
     expect(lv.units.map((u) => u.teil)).toEqual([1, 2])
     expect(lv.parts).toEqual([
       { teil: 1, from: 1, to: 1, lessons: 2, words: 2 },
@@ -66,7 +70,7 @@ describe('Lehrplan', () => {
       [1, 'Begrüßen', ['l1', 'l2']],
       [2, 'Zahlen', ['l3', 'l4']],
     ])
-    expect(hsk2).toEqual({ level: 2, units: [], lessons: 0, words: 0, grammar: 0, culture: 0, contrast: 0, parts: [] })
+    expect(hsk2).toEqual({ level: 2, units: [], lessons: 0, words: 0, hsk: 0, grammar: 0, culture: 0, contrast: 0, parts: [] })
   })
 
   it('neue Wörter mit Zusatzwörtern, Grammatik und Kultur getrennt gezählt, Teile ab zwei', () => {

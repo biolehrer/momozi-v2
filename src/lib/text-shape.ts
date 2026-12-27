@@ -33,7 +33,7 @@ export interface TextShape {
 /** Stufenband: gilt ab Stufe `from` bis zum nächsten Band */
 interface Band {
   from: number
-  /** so viele Bedeutungen darf man je Text beim Lesen aufdecken; jede zählt als Fehler */
+  /** so viele Bedeutungen darf man je Text beim Lesen aufdecken; ihre Wörter kommen in die Wiederholung */
   helps: number
   shapes: Readonly<Record<TextKind, TextShape>>
   /** Alltagstext (Geschichte mit `form`): kürzer als die erzählte Geschichte; fehlt er, gibt es auf der Stufe keine */

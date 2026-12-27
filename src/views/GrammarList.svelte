@@ -77,7 +77,7 @@
         <summary class="unit-head">
           <span class="unit-icon" aria-hidden="true">{#if u.icon && isIconName(u.icon)}<Icon name={u.icon} size={22} />{:else}{u.number}{/if}</span>
           <span class="grow">
-            <span class="kicker">Einheit {u.number}</span>
+            <span class="kicker">Rolle {u.number}</span>
             <span class="unit-title">{u.title}</span>
             <span class="muted small block">{@render factLine(facts([u]))}</span>
           </span>
@@ -144,7 +144,7 @@
               <span class="grow">
                 <span class="level-title">HSK {lv.level}</span>
                 <span class="muted small block"
-                  >{@render factLine([count(lv.units.length, 'Einheit', 'Einheiten'), ...facts(lv.units)])}</span
+                  >{@render factLine([count(lv.units.length, 'Rolle', 'Rollen'), ...facts(lv.units)])}</span
                 >
               </span>
               <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>

@@ -118,7 +118,7 @@
   bind:clientWidth={width}
   bind:clientHeight={height}
   role="img"
-  aria-label="Momo schreibt {hanzi} und drückt das Siegel der Einheit {number} daneben"
+  aria-label="Momo schreibt {hanzi} und drückt das Siegel der Rolle {number} daneben"
   onclick={skip}
 >
   {#if G}

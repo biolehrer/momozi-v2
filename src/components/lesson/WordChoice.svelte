@@ -4,7 +4,8 @@
   // Bedeutung (shortMeaning, wie bei Paare finden), nicht mit dem ganzen Wörterbucheintrag.
   // Pinyin richtet sich nach dem gefragten Wort (Pinyin-Stufe, lib/pinyin/pinyin-mode.ts), auch bei den Antworten: Hätten nur
   // manche Antworten Pinyin, verriete das, welche neu sind. Nach der Antwort steht es überall. Steht über dem gefragten
-  // Zeichen keins, zeigt Antippen es kurz.
+  // Zeichen keins, zeigt Antippen es kurz. Beim Hören ab HSK 4 tragen die Antworten vor der Antwort nur Zeichen
+  // (hearOptionPinyin).
   import UsageCue from '../UsageCue.svelte'
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
@@ -19,7 +20,7 @@
   import { shortMeaning } from '../../lib/lesson/distractors'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { Peek } from '../../lib/peek.svelte'
-  import { showsPinyin, type PinyinShow } from '../../lib/pinyin/pinyin-mode'
+  import { hearOptionPinyin, showsPinyin, type PinyinShow } from '../../lib/pinyin/pinyin-mode'
 
   type WordChoice = Extract<Exercise, { kind: 'word-choice' }>
   let {
@@ -40,6 +41,8 @@
   const solved = $derived(!!chosen)
   /** Pinyin beim gefragten Wort und bei den Antworten */
   const own = $derived(showsPinyin(pinyin, ex.key))
+  /** Pinyin auf den Antworten: beim Hören ab HSK 4 erst nach der Antwort (hearOptionPinyin) */
+  const optPinyin = $derived(ex.mode === 'audio-zh' ? hearOptionPinyin(pinyin, ex.key, data.wordLevel.get(ex.key)) : own)
   const peek = new Peek()
   onDestroy(() => peek.clear())
 
@@ -101,7 +104,7 @@
       >
         <kbd class="key">{i + 1}</kbd>
         {#if zhOptions}
-          {#if own || solved}<span class="opt-py"><Pinyin s={o.s} n={o.n} /></span>{/if}
+          {#if optPinyin || solved}<span class="opt-py"><Pinyin s={o.s} n={o.n} /></span>{/if}
           <span class="opt-hz" lang="zh-Hans"><Hanzi s={o.s} n={o.n} /></span>
         {:else}
           <span>{shortMeaning(o.m)}</span>

@@ -37,15 +37,15 @@ type UnitName = Pick<SkippedUnit, 'number' | 'level'>
 
 /**
  * Name einer Einheit in Texten zum Sprung: „Einheit 3“, aus einer anderen Stufe als `here` (der, in der man gerade
- * lernt) mit Stufe davor, „HSK 2, Einheit 1“. Die Nummern beginnen in jeder Stufe neu.
+ * lernt) mit Stufe davor, „HSK 2, Rolle 1“. Die Nummern beginnen in jeder Stufe neu.
  */
 export function unitLabel(u: UnitName, here: number): string {
-  return u.level === here ? `Einheit ${u.number}` : `HSK ${u.level}, Einheit ${u.number}`
+  return u.level === here ? `Rolle ${u.number}` : `HSK ${u.level}, Rolle ${u.number}`
 }
 
 /**
- * Was ein Sprung überspringt, für „Du überspringst … aus …“: „Einheit 1“, „Einheit 1 und 2“, „Einheit 1 bis 4“; über
- * Stufen hinweg je Stufe mit ihrem Namen, „HSK 1, Einheit 3 bis 8, und HSK 2, Einheit 1“
+ * Was ein Sprung überspringt, für „Du überspringst … aus …“: „Rolle 1“, „Rollen 1 und 2“, „Rollen 1 bis 4“; über
+ * Stufen hinweg je Stufe mit ihrem Namen, „HSK 1, Rollen 3 bis 8, und HSK 2, Rolle 1“
  */
 export function skippedRange(units: readonly UnitName[], here: number): string {
   const groups: UnitName[][] = []
@@ -56,7 +56,7 @@ export function skippedRange(units: readonly UnitName[], here: number): string {
   }
   const range = (g: UnitName[]) => {
     const [a, b] = [g[0].number, g[g.length - 1].number]
-    return g.length > 2 ? `Einheit ${a} bis ${b}` : g.length === 2 ? `Einheit ${a} und ${b}` : `Einheit ${a}`
+    return g.length > 2 ? `Rollen ${a} bis ${b}` : g.length === 2 ? `Rollen ${a} und ${b}` : `Rolle ${a}`
   }
   if (groups.length === 1 && groups[0][0].level === here) return range(groups[0])
   const named = groups.map((g) => `HSK ${g[0].level}, ${range(g)}`)

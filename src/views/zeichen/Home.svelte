@@ -22,7 +22,7 @@
   let resumeDeck = $state('')
   /** schon kennengelernte Wörter (alle Decks) */
   let known = $state(0)
-  /** frei zeichnen lassen sich die Wörter aus abgeschlossenen Lektionen und alle kennengelernten (sketchGroups) */
+  /** frei zeichnen lassen sich die Wörter aus geschafften Lektionen und Teilen und alle kennengelernten (sketchGroups) */
   const canSketch = $derived(known > 0 || lessonWords().length > 0)
 
   const source = $derived(zeichen.settings.source)
@@ -32,8 +32,8 @@
 
   const details = $derived<Record<PracticeSource, string>>({
     lessons: fromLessons
-      ? `${count(fromLessons)} aus abgeschlossenen Lektionen`
-      : 'Kommen mit deiner ersten abgeschlossenen Lektion',
+      ? `${count(fromLessons)} aus deinen Lektionen`
+      : 'Kommen mit deinem ersten geschafften Teil',
     own: zeichen.settings.activeDecks.length
       ? zeichen.settings.activeDecks.map(deckName).join(', ')
       : 'Noch kein Deck eingeschaltet',
@@ -98,7 +98,11 @@
       <div class="empty fade-in">
         {#if source === 'lessons'}
           <p><strong>Noch keine Zeichen aus Lektionen</strong></p>
-          <p class="muted small">Sobald du im Lernpfad eine Lektion abschließt, kommen ihre Zeichen zum Schreiben hierher.</p>
+          <p class="muted small">
+            Sobald du im Lernpfad einen Teil einer Lektion schaffst, kommen seine neuen Wörter zum Schreiben hierher. Bis dahin
+            kannst du unter „Decks“ eine HSK-Liste einschalten.
+          </p>
+          <button class="btn small-btn" onclick={() => go('/zeichen/decks', { replace: true })}>Decks wählen</button>
         {:else}
           <p><strong>Deine Decks sind noch leer</strong></p>
           <p class="muted small">Über die Suche findest du Wörter und legst sie in ein Deck.</p>

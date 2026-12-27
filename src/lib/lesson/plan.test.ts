@@ -515,6 +515,18 @@ describe('planLesson', () => {
     }
   })
 
+  it('nach höchstens zwei neuen Wortkarten kommt eine Abfrage', () => {
+    const known = new Set(['你好|ni3 hao3', '你|ni3', '好|hao3', '谢谢|xie4 xie5', '再见|zai4 jian4'])
+    for (const seed of [1, 2, 3]) {
+      let run = 0
+      for (const e of planLesson(LESSON, { ...ctx(seed), isKnown: (k) => known.has(k) })) {
+        if (e.kind === 'grammar') break
+        run = e.kind === 'word-intro' ? run + 1 : e.kind === 'word-choice' ? 0 : run
+        expect(run).toBeLessThanOrEqual(2)
+      }
+    }
+  })
+
   it('ganz am Anfang (nichts bekannt): lieber drei Antworten aus Gezeigtem als Unbekanntes', () => {
     const first = planLesson({ ...LESSON, words: ['我|wo3', '是|shi4', '老师|lao3 shi1', '他|ta1'] }, { ...ctx(), isKnown: () => false })
     const choices = first.filter((e) => e.kind === 'word-choice').slice(0, 3)

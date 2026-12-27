@@ -46,7 +46,7 @@
 
 <div class="mastery">
   <span class="brush rise" class:passed={phase === 'passed'} style="--d: 0.05s" aria-hidden="true"><Icon name="brush" size={44} /></span>
-  <p class="kicker rise" style="--d: 0.1s">Meisterprüfung · Einheit {unit.number}</p>
+  <p class="kicker rise" style="--d: 0.1s">Meisterprüfung · Rolle {unit.number}</p>
   {#if phase === 'start'}
     <h1 class="rise" style="--d: 0.15s">{unit.title}</h1>
     <ul class="rules rise" style="--d: 0.25s">

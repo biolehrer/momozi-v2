@@ -885,8 +885,8 @@
 
   /** Knopf auf einer gesperrten Rolle: „Zu Einheit 5 springen“, in eine andere Stufe „Zu HSK 2 springen“ */
   function jumpLabel(u: PathUnitSteps): string {
-    if (u.level === level) return `Zu Einheit ${u.number} springen`
-    return u.number === 1 ? `Zu HSK ${u.level} springen` : `Zu HSK ${u.level}, Einheit ${u.number} springen`
+    if (u.level === level) return `Zu Rolle ${u.number} springen`
+    return u.number === 1 ? `Zu HSK ${u.level} springen` : `Zu HSK ${u.level}, Rolle ${u.number} springen`
   }
 
   function askJump(unitId: string) {
@@ -915,7 +915,7 @@
   // „Alle Rollen“ offen und eine Rolle lässt sich meistern: Momo erklärt die Meisterprüfung einmal (Zeile „Meistern“ scharf)
   $effect(() => {
     if (!shelf) return
-    const any = untrack(() => shownUnits.some((u) => canMaster(u.id, sealed, app.settings.unlockAll) && !mastered.has(u.id)))
+    const any = untrack(() => shownUnits.some((u) => canMaster(u.id, sealed) && !mastered.has(u.id)))
     if (!any) return
     return queueMomo(['meistern'], { spot: () => document.querySelector('.master-chip') })
   })
@@ -993,9 +993,9 @@
       case 'neu':
         return `Lektion ${s.number}`
       case 'wiederholung':
-        return `Test · alles aus Einheit ${s.unitNumber}`
+        return `Test · alles aus Rolle ${s.unitNumber}`
       case 'test':
-        return [isMidTest(s) ? 'Prüfung über Teil 1' : 'Prüfung', ...examFacts(s.level)].join(' · ')
+        return [isMidTest(s) ? 'Prüfung über Band 1' : 'Prüfung', ...examFacts(s.level)].join(' · ')
       case 'training':
         return `Training · ${trainingLabel(s)}`
       case 'zeichen':
@@ -1284,8 +1284,8 @@
         <span class="useal"><RollSeal hanzi={hanziOf(head)} sealed={headSealed} /></span>
         <span class="rtext">
           <span class="rkicker"
-            >{#if headPart?.teil}Teil {headPart.teil} · Rolle {headPart.units.indexOf(head) + 1} von {headPart.units.length}{:else}Einheit {head.number}
-              · Rolle {viewIndex + 1} von {shownUnits.length}{/if}</span
+            >{#if headPart?.teil}Band {headPart.teil} · Rolle {headPart.units.indexOf(head) + 1} von {headPart.units.length}{:else}Rolle
+              {viewIndex + 1} von {shownUnits.length}{/if}</span
           >
           <span class="rname">{head.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span></span>
         </span>
@@ -1396,7 +1396,7 @@
               style:left="{L.seal.x}px"
               style:top="{L.seal.y}px"
               aria-haspopup="dialog"
-              aria-label="Einheit {view.number}: {isSealed ? 'Siegel erhalten' : 'Siegel noch offen'}, Übersicht zeigen"
+              aria-label="Rolle {view.number}: {isSealed ? 'Siegel erhalten' : 'Siegel noch offen'}, Übersicht zeigen"
               onclick={() => !busy && (overview = view)}
             >
               <RollSeal hanzi={hanziOf(view)} sealed={isSealed} faint={!isSealed} fresh={stampSeal} />
@@ -1621,7 +1621,7 @@
   {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) ? 'closed' : 'part'}
   {@const mini = miniLandscape(u.number, ART_W, ART_H, u.level)}
   {@const won = mastered.has(u.id)}
-  {@const offer = !won && canMaster(u.id, sealed, app.settings.unlockAll)}
+  {@const offer = !won && canMaster(u.id, sealed)}
   <!-- links die Rolle als kleines Bild (wie weit sie offen ist), rechts Titel und Stand: so bleibt beides lesbar,
        auch am schmalen Handy und mit großer Schrift. Gemeistert ist das Bild farbig; lässt sie sich meistern, steht
        darunter klein „Meistern“ -->
@@ -1645,7 +1645,10 @@
           ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="xMinYMid slice">{#each mini as sh, i (i)}<path class="mini-{sh.c}" d={sh.d} />{/each}</svg></span
         >
         <span class="row-rod"></span>
-        <span class="row-rest"></span>
+        <!-- der Rest der Rolle blass statt leer, damit es nicht wie ein Ladeplatzhalter aussieht -->
+        <span class="row-rest"
+          ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="xMaxYMid slice">{#each mini as sh, i (i)}<path class="mini-{sh.c}" d={sh.d} />{/each}</svg></span
+        >
       {:else}
         <span class="cyl"
           ><span class="cap-l"></span><span class="silk"
@@ -1678,14 +1681,14 @@
     {@const fertig = (us: PathUnitSteps[]) => us.filter((u) => sealed.has(u.id)).length}
     {#if teile.length}
       {@const g = teile.find((x) => x.teil === shelfTeil) ?? teile[0]}
-      <div class="segmented part-switch" role="group" {@attach glide} aria-label="Teil von HSK {shown}">
+      <div class="segmented part-switch" role="group" {@attach glide} aria-label="Band von HSK {shown}">
         {#each teile as x (x.teil)}
           <button aria-pressed={x.teil === g.teil} onclick={() => (shelfTeil = x.teil!)}
-            >Teil {x.teil}<span class="part-range">Rollen {x.units[0].number}–{x.units[x.units.length - 1].number}</span></button
+            >Band {x.teil}<span class="part-range">Rollen {x.units[0].number}–{x.units[x.units.length - 1].number}</span></button
           >
         {/each}
       </div>
-      <p class="muted small shelf-sub">HSK {shown} · Teil {g.teil} · {fertig(g.units)} von {g.units.length} fertig</p>
+      <p class="muted small shelf-sub">HSK {shown} · Band {g.teil} · {fertig(g.units)} von {g.units.length} fertig</p>
       <div class="rlist">
         {#each g.units as u (u.id)}{@render rollRow(u)}{/each}
       </div>
@@ -1762,7 +1765,7 @@
 {#if overview}
   {@const u = overview}
   {@const o = unitOverview(u.steps, done, data.words, data.grammar)}
-  <Popup title="Einheit {u.number} · {u.title}" sheet onclose={() => (overview = null)}>
+  <Popup title="Rolle {u.number} · {u.title}" sheet onclose={() => (overview = null)}>
     <!-- kurz: Umfang, was man lernt, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
     <div class="tint {unitHue(u.number, u.level)}">
       <div class="ov-facts"><Facts list={o.facts} /></div>
@@ -1783,7 +1786,7 @@
     <div class="tint {unitHue(u.number, u.level)}">
       <p class="jump-target">
         <span class="jump-icon" aria-hidden="true"><Icon name="jump" size={26} /></span>
-        <span><strong>{u.title}</strong><br /><span class="muted small">Einheit {u.number} · HSK {u.level} · noch gesperrt</span></span>
+        <span><strong>{u.title}</strong><br /><span class="muted small">Rolle {u.number} · HSK {u.level} · noch gesperrt</span></span>
       </p>
       {#if skipped.length}
         <p class="jump-skip">
@@ -3554,12 +3557,21 @@
     background: linear-gradient(90deg, #3e2414, #8a5a35 45%, #4a2a16);
   }
   .row-rest {
+    position: relative;
     flex: 1;
     align-self: center;
     height: 36px;
     margin-left: 4px;
-    border: 1.5px dashed var(--line);
-    border-radius: 4px;
+    overflow: hidden;
+    border-radius: 2px;
+    opacity: 0.28;
+    filter: grayscale(0.6);
+  }
+  .row-rest svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
   }
   .cyl {
     flex: 1;

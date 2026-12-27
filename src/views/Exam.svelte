@@ -1177,7 +1177,7 @@
     {:else if phase === 'start'}
       <section class="start-page">
         <span class="badge-icon" aria-hidden="true"><Icon name="trophy" size={36} /></span>
-        <h1>{name} HSK {level}{lesson && isMidTest(lesson) ? ' · Teil 1' : ''}</h1>
+        <h1>{name} HSK {level}{lesson && isMidTest(lesson) ? ' · Band 1' : ''}</h1>
         <!-- das Wichtigste in drei Sätzen; wie die Teile im Einzelnen laufen, steht aufgeklappt darunter -->
         <ul class="facts core">
           <li>
@@ -1194,7 +1194,7 @@
           <summary>Wie läuft der Test ab?</summary>
           <ul class="facts">
             <li>
-              Das ist keine normale Lektion, sondern eine Prüfung über alles aus {lesson && isMidTest(lesson) ? `Teil 1 von HSK ${level}` : `HSK ${level}`}: Aufgabenformen, Reihenfolge und Zeit
+              Das ist keine normale Lektion, sondern eine Prüfung über alles aus {lesson && isMidTest(lesson) ? `Band 1 von HSK ${level}` : `HSK ${level}`}: Aufgabenformen, Reihenfolge und Zeit
               wie im Original, mit {num(layout.parts.length)} Teilen zu {partSizesText} Aufgaben.{hasForm('hearWord') || hasForm('hearMatch') || hasForm('readMatch')
                 ? ' Wo die Prüfung Fotos zeigt, wählst du hier Wörter in Zeichen.'
                 : ''}

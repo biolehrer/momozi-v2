@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { MemoryItem } from '../memory'
 import {
+  hearOptionPinyin,
   AUTO_AFTER_LESSONS,
   autoStatus,
   autoStatusShort,
@@ -177,5 +178,19 @@ describe('writePromptPinyin', () => {
 
   it('zeigt es ohne eigene Aufnahme immer, auch bei „Aus“', () => {
     expect(writePromptPinyin(false, '龙卷风|long2 juan3 feng1', false)).toBe(true)
+  })
+})
+
+describe('Antworten bei „Was hörst du?“', () => {
+  const neu = () => true
+  it('ab HSK 4 nur Zeichen, außer bei „Immer“', () => {
+    expect(hearOptionPinyin(neu, '傍晚|bang4 wan3', 4)).toBe(false)
+    expect(hearOptionPinyin(neu, '年初|nian2 chu1', 5)).toBe(false)
+    expect(hearOptionPinyin(true, '年初|nian2 chu1', 5)).toBe(true)
+  })
+  it('darunter wie beim gefragten Wort', () => {
+    expect(hearOptionPinyin(neu, '电脑|dian4 nao3', 1)).toBe(true)
+    expect(hearOptionPinyin(() => false, '电脑|dian4 nao3', 1)).toBe(false)
+    expect(hearOptionPinyin(neu, '王|wang2', undefined)).toBe(true)
   })
 })

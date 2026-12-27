@@ -705,7 +705,7 @@
         streakStarted: !before,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
         unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), node.id) ?? undefined) : undefined,
-        note: helped.length ? `${helped.length === 1 ? 'Eine Worthilfe zählt' : `${helped.length} Worthilfen zählen`} als Fehler.` : undefined,
+        note: helped.length ? `${helped.length === 1 ? 'Ein Wort' : `${helped.length} Wörter`} nachgeschlagen, ${helped.length === 1 ? 'es kommt' : 'sie kommen'} in die Wiederholung.` : undefined,
         extra: { label: 'Text mit Übersetzung lesen', go: review },
       }
       toTop()
@@ -1130,7 +1130,7 @@
               <Icon name="search" size={20} />
               <span>
                 Unbekanntes Wort? Tippe darauf, {anyMissing ? 'erst für das Pinyin, dann für die Bedeutung' : 'um die Bedeutung zu sehen'}.
-                Höchstens {helps} Bedeutungen, jede zählt als Fehler.
+                Höchstens {helps} Bedeutungen, sie kommen danach in die Wiederholung.
               </span>
             </li>
           {/if}

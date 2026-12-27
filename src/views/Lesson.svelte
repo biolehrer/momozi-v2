@@ -625,11 +625,11 @@
       : training
         ? `Training: ${lessonRange(trained) || 'gemischt'}`
         : unitTraining
-          ? `Training: Einheit ${unitTraining.number} · ${unitTraining.title}`
+          ? `Training: Rolle ${unitTraining.number} · ${unitTraining.title}`
           : isPlacement
             ? 'Einstufungstest'
             : masteryUnit
-              ? `Meisterprüfung: Einheit ${masteryUnit.number} · ${masteryUnit.title}`
+              ? `Meisterprüfung: Rolle ${masteryUnit.number} · ${masteryUnit.title}`
               : isGrammar
                 ? `${rule ? insertKind(rule.title).label : 'Grammatik'} üben${rule ? `: ${insertKind(rule.title).title}` : ''}`
                 : 'Wiederholen'
@@ -821,7 +821,7 @@
       />
     {:else if isPlacement && !goal}
       <div class="empty">
-        <p>Diese Einheit gibt es nicht (mehr).</p>
+        <p>Diese Rolle gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if isGrammar && !ruleSrc}

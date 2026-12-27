@@ -4,7 +4,7 @@
 // Eine Lektion besteht aus Teilen (content.ts, partsOf), kurzen Einheiten, die man einzeln durchläuft. Jeder Teil ist
 // auf eine Richtzeit ausgelegt (PART_SECONDS, etwa 6 Minuten bei gemütlichem Tempo, geschätzt je Übungsart).
 // Ein Teil einer neuen Lektion („neu“):
-//   1. neue Wörter in Dreiergruppen: vorstellen, dann gleich abfragen (Bedeutung, Hören, Zeichen im Wechsel); ein Wort
+//   1. neue Wörter in Zweiergruppen: vorstellen, dann gleich abfragen (Bedeutung, Hören, Zeichen im Wechsel); ein Wort
 //      aus bekannten Zeichen errät man vor seiner Karte (Wörter erschließen, infer.ts)
 //   2. Paare finden mit den neuen Wörtern
 //   3. je Grammatikpunkt (auch Kultur-Einschübe): erklären, dann gleich seine Lernsätze aus Bausteinen bauen, erst
@@ -178,7 +178,8 @@ const WORD_OPTIONS = 4
 const TRANSLATE_OPTIONS = 4
 /** Ablenker beim Satzbau nach der Übersetzung bzw. nach dem Gehörten (höchstens; distractors.ts begrenzt die Bausteine) */
 export const TILE_DISTRACTORS = { de: 3, audio: 2 } as const
-const GROUP = 3
+/** neue Wörter je Gruppe: nach höchstens zwei Karten kommt eine Abfrage, sonst wird aus Lernen Durchblättern */
+const GROUP = 2
 const PAIRS_MAX = 5
 const NONE: ReviewSet = { words: [], sentences: [] }
 
@@ -792,11 +793,14 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
 
   // 1. Wörter in Gruppen: erst vorstellen, dann gleich abfragen (Namen nur vorstellen), mit Ablenkern aus Bekanntem
   //    und schon Gezeigtem (introChoice)
+  //    Ganz am Anfang (noch kein Wort bekannt) ist die erste Gruppe ein Wort größer, damit die Abfrage drei Antworten
+  //    aus Gezeigtem hat (INTRO_OPTIONS_MIN)
   const modeOf = new Map<string, number>()
-  for (let g = 0; g < words.length; g += GROUP) {
-    const group = words.slice(g, g + GROUP)
-    const seen = new Set(words.slice(0, g + GROUP))
-    const ahead = new Set(words.slice(g + GROUP))
+  const knownBefore = ctx.wordPool.some((k) => !words.includes(k) && !!ctx.isKnown?.(k))
+  for (let g = 0, size = knownBefore ? GROUP : INTRO_OPTIONS_MIN; g < words.length; g += size, size = GROUP) {
+    const group = words.slice(g, g + size)
+    const seen = new Set(words.slice(0, g + size))
+    const ahead = new Set(words.slice(g + size))
     for (const k of group) {
       // aus bekannten Zeichen: erst raten, was es heißt, dann die Karte
       const guess = ctx.infer?.(k)

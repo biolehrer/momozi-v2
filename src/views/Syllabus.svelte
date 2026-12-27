@@ -41,7 +41,7 @@
   import { paintVisible } from '../lib/paint-visible'
 
   const data = course.data!
-  const levels = syllabus(data.path, data.levels, data.words, data.grammar)
+  const levels = syllabus(data.path, data.levels, data.words, data.grammar, (k) => data.wordLevel.get(k))
   const shown = levels.filter((l) => l.units.length)
   /** Stufen ohne Lektionen */
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
@@ -92,7 +92,7 @@
 
 <div class="page no-dock">
   <p class="intro">
-    Was in welcher Einheit und Lektion drankommt, in der Reihenfolge der HSK-Stufen. Eine Lektion zeigt aufgeklappt Ziel,
+    Was in welcher Rolle und Lektion drankommt, in der Reihenfolge der HSK-Stufen. Eine Lektion zeigt aufgeklappt Ziel,
     Szene, neue Wörter und Grammatik; ein Tipp auf einen Grammatikpunkt öffnet seine ganze Erklärung.
   </p>
   <p class="muted small note">
@@ -112,9 +112,11 @@
     </div>
     <p class="muted small level-facts">
       <Facts list={[
-        count(lv.units.length, 'Einheit', 'Einheiten'),
+        count(lv.units.length, 'Rolle', 'Rollen'),
         count(lv.lessons, 'Lektion', 'Lektionen'),
-        count(lv.words, 'neues Wort', 'neue Wörter'),
+        lv.hsk && lv.hsk < lv.words
+          ? `${count(lv.hsk, 'HSK-Wort', 'HSK-Wörter')} und ${count(lv.words - lv.hsk, 'Zusatzwort', 'Zusatzwörter')}`
+          : count(lv.words, 'neues Wort', 'neue Wörter'),
         count(lv.grammar, 'Grammatikpunkt', 'Grammatikpunkte'),
         ...(lv.culture ? [count(lv.culture, 'Kultur-Einschub', 'Kultur-Einschübe')] : []),
         ...(lv.contrast ? [count(lv.contrast, 'Gegenüberstellung', 'Gegenüberstellungen')] : []),
@@ -123,7 +125,7 @@
     {#each lv.parts.length ? lv.parts : [undefined] as part (part?.teil ?? 0)}
     {#if part}
       <div class="part-head">
-        <h3>Teil {part.teil}<span class="muted small">Einheit {part.from}–{part.to}</span></h3>
+        <h3>Band {part.teil}<span class="muted small">Rollen {part.from}–{part.to}</span></h3>
         <p class="muted small"><Facts list={[count(part.lessons, 'Lektion', 'Lektionen'), count(part.words, 'neues Wort', 'neue Wörter')]} /></p>
       </div>
     {/if}
@@ -135,7 +137,7 @@
               >{#if isIconName(u.icon)}<Icon name={u.icon} size={22} />{:else}{u.number}{/if}</span
             >
             <span class="grow">
-              <span class="kicker">Einheit {u.number}</span>
+              <span class="kicker">Rolle {u.number}</span>
               <span class="unit-title">{u.title}</span>
               <span class="muted small block"><Facts list={u.facts} /></span>
             </span>
@@ -196,7 +198,7 @@
                           {@const level = data.wordLevel.get(k)}
                           <tr>
                             <td class="word"
-                              ><span class="py"><Pinyin tip s={w.s} n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></td
+                              ><span class="py"><Pinyin dict s={w.s} n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></td
                             >
                             <td class="de">{w.m}{#if level !== l.level}{' '}<span class="badge">{levelBadge(level, l.level)}</span>{/if}</td>
                           </tr>
