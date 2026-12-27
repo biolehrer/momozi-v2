@@ -42,6 +42,8 @@ import {
   typedLines,
   joinTyped,
   hasExample,
+  partNumber,
+  partNumbers,
   EXAM_TEXT_WRONG_MAX,
   groupAt,
   talkOf,
@@ -895,5 +897,27 @@ describe('Zwischentest nach Teil 1 (ab HSK 5)', () => {
     expect(end.readCloze!.map((s) => s.id)).toEqual(['b'])
     expect(end.readOrder!.map((s) => s.id)).toEqual(['c'])
     expect(end.level).toBe(5)
+  })
+})
+
+describe('Abschlusstest HSK 6', () => {
+  const L6 = EXAM_LAYOUTS[6]
+  const tasks = examTasks(L6)
+
+  it('wie im Musterheft: 82 Aufgaben, Hören 40, Lesen 40, Schreiben 2', () => {
+    expect(L6.parts.map((p) => `${p.form} ${partSize(p)}`)).toEqual(['hearQuestion 28', 'hearTalk 12', 'readCloze 10', 'readFill 10', 'readText 20', 'writeText 2'])
+    expect(tasks).toHaveLength(82)
+    expect(sectionRange(L6, 'hoeren')).toEqual({ start: 0, end: 40 })
+    expect(sectionRange(L6, 'lesen')).toEqual({ start: 40, end: 80 })
+    expect(sectionRange(L6, 'schreiben')).toEqual({ start: 80, end: 82 })
+    expect(readTime(L6)).toBe(85 * 60_000)
+  })
+
+  it('Hören 1 und 2 sind eine Form in drei Blöcken, jeder Block mit der Nummer seines Prüfungsteils', () => {
+    const hq = L6.parts[0]
+    expect([0, 1, 2].map((b) => partNumber(hq, b))).toEqual([1, 2, 2])
+    expect(partNumbers(hq)).toBe('1 und 2')
+    expect(partNumbers(L6.parts[1])).toBe('3')
+    expect(partNumber(L6.parts[1], 0)).toBe(3)
   })
 })

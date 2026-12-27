@@ -30,6 +30,7 @@
     examLayout,
     examNeeded,
     examTasks,
+    partNumbers,
     readTime,
     sectionsOf,
   } from '../lib/exam'
@@ -173,7 +174,7 @@
                       {#each ex.sections as sec (sec.id)}
                         <li>
                           <span class="g-title">{SECTION_NAMES[sec.id]} · {count(sec.tasks, 'Aufgabe', 'Aufgaben')}</span>
-                          <span class="muted small">{sec.parts.map((p) => `Teil ${p.number}: ${p.name}`).join(', ')}</span>
+                          <span class="muted small">{sec.parts.map((p) => `Teil ${partNumbers(p)}: ${p.name}`).join(', ')}</span>
                         </li>
                       {/each}
                     </ul>

@@ -39,6 +39,8 @@
   import TypeSentence from '../components/exam/TypeSentence.svelte'
   import {
     LETTERS,
+    partNumber,
+    partNumbers,
     EXAM_ANSWER_TIME,
     EXAM_HEAR_PAUSE,
     EXAM_HEAR_PLAYS,
@@ -165,7 +167,8 @@
       const s = setById(file, 'hearQuestion', set)
       const it = item === 'example' ? s?.example : s?.items[item]
       const say = it?.say ?? (review && s && item !== 'example' ? sayOf(s.items, item) : undefined)
-      return it ? (say ? [say, it.ask] : [it.ask]) : []
+      // HSK 6 Hören 1: ohne Frage, man wählt die passende Aussage
+      return it ? [say, it.ask].filter((l): l is HeardLine => !!l) : []
     }
     if (form === 'hearTalk') {
       const s = setById(file, 'hearTalk', set)
@@ -976,7 +979,7 @@
   {@const p = partOf(t.form)}
   {@const id = sets[t.slot]}
   <li class="miss" class:ok={isRight(file, sets, t, given)}>
-    <span class="miss-kind">Aufgabe {i + 1} · {SECTION_NAMES[p.section]} {p.number}</span>
+    <span class="miss-kind">Aufgabe {i + 1} · {SECTION_NAMES[p.section]} {partNumber(p, t.block)}</span>
     {#if isHearForm(t.form)}
       {@const lines = heardLines(t.form, id, t.item, true)}
       {@const key = `r:${i}`}
@@ -1272,7 +1275,7 @@
               {@const info = partOf(p.form)}
               <li class="sub">
                 <span class="name">
-                  <span class="title">Teil {info.number} · {info.name}</span>
+                  <span class="title">Teil {partNumbers(info)} · {info.name}</span>
                   <span class="bar" aria-hidden="true"><span style="width: {(100 * p.correct) / p.total}%"></span></span>
                 </span>
                 <span class="count">{p.correct}/{p.total}</span>
@@ -1347,7 +1350,7 @@
             </div>
           {/if}
           <p class="kicker">
-            {sectionOf(pt.form)} · Teil {p.number}{p.blocks > 1 && shared(p.form)
+            {sectionOf(pt.form)} · Teil {partNumber(p, pt.block)}{p.blocks > 1 && shared(p.form)
               ? `, Aufgaben ${blockStart(p, pt.block) + 1} bis ${blockStart(p, pt.block) + blockSize(p, pt.block)}`
               : ''}
           </p>
@@ -1365,7 +1368,7 @@
       </section>
     {:else if phase === 'run' && attempt && task && part}
       <p class="where">
-        <span class="part">{SECTION_NAMES[part.section]} · Teil {part.number}</span>
+        <span class="part">{SECTION_NAMES[part.section]} · Teil {partNumber(part, task.block)}</span>
         {#if !inHoeren(at) && hasExample(task.form)}
           <button class="link" onclick={() => (showExample = true)}>Beispiel</button>
         {/if}
@@ -1663,7 +1666,7 @@
 {/if}
 
 {#if showExample && attempt && task}
-  <Popup title="{sectionOf(task.form)} · Teil {partOf(task.form).number}" onclose={() => (showExample = false)}>
+  <Popup title="{sectionOf(task.form)} · Teil {partNumber(partOf(task.form), task.block)}" onclose={() => (showExample = false)}>
     <p class="ask">{partOf(task.form).info}</p>
     {@render example(task)}
   </Popup>

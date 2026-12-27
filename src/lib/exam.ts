@@ -36,6 +36,14 @@
 //     oder vier Fragen. Schreiben ist in der Prüfung eine Geschichte zu vier Bildern (mindestens 100 Zeichen) und ein
 //     Aufsatz (mindestens 200 Zeichen); hier sind es zwei längere deutsche Texte zum Tippen wie in HSK 4 (writeText in
 //     zwei Blöcken), je länger der Text, desto mehr Sätze dürfen falsch sein (textWrongMax).
+//   - HSK 6: 82 Aufgaben, Hören (40, etwa 30 Minuten), Lesen (40 in 40 Minuten) und Schreiben (2 in 45 Minuten), A–D.
+//     Hören 1: acht kurze Texte ohne Frage, man wählt die Aussage, die zum Gehörten passt (hearQuestion ohne `ask`);
+//     Hören 2: fünf längere Texte mit je vier Fragen; beide Teile sind hier eine Form in drei Blöcken (Teilnummer je
+//     Block in `numbers`). Hören 3: drei lange Gespräche mit je vier Fragen. Lesen 1: Lückentexte mit vier Wörtern je
+//     Lücke (readCloze, zwei Texte zu fünf Lücken); Lesen 2: Lückentexte mit sechs Sätzen für fünf Lücken, einer bleibt
+//     übrig (readFill mit `spare`); Lesen 3: fünf Texte mit je vier Fragen. Schreiben ist in der Prüfung ein praktischer
+//     Text wie eine Anzeige (mindestens 150 Zeichen) und ein Aufsatz zu einer Streitfrage (mindestens 300 Zeichen); hier
+//     zwei längere deutsche Texte zum Tippen wie in HSK 5.
 //   Ab HSK 5 hat jeder Block drei Aufgabensätze, und ein Versuch nimmt nach Möglichkeit keinen der letzten zwei
 //   Versuche (pickSets): So bringt auch der dritte Versuch Neues.
 //   Eine Stufe in zwei Teilen (ab HSK 5, Unit.teil) hat am Ende von Teil 1 einen Zwischentest: derselbe Aufbau, aber
@@ -127,6 +135,12 @@ export interface ExamPart {
    * weiteren nicht (`say`, `text` oder `lines` fehlen). Ohne Angabe hat jede Aufgabe ihren eigenen Text
    */
   groups?: readonly (readonly [min: number, max: number] | undefined)[]
+  /** Nummer des Teils in der Prüfung je Block, wo ein Teil hier zwei der Prüfung zusammenfasst (HSK 6 Hören 1 und 2) */
+  numbers?: readonly number[]
+  /** Blöcke ohne Frage (Stelle = Block, true): man wählt die Aussage, die zum Gehörten passt (HSK 6 Hören 1) */
+  noAsk?: readonly (boolean | undefined)[]
+  /** Wahlen, die übrig bleiben (HSK 6 Lesen 2: sechs Sätze für fünf Lücken) */
+  spare?: number
   /** Text schreiben, je Block: so viele Sätze und mindestens so viele Zeichen wie der Aufsatz der Prüfung */
   texts?: readonly { sentences: readonly [min: number, max: number]; han: number }[]
 }
@@ -502,7 +516,103 @@ export const EXAM_LAYOUTS: Readonly<Record<number, ExamLayout>> = {
       },
     ],
   },
+  6: {
+    level: 6,
+    minutes: 115,
+    timedMinutes: 85,
+    parts: [
+      {
+        ...PARTS.hearQuestion,
+        number: 1,
+        numbers: [1, 2, 2],
+        name: 'Texte und Fragen',
+        info: 'Du hörst einen kurzen Text. Welche Aussage von A bis D passt dazu? Eine Frage kommt nicht.',
+        choices: 4,
+        blocks: 3,
+        sizes: [8, 12, 8],
+        byBlock: true,
+        noAsk: [true],
+        groups: [undefined, [4, 4], [4, 4]],
+        blockInfo: [
+          undefined,
+          'Teil 2: Jetzt kommen längere Texte, zu jedem hörst du vier Fragen nacheinander. Die Antworten zu den weiteren Fragen siehst du schon, während du den Text hörst.',
+          'Noch zwei längere Texte mit je vier Fragen.',
+        ],
+      },
+      {
+        form: 'hearTalk',
+        section: 'hoeren',
+        number: 3,
+        name: 'Lange Gespräche',
+        info: 'Du hörst ein längeres Gespräch und danach vier Fragen dazu. Wähle jeweils von A bis D. Die Antworten zu den weiteren Fragen siehst du schon, während du das Gespräch hörst.',
+        choices: 4,
+        blocks: 1,
+        sizes: [12],
+        groups: [[4, 4]],
+      },
+      {
+        form: 'readCloze',
+        section: 'lesen',
+        number: 1,
+        name: 'Lückentext',
+        info: 'In einem Text fehlen Wörter. Wähle für jede Lücke von A bis D das Wort, das hineingehört.',
+        choices: 4,
+        blocks: 2,
+        sizes: [5, 5],
+      },
+      {
+        form: 'readFill',
+        section: 'lesen',
+        number: 2,
+        name: 'Sätze im Text',
+        info: 'In einem Text fehlen fünf Sätze. Welcher von A bis F gehört in welche Lücke? Jeder passt höchstens einmal, einer bleibt übrig.',
+        choices: 6,
+        blocks: 2,
+        sizes: [5, 5],
+        spare: 1,
+        blockInfo: [undefined, 'Jetzt kommt ein zweiter Text mit fünf Lücken und sechs Sätzen von A bis F.'],
+      },
+      {
+        ...PARTS.readText,
+        number: 3,
+        name: 'Lange Texte',
+        info: 'Du liest einen längeren Text und beantwortest vier Fragen mit ★ dazu. Wähle von A bis D.',
+        choices: 4,
+        blocks: 2,
+        sizes: [12, 8],
+        groups: [
+          [4, 4],
+          [4, 4],
+        ],
+      },
+      {
+        form: 'writeText',
+        section: 'schreiben',
+        number: 1,
+        name: 'Texte schreiben',
+        info: 'Schreib den deutschen Text auf Chinesisch, Satz für Satz mit der Pinyin-Tastatur. Er zählt als richtig, wenn höchstens einer von fünf Sätzen nicht stimmt. In der Prüfung schreibst du hier einen praktischen Text wie eine Anzeige mit mindestens 150 Zeichen.',
+        choices: 0,
+        blocks: 2,
+        sizes: [1, 1],
+        byBlock: true,
+        texts: [
+          { sentences: [8, 12], han: 150 },
+          { sentences: [14, 20], han: 300 },
+        ],
+        blockInfo: [
+          undefined,
+          'Jetzt kommt ein Aufsatz zu einer Streitfrage. Auch er zählt als richtig, wenn höchstens einer von fünf Sätzen nicht stimmt. In der Prüfung schreibst du hier einen Aufsatz mit mindestens 300 Zeichen.',
+        ],
+      },
+    ],
+  },
 }
+
+/** Nummer des Prüfungsteils, zu dem Block `block` (ab 0) eines Teils gehört */
+export const partNumber = (p: ExamPart, block: number): number => p.numbers?.[block] ?? p.number
+
+/** Nummern der Prüfungsteile eines Teils als Text („1“, „1 und 2“) */
+export const partNumbers = (p: ExamPart): string => [...new Set(p.numbers ?? [p.number])].join(' und ')
 
 /** Aufbau des Abschlusstests einer Stufe; undefined, wenn es für sie noch keinen gibt */
 export function examLayout(level: number): ExamLayout | undefined {

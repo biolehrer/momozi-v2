@@ -424,11 +424,12 @@ export interface ExamHearMatch {
 /**
  * Hören Teil 4: eine kurze Aussage hören, dann die Frage dazu („问：…“), die Antwort aus drei wählen (HSK 4: vier). Ohne
  * `say`: weitere Frage zum Text der Aufgabe davor (HSK 4 Hören 2, zweiter Block: ein längerer Text mit zwei Fragen;
- * HSK 5 Hören 2: jeder Text mit zwei oder drei)
+ * HSK 5 Hören 2: jeder Text mit zwei oder drei; HSK 6 Hören 2: mit vier). Ohne `ask` (HSK 6 Hören 1, ExamPart.noAsk):
+ * keine Frage, die Wahlen sind Aussagen, und die passende ist richtig
  */
 export interface ExamHearQuestion {
   say?: HeardLine
-  ask: HeardLine
+  ask?: HeardLine
   options: TextLine[]
   answer: number
 }

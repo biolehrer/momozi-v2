@@ -56,7 +56,7 @@ describe('Umfang der Texte je Stufe', () => {
     expect(textShape(4, 'geschichte').lines[0]).toBeGreaterThan(textShape(3, 'geschichte').lines[0])
     expect(textShape(4, 'podcast').han![0]).toBeGreaterThan(textShape(3, 'podcast').han![1])
     expect(wordHelps(4)).toBe(6)
-    expect(textShape(6, 'gespraech')).toEqual(textShape(5, 'gespraech'))
+    expect(textShape(7, 'gespraech')).toEqual(textShape(6, 'gespraech'))
     expect(wordHelps(undefined)).toBe(3)
   })
 
@@ -168,5 +168,24 @@ describe('Umfang in HSK 5', () => {
       '3 Absätze (Geschichte in HSK 5: 4 bis 5; para an der ersten Zeile jedes weiteren)',
     ])
     expect(checkZhQuestions(story4, 'geschichte', 5)[0]).toContain('2 Fragen auf Chinesisch (type zh), in HSK 5 genau 3 je Text')
+  })
+})
+
+describe('Umfang in HSK 6', () => {
+  it('schließt an HSK 5 an: 20 Zeilen mit 600 Zeichen in fünf Absätzen und vier Fragen auf Chinesisch', () => {
+    const story6 = {
+      lines: lines('h6-st01', 20, 30, [4, 8, 12, 16]),
+      questions: [...q(7), zh({ at: 'h6-st01-03' }), zh({ from: 'h6-st01-05', at: 'h6-st01-08' }), zh({ at: 'h6-st01-14' }), zh({ at: 'h6-st01-18' })],
+    }
+    expect(checkTextSize(story6, 'geschichte', 6)).toEqual([])
+    expect(checkZhQuestions(story6, 'geschichte', 6)).toEqual([])
+    expect(wordHelps(6)).toBe(8)
+    // eine Geschichte vom unteren Rand von HSK 5 ist zu kurz
+    const story5 = { lines: lines('h6-st02', 16, 30, [4, 8, 12]), questions: [...q(7)] }
+    expect(checkTextSize(story5, 'geschichte', 6)).toEqual([
+      '16 Zeilen (Geschichte in HSK 6: 18 bis 26)',
+      '480 Schriftzeichen ohne Satzzeichen (Geschichte in HSK 6: 560 bis 850)',
+      '4 Absätze (Geschichte in HSK 6: 5 bis 6; para an der ersten Zeile jedes weiteren)',
+    ])
   })
 })
