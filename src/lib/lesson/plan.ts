@@ -63,6 +63,8 @@ export interface PlanContext {
   wordPool: string[]
   /** Hat man das Wort schon gelernt? Gelernte Wörter sind bessere Ablenker (wordOptions); ohne: alle gleich */
   isKnown?: (key: string) => boolean
+  /** Wort derselben Lektion? Unter den gelernten die besten Ablenker (wordOptions) */
+  isNear?: (key: string) => boolean
   /** bekannte Wörter für Satzbausteine (nur Gelerntes, damit Ablenker lesbar sind), kürzlich gelernte zuerst; ohne Namen */
   tilePool: string[]
   /** bekannte Sätze für Übersetzungs-Ablenker, bevorzugte zuerst */
@@ -192,7 +194,7 @@ export function canBuild(s: Pick<Sentence, 'words'>): boolean {
 
 function wordChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: PlanContext): Exercise {
   const m = mode === 'audio-zh' && !ctx.wordAudio(key) ? 'de-zh' : mode
-  return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng, m, ctx.isKnown) }
+  return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng, m, ctx.isKnown, ctx.isNear) }
 }
 
 /** so viele Antworten hat eine Wortabfrage gleich nach der Vorstellung mindestens (introChoice) */
@@ -207,7 +209,8 @@ const INTRO_OPTIONS_MIN = 3
 function introChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: PlanContext, seen: ReadonlySet<string>, ahead: ReadonlySet<string>): Exercise {
   const pool = ctx.wordPool.filter((k) => !ahead.has(k))
   const familiar = pool.filter((k) => seen.has(k) || !!ctx.isKnown?.(k))
-  const ex = wordChoice(key, mode, { ...ctx, wordPool: familiar })
+  // gerade gesehene Wörter des Teils zählen hier wie gelernte, damit sie vor beliebigen bekannten kommen (isNear)
+  const ex = wordChoice(key, mode, { ...ctx, wordPool: familiar, isKnown: (k) => seen.has(k) || !!ctx.isKnown?.(k) })
   return ex.kind === 'word-choice' && ex.options.length >= INTRO_OPTIONS_MIN ? ex : wordChoice(key, mode, { ...ctx, wordPool: pool })
 }
 

@@ -243,6 +243,18 @@ describe('Ablenker', () => {
       expect(opts).toContain('near')
     }
   })
+  it('Übersetzungen: die übrigen Ablenker ähnlich lang wie der Satz', () => {
+    const S = (id: string, zh: string, de: string): [string, Sentence] => [id, { id, zh, words: [`${zh}|x`], spoken: '', de }]
+    const more = new Map<string, Sentence>([
+      S('t', '今天很冷。', 'Heute ist es kalt.'),
+      ...['a', 'b', 'c', 'd', 'e', 'f'].map((x, i) => S(x, '这半年浩然的公司特别忙，他每天都很晚才回家。', `Langer Satz ${i}`)),
+      ...['k', 'l', 'm'].map((x, i) => S(x, '明天不忙。', `Kurzer Satz ${i}`)),
+    ])
+    for (let seed = 1; seed < 10; seed++) {
+      const opts = translationOptions(more.get('t')!, [...more.keys()].filter((k) => k !== 't'), (id) => more.get(id), 4, makeRng(seed))
+      expect(opts.filter((id) => ['k', 'l', 'm'].includes(id))).toHaveLength(3)
+    }
+  })
   it('Übersetzungen beim Hören: kein Satz, der genau so klingt (他/她)', () => {
     const S = (id: string, zh: string, words: string[], spoken: string, de: string): [string, Sentence] => [id, { id, zh, words, spoken, de }]
     const more = new Map<string, Sentence>([

@@ -1182,7 +1182,7 @@
         <ul class="facts core">
           <li>
             <strong>{tasks.length} Aufgaben</strong> wie in der offiziellen HSK-Prüfung{level > OFFICIAL_PINYIN_MAX_LEVEL ? ', dort ganz ohne Pinyin' : ''}, erst
-            Hören, dann {writing ? 'Lesen und Schreiben' : 'Lesen'}.
+            Hören, dann {writing ? 'Lesen und Schreiben' : 'Lesen'}. Plane etwa <strong>{layout.minutes} Minuten</strong> ein.
           </li>
           <li>
             Das Hören läuft von selbst weiter, am besten mit Kopfhörern und am Stück. Auf iPhone und iPad klingt es auch bei

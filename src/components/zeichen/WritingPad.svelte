@@ -33,6 +33,7 @@
     givenAfter,
     oncomplete,
     onerror,
+    ontrace,
   }: {
     char: string
     mode: Mode
@@ -48,6 +49,8 @@
     givenAfter?: number
     oncomplete?: (r: { mistakes: number; hinted: boolean; tips: number; given: number }) => void
     onerror?: () => void
+    /** mode "learn": die Vorführung ist vorbei, jetzt wird nachgezeichnet */
+    ontrace?: () => void
   } = $props()
 
   let wrap: HTMLDivElement
@@ -232,6 +235,7 @@
           if (destroyed || !writer) return
           writer.hideCharacter()
           startQuiz(true)
+          ontrace?.()
         }, 450)
       },
     })

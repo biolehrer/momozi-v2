@@ -48,7 +48,7 @@
   import type { MomoHintId } from '../../lib/momo/hints'
   import { isFlagged, setMark } from '../../lib/zeichen/marks.svelte'
   import { comebacks as comebacksOf, type Comeback } from '../../lib/zeichen/comeback'
-  import { dropSecond, requeue, requeueNear, schedules } from '../../lib/zeichen/order'
+  import { dropSecond, dropSkipped, requeue, requeueNear, schedules } from '../../lib/zeichen/order'
   import { dayString } from '../../lib/zeichen/plan'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
   import { hasOwnAudio, preloadWords } from '../../lib/zeichen/speech'
@@ -104,7 +104,11 @@
   }
 
   /** Rückgängig: je Schritt der Stand der Runde davor und was in der Datenbank zurückzunehmen ist */
-  type Step = { before: Session; missedKey?: string } & ({ kind: 'rate'; undo: RatingUndo } | { kind: 'learn'; created: string[] })
+  type Step = { before: Session; missedKey?: string } & (
+    | { kind: 'rate'; undo: RatingUndo }
+    | { kind: 'learn'; created: string[] }
+    | { kind: 'skip' }
+  )
   const steps: Step[] = []
   let canUndo = $state(false)
 
@@ -343,11 +347,19 @@
     }
   }
 
-  async function learned() {
+  /** Kennenlern-Karte fertig; nur übersprungen, ohne ein Zeichen nachzuzeichnen: Das Wort bleibt neu (dropSkipped) */
+  async function learned(skipped = false) {
     if (busy || !session || !item) return
     busy = true
     try {
       const before = $state.snapshot(session) as Session
+      if (skipped) {
+        session.items = dropSkipped($state.snapshot(session.items) as SessionItem[], session.index)
+        steps.push({ before, kind: 'skip' })
+        canUndo = true
+        await advance()
+        return
+      }
       const created = await markIntroduced(item.word)
       steps.push({ before, kind: 'learn', created })
       canUndo = true
@@ -370,7 +382,7 @@
     try {
       const step = steps.pop()!
       if (step.kind === 'rate') await undoRating(step.undo)
-      else await undoIntroduced(step.created)
+      else if (step.kind === 'learn') await undoIntroduced(step.created)
       if (step.missedKey) missed.delete(step.missedKey)
       session = step.before
       await persist()

@@ -11,6 +11,7 @@ import {
   orderSession,
   pathGroups,
   PORTION,
+  dropSkipped,
   requeue,
   requeueNear,
   schedules,
@@ -380,5 +381,14 @@ describe('dropSecond und schedules (zweites Schreiben, Übung ohne neue Planung)
     expect(schedules(repeated(a))).toBe(false)
     expect(schedules(second(a))).toBe(false)
     expect(schedules({ kind: 'learn', word: a })).toBe(false)
+  })
+})
+
+describe('dropSkipped', () => {
+  it('nimmt die weiteren Karten des übersprungenen Wortes aus der Runde, die anderen bleiben', () => {
+    const a = w('欧洲')
+    const b = w('好')
+    const items: SessionItem[] = [quiz(b, 'pinyin'), { kind: 'learn', word: a }, quiz(b, 'tone'), quiz(a, 'write'), quiz(a, 'meaning')]
+    expect(dropSkipped(items, 1)).toEqual([quiz(b, 'pinyin'), { kind: 'learn', word: a }, quiz(b, 'tone')])
   })
 })

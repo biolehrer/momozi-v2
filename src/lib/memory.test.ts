@@ -1,3 +1,4 @@
+import { REVIEW_ITEMS } from './lesson/setup'
 import { describe, expect, it } from 'vitest'
 import {
   ASSUMED_PER_DAY,
@@ -152,9 +153,9 @@ describe('Fälliges im Lernpfad', () => {
   })
 
   it('„Erst wiederholen?“ ab DUE_NUDGE fälligen Wörtern und Sätzen zusammen', () => {
-    expect(DUE_NUDGE).toBe(40)
-    expect(tooMuchDue({ words: 20, sentences: 19 })).toBe(false)
-    expect(tooMuchDue({ words: 20, sentences: 20 })).toBe(true)
+    expect(DUE_NUDGE).toBe(REVIEW_ITEMS)
+    expect(tooMuchDue({ words: 10, sentences: 9 })).toBe(false)
+    expect(tooMuchDue({ words: 10, sentences: 10 })).toBe(true)
     expect(tooMuchDue({ words: 0, sentences: 0 })).toBe(false)
   })
 })

@@ -130,6 +130,7 @@ export function wordOptions(
   rng: Rng,
   mode: ChoiceMode = 'zh-de',
   known?: (key: string) => boolean,
+  near?: (key: string) => boolean,
 ): string[] {
   const t = word(target)
   if (!t) return [target]
@@ -141,9 +142,10 @@ export function wordOptions(
   const ordered = [...shuffle(candidates.slice(0, headSize), rng), ...candidates.slice(headSize)]
   const tClass = meaningClass(t.m)
   const affinity = (w: Word | undefined) => (!w ? 0 : mode === 'audio-zh' ? soundAffinity(t, w) : meaningClass(w.m) === tClass ? 1 : 0)
-  // Gelerntes vor Ungelerntem, dann nach Passung (höchstens 2), bei Gleichstand in der Reihenfolge des Vorrats (sort ist
-  // stabil)
-  const score = (k: string) => (known?.(k) ? 10 : 0) + affinity(word(k))
+  // Gelerntes vor Ungelerntem, darunter Wörter derselben Lektion (`near`: 年底 neben 年初 ist eine echte Falle, ein
+  // beliebiges Wort aus einer anderen Stufe nicht), dann nach Passung (höchstens 2), bei Gleichstand in der Reihenfolge
+  // des Vorrats (sort ist stabil)
+  const score = (k: string) => (known?.(k) ? 10 + (near?.(k) ? 3 : 0) : 0) + affinity(word(k))
   const scored = ordered.map((k) => ({ k, a: score(k) })).sort((p, q) => q.a - p.a)
   for (const { k } of scored) {
     if (keys.length >= n - 1) break
@@ -570,6 +572,9 @@ export function sharedWords(a: Pick<Sentence, 'words'>, b: Pick<Sentence, 'words
  * Zhōngguórén“, zwischen „Er ist Chinese.“ und „Sie ist Chinesin.“ ließe sich nur raten. `course`: Sätze des Kurses,
  * aus denen `sentence` liest (nur schneller, gleiches Ergebnis).
  */
+/** so viele Sätze des Vorrats vergleicht translationOptions nach der Länge, bevor es die übrigen Ablenker nimmt */
+const FILL_LOOK = 12
+
 export function translationOptions(
   target: Sentence,
   pool: readonly string[],
@@ -613,9 +618,23 @@ export function translationOptions(
     const shared = s ? Math.min(2, sharedWords(target, s)) : 0
     if (shared > 0) near.push({ id, shared })
   })
-  near.sort((p, q) => q.shared - p.shared)
+  // ähnlich lang wie die Lösung: Ein kurzer Satz zwischen drei langen verrät sich durch seine Länge
+  const len = (id: string) => [...plainHanzi(sentence(id)?.zh ?? '')].length
+  const own = [...plainHanzi(target.zh)].length
+  const gap = (id: string) => Math.abs(len(id) - own) / Math.max(own, 1)
+  near.sort((p, q) => q.shared - p.shared || gap(p.id) - gap(q.id))
   for (const { id } of near) {
     if (out.length >= Math.max(1, n - 2)) break
+    take(id)
+  }
+  // die übrigen aus den ersten passenden des Vorrats, die mit der ähnlichsten Länge zuerst
+  const fill: string[] = []
+  each((id) => {
+    if (fill.length >= FILL_LOOK) return false
+    if (id !== target.id && !out.includes(id)) fill.push(id)
+  })
+  for (const id of fill.sort((p, q) => gap(p) - gap(q))) {
+    if (out.length >= n - 1) break
     take(id)
   }
   each((id) => {
