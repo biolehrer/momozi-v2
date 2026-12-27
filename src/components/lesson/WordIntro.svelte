@@ -275,4 +275,10 @@
     font-size: 0.85rem;
     color: var(--muted);
   }
+  /* iPad und Rechner quer: der Beispielsatz bekommt etwas mehr Größe (22 statt 18 px), weil die Karte dort viel Platz hat */
+  @media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+    .usage-box .usage-ex :global(.zh-inline) {
+      font-size: 1.4rem;
+    }
+  }
 </style>
