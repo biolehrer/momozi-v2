@@ -29,6 +29,7 @@ export const SYNCED_SETTINGS = [
   'pinyin',
   'strokeIntro',
   'zeichenInPath',
+  'reviewZeichen',
 ] as const satisfies readonly (keyof Settings)[]
 export type SyncedSetting = (typeof SYNCED_SETTINGS)[number]
 
@@ -314,7 +315,7 @@ export function readStampedSettings(v: unknown): Lernstand['settings'] {
   const values: Lernstand['settings']['values'] = {}
   if (raw.voice === 'f' || raw.voice === 'm') values.voice = raw.voice
   if (raw.pinyin === 'immer' || raw.pinyin === 'automatisch' || raw.pinyin === 'aus') values.pinyin = raw.pinyin
-  for (const k of ['toneColors', 'strokeIntro', 'zeichenInPath'] as const)
+  for (const k of ['toneColors', 'strokeIntro', 'zeichenInPath', 'reviewZeichen'] as const)
     if (typeof raw[k] === 'boolean') values[k] = raw[k]
   return { values, at: readStamps(v.at, SYNCED_SETTINGS) }
 }

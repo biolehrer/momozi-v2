@@ -105,3 +105,42 @@ export function writeNeed(card: WriteCardState | undefined, now: number): number
 export function writeSchedules(card: WriteCardState | undefined, grade: number, firstTry: boolean, now: number): boolean {
   return firstTry && (!card || card.due <= now || grade === 1)
 }
+
+/** Wiederholen mit Zeichen: höchstens so viele fällige Schreibkarten aus „Zeichen üben“ kommen in eine Runde */
+export const REVIEW_WRITE_MAX = 10
+
+/**
+ * Fällige Schreibkarten aus „Zeichen üben“, die in der Wiederholung vorkommen können (`ok`: Wort im Kurs, kein Name),
+ * die dringendsten zuerst (writeNeed)
+ */
+export function dueWriting(cards: ReadonlyMap<string, WriteCardState>, now: number, ok: (key: string) => boolean): string[] {
+  return [...cards]
+    .filter(([k, c]) => c.due <= now && ok(k))
+    .sort(([, a], [, b]) => writeNeed(b, now) - writeNeed(a, now))
+    .map(([k]) => k)
+}
+
+/**
+ * Wiederholen mit Zeichen (Einstellung reviewZeichen): mischt fällige Schreibkarten als Schreibübungen in die Runde,
+ * gleichmäßig verteilt, damit Wörter und Zeichen sich abwechseln. Wörter, die die Runde schon schreibt, kommen nicht
+ * doppelt.
+ */
+export function mixDueWriting(plan: readonly Exercise[], due: readonly string[], max = REVIEW_WRITE_MAX): Exercise[] {
+  const written = new Set(plan.flatMap((e) => (e.kind === 'write' ? [e.key] : [])))
+  const keys = due.filter((k) => !written.has(k)).slice(0, max)
+  // Stelle im Plan, vor der die i-te Schreibübung steht; grenzt sie an eine andere Schreibübung, rückt sie weiter
+  const isWrite = (j: number) => plan[j]?.kind === 'write'
+  const at: number[] = []
+  for (let i = 0; i < keys.length; i++) {
+    let j = Math.round(((i + 1) * plan.length) / (keys.length + 1))
+    while (j < plan.length && (isWrite(j - 1) || isWrite(j) || (i > 0 && j <= at[i - 1]))) j++
+    at.push(j)
+  }
+  const out: Exercise[] = []
+  let k = 0
+  for (let j = 0; j <= plan.length; j++) {
+    while (k < keys.length && at[k] === j) out.push({ kind: 'write', key: keys[k++] })
+    if (j < plan.length) out.push(plan[j])
+  }
+  return out
+}

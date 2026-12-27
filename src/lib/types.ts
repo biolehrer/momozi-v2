@@ -81,6 +81,11 @@ export interface Settings {
    * lib/content.ts), etwa für alle, die vor allem sprechen und hören lernen wollen; „Zeichen üben“ bleibt. Nicht empfohlen.
    */
   zeichenInPath: boolean
+  /**
+   * „Wiederholen“ mischt die fälligen Schreibkarten aus „Zeichen üben“ mit ein (lib/lesson/writing.ts, mixDueWriting).
+   * Umgeschaltet im Fenster, das sich beim Gedrückthalten der Karte „Wiederholen“ öffnet (views/PracticeHub.svelte).
+   */
+  reviewZeichen: boolean
   /** Tastatur beim Zeichen tippen (components/lesson/TypeWord.svelte): QWERTZ oder QWERTY */
   keyboard: KeyboardLayout
   /** Tempo im Podcast, Tonhöhe bleibt (lib/audio/time-stretch.ts): normal, 0,9 oder 0,75; gewählt im Abspieler */
