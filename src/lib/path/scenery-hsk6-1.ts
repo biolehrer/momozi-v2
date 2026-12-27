@@ -8,6 +8,10 @@ import {
   crescent,
   firecrackers,
   flakes,
+  fullMoon,
+  hutongHouse,
+  steam,
+  stall,
   lanternString,
   bigDrum,
   type InkClass,
@@ -38,7 +42,7 @@ import {
   smooth,
   type Q,
 } from './ink'
-import { bambooGrove, type Bag, emit, pine, put, taihu } from './scenery-hsk1'
+import { bambooGrove, type Bag, bellTower, emit, pine, put, taihu } from './scenery-hsk1'
 import { bikeRider, farPine, snowRoof } from './scenery-hsk2'
 import type { MiniKit } from './scenery-hsk4'
 import { scaled } from './scenery-hsk5-1'
@@ -1428,12 +1432,241 @@ function yangge(c: Ctx) {
   })
 }
 
+/**
+ * Hutong-Hofhaus von der Gasse aus, in Varianten: `v` 0 graue Mauer mit Ziegelkappe und Hoftor (如意门) mit Stufen,
+ * 1 Wohnhaus mit Fenstern unter flachem Dach, 2 kleines Obergeschoss (小楼) über der Mauer, 3 Tor mit Vordach und
+ * Steintrommeln. Boden bei y, Breite w. Gibt die Traufhöhe zurück
+ */
+function laneHouse6(b: Bag, x: number, y: number, w: number, H: number, v: number): number {
+  const h = H * (0.12 + (v % 2) * 0.02)
+  const wallTop = y - h
+  const cap = (x0: number, x1: number, yy: number) => {
+    put(b, 'roof', `M${f(x0 - H * 0.008)} ${f(yy)} H${f(x1 + H * 0.008)} l${f(-H * 0.008)} ${f(-H * 0.016)} H${f(x0)} Z`)
+  }
+  if (v === 2) {
+    // Obergeschoss hinter der Mauer
+    const lw = w * 0.6
+    const lx = x + w * 0.2
+    put(b, 'wall', rect(lx, wallTop - H * 0.09, lw, H * 0.09))
+    let lat = ''
+    for (let k = 0; k < 4; k++) lat += rect(lx + lw * (0.08 + k * 0.23), wallTop - H * 0.075, lw * 0.16, H * 0.05)
+    put(b, 'glow', lat)
+    put(b, 'twig', lat)
+    put(b, 'roof', `M${f(lx - H * 0.03)} ${f(wallTop - H * 0.09)} L${f(lx + lw * 0.1)} ${f(wallTop - H * 0.15)} H${f(lx + lw * 0.9)} L${f(lx + lw + H * 0.03)} ${f(wallTop - H * 0.09)} Z`)
+  }
+  put(b, v === 1 ? 'wall' : 'arch-far', rect(x, wallTop, w, h))
+  if (v !== 1) {
+    let brick = ''
+    for (let yy = y - h * 0.15; yy > wallTop + 1; yy -= h * 0.15) brick += `M${f(x)} ${f(yy)} H${f(x + w)}`
+    put(b, 'farline', brick)
+  }
+  if (v === 1) {
+    const hh = hutongHouse(x, y, w, h)
+    put(b, 'roof', hh.roof)
+    let win = ''
+    for (let k = 0; k < 3; k++) win += rect(x + w * (0.08 + k * 0.32), y - h * 0.75, w * 0.2, h * 0.4)
+    put(b, 'glow', win)
+    put(b, 'twig', win)
+    put(b, 'inkfill', hh.door)
+    return y - h * 1.45
+  }
+  cap(x, x + w, wallTop)
+  // Hoftor
+  const gx = x + w * (v === 3 ? 0.5 : 0.7)
+  const gw = H * 0.08
+  put(b, 'wall', rect(gx - gw * 0.8, y - h * 1.15, gw * 1.6, h * 1.15))
+  put(b, 'accent', rect(gx - gw * 0.36, y - h * 0.8, gw * 0.72, h * 0.76))
+  put(b, 'twig', `M${f(gx)} ${f(y - h * 0.8)} V${f(y - h * 0.04)}`)
+  put(b, 'glow', circle(gx - gw * 0.12, y - h * 0.42, H * 0.004) + circle(gx + gw * 0.12, y - h * 0.42, H * 0.004))
+  put(b, 'wall', rect(gx - gw * 0.6, y - h * 0.04, gw * 1.2, h * 0.04))
+  put(b, 'roof', roof(gx, y - h * 1.15, gw * 2.2, h * 0.32))
+  put(b, 'accent', rect(gx - gw * 0.5, y - h * 0.96, gw * 0.18, h * 0.6) + rect(gx + gw * 0.32, y - h * 0.96, gw * 0.18, h * 0.6))
+  if (v === 3) put(b, 'arch', circle(gx - gw * 0.62, y - h * 0.08, H * 0.012) + circle(gx + gw * 0.62, y - h * 0.08, H * 0.012))
+  return wallTop
+}
+
+/** Leine mit Laternen und darunter hängenden Rätselzetteln (灯谜), von (x0, y0) nach (x1, y1) */
+function riddleLine(c: Ctx, x0: number, y0: number, x1: number, y1: number, n: number) {
+  const { H, out } = c
+  const sag = H * 0.035
+  const mxx = (x0 + x1) / 2
+  const myy = (y0 + y1) / 2 + sag
+  add(out, 'ink', `M${f(x0)} ${f(y0)} Q${f(mxx)} ${f(myy + sag)} ${f(x1)} ${f(y1)}`)
+  let slips = ''
+  let slipsGold = ''
+  let lan = ''
+  let gold = ''
+  for (let i = 1; i < n; i++) {
+    const t = i / n
+    const px = (1 - t) * (1 - t) * x0 + 2 * t * (1 - t) * mxx + t * t * x1
+    const py = (1 - t) * (1 - t) * y0 + 2 * t * (1 - t) * (myy + sag) + t * t * y1
+    if (i % 2) {
+      const l = hangLantern(px, py, H * 0.022)
+      lan += l.red
+      gold += l.gold
+    } else {
+      const sl = rect(px - H * 0.006, py + H * 0.004, H * 0.012, H * 0.045) + `M${f(px)} ${f(py)} v${f(H * 0.004)}`
+      if (i % 4) slips += sl
+      else slipsGold += sl
+    }
+  }
+  add(out, 'accent', lan + slips)
+  add(out, 'glow', gold + slipsGold)
+}
+
+/**
+ * Das Café im alten Hof: Hoftor mit Spruchbändern, dahinter das Haupthaus, in der Mauer ein großes Rundfenster, durch
+ * das man drei Bilder an der Wand und eine Lampe sieht; an der Wand ein Schild mit Tasse, davor Tischchen. Boden bei y,
+ * Breite w
+ */
+function courtCafe(b: Bag, cx: number, y: number, w: number) {
+  const h = w * 0.26
+  // Haupthaus hinter der Mauer
+  put(b, 'wall', rect(cx - w * 0.38, y - h * 1.5, w * 0.76, h * 0.5))
+  let lat = ''
+  for (let k = 0; k < 6; k++) lat += rect(cx - w * 0.34 + k * w * 0.115, y - h * 1.44, w * 0.08, h * 0.36)
+  put(b, 'glow', lat)
+  put(b, 'twig', lat)
+  const rr = hallRoof(cx, y - h * 1.5, w * 0.9, h * 0.42)
+  put(b, 'roof', rr.tiles + rr.ridge)
+  // Mauer mit Kappe
+  put(b, 'wall', rect(cx - w / 2, y - h, w, h))
+  put(b, 'roof', `M${f(cx - w / 2 - w * 0.01)} ${f(y - h)} H${f(cx + w / 2 + w * 0.01)} l${f(-w * 0.01)} ${f(-h * 0.08)} H${f(cx - w / 2)} Z`)
+  // Rundfenster mit Blick auf die Bilder
+  const rx = cx - w * 0.18
+  const ry = y - h * 0.52
+  const R = h * 0.4
+  put(b, 'glow', circle(rx, ry, R))
+  put(b, 'inkfill', rect(rx - R * 0.7, ry - R * 0.45, R * 0.36, R * 0.5) + rect(rx - R * 0.2, ry - R * 0.6, R * 0.44, R * 0.62) + rect(rx + R * 0.36, ry - R * 0.4, R * 0.3, R * 0.44))
+  put(b, 'leaf', `M${f(rx - R * 0.6)} ${f(ry)} l${f(R * 0.08)} ${f(-R * 0.25)} l${f(R * 0.08)} ${f(R * 0.25)} Z M${f(rx - R * 0.12)} ${f(ry - R * 0.05)} q${f(R * 0.14)} ${f(-R * 0.3)} ${f(R * 0.28)} 0 Z`)
+  put(b, 'twig', `M${f(rx)} ${f(ry - R)} v${f(R * 0.24)}` + circle(rx, ry - R * 0.72, R * 0.06) + `M${f(rx - R)} ${f(ry + R * 0.5)} H${f(rx + R)}`)
+  put(b, 'midline', circle(rx, ry, R))
+  put(b, 'midline', circle(rx, ry, R * 1.08))
+  // Hoftor rechts mit Spruchbändern
+  const gx = cx + w * 0.24
+  const gw = w * 0.13
+  put(b, 'accent', rect(gx - gw / 2, y - h * 0.86, gw, h * 0.84))
+  put(b, 'twig', `M${f(gx)} ${f(y - h * 0.86)} V${f(y - h * 0.02)}`)
+  put(b, 'accent', rect(gx - gw * 0.78, y - h * 0.9, gw * 0.18, h * 0.76) + rect(gx + gw * 0.6, y - h * 0.9, gw * 0.18, h * 0.76))
+  put(b, 'roof', roof(gx, y - h * 1.02, gw * 2, h * 0.3))
+  // Schild mit Tasse an einem Arm
+  const sx = cx + w * 0.46
+  put(b, 'ink', `M${f(sx - w * 0.04)} ${f(y - h * 0.86)} H${f(sx + w * 0.06)}`)
+  put(b, 'wall', rect(sx - w * 0.005, y - h * 0.84, w * 0.08, h * 0.32))
+  put(b, 'inkfill', `M${f(sx + w * 0.012)} ${f(y - h * 0.74)} h${f(w * 0.04)} v${f(h * 0.08)} q${f(-w * 0.02)} ${f(h * 0.06)} ${f(-w * 0.04)} 0 Z` + circle(sx + w * 0.06, y - h * 0.7, h * 0.025))
+  put(b, 'twig', `M${f(sx + w * 0.025)} ${f(y - h * 0.78)} q${f(-w * 0.01)} ${f(-h * 0.03)} 0 ${f(-h * 0.05)} M${f(sx + w * 0.04)} ${f(y - h * 0.78)} q${f(-w * 0.01)} ${f(-h * 0.03)} 0 ${f(-h * 0.05)}`)
+}
+
+/**
+ * HSK 6, Das Café: Laternenfest (元宵) in einer Nebengasse des Hutongs. Hofmauern und Tore in verschiedenen Formen,
+ * zwischen den Traufen Leinen mit roten Laternen und Rätselzetteln, kahle Schnurbäume, darüber der Vollmond. In der Mitte
+ * der alte Hof mit dem Café: Rundfenster mit den Bildern des Schwagers, Schild mit Tasse. Unten Leute lesen und raten,
+ * ein Tangyuan-Stand dampft, Kinder mit Hasenlaternen
+ */
+function laternenraetsel(c: Ctx) {
+  const { W, H, r, out } = c
+  add(out, 'dusk', `M-20 0 H${f(W + 20)} V${f(H * 0.56)} H-20 Z`)
+  let stars = ''
+  for (let k = 0; k < W / 70; k++) stars += circle(r() * W, H * (0.02 + r() * 0.2), 0.6 + r() * 0.6)
+  add(out, 'star', stars)
+  const moonX = W * (0.62 + r() * 0.1)
+  const fm = fullMoon(moonX, H * 0.13, H * 0.06)
+  add(out, 'halo', fm.glow)
+  add(out, 'moon', fm.disc)
+  add(out, 'cloud', cloudStroke(moonX - H * 0.3, H * 0.2, H * 0.3))
+  const y0 = H * 0.48
+  const mx = between(c, W * (0.36 + r() * 0.06))
+  // ferne Dächer der Altstadt und der Trommelturm
+  let far = ''
+  for (let x = -20 + r() * 30; x < W; x += H * (0.08 + r() * 0.05)) {
+    const w = H * (0.07 + r() * 0.05)
+    far += roof(x + w / 2, y0 - H * 0.12, w, H * 0.04) + rect(x + w * 0.1, y0 - H * 0.12, w * 0.8, H * 0.12)
+  }
+  add(out, 'far', far)
+  const bt: Bag = {}
+  bellTower(bt, W * (0.8 + r() * 0.1), y0 - H * 0.1, H * 0.3, true, true)
+  emit(c, bt, ['arch-far', 'roof', 'wall', 'arch', 'inkfill', 'glow'])
+  const b: Bag = {}
+  const eaves: number[][] = []
+  let x = -H * 0.05 + r() * H * 0.08
+  let v = Math.floor(r() * 4)
+  let i = 0
+  while (x < W + H * 0.1) {
+    if (x + H * 0.4 > mx - H * 0.44 && x < mx + H * 0.5) {
+      x = mx + H * 0.5
+      continue
+    }
+    if (i++ % 3 === 2) {
+      put(b, 'ink', bareTree(x + H * 0.06, y0, H * (0.28 + r() * 0.08), r))
+      x += H * 0.12
+      continue
+    }
+    const w = H * (0.34 + r() * 0.16)
+    const top = laneHouse6(b, x, y0, w, H, v++ % 4)
+    eaves.push([x + w * 0.1, top], [x + w * 0.9, top])
+    x += w + H * (0.02 + r() * 0.04)
+  }
+  courtCafe(b, mx, y0, H * 0.74)
+  eaves.push([mx - H * 0.34, y0 - H * 0.2], [mx + H * 0.34, y0 - H * 0.2])
+  emit(c, b, ['arch-far', 'wall', 'roof', 'arch', 'leaf', 'inkfill', 'glow', 'midline', 'farline', 'twig', 'ink', 'accent'])
+  // Leinen mit Laternen und Rätseln zwischen benachbarten Traufen, quer über die Gasse
+  eaves.sort((a, b2) => a[0] - b2[0])
+  for (let k = 1; k < eaves.length; k++) {
+    const [ax, ay] = eaves[k - 1]
+    const [bx, by] = eaves[k]
+    if (bx - ax < H * 0.18 || bx - ax > H * 0.9) continue
+    riddleLine(c, ax, ay - H * 0.01, bx, by - H * 0.01, Math.max(4, Math.round((bx - ax) / (H * 0.06))))
+  }
+  mist(c, 0.5, 0.12)
+  foreBank(c, 'wiese')
+  // unten: Leute lesen Zettel und raten, Tangyuan-Stand, Kinder mit Hasenlaternen
+  const Y = H * 0.975
+  lowSpots(c, 110 + r() * 60, 170, 36).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3], [1, 0, 3, 2])
+    if (k === 0) {
+      // Tangyuan-Stand: Kessel mit Dampf, Schalen, Verkäufer
+      const st = stall(x, Y, H * 0.14)
+      add(out, 'ink', st.frame)
+      add(out, 'accent', st.stripes)
+      add(out, 'wall', st.plain)
+      add(out, 'roof', rect(x + H * 0.03, Y - H * 0.07, H * 0.06, H * 0.03))
+      add(out, 'twig', steam(x + H * 0.06, Y - H * 0.075, H * 0.06))
+      add(out, 'wall', circle(x + H * 0.11, Y - H * 0.06, H * 0.008) + circle(x + H * 0.125, Y - H * 0.06, H * 0.008))
+      person(c, x + H * 0.19, H * 0.11, -1, 'trag')
+    } else if (k === 1) {
+      // Rätselrater: einer zeigt auf einen Zettel, einer zieht ihn ab
+      const pole = x + H * 0.04
+      add(out, 'ink', `M${f(pole - H * 0.05)} ${f(Y - H * 0.16)} H${f(pole + H * 0.1)}`)
+      add(out, 'accent', rect(pole - H * 0.03, Y - H * 0.16, H * 0.012, H * 0.04) + rect(pole + H * 0.04, Y - H * 0.16, H * 0.012, H * 0.04))
+      add(out, 'glow', rect(pole + H * 0.005, Y - H * 0.16, H * 0.012, H * 0.04))
+      add(out, 'ink', `M${f(pole - H * 0.05)} ${f(Y)} V${f(Y - H * 0.16)} M${f(pole + H * 0.1)} ${f(Y)} V${f(Y - H * 0.16)}`)
+      coatPerson(c, x - H * 0.02, H * 0.115, 1, 'schau')
+      coatPerson(c, x + H * 0.1, H * 0.12, -1, 'jubel')
+    } else if (k === 2) {
+      // Kinder mit Hasenlaternen an Stöcken
+      for (const dx of [0, H * 0.06]) {
+        const hand = person(c, x + dx, H * 0.075, 1, 'trag')
+        const lx = hand.x + H * 0.03
+        add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} L${f(lx)} ${f(hand.y - H * 0.02)} v${f(H * 0.01)}`)
+        add(out, 'wall', `M${f(lx - H * 0.018)} ${f(hand.y)} q${f(H * 0.018)} ${f(-H * 0.02)} ${f(H * 0.036)} 0 q${f(-H * 0.018)} ${f(H * 0.012)} ${f(-H * 0.036)} 0 Z`)
+        add(out, 'accent', circle(lx + H * 0.012, hand.y - H * 0.004, H * 0.003) + `M${f(lx + H * 0.012)} ${f(hand.y - H * 0.008)} l${f(H * 0.004)} ${f(-H * 0.02)} l${f(H * 0.004)} ${f(H * 0.018)} Z`)
+      }
+    } else {
+      // Lena, Xinyi und der Schwager vor dem Café
+      coatPerson(c, x, H * 0.115, 1, 'steh')
+      const hand = coatPerson(c, x + H * 0.07, H * 0.12, -1, 'trag')
+      add(out, 'wall', rect(hand.x - H * 0.008, hand.y - H * 0.02, H * 0.016, H * 0.02))
+      person(c, x + H * 0.14, H * 0.12, -1, 'steh')
+    }
+  })
+}
+
 export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   laba,
   buecherturm,
   eisfest,
   yangge,
-  laternenraetsel: sketch,
+  laternenraetsel,
   chengyu: sketch,
   'gruene-mauer': sketch,
   qianmen: sketch,
@@ -1502,6 +1735,20 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
         for (let q = 0; q < 3; q++) stiltDancer(c, 56 + q * 9, y + 1, 22, 1, q * 0.3, kinds[q])
       })
       ground(0.88)
+      return true
+    }
+    case 'laternenraetsel': {
+      add(out, 'halo', circle(12, 9, 6))
+      add(out, 'snow', circle(12, 9, 3.6))
+      hills2(0.74, 'sanft', 0.56, [50, 70], [-8, 6])
+      scaled(k, 60, (c) => {
+        const b: Bag = {}
+        laneHouse6(b, 0, y, 22, 60, 0)
+        courtCafe(b, 52, y, 50)
+        emit(c, b, ['arch-far', 'wall', 'roof', 'arch', 'leaf', 'inkfill', 'glow', 'farline', 'twig', 'ink', 'accent'])
+        riddleLine(c, 6, y - 10, 30, y - 12, 5)
+      })
+      ground(0.86)
       return true
     }
     default:
