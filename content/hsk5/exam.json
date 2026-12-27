@@ -5747,7 +5747,7 @@
                 "了|le5"
               ],
               "spoken": "na4/shi4/shang4/da4 xue2/de5/shi2 hou5/mai3/de5 , xian4 zai4/chuan1/zhe5/tai4/jin3/le5 .",
-              "de": "Den habe ich zu Beginn des Studiums gekauft, jetzt ist er mir zu eng.",
+              "de": "Den habe ich im Studium gekauft, jetzt ist er mir zu eng.",
               "voice": "m"
             }
           ],
@@ -16931,7 +16931,7 @@
               "礼物|li3 wu4"
             ],
             "spoken": "mei3/nian2/chu2 xi1 , wo3 men5/quan2/jia1/dou1/yao4/qu4/lao3 lao5/jia1/chi1/nian2 ye4 fan4 . lao3 lao5/zuo4/cai4/hen2/jiang3 jiu5 , nian2 ye4 fan4/yi2 ding4/yao4/you3/yu2 , ta1/shuo1/zhe4 yang4/xin1/de5/yi4/nian2/sheng1 huo2/hui4/geng4/hao3 . chi1/wan2/fan4 , lao3 lao5/hui4/gei2/mei3/ge5/hai2 zi5/yi2/ge5/hong2 bao1 , li3 mian5/shi4/ya1 sui4 qian2 . xiao3/shi2 hou5 , wo3/zui4/xi3 huan5/de5/jiu4 shi4/zhe4 ge5/shi2 hou5 . ru2 jin1/wo2/yi3 jing1/gong1 zuo4/le5 , bu2/zai4/na2/ya1 sui4 qian2/le5 , xian4 zai4/shi4/wo2/gei2/lao3 lao5/zhun3 bei4/li3 wu4 .",
-            "de": "Jedes Jahr am Neujahrsabend isst die ganze Familie bei Oma. Oma nimmt das Kochen sehr genau. Zum Neujahrsessen muss es unbedingt Fisch geben; sie sagt, dann wird das Leben im neuen Jahr besser. Nach dem Essen gibt Oma jedem Kind einen roten Umschlag mit Neujahrsgeld. Als Kind mochte ich diesen Moment am liebsten. Heute arbeite ich schon und bekomme kein Neujahrsgeld mehr; jetzt bin ich es, der Oma ein Geschenk mitbringt.",
+            "de": "Jedes Jahr am Neujahrsabend isst die ganze Familie bei Oma. Oma nimmt das Kochen sehr genau. Zum Neujahrsessen muss es unbedingt Fisch geben; sie sagt, dann wird das Leben im neuen Jahr besser. Nach dem Essen gibt Oma jedem Kind einen roten Umschlag mit Neujahrsgeld. Als Kind mochte ich diesen Moment am liebsten. Heute arbeite ich schon und bekomme kein Neujahrsgeld mehr; jetzt bringe ich Oma ein Geschenk mit.",
             "voice": "f"
           },
           "ask": {
@@ -20028,28 +20028,28 @@
             },
             {
               "id": "h5-pt-z2hq2-7c",
-              "zh": "父母没时间照顾他",
+              "zh": "父母没时间照顾她",
               "words": [
                 "父母|fu4 mu3",
                 "没|mei2",
                 "时间|shi2 jian1",
                 "照顾|zhao4 gu4",
-                "他|ta1"
+                "她|ta1"
               ],
               "spoken": "fu4 mu3/mei2/shi2 jian1/zhao4 gu4/ta1",
-              "de": "die Eltern hatten keine Zeit für ihn"
+              "de": "die Eltern hatten keine Zeit für sie"
             },
             {
               "id": "h5-pt-z2hq2-7d",
-              "zh": "他想听故事",
+              "zh": "她想听故事",
               "words": [
-                "他|ta1",
+                "她|ta1",
                 "想|xiang3",
                 "听|ting1",
                 "故事|gu4 shi5"
               ],
               "spoken": "ta1/xiang3/ting1/gu4 shi5",
-              "de": "er wollte Geschichten hören"
+              "de": "sie wollte Geschichten hören"
             }
           ],
           "answer": 2
