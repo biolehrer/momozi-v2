@@ -1402,6 +1402,20 @@ kbd.key {
   .ex.thumb > .ex-stage > .bank {
     margin-top: auto;
   }
+  /* Die Frage steht in der Mitte des freien Raums über den Antworten und etwas größer: Die Leere rahmt sie, statt als
+     Loch zwischen Frage und Antworten zu stehen */
+  .ex.thumb > .ex-side > .prompt {
+    flex: 1 1 auto;
+    min-height: 0;
+    justify-content: center;
+    padding-bottom: 24px;
+  }
+  .ex.thumb .de-big {
+    font-size: 1.65rem;
+  }
+  .ex.thumb .hz-big {
+    font-size: clamp(3.6rem, 17vw, 5rem);
+  }
 }
 /* Hüllen einer Übung: .ex-side (Aufgabe) und .ex-stage (Antworten, Bühne). Im Hochformat wirken sie nicht, als wären
    sie nicht da; im Querformat stehen sie nebeneinander (unten, „Lektion im Querformat“) */
