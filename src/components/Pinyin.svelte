@@ -3,14 +3,17 @@
   // 不客气 bú), stehen in Bernstein (lib/pinyin/tone-shift.ts); `s` (die Zeichen) braucht es, um 不 und 一 zu erkennen.
   // tip: Antippen zeigt die Grundform in einem kleinen Fenster (nur außerhalb von Knöpfen; in einer Antwort zum
   // Antippen bleibt es bei der Farbe). Das Pinyin bleibt sonst in der Farbe seiner Umgebung; „Töne farbig“ färbt die
-  // Zeichen (Hanzi.svelte), nicht das Pinyin.
+  // Zeichen (Hanzi.svelte), nicht das Pinyin. dict: die Grundform wie im Wörterbuch (chǎnpǐn statt chánpǐn), für
+  // Wortlisten, in denen man nachschlägt; die gesprochene Form steht in Übungen und Sätzen.
   import { isErhua, numSyllableToMarked } from '../lib/pinyin/pinyin'
   import { marked, wordSyllables } from '../lib/pinyin/tone-shift'
   import { showToneTip, tipLines } from '../lib/pinyin/tone-tip.svelte'
 
-  let { n, s = '', tip = false }: { n: string; s?: string; tip?: boolean } = $props()
+  let { n, s = '', tip = false, dict = false }: { n: string; s?: string; tip?: boolean; dict?: boolean } = $props()
 
-  const syls = $derived(n ? wordSyllables(s, n).map((x, i) => ({ ...x, ch: [...s][i] ?? '' })) : [])
+  const syls = $derived(
+    n ? wordSyllables(s, n).map((x, i) => ({ ...(dict ? { syl: x.base ?? x.syl } : x), ch: [...s][i] ?? '' })) : [],
+  )
   /** Silben zum Anzeigen: Erhua an der Silbe davor, Apostroph vor a, o, e mitten im Wort (wie joinSyllables) */
   const pieces = $derived.by(() => {
     const out: { text: string; shift: boolean }[] = []

@@ -192,7 +192,7 @@ export async function introducedKeys(): Promise<Set<string>> {
 }
 
 /**
- * Wörter zum freien Zeichnen, nach Deck: die Schreibwörter der abgeschlossenen Lektionen, alle markierten Wörter (auch
+ * Wörter zum freien Zeichnen, nach Deck: die Wörter aus den Lektionen (lessonWords), alle markierten Wörter (auch
  * noch nicht geübte, die sind bewusst gewählt) und aus den übrigen Decks die schon eingeführten. Ausgeblendete nie.
  */
 export async function sketchGroups(): Promise<SketchGroup[]> {

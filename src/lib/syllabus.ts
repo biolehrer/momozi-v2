@@ -51,6 +51,8 @@ export interface SyllabusLevel {
   lessons: number
   /** neue Wörter der Stufe: HSK- und Zusatzwörter */
   words: number
+  /** davon aus der HSK-Liste der Stufe (so viele wie das Deck „HSK N“ unter Zeichen üben); der Rest sind Zusatzwörter */
+  hsk: number
   grammar: number
   culture: number
   /** Gegenüberstellungen (ab HSK 3) */
@@ -110,13 +112,15 @@ function scopeOf(entries: readonly SyllabusLesson[], grammar: GrammarTitles): st
 
 /**
  * Der Lehrplan je HSK-Stufe der App: Einheiten mit ihren Lektionen, dazu die Summen der Stufe. Wörter und
- * Grammatikpunkte, die die App nicht kennt (etwa ohne gültigen Prüfvermerk), fehlen auch hier.
+ * Grammatikpunkte, die die App nicht kennt (etwa ohne gültigen Prüfvermerk), fehlen auch hier. `levelOf`: HSK-Stufe
+ * eines Worts aus den Wortlisten (Zusatzwörter haben keine).
  */
 export function syllabus(
   path: readonly PathLesson[],
   levels: readonly number[],
   words: ReadonlyMap<string, unknown>,
   grammar: GrammarTitles,
+  levelOf: (key: string) => number | undefined = () => undefined,
 ): SyllabusLevel[] {
   const units = unitsOf(path)
   return levels.map((level) => {
@@ -140,11 +144,13 @@ export function syllabus(
     const ids = lessons.flatMap((l) => l.grammar)
     const culture = ids.filter((id) => isCulture(grammar, id)).length
     const contrast = ids.filter((id) => isContrast(grammar, id)).length
+    const ws = new Set(lessons.flatMap((l) => l.words))
     return {
       level,
       units: own,
       lessons: lessons.filter((l) => l.lesson.kind === 'neu').length,
-      words: new Set(lessons.flatMap((l) => l.words)).size,
+      words: ws.size,
+      hsk: [...ws].filter((k) => levelOf(k) === level).length,
       grammar: ids.length - culture - contrast,
       culture,
       contrast,

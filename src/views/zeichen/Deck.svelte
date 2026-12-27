@@ -158,7 +158,7 @@
     <div class="card stack">
       {#if id === LESSONS}
         <div class="muted small">
-          Alle neuen Wörter aus deinen abgeschlossenen Lektionen, in der Reihenfolge des Lernpfads. Mit jeder Lektion kommen neue
+          Alle neuen Wörter aus deinen Lektionen, in der Reihenfolge des Lernpfads. Mit jedem geschafften Teil kommen seine neuen
           dazu. Namen wie 丽娜 übst du in den Lektionen.
         </div>
       {:else if id === FLAGGED}
@@ -208,7 +208,7 @@
           <button class="list-item" class:hidden-word={isHidden(w)} onclick={() => openWord(w)}>
             <span class="zh chars" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
             <span class="grow">
-              <span class="pinyin"><Pinyin s={w.s} n={w.n} /></span>
+              <span class="pinyin"><Pinyin dict s={w.s} n={w.n} /></span>
               <span class="muted small ellipsis meaning">{w.m}</span>
             </span>
             {#if !isReviewedWord(w)}<span class="badge dict">ungeprüft</span>{/if}
@@ -229,7 +229,7 @@
           <p class="muted small">Markiere schwierige Wörter beim Üben oben mit ⚑ oder auf der Wortseite.</p>
         {:else if id === LESSONS}
           <p>Noch keine Wörter.</p>
-          <p class="muted small">Sobald du im Lernpfad eine Lektion abschließt, kommen ihre Zeichen zum Schreiben hierher.</p>
+          <p class="muted small">Sobald du im Lernpfad einen Teil einer Lektion schaffst, kommen seine neuen Wörter zum Schreiben hierher.</p>
         {:else}
           <p>Noch keine Wörter in diesem Deck.</p>
           <p class="muted small">Über „Wörter hinzufügen“ Wörter suchen und ankreuzen oder die Vokabelliste aus dem Kurs einfügen.</p>

@@ -64,7 +64,7 @@
   <p class="muted need rise" style="--d: 0.2s">Zum Springen nötig: {needed(result.total)} von {result.total} richtig</p>
   <p class="xp rise" style="--d: 0.25s">+{xp} XP</p>
 
-  <ul class="units rise" style="--d: 0.3s" aria-label="Ergebnis je Einheit">
+  <ul class="units rise" style="--d: 0.3s" aria-label="Ergebnis je Rolle">
     {#each result.units as u (u.id)}
       {@const ok = enough(u.correct, u.total)}
       <li class="tint {unitHue(u.number, u.level)}" class:weak={!ok}>

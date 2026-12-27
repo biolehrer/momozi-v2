@@ -134,8 +134,8 @@ describe('wordTap', () => {
 })
 
 describe('readingResult', () => {
-  it('jede Worthilfe zählt als Fehler und kommt als nicht gewusst in die Lernkartei', () => {
-    expect(readingResult(2, 2, ['老师|lao3 shi1'])).toEqual({ first: { 'w:老师|lao3 shi1': false }, correct: 2, answered: 3 })
+  it('eine Worthilfe ist kein Fehler, kommt aber als nicht gewusst in die Lernkartei', () => {
+    expect(readingResult(2, 2, ['老师|lao3 shi1'])).toEqual({ first: { 'w:老师|lao3 shi1': false }, correct: 2, answered: 2 })
   })
 
   it('Wörter verfehlter Lücken und Paare kommen ebenso in die Lernkartei', () => {

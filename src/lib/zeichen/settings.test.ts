@@ -105,6 +105,21 @@ describe('lessonDeckKeys', () => {
     expect(lessonDeckKeys(path, new Set(['l1', 'l2', 'test1']), names)).toHaveLength(7)
     expect(lessonDeckKeys(path, new Set(), names)).toEqual([])
   })
+
+  it('nimmt von einer begonnenen Lektion die Wörter der geschafften Teile', () => {
+    const parted = [
+      {
+        id: 'l9',
+        words: ['元旦|yuan2 dan4', '冻|dong4', '傍晚|bang4 wan3'],
+        write: ['元旦|yuan2 dan4'],
+        parts: [{ words: ['元旦|yuan2 dan4', '冻|dong4'] }, { words: ['傍晚|bang4 wan3'] }],
+      },
+    ]
+    const one = (l: { id: string }) => (l.id === 'l9' ? 1 : 0)
+    expect(lessonDeckKeys(parted, new Set(), names, one)).toEqual(['元旦|yuan2 dan4', '冻|dong4'])
+    expect(lessonDeckKeys(parted, new Set(), names)).toEqual([])
+    expect(lessonDeckKeys(parted, new Set(['l9']), names, one)).toEqual(['元旦|yuan2 dan4', '冻|dong4', '傍晚|bang4 wan3'])
+  })
 })
 
 describe('sameRound', () => {

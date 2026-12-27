@@ -95,6 +95,19 @@ export function writePromptPinyin(p: PinyinShow, key: string, hasAudio: boolean)
   return !hasAudio || showsPinyin(p, key)
 }
 
+/** ab dieser HSK-Stufe zeigen die Antworten bei „Was hörst du?“ vor der Antwort nur Zeichen */
+export const HEAR_HANZI_LEVEL = 4
+
+/**
+ * Pinyin auf den Antworten bei „Was hörst du?“ vor der Antwort: Ab HSK 4 nur bei „Immer“, sonst würde Laut mit Umschrift
+ * verglichen statt mit dem Schriftbild (die Prüfung zeigt ab HSK 3 kein Pinyin). Darunter wie beim gefragten Wort.
+ */
+export function hearOptionPinyin(p: PinyinShow, key: string, level: number | undefined): boolean {
+  if (p === true) return true
+  if (level !== undefined && level >= HEAR_HANZI_LEVEL) return false
+  return showsPinyin(p, key)
+}
+
 /** Wörter, die in einer Runde beim ersten Versuch falsch waren (Session.first, Einträge „w:<Schlüssel>“) */
 export function missedWords(first: Readonly<Record<string, boolean>>): Set<string> {
   const out = new Set<string>()

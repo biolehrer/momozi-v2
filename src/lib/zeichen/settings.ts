@@ -1,11 +1,11 @@
 // Einstellungen von „Zeichen üben“ als reine Rechenlogik ohne Svelte-Zustand (Tests: settings.test.ts); den Zustand
 // hält lib/zeichen/state.svelte.ts.
 //
-// „Üben starten“ übt entweder die Wörter der abgeschlossenen Lektionen (anfangs gewählt) oder „Meine Decks“: die Decks,
-// die man selbst eingeschaltet hat, um gezielt zu lernen. Von sich aus ist nichts weiter eingeschaltet.
+// „Üben starten“ übt entweder die Wörter der geschafften Lektionen und Teile (anfangs gewählt) oder „Meine Decks“: die
+// Decks, die man selbst eingeschaltet hat, um gezielt zu lernen. Von sich aus ist nichts weiter eingeschaltet.
 import { QUIZ_TYPES, type CustomDeck, type PracticeSource, type QuizType, type ZeichenSettings } from './types.ts'
 
-/** automatisches Deck: alle neuen Wörter der abgeschlossenen Lektionen (lessonDeckKeys) */
+/** automatisches Deck: alle neuen Wörter der geschafften Lektionen und Teile (lessonDeckKeys) */
 export const LESSONS = 'lektionen'
 /** automatisches Deck: alle markierten Wörter */
 export const FLAGGED = 'markiert'
@@ -70,6 +70,8 @@ export interface DeckLesson {
   words?: readonly string[]
   extra?: readonly string[]
   write?: readonly string[]
+  /** Teile der Lektion, je mit den Wörtern, die sie einführen */
+  parts?: readonly { words?: readonly string[]; extra?: readonly string[] }[]
 }
 
 /**
@@ -78,12 +80,22 @@ export interface DeckLesson {
  * extra-words.json) bleiben draußen: Die Lektionen fragen sie nie als eigenes Wort ab, und hier wären sie es.
  * Früher stand hier nur `write` (die paar Wörter, die ein Zeichen-Knoten im Pfad schreiben lässt): Nach Lektion 1 kam
  * so nur 你好 ins Deck, nicht 您, 老师 und die anderen.
+ * Von einer begonnenen Lektion kommen schon die Wörter ihrer geschafften Teile dazu (`partsDone`): Eine HSK-5-Lektion
+ * hat sechs Teile, sonst gäbe es nach dem ersten Teil tagelang nichts zu schreiben.
  */
-export function lessonDeckKeys(path: readonly DeckLesson[], done: ReadonlySet<string>, names: ReadonlySet<string>): string[] {
+export function lessonDeckKeys<L extends DeckLesson>(
+  path: readonly L[],
+  done: ReadonlySet<string>,
+  names: ReadonlySet<string>,
+  partsDone: (l: L) => number = () => 0,
+): string[] {
   const out = new Set<string>()
+  const add = (keys: readonly string[]) => {
+    for (const k of keys) if (!names.has(k)) out.add(k)
+  }
   for (const l of path) {
-    if (!done.has(l.id)) continue
-    for (const k of [...(l.words ?? []), ...(l.extra ?? []), ...(l.write ?? [])]) if (!names.has(k)) out.add(k)
+    if (done.has(l.id)) add([...(l.words ?? []), ...(l.extra ?? []), ...(l.write ?? [])])
+    else for (const p of l.parts?.slice(0, partsDone(l)) ?? []) add([...(p.words ?? []), ...(p.extra ?? [])])
   }
   return [...out]
 }
