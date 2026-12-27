@@ -1420,6 +1420,1423 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv02",
+      "title": "Zehn Bücher",
+      "scene": "Lena holt bei Professor Wang Fachliteratur ab. Er hat Tipps und eine Frage an sie.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "wang": {
+          "name": "王教授",
+          "de": "Professor Wang",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv02-01",
+          "who": "wang",
+          "zh": "丽娜，请进！高老师说你今天要来，书我已经给你准备好了。",
+          "words": [
+            "丽娜|li4 na4",
+            "请|qing3",
+            "进|jin4",
+            "高|gao1",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "要|yao4",
+            "来|lai2",
+            "书|shu1",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "给|gei3",
+            "你|ni3",
+            "准备|zhun3 bei4",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , qing3/jin4 ! gao1/lao3 shi1/shuo1/ni3/jin1 tian1/yao4/lai2 , shu1/wo2/yi3 jing1/gei2/ni2/zhun3 bei4/hao3/le5 .",
+          "de": "Lena, komm herein! Frau Gao hat gesagt, dass du heute kommst, die Bücher habe ich dir schon herausgesucht.",
+          "lit": "Lena, bitte herein! Frau Gao sagte, du willst heute kommen, die Bücher habe ich dir schon vorbereitet."
+        },
+        {
+          "id": "h6-cv02-02",
+          "who": "lena",
+          "zh": "王教授好！这么多书，都是给我准备的吗？",
+          "words": [
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "好|hao3",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "书|shu1",
+            "都|dou1",
+            "是|shi4",
+            "给|gei3",
+            "我|wo3",
+            "准备|zhun3 bei4",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "wang2/jiao4 shou4/hao3 ! zhe4 me5/duo1/shu1 , dou1/shi4/gei2/wo2/zhun3 bei4/de5/ma5 ?",
+          "de": "Guten Tag, Professor Wang! So viele Bücher, sind die alle für mich?",
+          "lit": "Professor Wang, guten Tag! So viele Bücher, sind die alle für mich vorbereitet?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "王教授好！我是来还书的。",
+                "words": [
+                  "王|wang2",
+                  "教授|jiao4 shou4",
+                  "好|hao3",
+                  "我|wo3",
+                  "是|shi4",
+                  "来|lai2",
+                  "还|huan2",
+                  "书|shu1",
+                  "的|de5"
+                ],
+                "spoken": "wang2/jiao4 shou4/hao3 ! wo3/shi4/lai2/huan2/shu1/de5 .",
+                "de": "Guten Tag, Professor Wang! Ich bringe Bücher zurück.",
+                "why": "Lena holt heute zum ersten Mal Bücher ab."
+              },
+              {
+                "zh": "王教授，我只有五分钟。",
+                "words": [
+                  "王|wang2",
+                  "教授|jiao4 shou4",
+                  "我|wo3",
+                  "只有|zhi3 you3",
+                  "五|wu3",
+                  "分钟|fen1 zhong1"
+                ],
+                "spoken": "wang2/jiao4 shou4 , wo2/zhi2 you2/wu3/fen1 zhong1 .",
+                "de": "Professor Wang, ich habe nur fünf Minuten.",
+                "why": "Das wäre unhöflich, und Lena hat Zeit mitgebracht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-03",
+          "who": "wang",
+          "zh": "一共十本书，还有几篇文章。别着急，不用在一个星期里都读完。",
+          "words": [
+            "一共|yi2 gong4",
+            "十|shi2",
+            "本|ben3",
+            "书|shu1",
+            "还|hai2",
+            "有|you3",
+            "几|ji3",
+            "篇|pian1",
+            "文章|wen2 zhang1",
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "不用|bu2 yong4",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "里|li3",
+            "都|dou1",
+            "读|du2",
+            "完|wan2"
+          ],
+          "spoken": "yi2 gong4/shi2/ben3/shu1 , hai2/you2/ji3/pian1/wen2 zhang1 . bie2/zhao2 ji2 , bu2 yong4/zai4/yi2/ge5/xing1 qi1/li3/dou1/du2/wan2 .",
+          "de": "Zehn Bücher insgesamt und dazu einige Aufsätze. Keine Eile, du musst nicht alles in einer Woche lesen.",
+          "lit": "Insgesamt zehn Bücher, außerdem einige Artikel. Nur keine Eile, du musst nicht in einer Woche alles fertig lesen."
+        },
+        {
+          "id": "h6-cv02-04",
+          "who": "lena",
+          "zh": "那我应该先读哪一本？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "应该|ying1 gai1",
+            "先|xian1",
+            "读|du2",
+            "哪|na3",
+            "一|yi1",
+            "本|ben3"
+          ],
+          "spoken": "na4/wo3/ying1 gai1/xian1/du2/na3/yi4/ben3 ?",
+          "de": "Welches soll ich dann zuerst lesen?",
+          "lit": "Welches sollte ich dann zuerst lesen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我先读最厚的一本吧。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "先|xian1",
+                  "读|du2",
+                  "最|zui4",
+                  "厚|hou4",
+                  "的|de5",
+                  "一|yi1",
+                  "本|ben3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3/xian1/du2/zui4/hou4/de5/yi4/ben3/ba5 .",
+                "de": "Dann lese ich zuerst das dickste.",
+                "why": "Lena fragt Professor Wang um Rat, statt einfach das dickste zu nehmen."
+              },
+              {
+                "zh": "那我一本也不读了。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "一|yi1",
+                  "本|ben3",
+                  "也|ye3",
+                  "不|bu4",
+                  "读|du2",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3/yi4/ben2/ye3/bu4/du2/le5 .",
+                "de": "Dann lese ich gar keins.",
+                "why": "Lena braucht die Literatur für ihre Arbeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-05",
+          "who": "wang",
+          "zh": "先读这篇一九八六年的文章。它不长，可是后来很多研究都是从它开始的。",
+          "words": [
+            "先|xian1",
+            "读|du2",
+            "这|zhe4",
+            "篇|pian1",
+            "一|yi1",
+            "九|jiu3",
+            "八|ba1",
+            "六|liu4",
+            "年|nian2",
+            "的|de5",
+            "文章|wen2 zhang1",
+            "它|ta1",
+            "不|bu4",
+            "长|chang2",
+            "可是|ke3 shi4",
+            "后来|hou4 lai2",
+            "很|hen3",
+            "多|duo1",
+            "研究|yan2 jiu1",
+            "都|dou1",
+            "是|shi4",
+            "从|cong2",
+            "它|ta1",
+            "开始|kai1 shi3",
+            "的|de5"
+          ],
+          "spoken": "xian1/du2/zhe4/pian1/yi1/jiu3/ba1/liu4/nian2/de5/wen2 zhang1 . ta1/bu4/chang2 , ke3 shi4/hou4 lai2/hen3/duo1/yan2 jiu1/dou1/shi4/cong2/ta1/kai1 shi3/de5 .",
+          "de": "Lies zuerst diesen Aufsatz von 1986. Er ist nicht lang, aber viele spätere Untersuchungen bauen auf ihm auf.",
+          "lit": "Lies zuerst diesen Artikel von 1986. Er ist nicht lang, aber viele spätere Forschungen haben bei ihm angefangen."
+        },
+        {
+          "id": "h6-cv02-06",
+          "who": "lena",
+          "zh": "我读文献的时候总是读得很慢，您有什么好办法吗？",
+          "words": [
+            "我|wo3",
+            "读|du2",
+            "文献|wen2 xian4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "总是|zong3 shi4",
+            "读|du2",
+            "得|de5",
+            "很|hen3",
+            "慢|man4",
+            "您|nin2",
+            "有|you3",
+            "什么|shen2 me5",
+            "好|hao3",
+            "办法|ban4 fa3",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/du2/wen2 xian4/de5/shi2 hou5/zong3 shi4/du2/de5/hen3/man4 , nin2/you3/shen2 me5/hao3/ban4 fa3/ma5 ?",
+          "de": "Ich lese Fachliteratur immer sehr langsam. Haben Sie einen guten Tipp?",
+          "lit": "Wenn ich Fachliteratur lese, lese ich immer sehr langsam, haben Sie eine gute Methode?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我读文献的时候总是读得很快，一天能读五本。",
+                "words": [
+                  "我|wo3",
+                  "读|du2",
+                  "文献|wen2 xian4",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "总是|zong3 shi4",
+                  "读|du2",
+                  "得|de5",
+                  "很|hen3",
+                  "快|kuai4",
+                  "一|yi1",
+                  "天|tian1",
+                  "能|neng2",
+                  "读|du2",
+                  "五|wu3",
+                  "本|ben3"
+                ],
+                "spoken": "wo3/du2/wen2 xian4/de5/shi2 hou5/zong3 shi4/du2/de5/hen3/kuai4 , yi4/tian1/neng2/du2/wu2/ben3 .",
+                "de": "Ich lese Fachliteratur immer sehr schnell, fünf Bücher am Tag.",
+                "why": "Dann bräuchte Lena keinen Rat."
+              },
+              {
+                "zh": "我不喜欢读文献，您能帮我读吗？",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "读|du2",
+                  "文献|wen2 xian4",
+                  "您|nin2",
+                  "能|neng2",
+                  "帮|bang1",
+                  "我|wo3",
+                  "读|du2",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/bu4/xi3 huan5/du2/wen2 xian4 , nin2/neng2/bang1/wo3/du2/ma5 ?",
+                "de": "Ich lese nicht gern Fachliteratur, können Sie das für mich tun?",
+                "why": "Lesen muss Lena selbst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-07",
+          "who": "wang",
+          "zh": "先看题目和结论，再决定要不要从第一页读。不是每本书都要从头读到最后。",
+          "words": [
+            "先|xian1",
+            "看|kan4",
+            "题目|ti2 mu4",
+            "和|he2",
+            "结论|jie2 lun4",
+            "再|zai4",
+            "决定|jue2 ding4",
+            "要不|yao4 bu4",
+            "要|yao4",
+            "从|cong2",
+            "第|di4",
+            "一|yi1",
+            "页|ye4",
+            "读|du2",
+            "不|bu4",
+            "是|shi4",
+            "每|mei3",
+            "本|ben3",
+            "书|shu1",
+            "都|dou1",
+            "要|yao4",
+            "从|cong2",
+            "头|tou2",
+            "读|du2",
+            "到|dao4",
+            "最后|zui4 hou4"
+          ],
+          "spoken": "xian1/kan4/ti2 mu4/he2/jie2 lun4 , zai4/jue2 ding4/yao4 bu4/yao4/cong2/di4/yi1/ye4/du2 . bu2/shi4/mei2/ben3/shu1/dou1/yao4/cong2/tou2/du2/dao4/zui4 hou4 .",
+          "de": "Sieh dir zuerst Titel und Schluss an und entscheide dann, ob du von der ersten Seite an liest. Nicht jedes Buch muss man von vorn bis hinten lesen.",
+          "lit": "Sieh zuerst Titel und Schlussfolgerung an, dann entscheide, ob du von der ersten Seite lesen willst. Nicht jedes Buch muss man vom Anfang bis zum Ende lesen."
+        },
+        {
+          "id": "h6-cv02-08",
+          "who": "lena",
+          "zh": "原来是这样！我以前每本书都从第一页开始读。",
+          "words": [
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "我|wo3",
+            "以前|yi3 qian2",
+            "每|mei3",
+            "本|ben3",
+            "书|shu1",
+            "都|dou1",
+            "从|cong2",
+            "第|di4",
+            "一|yi1",
+            "页|ye4",
+            "开始|kai1 shi3",
+            "读|du2"
+          ],
+          "spoken": "yuan2 lai2/shi4/zhe4 yang4 ! wo2/yi3 qian2/mei2/ben3/shu1/dou1/cong2/di4/yi1/ye4/kai1 shi3/du2 .",
+          "de": "Ach so! Bisher habe ich jedes Buch auf der ersten Seite angefangen.",
+          "lit": "So ist das also! Früher habe ich jedes Buch ab der ersten Seite zu lesen begonnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "原来是这样！那我以后只看题目。",
+                "words": [
+                  "原来|yuan2 lai2",
+                  "是|shi4",
+                  "这样|zhe4 yang4",
+                  "那|na4",
+                  "我|wo3",
+                  "以后|yi3 hou4",
+                  "只|zhi3",
+                  "看|kan4",
+                  "题目|ti2 mu4"
+                ],
+                "spoken": "yuan2 lai2/shi4/zhe4 yang4 ! na4/wo2/yi3 hou4/zhi3/kan4/ti2 mu4 .",
+                "de": "Ach so! Dann lese ich künftig nur noch die Titel.",
+                "why": "Nach Titel und Schluss soll man entscheiden, ob man weiterliest, nicht beim Titel aufhören."
+              },
+              {
+                "zh": "这个办法不对，我不同意。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "办法|ban4 fa3",
+                  "不|bu4",
+                  "对|dui4",
+                  "我|wo3",
+                  "不|bu4",
+                  "同意|tong2 yi4"
+                ],
+                "spoken": "zhe4 ge5/ban4 fa3/bu2/dui4 , wo3/bu4/tong2 yi4 .",
+                "de": "Diese Methode ist falsch, da bin ich anderer Meinung.",
+                "why": "Lena findet den Tipp hilfreich."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-09",
+          "who": "wang",
+          "zh": "你的假设是什么？说给我听听。",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "假设|jia3 she4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "说|shuo1",
+            "给|gei3",
+            "我|wo3",
+            "听听|ting1 ting5"
+          ],
+          "spoken": "ni3/de5/jia3 she4/shi4/shen2 me5 ? shuo1/gei2/wo3/ting1 ting5 .",
+          "de": "Was ist deine Annahme? Erzähl mal.",
+          "lit": "Was ist deine Annahme? Sag sie mir, damit ich sie höre."
+        },
+        {
+          "id": "h6-cv02-10",
+          "who": "lena",
+          "zh": "我觉得孩子们不说话，不是因为不会，而是因为怕说错。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "不|bu4",
+            "说话|shuo1 hua4",
+            "不|bu4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "不|bu4",
+            "会|hui4",
+            "而|er2",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4"
+          ],
+          "spoken": "wo3/jue2 de5/hai2 zi5/men5/bu4/shuo1 hua4 , bu2/shi4/yin1 wei4/bu2/hui4 , er2/shi4/yin1 wei4/pa4/shuo1/cuo4 .",
+          "de": "Ich glaube, die Kinder sprechen nicht, weil sie Angst haben, etwas falsch zu sagen, nicht weil sie es nicht können.",
+          "lit": "Ich finde, die Kinder sprechen nicht, nicht weil sie es nicht können, sondern weil sie fürchten, falsch zu sprechen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我觉得孩子们不说话，是因为他们不喜欢德语。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "不|bu4",
+                  "说话|shuo1 hua4",
+                  "是|shi4",
+                  "因为|yin1 wei4",
+                  "他们|ta1 men5",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "德语|de2 yu3"
+                ],
+                "spoken": "wo3/jue2 de5/hai2 zi5/men5/bu4/shuo1 hua4 , shi4/yin1 wei4/ta1 men5/bu4/xi3 huan5/de2 yu3 .",
+                "de": "Ich glaube, die Kinder sprechen nicht, weil sie Deutsch nicht mögen.",
+                "why": "Die Kinder kommen freiwillig, Lena vermutet die Angst vor Fehlern."
+              },
+              {
+                "zh": "我还没有假设，我想先听您的。",
+                "words": [
+                  "我|wo3",
+                  "还|hai2",
+                  "没有|mei2 you3",
+                  "假设|jia3 she4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "先|xian1",
+                  "听|ting1",
+                  "您|nin2",
+                  "的|de5"
+                ],
+                "spoken": "wo3/hai2/mei2 you2/jia3 she4 , wo2/xiang3/xian1/ting1/nin2/de5 .",
+                "de": "Ich habe noch keine Annahme, ich möchte erst Ihre hören.",
+                "why": "Lena hat ihre Annahme schon mit Frau Gao besprochen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-11",
+          "who": "wang",
+          "zh": "嗯，这个假设很多人都提过。你的研究有什么新的地方？",
+          "words": [
+            "嗯|ng4",
+            "这个|zhe4 ge5",
+            "假设|jia3 she4",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "都|dou1",
+            "提|ti2",
+            "过|guo5",
+            "你|ni3",
+            "的|de5",
+            "研究|yan2 jiu1",
+            "有|you3",
+            "什么|shen2 me5",
+            "新|xin1",
+            "的|de5",
+            "地方|di4 fang5"
+          ],
+          "spoken": "ng4 , zhe4 ge5/jia3 she4/hen3/duo1/ren2/dou1/ti2/guo5 . ni3/de5/yan2 jiu1/you3/shen2 me5/xin1/de5/di4 fang5 ?",
+          "de": "Hm, diese Annahme haben schon viele vertreten. Was ist neu an deiner Untersuchung?",
+          "lit": "Hm, diese Annahme haben viele schon vorgebracht. Was hat deine Forschung Neues?"
+        },
+        {
+          "id": "h6-cv02-12",
+          "who": "lena",
+          "zh": "我研究的是学德语的中国孩子，这方面的文献还很少。",
+          "words": [
+            "我|wo3",
+            "研究|yan2 jiu1",
+            "的|de5",
+            "是|shi4",
+            "学|xue2",
+            "德语|de2 yu3",
+            "的|de5",
+            "中国|zhong1 guo2",
+            "孩子|hai2 zi5",
+            "这|zhe4",
+            "方面|fang1 mian4",
+            "的|de5",
+            "文献|wen2 xian4",
+            "还|hai2",
+            "很|hen3",
+            "少|shao3"
+          ],
+          "spoken": "wo3/yan2 jiu1/de5/shi4/xue2/de2 yu3/de5/zhong1 guo2/hai2 zi5 , zhe4/fang1 mian4/de5/wen2 xian4/hai2/hen2/shao3 .",
+          "de": "Ich untersuche chinesische Kinder, die Deutsch lernen. Dazu gibt es noch kaum Literatur.",
+          "lit": "Was ich erforsche, sind chinesische Kinder, die Deutsch lernen; Fachliteratur zu diesem Bereich gibt es noch sehr wenig.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我研究的是大学生，这方面的文献很多。",
+                "words": [
+                  "我|wo3",
+                  "研究|yan2 jiu1",
+                  "的|de5",
+                  "是|shi4",
+                  "大学生|da4 xue2 sheng1",
+                  "这|zhe4",
+                  "方面|fang1 mian4",
+                  "的|de5",
+                  "文献|wen2 xian4",
+                  "很|hen3",
+                  "多|duo1"
+                ],
+                "spoken": "wo3/yan2 jiu1/de5/shi4/da4 xue2 sheng1 , zhe4/fang1 mian4/de5/wen2 xian4/hen3/duo1 .",
+                "de": "Ich untersuche Studierende, darüber gibt es viel Literatur.",
+                "why": "Lena untersucht Kinder aus ihrer Deutschgruppe."
+              },
+              {
+                "zh": "没有什么新的，跟别人的一样。",
+                "words": [
+                  "没有|mei2 you3",
+                  "什么|shen2 me5",
+                  "新|xin1",
+                  "的|de5",
+                  "跟|gen1",
+                  "别人|bie2 ren2",
+                  "的|de5",
+                  "一样|yi2 yang4"
+                ],
+                "spoken": "mei2 you3/shen2 me5/xin1/de5 , gen1/bie2 ren2/de5/yi2 yang4 .",
+                "de": "Nichts Neues, es ist wie bei den anderen.",
+                "why": "Das Neue an Lenas Arbeit sind die Kinder, die Deutsch lernen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-13",
+          "who": "wang",
+          "zh": "好！对于这个问题，我自己也有一点儿经验。",
+          "words": [
+            "好|hao3",
+            "对于|dui4 yu2",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "经验|jing1 yan4"
+          ],
+          "spoken": "hao3 ! dui4 yu2/zhe4 ge5/wen4 ti2 , wo3/zi4 ji2/ye2/you3/yi4 dian3 r5/jing1 yan4 .",
+          "de": "Gut! Zu dieser Frage habe ich selbst ein wenig Erfahrung.",
+          "lit": "Gut! Was diese Frage betrifft, habe ich selbst auch ein bisschen Erfahrung."
+        },
+        {
+          "id": "h6-cv02-14",
+          "who": "wang",
+          "zh": "很多年前，我在外国教过三年汉语。我的学生也不敢开口，上课的时候教室里安静极了。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "我|wo3",
+            "在|zai4",
+            "外国|wai4 guo2",
+            "教|jiao1",
+            "过|guo5",
+            "三|san1",
+            "年|nian2",
+            "汉语|han4 yu3",
+            "我|wo3",
+            "的|de5",
+            "学生|xue2 sheng1",
+            "也|ye3",
+            "不|bu4",
+            "敢|gan3",
+            "开|kai1",
+            "口|kou3",
+            "上课|shang4 ke4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "教室|jiao4 shi4",
+            "里|li3",
+            "安静|an1 jing4",
+            "极|ji2",
+            "了|le5"
+          ],
+          "spoken": "hen3/duo1/nian2/qian2 , wo3/zai4/wai4 guo2/jiao1/guo5/san1/nian2/han4 yu3 . wo3/de5/xue2 sheng1/ye3/bu4/gan3/kai1/kou3 , shang4 ke4/de5/shi2 hou5/jiao4 shi4/li5/an1 jing4/ji2/le5 .",
+          "de": "Vor vielen Jahren habe ich drei Jahre im Ausland Chinesisch unterrichtet. Auch meine Studenten trauten sich nicht zu sprechen; im Unterricht war es mucksmäuschenstill.",
+          "lit": "Vor vielen Jahren habe ich im Ausland drei Jahre Chinesisch unterrichtet. Meine Studenten wagten auch nicht, den Mund aufzumachen, im Unterricht war das Klassenzimmer äußerst still."
+        },
+        {
+          "id": "h6-cv02-15",
+          "who": "lena",
+          "zh": "那您是怎么做的？",
+          "words": [
+            "那|na4",
+            "您|nin2",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "na4/nin2/shi4/zen3 me5/zuo4/de5 ?",
+          "de": "Und was haben Sie gemacht?",
+          "lit": "Wie haben Sie es dann gemacht?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您为什么不回国呢？",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "为什么|wei4 shen2 me5",
+                  "不|bu4",
+                  "回|hui2",
+                  "国|guo2",
+                  "呢|ne5"
+                ],
+                "spoken": "na4/nin2/wei4 shen2 me5/bu4/hui2/guo2/ne5 ?",
+                "de": "Warum sind Sie dann nicht zurückgekommen?",
+                "why": "Lena will wissen, wie er das Problem gelöst hat."
+              },
+              {
+                "zh": "那他们后来都不学了吗？",
+                "words": [
+                  "那|na4",
+                  "他们|ta1 men5",
+                  "后来|hou4 lai2",
+                  "都|dou1",
+                  "不|bu4",
+                  "学|xue2",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/ta1 men5/hou4 lai2/dou1/bu4/xue2/le5/ma5 ?",
+                "de": "Haben sie dann alle aufgehört?",
+                "why": "Professor Wang erzählt gleich von einer Lösung, nicht von einem Ende."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-16",
+          "who": "wang",
+          "zh": "我每节课先教他们唱一首中文歌。唱歌的时候，错了也没有人笑。",
+          "words": [
+            "我|wo3",
+            "每|mei3",
+            "节|jie2",
+            "课|ke4",
+            "先|xian1",
+            "教|jiao1",
+            "他们|ta1 men5",
+            "唱|chang4",
+            "一|yi1",
+            "首|shou3",
+            "中文|zhong1 wen2",
+            "歌|ge1",
+            "唱|chang4",
+            "歌|ge1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "错|cuo4",
+            "了|le5",
+            "也|ye3",
+            "没有|mei2 you3",
+            "人|ren2",
+            "笑|xiao4"
+          ],
+          "spoken": "wo2/mei3/jie2/ke4/xian1/jiao1/ta1 men5/chang4/yi4/shou3/zhong1 wen2/ge1 . chang4/ge1/de5/shi2 hou5 , cuo4/le5/ye3/mei2 you3/ren2/xiao4 .",
+          "de": "Jede Stunde habe ich ihnen zuerst ein chinesisches Lied beigebracht. Beim Singen lacht keiner, wenn man einen Fehler macht.",
+          "lit": "Ich habe ihnen jede Stunde zuerst ein chinesisches Lied beigebracht. Beim Singen lacht niemand, auch wenn es falsch ist."
+        },
+        {
+          "id": "h6-cv02-17",
+          "who": "lena",
+          "zh": "这个办法真好！我的德语课也是先唱一首歌。",
+          "words": [
+            "这个|zhe4 ge5",
+            "办法|ban4 fa3",
+            "真|zhen1",
+            "好|hao3",
+            "我|wo3",
+            "的|de5",
+            "德语|de2 yu3",
+            "课|ke4",
+            "也|ye3",
+            "是|shi4",
+            "先|xian1",
+            "唱|chang4",
+            "一|yi1",
+            "首|shou3",
+            "歌|ge1"
+          ],
+          "spoken": "zhe4 ge5/ban4 fa3/zhen1/hao3 ! wo3/de5/de2 yu3/ke4/ye3/shi4/xian1/chang4/yi4/shou3/ge1 .",
+          "de": "Das ist eine gute Methode! Meine Deutschstunden fangen auch mit einem Lied an.",
+          "lit": "Diese Methode ist wirklich gut! Mein Deutschunterricht ist auch zuerst ein Lied singen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这个办法不好，孩子们都不爱唱歌。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "办法|ban4 fa3",
+                  "不|bu4",
+                  "好|hao3",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "都|dou1",
+                  "不|bu4",
+                  "爱|ai4",
+                  "唱|chang4",
+                  "歌|ge1"
+                ],
+                "spoken": "zhe4 ge5/ban4 fa3/bu4/hao3 , hai2 zi5/men5/dou1/bu2/ai4/chang4/ge1 .",
+                "de": "Das ist keine gute Methode, Kinder singen nicht gern.",
+                "why": "In Lenas Deutschgruppe beginnt jede Stunde mit einem Lied."
+              },
+              {
+                "zh": "唱歌？我上课从来不唱歌。",
+                "words": [
+                  "唱|chang4",
+                  "歌|ge1",
+                  "我|wo3",
+                  "上课|shang4 ke4",
+                  "从来|cong2 lai2",
+                  "不|bu4",
+                  "唱|chang4",
+                  "歌|ge1"
+                ],
+                "spoken": "chang4/ge1 ? wo3/shang4 ke4/cong2 lai2/bu2/chang4/ge1 .",
+                "de": "Singen? Im Unterricht singe ich nie.",
+                "why": "Lena singt mit der Gruppe zu Beginn jeder Stunde."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-18",
+          "who": "wang",
+          "zh": "你看，我们的理念是一样的。这些经验我写在一本书里了。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "我们|wo3 men5",
+            "的|de5",
+            "理念|li3 nian4",
+            "是|shi4",
+            "一样|yi2 yang4",
+            "的|de5",
+            "这些|zhe4 xie1",
+            "经验|jing1 yan4",
+            "我|wo3",
+            "写|xie3",
+            "在|zai4",
+            "一|yi1",
+            "本|ben3",
+            "书|shu1",
+            "里|li3",
+            "了|le5"
+          ],
+          "spoken": "ni3/kan4 , wo3 men5/de5/li3 nian4/shi4/yi2 yang4/de5 . zhe4 xie1/jing1 yan4/wo2/xie3/zai4/yi4/ben3/shu1/li5/le5 .",
+          "de": "Siehst du, wir haben denselben Leitgedanken. Diese Erfahrungen habe ich in einem Buch aufgeschrieben.",
+          "lit": "Sieh mal, unsere Leitgedanken sind gleich. Diese Erfahrungen habe ich in ein Buch geschrieben."
+        },
+        {
+          "id": "h6-cv02-19",
+          "who": "wang",
+          "zh": "这是我的第一本书，出版于一九九一年，现在已经买不到了，我只有这一本了。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "本|ben3",
+            "书|shu1",
+            "出版|chu1 ban3",
+            "于|yu2",
+            "一|yi1",
+            "九|jiu3",
+            "九|jiu3",
+            "一|yi1",
+            "年|nian2",
+            "现在|xian4 zai4",
+            "已经|yi3 jing1",
+            "买|mai3",
+            "不|bu4",
+            "到|dao4",
+            "了|le5",
+            "我|wo3",
+            "只有|zhi3 you3",
+            "这|zhe4",
+            "一|yi1",
+            "本|ben3",
+            "了|le5"
+          ],
+          "spoken": "zhe4/shi4/wo3/de5/di4/yi1/ben3/shu1 , chu1 ban3/yu2/yi1/jiu2/jiu3/yi1/nian2 , xian4 zai4/yi3 jing1/mai3/bu2/dao4/le5 , wo2/zhi2 you3/zhe4/yi4/ben3/le5 .",
+          "de": "Das ist mein erstes Buch, erschienen 1991. Man kann es nicht mehr kaufen, ich habe nur noch dieses eine.",
+          "lit": "Das ist mein erstes Buch, herausgegeben 1991, jetzt kann man es nicht mehr kaufen, ich habe nur noch dieses eine."
+        },
+        {
+          "id": "h6-cv02-20",
+          "who": "lena",
+          "zh": "这么重要的书，我怎么能拿走呢？",
+          "words": [
+            "这么|zhe4 me5",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "书|shu1",
+            "我|wo3",
+            "怎么|zen3 me5",
+            "能|neng2",
+            "拿|na2",
+            "走|zou3",
+            "呢|ne5"
+          ],
+          "spoken": "zhe4 me5/zhong4 yao4/de5/shu1 , wo2/zen3 me5/neng2/na2/zou3/ne5 ?",
+          "de": "So ein wichtiges Buch kann ich doch nicht mitnehmen!",
+          "lit": "Wie könnte ich so ein wichtiges Buch mitnehmen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了，那我就不还了！",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "那|na4",
+                  "我|wo3",
+                  "就|jiu4",
+                  "不|bu4",
+                  "还|huan2",
+                  "了|le5"
+                ],
+                "spoken": "tai4/hao3/le5 , na4/wo3/jiu4/bu4/huan2/le5 !",
+                "de": "Wunderbar, dann gebe ich es nicht zurück!",
+                "why": "Es ist sein letztes Exemplar, das wäre sehr unhöflich."
+              },
+              {
+                "zh": "这本书太老了，我不要。",
+                "words": [
+                  "这|zhe4",
+                  "本|ben3",
+                  "书|shu1",
+                  "太|tai4",
+                  "老|lao3",
+                  "了|le5",
+                  "我|wo3",
+                  "不要|bu2 yao4"
+                ],
+                "spoken": "zhe4/ben3/shu1/tai4/lao3/le5 , wo3/bu2 yao4 .",
+                "de": "Das Buch ist zu alt, ich will es nicht.",
+                "why": "Das Buch ist für Lenas Thema wichtig, und Ablehnen wäre unhöflich."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-21",
+          "who": "wang",
+          "zh": "是借给你，不是送给你。还书的时候，你得告诉我一件事。",
+          "words": [
+            "是|shi4",
+            "借|jie4",
+            "给|gei3",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "送|song4",
+            "给|gei3",
+            "你|ni3",
+            "还|huan2",
+            "书|shu1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "你|ni3",
+            "得|dei3",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "shi4/jie4/gei2/ni3 , bu2/shi4/song4/gei2/ni3 . huan2/shu1/de5/shi2 hou5 , ni2/dei3/gao4 su5/wo3/yi2/jian4/shi4 .",
+          "de": "Ich leihe es dir, ich schenke es dir nicht. Wenn du es zurückbringst, musst du mir etwas sagen.",
+          "lit": "Es ist dir geliehen, nicht geschenkt. Wenn du das Buch zurückgibst, musst du mir eine Sache sagen."
+        },
+        {
+          "id": "h6-cv02-22",
+          "who": "lena",
+          "zh": "什么事？",
+          "words": [
+            "什么|shen2 me5",
+            "事|shi4"
+          ],
+          "spoken": "shen2 me5/shi4 ?",
+          "de": "Was denn?",
+          "lit": "Was für eine Sache?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我现在很忙，下次再说吧。",
+                "words": [
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "很|hen3",
+                  "忙|mang2",
+                  "下|xia4",
+                  "次|ci4",
+                  "再说|zai4 shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/xian4 zai4/hen3/mang2 , xia4/ci4/zai4 shuo1/ba5 .",
+                "de": "Ich habe gerade viel zu tun, ein andermal.",
+                "why": "Lena will wissen, was Professor Wang meint."
+              },
+              {
+                "zh": "我知道，是书的价钱。",
+                "words": [
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "是|shi4",
+                  "书|shu1",
+                  "的|de5",
+                  "价钱|jia4 qian2"
+                ],
+                "spoken": "wo3/zhi1 dao4 , shi4/shu1/de5/jia4 qian2 .",
+                "de": "Ich weiß schon: den Preis des Buchs.",
+                "why": "Professor Wang will kein Geld, er meint seine Frage vom letzten Jahr."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-23",
+          "who": "wang",
+          "zh": "去年我问你的那个问题，你还没回答呢。",
+          "words": [
+            "去年|qu4 nian2",
+            "我|wo3",
+            "问|wen4",
+            "你|ni3",
+            "的|de5",
+            "那个|na4 ge5",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "还|hai2",
+            "没|mei2",
+            "回答|hui2 da2",
+            "呢|ne5"
+          ],
+          "spoken": "qu4 nian2/wo3/wen4/ni3/de5/na4 ge5/wen4 ti2 , ni3/hai2/mei2/hui2 da2/ne5 .",
+          "de": "Die Frage, die ich dir letztes Jahr gestellt habe, hast du noch nicht beantwortet.",
+          "lit": "Die Frage, die ich dir letztes Jahr gestellt habe, hast du noch nicht beantwortet."
+        },
+        {
+          "id": "h6-cv02-24",
+          "who": "lena",
+          "zh": "王教授，等我写完论文，一定回答您。",
+          "words": [
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "等|deng3",
+            "我|wo3",
+            "写|xie3",
+            "完|wan2",
+            "论文|lun4 wen2",
+            "一定|yi2 ding4",
+            "回答|hui2 da2",
+            "您|nin2"
+          ],
+          "spoken": "wang2/jiao4 shou4 , deng2/wo2/xie3/wan2/lun4 wen2 , yi2 ding4/hui2 da2/nin2 .",
+          "de": "Professor Wang, wenn meine Arbeit fertig ist, antworte ich Ihnen bestimmt.",
+          "lit": "Professor Wang, wenn ich die Arbeit fertig geschrieben habe, antworte ich Ihnen bestimmt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "王教授，我早就忘了您的问题。",
+                "words": [
+                  "王|wang2",
+                  "教授|jiao4 shou4",
+                  "我|wo3",
+                  "早|zao3",
+                  "就|jiu4",
+                  "忘|wang4",
+                  "了|le5",
+                  "您|nin2",
+                  "的|de5",
+                  "问题|wen4 ti2"
+                ],
+                "spoken": "wang2/jiao4 shou4 , wo2/zao3/jiu4/wang4/le5/nin2/de5/wen4 ti2 .",
+                "de": "Professor Wang, Ihre Frage habe ich längst vergessen.",
+                "why": "Lena hat die Frage nicht vergessen, sie will erst die Arbeit fertig schreiben."
+              },
+              {
+                "zh": "王教授，我现在就不想回答。",
+                "words": [
+                  "王|wang2",
+                  "教授|jiao4 shou4",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "就|jiu4",
+                  "不|bu4",
+                  "想|xiang3",
+                  "回答|hui2 da2"
+                ],
+                "spoken": "wang2/jiao4 shou4 , wo3/xian4 zai4/jiu4/bu4/xiang3/hui2 da2 .",
+                "de": "Professor Wang, darauf will ich jetzt nicht antworten.",
+                "why": "Das wäre unhöflich; Lena verspricht eine Antwort nach der Arbeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv02-25",
+          "who": "wang",
+          "zh": "好，我不着急。这么多书，路上小心！",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "不|bu4",
+            "着急|zhao2 ji2",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "书|shu1",
+            "路上|lu4 shang5",
+            "小心|xiao3 xin1"
+          ],
+          "spoken": "hao3 , wo3/bu4/zhao2 ji2 . zhe4 me5/duo1/shu1 , lu4 shang5/xiao3 xin1 !",
+          "de": "Gut, ich habe keine Eile. Bei so vielen Büchern: Pass auf dem Weg auf!",
+          "lit": "Gut, ich bin nicht in Eile. So viele Bücher, sei unterwegs vorsichtig!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Bücher hat Professor Wang für Lena bereitgelegt?",
+          "options": [
+            "zehn",
+            "drei",
+            "eins"
+          ],
+          "answer": 0,
+          "at": "h6-cv02-03"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv02-03",
+          "at": "h6-cv02-05",
+          "q": {
+            "id": "h6-cv02-q1",
+            "zh": "王教授让丽娜先读什么？",
+            "words": [
+              "王|wang2",
+              "教授|jiao4 shou4",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "先|xian1",
+              "读|du2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wang2/jiao4 shou4/rang4/li4 na4/xian1/du2/shen2 me5 ?",
+            "de": "Was soll Lena zuerst lesen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv02-q1a",
+              "zh": "一九八六年的那篇文章。",
+              "words": [
+                "一|yi1",
+                "九|jiu3",
+                "八|ba1",
+                "六|liu4",
+                "年|nian2",
+                "的|de5",
+                "那|na4",
+                "篇|pian1",
+                "文章|wen2 zhang1"
+              ],
+              "spoken": "yi1/jiu3/ba1/liu4/nian2/de5/na4/pian1/wen2 zhang1 .",
+              "de": "Den Aufsatz von 1986."
+            },
+            {
+              "id": "h6-cv02-q1b",
+              "zh": "王教授的第一本书。",
+              "words": [
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "的|de5",
+                "第|di4",
+                "一|yi1",
+                "本|ben3",
+                "书|shu1"
+              ],
+              "spoken": "wang2/jiao4 shou4/de5/di4/yi1/ben3/shu1 .",
+              "de": "Professor Wangs erstes Buch."
+            },
+            {
+              "id": "h6-cv02-q1c",
+              "zh": "最厚的那本书。",
+              "words": [
+                "最|zui4",
+                "厚|hou4",
+                "的|de5",
+                "那|na4",
+                "本|ben3",
+                "书|shu1"
+              ],
+              "spoken": "zui4/hou4/de5/na4/ben3/shu1 .",
+              "de": "Das dickste Buch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv02-06",
+          "at": "h6-cv02-08",
+          "q": {
+            "id": "h6-cv02-q2",
+            "zh": "读文献的时候，王教授有什么办法？",
+            "words": [
+              "读|du2",
+              "文献|wen2 xian4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "王|wang2",
+              "教授|jiao4 shou4",
+              "有|you3",
+              "什么|shen2 me5",
+              "办法|ban4 fa3"
+            ],
+            "spoken": "du2/wen2 xian4/de5/shi2 hou5 , wang2/jiao4 shou4/you3/shen2 me5/ban4 fa3 ?",
+            "de": "Welchen Tipp hat Professor Wang für das Lesen von Fachliteratur?"
+          },
+          "options": [
+            {
+              "id": "h6-cv02-q2a",
+              "zh": "先看题目和结论。",
+              "words": [
+                "先|xian1",
+                "看|kan4",
+                "题目|ti2 mu4",
+                "和|he2",
+                "结论|jie2 lun4"
+              ],
+              "spoken": "xian1/kan4/ti2 mu4/he2/jie2 lun4 .",
+              "de": "Zuerst Titel und Schluss ansehen."
+            },
+            {
+              "id": "h6-cv02-q2b",
+              "zh": "每本书都从第一页读。",
+              "words": [
+                "每|mei3",
+                "本|ben3",
+                "书|shu1",
+                "都|dou1",
+                "从|cong2",
+                "第|di4",
+                "一|yi1",
+                "页|ye4",
+                "读|du2"
+              ],
+              "spoken": "mei2/ben3/shu1/dou1/cong2/di4/yi1/ye4/du2 .",
+              "de": "Jedes Buch ab der ersten Seite lesen."
+            },
+            {
+              "id": "h6-cv02-q2c",
+              "zh": "一天读完一本书。",
+              "words": [
+                "一|yi1",
+                "天|tian1",
+                "读|du2",
+                "完|wan2",
+                "一|yi1",
+                "本|ben3",
+                "书|shu1"
+              ],
+              "spoken": "yi4/tian1/du2/wan2/yi4/ben3/shu1 .",
+              "de": "Jeden Tag ein Buch zu Ende lesen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist neu an Lenas Untersuchung?",
+          "options": [
+            "Sie untersucht chinesische Kinder, die Deutsch lernen.",
+            "Sie untersucht deutsche Kinder, die Chinesisch lernen.",
+            "Sie untersucht Studierende an der Uni."
+          ],
+          "answer": 0,
+          "at": "h6-cv02-12",
+          "from": "h6-cv02-11"
+        },
+        {
+          "q": "Wie war es in Professor Wangs Unterricht im Ausland anfangs?",
+          "options": [
+            "Sehr still, keiner traute sich zu sprechen.",
+            "Sehr laut, alle redeten durcheinander.",
+            "Es kam fast niemand."
+          ],
+          "answer": 0,
+          "at": "h6-cv02-14"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv02-14",
+          "at": "h6-cv02-16",
+          "q": {
+            "id": "h6-cv02-q3",
+            "zh": "王教授在外国上课的时候，每节课先做什么？",
+            "words": [
+              "王|wang2",
+              "教授|jiao4 shou4",
+              "在|zai4",
+              "外国|wai4 guo2",
+              "上课|shang4 ke4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "每|mei3",
+              "节|jie2",
+              "课|ke4",
+              "先|xian1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wang2/jiao4 shou4/zai4/wai4 guo2/shang4 ke4/de5/shi2 hou5 , mei3/jie2/ke4/xian1/zuo4/shen2 me5 ?",
+            "de": "Womit begann Professor Wang im Ausland jede Stunde?"
+          },
+          "options": [
+            {
+              "id": "h6-cv02-q3a",
+              "zh": "先教学生唱一首中文歌。",
+              "words": [
+                "先|xian1",
+                "教学|jiao4 xue2",
+                "生|sheng1",
+                "唱|chang4",
+                "一|yi1",
+                "首|shou3",
+                "中文|zhong1 wen2",
+                "歌|ge1"
+              ],
+              "spoken": "xian1/jiao4 xue2/sheng1/chang4/yi4/shou3/zhong1 wen2/ge1 .",
+              "de": "Er brachte ihnen zuerst ein chinesisches Lied bei."
+            },
+            {
+              "id": "h6-cv02-q3b",
+              "zh": "先考试。",
+              "words": [
+                "先|xian1",
+                "考试|kao3 shi4"
+              ],
+              "spoken": "xian1/kao3 shi4 .",
+              "de": "Mit einer Prüfung."
+            },
+            {
+              "id": "h6-cv02-q3c",
+              "zh": "先让学生写汉字。",
+              "words": [
+                "先|xian1",
+                "让|rang4",
+                "学生|xue2 sheng1",
+                "写|xie3",
+                "汉字|han4 zi4"
+              ],
+              "spoken": "xian1/rang4/xue2 sheng1/xie3/han4 zi4 .",
+              "de": "Die Studenten schrieben zuerst Zeichen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv02-17"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv02-19",
+          "gap": 8,
+          "wrong": [
+            "发表|fa1 biao3",
+            "成立|cheng2 li4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv02-21",
+          "at": "h6-cv02-23",
+          "q": {
+            "id": "h6-cv02-q4",
+            "zh": "还书的时候，丽娜要做什么？",
+            "words": [
+              "还|hai2",
+              "书|shu1",
+              "的|de5",
+              "时候|shi2 hou5",
+              "丽娜|li4 na4",
+              "要|yao4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hai2/shu1/de5/shi2 hou5 , li4 na4/yao4/zuo4/shen2 me5 ?",
+            "de": "Was soll Lena tun, wenn sie das Buch zurückbringt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv02-q4a",
+              "zh": "回答王教授去年的问题。",
+              "words": [
+                "回答|hui2 da2",
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "去年|qu4 nian2",
+                "的|de5",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "hui2 da2/wang2/jiao4 shou4/qu4 nian2/de5/wen4 ti2 .",
+              "de": "Professor Wangs Frage vom letzten Jahr beantworten."
+            },
+            {
+              "id": "h6-cv02-q4b",
+              "zh": "请王教授吃饭。",
+              "words": [
+                "请|qing3",
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "qing3/wang2/jiao4 shou4/chi1/fan4 .",
+              "de": "Professor Wang zum Essen einladen."
+            },
+            {
+              "id": "h6-cv02-q4c",
+              "zh": "再借一本书。",
+              "words": [
+                "再|zai4",
+                "借|jie4",
+                "一|yi1",
+                "本|ben3",
+                "书|shu1"
+              ],
+              "spoken": "zai4/jie4/yi4/ben3/shu1 .",
+              "de": "Noch ein Buch ausleihen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv02-07",
+            "h6-cv02-16",
+            "h6-cv02-21"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "文献|wen2 xian4",
+            "假设|jia3 she4",
+            "理念|li3 nian4",
+            "结论|jie2 lun4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

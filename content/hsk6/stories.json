@@ -1021,6 +1021,1010 @@
       }
     },
     {
+      "id": "h6-st02",
+      "title": "Die Lehrerin zu Hause",
+      "scene": "Lena ruft Xiaoxues Mutter an und erfährt, was Xiaoxue jeden Abend macht.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st02-01",
+          "zh": "星期四晚上八点，丽娜给小雪的妈妈打了一个电话。",
+          "words": [
+            "星期|xing1 qi1",
+            "四|si4",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "丽娜|li4 na4",
+            "给|gei3",
+            "小雪|xiao3 xue3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "打|da3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "电话|dian4 hua4"
+          ],
+          "spoken": "xing1 qi1/si4/wan3 shang5/ba1/dian3 , li4 na4/gei2/xiao2 xue3/de5/ma1 ma5/da3/le5/yi2/ge5/dian4 hua4 .",
+          "de": "Am Donnerstag um acht Uhr abends ruft Lena Xiaoxues Mutter an.",
+          "lit": "Donnerstagabend um acht hat Lena Xiaoxues Mama angerufen."
+        },
+        {
+          "id": "h6-st02-02",
+          "zh": "她想知道，为什么问卷上写着小雪每天晚上都在家说德语。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "为什么|wei4 shen2 me5",
+            "问卷|wen4 juan4",
+            "上|shang4",
+            "写|xie3",
+            "着|zhe5",
+            "小雪|xiao3 xue3",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "在|zai4",
+            "家|jia1",
+            "说|shuo1",
+            "德语|de2 yu3"
+          ],
+          "spoken": "ta1/xiang3/zhi1 dao4 , wei4 shen2 me5/wen4 juan4/shang4/xie3/zhe5/xiao2 xue2/mei3/tian1/wan3 shang5/dou1/zai4/jia1/shuo1/de2 yu3 .",
+          "de": "Sie möchte wissen, warum im Fragebogen steht, dass Xiaoxue jeden Abend zu Hause Deutsch spricht.",
+          "lit": "Sie will wissen, warum auf dem Fragebogen geschrieben steht, dass Xiaoxue jeden Abend zu Hause Deutsch spricht."
+        },
+        {
+          "id": "h6-st02-03",
+          "zh": "在课上，小雪念课文念得很好，可是要她自己用德语说一句，她就不敢了。所以丽娜很难相信。",
+          "words": [
+            "在|zai4",
+            "课|ke4",
+            "上|shang4",
+            "小雪|xiao3 xue3",
+            "念|nian4",
+            "课文|ke4 wen2",
+            "念|nian4",
+            "得|de5",
+            "很|hen3",
+            "好|hao3",
+            "可是|ke3 shi4",
+            "要|yao4",
+            "她|ta1",
+            "自己|zi4 ji3",
+            "用|yong4",
+            "德语|de2 yu3",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "她|ta1",
+            "就|jiu4",
+            "不|bu4",
+            "敢|gan3",
+            "了|le5",
+            "所以|suo3 yi3",
+            "丽娜|li4 na4",
+            "很|hen3",
+            "难|nan2",
+            "相信|xiang1 xin4"
+          ],
+          "spoken": "zai4/ke4/shang4 , xiao2 xue3/nian4/ke4 wen2/nian4/de5/hen2/hao3 , ke3 shi4/yao4/ta1/zi4 ji3/yong4/de2 yu3/shuo1/yi2/ju4 , ta1/jiu4/bu4/gan3/le5 . suo2 yi3/li4 na4/hen3/nan2/xiang1 xin4 .",
+          "de": "Im Unterricht liest Xiaoxue sehr gut vor, aber soll sie selbst einen Satz auf Deutsch sagen, traut sie sich nicht. Deshalb kann Lena das kaum glauben.",
+          "lit": "Im Unterricht liest Xiaoxue Texte sehr gut vor, aber will man, dass sie selbst auf Deutsch einen Satz sagt, wagt sie es nicht. Deshalb fällt es Lena schwer, es zu glauben."
+        },
+        {
+          "id": "h6-st02-04",
+          "para": true,
+          "zh": "小雪的妈妈笑了。她说，小雪在家是一位老师。",
+          "words": [
+            "小雪|xiao3 xue3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "笑|xiao4",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "小雪|xiao3 xue3",
+            "在|zai4",
+            "家|jia1",
+            "是|shi4",
+            "一|yi1",
+            "位|wei4",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "xiao2 xue3/de5/ma1 ma5/xiao4/le5 . ta1/shuo1 , xiao2 xue3/zai4/jia1/shi4/yi2/wei4/lao3 shi1 .",
+          "de": "Xiaoxues Mutter lacht. Sie sagt, zu Hause sei Xiaoxue Lehrerin.",
+          "lit": "Xiaoxues Mama hat gelacht. Sie sagt, Xiaoxue ist zu Hause eine Lehrerin."
+        },
+        {
+          "id": "h6-st02-05",
+          "zh": "每天吃完晚饭，小雪就把六岁的弟弟叫到自己的房间里，开始上德语课。",
+          "words": [
+            "每|mei3",
+            "天|tian1",
+            "吃|chi1",
+            "完|wan2",
+            "晚饭|wan3 fan4",
+            "小雪|xiao3 xue3",
+            "就|jiu4",
+            "把|ba3",
+            "六|liu4",
+            "岁|sui4",
+            "的|de5",
+            "弟弟|di4 di5",
+            "叫|jiao4",
+            "到|dao4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "房间|fang2 jian1",
+            "里|li3",
+            "开始|kai1 shi3",
+            "上|shang4",
+            "德语|de2 yu3",
+            "课|ke4"
+          ],
+          "spoken": "mei3/tian1/chi1/wan2/wan3 fan4 , xiao2 xue3/jiu4/ba3/liu4/sui4/de5/di4 di5/jiao4/dao4/zi4 ji3/de5/fang2 jian1/li5 , kai1 shi3/shang4/de2 yu3/ke4 .",
+          "de": "Jeden Tag nach dem Abendessen holt Xiaoxue ihren sechsjährigen Bruder in ihr Zimmer und beginnt mit dem Deutschunterricht.",
+          "lit": "Jeden Tag, wenn das Abendessen gegessen ist, ruft Xiaoxue den sechsjährigen jüngeren Bruder in ihr eigenes Zimmer und beginnt Deutschunterricht."
+        },
+        {
+          "id": "h6-st02-06",
+          "zh": "上课以前，小雪和弟弟先一起唱一首德语歌，就是丽娜每个星期三教的那首。",
+          "words": [
+            "上课|shang4 ke4",
+            "以前|yi3 qian2",
+            "小雪|xiao3 xue3",
+            "和|he2",
+            "弟弟|di4 di5",
+            "先|xian1",
+            "一起|yi4 qi3",
+            "唱|chang4",
+            "一|yi1",
+            "首|shou3",
+            "德语|de2 yu3",
+            "歌|ge1",
+            "就是|jiu4 shi4",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "教|jiao1",
+            "的|de5",
+            "那|na4",
+            "首|shou3"
+          ],
+          "spoken": "shang4 ke4/yi3 qian2 , xiao2 xue3/he2/di4 di5/xian1/yi4 qi3/chang4/yi4/shou3/de2 yu3/ge1 , jiu4 shi4/li4 na4/mei3/ge5/xing1 qi1/san1/jiao1/de5/na4/shou3 .",
+          "de": "Vor dem Unterricht singen Xiaoxue und ihr Bruder zusammen ein deutsches Lied, genau das, das Lena jeden Mittwoch mit der Gruppe singt.",
+          "lit": "Vor dem Unterricht singen Xiaoxue und der Bruder zuerst zusammen ein deutsches Lied, eben das, das Lena jeden Mittwoch beibringt."
+        },
+        {
+          "id": "h6-st02-07",
+          "zh": "然后她在一块小黑板上写新词，教弟弟读，读错了就让他再读一遍。",
+          "words": [
+            "然后|ran2 hou4",
+            "她|ta1",
+            "在|zai4",
+            "一|yi1",
+            "块|kuai4",
+            "小|xiao3",
+            "黑板|hei1 ban3",
+            "上|shang4",
+            "写|xie3",
+            "新|xin1",
+            "词|ci2",
+            "教|jiao1",
+            "弟弟|di4 di5",
+            "读|du2",
+            "读|du2",
+            "错|cuo4",
+            "了|le5",
+            "就|jiu4",
+            "让|rang4",
+            "他|ta1",
+            "再|zai4",
+            "读|du2",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "ran2 hou4/ta1/zai4/yi2/kuai4/xiao3/hei1 ban3/shang4/xie3/xin1/ci2 , jiao1/di4 di5/du2 , du2/cuo4/le5/jiu4/rang4/ta1/zai4/du2/yi2/bian4 .",
+          "de": "Dann schreibt sie neue Wörter an eine kleine Tafel und lässt ihren Bruder sie vorlesen; liest er falsch, muss er es noch einmal lesen.",
+          "lit": "Dann schreibt sie auf einer kleinen Tafel neue Wörter, bringt dem Bruder das Lesen bei, und wenn er falsch liest, lässt sie ihn noch einmal lesen."
+        },
+        {
+          "id": "h6-st02-08",
+          "zh": "最后还有游戏：小雪也画了很多小画，让弟弟用德语说出画上的东西。",
+          "words": [
+            "最后|zui4 hou4",
+            "还|hai2",
+            "有|you3",
+            "游戏|you2 xi4",
+            "小雪|xiao3 xue3",
+            "也|ye3",
+            "画|hua4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "小|xiao3",
+            "画|hua4",
+            "让|rang4",
+            "弟弟|di4 di5",
+            "用|yong4",
+            "德语|de2 yu3",
+            "说|shuo1",
+            "出|chu1",
+            "画|hua4",
+            "上|shang4",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "zui4 hou4/hai2/you3/you2 xi4 : xiao2 xue2/ye3/hua4/le5/hen3/duo1/xiao3/hua4 , rang4/di4 di5/yong4/de2 yu3/shuo1/chu1/hua4/shang4/de5/dong1 xi5 .",
+          "de": "Zum Schluss gibt es noch ein Spiel: Auch Xiaoxue hat viele kleine Bilder gemalt, und ihr Bruder muss auf Deutsch sagen, was darauf ist.",
+          "lit": "Zuletzt gibt es noch ein Spiel: Xiaoxue hat auch viele kleine Bilder gemalt und lässt den Bruder auf Deutsch die Dinge auf den Bildern nennen."
+        },
+        {
+          "id": "h6-st02-09",
+          "para": true,
+          "zh": "丽娜听了很吃惊。原来她在课上教的东西，小雪全都记住了，回家以后又教了一遍。",
+          "words": [
+            "丽娜|li4 na4",
+            "听|ting1",
+            "了|le5",
+            "很|hen3",
+            "吃惊|chi1 jing1",
+            "原来|yuan2 lai2",
+            "她|ta1",
+            "在|zai4",
+            "课|ke4",
+            "上|shang4",
+            "教|jiao1",
+            "的|de5",
+            "东西|dong1 xi5",
+            "小雪|xiao3 xue3",
+            "全都|quan2 dou1",
+            "记|ji4",
+            "住|zhu4",
+            "了|le5",
+            "回|hui2",
+            "家|jia1",
+            "以后|yi3 hou4",
+            "又|you4",
+            "教|jiao1",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "li4 na4/ting1/le5/hen3/chi1 jing1 . yuan2 lai2/ta1/zai4/ke4/shang4/jiao1/de5/dong1 xi5 , xiao2 xue3/quan2 dou1/ji4/zhu4/le5 , hui2/jia1/yi3 hou4/you4/jiao1/le5/yi2/bian4 .",
+          "de": "Lena ist sehr überrascht. Xiaoxue hat sich also alles gemerkt, was sie im Unterricht beibringt, und bringt es zu Hause noch einmal bei.",
+          "lit": "Lena hört es und ist sehr überrascht. Es stellt sich heraus: Was sie im Unterricht beibringt, hat sich Xiaoxue alles gemerkt und zu Hause noch einmal beigebracht."
+        },
+        {
+          "id": "h6-st02-10",
+          "zh": "小雪的妈妈说，女儿在家说德语的时候声音很大，一点儿也不紧张。",
+          "words": [
+            "小雪|xiao3 xue3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "女儿|nv3 er2",
+            "在|zai4",
+            "家|jia1",
+            "说|shuo1",
+            "德语|de2 yu3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "声音|sheng1 yin1",
+            "很|hen3",
+            "大|da4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "xiao2 xue3/de5/ma1 ma5/shuo1 , nv3 er2/zai4/jia1/shuo1/de2 yu3/de5/shi2 hou5/sheng1 yin1/hen3/da4 , yi4 dian2 r5/ye3/bu4/jin3 zhang1 .",
+          "de": "Xiaoxues Mutter erzählt, zu Hause spreche ihre Tochter laut Deutsch und sei kein bisschen nervös.",
+          "lit": "Xiaoxues Mama sagt, wenn die Tochter zu Hause Deutsch spricht, ist ihre Stimme laut, sie ist kein bisschen nervös."
+        },
+        {
+          "id": "h6-st02-11",
+          "zh": "有时弟弟不想学了，小雪还会像老师一样批评他。",
+          "words": [
+            "有时|you3 shi2",
+            "弟弟|di4 di5",
+            "不|bu4",
+            "想|xiang3",
+            "学|xue2",
+            "了|le5",
+            "小雪|xiao3 xue3",
+            "还|hai2",
+            "会|hui4",
+            "像|xiang4",
+            "老师|lao3 shi1",
+            "一样|yi2 yang4",
+            "批评|pi1 ping2",
+            "他|ta1"
+          ],
+          "spoken": "you3 shi2/di4 di5/bu4/xiang3/xue2/le5 , xiao2 xue3/hai2/hui4/xiang4/lao3 shi1/yi2 yang4/pi1 ping2/ta1 .",
+          "de": "Wenn der Bruder manchmal keine Lust mehr hat, schimpft Xiaoxue sogar mit ihm wie eine Lehrerin.",
+          "lit": "Manchmal will der Bruder nicht mehr lernen, dann kritisiert Xiaoxue ihn sogar wie eine Lehrerin."
+        },
+        {
+          "id": "h6-st02-12",
+          "zh": "现在弟弟已经能用德语从一数到二十，还会用德语说谢谢和晚安。",
+          "words": [
+            "现在|xian4 zai4",
+            "弟弟|di4 di5",
+            "已经|yi3 jing1",
+            "能|neng2",
+            "用|yong4",
+            "德语|de2 yu3",
+            "从|cong2",
+            "一|yi1",
+            "数|shu3",
+            "到|dao4",
+            "二|er4",
+            "十|shi2",
+            "还|hai2",
+            "会|hui4",
+            "用|yong4",
+            "德语|de2 yu3",
+            "说|shuo1",
+            "谢谢|xie4 xie5",
+            "和|he2",
+            "晚安|wan3 an1"
+          ],
+          "spoken": "xian4 zai4/di4 di5/yi3 jing1/neng2/yong4/de2 yu3/cong2/yi4/shu3/dao4/er4/shi2 , hai2/hui4/yong4/de2 yu3/shuo1/xie4 xie5/he2/wan3 an1 .",
+          "de": "Inzwischen kann der Bruder auf Deutsch von eins bis zwanzig zählen und auch danke und gute Nacht sagen.",
+          "lit": "Jetzt kann der Bruder schon auf Deutsch von eins bis zwanzig zählen, er kann auch auf Deutsch danke und gute Nacht sagen."
+        },
+        {
+          "id": "h6-st02-13",
+          "para": true,
+          "zh": "小雪的妈妈也想知道，为什么女儿在家敢说，在学校却不敢。",
+          "words": [
+            "小雪|xiao3 xue3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "也|ye3",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "为什么|wei4 shen2 me5",
+            "女儿|nv3 er2",
+            "在|zai4",
+            "家|jia1",
+            "敢|gan3",
+            "说|shuo1",
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "却|que4",
+            "不|bu4",
+            "敢|gan3"
+          ],
+          "spoken": "xiao2 xue3/de5/ma1 ma5/ye2/xiang3/zhi1 dao4 , wei4 shen2 me5/nv3 er2/zai4/jia1/gan3/shuo1 , zai4/xue2 xiao4/que4/bu4/gan3 .",
+          "de": "Auch Xiaoxues Mutter möchte wissen, warum sich ihre Tochter zu Hause zu sprechen traut, in der Schule aber nicht.",
+          "lit": "Xiaoxues Mama will auch wissen, warum die Tochter zu Hause zu sprechen wagt, in der Schule aber nicht."
+        },
+        {
+          "id": "h6-st02-14",
+          "zh": "丽娜想了想，觉得自己找到了答案。",
+          "words": [
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "了|le5",
+            "想|xiang3",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "答案|da2 an4"
+          ],
+          "spoken": "li4 na4/xiang3/le5/xiang3 , jue2 de5/zi4 ji2/zhao3/dao4/le5/da2 an4 .",
+          "de": "Lena denkt kurz nach und glaubt, die Antwort gefunden zu haben.",
+          "lit": "Lena dachte ein wenig nach und findet, sie hat die Antwort gefunden."
+        },
+        {
+          "id": "h6-st02-15",
+          "zh": "在家里，小雪是老师，说错了也没有人知道，弟弟只会认真地听。",
+          "words": [
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "小雪|xiao3 xue3",
+            "是|shi4",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "错|cuo4",
+            "了|le5",
+            "也|ye3",
+            "没有|mei2 you3",
+            "人|ren2",
+            "知道|zhi1 dao4",
+            "弟弟|di4 di5",
+            "只|zhi3",
+            "会|hui4",
+            "认真|ren4 zhen1",
+            "地|de5",
+            "听|ting1"
+          ],
+          "spoken": "zai4/jia1/li5 , xiao2 xue3/shi4/lao3 shi1 , shuo1/cuo4/le5/ye3/mei2 you3/ren2/zhi1 dao4 , di4 di5/zhi3/hui4/ren4 zhen1/de5/ting1 .",
+          "de": "Zu Hause ist Xiaoxue die Lehrerin. Macht sie einen Fehler, merkt es keiner; ihr Bruder hört nur aufmerksam zu.",
+          "lit": "Zu Hause ist Xiaoxue Lehrerin, wenn sie sich verspricht, weiß es niemand, der Bruder hört nur aufmerksam zu."
+        },
+        {
+          "id": "h6-st02-16",
+          "zh": "在学校，她是学生，旁边坐着十四个同学，谁都可能笑她。",
+          "words": [
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "她|ta1",
+            "是|shi4",
+            "学生|xue2 sheng1",
+            "旁边|pang2 bian1",
+            "坐|zuo4",
+            "着|zhe5",
+            "十|shi2",
+            "四|si4",
+            "个|ge4",
+            "同学|tong2 xue2",
+            "谁|shei2",
+            "都|dou1",
+            "可能|ke3 neng2",
+            "笑|xiao4",
+            "她|ta1"
+          ],
+          "spoken": "zai4/xue2 xiao4 , ta1/shi4/xue2 sheng1 , pang2 bian1/zuo4/zhe5/shi2/si4/ge5/tong2 xue2 , shei2/dou1/ke3 neng2/xiao4/ta1 .",
+          "de": "In der Schule ist sie Schülerin, neben ihr sitzen vierzehn andere, und jeder könnte sie auslachen.",
+          "lit": "In der Schule ist sie Schülerin, daneben sitzen vierzehn Mitschüler, jeder kann über sie lachen."
+        },
+        {
+          "id": "h6-st02-17",
+          "zh": "对小雪来说，最大的难点不是德语，而是同学们的眼睛。",
+          "words": [
+            "对|dui4",
+            "小雪|xiao3 xue3",
+            "来|lai2",
+            "说|shuo1",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "难点|nan2 dian3",
+            "不|bu4",
+            "是|shi4",
+            "德语|de2 yu3",
+            "而|er2",
+            "是|shi4",
+            "同学|tong2 xue2",
+            "们|men5",
+            "的|de5",
+            "眼睛|yan3 jing5"
+          ],
+          "spoken": "dui4/xiao2 xue3/lai2/shuo1 , zui4/da4/de5/nan2 dian3/bu2/shi4/de2 yu3 , er2/shi4/tong2 xue2/men5/de5/yan3 jing5 .",
+          "de": "Für Xiaoxue ist nicht Deutsch das Schwierigste, sondern die Blicke der anderen.",
+          "lit": "Für Xiaoxue ist die größte Schwierigkeit nicht das Deutsch, sondern die Augen der Mitschüler."
+        },
+        {
+          "id": "h6-st02-18",
+          "para": true,
+          "zh": "丽娜想到了一个办法：下个学期，请小雪在课上当一次小老师，给大家讲新词。",
+          "words": [
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "到|dao4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "办法|ban4 fa3",
+            "下|xia4",
+            "个|ge4",
+            "学期|xue2 qi1",
+            "请|qing3",
+            "小雪|xiao3 xue3",
+            "在|zai4",
+            "课|ke4",
+            "上|shang4",
+            "当|dang1",
+            "一|yi1",
+            "次|ci4",
+            "小|xiao3",
+            "老师|lao3 shi1",
+            "给|gei3",
+            "大家|da4 jia1",
+            "讲|jiang3",
+            "新|xin1",
+            "词|ci2"
+          ],
+          "spoken": "li4 na4/xiang3/dao4/le5/yi2/ge5/ban4 fa3 : xia4/ge5/xue2 qi1 , qing2/xiao2 xue3/zai4/ke4/shang4/dang1/yi2/ci4/xiao2/lao3 shi1 , gei3/da4 jia1/jiang3/xin1/ci2 .",
+          "de": "Lena kommt eine Idee: Im nächsten Halbjahr soll Xiaoxue einmal im Unterricht die kleine Lehrerin sein und den anderen die neuen Wörter erklären.",
+          "lit": "Lena ist eine Methode eingefallen: Nächstes Halbjahr bittet sie Xiaoxue, im Unterricht einmal kleine Lehrerin zu sein und allen die neuen Wörter zu erklären."
+        },
+        {
+          "id": "h6-st02-19",
+          "zh": "小雪的妈妈说，这个办法也许有用，因为女儿最喜欢当老师。",
+          "words": [
+            "小雪|xiao3 xue3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "办法|ban4 fa3",
+            "也许|ye3 xu3",
+            "有用|you3 yong4",
+            "因为|yin1 wei4",
+            "女儿|nv3 er2",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "当|dang1",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "xiao2 xue3/de5/ma1 ma5/shuo1 , zhe4 ge5/ban4 fa2/ye2 xu2/you3 yong4 , yin1 wei4/nv3 er2/zui4/xi3 huan5/dang1/lao3 shi1 .",
+          "de": "Xiaoxues Mutter meint, das könnte helfen, denn am liebsten spielt ihre Tochter Lehrerin.",
+          "lit": "Xiaoxues Mama sagt, diese Methode ist vielleicht nützlich, weil die Tochter am liebsten Lehrerin ist."
+        },
+        {
+          "id": "h6-st02-20",
+          "zh": "不过，她们要先问问小雪自己愿不愿意。",
+          "words": [
+            "不过|bu2 guo4",
+            "她们|ta1 men5",
+            "要|yao4",
+            "先|xian1",
+            "问问|wen4 wen5",
+            "小雪|xiao3 xue3",
+            "自己|zi4 ji3",
+            "愿|yuan4",
+            "不|bu4",
+            "愿意|yuan4 yi4"
+          ],
+          "spoken": "bu2 guo4 , ta1 men5/yao4/xian1/wen4 wen5/xiao2 xue3/zi4 ji3/yuan4/bu5/yuan4 yi4 .",
+          "de": "Aber zuerst wollen sie Xiaoxue selbst fragen, ob sie das möchte.",
+          "lit": "Allerdings müssen sie zuerst Xiaoxue selbst fragen, ob sie will oder nicht."
+        },
+        {
+          "id": "h6-st02-21",
+          "para": true,
+          "zh": "电话快打完的时候，那边忽然有一个孩子在大声说话。",
+          "words": [
+            "电话|dian4 hua4",
+            "快|kuai4",
+            "打|da3",
+            "完|wan2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "那边|na4 bian1",
+            "忽然|hu1 ran2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "在|zai4",
+            "大|da4",
+            "声|sheng1",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "dian4 hua4/kuai4/da3/wan2/de5/shi2 hou5 , na4 bian1/hu1 ran2/you3/yi2/ge5/hai2 zi5/zai4/da4/sheng1/shuo1 hua4 .",
+          "de": "Kurz vor Ende des Telefonats spricht auf der anderen Seite plötzlich laut ein Kind.",
+          "lit": "Als das Telefonat fast zu Ende ist, spricht dort plötzlich ein Kind laut."
+        },
+        {
+          "id": "h6-st02-22",
+          "zh": "原来弟弟拿走了妈妈的手机，用德语跟丽娜说了一句晚上好，说得又大声又清楚。",
+          "words": [
+            "原来|yuan2 lai2",
+            "弟弟|di4 di5",
+            "拿|na2",
+            "走|zou3",
+            "了|le5",
+            "妈妈|ma1 ma5",
+            "的|de5",
+            "手机|shou3 ji1",
+            "用|yong4",
+            "德语|de2 yu3",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "了|le5",
+            "一|yi1",
+            "句|ju4",
+            "晚上|wan3 shang5",
+            "好|hao3",
+            "说|shuo1",
+            "得|de5",
+            "又|you4",
+            "大|da4",
+            "声|sheng1",
+            "又|you4",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "yuan2 lai2/di4 di5/na2/zou3/le5/ma1 ma5/de5/shou3 ji1 , yong4/de2 yu3/gen1/li4 na4/shuo1/le5/yi2/ju4/wan3 shang5/hao3 , shuo1/de5/you4/da4/sheng1/you4/qing1 chu5 .",
+          "de": "Der kleine Bruder hat der Mutter das Handy weggenommen und sagt auf Deutsch laut und deutlich „Guten Abend“ zu Lena.",
+          "lit": "Es stellt sich heraus, dass der Bruder Mamas Handy weggenommen hat; er hat auf Deutsch zu Lena guten Abend gesagt, sowohl laut als auch deutlich."
+        },
+        {
+          "id": "h6-st02-23",
+          "zh": "丽娜笑了。这一句德语，比小雪这个学期在课上自己说的任何一句都大声。",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "了|le5",
+            "这|zhe4",
+            "一|yi1",
+            "句|ju4",
+            "德语|de2 yu3",
+            "比|bi3",
+            "小雪|xiao3 xue3",
+            "这个|zhe4 ge5",
+            "学期|xue2 qi1",
+            "在|zai4",
+            "课|ke4",
+            "上|shang4",
+            "自己|zi4 ji3",
+            "说|shuo1",
+            "的|de5",
+            "任何|ren4 he2",
+            "一|yi1",
+            "句|ju4",
+            "都|dou1",
+            "大|da4",
+            "声|sheng1"
+          ],
+          "spoken": "li4 na4/xiao4/le5 . zhe4/yi2/ju4/de2 yu3 , bi2/xiao2 xue3/zhe4 ge5/xue2 qi1/zai4/ke4/shang4/zi4 ji3/shuo1/de5/ren4 he2/yi2/ju4/dou1/da4/sheng1 .",
+          "de": "Lena lacht. Dieser eine deutsche Satz war lauter als jeder Satz, den Xiaoxue in diesem Halbjahr im Unterricht von sich aus gesagt hat.",
+          "lit": "Lena hat gelacht. Dieser eine deutsche Satz ist lauter als irgendein Satz, den Xiaoxue dieses Halbjahr im Unterricht selbst gesagt hat."
+        },
+        {
+          "id": "h6-st02-24",
+          "zh": "放下电话，她马上把这件事记进了小雪的档案。",
+          "words": [
+            "放|fang4",
+            "下|xia4",
+            "电话|dian4 hua4",
+            "她|ta1",
+            "马上|ma3 shang4",
+            "把|ba3",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "记|ji4",
+            "进|jin4",
+            "了|le5",
+            "小雪|xiao3 xue3",
+            "的|de5",
+            "档案|dang4 an4"
+          ],
+          "spoken": "fang4/xia4/dian4 hua4 , ta1/ma3 shang4/ba3/zhe4/jian4/shi4/ji4/jin4/le5/xiao2 xue3/de5/dang4 an4 .",
+          "de": "Nach dem Auflegen trägt sie das sofort in Xiaoxues Akte ein.",
+          "lit": "Das Telefon weggelegt, hat sie diese Sache sofort in Xiaoxues Akte eingetragen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ruft Lena Xiaoxues Mutter an?",
+          "options": [
+            "Im Fragebogen steht, dass Xiaoxue jeden Abend Deutsch spricht.",
+            "Sie will die Prüfung verschieben.",
+            "Xiaoxue war im Unterricht krank."
+          ],
+          "answer": 0,
+          "at": "h6-st02-02"
+        },
+        {
+          "q": "Wie alt ist Xiaoxues Bruder?",
+          "options": [
+            "sechs",
+            "zehn",
+            "vierzehn"
+          ],
+          "answer": 0,
+          "at": "h6-st02-05"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st02-04",
+          "at": "h6-st02-08",
+          "q": {
+            "id": "h6-st02-q1",
+            "zh": "小雪每天晚上在家做什么？",
+            "words": [
+              "小雪|xiao3 xue3",
+              "每|mei3",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "在|zai4",
+              "家|jia1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao2 xue2/mei3/tian1/wan3 shang5/zai4/jia1/zuo4/shen2 me5 ?",
+            "de": "Was macht Xiaoxue jeden Abend zu Hause?"
+          },
+          "options": [
+            {
+              "id": "h6-st02-q1a",
+              "zh": "给弟弟上德语课。",
+              "words": [
+                "给|gei3",
+                "弟弟|di4 di5",
+                "上|shang4",
+                "德语|de2 yu3",
+                "课|ke4"
+              ],
+              "spoken": "gei3/di4 di5/shang4/de2 yu3/ke4 .",
+              "de": "Sie gibt ihrem Bruder Deutschunterricht."
+            },
+            {
+              "id": "h6-st02-q1b",
+              "zh": "跟小东一起做作业。",
+              "words": [
+                "跟|gen1",
+                "小东|xiao3 dong1",
+                "一起|yi4 qi3",
+                "做|zuo4",
+                "作业|zuo4 ye4"
+              ],
+              "spoken": "gen1/xiao3 dong1/yi4 qi3/zuo4/zuo4 ye4 .",
+              "de": "Sie macht mit Xiaodong Hausaufgaben."
+            },
+            {
+              "id": "h6-st02-q1c",
+              "zh": "一个人看德语书。",
+              "words": [
+                "一|yi1",
+                "个人|ge4 ren2",
+                "看|kan4",
+                "德语|de2 yu3",
+                "书|shu1"
+              ],
+              "spoken": "yi2/ge4 ren2/kan4/de2 yu3/shu1 .",
+              "de": "Sie liest allein deutsche Bücher."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-st02-09",
+          "at": "h6-st02-12",
+          "q": {
+            "id": "h6-st02-q2",
+            "zh": "弟弟现在会用德语做什么？",
+            "words": [
+              "弟弟|di4 di5",
+              "现在|xian4 zai4",
+              "会|hui4",
+              "用|yong4",
+              "德语|de2 yu3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "di4 di5/xian4 zai4/hui4/yong4/de2 yu3/zuo4/shen2 me5 ?",
+            "de": "Was kann der Bruder jetzt auf Deutsch?"
+          },
+          "options": [
+            {
+              "id": "h6-st02-q2a",
+              "zh": "从一数到二十。",
+              "words": [
+                "从|cong2",
+                "一|yi1",
+                "数|shu3",
+                "到|dao4",
+                "二|er4",
+                "十|shi2"
+              ],
+              "spoken": "cong2/yi4/shu3/dao4/er4/shi2 .",
+              "de": "Von eins bis zwanzig zählen."
+            },
+            {
+              "id": "h6-st02-q2b",
+              "zh": "唱十首歌。",
+              "words": [
+                "唱|chang4",
+                "十|shi2",
+                "首|shou3",
+                "歌|ge1"
+              ],
+              "spoken": "chang4/shi2/shou3/ge1 .",
+              "de": "Zehn Lieder singen."
+            },
+            {
+              "id": "h6-st02-q2c",
+              "zh": "写一封信。",
+              "words": [
+                "写|xie3",
+                "一|yi1",
+                "封|feng1",
+                "信|xin4"
+              ],
+              "spoken": "xie3/yi4/feng1/xin4 .",
+              "de": "Einen Brief schreiben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-st02-13",
+          "at": "h6-st02-17",
+          "q": {
+            "id": "h6-st02-q3",
+            "zh": "丽娜觉得，小雪在学校为什么不敢说？",
+            "words": [
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "小雪|xiao3 xue3",
+              "在|zai4",
+              "学校|xue2 xiao4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "敢|gan3",
+              "说|shuo1"
+            ],
+            "spoken": "li4 na4/jue2 de5 , xiao2 xue3/zai4/xue2 xiao4/wei4 shen2 me5/bu4/gan3/shuo1 ?",
+            "de": "Warum traut sich Xiaoxue nach Lenas Meinung in der Schule nicht zu sprechen?"
+          },
+          "options": [
+            {
+              "id": "h6-st02-q3a",
+              "zh": "她怕同学们笑她。",
+              "words": [
+                "她|ta1",
+                "怕|pa4",
+                "同学|tong2 xue2",
+                "们|men5",
+                "笑|xiao4",
+                "她|ta1"
+              ],
+              "spoken": "ta1/pa4/tong2 xue2/men5/xiao4/ta1 .",
+              "de": "Sie fürchtet, dass die anderen sie auslachen."
+            },
+            {
+              "id": "h6-st02-q3b",
+              "zh": "她不会说德语。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "会|hui4",
+                "说|shuo1",
+                "德语|de2 yu3"
+              ],
+              "spoken": "ta1/bu2/hui4/shuo1/de2 yu3 .",
+              "de": "Sie kann kein Deutsch."
+            },
+            {
+              "id": "h6-st02-q3c",
+              "zh": "她不喜欢丽娜。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "丽娜|li4 na4"
+              ],
+              "spoken": "ta1/bu4/xi3 huan5/li4 na4 .",
+              "de": "Sie mag Lena nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st02-17",
+          "gap": 7,
+          "wrong": [
+            "前提|qian2 ti2",
+            "定义|ding4 yi4"
+          ]
+        },
+        {
+          "q": "Was möchte Lena im nächsten Halbjahr ausprobieren?",
+          "options": [
+            "Xiaoxue einmal als kleine Lehrerin die neuen Wörter erklären lassen",
+            "Xiaoxue in eine andere Gruppe schicken",
+            "den Unterricht ohne Lieder halten"
+          ],
+          "answer": 0,
+          "at": "h6-st02-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st02-18",
+          "at": "h6-st02-20",
+          "q": {
+            "id": "h6-st02-q4",
+            "zh": "小雪的妈妈觉得，要先做什么？",
+            "words": [
+              "小雪|xiao3 xue3",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "觉得|jue2 de5",
+              "要|yao4",
+              "先|xian1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao2 xue3/de5/ma1 ma5/jue2 de5 , yao4/xian1/zuo4/shen2 me5 ?",
+            "de": "Was muss nach Meinung der Mutter zuerst geschehen?"
+          },
+          "options": [
+            {
+              "id": "h6-st02-q4a",
+              "zh": "先问小雪自己愿不愿意。",
+              "words": [
+                "先|xian1",
+                "问|wen4",
+                "小雪|xiao3 xue3",
+                "自己|zi4 ji3",
+                "愿|yuan4",
+                "不|bu4",
+                "愿意|yuan4 yi4"
+              ],
+              "spoken": "xian1/wen4/xiao2 xue3/zi4 ji3/yuan4/bu5/yuan4 yi4 .",
+              "de": "Erst Xiaoxue fragen, ob sie will."
+            },
+            {
+              "id": "h6-st02-q4b",
+              "zh": "先问小东。",
+              "words": [
+                "先|xian1",
+                "问|wen4",
+                "小东|xiao3 dong1"
+              ],
+              "spoken": "xian1/wen4/xiao3 dong1 .",
+              "de": "Erst Xiaodong fragen."
+            },
+            {
+              "id": "h6-st02-q4c",
+              "zh": "先给学校打电话。",
+              "words": [
+                "先|xian1",
+                "给|gei3",
+                "学校|xue2 xiao4",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "xian1/gei3/xue2 xiao4/da3 dian4 hua4 .",
+              "de": "Erst die Schule anrufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt der Bruder am Telefon?",
+          "options": [
+            "„Guten Abend“ auf Deutsch",
+            "„Danke“ auf Chinesisch",
+            "gar nichts"
+          ],
+          "answer": 0,
+          "at": "h6-st02-22"
+        },
+        {
+          "q": "Was macht Lena nach dem Telefonat?",
+          "options": [
+            "Sie trägt es in Xiaoxues Akte ein.",
+            "Sie ruft Frau Gao an.",
+            "Sie geht schlafen."
+          ],
+          "answer": 0,
+          "at": "h6-st02-24"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "档案|dang4 an4",
+            "难点|nan2 dian3",
+            "批评|pi1 ping2",
+            "黑板|hei1 ban3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
       "id": "h6-st37",
       "title": "Was ist eine Jahresfeier wert?",
       "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
@@ -1829,6 +2833,792 @@
             "激励|ji1 li4",
             "荣誉|rong2 yu4",
             "年度|nian2 du4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-st38",
+      "title": "An die Eltern",
+      "scene": "Am Abend nach der letzten Stunde schreibt Lena den Eltern der Deutschgruppe.",
+      "speakers": {},
+      "form": "nachricht",
+      "sender": {
+        "name": "丽娜",
+        "de": "Lena"
+      },
+      "lines": [
+        {
+          "id": "h6-st38-01",
+          "zh": "各位家长好！我是德语小组的丽娜老师。",
+          "words": [
+            "各位|ge4 wei4",
+            "家长|jia1 zhang3",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "德语|de2 yu3",
+            "小组|xiao3 zu3",
+            "的|de5",
+            "丽娜|li4 na4",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "ge4 wei4/jia1 zhang2/hao3 ! wo3/shi4/de2 yu2/xiao2 zu3/de5/li4 na4/lao3 shi1 .",
+          "de": "Liebe Eltern, hier schreibt Lena, die Lehrerin der Deutschgruppe.",
+          "lit": "Alle Eltern, guten Tag! Ich bin Lehrerin Lena von der Deutschgruppe."
+        },
+        {
+          "id": "h6-st38-02",
+          "zh": "今天是这个学期最后一节德语课。我们玩了一个游戏，小东画的二十张小画帮了大忙，孩子们都说得很好。",
+          "words": [
+            "今天|jin1 tian1",
+            "是|shi4",
+            "这个|zhe4 ge5",
+            "学期|xue2 qi1",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "节|jie2",
+            "德语|de2 yu3",
+            "课|ke4",
+            "我们|wo3 men5",
+            "玩|wan2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "游戏|you2 xi4",
+            "小东|xiao3 dong1",
+            "画|hua4",
+            "的|de5",
+            "二|er4",
+            "十|shi2",
+            "张|zhang1",
+            "小|xiao3",
+            "画|hua4",
+            "帮|bang1",
+            "了|le5",
+            "大|da4",
+            "忙|mang2",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "都|dou1",
+            "说|shuo1",
+            "得|de5",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "jin1 tian1/shi4/zhe4 ge5/xue2 qi1/zui4 hou4/yi4/jie2/de2 yu3/ke4 . wo3 men5/wan2/le5/yi2/ge5/you2 xi4 , xiao3 dong1/hua4/de5/er4/shi2/zhang1/xiao3/hua4/bang1/le5/da4/mang2 , hai2 zi5/men5/dou1/shuo1/de5/hen2/hao3 .",
+          "de": "Heute war die letzte Deutschstunde in diesem Halbjahr. Wir haben ein Spiel gespielt; Xiaodongs zwanzig kleine Bilder waren eine große Hilfe, und alle Kinder haben toll gesprochen.",
+          "lit": "Heute war die letzte Deutschstunde dieses Halbjahrs. Wir haben ein Spiel gespielt, die zwanzig kleinen Bilder, die Xiaodong gemalt hat, haben sehr geholfen, die Kinder haben alle sehr gut gesprochen."
+        },
+        {
+          "id": "h6-st38-03",
+          "zh": "谢谢大家这半年的支持！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "这|zhe4",
+            "半|ban4",
+            "年|nian2",
+            "的|de5",
+            "支持|zhi1 chi2"
+          ],
+          "spoken": "xie4 xie5/da4 jia1/zhe4/ban4/nian2/de5/zhi1 chi2 !",
+          "de": "Danke für Ihre Unterstützung in diesem halben Jahr!",
+          "lit": "Danke allen für die Unterstützung in diesem halben Jahr!"
+        },
+        {
+          "id": "h6-st38-04",
+          "para": true,
+          "zh": "今天想请大家帮一个忙。我正在写硕士论文，课题是：孩子学外语的时候，为什么不敢开口？",
+          "words": [
+            "今天|jin1 tian1",
+            "想|xiang3",
+            "请|qing3",
+            "大家|da4 jia1",
+            "帮|bang1",
+            "一|yi1",
+            "个|ge4",
+            "忙|mang2",
+            "我|wo3",
+            "正在|zheng4 zai4",
+            "写|xie3",
+            "硕士|shuo4 shi4",
+            "论文|lun4 wen2",
+            "课题|ke4 ti2",
+            "是|shi4",
+            "孩子|hai2 zi5",
+            "学|xue2",
+            "外语|wai4 yu3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "为什么|wei4 shen2 me5",
+            "不|bu4",
+            "敢|gan3",
+            "开|kai1",
+            "口|kou3"
+          ],
+          "spoken": "jin1 tian1/xiang2/qing3/da4 jia1/bang1/yi2/ge5/mang2 . wo3/zheng4 zai4/xie3/shuo4 shi4/lun4 wen2 , ke4 ti2/shi4 : hai2 zi5/xue2/wai4 yu3/de5/shi2 hou5 , wei4 shen2 me5/bu4/gan3/kai1/kou3 ?",
+          "de": "Heute möchte ich Sie um einen Gefallen bitten. Ich schreibe gerade meine Masterarbeit, das Thema ist: Warum trauen sich Kinder beim Fremdsprachenlernen nicht zu sprechen?",
+          "lit": "Heute möchte ich alle um einen Gefallen bitten. Ich schreibe gerade die Masterarbeit, das Forschungsthema ist: Wenn Kinder Fremdsprachen lernen, warum wagen sie nicht, den Mund aufzumachen?"
+        },
+        {
+          "id": "h6-st38-05",
+          "zh": "研究的数据来自我们的德语小组：一个是我从九月开始的上课记录，一个是孩子们今天写的小纸条。",
+          "words": [
+            "研究|yan2 jiu1",
+            "的|de5",
+            "数据|shu4 ju4",
+            "来自|lai2 zi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "德语|de2 yu3",
+            "小组|xiao3 zu3",
+            "一|yi1",
+            "个|ge4",
+            "是|shi4",
+            "我|wo3",
+            "从|cong2",
+            "九|jiu3",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "的|de5",
+            "上课|shang4 ke4",
+            "记录|ji4 lu4",
+            "一|yi1",
+            "个|ge4",
+            "是|shi4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "今天|jin1 tian1",
+            "写|xie3",
+            "的|de5",
+            "小|xiao3",
+            "纸|zhi3",
+            "条|tiao2"
+          ],
+          "spoken": "yan2 jiu1/de5/shu4 ju4/lai2 zi4/wo3 men5/de5/de2 yu2/xiao2 zu3 : yi2/ge5/shi4/wo3/cong2/jiu3/yue4/kai1 shi3/de5/shang4 ke4/ji4 lu4 , yi2/ge5/shi4/hai2 zi5/men5/jin1 tian1/xie3/de5/xiao2/zhi3/tiao2 .",
+          "de": "Die Daten kommen aus unserer Deutschgruppe: zum einen meine Notizen zum Unterricht seit September, zum anderen die kleinen Zettel, die die Kinder heute geschrieben haben.",
+          "lit": "Die Daten der Forschung kommen aus unserer Deutschgruppe: eins sind meine Unterrichtsaufzeichnungen ab September, eins sind die kleinen Zettel, die die Kinder heute geschrieben haben."
+        },
+        {
+          "id": "h6-st38-06",
+          "zh": "请放心，论文里不会出现孩子的名字，也不会写学校的名字。",
+          "words": [
+            "请|qing3",
+            "放心|fang4 xin1",
+            "论文|lun4 wen2",
+            "里|li3",
+            "不|bu4",
+            "会|hui4",
+            "出现|chu1 xian4",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "名字|ming2 zi5",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "写|xie3",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "qing3/fang4 xin1 , lun4 wen2/li3/bu2/hui4/chu1 xian4/hai2 zi5/de5/ming2 zi5 , ye3/bu2/hui4/xie3/xue2 xiao4/de5/ming2 zi5 .",
+          "de": "Keine Sorge: In der Arbeit erscheinen weder die Namen der Kinder noch der Name der Schule.",
+          "lit": "Bitte seid beruhigt, in der Arbeit werden die Namen der Kinder nicht auftauchen, und der Name der Schule wird auch nicht geschrieben."
+        },
+        {
+          "id": "h6-st38-07",
+          "zh": "研究的前提是孩子和家长都同意。如果您不同意，请直接告诉我，完全没有关系。",
+          "words": [
+            "研究|yan2 jiu1",
+            "的|de5",
+            "前提|qian2 ti2",
+            "是|shi4",
+            "孩子|hai2 zi5",
+            "和|he2",
+            "家长|jia1 zhang3",
+            "都|dou1",
+            "同意|tong2 yi4",
+            "如果|ru2 guo3",
+            "您|nin2",
+            "不|bu4",
+            "同意|tong2 yi4",
+            "请|qing3",
+            "直接|zhi2 jie1",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "完全|wan2 quan2",
+            "没有|mei2 you3",
+            "关系|guan1 xi4"
+          ],
+          "spoken": "yan2 jiu1/de5/qian2 ti2/shi4/hai2 zi5/he2/jia1 zhang3/dou1/tong2 yi4 . ru2 guo3/nin2/bu4/tong2 yi4 , qing3/zhi2 jie1/gao4 su5/wo3 , wan2 quan2/mei2 you3/guan1 xi4 .",
+          "de": "Voraussetzung ist, dass Kinder und Eltern einverstanden sind. Wenn Sie nicht einverstanden sind, sagen Sie es mir einfach, das ist überhaupt kein Problem.",
+          "lit": "Die Voraussetzung der Forschung ist, dass Kinder und Eltern zustimmen. Wenn Sie nicht zustimmen, sagen Sie es mir bitte direkt, das macht gar nichts."
+        },
+        {
+          "id": "h6-st38-08",
+          "para": true,
+          "zh": "下面有一个问卷，一共十个问题，大概需要十分钟。",
+          "words": [
+            "下面|xia4 mian4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "问卷|wen4 juan4",
+            "一共|yi2 gong4",
+            "十|shi2",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "大概|da4 gai4",
+            "需要|xu1 yao4",
+            "十|shi2",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "xia4 mian5/you3/yi2/ge5/wen4 juan4 , yi2 gong4/shi2/ge5/wen4 ti2 , da4 gai4/xu1 yao4/shi2/fen1 zhong1 .",
+          "de": "Unten finden Sie einen Fragebogen mit zehn Fragen, das dauert etwa zehn Minuten.",
+          "lit": "Unten gibt es einen Fragebogen, insgesamt zehn Fragen, er braucht ungefähr zehn Minuten."
+        },
+        {
+          "id": "h6-st38-09",
+          "zh": "问卷上请写孩子的名字。放心，问卷只有我一个人看。",
+          "words": [
+            "问卷|wen4 juan4",
+            "上|shang4",
+            "请|qing3",
+            "写|xie3",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "名字|ming2 zi5",
+            "放心|fang4 xin1",
+            "问卷|wen4 juan4",
+            "只有|zhi3 you3",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "看|kan4"
+          ],
+          "spoken": "wen4 juan4/shang4/qing2/xie3/hai2 zi5/de5/ming2 zi5 . fang4 xin1 , wen4 juan4/zhi2 you2/wo3/yi2/ge5/ren2/kan4 .",
+          "de": "Bitte schreiben Sie den Namen Ihres Kindes auf den Fragebogen. Keine Sorge, nur ich lese ihn.",
+          "lit": "Auf den Fragebogen bitte den Namen des Kindes schreiben. Seid beruhigt, den Fragebogen sehe nur ich allein an."
+        },
+        {
+          "id": "h6-st38-10",
+          "zh": "请在星期四晚上以前填好。",
+          "words": [
+            "请|qing3",
+            "在|zai4",
+            "星期|xing1 qi1",
+            "四|si4",
+            "晚上|wan3 shang5",
+            "以前|yi3 qian2",
+            "填|tian2",
+            "好|hao3"
+          ],
+          "spoken": "qing3/zai4/xing1 qi1/si4/wan3 shang5/yi3 qian2/tian2/hao3 .",
+          "de": "Bitte füllen Sie ihn bis Donnerstagabend aus.",
+          "lit": "Bitte vor Donnerstagabend fertig ausfüllen."
+        },
+        {
+          "id": "h6-st38-11",
+          "para": true,
+          "zh": "另外，星期四下午我想跟几位家长视频，每位二十分钟，聊一聊孩子在家学习的情况。",
+          "words": [
+            "另外|ling4 wai4",
+            "星期|xing1 qi1",
+            "四|si4",
+            "下午|xia4 wu3",
+            "我|wo3",
+            "想|xiang3",
+            "跟|gen1",
+            "几|ji3",
+            "位|wei4",
+            "家长|jia1 zhang3",
+            "视频|shi4 pin2",
+            "每|mei3",
+            "位|wei4",
+            "二|er4",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "聊|liao2",
+            "一|yi1",
+            "聊|liao2",
+            "孩子|hai2 zi5",
+            "在|zai4",
+            "家|jia1",
+            "学习|xue2 xi2",
+            "的|de5",
+            "情况|qing2 kuang4"
+          ],
+          "spoken": "ling4 wai4 , xing1 qi1/si4/xia4 wu2/wo2/xiang3/gen1/ji3/wei4/jia1 zhang3/shi4 pin2 , mei3/wei4/er4/shi2/fen1 zhong1 , liao2/yi4/liao2/hai2 zi5/zai4/jia1/xue2 xi2/de5/qing2 kuang4 .",
+          "de": "Außerdem möchte ich am Donnerstagnachmittag mit einigen Eltern per Video sprechen, je zwanzig Minuten, darüber, wie die Kinder zu Hause lernen.",
+          "lit": "Außerdem möchte ich am Donnerstagnachmittag mit einigen Eltern Video machen, jeweils zwanzig Minuten, um ein wenig über die Lage des Lernens der Kinder zu Hause zu plaudern."
+        },
+        {
+          "id": "h6-st38-12",
+          "zh": "可以选的时间是两点、三点、四点和五点。愿意的话，请在群里回复。",
+          "words": [
+            "可以|ke3 yi3",
+            "选|xuan3",
+            "的|de5",
+            "时间|shi2 jian1",
+            "是|shi4",
+            "两|liang3",
+            "点|dian3",
+            "三|san1",
+            "点|dian3",
+            "四|si4",
+            "点|dian3",
+            "和|he2",
+            "五|wu3",
+            "点|dian3",
+            "愿意|yuan4 yi4",
+            "的话|de5 hua4",
+            "请|qing3",
+            "在|zai4",
+            "群|qun2",
+            "里|li3",
+            "回复|hui2 fu4"
+          ],
+          "spoken": "ke2 yi2/xuan3/de5/shi2 jian1/shi4/liang2/dian3 , san1/dian3 , si4/dian3/he2/wu2/dian3 . yuan4 yi4/de5 hua4 , qing3/zai4/qun2/li3/hui2 fu4 .",
+          "de": "Zur Wahl stehen zwei, drei, vier und fünf Uhr. Wer möchte, antwortet bitte in der Gruppe.",
+          "lit": "Die Zeiten, die man wählen kann, sind zwei, drei, vier und fünf Uhr. Wenn Sie möchten, antworten Sie bitte in der Gruppe."
+        },
+        {
+          "id": "h6-st38-13",
+          "zh": "谁先回复，谁先选。",
+          "words": [
+            "谁|shei2",
+            "先|xian1",
+            "回复|hui2 fu4",
+            "谁|shei2",
+            "先|xian1",
+            "选|xuan3"
+          ],
+          "spoken": "shei2/xian1/hui2 fu4 , shei2/xian1/xuan3 .",
+          "de": "Wer zuerst antwortet, darf zuerst wählen.",
+          "lit": "Wer zuerst antwortet, wählt zuerst."
+        },
+        {
+          "id": "h6-st38-14",
+          "para": true,
+          "zh": "下个星期孩子们要考试了，祝大家考试顺利！",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "要|yao4",
+            "考试|kao3 shi4",
+            "了|le5",
+            "祝|zhu4",
+            "大家|da4 jia1",
+            "考试|kao3 shi4",
+            "顺利|shun4 li4"
+          ],
+          "spoken": "xia4/ge5/xing1 qi1/hai2 zi5/men5/yao4/kao3 shi4/le5 , zhu4/da4 jia1/kao3 shi4/shun4 li4 !",
+          "de": "Nächste Woche haben die Kinder Prüfungen. Ich wünsche allen viel Erfolg!",
+          "lit": "Nächste Woche müssen die Kinder Prüfungen machen, ich wünsche allen, dass die Prüfungen gut gehen!"
+        },
+        {
+          "id": "h6-st38-15",
+          "zh": "放假以后，德语不用复习，好好休息就行。",
+          "words": [
+            "放假|fang4 jia4",
+            "以后|yi3 hou4",
+            "德语|de2 yu3",
+            "不用|bu2 yong4",
+            "复习|fu4 xi2",
+            "好好|hao3 hao3",
+            "休息|xiu1 xi5",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "fang4 jia4/yi3 hou4 , de2 yu3/bu2 yong4/fu4 xi2 , hao2 hao3/xiu1 xi5/jiu4/xing2 .",
+          "de": "In den Ferien muss niemand Deutsch wiederholen, ausruhen reicht.",
+          "lit": "Nach Ferienbeginn muss man Deutsch nicht wiederholen, sich gut ausruhen genügt."
+        },
+        {
+          "id": "h6-st38-16",
+          "zh": "如果孩子想听德语，可以听听我们上课唱的那几首歌。",
+          "words": [
+            "如果|ru2 guo3",
+            "孩子|hai2 zi5",
+            "想|xiang3",
+            "听|ting1",
+            "德语|de2 yu3",
+            "可以|ke3 yi3",
+            "听听|ting1 ting5",
+            "我们|wo3 men5",
+            "上课|shang4 ke4",
+            "唱|chang4",
+            "的|de5",
+            "那|na4",
+            "几|ji3",
+            "首|shou3",
+            "歌|ge1"
+          ],
+          "spoken": "ru2 guo3/hai2 zi5/xiang3/ting1/de2 yu3 , ke2 yi3/ting1 ting5/wo3 men5/shang4 ke4/chang4/de5/na4/ji2/shou3/ge1 .",
+          "de": "Wenn die Kinder Deutsch hören möchten, können sie die Lieder anhören, die wir im Unterricht singen.",
+          "lit": "Wenn die Kinder Deutsch hören wollen, können sie die paar Lieder anhören, die wir im Unterricht singen."
+        },
+        {
+          "id": "h6-st38-17",
+          "zh": "有问题的话，随时给我发消息。下个学期见！",
+          "words": [
+            "有|you3",
+            "问题|wen4 ti2",
+            "的话|de5 hua4",
+            "随时|sui2 shi2",
+            "给|gei3",
+            "我|wo3",
+            "发|fa1",
+            "消息|xiao1 xi5",
+            "下|xia4",
+            "个|ge4",
+            "学期|xue2 qi1",
+            "见|jian4"
+          ],
+          "spoken": "you3/wen4 ti2/de5 hua4 , sui2 shi2/gei2/wo3/fa1/xiao1 xi5 . xia4/ge5/xue2 qi1/jian4 !",
+          "de": "Bei Fragen schreiben Sie mir jederzeit. Bis zum nächsten Halbjahr!",
+          "lit": "Wenn es Fragen gibt, schickt mir jederzeit eine Nachricht. Bis nächstes Halbjahr!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was haben die Kinder heute in der letzten Stunde gemacht?",
+          "options": [
+            "ein Spiel mit Xiaodongs Bildern gespielt",
+            "eine Prüfung geschrieben",
+            "einen Film gesehen"
+          ],
+          "answer": 0,
+          "at": "h6-st38-02"
+        },
+        {
+          "q": "Worüber schreibt Lena ihre Masterarbeit?",
+          "options": [
+            "warum Kinder sich beim Fremdsprachenlernen nicht zu sprechen trauen",
+            "wie Kinder am besten Zeichen schreiben",
+            "warum Kinder gern malen"
+          ],
+          "answer": 0,
+          "at": "h6-st38-04"
+        },
+        {
+          "q": "Was steht nicht in der Arbeit?",
+          "options": [
+            "die Namen der Kinder und der Schule",
+            "die Zettel der Kinder",
+            "Lenas Unterrichtsnotizen"
+          ],
+          "answer": 0,
+          "at": "h6-st38-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st38-04",
+          "at": "h6-st38-07",
+          "q": {
+            "id": "h6-st38-q1",
+            "zh": "论文的数据从哪儿来？",
+            "words": [
+              "论文|lun4 wen2",
+              "的|de5",
+              "数据|shu4 ju4",
+              "从|cong2",
+              "哪儿|na3 r5",
+              "来|lai2"
+            ],
+            "spoken": "lun4 wen2/de5/shu4 ju4/cong2/na3 r5/lai2 ?",
+            "de": "Woher kommen die Daten für die Arbeit?"
+          },
+          "options": [
+            {
+              "id": "h6-st38-q1a",
+              "zh": "从上课记录和孩子们写的小纸条来。",
+              "words": [
+                "从|cong2",
+                "上课|shang4 ke4",
+                "记录|ji4 lu4",
+                "和|he2",
+                "孩子|hai2 zi5",
+                "们|men5",
+                "写|xie3",
+                "的|de5",
+                "小|xiao3",
+                "纸|zhi3",
+                "条|tiao2",
+                "来|lai2"
+              ],
+              "spoken": "cong2/shang4 ke4/ji4 lu4/he2/hai2 zi5/men5/xie3/de5/xiao2/zhi3/tiao2/lai2 .",
+              "de": "Aus den Unterrichtsnotizen und den Zetteln der Kinder."
+            },
+            {
+              "id": "h6-st38-q1b",
+              "zh": "从网上的论坛来。",
+              "words": [
+                "从|cong2",
+                "网上|wang3 shang5",
+                "的|de5",
+                "论坛|lun4 tan2",
+                "来|lai2"
+              ],
+              "spoken": "cong2/wang3 shang5/de5/lun4 tan2/lai2 .",
+              "de": "Aus einem Forum im Netz."
+            },
+            {
+              "id": "h6-st38-q1c",
+              "zh": "从王教授的书里来。",
+              "words": [
+                "从|cong2",
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "的|de5",
+                "书|shu1",
+                "里|li3",
+                "来|lai2"
+              ],
+              "spoken": "cong2/wang2/jiao4 shou4/de5/shu1/li5/lai2 .",
+              "de": "Aus Professor Wangs Buch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st38-07",
+          "gap": 2,
+          "wrong": [
+            "定义|ding4 yi4",
+            "假设|jia3 she4"
+          ]
+        },
+        {
+          "q": "Wie lange dauert der Fragebogen?",
+          "options": [
+            "etwa zehn Minuten",
+            "eine Stunde",
+            "zwanzig Minuten"
+          ],
+          "answer": 0,
+          "at": "h6-st38-08"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st38-08",
+          "at": "h6-st38-10",
+          "q": {
+            "id": "h6-st38-q2",
+            "zh": "家长要在问卷上写什么？",
+            "words": [
+              "家长|jia1 zhang3",
+              "要|yao4",
+              "在|zai4",
+              "问卷|wen4 juan4",
+              "上|shang4",
+              "写|xie3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "jia1 zhang3/yao4/zai4/wen4 juan4/shang4/xie3/shen2 me5 ?",
+            "de": "Was sollen die Eltern auf den Fragebogen schreiben?"
+          },
+          "options": [
+            {
+              "id": "h6-st38-q2a",
+              "zh": "孩子的名字。",
+              "words": [
+                "孩子|hai2 zi5",
+                "的|de5",
+                "名字|ming2 zi5"
+              ],
+              "spoken": "hai2 zi5/de5/ming2 zi5 .",
+              "de": "Den Namen des Kindes."
+            },
+            {
+              "id": "h6-st38-q2b",
+              "zh": "学校的名字。",
+              "words": [
+                "学校|xue2 xiao4",
+                "的|de5",
+                "名字|ming2 zi5"
+              ],
+              "spoken": "xue2 xiao4/de5/ming2 zi5 .",
+              "de": "Den Namen der Schule."
+            },
+            {
+              "id": "h6-st38-q2c",
+              "zh": "什么也不用写。",
+              "words": [
+                "什么|shen2 me5",
+                "也|ye3",
+                "不用|bu2 yong4",
+                "写|xie3"
+              ],
+              "spoken": "shen2 me5/ye3/bu2 yong4/xie3 .",
+              "de": "Gar nichts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie lange dauert ein Videogespräch?",
+          "options": [
+            "zwanzig Minuten",
+            "zehn Minuten",
+            "eine Stunde"
+          ],
+          "answer": 0,
+          "at": "h6-st38-11"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st38-11",
+          "at": "h6-st38-13",
+          "q": {
+            "id": "h6-st38-q3",
+            "zh": "想跟丽娜视频的家长要做什么？",
+            "words": [
+              "想|xiang3",
+              "跟|gen1",
+              "丽娜|li4 na4",
+              "视频|shi4 pin2",
+              "的|de5",
+              "家长|jia1 zhang3",
+              "要|yao4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiang3/gen1/li4 na4/shi4 pin2/de5/jia1 zhang3/yao4/zuo4/shen2 me5 ?",
+            "de": "Was sollen Eltern tun, die mit Lena per Video sprechen möchten?"
+          },
+          "options": [
+            {
+              "id": "h6-st38-q3a",
+              "zh": "在群里回复，选一个时间。",
+              "words": [
+                "在|zai4",
+                "群|qun2",
+                "里|li3",
+                "回复|hui2 fu4",
+                "选|xuan3",
+                "一|yi1",
+                "个|ge4",
+                "时间|shi2 jian1"
+              ],
+              "spoken": "zai4/qun2/li3/hui2 fu4 , xuan3/yi2/ge5/shi2 jian1 .",
+              "de": "In der Gruppe antworten und eine Uhrzeit wählen."
+            },
+            {
+              "id": "h6-st38-q3b",
+              "zh": "星期四晚上来学校。",
+              "words": [
+                "星期|xing1 qi1",
+                "四|si4",
+                "晚上|wan3 shang5",
+                "来|lai2",
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "xing1 qi1/si4/wan3 shang5/lai2/xue2 xiao4 .",
+              "de": "Am Donnerstagabend in die Schule kommen."
+            },
+            {
+              "id": "h6-st38-q3c",
+              "zh": "给丽娜写一封信。",
+              "words": [
+                "给|gei3",
+                "丽娜|li4 na4",
+                "写|xie3",
+                "一|yi1",
+                "封|feng1",
+                "信|xin4"
+              ],
+              "spoken": "gei3/li4 na4/xie3/yi4/feng1/xin4 .",
+              "de": "Lena einen Brief schreiben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-st38-14",
+          "at": "h6-st38-17",
+          "q": {
+            "id": "h6-st38-q4",
+            "zh": "放假以后，孩子们要复习德语吗？",
+            "words": [
+              "放假|fang4 jia4",
+              "以后|yi3 hou4",
+              "孩子|hai2 zi5",
+              "们|men5",
+              "要|yao4",
+              "复习|fu4 xi2",
+              "德语|de2 yu3",
+              "吗|ma5"
+            ],
+            "spoken": "fang4 jia4/yi3 hou4 , hai2 zi5/men5/yao4/fu4 xi2/de2 yu3/ma5 ?",
+            "de": "Sollen die Kinder in den Ferien Deutsch wiederholen?"
+          },
+          "options": [
+            {
+              "id": "h6-st38-q4a",
+              "zh": "不用，好好休息就行。",
+              "words": [
+                "不用|bu2 yong4",
+                "好好|hao3 hao3",
+                "休息|xiu1 xi5",
+                "就|jiu4",
+                "行|xing2"
+              ],
+              "spoken": "bu2 yong4 , hao2 hao3/xiu1 xi5/jiu4/xing2 .",
+              "de": "Nein, ausruhen reicht."
+            },
+            {
+              "id": "h6-st38-q4b",
+              "zh": "要，每天复习一个小时。",
+              "words": [
+                "要|yao4",
+                "每|mei3",
+                "天|tian1",
+                "复习|fu4 xi2",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "yao4 , mei3/tian1/fu4 xi2/yi2/ge5/xiao3 shi2 .",
+              "de": "Ja, jeden Tag eine Stunde."
+            },
+            {
+              "id": "h6-st38-q4c",
+              "zh": "要，还要写十个新词。",
+              "words": [
+                "要|yao4",
+                "还|hai2",
+                "要|yao4",
+                "写|xie3",
+                "十|shi2",
+                "个|ge4",
+                "新|xin1",
+                "词|ci2"
+              ],
+              "spoken": "yao4 , hai2/yao4/xie3/shi2/ge5/xin1/ci2 .",
+              "de": "Ja, und dazu zehn neue Wörter schreiben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "课题|ke4 ti2",
+            "前提|qian2 ti2",
+            "问卷|wen4 juan4",
+            "回复|hui2 fu4"
           ]
         }
       ],

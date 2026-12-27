@@ -32,6 +32,34 @@
         "毛衣|mao2 yi1",
         "上衣|shang4 yi1"
       ]
+    },
+    "图表|tu2 biao3": {
+      "wrong": [
+        "图书馆|tu2 shu1 guan3",
+        "表示|biao3 shi4",
+        "地图|di4 tu2"
+      ]
+    },
+    "求助|qiu2 zhu4": {
+      "wrong": [
+        "要求|yao1 qiu2",
+        "帮助|bang1 zhu4",
+        "请求|qing3 qiu2"
+      ]
+    },
+    "补课|bu3 ke4": {
+      "wrong": [
+        "上课|shang4 ke4",
+        "课本|ke4 ben3",
+        "补充|bu3 chong1"
+      ]
+    },
+    "高等|gao1 deng3": {
+      "wrong": [
+        "高级|gao1 ji2",
+        "等待|deng3 dai4",
+        "提高|ti2 gao1"
+      ]
     }
   }
 }

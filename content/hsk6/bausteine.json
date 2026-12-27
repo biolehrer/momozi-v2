@@ -1,0 +1,48 @@
+{
+  "level": 6,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-27"
+  },
+  "bausteine": [
+    {
+      "part": "扌",
+      "de": "Hand",
+      "unit": "h6-u02",
+      "chars": [
+        "抄"
+      ],
+      "known": [
+        "打",
+        "找",
+        "把"
+      ]
+    },
+    {
+      "part": "土",
+      "de": "Erde",
+      "unit": "h6-u02",
+      "chars": [
+        "坛"
+      ],
+      "known": [
+        "地",
+        "场",
+        "城"
+      ]
+    },
+    {
+      "part": "车",
+      "de": "Wagen",
+      "unit": "h6-u02",
+      "chars": [
+        "辅"
+      ],
+      "known": [
+        "转",
+        "轻",
+        "军"
+      ]
+    }
+  ]
+}
