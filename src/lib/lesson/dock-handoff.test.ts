@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { planDock, radii, sourceOf } from './dock-handoff'
+import { clearOut, planDock, radii, sourceOf } from './dock-handoff'
 
 describe('Tasten beim Aufgabenwechsel', () => {
   it('bleiben, wo die nächste Aufgabe Tasten hat, und gehen mit, wo keine sind', () => {
@@ -25,5 +25,22 @@ describe('Tasten beim Aufgabenwechsel', () => {
   it('rechnen die Ecken gegen die Verzerrung', () => {
     expect(radii([20, 20, 0, 0], 2, 0.5)).toBe('10px 10px 0px 0px / 40px 40px 0px 0px')
     expect(radii([14, 14, 14, 14], 1, 1)).toBe('14px 14px 14px 14px / 14px 14px 14px 14px')
+  })
+})
+
+describe('Fenster, das gleich nach „Weiter“ wiederkommt', () => {
+  it('verliert, was das Zurückziehen hinterlassen hat, nur das Häkchen zeichnet sich weiter', () => {
+    const cancelled: string[] = []
+    const anim = (name: string, css = false) => ({ ...(css ? { animationName: 'draw' } : {}), cancel: () => cancelled.push(name) })
+    const removed: string[] = []
+    const btn = { style: { opacity: '0' } }
+    const node = {
+      getAnimations: () => [anim('Form'), anim('Inhalt'), anim('Häkchen', true)],
+      querySelectorAll: (sel: string) => (sel.includes('data-skin') ? [{ remove: () => removed.push('Haut') }] : [btn]),
+    }
+    clearOut(node as unknown as HTMLElement)
+    expect(cancelled).toEqual(['Form', 'Inhalt'])
+    expect(removed).toEqual(['Haut'])
+    expect(btn.style.opacity).toBe('')
   })
 })
