@@ -27,7 +27,7 @@
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
-  import { addressCheck, answerLayout, checkBuild, differingParts, unsolvedOrder, type AlsoRight } from '../../lib/lesson/answer'
+  import { addressCheck, answerLayout, checkBuild, differingParts, otherForms, unsolvedOrder, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
   import {
     dropIndex,
@@ -60,17 +60,20 @@
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
   const isAddress = addressCheck(data.names)
+  /** Personennamen (Zeichen): Subjekt, vor oder nach dem die Zeitangabe stehen darf (time-order.ts) */
+  const nameHanzi = new Set([...(data.names ?? [])].map((k) => k.split('|')[0]))
+  const isName = (h: string) => nameHanzi.has(h)
   /** Bausteine in der Auswahl; liegen die des Satzes schon richtig, tauschen zwei die Plätze (unsolvedOrder) */
   const tiles = $derived.by(() => {
     const words = ex.tiles.map((key) => data.words.get(key)!)
-    return unsolvedOrder(s, words, isAddress).map((i, id) => ({ id, key: ex.tiles[i], w: words[i] }))
+    return unsolvedOrder(s, words, isAddress, isName).map((i, id) => ({ id, key: ex.tiles[i], w: words[i] }))
   })
+  /** weitere richtige Fassungen mit ihren Satzzeichen (fürs Antwortfeld) */
+  const forms = $derived(otherForms(s, isName))
   let chosen = $state<number[]>([])
   let checked = $state<boolean | null>(null)
   /** Stellen im Antwortfeld, die bei „auch richtig“ anders stehen als im Kurs */
   let marked = $state<number[]>([])
-  /** Personennamen (Zeichen): Subjekt, vor oder nach dem die Zeitangabe stehen darf (isTimeOrder) */
-  const nameHanzi = new Set([...(data.names ?? [])].map((k) => k.split('|')[0]))
   /**
    * Ziehen im Antwortfeld: Erst ab 8 px Bewegung (Finger 10 px) wird aus dem Antippen ein Ziehen; wer beim Tippen nur
    * wackelt oder kurz rutscht, hat beim Loslassen trotzdem getippt (isTap). Schnipsen genügt: Losgelassen mit Schwung
@@ -96,7 +99,7 @@
   /** die letzten Punkte der Fingerbahn, für den Schwung beim Loslassen */
   let samples: Sample[] = []
   /** Antwortfeld: gewählte Bausteine mit den Satzzeichen des Satzes an ihrer Stelle */
-  const layout = $derived(answerLayout(s.zh, (drag?.order ?? chosen).map((id) => tiles[id].w.s)))
+  const layout = $derived(answerLayout(s.zh, (drag?.order ?? chosen).map((id) => tiles[id].w.s), forms))
   /** Reihe im Antwortfeld, wie sie gerade zu sehen ist (beim Ziehen mit dem gezogenen an seiner neuen Stelle) */
   const shownOrder = $derived(drag?.order ?? chosen)
 
@@ -275,13 +278,13 @@
     if (!chosen.length || checked !== null) return
     const words = chosen.map((id) => tiles[id].w)
     // nach dem Gehörten zählt, was man hören kann: 他/她/它 vertauscht ist auch richtig (HEARD_ALIKE)
-    const res = checkBuild(s, words, isAddress, ex.prompt === 'audio')
+    const res = checkBuild(s, words, isAddress, ex.prompt === 'audio', isName)
     checked = res !== false
     answerCue(checked)
     if (res === 'alt' || res === 'anrede' || res === 'klang') {
       const diff = differingParts(s, words, res, isAddress)
       marked = diff.answer
-      const note = res === 'alt' && isTimeOrder(s, words.map((w) => w.s).join(''), (h) => nameHanzi.has(h)) ? 'zeit' : res
+      const note = res === 'alt' && isTimeOrder(s, words.map((w) => w.s).join(''), isName) ? 'zeit' : res
       onresult?.(true, { note, marks: diff.course })
     } else onresult?.(res !== false)
   }

@@ -1,10 +1,12 @@
 // Antworten prüfen. Beim Satzbauen zählt der entstandene Satz, nicht die einzelnen Bausteine: Wer 你 + 好 statt
-// 你好 legt, hat denselben Satz gebaut. Weitere richtige Wortstellungen stehen im Satz unter `alt`; eine Anrede, die
-// durch ein Komma abgetrennt am Anfang oder Ende steht, darf auch am anderen Ende stehen (丽娜，再见！ und 再见，丽娜！).
+// 你好 legt, hat denselben Satz gebaut. Weitere richtige Wortstellungen stehen im Satz unter `alt` oder tauschen
+// Zeitangabe und Subjekt (time-order.ts, auch ohne Eintrag unter `alt`); eine Anrede, die durch ein Komma abgetrennt
+// am Anfang oder Ende steht, darf auch am anderen Ende stehen (丽娜，再见！ und 再见，丽娜！).
 // Satzzeichen wählt man nicht selbst: Das Antwortfeld zeigt sie an ihrer Stelle (answerLayout).
 import type { Sentence } from '../content.ts'
 import { plainHanzi } from '../sentence.ts'
 import type { Word } from '../types.ts'
+import { acceptedOrders } from './time-order.ts'
 
 /**
  * Wörter, mit denen man jemanden anredet (dazu alle Personennamen): als eigener Satzteil vor oder nach dem Komma
@@ -100,20 +102,31 @@ const heardForm = (text: string) => text.replace(HEARD_ALIKE_RE, '他')
 export type BuildResult = 'exact' | 'alt' | 'anrede' | 'klang' | false
 
 export function checkBuild(
-  s: Pick<Sentence, 'zh' | 'alt' | 'words'>,
+  s: Pick<Sentence, 'zh' | 'alt' | 'words'> & { id?: string },
   chosen: readonly Pick<Word, 's'>[],
   isAddress: (key: string) => boolean = () => false,
   heard = false,
+  isName?: (hanzi: string) => boolean,
 ): BuildResult {
   const answer = chosen.map((w) => w.s).join('')
   const exact = plainHanzi(s.zh)
-  const alt = (s.alt ?? []).map(plainHanzi)
+  const alt = otherForms(s, isName).map(plainHanzi)
   const vocative = vocativeOrders(s, isAddress)
   if (exact === answer) return 'exact'
   if (alt.includes(answer)) return 'alt'
   if (vocative.includes(answer)) return 'anrede'
   if (heard && [exact, ...alt, ...vocative].some((t) => heardForm(t) === heardForm(answer))) return 'klang'
   return false
+}
+
+/**
+ * Weitere richtige Fassungen eines Satzes mit Satzzeichen: die hinterlegten (`alt`), dazu jede Stellung mit getauschter
+ * Zeitangabe und Subjekt (acceptedOrders), ohne doppelte
+ */
+export function otherForms(s: Pick<Sentence, 'zh' | 'alt' | 'words'> & { id?: string }, isName?: (hanzi: string) => boolean): string[] {
+  const out = [...(s.alt ?? [])]
+  for (const t of acceptedOrders(s, isName)) if (!out.some((o) => plainHanzi(o) === plainHanzi(t))) out.push(t)
+  return out
 }
 
 /**
@@ -184,8 +197,13 @@ export function differingParts(
   return { course: partsIn(courseLengths, head, a.length - tail), answer: partsIn(answerLengths, head, b.length - tail) }
 }
 
-export function buildIsCorrect(s: Pick<Sentence, 'zh' | 'alt' | 'words'>, chosen: readonly Pick<Word, 's'>[], isAddress?: (key: string) => boolean): boolean {
-  return checkBuild(s, chosen, isAddress) !== false
+export function buildIsCorrect(
+  s: Pick<Sentence, 'zh' | 'alt' | 'words'> & { id?: string },
+  chosen: readonly Pick<Word, 's'>[],
+  isAddress?: (key: string) => boolean,
+  isName?: (hanzi: string) => boolean,
+): boolean {
+  return checkBuild(s, chosen, isAddress, false, isName) !== false
 }
 
 /**
@@ -197,14 +215,15 @@ export function buildIsCorrect(s: Pick<Sentence, 'zh' | 'alt' | 'words'>, chosen
  * richtig), bleibt es, wie es ist.
  */
 export function unsolvedOrder(
-  s: Pick<Sentence, 'zh' | 'alt' | 'words'>,
+  s: Pick<Sentence, 'zh' | 'alt' | 'words'> & { id?: string },
   tiles: readonly Pick<Word, 's'>[],
   isAddress?: (key: string) => boolean,
+  isName?: (hanzi: string) => boolean,
 ): number[] {
   const order = tiles.map((_, i) => i)
   const plain = plainHanzi(s.zh)
   const own = order.filter((i) => plain.includes(tiles[i].s))
-  const solved = (o: readonly number[]) => buildIsCorrect(s, o.filter((i) => own.includes(i)).map((i) => tiles[i]), isAddress)
+  const solved = (o: readonly number[]) => buildIsCorrect(s, o.filter((i) => own.includes(i)).map((i) => tiles[i]), isAddress, isName)
   if (own.length < 2 || !solved(order)) return order
   for (let a = 0; a < own.length; a++)
     for (let b = a + 1; b < own.length; b++) {
@@ -243,9 +262,16 @@ export interface AnswerTile {
  * die ihm folgen: ein Zeichen im Satz, sobald die Bausteine bis dahin genau so viele Zeichen haben wie der Satz vor
  * dem Zeichen, am Ende das Schlusszeichen (。？！) hinter dem letzten Baustein, solange nicht gerade ein Komma den
  * Abschluss bildet. So steht ein richtig gebauter Satz mit allen Satzzeichen da, ohne dass man sie selbst wählen
- * muss, und ein Satzzeichen rutscht nie allein an den Anfang einer Zeile.
+ * muss, und ein Satzzeichen rutscht nie allein an den Anfang einer Zeile. `forms`: weitere richtige Fassungen mit
+ * Satzzeichen (otherForms); beginnt die Antwort wie eine von ihnen und nicht wie der Satz selbst, gelten deren Zeichen
+ * (年初的时候，北京… gebaut als 北京年初的时候… bekommt kein Komma hinter 的).
  */
-export function answerLayout(zh: string, chosen: readonly string[]): AnswerTile[] {
+export function answerLayout(zh: string, chosen: readonly string[], forms: readonly string[] = []): AnswerTile[] {
+  const built = chosen.join('')
+  if (!plainHanzi(zh).startsWith(built)) {
+    const form = forms.find((f) => plainHanzi(f).startsWith(built))
+    if (form) zh = form
+  }
   const marks = punctuationOf(zh)
   const total = [...plainHanzi(zh)].length
   const inner = marks.filter((m) => m.at > 0 && m.at < total)

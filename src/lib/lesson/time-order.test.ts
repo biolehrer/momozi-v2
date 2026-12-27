@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isTimeOrder, timeOrders } from './time-order'
+import { acceptedOrders, isTimeOrder, timeOrders } from './time-order'
 
 /** Satz aus Zeichen-Wörtern (Lesungen spielen hier keine Rolle) */
 const S = (zh: string, ...words: string[]) => ({ zh, words: words.map((w) => `${w}|x`) })
@@ -62,5 +62,28 @@ describe('Zeitangabe vor oder nach dem Subjekt', () => {
     const s = S('我们中午在学校吃饭。', '我们', '中午', '在', '学校', '吃', '饭')
     expect(isTimeOrder(s, '中午我们在学校吃饭')).toBe(true)
     expect(isTimeOrder(s, '我们在学校中午吃饭')).toBe(false)
+  })
+
+  it('Zeitwörter späterer Stufen und 的时候', () => {
+    expect(timeOrders(S('年初我想写一个新的计划。', '年初', '我', '想', '写', '一个', '新的', '计划'))).toEqual(['我年初想写一个新的计划。'])
+    expect(timeOrders(S('我小时候住在北京。', '我', '小时候', '住', '在', '北京'))).toEqual(['小时候我住在北京。'])
+    expect(timeOrders(S('大家年初的时候都很忙。', '大家', '年初', '的', '时候', '都', '很', '忙'))).toEqual(['年初的时候大家都很忙。'])
+  })
+
+  it('明年春节 bleibt eine Zeitangabe', () => {
+    expect(timeOrders(S('明年春节丽娜要再来。', '明年', '春节', '丽娜', '要', '再', '来'), isName)).toEqual(['丽娜明年春节要再来。'])
+  })
+
+  it('Subjekt mit Familiennamen: 小周, 老王, 高老师, aber nicht 高 allein', () => {
+    expect(timeOrders(S('小周今天来得很早。', '小', '周', '今天', '来', '得', '很', '早'))).toEqual(['今天小周来得很早。'])
+    expect(timeOrders(S('老王晚上下班。', '老', '王', '晚上', '下班'), isName)).toEqual(['晚上老王下班。'])
+    expect(timeOrders(S('高老师以前是学生。', '高', '老师', '以前', '是', '学生'))).toEqual(['以前高老师是学生。'])
+    expect(timeOrders(S('高个子以前很少。', '高', '个子', '以前', '很', '少'))).toEqual([])
+  })
+
+  it('angenommen wird jede Stellung außer begründeten Ausnahmen', () => {
+    const s = { id: 'x', ...S('我早上七点起床。', '我', '早上', '七', '点', '起床') }
+    expect(acceptedOrders(s)).toEqual(['早上我七点起床。', '早上七点我起床。'])
+    expect(acceptedOrders(s, undefined, { x: { '早上七点我起床。': 'Begründung mit genug Text' } })).toEqual(['早上我七点起床。'])
   })
 })

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { addressCheck, answerLayout, checkBuild, clausesOf, differingParts, punctuationOf, unsolvedOrder, vocativeOrders } from './answer'
+import { addressCheck, answerLayout, checkBuild, clausesOf, differingParts, otherForms, punctuationOf, unsolvedOrder, vocativeOrders } from './answer'
 
 const names = new Set(['丽娜|li4 na4', '欣怡|xin1 yi2', '王|wang2'])
 const isAddress = addressCheck(names)
@@ -167,5 +167,22 @@ describe('Satzzeichen im Antwortfeld', () => {
     expect(answerLayout('丽娜，再见！', ['再见', '丽娜'])).toEqual(t('，', '！'))
     // mehrere Zeichen an einer Stelle bleiben zusammen
     expect(answerLayout('一、二、三！', ['一', '二', '三'])).toEqual(t('、', '、', '！'))
+  })
+})
+
+describe('Zeitangabe und Subjekt beim Satzbau', () => {
+  const plan = { id: 'p', zh: '年初我想写一个新的计划。', words: ['年初|x', '我|x', '想|x', '写|x', '一个|x', '新的|x', '计划|x'] }
+  const w = (...s: string[]) => s.map((x) => ({ s: x }))
+
+  it('nimmt die getauschte Stellung ohne Eintrag unter alt an', () => {
+    expect(checkBuild(plan, w('我', '年初', '想', '写', '一个', '新的', '计划'))).toBe('alt')
+    expect(checkBuild(plan, w('我', '想', '年初', '写', '一个', '新的', '计划'))).toBe(false)
+  })
+
+  it('setzt das Komma nach der Fassung, mit der die Antwort beginnt', () => {
+    const cold = { zh: '年初的时候，北京常常很冷。', alt: ['北京年初的时候常常很冷。'], words: ['年初|x', '的|x', '时候|x', '北京|x', '常常|x', '很|x', '冷|x'] }
+    const forms = otherForms(cold)
+    expect(answerLayout(cold.zh, ['北京', '年初', '的'], forms).map((t) => t.marks)).toEqual(['', '', '。'])
+    expect(answerLayout(cold.zh, ['年初', '的', '时候'], forms).map((t) => t.marks)).toEqual(['', '', '，'])
   })
 })
