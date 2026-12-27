@@ -28,6 +28,10 @@ import {
   rect,
   roof,
   sky,
+  skater,
+  iceSled,
+  tanghulu,
+  train,
   smooth,
   type Q,
 } from './ink'
@@ -824,10 +828,354 @@ function buecherturm(c: Ctx) {
 
 const q0 = (dir: number): InkClass => (dir > 0 ? 'inkfill' : 'accent')
 
+/** Ellipse um (cx, cy) mit Halbachsen rx, ry */
+const oval = (cx: number, cy: number, rx: number, ry: number) =>
+  `M${f(cx - rx)} ${f(cy)} A${f(rx)} ${f(ry)} 0 1 0 ${f(cx + rx)} ${f(cy)} A${f(rx)} ${f(ry)} 0 1 0 ${f(cx - rx)} ${f(cy)} Z`
+
+/** Glied als Umriss: Punkte [x, y, Breite], dazwischen gerade Kanten, Enden gerundet */
+function limbShape(ps: [number, number, number][]): string {
+  const left: Q[] = []
+  const right: Q[] = []
+  ps.forEach(([x, y, w], i) => {
+    const [ax, ay] = ps[Math.max(0, i - 1)]
+    const [bx, by] = ps[Math.min(ps.length - 1, i + 1)]
+    const dx = bx - ax
+    const dy = by - ay
+    const l = Math.hypot(dx, dy) || 1
+    left.push([x - (dy / l) * w * 0.5, y + (dx / l) * w * 0.5])
+    right.push([x + (dy / l) * w * 0.5, y - (dx / l) * w * 0.5])
+  })
+  return smooth([...left, ...right.reverse()])
+}
+
+/**
+ * Pferd von der Seite (Widerristhöhe s, Hufe auf y, Blick nach dir): Rumpf, gebogener Hals, Kopf mit Maul und Ohren,
+ * Mähne, Schweif und vier Beine mit Knie, Sprunggelenk und Huf; `step` 0–1 setzt die Beine im Schritt
+ */
+function horse(x: number, y: number, s: number, dir: number, step = 0.5): { near: string; far: string; mane: string } {
+  const P = (u: number, v: number, corner?: number): Q => (corner ? [x + dir * u * s, y - v * s, corner] : [x + dir * u * s, y - v * s])
+  const L = (u: number, v: number, w: number): [number, number, number] => [x + dir * u * s, y - v * s, w * s]
+  const body = smooth([
+    P(0.18, 1.0), P(-0.1, 0.94), P(-0.42, 0.98), P(-0.56, 0.9), P(-0.62, 0.74), P(-0.56, 0.58), P(-0.3, 0.52),
+    P(0.02, 0.5), P(0.26, 0.55), P(0.4, 0.7), P(0.52, 0.96), P(0.62, 1.12), P(0.7, 1.16), P(0.86, 1.02), P(0.93, 1.06),
+    P(0.92, 1.16), P(0.8, 1.3), P(0.7, 1.42), P(0.68, 1.54, 1), P(0.63, 1.44), P(0.58, 1.43), P(0.42, 1.26), P(0.28, 1.08),
+  ])
+  const leg = (hx: number, sw: number, back: boolean) => {
+    const a = sw * 0.12
+    return back
+      ? limbShape([L(hx, 0.66, 0.17), L(hx - 0.06 + a, 0.32, 0.08), L(hx - 0.02 + a * 1.4, 0.08, 0.05), L(hx + a * 1.6, 0.01, 0.07)])
+      : limbShape([L(hx, 0.64, 0.13), L(hx + a * 0.6, 0.3, 0.07), L(hx + a * 1.2, 0.08, 0.05), L(hx + a * 1.5 + 0.03, 0.01, 0.07)])
+  }
+  const t = step * 2 - 1
+  const near = body + leg(0.3, t, false) + leg(-0.46, -t, true)
+  const far = leg(0.22, -t, false) + leg(-0.38, t, true)
+  const mane =
+    smooth([P(0.66, 1.46), P(0.52, 1.36), P(0.36, 1.18), P(0.2, 1.04), P(0.26, 1.12), P(0.42, 1.3), P(0.58, 1.48)]) +
+    smooth([P(-0.56, 0.92), P(-0.7, 0.8), P(-0.74, 0.5), P(-0.7, 0.36), P(-0.64, 0.56), P(-0.6, 0.78)])
+  return { near, far, mane }
+}
+
+/** Pferdeschlitten auf dem Eis: Pferd mit rotem Kummet, Glöckchen und Quaste, Deichsel, Kastenschlitten mit Kutscher und Fahrgästen */
+function horseSleigh(c: Ctx, x: number, s: number, dir: number, step: number) {
+  const { H, out } = c
+  const y = H * 0.975
+  const hs = horse(x, y, s, dir, step)
+  add(out, 'inkfill', hs.far)
+  add(out, 'roof', hs.near)
+  add(out, 'inkfill', hs.mane)
+  // Kummet, Geschirr, Glöckchen, rote Quaste am Kopf
+  const cx = x + dir * s * 0.42
+  add(out, 'accent', smooth([[cx - dir * s * 0.02, y - s * 0.66], [cx + dir * s * 0.12, y - s * 0.86], [cx + dir * s * 0.14, y - s * 1.14], [cx + dir * s * 0.04, y - s * 1.2], [cx + dir * s * 0.05, y - s * 0.9], [cx - dir * s * 0.08, y - s * 0.7]]))
+  add(out, 'accent', circle(x + dir * s * 0.66, y - s * 1.46, s * 0.06))
+  add(out, 'glow', circle(cx + dir * s * 0.06, y - s * 0.78, s * 0.035) + circle(cx + dir * s * 0.12, y - s * 0.92, s * 0.035))
+  add(out, 'ink', `M${f(x - dir * s * 0.2)} ${f(y - s * 0.62)} H${f(x + dir * s * 0.3)} M${f(x - dir * s * 0.3)} ${f(y - s * 0.94)} L${f(x - dir * s * 0.32)} ${f(y - s * 0.56)}`)
+  // Deichsel und Schlitten dahinter
+  const sx = x - dir * s * 1.25
+  add(out, 'ink', `M${f(cx)} ${f(y - s * 0.72)} L${f(sx + dir * s * 0.45)} ${f(y - s * 0.42)}`)
+  add(out, 'ink', `M${f(sx - dir * s * 0.5)} ${f(y - s * 0.03)} H${f(sx + dir * s * 0.5)} q${f(dir * s * 0.16)} 0 ${f(dir * s * 0.16)} ${f(-s * 0.16)}`)
+  add(out, 'accent', `M${f(sx - dir * s * 0.46)} ${f(y - s * 0.12)} H${f(sx + dir * s * 0.44)} L${f(sx + dir * s * 0.52)} ${f(y - s * 0.42)} H${f(sx - dir * s * 0.46)} Z`)
+  add(out, 'glow', rect(sx - s * 0.42, y - s * 0.32, s * 0.84, s * 0.04))
+  add(out, 'ink', `M${f(sx - dir * s * 0.3)} ${f(y - s * 0.03)} v${f(-s * 0.1)} M${f(sx + dir * s * 0.3)} ${f(y - s * 0.03)} v${f(-s * 0.1)}`)
+  // Kutscher mit Fellmütze vorn, zwei Fahrgäste
+  for (const [dx, sz] of [[0.3, 0.62], [-0.08, 0.56], [-0.32, 0.5]] as const) {
+    const p = figure(sx + dir * s * dx, y - s * 0.38, s * sz, dir, 'sitz')
+    add(out, 'ink', p.body)
+    add(out, 'inkfill', p.torso + p.head)
+  }
+  add(out, 'roof', rect(sx + dir * s * 0.3 - s * 0.08, y - s * 0.38 - s * 0.62 * 0.98, s * 0.16, s * 0.08))
+  add(out, 'ink', `M${f(sx + dir * s * 0.36)} ${f(y - s * 0.7)} Q${f(sx + dir * s * 0.8)} ${f(y - s * 1.3)} ${f(x - dir * s * 0.1)} ${f(y - s * 1.1)}`)
+}
+
+/**
+ * Eisbau aus Blöcken (Harbiner Eisfest): Körper, Fugen, Licht von innen. `kind` 'tor' = Stadttor mit drei Bögen und
+ * zweistöckigem Torturm, 'pagode' = siebenstöckige Eispagode, 'mauer' = Mauer mit Zinnen und Rutsche, 'halle' = Halle
+ * mit Schwungdach; Boden bei y, Breite w. Gibt die Oberkante zurück
+ */
+function iceBuild(b: Bag, kind: 'tor' | 'pagode' | 'mauer' | 'halle', cx: number, y: number, w: number): number {
+  const joints = (x: number, top: number, ww: number, hh: number, bh: number) => {
+    let d = ''
+    let row = 0
+    for (let yy = y - bh; yy > top + 0.5; yy -= bh, row++) {
+      d += `M${f(x)} ${f(yy)} H${f(x + ww)}`
+      for (let xx = x + (row % 2 ? bh : bh * 2); xx < x + ww - 1; xx += bh * 2) d += `M${f(xx)} ${f(yy)} v${f(Math.min(bh, yy - top))}`
+    }
+    void hh
+    return d
+  }
+  const bh = w * 0.045
+  let top = y
+  const iceRoof = (x: number, yy: number, ww: number, hh: number) => {
+    const rr = hallRoof(x, yy, ww, hh)
+    put(b, 'water', rr.tiles)
+    put(b, 'glow', rr.ridge)
+    put(b, 'snow', `M${f(x - ww * 0.5)} ${f(yy - hh * 0.32)} Q${f(x - ww * 0.43)} ${f(yy + hh * 0.04)} ${f(x - ww * 0.34)} ${f(yy)} H${f(x + ww * 0.34)} Q${f(x + ww * 0.43)} ${f(yy + hh * 0.04)} ${f(x + ww * 0.5)} ${f(yy - hh * 0.32)} L${f(x + ww * 0.47)} ${f(yy - hh * 0.22)} Q${f(x + ww * 0.4)} ${f(yy - hh * 0.1)} ${f(x + ww * 0.33)} ${f(yy - hh * 0.12)} H${f(x - ww * 0.33)} Q${f(x - ww * 0.4)} ${f(yy - hh * 0.1)} ${f(x - ww * 0.47)} ${f(yy - hh * 0.22)} Z`)
+  }
+  if (kind === 'tor') {
+    const h = w * 0.34
+    put(b, 'halo', oval(cx, y - h * 1.1, w * 0.62, h * 1.3))
+    put(b, 'glow', rect(cx - w / 2, y - h, w, h))
+    put(b, 'midline', rect(cx - w / 2, y - h, w, h))
+    put(b, 'farline', joints(cx - w / 2, y - h, w, h, bh))
+    let arches = ''
+    for (const k of [-0.3, 0, 0.3]) {
+      const aw = w * (k === 0 ? 0.17 : 0.12)
+      const ah = h * (k === 0 ? 0.72 : 0.56)
+      arches += `M${f(cx + k * w - aw / 2)} ${f(y)} V${f(y - ah + aw / 2)} A${f(aw / 2)} ${f(aw / 2)} 0 0 1 ${f(cx + k * w + aw / 2)} ${f(y - ah + aw / 2)} V${f(y)} Z`
+    }
+    put(b, 'snow', arches)
+    // Zinnen
+    let cren = ''
+    for (let x = cx - w / 2; x < cx + w / 2 - 1; x += w / 14) cren += rect(x, y - h - w * 0.03, w / 28, w * 0.03)
+    put(b, 'water', cren)
+    // Torturm mit zwei Dächern
+    const tw = w * 0.5
+    const t1 = y - h - w * 0.03
+    put(b, 'glow', rect(cx - tw / 2, t1 - h * 0.5, tw, h * 0.5) + rect(cx - tw * 0.36, t1 - h * 1.0, tw * 0.72, h * 0.32))
+    put(b, 'midline', rect(cx - tw / 2, t1 - h * 0.5, tw, h * 0.5) + rect(cx - tw * 0.36, t1 - h * 1.0, tw * 0.72, h * 0.32))
+    let win = ''
+    for (let k = 0; k < 5; k++) win += rect(cx - tw * 0.4 + k * tw * 0.18, t1 - h * 0.4, tw * 0.1, h * 0.26)
+    for (let k = 0; k < 3; k++) win += rect(cx - tw * 0.26 + k * tw * 0.2, t1 - h * 0.92, tw * 0.1, h * 0.18)
+    put(b, 'snow', win)
+    iceRoof(cx, t1 - h * 0.5, tw * 1.3, h * 0.28)
+    iceRoof(cx, t1 - h * 1.0, tw * 0.98, h * 0.3)
+    top = t1 - h * 1.3
+  } else if (kind === 'pagode') {
+    put(b, 'halo', oval(cx, y - w * 1.4, w * 0.9, w * 1.7))
+    let yy = y
+    let ww = w
+    const fh = w * 0.34
+    for (let k = 0; k < 7; k++) {
+      const hh = fh * (k === 0 ? 1.2 : 0.8 - k * 0.03)
+      put(b, 'glow', rect(cx - ww * 0.4, yy - hh, ww * 0.8, hh))
+      put(b, 'midline', rect(cx - ww * 0.4, yy - hh, ww * 0.8, hh))
+      put(b, 'farline', joints(cx - ww * 0.4, yy - hh, ww * 0.8, hh, bh * 0.8))
+      put(b, 'snow', `M${f(cx - ww * 0.08)} ${f(yy - hh * 0.12)} V${f(yy - hh * 0.6)} A${f(ww * 0.08)} ${f(ww * 0.08)} 0 0 1 ${f(cx + ww * 0.08)} ${f(yy - hh * 0.6)} V${f(yy - hh * 0.12)} Z`)
+      iceRoof(cx, yy - hh, ww * 1.15, fh * 0.42)
+      yy -= hh + fh * 0.3
+      ww *= 0.86
+    }
+    put(b, 'glow', `M${f(cx)} ${f(yy - w * 0.5)} l${f(w * 0.05)} ${f(w * 0.5)} h${f(-w * 0.1)} Z` + circle(cx, yy - w * 0.12, w * 0.06) + circle(cx, yy - w * 0.28, w * 0.05))
+    top = yy - w * 0.5
+  } else if (kind === 'halle') {
+    const h = w * 0.3
+    put(b, 'halo', oval(cx, y - h * 0.8, w * 0.62, h * 1.1))
+    put(b, 'water', rect(cx - w * 0.5, y - w * 0.04, w, w * 0.04) + rect(cx - w * 0.44, y - h, w * 0.88, h))
+    put(b, 'midline', rect(cx - w * 0.44, y - h, w * 0.88, h))
+    put(b, 'farline', joints(cx - w * 0.44, y - h, w * 0.88, h, bh))
+    let cols = ''
+    for (let k = 0; k <= 5; k++) cols += rect(cx - w * 0.42 + k * w * 0.168, y - h, w * 0.03, h)
+    put(b, 'glow', cols)
+    iceRoof(cx, y - h, w * 1.18, h * 0.62)
+    top = y - h - h * 0.62
+  } else {
+    const h = w * 0.16
+    put(b, 'water', rect(cx - w / 2, y - h, w, h))
+    put(b, 'midline', rect(cx - w / 2, y - h, w, h))
+    put(b, 'farline', joints(cx - w / 2, y - h, w, h, bh * 0.6))
+    let cren = ''
+    for (let x = cx - w / 2; x < cx + w / 2 - 1; x += w / 18) cren += rect(x, y - h - w * 0.025, w / 36, w * 0.025)
+    put(b, 'water', cren)
+    put(b, 'glow', rect(cx - w / 2, y - h * 0.55, w, h * 0.12))
+    top = y - h
+  }
+  return top
+}
+
+/** Birke im Reif: weißer Stamm mit dunklen Flecken, feine hängende Zweige, Rauhreif als helle Tupfen; Boden bei y */
+function rimeBirch(b: Bag, x: number, y: number, h: number, r: () => number) {
+  const lean = (r() - 0.5) * h * 0.08
+  put(b, 'wall', `M${f(x - h * 0.016)} ${f(y)} L${f(x + lean - h * 0.006)} ${f(y - h)} h${f(h * 0.012)} L${f(x + h * 0.016)} ${f(y)} Z`)
+  let marks = ''
+  for (let k = 0; k < 6; k++) {
+    const t = 0.1 + k * 0.14 + r() * 0.05
+    marks += rect(x + lean * t - h * 0.012, y - h * t, h * 0.016, h * 0.008)
+  }
+  put(b, 'inkfill', marks)
+  let tw = ''
+  let rime = ''
+  for (let k = 0; k < 9; k++) {
+    const t = 0.35 + (k / 9) * 0.6
+    const sx = x + lean * t
+    const sy = y - h * t
+    const side = k % 2 ? 1 : -1
+    const ex = sx + side * h * (0.14 + r() * 0.1)
+    const ey = sy - h * 0.08
+    tw += `M${f(sx)} ${f(sy)} Q${f(sx + side * h * 0.08)} ${f(sy - h * 0.1)} ${f(ex)} ${f(ey)} q${f(side * h * 0.02)} ${f(h * 0.08)} ${f(side * h * 0.01)} ${f(h * 0.18)}`
+    for (let q = 0; q < 3; q++) rime += circle(ex - side * q * h * 0.03, ey + q * h * 0.04, h * 0.014)
+  }
+  put(b, 'twig', tw)
+  put(b, 'snow', rime)
+}
+
+/**
+ * HSK 6, Nach Harbin: das Eis- und Schneefest in der Nacht. Links Birken im Reif und eine große Schneeskulptur mit
+ * Tempelrelief, dann eine Eismauer mit Zinnen und einer Rutsche voller Kinder; in der Mitte das Eistor mit Torturm und
+ * die leuchtende Eispagode, daneben Eishallen. Rechts der Songhua: in der Ferne die alte Eisenbrücke mit einem
+ * Nachtzug. Unten auf dem gefrorenen Fluss ein Pferdeschlitten, Eisläufer, Kinder auf Eisstühlen, Leute in Daunenmänteln
+ */
+function eisfest(c: Ctx) {
+  const { W, H, r, out } = c
+  add(out, 'dusk', `M-20 0 H${f(W + 20)} V${f(H * 0.58)} H-20 Z`)
+  let stars = ''
+  for (let k = 0; k < W / 40; k++) stars += circle(r() * W, H * (0.02 + r() * 0.26), 0.6 + r() * 0.7)
+  add(out, 'star', stars)
+  const moonX = W * (0.15 + r() * 0.1)
+  add(out, 'halo', circle(moonX, H * 0.12, H * 0.08))
+  add(out, 'moon', circle(moonX, H * 0.12, H * 0.04))
+  mountains(c, 'far2', 'sanft', { base: 0.44, top: 0.34, vary: 0.04, wide: [1.4, 2.2], gap: [-0.3, 0.2], shoulders: 1 })
+  const y0 = H * 0.48
+  const mx = between(c, W * (0.44 + r() * 0.06))
+  const riverX = Math.max(mx + H * 1.5, W - H * 1.3)
+  // ferne Stadtlichter
+  let far = ''
+  let farLit = ''
+  for (let x = -20 + r() * 30; x < riverX; x += H * (0.09 + r() * 0.06)) {
+    const w = H * (0.06 + r() * 0.05)
+    const h = H * (0.08 + r() * 0.1)
+    far += rect(x, y0 - h, w, h)
+    for (let q = 0; q < 3; q++) if (r() < 0.6) farLit += rect(x + w * (0.2 + r() * 0.5), y0 - h * (0.3 + r() * 0.5), H * 0.008, H * 0.01)
+  }
+  add(out, 'far', far)
+  add(out, 'glow', farLit)
+  const b: Bag = {}
+  type Item = 'birken' | 'skulptur' | 'rutsche' | 'halle' | 'turm' | 'mauer'
+  const seq: Item[] = ['birken', 'skulptur', 'rutsche', 'birken', 'halle', 'mauer', 'turm', 'halle', 'birken', 'mauer']
+  let x = -H * 0.05 + r() * H * 0.1
+  let i = 0
+  const slides: [number, number, number, number][] = []
+  while (x < riverX - H * 0.4) {
+    if (x + H * 0.36 > mx - H * 0.62 && x < mx + H * 0.5) {
+      x = mx + H * 0.52
+      continue
+    }
+    const it = seq[i++ % seq.length]
+    if (it === 'birken') {
+      for (let k = 0; k < 3; k++) rimeBirch(b, x + H * (0.04 + k * 0.07), y0 + H * 0.005, H * (0.24 + r() * 0.1), r)
+      x += H * 0.26
+    } else if (it === 'skulptur') {
+      // Schneeskulptur: weißer Block mit gemeißeltem Tempel, Wolken und Kranichen
+      const sw = H * 0.48
+      const sh = H * 0.26
+      const sx = x + H * 0.02
+      put(b, 'wall', smooth([[sx, y0, 1], [sx + sw * 0.02, y0 - sh * 0.7], [sx + sw * 0.2, y0 - sh * 0.95], [sx + sw * 0.5, y0 - sh], [sx + sw * 0.8, y0 - sh * 0.92], [sx + sw, y0 - sh * 0.6], [sx + sw, y0, 1]]))
+      const tc = sx + sw * 0.5
+      const rr = hallRoof(tc, y0 - sh * 0.45, sw * 0.42, sh * 0.2)
+      put(b, 'farline', rr.tiles + rect(tc - sw * 0.16, y0 - sh * 0.45, sw * 0.32, sh * 0.3) + `M${f(tc - sw * 0.16)} ${f(y0 - sh * 0.15)} H${f(tc + sw * 0.16)}`)
+      let cl = ''
+      for (const [cx2, cy2, cw] of [[0.16, 0.62, 0.14], [0.84, 0.55, 0.12], [0.3, 0.25, 0.1], [0.72, 0.2, 0.1]] as const) cl += cloudStroke(sx + sw * cx2 - (sw * cw) / 2, y0 - sh * cy2, sw * cw)
+      put(b, 'farline', cl)
+      put(b, 'farline', `M${f(sx + sw * 0.62)} ${f(y0 - sh * 0.82)} q${f(sw * 0.05)} ${f(-sh * 0.08)} ${f(sw * 0.1)} 0 M${f(sx + sw * 0.67)} ${f(y0 - sh * 0.82)} l${f(sw * 0.06)} ${f(sh * 0.03)}`)
+      x += sw + H * 0.06
+    } else if (it === 'rutsche') {
+      // Eisturm mit langer Rutsche nach rechts unten
+      const tx = x + H * 0.06
+      const top = iceBuild(b, 'mauer', tx, y0, H * 0.14)
+      put(b, 'water', rect(tx - H * 0.05, y0 - H * 0.2, H * 0.1, H * 0.2 - (y0 - top)))
+      put(b, 'farline', `M${f(tx - H * 0.05)} ${f(y0 - H * 0.1)} H${f(tx + H * 0.05)} M${f(tx - H * 0.05)} ${f(y0 - H * 0.15)} H${f(tx + H * 0.05)}`)
+      put(b, 'glow', rect(tx - H * 0.015, y0 - H * 0.18, H * 0.03, H * 0.04))
+      slides.push([tx + H * 0.05, y0 - H * 0.19, tx + H * 0.5, y0 - H * 0.01])
+      x += H * 0.56
+    } else if (it === 'halle') {
+      iceBuild(b, 'halle', x + H * 0.16, y0, H * 0.3)
+      x += H * 0.38
+    } else if (it === 'turm') {
+      iceBuild(b, 'pagode', x + H * 0.08, y0, H * 0.1)
+      x += H * 0.2
+    } else {
+      iceBuild(b, 'mauer', x + H * 0.24, y0, H * 0.46)
+      x += H * 0.52
+    }
+  }
+  // Hauptmotiv: Eistor links, Eispagode rechts daneben, Eismauer dazwischen
+  iceBuild(b, 'mauer', mx - H * 0.04, y0, H * 0.9)
+  iceBuild(b, 'tor', mx - H * 0.28, y0, H * 0.46)
+  iceBuild(b, 'pagode', mx + H * 0.26, y0, H * 0.14)
+  emit(c, b, ['halo', 'water', 'arch-far', 'roof', 'wall', 'arch', 'leaf', 'inkfill', 'glow', 'midline', 'farline', 'twig', 'ink', 'accent', 'snow'])
+  for (const [x0, y1, x1, y2] of slides) {
+    add(out, 'water', `M${f(x0)} ${f(y1)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9)} ${f(x1)} ${f(y2)} v${f(H * 0.012)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.016)} ${f(x0)} ${f(y1 + H * 0.016)} Z`)
+    add(out, 'glow', `M${f(x0)} ${f(y1 + H * 0.004)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.004)} ${f(x1)} ${f(y2 + H * 0.004)} v${f(H * 0.003)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.007)} ${f(x0)} ${f(y1 + H * 0.007)} Z`)
+    // Kinder rutschen
+    for (const t of [0.25, 0.62]) {
+      const kx = x0 + (x1 - x0) * t
+      const ky = y1 + (y2 - y1) * (1 - (1 - t) * (1 - t)) - H * 0.004
+      const kid = figure(kx, ky, H * 0.05, 1, 'sitz')
+      add(out, 'ink', kid.body)
+      add(out, 'inkfill', kid.torso + kid.head)
+      add(out, 'accent', circle(kx, ky - H * 0.05 * 0.88, H * 0.006))
+    }
+  }
+  // rechts: der Songhua mit der alten Eisenbrücke und dem Nachtzug
+  {
+    const by = y0 - H * 0.07
+    let truss = rect(riverX - H * 0.2, by, W - riverX + H * 0.4, H * 0.008)
+    for (let px = riverX - H * 0.1; px < W + 20; px += H * 0.36) {
+      truss += `M${f(px)} ${f(by)} Q${f(px + H * 0.18)} ${f(by - H * 0.07)} ${f(px + H * 0.36)} ${f(by)}`
+      for (let q = 1; q < 6; q++) truss += `M${f(px + q * H * 0.06)} ${f(by)} L${f(px + q * H * 0.06 + H * 0.03)} ${f(by - H * 0.05 * Math.sin((q / 6) * Math.PI))}`
+      truss += `M${f(px)} ${f(by + H * 0.008)} v${f(H * 0.07)}`
+    }
+    add(out, 'farline', truss)
+    const tr = train(riverX + H * 0.1, by, H * 0.14, 6)
+    add(out, 'far', tr.cars)
+    add(out, 'glow', tr.windows)
+    add(out, 'water', `M${f(riverX - H * 0.3)} ${f(y0)} H${f(W + 20)} V${f(y0 + H * 0.04)} H${f(riverX - H * 0.3)} Z`)
+  }
+  mist(c, 0.48, 0.13)
+  foreBank(c, 'schnee')
+  // unten auf dem Eis
+  const Y = H * 0.975
+  lowSpots(c, 110 + r() * 60, 180, 36).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 2, 0, 3, 4])
+    if (k === 0) {
+      horseSleigh(c, x + H * 0.07, H * 0.09, 1, 0.3 + r() * 0.4)
+    } else if (k === 1) {
+      for (const [dx, dir] of [[0, 1], [H * 0.07, 1]] as const) {
+        const s = skater(x + dx, Y, H * 0.1, dir)
+        add(out, 'ink', s.body)
+        add(out, 'inkfill', s.head)
+        add(out, 'accent', s.scarf)
+      }
+    } else if (k === 2) {
+      const s = iceSled(x, Y, H * 0.08, 1)
+      add(out, 'ink', s.body)
+      add(out, 'inkfill', s.head)
+      add(out, 'roof', s.seat)
+      coatPerson(c, x + H * 0.07, H * 0.12, -1, 'steh')
+    } else if (k === 3) {
+      // Lena und Xinyi in dicken Daunenmänteln, eine fotografiert
+      const hand = coatPerson(c, x, H * 0.12, 1, 'schau')
+      add(out, 'inkfill', rect(hand.x - H * 0.008, hand.y - H * 0.012, H * 0.018, H * 0.012))
+      coatPerson(c, x + H * 0.075, H * 0.115, -1, 'steh')
+    } else {
+      // Verkäufer mit Bingtanghulu
+      tanghulu(c, x, H * 0.12)
+    }
+  })
+}
+
 export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   laba,
   buecherturm,
-  eisfest: sketch,
+  eisfest,
   yangge: sketch,
   laternenraetsel: sketch,
   chengyu: sketch,
@@ -869,6 +1217,22 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
       })
       add(out, 'water', `M34 ${f(y)} H68 q2 3 -3 4 H37 q-5 -1 -3 -4 Z`)
       ground(0.9)
+      return true
+    }
+    case 'eisfest': {
+      add(out, 'moon', circle(10, 9, 3.2))
+      add(out, 'star', circle(24, 5, 0.6) + circle(40, 12, 0.5) + circle(70, 4, 0.6) + circle(110, 14, 0.5))
+      hills2(0.74, 'sanft', 0.56, [50, 70], [-8, 6])
+      scaled(k, 60, (c) => {
+        const b: Bag = {}
+        rimeBirch(b, 8, y, 22, seeded(4))
+        rimeBirch(b, 14, y, 18, seeded(6))
+        iceBuild(b, 'mauer', 52, y, 60)
+        iceBuild(b, 'tor', 42, y, 34)
+        iceBuild(b, 'pagode', 70, y, 11)
+        emit(c, b, ['halo', 'water', 'wall', 'inkfill', 'glow', 'farline', 'twig', 'snow'])
+      })
+      ground(0.86)
       return true
     }
     default:
