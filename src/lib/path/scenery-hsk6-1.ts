@@ -8,6 +8,14 @@ import {
   crescent,
   firecrackers,
   flakes,
+  barePoplar,
+  gardenPavilion,
+  highrises,
+  inscriptionStone,
+  jasmine,
+  poplar,
+  summerWillow,
+  youngTree,
   fullMoon,
   hutongHouse,
   steam,
@@ -1910,6 +1918,204 @@ function chengyu(c: Ctx) {
   })
 }
 
+/**
+ * HSK 6, Ein Baum für Opa: von links nach rechts vom Sandsturm zum Grün. Links kahle Lösshügel mit Erosionsrinnen unter
+ * gelbem Staubhimmel, blasse Sonnenscheibe, eine Düne mit Strohgittern (草方格) und ersten Sträuchern; zur Mitte
+ * Schutzwaldstreifen aus Pappeln und Weiden mit erstem Grün; rechts ein Park am Stadtrand: am Gedenkstein der junge
+ * Baum mit rotem Band, Winterjasmin über Felsen, Familien pflanzen mit Spaten und Eimer
+ */
+function grueneMauer(c: Ctx) {
+  const { W, H, r, out } = c
+  // Staub links: mehrere Schleier, nach rechts kürzer, dadurch dichter am Rand
+  for (const t of [0.22, 0.32, 0.42, 0.5]) add(out, 'halo', `M-20 0 H${f(W * t)} Q${f(W * (t + 0.04))} ${f(H * 0.3)} ${f(W * t)} ${f(H * 0.56)} H-20 Z`)
+  const sunX = W * (0.12 + r() * 0.06)
+  add(out, 'halo', circle(sunX, H * 0.16, H * 0.06))
+  add(out, 'wall', circle(sunX, H * 0.16, H * 0.04))
+  let dust = ''
+  for (let x = 40 + r() * 80; x < W * 0.4; x += 160 + r() * 120) dust += cloudStroke(x, H * (0.1 + r() * 0.22), 80 + r() * 80)
+  add(out, 'cloud', dust)
+  sky(c, null, 0.08)
+  const y0 = H * 0.48
+  const sandEnd = W * 0.34
+  const beltEnd = W * 0.6
+  const mx = between(c, Math.max(beltEnd + H * 0.4, W * 0.7))
+  // Lösshügel links mit Rinnen, dahinter flach, rechts ferne Berge grünlich
+  {
+    let loess = ''
+    let gully = ''
+    for (let x = -40; x < sandEnd + H * 0.3; ) {
+      const w = H * (0.5 + r() * 0.5)
+      const h = H * (0.12 + r() * 0.1)
+      loess += `M${f(x)} ${f(y0)} Q${f(x + w * 0.1)} ${f(y0 - h)} ${f(x + w * 0.45)} ${f(y0 - h * 1.02)} T${f(x + w)} ${f(y0)} Z`
+      for (let k = 0; k < 6; k++) {
+        const gx = x + w * (0.15 + k * 0.13)
+        gully += `M${f(gx)} ${f(y0 - h * (0.55 + r() * 0.3))} q${f(H * 0.01)} ${f(h * 0.3)} ${f(-H * 0.004)} ${f(h * 0.55)}`
+      }
+      // Terrassenkanten an manchen Hängen
+      if (r() < 0.5) for (let q = 1; q < 4; q++) gully += `M${f(x + w * (0.2 + q * 0.06))} ${f(y0 - h * (0.25 * q))} h${f(w * (0.5 - q * 0.1))}`
+      x += w * (0.7 + r() * 0.2)
+    }
+    add(out, 'far', loess)
+    add(out, 'farline', gully)
+  }
+  mountains(c, 'far2', 'sanft', { base: 0.44, top: 0.3, vary: 0.05, wide: [1.2, 2], gap: [-0.3, 0.2], shoulders: 1 })
+  const b: Bag = {}
+  // Düne mit Strohgittern und Saxaul-Sträuchern
+  {
+    const dx0 = H * 0.2
+    const dx1 = sandEnd
+    put(b, 'halo', `M${f(dx0)} ${f(y0 + H * 0.01)} Q${f(dx0 + (dx1 - dx0) * 0.3)} ${f(y0 - H * 0.16)} ${f(dx0 + (dx1 - dx0) * 0.6)} ${f(y0 - H * 0.12)} T${f(dx1)} ${f(y0 + H * 0.01)} Z`)
+    put(b, 'glow', `M${f(dx0)} ${f(y0 + H * 0.01)} Q${f(dx0 + (dx1 - dx0) * 0.3)} ${f(y0 - H * 0.16)} ${f(dx0 + (dx1 - dx0) * 0.6)} ${f(y0 - H * 0.12)} T${f(dx1)} ${f(y0 + H * 0.01)} Z`)
+    // Strohgitter: Reihen kleiner Quadrate in Hangrichtung
+    let grid = ''
+    let shrub = ''
+    for (let row = 0; row < 5; row++) {
+      const yy = y0 - H * 0.008 - row * H * 0.022
+      const sq = H * (0.028 - row * 0.003)
+      for (let x = dx0 + H * 0.06 + row * H * 0.05; x < dx1 - H * 0.08 - row * H * 0.04; x += sq * 1.15) {
+        grid += `M${f(x)} ${f(yy)} l${f(sq * 0.2)} ${f(-sq * 0.5)} h${f(sq)} l${f(-sq * 0.2)} ${f(sq * 0.5)} Z`
+        if (r() < 0.08) shrub += `M${f(x + sq * 0.5)} ${f(yy - sq * 0.25)} l${f(-sq * 0.3)} ${f(-sq * 0.6)} M${f(x + sq * 0.5)} ${f(yy - sq * 0.25)} l${f(sq * 0.1)} ${f(-sq * 0.8)} M${f(x + sq * 0.5)} ${f(yy - sq * 0.25)} l${f(sq * 0.4)} ${f(-sq * 0.5)}`
+      }
+    }
+    put(b, 'twig', grid)
+    put(b, 'ink', shrub)
+  }
+  // Schutzwald: Pappelreihen, nach rechts dichter und grüner, dazwischen Weiden
+  {
+    let trunks = ''
+    let crowns = ''
+    let bare = ''
+    for (let x = sandEnd - H * 0.05; x < mx - H * 0.55; x += H * (0.05 + r() * 0.03)) {
+      const t = (x - sandEnd) / (mx - sandEnd)
+      const h = H * (0.18 + t * 0.14 + r() * 0.05)
+      if (r() < t * 1.4) {
+        const p = poplar(x, y0, h, r)
+        trunks += p.trunk
+        crowns += p.crown
+      } else bare += barePoplar(x, y0, h, r).wood
+      if (r() < 0.12 && t > 0.3) {
+        willowTree(b, x + H * 0.02, y0, H * 0.22, r)
+        x += H * 0.06
+      }
+    }
+    put(b, 'ink', trunks + bare)
+    put(b, 'leaf', crowns)
+  }
+  // Park am Stadtrand: ferne Hochhäuser, niedrige Mauer mit Gittern, Pavillon, Gedenkstein mit dem jungen Baum
+  {
+    const hr = highrises(r, mx - H * 0.5, W + 20, y0 - H * 0.02, H, false)
+    add(out, 'far', hr.body)
+    put(b, 'farline', `M${f(mx - H * 0.55)} ${f(y0 - H * 0.03)} H${f(W + 20)}`)
+    let fence = ''
+    for (let x = mx - H * 0.55; x < W + 20; x += H * 0.02) fence += `M${f(x)} ${f(y0 - H * 0.03)} v${f(-H * 0.025)}`
+    put(b, 'farline', fence + `M${f(mx - H * 0.55)} ${f(y0 - H * 0.05)} H${f(W + 20)}`)
+    const gp = gardenPavilion(mx + H * 0.6, y0, H * 0.2)
+    put(b, 'accent', gp.posts)
+    put(b, 'roof', gp.tiles)
+    put(b, 'ink', gp.bench)
+    for (let x = mx + H * 0.9; x < W + 20; x += H * (0.14 + r() * 0.08)) {
+      const p = summerWillow(x, y0, H * (0.2 + r() * 0.06), r)
+      put(b, 'ink', p.trunk)
+      put(b, 'leaf', p.crown)
+    }
+    for (let x = mx - H * 0.5; x < mx - H * 0.2; x += H * 0.1) {
+      const t = poplar(x, y0, H * (0.26 + r() * 0.04), r)
+      put(b, 'ink', t.trunk)
+      put(b, 'leaf', t.crown)
+    }
+  }
+  emit(c, b, ['halo', 'glow', 'water', 'arch-far', 'roof', 'wall', 'arch', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'accent', 'snow'])
+  // Hauptmotiv: Felsen mit Winterjasmin, Gedenkstein, der junge Baum mit rotem Band
+  {
+    const rb: Bag = {}
+    rock(rb, mx - H * 0.36, y0, H * 0.3, r)
+    rock(rb, mx - H * 0.14, y0 + H * 0.005, H * 0.18, r)
+    emit(c, rb)
+    for (const [jx, len] of [[mx - H * 0.3, H * 0.3], [mx - H * 0.12, H * 0.22]] as const) {
+      const j = jasmine(jx, y0 - H * 0.13, len, r)
+      add(out, 'twig', j.twigs)
+      add(out, 'glow', j.flowers)
+    }
+    const st = inscriptionStone(mx + H * 0.03, y0, H * 0.17, H * 0.26, r)
+    add(out, 'arch', st.rock)
+    add(out, 'wall', st.base)
+    add(out, 'accent', st.script)
+    {
+      // junger Baum: schlanker Stamm, Stützpfähle, feine Äste mit lockeren Blattbüscheln
+      const tx = mx + H * 0.34
+      const th = H * 0.4
+      let wood = `M${f(tx)} ${f(y0)} Q${f(tx + th * 0.02)} ${f(y0 - th * 0.4)} ${f(tx - th * 0.01)} ${f(y0 - th * 0.7)}`
+      wood += `M${f(tx - th * 0.16)} ${f(y0)} L${f(tx)} ${f(y0 - th * 0.3)} L${f(tx + th * 0.16)} ${f(y0)} M${f(tx - th * 0.05)} ${f(y0)} L${f(tx)} ${f(y0 - th * 0.3)}`
+      let leaves = ''
+      for (let k = 0; k < 7; k++) {
+        const t = 0.45 + k * 0.08
+        const side = k % 2 ? 1 : -1
+        const sx = tx + th * 0.005
+        const sy = y0 - th * t
+        const ex = sx + side * th * (0.18 - k * 0.012)
+        const ey = sy - th * 0.12
+        wood += `M${f(sx)} ${f(sy)} Q${f(sx + side * th * 0.06)} ${f(sy - th * 0.02)} ${f(ex)} ${f(ey)}`
+        for (let q = 0; q < 6; q++) {
+          const lx = sx + (ex - sx) * (0.4 + q * 0.12) + (r() - 0.5) * th * 0.03
+          const ly = sy + (ey - sy) * (0.4 + q * 0.12) - th * 0.015 + (r() - 0.5) * th * 0.03
+          leaves += smooth([[lx, ly], [lx + th * 0.024, ly - th * 0.02], [lx + th * 0.048, ly], [lx + th * 0.024, ly + th * 0.014]])
+        }
+      }
+      add(out, 'ink', wood)
+      add(out, 'leaf', leaves)
+    }
+    // rotes Band um den Stamm, Enden flattern
+    const bx = mx + H * 0.34
+    const by = y0 - H * 0.15
+    add(out, 'accent', rect(bx - H * 0.008, by, H * 0.016, H * 0.01) + `M${f(bx + H * 0.006)} ${f(by + H * 0.004)} q${f(H * 0.03)} ${f(H * 0.004)} ${f(H * 0.05)} ${f(H * 0.03)} l${f(-H * 0.008)} ${f(H * 0.002)} q${f(-H * 0.016)} ${f(-H * 0.02)} ${f(-H * 0.042)} ${f(-H * 0.022)} Z` + `M${f(bx + H * 0.006)} ${f(by + H * 0.006)} q${f(H * 0.016)} ${f(H * 0.02)} ${f(H * 0.02)} ${f(H * 0.05)} l${f(-H * 0.007)} 0 q${f(-H * 0.004)} ${f(-H * 0.026)} ${f(-H * 0.02)} ${f(-H * 0.044)} Z`)
+    // frisch gegrabene Erde, Eimer und Spaten
+    add(out, 'arch', `M${f(bx - H * 0.08)} ${f(y0 + H * 0.004)} q${f(H * 0.08)} ${f(-H * 0.03)} ${f(H * 0.16)} 0 Z`)
+    add(out, 'roof', `M${f(bx + H * 0.1)} ${f(y0)} l${f(-H * 0.006)} ${f(-H * 0.04)} h${f(H * 0.04)} l${f(-H * 0.006)} ${f(H * 0.04)} Z`)
+    add(out, 'ink', `M${f(bx - H * 0.12)} ${f(y0 - H * 0.09)} L${f(bx - H * 0.1)} ${f(y0)}`)
+    add(out, 'roof', `M${f(bx - H * 0.106)} ${f(y0 - H * 0.02)} l${f(H * 0.014)} ${f(-H * 0.003)} l${f(H * 0.006)} ${f(H * 0.03)} l${f(-H * 0.014)} ${f(H * 0.003)} Z`)
+    // Lena, Haoran und die Kinder um den Baum
+    const p1 = figure(bx - H * 0.18, y0, H * 0.15, 1, 'schieb')
+    add(out, 'ink', p1.body)
+    add(out, 'inkfill', p1.torso + p1.head)
+    const p2 = figure(bx + H * 0.2, y0, H * 0.155, -1, 'steh')
+    add(out, 'ink', p2.body)
+    add(out, 'leaf', p2.torso)
+    add(out, 'inkfill', p2.head)
+    const k1 = figure(bx + H * 0.08, y0, H * 0.09, -1, 'trag')
+    add(out, 'ink', k1.body)
+    add(out, 'accent', k1.torso)
+    add(out, 'inkfill', k1.head)
+  }
+  mist(c, 0.5, 0.12)
+  foreBank(c, 'wiese')
+  // unten: links Wind und Sand, rechts pflanzende Familien und Spaziergänger
+  const Y = H * 0.975
+  lowSpots(c, 110 + r() * 60, 170, 36).forEach((x) => {
+    if (x < sandEnd) {
+      // Leute gegen den Wind mit Tuch vor dem Mund
+      const hand = coatPerson(c, x, H * 0.115, 1, 'geh')
+      add(out, 'accent', rect(hand.x - H * 0.03, hand.y - H * 0.055, H * 0.02, H * 0.008))
+      add(out, 'cloud', cloudStroke(x - H * 0.2, Y - H * 0.06, H * 0.15))
+    } else if (x < mx - H * 0.4) {
+      // Förster mit Setzlingen im Korb
+      const hand = person(c, x, H * 0.12, 1, 'trag')
+      add(out, 'roof', `M${f(hand.x - H * 0.015)} ${f(hand.y)} h${f(H * 0.035)} l${f(-H * 0.004)} ${f(H * 0.03)} h${f(-H * 0.027)} Z`)
+      add(out, 'leaf', circle(hand.x, hand.y - H * 0.01, H * 0.012) + circle(hand.x + H * 0.014, hand.y - H * 0.014, H * 0.01))
+    } else {
+      // Familie pflanzt: Vater gräbt, Kind gießt aus dem Eimer
+      const hand = person(c, x, H * 0.12, 1, 'schieb')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} L${f(hand.x + H * 0.03)} ${f(Y)}`)
+      add(out, 'roof', `M${f(hand.x + H * 0.024)} ${f(Y - H * 0.02)} l${f(H * 0.014)} ${f(-H * 0.003)} l${f(H * 0.006)} ${f(H * 0.024)} l${f(-H * 0.014)} ${f(H * 0.003)} Z`)
+      const yt = youngTree(x + H * 0.1, Y, H * 0.13, r)
+      add(out, 'ink', yt.trunk)
+      add(out, 'leaf', yt.crown)
+      const kh = person(c, x + H * 0.16, H * 0.075, -1, 'trag')
+      add(out, 'roof', `M${f(kh.x - H * 0.01)} ${f(kh.y)} h${f(H * 0.022)} l${f(-H * 0.003)} ${f(H * 0.02)} h${f(-H * 0.016)} Z`)
+      add(out, 'ripple', `M${f(kh.x - H * 0.01)} ${f(kh.y + H * 0.004)} q${f(-H * 0.02)} ${f(H * 0.01)} ${f(-H * 0.03)} ${f(H * 0.03)}`)
+    }
+  })
+}
+
 export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   laba,
   buecherturm,
@@ -1917,7 +2123,7 @@ export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   yangge,
   laternenraetsel,
   chengyu,
-  'gruene-mauer': sketch,
+  'gruene-mauer': grueneMauer,
   qianmen: sketch,
   qingming: sketch,
   ditan: sketch,
@@ -2017,6 +2223,26 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
       add(out, 'inkfill', o.far)
       add(out, 'arch', o.near)
       add(out, 'roof', o.horn + o.tail)
+      return true
+    }
+    case 'gruene-mauer': {
+      add(out, 'halo', `M0 0 H50 Q56 14 46 30 H0 Z`)
+      add(out, 'halo', circle(12, 10, 4))
+      hills2(0.72, 'sanft', 0.56, [50, 70], [-8, 6])
+      add(out, 'glow', `M0 ${f(y)} Q14 ${f(y - 9)} 30 ${f(y - 7)} T48 ${f(y)} Z`)
+      let grid = ''
+      for (let q = 0; q < 6; q++) grid += `M${f(8 + q * 6)} ${f(y - 2)} l1 -3 h4 l-1 3 Z`
+      add(out, 'ink', grid)
+      for (let q = 0; q < 5; q++) {
+        const p = poplar(38 + q * 5, y, 12 + q * 1.6, seeded(q + 2))
+        add(out, 'ink', p.trunk)
+        add(out, 'arch', p.crown)
+      }
+      add(out, 'roof', `M64 ${f(y)} L63 ${f(y - 8)} Q65 ${f(y - 13)} 70 ${f(y - 13)} Q75 ${f(y - 12)} 75 ${f(y - 6)} L76 ${f(y)} Z`)
+      add(out, 'accent', rect(68, y - 10, 1, 6) + rect(71, y - 10, 1, 6))
+      add(out, 'ink', `M80 ${f(y)} V${f(y - 14)} M80 ${f(y - 8)} l-3 -3 M80 ${f(y - 10)} l3 -3`)
+      add(out, 'accent', rect(79.4, y - 7, 1.4, 1))
+      ground(0.86)
       return true
     }
     default:
