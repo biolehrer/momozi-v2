@@ -92,15 +92,18 @@
 <Header title="Lehrplan" backTo="/einstellungen" />
 
 <div class="page no-dock">
-  <p class="intro">
-    Was in welcher Rolle und Lektion drankommt, in der Reihenfolge der HSK-Stufen. Eine Lektion zeigt aufgeklappt Ziel,
-    Szene, neue Wörter und Grammatik; ein Tipp auf einen Grammatikpunkt öffnet seine ganze Erklärung.
-  </p>
-  <p class="muted small note">
-    Prototyp: Der Lehrplan ist noch ein Entwurf und kann sich ändern.{#if data.tones}{' '}Pinyin und Töne übst du gründlich
-      unter „Üben“{#if data.aussprache}, einen Überblick gibt vorher der freiwillige Knoten „Aussprache“ vor Lektion 1{/if}.
-      Die Lektionen erklären Tonregeln an ihren Beispielen.{/if}
-  </p>
+  <details class="note" {@attach disclose}>
+    <summary
+      >Was in welcher Rolle und Lektion drankommt. <span class="more-link muted small"
+        >Mehr<span class="more-caret" aria-hidden="true">›</span></span
+      ></summary
+    >
+    <span class="muted small">Eine Lektion zeigt aufgeklappt Ziel, Szene, neue Wörter und Grammatik; ein Tipp auf einen Grammatikpunkt öffnet seine
+    ganze Erklärung.{#if data.tones}{' '}Pinyin und Töne übst du gründlich unter „Üben“{#if data.aussprache}, einen
+        Überblick gibt vorher der freiwillige Knoten „Aussprache“ vor Lektion 1{/if}. Die Lektionen erklären Tonregeln an
+      ihren Beispielen.{/if}</span
+    >
+  </details>
 
   {#if !shown.length}<p class="muted">Noch keine Lektionen.</p>{/if}
 
@@ -249,11 +252,32 @@
 </div>
 
 <style>
-  .intro {
-    margin: 4px 4px 6px;
-  }
+  /* Einleitung in einem Satz, „Mehr“ leise dahinter wie in den Optionen */
   .note {
-    margin: 0 4px 8px;
+    margin: 4px 4px 8px;
+  }
+  .note summary {
+    display: block;
+    list-style: none;
+    cursor: pointer;
+    margin-bottom: 4px;
+  }
+  .note summary::-webkit-details-marker {
+    display: none;
+  }
+  .more-link {
+    white-space: nowrap;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+    text-underline-offset: 3px;
+  }
+  .more-caret {
+    display: inline-block;
+    margin-left: 3px;
+    transition: transform var(--dur-snappy, 0.25s) var(--spring-snappy, ease);
+  }
+  .note[open] > summary .more-caret {
+    transform: rotate(90deg);
   }
   /* Teil einer Stufe (ab HSK 5): Überschrift über seinen Einheiten */
   .part-head {

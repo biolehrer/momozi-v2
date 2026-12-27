@@ -312,7 +312,7 @@
     </div>
     <button class="end big-a" aria-label="Größer" disabled={index === last} onclick={() => commit(textSizeAt(index + 1))}>A</button>
   </div>
-  <span class="muted small">Gilt für Texte, Zeichen und Pinyin in der ganzen App.</span>
+  <span class="muted small">Gilt für die ganze App.</span>
 </div>
 
 <style>

@@ -72,17 +72,33 @@
       ? ` Ab HSK ${STRICT_LEVEL} greift es strenger, wie in der Prüfung: kein Pinyin über Wörtern aus HSK 1 und 2, über neuen nur, bis du sie in einer späteren Runde einmal richtig hattest. Das gilt dort auch für Grammatik-Erklärungen.`
       : '',
   )
+  /** gilt bei jeder Einstellung, steht darum in jedem „Mehr“ */
+  const PINYIN_ALWAYS =
+    'Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer, und ein Tipp auf ein Wort zeigt es kurz an. In Lektionen, Geschichten und Gesprächen lässt es sich auch über das Zahnrad oben rechts umstellen.'
   /** je Stufe ein kurzer Satz; die Regeln von „Automatisch“ stehen hinter „Mehr“, damit die Erklärung kurz bleibt */
   const pinyinModes: { id: PinyinMode; label: string; about: string; more?: string }[] = $derived([
-    { id: 'immer', label: 'Immer', about: 'Über jedem Wort in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
+    {
+      id: 'immer',
+      label: 'Immer',
+      about: 'Über jedem Wort, überall.',
+      more: 'In Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen. ' + PINYIN_ALWAYS,
+    },
     {
       id: 'automatisch',
       label: 'Automatisch',
-      about: 'Pinyin verschwindet über Wörtern, die du sicher kannst.',
+      about: 'Fällt weg, sobald du ein Wort sicher kannst.',
       more:
-        'Sicher ist ein Wort, wenn es in mindestens drei Runden richtig war, zuletzt ohne Fehler. Nach einem Fehler ist das Pinyin sofort wieder da. In den ersten drei Lektionen und in Grammatik-Erklärungen steht es überall.' + strictAbout,
+        'Sicher ist ein Wort, wenn es in mindestens drei Runden richtig war, zuletzt ohne Fehler. Nach einem Fehler ist das Pinyin sofort wieder da. In den ersten drei Lektionen und in Grammatik-Erklärungen steht es überall.' +
+        strictAbout +
+        ' ' +
+        PINYIN_ALWAYS,
     },
-    { id: 'aus', label: 'Aus', about: 'Kein Pinyin in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
+    {
+      id: 'aus',
+      label: 'Aus',
+      about: 'Kein Pinyin, außer bei neuen Wörtern.',
+      more: 'Nicht in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen. ' + PINYIN_ALWAYS,
+    },
   ])
   const pinyinShown = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin))
 
@@ -126,7 +142,7 @@
   /** Zeile „Backup & Sync“ und Symbol oben rechts: kurz, wie es um das Synchronisieren steht (lib/sync/auto.svelte.ts) */
   const syncNote = $derived.by(() => {
     if (!sync.available) return 'Lernstand als Datei exportieren und importieren'
-    if (!sync.configured) return 'Lernstand mit deinen anderen Geräten synchronisieren oder als Datei sichern'
+    if (!sync.configured) return 'Mit deinen anderen Geräten abgleichen'
     if (sync.status === 'laeuft') return 'Synchronisiert gerade …'
     if (sync.status === 'offline') return 'Ohne Netz, synchronisiert später'
     if (sync.status === 'fehler') return sync.message
@@ -172,6 +188,15 @@
       <a href="#opt-{i + 1}" onclick={(e) => jump(e, i + 1)}>{name}</a>
     {/each}
   </nav>
+  <!-- eine kurze Zeile je Einstellung, alles Weitere aufklappbar dahinter (lib/disclose.ts) -->
+  {#snippet line(short: string, long?: string)}
+    {#if !long}<span class="muted small block">{short}</span>
+    {:else}<details class="more-inline muted small" {@attach disclose}>
+        <summary>{short} <span class="more-link">Mehr<span class="more-caret" aria-hidden="true">›</span></span></summary>
+        {long}
+      </details>
+    {/if}
+  {/snippet}
   <div class="opts-body">
   <p class="section-title" id="opt-1">Zeichen und Pinyin</p>
   <div class="list">
@@ -182,13 +207,7 @@
           <button aria-pressed={app.settings.pinyin === m.id} onclick={() => setPinyinMode(m.id)}>{m.label}</button>
         {/each}
       </div>
-      <span class="muted small">{pinyinShown?.about}</span>
-      {#if pinyinShown?.more}
-        <details class="more-about muted small" {@attach disclose}>
-          <summary>Mehr</summary>
-          {pinyinShown.more}
-        </details>
-      {/if}
+      {#if pinyinShown}{@render line(pinyinShown.about, pinyinShown.more)}{/if}
       {#if app.settings.pinyin === 'automatisch'}<span class="small status">{currentAutoStatus()}</span>{/if}
     </div>
     <label class="list-item">
@@ -199,14 +218,14 @@
             <span class="tone5">吗</span></span
           ></span
         >
-        <span class="muted small block">Jedes Zeichen in der Farbe seines Tons, das Pinyin bleibt grau.</span>
+        <span class="muted small block">Jedes Zeichen in seiner Tonfarbe.</span>
       </span>
       <input type="checkbox" switch class="switch" checked={app.settings.toneColors} onchange={(e) => toggle('toneColors', e)} />
     </label>
     <label class="list-item">
       <span class="grow">
         <span class="label">Strichfolge bei neuen Wörtern</span>
-        <span class="muted small block">Ein neues Wort schreibt sich einmal selbst, Strich für Strich.</span>
+        {@render line('Neue Wörter schreiben sich vor.', 'Ein neues Wort schreibt sich einmal selbst, Strich für Strich in der offiziellen Reihenfolge; das hilft beim Einprägen. Auch ausgeschaltet zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.')}
       </span>
       <input type="checkbox" switch class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
     </label>
@@ -214,7 +233,7 @@
     <label class="list-item">
       <span class="grow">
         <span class="label">Zeichen schreiben im Lernpfad</span>
-        <span class="muted small block">Ab und zu schreibst du Zeichen selbst, Strich für Strich. Am besten an lassen.</span>
+        {@render line('Du schreibst ab und zu selbst.', 'Am besten an lassen: Wer Zeichen selbst schreibt, erkennt und behält sie leichter. Ein eigener Schritt im Lernpfad; Wörter, die du dort schon geschrieben hast, schreibst du auch in Lektionen und Trainings hin und wieder, ab HSK 3 auch einzelne Zeichen in die Lücke eines Satzes. Ausschalten ist für alle gedacht, die vor allem sprechen und hören lernen wollen. „Zeichen üben“ bleibt in jedem Fall da.')}
       </span>
       <input type="checkbox" switch class="switch" checked={app.settings.zeichenInPath} onchange={(e) => toggle('zeichenInPath', e)} />
     </label>
@@ -226,28 +245,8 @@
           <button aria-pressed={app.settings.keyboard === k.id} onclick={() => chooseKeyboard(k.id)}>{k.label}</button>
         {/each}
       </div>
-      <span class="muted small"
-        >QWERTZ wie an deutschen Tastaturen, QWERTY wie auf chinesischen Handys (Y und Z vertauscht). Am Rechner tippst du
-        ohnehin mit deiner eigenen Tastatur.</span
-      >
+      {@render line('QWERTY wie auf chinesischen Handys.', 'QWERTZ wie an deutschen Tastaturen, bei QWERTY sind Y und Z vertauscht. Am Rechner tippst du ohnehin mit deiner eigenen Tastatur.')}
     </div>
-  </div>
-  <!-- längere Erklärungen als Fußnoten unter der Gruppe, damit die Zeilen kurz bleiben -->
-  <div class="foot muted small">
-    <p>
-      Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer, und ein Tipp auf ein Wort zeigt es kurz an. In
-      Lektionen, Geschichten und Gesprächen lassen sich Pinyin und „Töne farbig“ auch über das Zahnrad oben rechts umstellen.
-    </p>
-    <p>
-      <strong>Strichfolge:</strong> in der offiziellen, richtigen Reihenfolge; das hilft beim Einprägen. Auch ausgeschaltet
-      zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.
-    </p>
-    <p>
-      <strong>Zeichen schreiben:</strong> Ein eigener Schritt im Lernpfad. Wörter, die du dort schon geschrieben hast,
-      schreibst du auch in Lektionen und Trainings hin und wieder, ab HSK 3 auch einzelne Zeichen in die Lücke eines Satzes.
-      Wer Zeichen selbst schreibt, erkennt und behält sie leichter. Ausschalten ist für alle gedacht, die vor allem sprechen
-      und hören lernen wollen. „Zeichen üben“ bleibt in jedem Fall da.
-    </p>
   </div>
 
   <p class="section-title" id="opt-2">Aussprache</p>
@@ -260,17 +259,13 @@
             <button aria-pressed={app.settings.voice === v.id} onclick={() => chooseVoice(v.id)}>{v.label}</button>
           {/each}
         </div>
-        <span class="muted small"
-          >Gilt für Wörter, Sätze und die Silbentabelle. In Gesprächen und Podcasts behalten die Rollen ihre Stimmen, die
-          Aufgaben danach kommen in der gewählten. Was es noch nicht in der Männerstimme gibt, spricht die Frauenstimme. In
-          Lektionen auch über das Zahnrad umstellbar.</span
-        >
+        {@render line('Für Wörter, Sätze und die Silbentabelle.', 'In Gesprächen und Podcasts behalten die Rollen ihre Stimmen, die Aufgaben danach kommen in der gewählten. Was es noch nicht in der Männerstimme gibt, spricht die Frauenstimme. In Lektionen auch über das Zahnrad umstellbar.')}
       </div>
     {/if}
     <label class="list-item">
       <span class="grow">
         <span class="label">Aussprache automatisch abspielen</span>
-        <span class="muted small block">Für Bus und Bahn ausschalten – die Lautsprecher-Taste funktioniert weiter.</span>
+        <span class="muted small block">Für Bus und Bahn ausschalten.</span>
       </span>
       <input type="checkbox" switch class="switch" checked={app.settings.autoplay} onchange={(e) => toggle('autoplay', e)} />
     </label>
@@ -281,11 +276,12 @@
     <label class="list-item" class:off={!app.settings.autoplay}>
       <span class="grow">
         <span class="label">Klänge</span>
-        <span class="muted small block"
-          >{app.settings.autoplay
+        {@render line(
+          app.settings.autoplay ? 'Bei Antworten, Rolle und Siegel.' : 'Nur mit automatischer Aussprache.',
+          app.settings.autoplay
             ? 'Kurze Klänge bei richtigen und falschen Antworten, beim Auf- und Einrollen der Schriftrolle und beim Siegel, leiser als die Aussprache.'
-            : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
-        >
+            : undefined,
+        )}
       </span>
       <input
         type="checkbox"
@@ -300,9 +296,7 @@
       <span class="grow">
         <span class="label">Vibration</span>
         <span class="muted small block"
-          >{vibrates
-            ? 'Kurzes Vibrieren bei richtigen und falschen Antworten und beim Antippen von Bausteinen.'
-            : 'Auf diesem Gerät nicht möglich. Web-Apps dürfen nur auf Android-Handys vibrieren, nicht auf iPhone und iPad.'}</span
+          >{vibrates ? 'Bei Antworten und Bausteinen.' : 'Nur auf Android-Handys möglich.'}</span
         >
       </span>
       <input
@@ -334,7 +328,7 @@
     <button class="list-item" onclick={() => go('/speicher')}>
       <span class="grow">
         <span class="label block">Speicher verwalten</span>
-        <span class="muted small block">Für unterwegs laden, Zwischenspeicher leeren</span>
+        <span class="muted small block">Für unterwegs laden, aufräumen</span>
       </span>
       {#if used !== null}<span class="muted small used">{formatBytes(used)}</span>{/if}
       <Icon name="chevron" size={20} />
@@ -360,7 +354,7 @@
         <span class="momo-face" aria-hidden="true"><Momo size={32} /></span>
         <span class="grow">
           <span class="label block">Momos Hinweise zurücksetzen</span>
-          <span class="muted small block">Momo erklärt alles noch einmal, sobald es wieder drankommt.</span>
+          <span class="muted small block">Momo erklärt alles noch einmal.</span>
         </span>
       </button>
     {:else if momoReset}
@@ -370,11 +364,12 @@
       </div>
     {/if}
   </div>
-  <p class="foot muted small">
-    Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen auf diesem Gerät.
-    Unter „Backup & Sync“ synchronisierst du sie mit deinen anderen Geräten oder sicherst sie als Datei. Bei Updates bleibt
-    der Lernstand erhalten. Zurücksetzen behält deine eigenen Decks.
-  </p>
+  <div class="foot muted small">
+    {@render line(
+      'Dein Lernstand liegt auf diesem Gerät und bleibt bei Updates erhalten.',
+      'Gemeint sind abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“. Unter „Backup & Sync“ synchronisierst du sie mit deinen anderen Geräten oder sicherst sie als Datei. Zurücksetzen behält deine eigenen Decks.',
+    )}
+  </div>
 
   <!-- Schalter zum Testen des Prototyps (Abschnitt „Experimentell“). Die Versuchsseite der Sprechprüfung
        (views/SpeakTrial.svelte) bewertet Urteile und sichert falsch beurteilte Aufnahmen als WAV-Datei; Sprechübungen
@@ -384,17 +379,14 @@
     <label class="list-item">
       <span class="grow">
         <span class="label">Alle Lektionen freischalten</span>
-        <span class="muted small block"
-          >Jede Lektion lässt sich direkt öffnen, auch ohne die davor, und unter „Üben“ → Grammatik stehen alle Regeln zum Üben
-          bereit. Was du so schaffst, zählt: Danach bleibt alles davor offen.</span
-        >
+        {@render line('Jede Lektion direkt öffnen.', 'Auch ohne die davor, und unter „Üben“ → Grammatik stehen alle Regeln zum Üben bereit. Was du so schaffst, zählt: Danach bleibt alles davor offen.')}
       </span>
       <input type="checkbox" switch class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
     </label>
     <button class="list-item" onclick={() => go('/sprechen')}>
       <span class="grow">
         <span class="label block">Sprechprüfung testen</span>
-        <span class="muted small block">Nachsprechen, Urteile bewerten, Aufnahmen sichern</span>
+        <span class="muted small block">Nachsprechen und Urteile bewerten</span>
       </span>
       <Icon name="chevron" size={20} />
     </button>
@@ -405,7 +397,7 @@
     <button class="list-item" onclick={() => go('/lehrplan')}>
       <span class="grow">
         <span class="label block">Lehrplan</span>
-        <span class="muted small block">Was in welcher Rolle und Lektion drankommt</span>
+        <span class="muted small block">Was in welcher Lektion drankommt</span>
       </span>
       <Icon name="chevron" size={20} />
     </button>
@@ -520,10 +512,33 @@
   .list-item.stacked:global(.pressed) {
     background: transparent;
   }
-  .more-about summary {
+  /* „Mehr“ steht leise hinter dem kurzen Satz, damit es nicht wie eine Überschrift wirkt und keine eigene Zeile braucht;
+     der Pfeil dreht beim Aufklappen */
+  .more-inline summary {
+    display: block;
+    list-style: none;
     cursor: pointer;
-    font-weight: 650;
     width: fit-content;
+  }
+  .more-inline summary::-webkit-details-marker {
+    display: none;
+  }
+  .more-link {
+    white-space: nowrap;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+    text-underline-offset: 3px;
+  }
+  .more-caret {
+    display: inline-block;
+    margin-left: 3px;
+    transition: transform var(--dur-snappy, 0.25s) var(--spring-snappy, ease);
+  }
+  details[open] > summary .more-caret {
+    transform: rotate(90deg);
+  }
+  .more-inline[open] > summary {
+    margin-bottom: 4px;
   }
   /* Stand von „Automatisch“: wie es gerade bei dir aussieht, abgesetzt von der Erklärung */
   .status {
@@ -543,16 +558,6 @@
   .foot {
     margin: 8px 16px 0;
     line-height: 1.4;
-  }
-  .foot p {
-    margin: 0;
-  }
-  .foot p + p {
-    margin-top: 6px;
-  }
-  .foot strong {
-    font-weight: 650;
-    color: var(--ink);
   }
   .used {
     white-space: nowrap;
