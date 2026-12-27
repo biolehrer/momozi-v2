@@ -1,6 +1,15 @@
+<script module lang="ts">
+  /** neues Wort für den Rückblick am Ende eines Lektionsteils: Zeichen, Pinyin mit Zahlentönen, erste Bedeutung */
+  export type DoneWord = { s: string; n: string; de: string }
+  /** Stand der Rolle: Anteil ihrer geschafften Lektionsteile (0–1) */
+  export type DoneRoll = { number: number; title: string; share: number }
+</script>
+
 <script lang="ts">
   // Abschluss eines Lektionsteils oder einer Wiederholung: Siegel, XP, geschaffte Teile der Lektion, Trefferquote,
-  // Tagesserie (nur bei der ersten Übung des Tages, wenn sie wächst), Stand der HSK-Stufe. Nach dem Siegel hüpft Momo klein daneben und freut sich mit (ohne Sprechblase; bei
+  // Tagesserie (nur bei der ersten Übung des Tages, wenn sie wächst), Stand der HSK-Stufe. Am Ende eines Lektionsteils
+  // statt der Teile und der Stufe: die neu gelernten Wörter (words) und ein Balken für die Rolle (roll); den Stand der
+  // Lektion zeigt schon der Knoten im Pfad, die Zahlen der ganzen Stufe sind zu groß, als dass sich etwas bewegt. Nach dem Siegel hüpft Momo klein daneben und freut sich mit (ohne Sprechblase; bei
   // „Bewegung reduzieren“ sitzt er gleich da).
   // Ist damit eine ganze Einheit geschafft (unit, lib/progress.ts: unitJustDone), kommt einmal ein eigener Abschluss: das
   // Siegel in der Farbe der Einheit mit ihrem Symbol, „Einheit N geschafft!“ mit ihrem Titel und ein kurzer Regen aus
@@ -16,6 +25,7 @@
   import UnitBrush from '../momo/UnitBrush.svelte'
   import RollNumber from '../RollNumber.svelte'
   import UnitRecap from './UnitRecap.svelte'
+  import Pinyin from '../Pinyin.svelte'
   import { stampCue } from '../../lib/cues'
   import { course } from '../../lib/course.svelte'
   import { isIconName } from '../../lib/icons'
@@ -36,6 +46,8 @@
     note,
     extra,
     unit,
+    words,
+    roll,
   }: {
     title: string
     xp: number
@@ -54,7 +66,12 @@
     extra?: { label: string; go: () => void }
     /** damit ist diese Einheit ganz geschafft: eigener Abschluss */
     unit?: UnitDone
+    /** neu gelernte Wörter des Teils */
+    words?: DoneWord[]
+    /** Stand der Rolle; ersetzt Teile und Stufe */
+    roll?: DoneRoll
   } = $props()
+  const rollPct = $derived(roll ? Math.round(100 * roll.share) : 0)
 
   /** Stempel, wenn das Siegel aufkommt (Animation `stamp`: 70 % von 0,45 s) */
   function stampOnce() {
@@ -126,7 +143,7 @@
     {:else}
       <h1 class="rise" style="--d: 0.25s">{title}</h1>
     {/if}
-    {#if parts}
+    {#if parts && !roll}
       <div class="parts rise" style="--d: 0.3s" role="img" aria-label="{parts.done} von {parts.total} Teilen der Lektion geschafft">
         {#each Array.from({ length: parts.total }, (_, i) => i) as i (i)}<span class:on={i < parts.done}></span>{/each}
       </div>
@@ -146,7 +163,25 @@
         </div>
       </div>
     {/if}
-    {#if level && level.maxXp}
+    {#if words?.length}
+      <div class="look rise" style="--d: 0.6s">
+        <p class="look-head">Neu gelernt</p>
+        <ul class="new-words">
+          {#each words as w (w.s + w.n)}
+            <li><span class="py"><Pinyin dict s={w.s} n={w.n} /></span><span class="zh" lang="zh-Hans">{w.s}</span><span class="de">{w.de}</span></li>
+          {/each}
+        </ul>
+      </div>
+    {/if}
+    {#if roll}
+      <div class="roll rise" style="--d: 0.65s" role="img" aria-label="Rolle {roll.number}: {rollPct} Prozent">
+        <div class="roll-head">
+          <span class="roll-title">Rolle {roll.number} · {roll.title}</span>
+          <span class="muted">{rollPct} %</span>
+        </div>
+        <div class="bar"><span class="fill-x" style="--p: {100 * roll.share}"></span></div>
+      </div>
+    {:else if level && level.maxXp}
       <div class="level rise" style="--d: 0.65s">
         <div class="level-head">
           <span>HSK {level.level}</span>
@@ -173,6 +208,72 @@
 </div>
 
 <style>
+  /* Rückblick: neue Wörter in einer Zeile, darunter der Stand der Rolle */
+  .look {
+    width: min(100%, 420px);
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .look-head {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .look ul {
+    list-style: none;
+    margin: 0 0 4px;
+    padding: 0;
+  }
+  /* neue Wörter in einer Zeile; mehr als passen, lassen sich seitlich schieben */
+  .new-words {
+    display: flex;
+    max-width: 100%;
+    justify-content: safe center;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .new-words li {
+    flex: none;
+    display: grid;
+    justify-items: center;
+    padding: 4px 10px;
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .new-words .py,
+  .new-words .de {
+    font-size: 0.7rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .new-words .zh {
+    font-size: 1.15rem;
+    line-height: 1.25;
+  }
+  .roll {
+    width: min(100%, 420px);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+  }
+  .roll-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-weight: 600;
+  }
+  .roll-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
   /* passt ohne Scrollen auf den Bildschirm, auch am Handy im Browser mit seinen Leisten: Abstände, Siegel und XP werden
      auf niedrigen Bildschirmen kleiner (dvh: die sichtbare Höhe); die Seiten darum lassen unten nur Platz für die Knöpfe
      (.done-screen in Lesson, Story, zeichen/Practice) */

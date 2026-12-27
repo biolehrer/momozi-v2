@@ -37,7 +37,7 @@
   import SentenceText from '../components/SentenceText.svelte'
   import BuildSentence from '../components/lesson/BuildSentence.svelte'
   import ContrastFits from '../components/lesson/ContrastFits.svelte'
-  import Done from '../components/lesson/Done.svelte'
+  import Done, { type DoneRoll, type DoneWord } from '../components/lesson/Done.svelte'
   import FeedbackSheet from '../components/FeedbackSheet.svelte'
   import Gap from '../components/lesson/Gap.svelte'
   import GrammarCard from '../components/lesson/GrammarCard.svelte'
@@ -56,7 +56,7 @@
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio/audio.svelte'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
-  import { insertKind, lessonRange, partCount, trainingLessons, type LessonKind } from '../lib/content'
+  import { insertKind, lessonRange, partCount, trainingLessons, type LessonKind, type PathLesson } from '../lib/content'
   import { autoplayOn, hearing } from '../lib/audio/hearing.svelte'
   import { dueOf, shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, noteSpoken, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
@@ -84,7 +84,7 @@
   import { missedWords, showsPinyin, writePromptPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
   import { currentPinyin, isStrict, reviewLevel } from '../lib/pinyin/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, skippedWords, unitStart, type PlacementResult } from '../lib/path/placement'
-  import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
+  import { levelSummaries, nextLesson, partsDone, partsShare, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishMastery, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, type Rng } from '../lib/rng'
   import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
@@ -171,7 +171,11 @@
     unit?: UnitDone
     next?: { label: string; go: () => void }
     extra?: { label: string; go: () => void }
+    words?: DoneWord[]
+    roll?: DoneRoll
   } | null>(null)
+  /** neue Wörter der Runde (Wortkarten), für den Rückblick am Ende */
+  let introKeys: string[] = []
   /** Ende des Einstufungstests: Ergebnis und Wahl, wohin es geht */
   let placed = $state.raw<{ result: PlacementResult; xp: number } | null>(null)
   let confirmExit = $state(false)
@@ -325,6 +329,7 @@
         ? addSpeaking(withCompleting, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
         : withCompleting
     // Einstufungstest und Meisterprüfung: Fehler kommen nicht noch einmal, gewertet wird nur der erste Versuch
+    introKeys = plan.flatMap((ex) => (ex.kind === 'word-intro' ? [ex.key] : []))
     session = isPlacement || isMastery ? startSession(plan, 0) : startSession(plan)
     show(currentEntry(session))
     preloadAhead()
@@ -475,6 +480,20 @@
 
   const DONE_TITLE: Record<LessonKind, string> = { neu: 'Lektion geschafft!', wiederholung: 'Test geschafft!', test: 'Abschlusstest geschafft!' }
 
+  /** Am Ende eines Teils: die Wörter, die er neu vorgestellt hat (Wortkarten), mit Pinyin und erster Bedeutung */
+  function newWords(): DoneWord[] {
+    return introKeys.flatMap((k) => {
+      const w = data.words.get(k)
+      return w ? [{ s: w.s, n: w.n, de: shortMeaning(w.m) }] : []
+    })
+  }
+
+  /** Stand der Rolle statt der ganzen Stufe: Anteil ihrer geschafften Lektionsteile (nach dem Speichern der Runde) */
+  function rollOf(l: PathLesson): DoneRoll {
+    const ls = data.path.filter((x) => x.level === l.level && x.unitId === l.unitId)
+    return { number: l.unitNumber, title: l.unitTitle, share: partsShare(ls.map((x) => ({ done: partsDoneOf(x), total: partCount(x) }))) }
+  }
+
   async function finish() {
     if (!session || saving) return
     saving = true
@@ -498,6 +517,8 @@
           streakStarted: !before,
           level: levelSummaries(data.path, progress.lessons, [lesson.level], data.nodes)[0],
           parts: res.total > 1 ? { done: res.done, total: res.total } : undefined,
+          words: res.fresh ? newWords() : undefined,
+          roll: rollOf(lesson),
           unit: res.fresh && res.complete ? (unitJustDone(data.steps, doneLessons(), lesson.id) ?? undefined) : undefined,
           // weiter geht es direkt nur zum nächsten Teil derselben Lektion; ist sie geschafft (die nächste Station wird
           // frei), führt der Weg zurück in den Lernpfad, wo sich der Knoten schließt und Momo weiterhüpft

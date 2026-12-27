@@ -9,19 +9,20 @@
   // Ein Tipp auf eine Regel öffnet die ganze Karte im Fenster (components/GrammarPopup.svelte); von dort geht es zum
   // gezielten Üben mit Sätzen aus Bausteinen (#/grammatik/ueben?id=…). Regeln, die noch nicht dran waren, stehen hier
   // nicht (nachlesen lassen sie sich im Lehrplan); im Testmodus „Alle Lektionen freischalten“ stehen alle da.
-  // Gegenüberstellungen (ab HSK 3: 把 oder 被? …) stehen obenauf in einer eigenen Liste (splitContrasts), weil man
-  // gerade die schwersten Unterschiede gezielt wiederholen will; geübt werden sie mit „Welcher Satz passt?“ und
-  // „Umformen“ (lib/lesson/contrast.ts).
+  // Oben ein Suchfeld für Zeichen und deutsche Stichwörter (searchRules), darunter die Stufen, die aktuelle zuerst.
+  // Gegenüberstellungen (二 oder 两? 把 oder 被? …) stehen darunter in einer eigenen, eingeklappten Gruppe
+  // (splitContrasts); geübt werden sie mit „Welcher Satz passt?“ und „Umformen“ (lib/lesson/contrast.ts).
   import { disclose } from '../lib/disclose'
   import { untrack } from 'svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
   import AreaHeader from '../components/AreaHeader.svelte'
   import Icon from '../components/Icon.svelte'
   import RichText from '../components/RichText.svelte'
+  import SearchField from '../components/SearchField.svelte'
   import { unitHue } from '../lib/colors'
   import { insertKind } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { initiallyOpen, ruleHad, rulesByLevel, rulesByUnit, splitContrasts, unitKey, type RuleUnit } from '../lib/grammar'
+  import { initiallyOpen, ruleHad, rulesByLevel, rulesByUnit, searchRules, splitContrasts, unitKey, type RuleEntry, type RuleUnit } from '../lib/grammar'
   import { isIconName } from '../lib/icons'
   import { partsDoneOf } from '../lib/progress.svelte'
   import { app } from '../lib/state.svelte'
@@ -59,13 +60,38 @@
     const rules = list.flatMap((u) => u.rules)
     const culture = rules.filter((r) => r.culture).length
     return [
-      count(rules.length - culture, 'Grammatikpunkt', 'Grammatikpunkte'),
-      ...(culture ? [count(culture, 'Kultur-Einschub', 'Kultur-Einschübe')] : []),
+      count(rules.length - culture, 'Regel', 'Regeln'),
+      ...(culture ? [`${culture} Kultur`] : []),
     ]
   }
 
   let open = $state<string | null>(null)
+  let contrastsOpen = $state(false)
+
+  /** Suche über alle Regeln, die man schon hatte, auch die Gegenüberstellungen; das Neueste zuerst */
+  let query = $state('')
+  const newest = (a: RuleEntry, b: RuleEntry) => b.src.lesson.level - a.src.lesson.level || b.src.lesson.number - a.src.lesson.number
+  const found = $derived(
+    searchRules([...units.flatMap((u) => u.rules), ...contrasts].sort(newest), query, (id) => {
+      const g = data.grammar.get(id)
+      return { title: g?.title ?? '', summary: g?.summary ?? '' }
+    }),
+  )
+  /** aktuelle Stufe zuerst */
+  const newestFirst = $derived([...levels].reverse())
 </script>
+
+{#snippet ruleButton(r: RuleEntry, from = false)}
+  {@const g = data.grammar.get(r.id)!}
+  <button class="list-item rule {from ? unitHue(r.src.lesson.unitNumber, r.src.lesson.level) : ''}" onclick={() => (open = r.id)}>
+    <span class="grow">
+      <span class="r-title">{#if r.culture}<span class="badge">Kultur</span>&nbsp;{/if}<RichText text={insertKind(g.title).title} /></span>
+      <span class="r-sum"><RichText text={g.summary} /></span>
+      {#if from}<span class="r-from">HSK {r.src.lesson.level} · Lektion {r.src.lesson.number}</span>{/if}
+    </span>
+    <span class="r-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
+  </button>
+{/snippet}
 
 <!-- Angaben wie „4 Grammatikpunkte · 1 Kultur-Einschub“: Umbruch nur zwischen zwei Angaben -->
 {#snippet factLine(list: readonly string[])}{#each list as f, i (i)}{#if i}{' '}{/if}<span class="fact">{i ? '· ' : ''}{f}</span>{/each}{/snippet}
@@ -84,18 +110,7 @@
           <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
         </summary>
         <div class="rules">
-          {#each u.rules as r (r.id)}
-            {@const g = data.grammar.get(r.id)!}
-            <button class="list-item rule" onclick={() => (open = r.id)}>
-              <span class="grow">
-                <span class="r-title"
-                  >{#if r.culture}<span class="badge">Kultur</span>&nbsp;{/if}<RichText text={insertKind(g.title).title} /></span
-                >
-                <span class="r-sum"><RichText text={g.summary} /></span>
-              </span>
-              <span class="r-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
-            </button>
-          {/each}
+          {#each u.rules as r (r.id)}{@render ruleButton(r)}{/each}
         </div>
       </details>
     {/each}
@@ -108,53 +123,52 @@
 
 <div class="page reading no-dock">
   {#if shown}
-    <p class="intro">
-      Die Regeln aus deinen Lektionen zum Nachlesen. Tippe eine an: Dort steht die ganze Erklärung, und du kannst die Regel
-      mit Sätzen aus Bausteinen üben.
-    </p>
-    {#if contrasts.length}
-      <section class="contrasts" aria-labelledby="contrasts-title">
-        <h2 id="contrasts-title" class="c-title">Gegenüberstellungen</h2>
-        <p class="muted small c-intro">Ähnliche Sätze nebeneinander, geübt mit „Welcher Satz passt?“ und „Umformen“.</p>
-        <div class="rules c-list">
-          {#each contrasts as r (r.id)}
-            {@const g = data.grammar.get(r.id)!}
-            <button class="list-item rule {unitHue(r.src.lesson.unitNumber, r.src.lesson.level)}" onclick={() => (open = r.id)}>
-              <span class="grow">
-                <span class="r-title"><RichText text={insertKind(g.title).title} /></span>
-                <span class="r-sum"><RichText text={g.summary} /></span>
-                <span class="r-from">HSK {r.src.lesson.level} · Lektion {r.src.lesson.number}</span>
-              </span>
-              <span class="r-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
-            </button>
-          {/each}
-        </div>
-      </section>
-    {/if}
-    {#if units.length > 1}
-      <div class="tools">
-        <button class="btn small ghost all" onclick={toggleAll}>{everything ? 'Alles zuklappen' : 'Alles aufklappen'}</button>
-      </div>
-    {/if}
-    {#if multi}
-      <div class="levels">
-        {#each levels as lv (lv.level)}
-          <details class="level" bind:open={levelOpen[lv.level]} {@attach disclose}>
-            <summary class="level-head">
-              <span class="grow">
-                <span class="level-title">HSK {lv.level}</span>
-                <span class="muted small block"
-                  >{@render factLine([count(lv.units.length, 'Rolle', 'Rollen'), ...facts(lv.units)])}</span
-                >
-              </span>
-              <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
-            </summary>
-            {@render unitCards(lv.units)}
-          </details>
-        {/each}
+    <p class="intro muted">Die Regeln aus deinen Lektionen. Tippe eine an, um sie zu lesen und zu üben.</p>
+    <div class="find"><SearchField placeholder="Suchen: Zeichen oder Stichwort" bind:value={query} aria-label="Grammatik durchsuchen" /></div>
+    {#if query.trim()}
+      <div class="rules c-list found">
+        {#each found as r (r.id)}{@render ruleButton(r, true)}{:else}<p class="muted small none">Keine Regel gefunden.</p>{/each}
       </div>
     {:else}
-      {@render unitCards(units)}
+      {#if units.length > 1}
+        <div class="tools">
+          <button class="btn small ghost all" onclick={toggleAll}>{everything ? 'Alles zuklappen' : 'Alles aufklappen'}</button>
+        </div>
+      {/if}
+      {#if multi}
+        <div class="levels">
+          {#each newestFirst as lv (lv.level)}
+            <details class="level" bind:open={levelOpen[lv.level]} {@attach disclose}>
+              <summary class="level-head">
+                <span class="grow">
+                  <span class="level-title">HSK {lv.level}</span>
+                  <span class="muted small block"
+                    >{@render factLine([count(lv.units.length, 'Rolle', 'Rollen'), ...facts(lv.units)])}</span
+                  >
+                </span>
+                <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
+              </summary>
+              {@render unitCards(lv.units)}
+            </details>
+          {/each}
+        </div>
+      {:else}
+        {@render unitCards(units)}
+      {/if}
+      {#if contrasts.length}
+        <details class="level contrasts" bind:open={contrastsOpen} {@attach disclose}>
+          <summary class="level-head">
+            <span class="grow">
+              <span class="level-title">Gegenüberstellungen</span>
+              <span class="muted small block">{count(contrasts.length, 'Paar', 'Paare')} ähnlicher Sätze, geübt mit „Welcher Satz passt?“ und „Umformen“</span>
+            </span>
+            <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
+          </summary>
+          <div class="rules c-list">
+            {#each contrasts as r (r.id)}{@render ruleButton(r, true)}{/each}
+          </div>
+        </details>
+      {/if}
     {/if}
     {#if shown < total}
       <p class="muted small later">Weitere Regeln kommen mit den nächsten Lektionen.</p>
@@ -173,21 +187,6 @@
   .intro {
     margin: 4px 4px 4px;
   }
-  /* Gegenüberstellungen: eigene Karte über den Einheiten */
-  .contrasts {
-    margin: 6px 0 14px;
-    padding: 12px 6px 6px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-  }
-  .c-title {
-    margin: 0 10px;
-    font-size: 1.15rem;
-  }
-  .c-intro {
-    margin: 2px 10px 6px;
-  }
   .r-from {
     display: block;
     margin-top: 2px;
@@ -198,7 +197,7 @@
   .tools {
     display: flex;
     justify-content: flex-end;
-    margin: 0 4px 4px;
+    margin: -4px 4px -12px;
   }
   .all {
     min-height: 40px;
@@ -215,6 +214,30 @@
   }
   .levels {
     gap: 6px;
+  }
+  .find {
+    margin: 16px 0 12px;
+  }
+  /* Treffer: Erklärung nur angerissen (zwei Zeilen), die ganze steht beim Antippen */
+  .found :global(.r-sum) {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .none {
+    margin: 8px 10px;
+  }
+  .contrasts {
+    margin-top: 6px;
+  }
+  .found,
+  .contrasts .c-list {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
   }
   /* Stufe: schlichte Zeile wie die Überschrift „HSK 1“ im Lehrplan, aufgeklappt mit ihren Einheiten darunter */
   .level-head {
