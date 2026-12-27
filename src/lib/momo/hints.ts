@@ -17,6 +17,7 @@
 //   lena          Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
 //   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
 //   pruefung      Startseite des ersten Abschlusstests (zwei Seiten)
+//   zwischentest  Startseite des ersten Zwischentests (ab HSK 5, nach Band 1; zwei Seiten): nennt nur Band 1
 //   pinyin        Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt
 //   pinyinstreng  dasselbe in HSK 3, wo „Automatisch“ strenger greift (lib/pinyin/pinyin-mode.ts): erste Übung einer
 //                 Lektion ab HSK 3 mit fehlendem Pinyin; kommt statt `pinyin`, wer HSK 1 und 2 übersprungen hat
@@ -64,7 +65,7 @@
 // Hinweise zurücksetzen“ in den Optionen).
 // Platzhalter halten Zahlen in den Texten aktuell: {lektion:<Grammatik-ID>} (Nummer der Lektion mit diesem
 // Grammatikpunkt), {sprechpause} (Minuten Pause nach „Gerade nicht“), {bestehen} (Prozent zum Bestehen des
-// Abschlusstests), {stufe} (HSK-Stufe des Abschlusstests, nennt die Seite).
+// Abschlusstests), {stufe} (HSK-Stufe des Abschluss- oder Zwischentests, nennt die Seite).
 // Reine Rechenlogik ohne Svelte-Zustand.
 import type { Reviewed } from '../content.ts'
 
@@ -81,6 +82,7 @@ export const MOMO_HINTS = [
   'lena',
   'lesen',
   'pruefung',
+  'zwischentest',
   'pinyin',
   'pinyinstreng',
   'tonaenderung',

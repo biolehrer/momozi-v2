@@ -16,7 +16,7 @@ const PAGE_FIELDS = new Set(['title', 'text', 'pose'])
 export const MAX_TITLE = 40
 export const MAX_TEXT = 420
 /** Platzhalter, die nur die Seite eines bestimmten Hinweises füllen kann */
-const ONLY_FOR: Readonly<Record<string, string>> = { stufe: 'pruefung' }
+const ONLY_FOR: Readonly<Record<string, readonly string[]>> = { stufe: ['pruefung', 'zwischentest'] }
 /** ein Wort mit Tonzeichen: Pinyin */
 const TONE_MARK = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/i
 
@@ -72,7 +72,8 @@ export function checkPlaceholders(label: string, text: string, hint: string, les
     else if (name === 'lektion') {
       if (!arg || !lessonGrammar.has(arg)) problems.push(`${label}: ${whole} nennt keinen Grammatikpunkt einer Lektion`)
     } else if (arg !== undefined) problems.push(`${label}: ${whole} braucht keine Angabe nach dem Doppelpunkt`)
-    else if (ONLY_FOR[name] && ONLY_FOR[name] !== hint) problems.push(`${label}: ${whole} gibt es nur im Hinweis „${ONLY_FOR[name]}“`)
+    else if (ONLY_FOR[name] && !ONLY_FOR[name].includes(hint))
+      problems.push(`${label}: ${whole} gibt es nur in den Hinweisen ${ONLY_FOR[name].map((h) => `„${h}“`).join(' und ')}`)
   }
   if (/[{}]/.test(text.replace(PLACEHOLDER, ''))) problems.push(`${label}: geschweifte Klammer ohne gültigen Platzhalter`)
   return problems
@@ -125,6 +126,8 @@ export function checkMomo(file: string, data: unknown, ctx: MomoContext): { summ
         if (v.length > max) p(`${pl}.${field}: ${v.length} Zeichen, höchstens ${max}`)
         checkPlaceholders(`${pl}.${field}`, v, id, ctx.lessonGrammar).forEach(p)
         checkChinese(`${pl}.${field}`, v, ctx.words).forEach(p)
+        // Der Zwischentest prüft nur Band 1; „Abschlusstest“ oder „für HSK …“ stimmen dort nicht
+        if (id === 'zwischentest' && /Abschlusstest/.test(v)) p(`${pl}.${field}: Der Zwischentest ist kein Abschlusstest`)
       }
       if (pg.pose !== undefined && !(MOMO_POSES as readonly unknown[]).includes(pg.pose)) p(`${pl}: pose muss ${MOMO_POSES.join(', ')} sein`)
     })

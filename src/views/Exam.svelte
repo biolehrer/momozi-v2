@@ -280,10 +280,11 @@
     if (askPinyin) void tick().then(() => withoutButton?.focus())
   })
 
-  // Vor dem ersten Versuch erklärt Momo auf der Startseite, was der Test ist und was nicht (lib/momo/hints.ts)
+  // Vor dem ersten Versuch erklärt Momo auf der Startseite, was der Test ist und was nicht (lib/momo/hints.ts); der
+  // Zwischentest hat einen eigenen Hinweis, weil er nur Band 1 prüft und „Abschlusstest“ dort nicht stimmt
   $effect(() => {
     if (phase !== 'start' || !exists || saved) return
-    return queueMomo(['pruefung'], { facts: { stufe: String(level) } })
+    return queueMomo([lesson && isMidTest(lesson) ? 'zwischentest' : 'pruefung'], { facts: { stufe: String(level) } })
   })
 
   // Uhr nach dem Hören: zählt herunter, speichert alle paar Sekunden, gibt bei 0 ab
@@ -826,13 +827,13 @@
   <p class="fill-text">
     {#each fillPieces(s) as piece, k (k)}
       {#if 'line' in piece}
-        <SentenceText s={piece.line} pinyin={solved || pinyin} flow row size="sm" tappable={false} />
+        <SentenceText s={piece.line} pinyin={solved || pinyin} flow row={solved || pinyin} size="sm" tappable={false} />
       {:else}
         {@const i = first + piece.gap}
         {@const a = solved ? s.items[piece.gap].answer : attempt!.answers[i]}
         {#if a != null && s.options[a]}
           <span class="fill-tag" class:current={i === current} aria-label="Lücke {i + 1}: {LETTERS[a]}">{LETTERS[a]}</span>
-          <SentenceText s={s.options[a]} pinyin={solved || pinyin} flow row size="sm" tappable={false} hi={i === current} />
+          <SentenceText s={s.options[a]} pinyin={solved || pinyin} flow row={solved || pinyin} size="sm" tappable={false} hi={i === current} />
         {:else}
           <button class="fill-gap" class:current={i === current} disabled={solved || i === current} aria-label="Lücke {i + 1}" onclick={() => visit(i)}
             >{i + 1}</button
@@ -849,14 +850,14 @@
   <p class="fill-text">
     {#each fillPieces(s) as piece, k (k)}
       {#if 'line' in piece}
-        <SentenceText s={piece.line} pinyin={solved || pinyin} flow row size="sm" tappable={false} />
+        <SentenceText s={piece.line} pinyin={solved || pinyin} flow row={solved || pinyin} size="sm" tappable={false} />
       {:else}
         {@const i = first + piece.gap}
         {@const it = s.items[piece.gap]}
         {@const a = solved ? it.answer : attempt!.answers[i]}
         {#if a != null && it.options[a]}
           <span class="fill-tag" class:current={i === current} aria-label="Lücke {i + 1}: {LETTERS[a]}">{LETTERS[a]}</span>
-          <SentenceText s={it.options[a]} pinyin={solved || pinyin} flow row size="sm" tappable={false} hi={i === current} />
+          <SentenceText s={it.options[a]} pinyin={solved || pinyin} flow row={solved || pinyin} size="sm" tappable={false} hi={i === current} />
         {:else}
           <button class="fill-gap" class:current={i === current} disabled={solved || i === current} aria-label="Lücke {i + 1}" onclick={() => visit(i)}
             >{i + 1}</button
@@ -889,7 +890,7 @@
         <span class="letter" aria-hidden="true">{LETTERS[j]}</span>
         <div class="order-text">
           {#each para as l (l.id)}
-            <SentenceText s={l} pinyin={solved || pinyin} flow row size="sm" tappable={false} />
+            <SentenceText s={l} pinyin={solved || pinyin} flow row={solved || pinyin} size="sm" tappable={false} />
           {/each}
           {#if at >= 0}<span class="taken">an Stelle {at + 1}</span>{/if}
         </div>
@@ -1935,6 +1936,11 @@
     gap: 10px;
     padding: 2vh 0 1vh;
   }
+  /* ohne Pinyin-Zeile (Test ohne Pinyin): Zeichen dicht wie auf dem Prüfungsbogen; die breiteren Zellen sind nur für die
+     Silben darüber da. In Lesen 1 und 2 hält `row` die Zeile darum nur frei, wenn Pinyin dasteht */
+  .exam :global(.sentence:not(.pinyin) .ch) {
+    min-width: var(--hz);
+  }
   .sentence-left :global(.sentence) {
     justify-content: flex-start;
   }
@@ -2137,15 +2143,20 @@
     gap: 4px;
     margin-top: 8px;
   }
+  /* Stern vor der Frage: neben ihrer ersten Zeile wie auf dem Bogen, auch wenn sie umbricht; über den Zeichen steht
+     dann noch die Pinyin-Zeile */
   .star {
     display: flex;
-    align-items: flex-end;
+    align-items: flex-start;
     gap: 6px;
   }
   .star > span {
     color: var(--accent);
     font-size: 1.1rem;
     line-height: 1.6;
+  }
+  .star:has(:global(.sentence.pinyin)) > span {
+    padding-top: calc(0.8rem * 1.1);
   }
   /* Wahlmöglichkeiten mit Buchstaben wie im Prüfungsheft */
   .options.hsk .option {

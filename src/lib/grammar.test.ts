@@ -10,6 +10,7 @@ import {
   rulesByUnit,
   ruleSentences,
   ruleSources,
+  pinyinKeyOf,
   searchRules,
   type PartsDone,
   type RuleUnit,
@@ -19,6 +20,7 @@ import type { Exercise } from './lesson/exercises'
 import { GRAMMAR_SENTENCES, interleave, MAX_PRODUCE_RUN } from './lesson/plan'
 import { planForGrammar, type CourseIndex } from './lesson/setup'
 import type { Word } from './types'
+import type { TextPart } from './zh-text'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -293,5 +295,29 @@ describe('searchRules', () => {
     expect(find('了 satzende')).toEqual(['c'])
     expect(find('OBJEKT')).toEqual(['d'])
     expect(find('  ')).toEqual([])
+  })
+
+  it('findet über das Pinyin der Wörter im Titel, ohne Töne und vom Wortanfang an', () => {
+    const withPy: Record<string, { title: string; summary: string; pinyin?: string }> = {
+      a: { title: 'Bald und allmählich: 快要', summary: '', pinyin: 'kuaiyao' },
+      b: { title: 'Wohin damit? 把箱子放在这儿', summary: '', pinyin: 'ba xiangzi fang zai zher' },
+      c: { title: 'Ziemlich und besonders: 比较, 特别', summary: '', pinyin: 'bijiao tebie' },
+      d: { title: 'Vergleich mit 比', summary: '', pinyin: 'bi' },
+    }
+    const ids = Object.keys(withPy).map((id) => ({ id }))
+    const by = (q: string) => searchRules(ids, q, (id) => withPy[id]).map((r) => r.id)
+    expect(by('ba')).toEqual(['a', 'b'])
+    expect(by('bǐ')).toEqual(['c', 'd'])
+    expect(by('BIJIAO')).toEqual(['c'])
+    expect(by('iao')).toEqual([])
+    expect(by('fang zai')).toEqual(['b'])
+  })
+
+  it('setzt den Suchschlüssel aus den Wörtern einer chinesischen Stelle zusammen (Grundform der Töne)', () => {
+    const parts: TextPart[] = [
+      { kind: 'de', text: 'Vergleich: ' },
+      { kind: 'zh', text: '比较不', words: [[{ ch: '比', syl: 'bi3' }, { ch: '较', syl: 'jiao4' }], [{ ch: '不', syl: 'bu2', base: 'bu4' }]] },
+    ]
+    expect(pinyinKeyOf(parts)).toBe('bijiao bu')
   })
 })
