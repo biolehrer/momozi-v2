@@ -622,8 +622,12 @@ export function translationOptions(
   const len = (id: string) => [...plainHanzi(sentence(id)?.zh ?? '')].length
   const own = [...plainHanzi(target.zh)].length
   const gap = (id: string) => Math.abs(len(id) - own) / Math.max(own, 1)
-  near.sort((p, q) => q.shared - p.shared || gap(p.id) - gap(q.id))
-  for (const { id } of near) {
+  // nur unter den ersten FILL_LOOK nach der Länge: Längen aller Sätze mit gemeinsamem Wort zu vergleichen, wäre bei
+  // häufigen Wörtern (我, 是) zu langsam
+  near.sort((p, q) => q.shared - p.shared)
+  const gaps = new Map(near.slice(0, FILL_LOOK).map(({ id }) => [id, gap(id)]))
+  const first = near.slice(0, FILL_LOOK).sort((p, q) => q.shared - p.shared || gaps.get(p.id)! - gaps.get(q.id)!)
+  for (const { id } of [...first, ...near.slice(FILL_LOOK)]) {
     if (out.length >= Math.max(1, n - 2)) break
     take(id)
   }
@@ -633,7 +637,8 @@ export function translationOptions(
     if (fill.length >= FILL_LOOK) return false
     if (id !== target.id && !out.includes(id)) fill.push(id)
   })
-  for (const id of fill.sort((p, q) => gap(p) - gap(q))) {
+  const fillGap = new Map(fill.map((id) => [id, gap(id)]))
+  for (const id of fill.sort((p, q) => fillGap.get(p)! - fillGap.get(q)!)) {
     if (out.length >= n - 1) break
     take(id)
   }
