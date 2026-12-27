@@ -210,9 +210,9 @@ export function dueSummary(items: Iterable<MemoryItem>, now: number): DueSummary
 
 /**
  * Ab so vielen fälligen Wörtern und Sätzen fragt das Fenster einer neuen Lektion im Lernpfad „Erst wiederholen?“:
- * etwa drei Runden „Wiederholen“, mehr, als die Lektionsteile nebenbei abtragen
+ * eine volle Runde „Wiederholen“ (REVIEW_ITEMS in lesson/setup.ts). Bei 40 reichte eine Runde schon nicht mehr.
  */
-export const DUE_NUDGE = 40
+export const DUE_NUDGE = 20
 
 /** Ist so viel fällig, dass der Pfad vor einer neuen Lektion zum Wiederholen rät (DUE_NUDGE)? */
 export function tooMuchDue(summary: Pick<DueSummary, 'words' | 'sentences'>): boolean {

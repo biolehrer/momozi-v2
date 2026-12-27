@@ -228,6 +228,7 @@ function context(
   later: ReadonlySet<string> = new Set(),
 ): PlanContext {
   const isName = (k: string) => !!c.names?.has(k)
+  const near = new Set(first)
   const knownList = [...known].filter((k) => !isName(k))
   const rest = (c.levelWords.get(level) ?? []).filter((k) => !known.has(k) && !later.has(k))
   // zusammengesetzte Wörter im Wechsel ganz und zerlegt, angefangen mit ganz
@@ -244,6 +245,7 @@ function context(
     },
     wordPool: [...first.filter((k) => !isName(k)), ...shuffle(knownList.filter((k) => !first.includes(k)), rng), ...shuffle(rest, rng)],
     isKnown: (k) => known.has(k),
+    isNear: (k) => near.has(k),
     tilePool: [...first.filter((k) => known.has(k) && !isName(k)), ...knownList.filter((k) => !first.includes(k)).reverse()],
     sentencePool: sentences,
     splitTiles: () => (split = !split),

@@ -2,7 +2,7 @@
 // neue Wörter zwischen die Wiederholungen gemischt. Dazu die Runde eines Zeichen-Knotens im Lernpfad (orderPathRound):
 // neue Wörter in kleinen Gruppen, jede gleich abgefragt, bevor die nächste kommt.
 // Nur reine Funktionen ohne App-Zustand (Tests: order.test.ts).
-import type { Word } from '../types.ts'
+import { wordKey, type Word } from '../types.ts'
 import { QUIZ_PRIORITY, type QuizType, type SessionItem } from './types.ts'
 
 /**
@@ -432,4 +432,13 @@ export function orderSession(
   })
   while (r < reviews.length) queue.push(reviews[r++])
   return interleave(queue)
+}
+
+/**
+ * „Überspringen“ auf der Kennenlern-Karte, ohne ein Zeichen nachgezeichnet zu haben: Das Wort bleibt neu, darum fallen
+ * seine weiteren Karten in dieser Runde weg (sonst plante die erste Abfrage es doch ein). Gibt die neue Kartenliste zurück.
+ */
+export function dropSkipped(items: SessionItem[], index: number): SessionItem[] {
+  const key = wordKey(items[index].word)
+  return [...items.slice(0, index + 1), ...items.slice(index + 1).filter((it) => wordKey(it.word) !== key)]
 }

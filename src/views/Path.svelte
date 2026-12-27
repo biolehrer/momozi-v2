@@ -1659,7 +1659,7 @@
       <span class="row-sub">
         {#if won}Gemeistert · {t.total} Schritte
         {:else if shape === 'full'}Geschafft · {t.total} Schritte
-        {:else if shape === 'part'}<b>{t.done} von {t.total}</b> · noch {t.total - t.done}
+        {:else if shape === 'part'}<b>{t.done} von {t.total}</b> Schritten
         {:else}{t.total} Schritte{/if}
       </span>
     </span>

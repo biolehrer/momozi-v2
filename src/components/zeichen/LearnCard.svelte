@@ -45,7 +45,13 @@
     ondone,
     onchar,
     wordLink = true,
-  }: { word: Word; ondone: () => void; onchar?: (ch: string) => void; wordLink?: boolean } = $props()
+  }: {
+    word: Word
+    /** skipped: kein Zeichen nachgezeichnet, nur übersprungen (das Wort bleibt dann neu) */
+    ondone: (skipped: boolean) => void
+    onchar?: (ch: string) => void
+    wordLink?: boolean
+  } = $props()
 
   const chars = $derived([...word.s])
   const also = $derived(alsoMeanings(word))
@@ -72,12 +78,22 @@
   const wide = new MediaQuery(WIDE_PRACTICE)
   let idx = $state(0)
   let traced = $state(false)
+  /** wenigstens ein Zeichen dieses Wortes nachgezeichnet */
+  let anyTraced = false
+  /** Vorführung des laufenden Zeichens vorbei: Der Hinweis sagt „Jetzt du“ */
+  let yourTurn = $state(false)
+  $effect(() => {
+    void idx
+    void run
+    yourTurn = false
+  })
   let run = $state(0)
   const bausteine = $derived(course.data ? bausteinLines(chars[idx], course.data.bausteine) : [])
   $effect(() => onchar?.(chars[idx]))
 
   function charDone() {
     traced = true
+    anyTraced = true
     if (idx < chars.length - 1) {
       setTimeout(() => {
         idx++
@@ -90,7 +106,7 @@
 
   function next() {
     if (last) {
-      ondone()
+      ondone(!anyTraced)
     } else {
       idx++
       traced = false
@@ -149,11 +165,11 @@
 
   <div class="q-stage">
     {#key `${idx}-${run}`}
-      <WritingPad char={chars[idx]} mode="learn" fit oncomplete={charDone} onerror={() => (traced = true)} />
+      <WritingPad char={chars[idx]} mode="learn" fit oncomplete={charDone} onerror={() => (traced = true)} ontrace={() => (yourTurn = true)} />
     {/key}
   </div>
   <div class="q-after">
-    <p class="muted small hint">Erst zuschauen, dann nachzeichnen.</p>
+    <p class="muted small hint">{yourTurn ? 'Jetzt du: nachzeichnen.' : 'Erst zuschauen, dann nachzeichnen.'}</p>
   </div>
 </div>
 

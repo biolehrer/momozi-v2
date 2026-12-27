@@ -824,12 +824,14 @@
       return
     }
     if (e.key === 'Enter' && !e.repeat) {
-      // im Text gehört Enter auf einem Wort dem Wort; sonst geht es weiter wie mit dem Knopf unten
-      if (view === 'intro' && !(e.target instanceof HTMLButtonElement)) {
+      // Enter gehört dem Knopf unten. Nur wer ein Wort mit der Tastatur angesteuert hat (Tab, :focus-visible), öffnet es
+      // mit Enter; ein angetipptes Wort behält zwar den Fokus, Enter kostet dann aber keine Worthilfe
+      const onWord = e.target instanceof HTMLButtonElement && e.target.matches(':focus-visible')
+      if (view === 'intro' && !onWord) {
         e.preventDefault()
         if (listening) listenAgain()
         else showText()
-      } else if (view === 'text' && !(e.target instanceof HTMLButtonElement)) {
+      } else if (view === 'text' && !onWord) {
         e.preventDefault()
         if (playing) revealNext()
         else toQuestions()
@@ -1294,7 +1296,7 @@
       {:else if reviewing}
         <button class="btn primary" onclick={backToResult}>Zurück zum Ergebnis <kbd class="key">↵</kbd></button>
       {:else if view === 'intro'}
-        <button class="btn primary" onclick={listening ? listenAgain : showText}>{listening ? 'Anhören' : 'Lesen'} <kbd class="key">↵</kbd></button>
+        <button class="btn primary" onclick={listening ? listenAgain : showText}>{listening ? 'Anhören' : chat && !pod ? 'Gespräch starten' : 'Lesen'} <kbd class="key">↵</kbd></button>
       {:else if view === 'text' && playing}
         <!-- im Rollenspiel kein „Alles zeigen“: Es überspränge die eigenen Antworten -->
         {#if !choiceLines.length}<button class="btn" onclick={revealAll}>Alles zeigen</button>{/if}

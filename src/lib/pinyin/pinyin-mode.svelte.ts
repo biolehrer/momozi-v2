@@ -17,7 +17,7 @@ import {
   type PinyinShow,
   type StrictContext,
 } from './pinyin-mode'
-import { doneLessons, progress } from '../progress.svelte'
+import { doneLessons, partsDoneOf, progress } from '../progress.svelte'
 import { currentLevel } from '../progress'
 import { unitStart } from '../path/placement'
 import { app, saveSettings } from '../state.svelte'
@@ -31,11 +31,13 @@ export function newLessonsDone(): number {
   return n
 }
 
-/** höchste HSK-Stufe, in der man schon eine neue Lektion geschafft hat (0: noch keine) */
+/**
+ * höchste HSK-Stufe, in der man schon einen Teil einer neuen Lektion geschafft hat (0: noch keinen). Ein Teil genügt:
+ * Wer in HSK 5 den ersten Teil gelernt hat, wiederholt danach mit der Pinyin-Regel von HSK 5, nicht mit Pinyin überall.
+ */
 export function startedLevel(): number {
-  const done = doneLessons()
   let max = 0
-  for (const l of course.data?.path ?? []) if (l.kind === 'neu' && done.has(l.id)) max = Math.max(max, l.level)
+  for (const l of course.data?.path ?? []) if (l.kind === 'neu' && l.level > max && partsDoneOf(l) > 0) max = l.level
   return max
 }
 
@@ -109,7 +111,8 @@ export function currentPinyin(missed?: ReadonlySet<string>, level?: number): Pin
 export function currentAutoStatus(): string {
   const done = newLessonsDone()
   const path = course.data?.path ?? []
-  const level = currentLevel(path, doneLessons(), Math.max(0, unitStart(path, progress.jump)))
+  // die nächste Lektion im Pfad oder, wenn man schon weiter vorn gelernt hat (alle Lektionen freigeschaltet), jene Stufe
+  const level = Math.max(currentLevel(path, doneLessons(), Math.max(0, unitStart(path, progress.jump))), startedLevel())
   return autoStatus(done, done < AUTO_AFTER_LESSONS ? 0 : secureWordCount(progress.items.values()), isStrict(level))
 }
 
