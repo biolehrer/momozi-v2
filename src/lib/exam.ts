@@ -889,6 +889,22 @@ export function sentenceForms(it: Pick<ExamWriteSentence, 'line' | 'alt'>): stri
 /** nur die Zeichen (ohne Satzzeichen und Leerzeichen) */
 const hanziOf = (s: string) => s.replace(/[^\p{Script=Han}]/gu, '')
 
+/**
+ * Satz schreiben: die weiteren Fassungen für „Auch richtig“, als Zeichen. Fassungen, die sich nur in der Wortzerlegung
+ * unterscheiden (正在 / 正 在), sehen gleich aus: Jede steht einmal da, und keine, die wie der Satz selbst aussieht.
+ */
+export function otherForms(it: Pick<ExamWriteSentence, 'line' | 'alt'>): string[] {
+  const seen = new Set([hanziOf(it.line.words.map((k) => k.split('|')[0]).join(''))])
+  const out: string[] = []
+  for (const ws of it.alt ?? []) {
+    const zh = ws.map((k) => k.split('|')[0]).join('')
+    if (seen.has(hanziOf(zh))) continue
+    seen.add(hanziOf(zh))
+    out.push(zh)
+  }
+  return out
+}
+
 /** Satz schreiben: Ist der getippte Text der Satz oder eine seiner weiteren Fassungen? Satzzeichen zählen nicht */
 export function typedRight(it: Pick<ExamWriteSentence, 'line' | 'alt'>, typed: string): boolean {
   const t = hanziOf(typed)

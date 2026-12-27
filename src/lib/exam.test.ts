@@ -33,6 +33,7 @@ import {
   isRight,
   partSize,
   sentenceForms,
+  otherForms,
   typedRight,
   textOf,
   sayOf,
@@ -568,6 +569,18 @@ describe('Abschlusstest HSK 3', () => {
     expect(isRight(file, sets, t, WRITE_WRONG)).toBe(false)
     expect(isRight(file, sets, t, null)).toBe(false)
     expect(answerCount(file, sets, t)).toBe(2)
+  })
+
+  it('„Auch richtig“ zeigt jede weitere Fassung einmal, nicht die, die nur anders zerlegt sind', () => {
+    const line = { id: 'w', zh: '我正在家。', words: ['我|wo3', '正|zheng4', '在|zai4', '家|jia1'], spoken: '', de: 'Ich bin gerade zu Hause.' }
+    const alt = [
+      ['我|wo3', '正在|zheng4 zai4', '家|jia1'],
+      ['我|wo3', '在|zai4', '家|jia1'],
+      ['我|wo3', '在|zai4', '家|jia1', '呢|ne5'],
+      ['我|wo3', '在|zai4', '家|jia1'],
+    ]
+    expect(otherForms({ line, alt })).toEqual(['我在家', '我在家呢'])
+    expect(otherForms({ line })).toEqual([])
   })
 
   it('Auswertung; Weitermachen prüft die Blöcke und die getippten Sätze', () => {

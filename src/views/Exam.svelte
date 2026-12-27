@@ -65,6 +65,7 @@
     textWrongMax,
     textResult,
     textSentence,
+    otherForms,
     typedLines,
     choicesOf,
     clock,
@@ -1053,7 +1054,7 @@
           <div class="text-line">
             <p class="de">{k + 1}. {l.line.de}</p>
             <div class="sentence-left"><SentenceText s={l.line} size="sm" pinyin /></div>
-            {#each (l.alt ?? []).map((ws) => ws.map((x) => x.split('|')[0]).join('')) as other (other)}
+            {#each otherForms(textSentence(l)) as other (other)}
               <p class="also">Auch richtig: <span lang="zh-Hans" class="zh-given">{other}</span></p>
             {/each}
             {#if !res.right[k]}
@@ -1070,7 +1071,7 @@
       {#if s}
         <p class="de">{s.line.de}</p>
         <div class="sentence-left"><SentenceText s={s.line} size="sm" pinyin /></div>
-        {#each (s.alt ?? []).map((ws) => ws.map((k) => k.split('|')[0]).join('')) as other (other)}
+        {#each otherForms(s) as other (other)}
           <p class="also">Auch richtig: <span lang="zh-Hans" class="zh-given">{other}</span></p>
         {/each}
         {#if !isRight(file, sets, t, given)}
