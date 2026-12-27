@@ -115,13 +115,16 @@ export function runProblem(plan: readonly Exercise[]): string | null {
   return `${longest.length}-mal Bilden am Stück (${where}), höchstens ${MAX_PRODUCE_RUN}`
 }
 
-/** Problem eines Teils, sonst null: Abwandlungen des Teils, die in der Runde nicht drankommen (die Richtzeit reicht nicht) */
+/**
+ * Problem eines Teils, sonst null: Abwandlungen oder bunte Sätze des Teils, die in der Runde nicht drankommen (die
+ * Richtzeit reicht nicht)
+ */
 export function variantProblem(plan: readonly Exercise[], variants: readonly string[]): string | null {
   const shown = new Set(plan.flatMap((e) => (e.kind === 'build' || e.kind === 'translate' ? [e.id] : [])))
   const missing = variants.filter((id) => !shown.has(id))
   if (!missing.length) return null
   const list = missing.map((id) => `„${id}“`).join(', ')
-  return `${missing.length === 1 ? `Abwandlung ${list} kommt` : `Abwandlungen ${list} kommen`} nicht dran, die Richtzeit des Teils reicht nicht: weniger Abwandlungen oder in einen späteren Teil`
+  return `${missing.length === 1 ? `Satz ${list} (Abwandlung oder bunter Satz) kommt` : `Sätze ${list} (Abwandlungen oder bunte Sätze) kommen`} nicht dran, die Richtzeit des Teils reicht nicht: weniger davon oder in einen späteren Teil`
 }
 
 /** Eine zu prüfende Runde: wo, wie die App sie plant, welche Abwandlungen drankommen müssen */
@@ -147,7 +150,7 @@ function roundChecks(c: ReturnType<typeof courseIndex>): { checks: RoundCheck[];
       checks.push({
         where: `${lesson.id} ${r === 'mix' ? 'gemischte Runde' : `Teil ${r + 1}`}`,
         plan: (audio, seed) => planForLesson(c, index, [], 0, audio, seed, r),
-        variants: r === 'mix' || lesson.kind !== 'neu' ? [] : parts[r].variants,
+        variants: r === 'mix' || lesson.kind !== 'neu' ? [] : [...parts[r].variants, ...parts[r].fresh],
       })
     // gemischte Runde einer neuen Lektion, wenn man alles hatte: mit Sätzen zu ihren Regeln aus anderen Lektionen
     if (parts.length > 1 && lesson.kind === 'neu')

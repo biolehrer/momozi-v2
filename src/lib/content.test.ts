@@ -21,6 +21,7 @@ import {
   unitsOf,
   unitStepsOf,
   variantIndex,
+  kinIndex,
   variantsReached,
   ZEICHEN_CHARS,
   ZEICHEN_WORDS,
@@ -121,6 +122,7 @@ describe('Teile einer Lektion', () => {
         practice: ['s3'],
         review: ['s0'],
         variants: [],
+        fresh: [],
         drills: lesson.drills,
       },
     ])
@@ -137,6 +139,42 @@ describe('Teile einer Lektion', () => {
     expect(parts.map((p) => p.extra)).toEqual([[], ['x|x1'], []])
     expect(parts.map((p) => p.drills.map((d) => d.s))).toEqual([['s1'], ['s3'], ['s0']])
     expect(parts[2]).toMatchObject({ grammar: [], sentences: [], practice: [] })
+  })
+
+  it('Stellvertreter: Sätze mit einem Lernwort des Satzes, bei Regelsätzen nur Sätze derselben Regel; bunte zuerst', () => {
+    const R = { by: 'Claude', date: '2026-11-28' }
+    const base = { kind: 'neu' as const, extra: [], practice: [], review: [], reviewed: R }
+    const files: LessonFile[] = [
+      {
+        level: 1,
+        units: [
+          {
+            id: 'u1',
+            title: 'Eins',
+            lessons: [
+              { ...base, id: 'l1', title: 'A', words: ['a|a1', 'b|b1'], grammar: ['g1'], sentences: ['r1', 'r2', 'p1'] },
+              { ...base, id: 'l2', title: 'B', words: ['c|c1'], grammar: [], sentences: ['q1'], fresh: ['f1'], variants: ['v1'] },
+            ],
+          },
+        ],
+      },
+    ]
+    const words: Record<string, string[]> = {
+      r1: ['a|a1', 'b|b1'],
+      r2: ['a|a1'],
+      p1: ['b|b1', 'x|x1'],
+      q1: ['b|b1', 'c|c1'],
+      f1: ['b|b1', 'c|c1', 'a|a1'],
+      v1: ['c|c1', 'b|b1'],
+    }
+    const sentence = (id: string) => (words[id] ? ({ id, words: words[id], ...(id === 'v1' ? { of: 'q1' } : {}) } as Sentence) : undefined)
+    const index = kinIndex(buildPath(files), sentence, (g) => (g === 'g1' ? ['r1', 'r2'] : undefined), (g) => (g === 'g1' ? ['q1'] : undefined))
+    // r1 und r2 zeigen g1: nur Sätze dieser Regel (auch Übungssätze aus späteren Lektionen), nicht f1 mit denselben Wörtern
+    expect(index.get('r1')?.map((r) => r.id)).toEqual(['r2', 'q1'])
+    // p1 hat kein Muster: Sätze mit seinem Lernwort b, der bunte f1 dabei, keine Abwandlung
+    expect(index.get('p1')?.map((r) => r.id)).toEqual(['r1', 'f1', 'q1'])
+    expect(index.get('q1')?.map((r) => r.id)).toEqual(['f1'])
+    expect(index.get('p1')?.find((r) => r.id === 'f1')).toEqual({ id: 'f1', lesson: 1, part: 0 })
   })
 
   it('Abwandlungen: je Satz, wo sie stehen, und welche man bis zu einem Teil erreicht hat', () => {

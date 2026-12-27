@@ -102,6 +102,8 @@ export type PartInput = Pick<Lesson, 'words' | 'grammar' | 'sentences' | 'practi
   drills?: readonly Drill[]
   /** Abwandlungen, die im Teil je einmal drankommen (Sätze mit `of`) */
   variants?: readonly string[]
+  /** bunte Sätze des Teils: kommen, wenn Zeit bleibt, und zählen für keine Karte der Lernkartei */
+  fresh?: readonly string[]
 }
 
 export interface PartOptions {
@@ -223,8 +225,20 @@ function pairsOf(keys: readonly string[], ctx: PlanContext): Exercise | null {
   return out.length >= 3 ? { kind: 'pairs', keys: out } : null
 }
 
-/** Abwandlung: `of` an der Übung, damit sie in der Lernkartei für ihren Satz zählt (itemsOf) */
-const variantOf = (s: Sentence) => (s.of ? { of: s.of } : {})
+/**
+ * Satz an seinem Platz in einer Runde: `of`, wenn er für einen anderen Satz steht (Abwandlung oder Stellvertreter beim
+ * Wiederholen), `free`, wenn er für keinen zählt (bunter Satz in seinem Teil)
+ */
+type Placed = Sentence & { free?: true }
+
+/** Abwandlung oder Stellvertreter: `of` an der Übung, damit sie in der Lernkartei für ihren Satz zählt (itemsOf); ein freier Satz zählt für keinen */
+const variantOf = (s: Placed) => (s.of ? { of: s.of } : s.free ? { free: true as const } : {})
+
+/** Satz `pick` an der Stelle von `id` (ctx.rotate): ist es ein anderer, zählt er für `id` */
+function standIn(id: string, pick: string, ctx: PlanContext): Sentence | undefined {
+  const s = ctx.sentence(pick)
+  return !s || pick === id || s.of === id ? s : { ...s, of: id }
+}
 
 /**
  * Ein Satz und seine Abwandlungen sagen oft fast dasselbe (我叫李明 und 我是李明): Keiner von ihnen taugt als falsche
@@ -334,8 +348,10 @@ function silentForms(e: Exercise, ctx: PlanContext): { key: string; make: () => 
   if (e.kind === 'word-choice') {
     return (['de-zh', 'zh-de'] as const).map((m) => ({ key: `w:${e.key}:${m}`, make: () => wordChoice(e.key, m, ctx) }))
   }
-  const s = e.kind === 'translate' || e.kind === 'build' ? ctx.sentence(e.id) : undefined
-  if (!s) return []
+  const base = e.kind === 'translate' || e.kind === 'build' ? ctx.sentence(e.id) : undefined
+  if (!base || (e.kind !== 'translate' && e.kind !== 'build')) return []
+  // die stille Fassung zählt für denselben Satz wie die Übung (Stellvertreter, bunter Satz)
+  const s: Placed = e.of && base.of !== e.of ? { ...base, of: e.of } : e.free ? { ...base, free: true } : base
   const forms: Form[] = e.kind === 'translate' ? ['R', 'B'] : ['B', 'R']
   return forms.filter((f) => f === 'R' || canBuild(s)).map((f) => ({ key: `s:${s.id}:${f}`, make: () => sentenceForm(s, f, ctx) }))
 }
@@ -732,7 +748,7 @@ function rotated(ids: readonly string[], ctx: PlanContext, used: Set<string> = n
   const out: Sentence[] = []
   for (const id of ids) {
     if (used.has(id)) continue
-    const s = ctx.sentence(ctx.rotate?.(id, used) ?? id)
+    const s = standIn(id, ctx.rotate?.(id, used) ?? id, ctx)
     used.add(id)
     if (!s) continue
     used.add(s.id)
@@ -877,14 +893,23 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     used.add(id)
     slots.push(formSlot(s, VARIANT_FORMS[i % VARIANT_FORMS.length], 2, ctx))
   })
+  // bunte Sätze des Teils: je einmal wie die Abwandlungen; sie zählen für keine Karte der Lernkartei (free) und kommen
+  // später beim Wiederholen an Stelle anderer Sätze wieder (kinIndex in content.ts)
+  ;(part.fresh ?? []).forEach((id, i) => {
+    const s = ctx.sentence(id)
+    if (!s || used.has(id)) return
+    used.add(id)
+    const free: Placed = { ...s, free: true }
+    slots.push(formSlot(free, VARIANT_FORMS[(i + (part.variants?.length ?? 0)) % VARIANT_FORMS.length], 2, ctx))
+  })
   // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion im Wechsel mit Sätzen zu
   // Regeln früherer Lektionen, aus der Lernkartei; in der Form, in der ein Satz zuletzt schwerfiel (weakOr), sonst im Wechsel
   const once = (ids: readonly string[], rank: number, max: number, offset: number, into = slots) => {
     let n = 0
     for (const id of ids) {
       if (n >= max || used.has(id)) continue
-      // der Satz selbst oder im Wechsel eine seiner Abwandlungen (ctx.rotate)
-      const s = ctx.sentence(ctx.rotate?.(id, used) ?? id)
+      // der Satz selbst oder im Wechsel eine seiner Abwandlungen oder ein Stellvertreter (ctx.rotate)
+      const s = standIn(id, ctx.rotate?.(id, used) ?? id, ctx)
       if (!s) continue
       used.add(id)
       used.add(s.id)

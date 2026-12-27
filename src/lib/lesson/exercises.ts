@@ -35,9 +35,12 @@ export type Exercise =
    * Satz aus Wort-Bausteinen bauen (mit Ablenkern) – nach der deutschen Übersetzung oder nach dem Gehörten. `of` (wie
    * bei translate): der Satz ist eine Abwandlung dieses Satzes und zählt in der Lernkartei für ihn (itemsOf)
    */
-  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[]; of?: string; silent?: Exercise; due?: DueMark }
-  /** deutsche Übersetzung wählen – zum chinesischen Satz oder zum Gehörten */
-  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[]; of?: string; silent?: Exercise; due?: DueMark }
+  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[]; of?: string; free?: true; silent?: Exercise; due?: DueMark }
+  /**
+   * deutsche Übersetzung wählen – zum chinesischen Satz oder zum Gehörten. `free` (wie bei build): ein bunter Satz in
+   * seinem Teil, er zählt für keine Karte der Lernkartei (itemsOf)
+   */
+  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[]; of?: string; free?: true; silent?: Exercise; due?: DueMark }
   /** Lücke füllen (feste Ablenker aus den Lerninhalten) */
   | { kind: 'gap'; id: string; gap: number; options: string[] }
   /** Wort nachsprechen (lib/lesson/speak.ts): überspringbar, ohne Wertung; nur still als Schwäche in der Lernkartei */
@@ -49,7 +52,7 @@ export type Exercise =
    */
   | { kind: 'type'; key: string; prompt: 'de' | 'audio'; seed: number; silent?: Exercise; due?: DueMark }
   /** Satz nach der deutschen Übersetzung tippen statt bauen (typing.ts): Wort für Wort oder in Wortgruppen */
-  | { kind: 'type-sentence'; id: string; seed: number; of?: string; due?: DueMark }
+  | { kind: 'type-sentence'; id: string; seed: number; of?: string; free?: true; due?: DueMark }
   /**
    * Wort aus dem Gedächtnis schreiben, Strich für Strich (lib/lesson/writing.ts): nur Wörter, die man schon einmal
    * geschrieben hat. Zählt als Antwort, aber nicht für die Lernkartei der Wörter, sondern im Lernstand von „Zeichen üben“
@@ -146,8 +149,9 @@ export function formOf(e: Exercise): string | undefined {
 }
 
 /**
- * Was eine Übung abfragt – dafür wird das Ergebnis in der Lernkartei eingetragen. Eine Abwandlung (`of`) zählt für ihren
- * Satz: Sie bringt Abwechslung, aber keinen eigenen Eintrag, der fällig würde.
+ * Was eine Übung abfragt – dafür wird das Ergebnis in der Lernkartei eingetragen. Eine Abwandlung oder ein Stellvertreter
+ * (`of`) zählt für ihren Satz, ein bunter Satz in seinem Teil (`free`) für keinen: Sie bringen Abwechslung, aber keinen
+ * eigenen Eintrag, der fällig würde.
  */
 export function itemsOf(e: Exercise): ItemId[] {
   switch (e.kind) {
@@ -159,7 +163,7 @@ export function itemsOf(e: Exercise): ItemId[] {
     case 'build':
     case 'translate':
     case 'type-sentence':
-      return [sentenceItem(e.of ?? e.id)]
+      return e.free ? [] : [sentenceItem(e.of ?? e.id)]
     case 'gap':
       return [sentenceItem(e.id)]
     // Gegenüberstellungen zählen für den passenden Satz und den Zielsatz: wer daneben lag, bekommt ihn bald wieder

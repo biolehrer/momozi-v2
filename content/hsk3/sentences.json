@@ -746,7 +746,7 @@
       ],
       "spoken": "fang2 jian1/you3 xie1/xiao3 , dan4 shi4/hen3/an1 jing4 .",
       "de": "Das Zimmer ist etwas klein, aber ruhig.",
-      "of": "h3-l01-s35"
+      "of": "h3-l01-s10"
     },
     {
       "id": "h3-l01-v14",
@@ -1543,21 +1543,6 @@
       "of": "h3-l02-s09"
     },
     {
-      "id": "h3-l02-v17",
-      "zh": "这些书都是丽娜的。",
-      "words": [
-        "这些|zhe4 xie1",
-        "书|shu1",
-        "都|dou1",
-        "是|shi4",
-        "丽娜|li4 na4",
-        "的|de5"
-      ],
-      "spoken": "zhe4 xie1/shu1/dou1/shi4/li4 na4/de5 .",
-      "de": "Diese Bücher gehören alle Lena.",
-      "of": "h3-l02-s31"
-    },
-    {
       "id": "h3-l02-v18",
       "zh": "浩然把椅子放在门口了。",
       "words": [
@@ -2057,21 +2042,6 @@
       "of": "h3-l03-s22"
     },
     {
-      "id": "h3-l03-v09",
-      "zh": "桌子上有很多东西。",
-      "words": [
-        "桌子|zhuo1 zi5",
-        "上|shang4",
-        "有|you3",
-        "很|hen3",
-        "多|duo1",
-        "东西|dong1 xi5"
-      ],
-      "spoken": "zhuo1 zi5/shang5/you2/hen3/duo1/dong1 xi5 .",
-      "de": "Auf dem Tisch liegen viele Sachen.",
-      "of": "h3-l03-s23"
-    },
-    {
       "id": "h3-l03-v02",
       "zh": "桌子有些脏。",
       "words": [
@@ -2402,8 +2372,7 @@
         "的|de5"
       ],
       "spoken": "zhe4/ge5/xiang1 zi5/shi4/li4 na4/de5 , na4 ge5/shi4/xin1 yi2/de5 .",
-      "de": "Diese Kiste ist Lenas, die da ist Xinyis.",
-      "of": "h3-l03-s36"
+      "de": "Diese Kiste ist Lenas, die da ist Xinyis."
     },
     {
       "id": "h3-l03-v22",
@@ -2540,7 +2509,7 @@
       ],
       "spoken": "zhe4 ge5/bing1 xiang1/shi4/wo3 men5/zai4/wang3 shang5/mai3/de5 .",
       "de": "Diesen Kühlschrank haben wir im Netz gekauft.",
-      "of": "h3-l04-s03"
+      "of": "h3-l04-s02"
     },
     {
       "id": "h3-l04-v02",
@@ -2553,7 +2522,7 @@
       ],
       "spoken": "bing1 xiang1/tai4/da4/le5 !",
       "de": "Der Kühlschrank ist zu groß!",
-      "of": "h3-l04-s05"
+      "of": "h3-l04-s06"
     },
     {
       "id": "h3-l04-v11",
@@ -2566,7 +2535,7 @@
       ],
       "spoken": "kong1 tiao2/ye2/hen3/xin1 .",
       "de": "Die Klimaanlage ist auch neu.",
-      "of": "h3-l04-s06"
+      "of": "h3-l04-s04"
     },
     {
       "id": "h3-l04-s09",
@@ -2974,7 +2943,7 @@
       ],
       "spoken": "zan2 men5/ba3/bing1 xiang1/ban1/jin4 qu5/ba5 .",
       "de": "Lass uns den Kühlschrank hineintragen.",
-      "of": "h3-l04-s23"
+      "of": "h3-l04-s24"
     },
     {
       "id": "h3-l04-v08",
@@ -3168,7 +3137,7 @@
       ],
       "spoken": "bing1 xiang1/hen3/da4 , dan4 shi4/wo3 men5/ba3/ta1/ban1/jin4 lai5/le5 .",
       "de": "Der Kühlschrank ist groß, aber wir haben ihn hereingetragen.",
-      "of": "h3-l04-s32"
+      "of": "h3-l04-s24"
     },
     {
       "id": "h3-l05-s01",
@@ -3426,7 +3395,7 @@
       ],
       "spoken": "wai4 mian5/zou3/jin4 lai5/yi2/ge5/shu1 shu5 .",
       "de": "Von draußen kommt ein Mann herein.",
-      "of": "h3-l05-s02"
+      "of": "h3-l05-s07"
     },
     {
       "id": "h3-l05-v14",
@@ -3581,22 +3550,6 @@
       "spoken": "wo3 men5/ba3/jiu4/bing1 xiang1/song4/gei3/lin2 ju1/ba5 .",
       "de": "Lass uns den alten Kühlschrank den Nachbarn schenken.",
       "of": "h3-l05-s15"
-    },
-    {
-      "id": "h3-l05-v07",
-      "zh": "你把这个箱子给司机吧。",
-      "words": [
-        "你|ni3",
-        "把|ba3",
-        "这个|zhe4 ge5",
-        "箱子|xiang1 zi5",
-        "给|gei3",
-        "司机|si1 ji1",
-        "吧|ba5"
-      ],
-      "spoken": "ni2/ba3/zhe4 ge5/xiang1 zi5/gei3/si1 ji1/ba5 .",
-      "de": "Gib die Kiste dem Fahrer.",
-      "of": "h3-l05-s16"
     },
     {
       "id": "h3-l05-v15",
@@ -4647,20 +4600,6 @@
       "of": "h3-l06-s23"
     },
     {
-      "id": "h3-l06-v15",
-      "zh": "没有手机，很不方便。",
-      "words": [
-        "没有|mei2 you3",
-        "手机|shou3 ji1",
-        "很|hen3",
-        "不|bu4",
-        "方便|fang1 bian4"
-      ],
-      "spoken": "mei2 you2/shou3 ji1 , hen3/bu4/fang1 bian4 .",
-      "de": "Ohne Handy ist es sehr unpraktisch.",
-      "of": "h3-l06-s25"
-    },
-    {
       "id": "h3-l06-v16",
       "zh": "欣怡每天用手机买早饭。",
       "words": [
@@ -4678,22 +4617,6 @@
         "每天欣怡用手机买早饭。"
       ],
       "of": "h3-l06-s27"
-    },
-    {
-      "id": "h3-l06-v17",
-      "zh": "我的名字也要写吗？",
-      "words": [
-        "我|wo3",
-        "的|de5",
-        "名字|ming2 zi5",
-        "也|ye3",
-        "要|yao4",
-        "写|xie3",
-        "吗|ma5"
-      ],
-      "spoken": "wo3/de5/ming2 zi5/ye3/yao4/xie3/ma5 ?",
-      "de": "Muss ich auch meinen Namen aufschreiben?",
-      "of": "h3-l06-s28"
     },
     {
       "id": "h3-l06-s29",
@@ -4920,21 +4843,6 @@
       "of": "h3-l06-s37"
     },
     {
-      "id": "h3-l06-v11",
-      "zh": "你找到护照了吗？",
-      "words": [
-        "你|ni3",
-        "找|zhao3",
-        "到|dao4",
-        "护照|hu4 zhao4",
-        "了|le5",
-        "吗|ma5"
-      ],
-      "spoken": "ni2/zhao3/dao4/hu4 zhao4/le5/ma5 ?",
-      "de": "Hast du den Pass gefunden?",
-      "of": "h3-l06-s31"
-    },
-    {
       "id": "h3-l06-v19",
       "zh": "你记住密码了吗？",
       "words": [
@@ -4977,7 +4885,7 @@
       ],
       "spoken": "hao4 ran2/hai2/mei2/na2/dao4/xin4 yong4 ka3 .",
       "de": "Haoran hat die Kreditkarte noch nicht bekommen.",
-      "of": "h3-l06-s40"
+      "of": "h3-l06-s10"
     },
     {
       "id": "h3-l07-s01",
@@ -5119,8 +5027,7 @@
       "de": "Paul fährt jeden Tag mit dem Auto ins Krankenhaus.",
       "alt": [
         "每天保罗开车去医院。"
-      ],
-      "of": "h3-l07-s03"
+      ]
     },
     {
       "id": "h3-l07-s09",
@@ -5668,7 +5575,7 @@
       ],
       "spoken": "wo3/yi2/liang4/chu1 zu1 che1/ye3/mei2/kan4 jian4 .",
       "de": "Ich habe kein einziges Taxi gesehen.",
-      "of": "h3-l07-s36"
+      "of": "h3-l07-s31"
     },
     {
       "id": "h3-l07-s38",
@@ -5826,7 +5733,7 @@
       ],
       "spoken": "wo3/zai4/lu4 kou2/deng3/le5/hao4 ran2/er4/shi2/fen1 zhong1 .",
       "de": "Ich habe zwanzig Minuten an der Kreuzung auf Haoran gewartet.",
-      "of": "h3-l07-s41"
+      "of": "h3-l07-s18"
     },
     {
       "id": "h3-l07-v18",
@@ -7090,7 +6997,7 @@
       ],
       "spoken": "wo3 men5/yao4/wang3/dong1 nan2/zou3 .",
       "de": "Wir müssen nach Südosten gehen.",
-      "of": "h3-l09-s18"
+      "of": "h3-l09-s20"
     },
     {
       "id": "h3-l09-v09",
@@ -7107,7 +7014,7 @@
       ],
       "spoken": "li4 na4/ye3/bu4/zhi1 dao4/na3/bian1/shi4/nan2 .",
       "de": "Lena weiß auch nicht, wo Süden ist.",
-      "of": "h3-l09-s22"
+      "of": "h3-l09-s11"
     },
     {
       "id": "h3-l09-s23",
@@ -7379,7 +7286,7 @@
       ],
       "spoken": "xiao3 qu1/de5/nan2/bian1/you3/yi4/jia1/hen2/hao3/de5/fan4 guan3 .",
       "de": "Südlich der Wohnanlage gibt es ein sehr gutes Restaurant.",
-      "of": "h3-l09-s32"
+      "of": "h3-l09-s11"
     },
     {
       "id": "h3-l09-v07",
@@ -7434,7 +7341,7 @@
       ],
       "spoken": "wo3 men5/zou3/cuo4/le5 , di4 tie3/zhan4/zai4/dong1 nan2/bian1 .",
       "de": "Wir sind falsch gegangen, die U-Bahn-Station liegt im Südosten.",
-      "of": "h3-l09-s33"
+      "of": "h3-l09-s20"
     },
     {
       "id": "h3-l09-v13",
@@ -7586,8 +7493,7 @@
         "王|wang2"
       ],
       "spoken": "da4 jia1/dou1/jiao4/ta1/xiao3/wang2 .",
-      "de": "Alle nennen sie Xiao Wang.",
-      "of": "h3-l10-s02"
+      "de": "Alle nennen sie Xiao Wang."
     },
     {
       "id": "h3-l10-s08",
@@ -10507,7 +10413,7 @@
       "alt": [
         "我们前天开会了。"
       ],
-      "of": "h3-l13-s22"
+      "of": "h3-l13-s25"
     },
     {
       "id": "h3-l13-v07",
@@ -10539,7 +10445,7 @@
       "alt": [
         "你前天去哪儿了？"
       ],
-      "of": "h3-l13-s26"
+      "of": "h3-l13-s25"
     },
     {
       "id": "h3-l13-v16",
@@ -10552,7 +10458,7 @@
       ],
       "spoken": "hou4 tian1/shi4/ji3/hao4 ?",
       "de": "Der Wievielte ist übermorgen?",
-      "of": "h3-l13-s25"
+      "of": "h3-l13-s22"
     },
     {
       "id": "h3-l13-s28",
@@ -12492,22 +12398,6 @@
       "de": "Die Bananen, die Haoran gekauft hat, sind sehr lecker."
     },
     {
-      "id": "h3-l16-v01",
-      "zh": "我们给爷爷买了一些苹果。",
-      "words": [
-        "我们|wo3 men5",
-        "给|gei3",
-        "爷爷|ye2 ye5",
-        "买|mai3",
-        "了|le5",
-        "一些|yi4 xie1",
-        "苹果|ping2 guo3"
-      ],
-      "spoken": "wo3 men5/gei3/ye2 ye5/mai3/le5/yi4 xie1/ping2 guo3 .",
-      "de": "Wir haben Opa ein paar Äpfel gekauft.",
-      "of": "h3-l16-s01"
-    },
-    {
       "id": "h3-l16-v02",
       "zh": "这些香蕉很新鲜。",
       "words": [
@@ -12519,18 +12409,6 @@
       "spoken": "zhe4 xie1/xiang1 jiao1/hen3/xin1 xian1 .",
       "de": "Diese Bananen sind sehr frisch.",
       "of": "h3-l16-s02"
-    },
-    {
-      "id": "h3-l16-v09",
-      "zh": "苹果怎么卖？",
-      "words": [
-        "苹果|ping2 guo3",
-        "怎么|zen3 me5",
-        "卖|mai4"
-      ],
-      "spoken": "ping2 guo2/zen3 me5/mai4 ?",
-      "de": "Was kosten die Äpfel?",
-      "of": "h3-l16-s05"
     },
     {
       "id": "h3-l16-v10",
@@ -12545,7 +12423,7 @@
       ],
       "spoken": "li4 na4/mai3/de5/ping2 guo2/hen3/xin1 xian1 .",
       "de": "Die Äpfel, die Lena gekauft hat, sind sehr frisch.",
-      "of": "h3-l16-s07"
+      "of": "h3-l16-s02"
     },
     {
       "id": "h3-l16-s08",
@@ -14187,19 +14065,6 @@
       "of": "h3-l18-s19"
     },
     {
-      "id": "h3-l18-v12",
-      "zh": "考试几点开始？",
-      "words": [
-        "考试|kao3 shi4",
-        "几|ji3",
-        "点|dian3",
-        "开始|kai1 shi3"
-      ],
-      "spoken": "kao3 shi4/ji2/dian3/kai1 shi3 ?",
-      "de": "Um wie viel Uhr beginnt die Prüfung?",
-      "of": "h3-l18-s20"
-    },
-    {
       "id": "h3-l18-s22",
       "zh": "欣怡的成绩很好。",
       "words": [
@@ -14466,8 +14331,7 @@
         "开始|kai1 shi3"
       ],
       "spoken": "ji2/shen2 me5/a5 ? kao3 shi4/xia4 wu3/cai2/kai1 shi3 .",
-      "de": "Wozu die Eile? Die Prüfung fängt erst am Nachmittag an.",
-      "of": "h3-l18-s34"
+      "de": "Wozu die Eile? Die Prüfung fängt erst am Nachmittag an."
     },
     {
       "id": "h3-l18-v17",
@@ -14779,19 +14643,6 @@
       "of": "h3-l19-s03"
     },
     {
-      "id": "h3-l19-v06",
-      "zh": "你热不热？",
-      "words": [
-        "你|ni3",
-        "热|re4",
-        "不|bu4",
-        "热|re4"
-      ],
-      "spoken": "ni3/re4/bu5/re4 ?",
-      "de": "Ist dir heiß?",
-      "of": "h3-l19-s05"
-    },
-    {
       "id": "h3-l19-s08",
       "zh": "今天热极了！",
       "words": [
@@ -15021,7 +14872,7 @@
       ],
       "spoken": "bing1/shui3/zai4/bing1 xiang1/li5 .",
       "de": "Das Eiswasser ist im Kühlschrank.",
-      "of": "h3-l19-s20"
+      "of": "h3-l19-s17"
     },
     {
       "id": "h3-l19-v10",
@@ -15037,7 +14888,7 @@
       ],
       "spoken": "tai4/re4/le5 , wo3 men5/chi1/xi1 gua1/ba5 .",
       "de": "Es ist zu heiß, lass uns Wassermelone essen.",
-      "of": "h3-l19-s18"
+      "of": "h3-l19-s16"
     },
     {
       "id": "h3-l19-s22",
@@ -15165,7 +15016,7 @@
       ],
       "spoken": "zhe4/ge5/xi1 gua1/bi3/na4/ge5/hai2/da4 !",
       "de": "Diese Wassermelone ist ja noch größer als die da!",
-      "of": "h3-l19-s27"
+      "of": "h3-l19-s24"
     },
     {
       "id": "h3-l19-s29",
@@ -15277,7 +15128,7 @@
       ],
       "spoken": "ba3/xi1 gua1/fang4/zai4/bing1 xiang1/li5/ba5 .",
       "de": "Leg die Wassermelone doch in den Kühlschrank.",
-      "of": "h3-l19-s34"
+      "of": "h3-l19-s20"
     },
     {
       "id": "h3-l19-v14",
@@ -15679,7 +15530,7 @@
       ],
       "spoken": "zhe4/tiao2/duan3 ku4/hen3/piao4 liang5 .",
       "de": "Diese kurze Hose ist sehr hübsch.",
-      "of": "h3-l20-s02"
+      "of": "h3-l20-s07"
     },
     {
       "id": "h3-l20-v02",
@@ -15694,7 +15545,7 @@
       ],
       "spoken": "li4 na4/xiang2/mai3/yi2/jian4/chen4 shan1 .",
       "de": "Lena möchte eine Bluse kaufen.",
-      "of": "h3-l20-s01"
+      "of": "h3-l20-s03"
     },
     {
       "id": "h3-l20-v08",
@@ -15708,7 +15559,7 @@
       ],
       "spoken": "zhe4/tiao2/qun2 zi5/duo1 shao5/qian2 ?",
       "de": "Was kostet dieser Rock?",
-      "of": "h3-l20-s13"
+      "of": "h3-l20-s02"
     },
     {
       "id": "h3-l20-v09",
@@ -15723,7 +15574,7 @@
       ],
       "spoken": "zhe4 r5/de5/chen4 shan1/dou1/hen3/pian2 yi5 .",
       "de": "Die Blusen hier sind alle sehr billig.",
-      "of": "h3-l20-s14"
+      "of": "h3-l20-s13"
     },
     {
       "id": "h3-l20-s15",
@@ -15999,7 +15850,7 @@
       ],
       "spoken": "mei2 you3/da4/yi4 dian3 r5/de5/qun2 zi5/le5 .",
       "de": "Größere Röcke gibt es nicht mehr.",
-      "of": "h3-l20-s29"
+      "of": "h3-l20-s08"
     },
     {
       "id": "h3-l20-s31",
@@ -16087,7 +15938,7 @@
       ],
       "spoken": "zhe4/shuang1/xie2/yi4 dian2 r5/ye3/bu2/gui4 .",
       "de": "Diese Schuhe sind überhaupt nicht teuer.",
-      "of": "h3-l20-s31"
+      "of": "h3-l20-s26"
     },
     {
       "id": "h3-l20-v12",
@@ -16103,7 +15954,7 @@
       ],
       "spoken": "zhe4/tiao2/duan3 ku4/yi4 dian2 r5/ye3/bu4/hao3 kan4 .",
       "de": "Diese kurze Hose ist überhaupt nicht hübsch.",
-      "of": "h3-l20-s34"
+      "of": "h3-l20-s07"
     },
     {
       "id": "h3-l20-v13",
@@ -16291,7 +16142,7 @@
       ],
       "spoken": "zhe4/jian4/chen4 shan1/you4/pian2 yi5/you4/shu1 fu5 .",
       "de": "Diese Bluse ist billig und dazu bequem.",
-      "of": "h3-l20-s39"
+      "of": "h3-l20-s13"
     },
     {
       "id": "h3-l21-s01",
@@ -16416,20 +16267,6 @@
       "spoken": "li4 na4/mai3/le5/san1/jin1/xiang1 jiao1 .",
       "de": "Lena hat drei Jin Bananen gekauft.",
       "of": "h3-l21-s03"
-    },
-    {
-      "id": "h3-l21-v07",
-      "zh": "这儿的苹果很新鲜。",
-      "words": [
-        "这儿|zhe4 r5",
-        "的|de5",
-        "苹果|ping2 guo3",
-        "很|hen3",
-        "新鲜|xin1 xian1"
-      ],
-      "spoken": "zhe4 r5/de5/ping2 guo2/hen3/xin1 xian1 .",
-      "de": "Die Äpfel hier sind sehr frisch.",
-      "of": "h3-l21-s07"
     },
     {
       "id": "h3-l21-s08",
@@ -18335,21 +18172,6 @@
       "de": "Vor dem Schlafen muss man sich die Zähne putzen."
     },
     {
-      "id": "h3-l23-v08",
-      "zh": "欣怡在火车上吃面包。",
-      "words": [
-        "欣怡|xin1 yi2",
-        "在|zai4",
-        "火车|huo3 che1",
-        "上|shang4",
-        "吃|chi1",
-        "面包|mian4 bao1"
-      ],
-      "spoken": "xin1 yi2/zai4/huo3 che1/shang5/chi1/mian4 bao1 .",
-      "de": "Xinyi isst im Zug Brot.",
-      "of": "h3-l23-s30"
-    },
-    {
       "id": "h3-l23-v15",
       "zh": "欣怡不想吃方便面。",
       "words": [
@@ -19367,7 +19189,7 @@
       ],
       "spoken": "you2 ke4/hen3/duo1 , ke3 shi4/li4 na4/hai2 shi5/xiang3/qu4/hai3/li5/you2 yong3 .",
       "de": "Es sind viele Touristen da, aber Lena will trotzdem im Meer schwimmen.",
-      "of": "h3-l24-s37"
+      "of": "h3-l24-s06"
     },
     {
       "id": "h3-l24-v20",
@@ -21477,7 +21299,7 @@
       ],
       "spoken": "ta1 men5/shi4/fu1 qi1/ma5 ?",
       "de": "Sind sie ein Ehepaar?",
-      "of": "h3-l26-s12"
+      "of": "h3-l26-s08"
     },
     {
       "id": "h3-l26-v11",
@@ -21690,21 +21512,6 @@
       ],
       "spoken": "ma1 ma5/bu4/shou1/wo3/de5/qian2 .",
       "de": "Mama nimmt mein Geld nicht an."
-    },
-    {
-      "id": "h3-l26-v06",
-      "zh": "这个礼物我不能要。",
-      "words": [
-        "这个|zhe4 ge5",
-        "礼物|li3 wu4",
-        "我|wo3",
-        "不|bu4",
-        "能|neng2",
-        "要|yao4"
-      ],
-      "spoken": "zhe4 ge5/li3 wu4/wo3/bu4/neng2/yao4 .",
-      "de": "Dieses Geschenk kann ich nicht nehmen.",
-      "of": "h3-l26-s24"
     },
     {
       "id": "h3-l26-v12",
@@ -22142,7 +21949,7 @@
       ],
       "spoken": "ni3/pang4/le5 !",
       "de": "Du hast zugenommen!",
-      "of": "h3-l27-s08"
+      "of": "h3-l27-s09"
     },
     {
       "id": "h3-l27-v09",
@@ -22161,7 +21968,7 @@
       ],
       "spoken": "zhe4/zhi1/mao1/tai4/pang4/le5 , ying1 gai1/shao3/chi1/yi4 dian3 r5 .",
       "de": "Diese Katze ist zu dick, sie sollte weniger fressen.",
-      "of": "h3-l27-s12"
+      "of": "h3-l27-s14"
     },
     {
       "id": "h3-l27-s15",
@@ -22574,8 +22381,7 @@
         "司机|si1 ji1"
       ],
       "spoken": "hao4 ran2/de5/ba4 ba5/shi4/yi2/ge5/hen3/ai4/shuo1 hua4/de5/chu1 zu1 che1/si1 ji1 .",
-      "de": "Haorans Vater ist ein Taxifahrer, der gern redet.",
-      "of": "h3-l27-s32"
+      "de": "Haorans Vater ist ein Taxifahrer, der gern redet."
     },
     {
       "id": "h3-l27-v13",
@@ -22847,19 +22653,6 @@
       "of": "h3-l28-s02"
     },
     {
-      "id": "h3-l28-v02",
-      "zh": "这个歌真好听。",
-      "words": [
-        "这个|zhe4 ge5",
-        "歌|ge1",
-        "真|zhen1",
-        "好听|hao3 ting1"
-      ],
-      "spoken": "zhe4 ge5/ge1/zhen1/hao3 ting1 .",
-      "de": "Dieses Lied ist wirklich schön.",
-      "of": "h3-l28-s03"
-    },
-    {
       "id": "h3-l28-v09",
       "zh": "欣怡喜欢什么音乐？",
       "words": [
@@ -23091,7 +22884,7 @@
       ],
       "spoken": "na4 ge5/nv3 ren2/shi4/shei2 ?",
       "de": "Wer ist diese Frau?",
-      "of": "h3-l28-s19"
+      "of": "h3-l28-s20"
     },
     {
       "id": "h3-l28-v05",
@@ -23764,18 +23557,6 @@
       ],
       "spoken": "zui4 jin4/de5/tian1 qi4/yi2 hui4 r5/leng3 , yi2 hui4 r5/re4 .",
       "de": "In letzter Zeit ist das Wetter mal kalt, mal heiß."
-    },
-    {
-      "id": "h3-l29-v03",
-      "zh": "别哭了！",
-      "words": [
-        "别|bie2",
-        "哭|ku1",
-        "了|le5"
-      ],
-      "spoken": "bie2/ku1/le5 !",
-      "de": "Wein nicht mehr!",
-      "of": "h3-l29-s08"
     },
     {
       "id": "h3-l29-v09",
@@ -24939,7 +24720,7 @@
       ],
       "spoken": "wo3 men5/nv3 sheng1/dou1/xiang3/zuo4/zai4/qian2 mian5 .",
       "de": "Wir Mädels wollen alle vorne sitzen.",
-      "of": "h3-l30-s32"
+      "of": "h3-l30-s26"
     },
     {
       "id": "h3-l30-v14",
@@ -25355,7 +25136,7 @@
       ],
       "spoken": "ni2/you3/han4 yu3/zi4 dian3/ma5 ?",
       "de": "Hast du ein chinesisches Zeichenlexikon?",
-      "of": "h3-l31-s08"
+      "of": "h3-l31-s11"
     },
     {
       "id": "h3-l31-v08",
@@ -25496,7 +25277,7 @@
       ],
       "spoken": "wo3/de5/ci2 dian3/ne5 ?",
       "de": "Wo ist mein Wörterbuch?",
-      "of": "h3-l31-s16"
+      "of": "h3-l31-s08"
     },
     {
       "id": "h3-l31-v10",
@@ -26061,7 +25842,7 @@
       ],
       "spoken": "di4/yi1/ju4/shi4/shen2 me5/yi4 si5 ?",
       "de": "Was bedeutet der erste Satz?",
-      "of": "h3-l32-s02"
+      "of": "h3-l32-s03"
     },
     {
       "id": "h3-l32-v05",
@@ -28490,7 +28271,7 @@
       "alt": [
         "我今年在北京过中秋节。"
       ],
-      "of": "h3-l35-s04"
+      "of": "h3-l35-s03"
     },
     {
       "id": "h3-l35-v05",
@@ -29033,20 +28814,6 @@
       "de": "Frohes Mittherbstfest!"
     },
     {
-      "id": "h3-l35-v04",
-      "zh": "我们去买西瓜吧！",
-      "words": [
-        "我们|wo3 men5",
-        "去|qu4",
-        "买|mai3",
-        "西瓜|xi1 gua1",
-        "吧|ba5"
-      ],
-      "spoken": "wo3 men5/qu4/mai3/xi1 gua1/ba5 !",
-      "de": "Lass uns Wassermelone kaufen gehen!",
-      "of": "h3-l35-s28"
-    },
-    {
       "id": "h3-l35-v14",
       "zh": "浩然也买了很多月饼。",
       "words": [
@@ -29359,7 +29126,7 @@
       ],
       "spoken": "shao2 zi5/zai4/na3 r5 ?",
       "de": "Wo ist der Löffel?",
-      "of": "h3-l36-s12"
+      "of": "h3-l36-s14"
     },
     {
       "id": "h3-l36-v08",
@@ -29373,7 +29140,7 @@
       ],
       "spoken": "di4 di5/yong4/kuai4 zi5/chi1/jiao3 zi5 .",
       "de": "Der kleine Bruder isst die Jiaozi mit Stäbchen.",
-      "of": "h3-l36-s14"
+      "of": "h3-l36-s08"
     },
     {
       "id": "h3-l36-s15",
@@ -29610,34 +29377,6 @@
       "of": "h3-l36-s24"
     },
     {
-      "id": "h3-l36-v09",
-      "zh": "爷爷奶奶先吃。",
-      "words": [
-        "爷爷|ye2 ye5",
-        "奶奶|nai3 nai5",
-        "先|xian1",
-        "吃|chi1"
-      ],
-      "spoken": "ye2 ye5/nai3 nai5/xian1/chi1 .",
-      "de": "Opa und Oma essen zuerst.",
-      "of": "h3-l36-s26"
-    },
-    {
-      "id": "h3-l36-v10",
-      "zh": "你还要一些饺子吗？",
-      "words": [
-        "你|ni3",
-        "还|hai2",
-        "要|yao4",
-        "一些|yi4 xie1",
-        "饺子|jiao3 zi5",
-        "吗|ma5"
-      ],
-      "spoken": "ni3/hai2/yao4/yi4 xie1/jiao3 zi5/ma5 ?",
-      "de": "Möchtest du noch ein paar Jiaozi?",
-      "of": "h3-l36-s27"
-    },
-    {
       "id": "h3-l36-v11",
       "zh": "丽娜吃饱了，可是叔叔又给她一碗。",
       "words": [
@@ -29770,7 +29509,7 @@
       ],
       "spoken": "ni3/qu4/guo5/bei3 fang1/ma5 ?",
       "de": "Warst du schon einmal in Nordchina?",
-      "of": "h3-l37-s04"
+      "of": "h3-l37-s03"
     },
     {
       "id": "h3-l37-v06",
@@ -29934,8 +29673,7 @@
         "一样|yi2 yang4"
       ],
       "spoken": "di4 fang5/bu4/yi2 yang4 , xi2 guan4/ye3/bu4/yi2 yang4 .",
-      "de": "Andere Gegend, andere Gewohnheiten.",
-      "of": "h3-l37-s13"
+      "de": "Andere Gegend, andere Gewohnheiten."
     },
     {
       "id": "h3-l37-v09",
@@ -29951,7 +29689,7 @@
       ],
       "spoken": "zhong1 qiu1 jie2/shi4/yi2/ge5/dong1 fang1/de5/jie2 ri4 .",
       "de": "Das Mittherbstfest ist ein Fest aus dem Osten.",
-      "of": "h3-l37-s12"
+      "of": "h3-l37-s14"
     },
     {
       "id": "h3-l37-s15",
@@ -30381,19 +30119,6 @@
       "of": "h3-l37-s32"
     },
     {
-      "id": "h3-l37-v16",
-      "zh": "汉堡没有北京热。",
-      "words": [
-        "汉堡|han4 bao3",
-        "没有|mei2 you3",
-        "北京|bei3 jing1",
-        "热|re4"
-      ],
-      "spoken": "han4 bao3/mei2 you2/bei3 jing1/re4 .",
-      "de": "Hamburg ist nicht so heiß wie Peking.",
-      "of": "h3-l37-s33"
-    },
-    {
       "id": "h3-l37-s34",
       "zh": "爸爸是北方人，妈妈是南方人，过节的习惯不同。",
       "words": [
@@ -30510,21 +30235,6 @@
       "spoken": "de2 guo2/ren2/de5/xi2 guan4/gen1/zhong1 guo2/ren2/bu4 tong2 .",
       "de": "Die Gewohnheiten der Deutschen sind anders als die der Chinesen.",
       "of": "h3-l37-s36"
-    },
-    {
-      "id": "h3-l37-v18",
-      "zh": "中国的节日我都喜欢。",
-      "words": [
-        "中国|zhong1 guo2",
-        "的|de5",
-        "节日|jie2 ri4",
-        "我|wo3",
-        "都|dou1",
-        "喜欢|xi3 huan5"
-      ],
-      "spoken": "zhong1 guo2/de5/jie2 ri4/wo3/dou1/xi3 huan5 .",
-      "de": "Die chinesischen Feste mag ich alle.",
-      "of": "h3-l37-s37"
     },
     {
       "id": "h3-l37-v19",
@@ -31169,21 +30879,6 @@
       "de": "Lenas Chinesisch ist sehr gut, und Xinyis Vater freut sich für sie."
     },
     {
-      "id": "h3-l38-v04",
-      "zh": "大家坐在外面吃月饼。",
-      "words": [
-        "大家|da4 jia1",
-        "坐|zuo4",
-        "在|zai4",
-        "外面|wai4 mian4",
-        "吃|chi1",
-        "月饼|yue4 bing5"
-      ],
-      "spoken": "da4 jia1/zuo4/zai4/wai4 mian5/chi1/yue4 bing5 .",
-      "de": "Alle sitzen draußen und essen Mondkuchen.",
-      "of": "h3-l38-s30"
-    },
-    {
       "id": "h3-l38-v12",
       "zh": "后来，大家又喝了一些茶。",
       "words": [
@@ -31212,8 +30907,7 @@
         "聊天儿|liao2 tian1 r5"
       ],
       "spoken": "ye2 ye5/he2/nai3 nai5/zuo4/zai4/wai4 mian5/liao2 tian1 r5 .",
-      "de": "Opa und Oma sitzen draußen und unterhalten sich.",
-      "of": "h3-l38-s30"
+      "de": "Opa und Oma sitzen draußen und unterhalten sich."
     },
     {
       "id": "h3-l38-v14",
@@ -31606,7 +31300,7 @@
       ],
       "spoken": "ni3/hui4/da2/yu3 mao2 qiu2/ma5 ?",
       "de": "Kannst du Badminton spielen?",
-      "of": "h3-l39-s16"
+      "of": "h3-l39-s19"
     },
     {
       "id": "h3-l39-v09",
@@ -31620,7 +31314,7 @@
       ],
       "spoken": "xin1 yi2/bu2/hui4/da2/wang3 qiu2 .",
       "de": "Xinyi kann nicht Tennis spielen.",
-      "of": "h3-l39-s19"
+      "of": "h3-l39-s16"
     },
     {
       "id": "h3-l39-v10",
@@ -32619,7 +32313,7 @@
       ],
       "spoken": "hao4 ran2/de5/jiao3/hai2/teng2/ma5 ?",
       "de": "Tut Haoran der Fuß noch weh?",
-      "of": "h3-l40-s25"
+      "of": "h3-l40-s14"
     },
     {
       "id": "h3-l40-v10",
@@ -32876,7 +32570,7 @@
       ],
       "spoken": "ni3/de5/tui2/zen3 me5/le5 ?",
       "de": "Was ist mit deinem Bein?",
-      "of": "h3-l40-s35"
+      "of": "h3-l40-s25"
     },
     {
       "id": "h3-l40-v14",
@@ -33495,21 +33189,6 @@
       "of": "h3-l41-s24"
     },
     {
-      "id": "h3-l41-v13",
-      "zh": "那个女生一直在笑。",
-      "words": [
-        "那|na4",
-        "个|ge4",
-        "女生|nv3 sheng1",
-        "一直|yi4 zhi2",
-        "在|zai4",
-        "笑|xiao4"
-      ],
-      "spoken": "na4/ge5/nv3 sheng1/yi4 zhi2/zai4/xiao4 .",
-      "de": "Die Studentin lacht die ganze Zeit.",
-      "of": "h3-l41-s25"
-    },
-    {
       "id": "h3-l41-v14",
       "zh": "欣怡跑步跑了三年了。",
       "words": [
@@ -33783,21 +33462,6 @@
       ],
       "spoken": "xin1 yi2/zhan4/zai4/qiu2 chang3/wai4 mian5/kan4 .",
       "de": "Xinyi steht am Spielfeld und schaut zu.",
-      "of": "h3-l41-s33"
-    },
-    {
-      "id": "h3-l41-v20",
-      "zh": "欣怡站在门口等丽娜。",
-      "words": [
-        "欣怡|xin1 yi2",
-        "站|zhan4",
-        "在|zai4",
-        "门口|men2 kou3",
-        "等|deng3",
-        "丽娜|li4 na4"
-      ],
-      "spoken": "xin1 yi2/zhan4/zai4/men2 kou2/deng3/li4 na4 .",
-      "de": "Xinyi steht am Eingang und wartet auf Lena.",
       "of": "h3-l41-s33"
     },
     {
@@ -34706,8 +34370,7 @@
         "开心|kai1 xin1"
       ],
       "spoken": "hao4 ran2/mei2/can1 jia1/bi3 sai4 , ke3 shi4/ta1/ye2/hen3/kai1 xin1 .",
-      "de": "Haoran hat nicht mitgemacht, aber er freut sich auch.",
-      "of": "h3-l42-s32"
+      "de": "Haoran hat nicht mitgemacht, aber er freut sich auch."
     },
     {
       "id": "h3-l43-s01",
@@ -35354,7 +35017,7 @@
       ],
       "spoken": "da4 xiong2 mao1/ni3 men5/kan4/dao4/le5/ma5 ?",
       "de": "Habt ihr die Pandas gesehen?",
-      "of": "h3-l43-s31"
+      "of": "h3-l43-s29"
     },
     {
       "id": "h3-l43-v11",
@@ -35522,7 +35185,7 @@
       ],
       "spoken": "qiu1 tian1/de5/shui2 guo2/hen3/pian2 yi5 .",
       "de": "Im Herbst ist das Obst sehr billig.",
-      "of": "h3-l44-s07"
+      "of": "h3-l44-s06"
     },
     {
       "id": "h3-l44-s08",
@@ -35809,7 +35472,7 @@
       ],
       "spoken": "shan1/shang4/you3/dong4 wu4/ma5 ?",
       "de": "Gibt es auf dem Berg Tiere?",
-      "of": "h3-l44-s19"
+      "of": "h3-l44-s17"
     },
     {
       "id": "h3-l44-s22",
@@ -36484,24 +36147,6 @@
         "每天早上爷爷都看报纸。",
         "每天爷爷早上都看报纸。"
       ]
-    },
-    {
-      "id": "h3-l45-v03",
-      "zh": "以前很多人骑自行车。",
-      "words": [
-        "以前|yi3 qian2",
-        "很|hen3",
-        "多|duo1",
-        "人|ren2",
-        "骑|qi2",
-        "自行车|zi4 xing2 che1"
-      ],
-      "spoken": "yi3 qian2/hen3/duo1/ren2/qi2/zi4 xing2 che1 .",
-      "de": "Früher sind viele Leute Rad gefahren.",
-      "alt": [
-        "很多人以前骑自行车。"
-      ],
-      "of": "h3-l45-s16"
     },
     {
       "id": "h3-l45-v07",
@@ -37199,7 +36844,7 @@
       ],
       "spoken": "ma1 ma5/shuo1 , ta1/ye3/yao4/gei2/wo3/ji4/zhao4 pian4 .",
       "de": "Mama sagt, sie will mir auch Fotos schicken.",
-      "of": "h3-l46-s17"
+      "of": "h3-l46-s12"
     },
     {
       "id": "h3-l46-v08",
@@ -37885,23 +37530,6 @@
       "of": "h3-l47-s31"
     },
     {
-      "id": "h3-l47-v13",
-      "zh": "你的伞在这儿，别忘了。",
-      "words": [
-        "你|ni3",
-        "的|de5",
-        "伞|san3",
-        "在|zai4",
-        "这儿|zhe4 r5",
-        "别|bie2",
-        "忘|wang4",
-        "了|le5"
-      ],
-      "spoken": "ni3/de5/san3/zai4/zhe4 r5 , bie2/wang4/le5 .",
-      "de": "Dein Schirm ist hier, vergiss ihn nicht.",
-      "of": "h3-l47-s32"
-    },
-    {
       "id": "h3-l47-v14",
       "zh": "他总不吃早饭，所以上午常常很累。",
       "words": [
@@ -38472,23 +38100,6 @@
       "spoken": "zhao4 gu4/hai2 zi5/shi4/hen3/lei4/de5 .",
       "de": "Kinder zu betreuen ist wirklich anstrengend.",
       "of": "h3-l48-s24"
-    },
-    {
-      "id": "h3-l48-v15",
-      "zh": "这个节目是一定要看的。",
-      "words": [
-        "这|zhe4",
-        "个|ge4",
-        "节目|jie2 mu4",
-        "是|shi4",
-        "一定|yi2 ding4",
-        "要|yao4",
-        "看|kan4",
-        "的|de5"
-      ],
-      "spoken": "zhe4/ge5/jie2 mu4/shi4/yi2 ding4/yao4/kan4/de5 .",
-      "de": "Diesen Programmpunkt muss man unbedingt sehen.",
-      "of": "h3-l48-s25"
     },
     {
       "id": "h3-l48-s26",
@@ -40100,8 +39711,7 @@
         "好吃|hao3 chi1"
       ],
       "spoken": "zai4/hao4 ran2/kan4 lai2 , bao1 zi5/bi2/jiao3 zi5/hao3 chi1 .",
-      "de": "Haoran findet Baozi leckerer als Jiaozi.",
-      "of": "h3-l50-s32"
+      "de": "Haoran findet Baozi leckerer als Jiaozi."
     },
     {
       "id": "h3-l50-s34",

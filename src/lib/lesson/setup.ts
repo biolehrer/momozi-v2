@@ -7,6 +7,7 @@ import {
   insertKind,
   introducedSentencesOf,
   isContrastCard,
+  kinIndex,
   knownBefore,
   newWordsOf,
   partsOf,
@@ -133,24 +134,70 @@ function variantsOfCourse(c: CourseIndex): Map<string, VariantRef[]> {
   return index
 }
 
+/** Stellvertreter je Satz, einmal je Pfad aufbereitet (kinIndex) */
+const kinIndexes = new WeakMap<readonly PathLesson[], Map<string, VariantRef[]>>()
+const freshSets = new WeakMap<object, Set<string>>()
+/** Alle bunten Sätze des Kurses */
+function freshOfCourse(c: CourseIndex): Set<string> {
+  let set = freshSets.get(c.path)
+  if (!set) freshSets.set(c.path, (set = new Set(c.path.flatMap((l) => partsOf(l).flatMap((p) => p.fresh)))))
+  return set
+}
+
+function kinOfCourse(c: CourseIndex): Map<string, VariantRef[]> {
+  let index = kinIndexes.get(c.path)
+  if (!index)
+    kinIndexes.set(
+      c.path,
+      (index = kinIndex(
+        c.path,
+        (id) => c.sentences.get(id),
+        (g) => c.grammar.get(g)?.examples,
+        (g) => c.practice?.get(g),
+        (k) => !!c.names?.has(k),
+      )),
+    )
+  return index
+}
+
+/** Jede wievielte Wiederholung eines Satzes er selbst kommt, wenn er Abwandlungen oder Stellvertreter hat */
+export const OWN_TURN = 3
+
+/** feste Verschiebung je Satz, damit Sätze mit denselben Stellvertretern nicht alle denselben zuerst nehmen */
+function spread(id: string): number {
+  let h = 0
+  for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0
+  return h
+}
+
 /**
- * Abwandlungen im Wechsel mit ihrem Satz (PlanContext.rotate): Wird ein Satz wiederholt, kommt der Reihe nach er selbst
- * oder eine seiner Abwandlungen, die man bis zum Teil `part` der Lektion an Stelle `lesson` erreicht hat. Weiter
- * rückt der Wechsel mit jeder Runde, in der man den Satz geübt hat (MemoryItem.seen; eine Abwandlung zählt für ihren
- * Satz). Ohne Abwandlungen im Kurs: keiner.
+ * Abwechslung beim Wiederholen (PlanContext.rotate): Wird ein Satz wiederholt, kommt jedes OWN_TURN-te Mal er selbst,
+ * sonst eine seiner Abwandlungen oder einer seiner Stellvertreter (kinIndex: andere gelernte Sätze mit seinem Lernwort
+ * oder seiner Regel, auch bunte Sätze), soweit man sie bis zum Teil `part` der Lektion an Stelle `lesson` erreicht hat;
+ * was am längsten nicht geübt wurde, zuerst. Im Teil einer neuen Lektion (`part` ab 0) treten von den Stellvertretern
+ * nur bunte Sätze an. Weiter rückt der Wechsel mit jeder Runde, in der man den Satz geübt hat (MemoryItem.seen; was an
+ * seiner Stelle kommt, zählt für ihn). Steht `lesson` für die nächste offene Lektion, ist `part` -1: Aus ihr kennt man
+ * noch nichts. Ohne Abwandlungen und Stellvertreter im Kurs: keiner.
  */
 export function variantRotation(c: CourseIndex, items: readonly MemoryItem[], lesson: number, part = Infinity): PlanContext['rotate'] {
-  const index = variantsOfCourse(c)
-  if (!index.size) return undefined
+  const variants = variantsOfCourse(c)
+  const kin = kinOfCourse(c)
+  if (!variants.size && !kin.size) return undefined
   const seen = new Map(items.map((i) => [i.id, i.seen]))
+  const last = new Map(items.map((i) => [i.id, i.last]))
+  // im Teil einer neuen Lektion nur bunte Sätze als Stellvertreter: Lern- und Übungssätze kommen dort ohnehin oft
+  const fresh = part >= 0 && part !== Infinity ? freshOfCourse(c) : undefined
   return (id, used) => {
-    const options = [id, ...variantsReached(index.get(id), lesson, part)].filter((x) => c.sentences.has(x))
-    const start = (seen.get(sentenceItem(id)) ?? 0) % options.length
-    for (let k = 0; k < options.length; k++) {
-      const x = options[(start + k) % options.length]
-      if (!used.has(x)) return x
-    }
-    return id
+    const kinIds = variantsReached(kin.get(id), lesson, part).filter((x) => !fresh || fresh.has(x))
+    const others = [...new Set([...variantsReached(variants.get(id), lesson, part), ...kinIds])].filter((x) => x !== id && c.sentences.has(x))
+    if (!others.length) return id
+    const k = seen.get(sentenceItem(id)) ?? 0
+    const start = (spread(id) + k - Math.floor(k / OWN_TURN)) % others.length
+    // am längsten nicht geübte Stellvertreter zuerst (Abwandlungen und bunte Sätze haben keine eigene Karte und stehen vorn)
+    const ago = (x: string) => last.get(sentenceItem(x)) ?? 0
+    const turn = [...others.slice(start), ...others.slice(0, start)].sort((a, b) => ago(a) - ago(b))
+    const options = k % OWN_TURN === 0 ? [id, ...turn] : [...turn, id]
+    return options.find((x) => !used.has(x)) ?? id
   }
 }
 
@@ -395,7 +442,7 @@ export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], 
   const pool = [...new Set([...sentences, ...[...sentencesBefore(c.path, reached)].reverse()])]
   const ctx = context(c, knownBefore(c.path, reached), words, pool, last.level, audio, rng)
   ctx.weakForm = weakForms(items)
-  ctx.rotate = variantRotation(c, items, reached)
+  ctx.rotate = variantRotation(c, items, reached, -1)
   const grammar = lessons.flatMap((l) => sentencesByGrammar(l, (id) => c.grammar.get(id)?.examples).groups.map((g) => g.sentences))
   const plan = planTraining({ grammar: grammar.filter((g) => g.length), sentences, words }, ctx)
   return withSilent(addContrasts(plan, pickContrasts(contrastCards(c, lessons), ctx)), ctx)
@@ -417,7 +464,7 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
   const level = c.path[Math.min(reached, c.path.length - 1)]?.level ?? 1
   const ctx = context(c, known, set.words, sentences.reverse(), level, audio, rng)
   ctx.weakForm = weakForms(usable)
-  ctx.rotate = variantRotation(c, usable, reached)
+  ctx.rotate = variantRotation(c, usable, reached, -1)
   // Wörter, die zuletzt beim Nachsprechen schwerfielen, kommen dazu (vorn, damit sie sicher drankommen)
   const speakWeak = usable
     .filter((i) => isWord(i.id) && (i.weak?.[SPEAK_FORM] ?? 0) >= SPEAK_WEAK)
@@ -491,7 +538,7 @@ export function planForMastery(c: CourseIndex, unitId: string, items: readonly M
   const sentences = shuffle([...new Set(lessons.flatMap(introducedSentencesOf))], rng)
   const pool = [...new Set([...sentences, ...[...sentencesBefore(c.path, end)].reverse()])]
   const ctx = context(c, knownBefore(c.path, end), words, pool, lessons[0].level, audio, rng)
-  ctx.rotate = variantRotation(c, items, end)
+  ctx.rotate = variantRotation(c, items, end, -1)
   // Gegenüberstellungen der Einheit kommen dazu (die Prüfung wird damit um sie länger)
   return addContrasts(planMastery({ words, sentences }, ctx, MASTERY_SIZE, MASTERY_WORDS), pickContrasts(contrastCards(c, lessons), ctx))
 }

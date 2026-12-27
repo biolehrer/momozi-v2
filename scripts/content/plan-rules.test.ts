@@ -44,12 +44,12 @@ describe('Bilden am Stück', () => {
 })
 
 describe('Abwandlungen im Teil', () => {
-  it('jede Abwandlung des Teils kommt dran, in welcher Form auch immer; sonst werden die fehlenden genannt', () => {
+  it('jede Abwandlung und jeder bunte Satz des Teils kommt dran, in welcher Form auch immer; sonst werden die fehlenden genannt', () => {
     expect(variantProblem([t('s2'), b('v1'), t('v2')], ['v1', 'v2'])).toBeNull()
     expect(variantProblem([t('s2'), g('v1')], [])).toBeNull()
     expect(variantProblem([t('s2'), b('v1')], ['v1', 'v2'])).toBe(
-      'Abwandlung „v2“ kommt nicht dran, die Richtzeit des Teils reicht nicht: weniger Abwandlungen oder in einen späteren Teil',
+      'Satz „v2“ (Abwandlung oder bunter Satz) kommt nicht dran, die Richtzeit des Teils reicht nicht: weniger davon oder in einen späteren Teil',
     )
-    expect(variantProblem([t('s2'), g('v1')], ['v1', 'v2'])).toMatch(/^Abwandlungen „v1“, „v2“ kommen nicht dran/)
+    expect(variantProblem([t('s2'), g('v1')], ['v1', 'v2'])).toMatch(/^Sätze „v1“, „v2“ \(Abwandlungen oder bunte Sätze\) kommen nicht dran/)
   })
 })
