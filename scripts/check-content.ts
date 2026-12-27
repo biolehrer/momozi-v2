@@ -15,7 +15,9 @@ import { checkComplete } from './content/ergaenzen-rules.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkLevelIds, LEVEL_ID_FILES } from './content/level-id-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
-import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
+import { checkTimeOrders } from './content/order-rules.ts'
+import { ORDER_EXCEPTIONS } from '../src/lib/lesson/order-exceptions.ts'
+import { acceptedOrders } from '../src/lib/lesson/time-order.ts'
 import { checkWordParts } from './content/parts-rules.ts'
 import { checkInfer } from './content/infer-rules.ts'
 import { checkUsageAcrossLevels, checkWordUsage } from './content/usage-rules.ts'
@@ -246,18 +248,17 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/ergaenzen\.json$/.test(f)
   })
 
 // Wortstellung beim Satzbau (Regeln: scripts/content/order-rules.ts): Wo Zeitangabe und Subjekt die Plätze tauschen
-// können, stehen beide Stellungen unter `alt`, oder order-exceptions.json begründet, warum nicht
-const ORDER_EXCEPTIONS = 'scripts/content/order-exceptions.json'
+// können, nimmt die App beide Stellungen an, außer src/lib/lesson/order-exceptions.ts begründet, warum nicht
 section('Satzbau: Zeitangabe vor oder nach dem Subjekt', () => {
   const sentences = files
     .filter((f) => /^content\/hsk\d+\/sentences\.json$/.test(f))
     .flatMap((f) => readJson<{ sentences?: Sentence[] }>(f).sentences ?? [])
   const extra = files.includes(EXTRA) ? (readJson<{ words?: { s?: string; k?: string }[] }>(EXTRA).words ?? []) : []
   const names = new Set(extra.filter((w) => w.k === 'name').map((w) => w.s))
-  const exceptions = fs.existsSync(path.join(ROOT, ORDER_EXCEPTIONS)) ? readJson<OrderExceptions>(ORDER_EXCEPTIONS) : {}
-  const problems = checkTimeOrders(sentences, (h) => names.has(h), exceptions)
-  const withAlt = sentences.filter((s) => s.alt?.length).length
-  return { summary: `${sentences.length} Sätze, ${withAlt} mit weiterer Wortstellung`, problems }
+  const isName = (h: string) => names.has(h)
+  const problems = checkTimeOrders(sentences, isName, ORDER_EXCEPTIONS)
+  const withOrder = sentences.filter((s) => s.alt?.length || acceptedOrders(s, isName).length).length
+  return { summary: `${sentences.length} Sätze, ${withOrder} mit weiterer Wortstellung`, problems }
 })
 
 // Satzbau in jeder Runde (Regeln: scripts/content/plan-rules.ts): die Planung der App mit den echten Lerninhalten

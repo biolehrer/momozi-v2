@@ -364,9 +364,9 @@ Sie haben keine eigene Karte in der Lernkartei. In ihrem Teil kommen sie je einm
 
 Wann etwas geschieht (早上, 明天, 今年, 八点, 星期天 …), steht vor dem Verb, direkt nach dem Subjekt oder vor ihm am Anfang des Satzteils. 我早上喝茶。 und 早上我喝茶。 sind beide richtig (HSK-Lehrplan 2025, Stufe 1, Nr. 40; Grammatikkarte h1-g39; ebenso Chinese Grammar Wiki, „Time words and word order“, und Li/Thompson, *Mandarin Chinese*, Kapitel zu Zeitangaben). Bei mehreren Zeitangaben darf auch nur die größere vorn stehen (早上我七点起床。, 每天我八点上班。); die Reihenfolge der Zeitangaben selbst bleibt (早上七点, nie 七点早上).
 
-- Ein Satz, in dem Zeitangabe und Subjekt so tauschen können, führt jede dieser Stellungen unter `alt`, sonst würde der Satzbau richtiges Chinesisch als falsch werten. `src/lib/lesson/time-order.ts` findet die Stellen (Subjekt: Pronomen, Name oder Personenwort wie 我妈妈, 王老师; Zeit: Zeitwörter, Uhrzeiten, Wochentage, Daten, 每天).
+- Wo Zeitangabe und Subjekt so tauschen können, nimmt die App beim Satzbau und beim Tippen jede dieser Stellungen von selbst als richtig an, auch ohne Eintrag unter `alt` (`acceptedOrders` in `src/lib/lesson/time-order.ts`). Die Datei findet die Stellen (Subjekt: Pronomen, Name oder Personenwort wie 我妈妈, 王老师, 小周, 高老师; Zeit: Zeitwörter bis HSK 5 wie 年初, 小时候, 当时, Uhrzeiten, Wochentage, Daten, 每天, dazu ein folgendes 的时候; 明年春节 bleibt eine Angabe).
 - Fragewörter bleiben an ihrem Platz: 你几点起床？ hat keine zweite Stellung, bei 你晚上几点睡觉？ darf nur 晚上 nach vorn.
-- Passt eine gefundene Stellung im Einzelfall nicht, steht sie mit Begründung in `scripts/content/order-exceptions.json` (bisher: wenn die Uhrzeit die erfragte neue Information ist, etwa vor 你呢, oder wenn ein zweiter Satzteil mit 她 das Thema fortführt).
+- Passt eine gefundene Stellung im Einzelfall nicht, steht sie mit Begründung in `src/lib/lesson/order-exceptions.ts` (bisher: wenn die Uhrzeit die erfragte neue Information ist, etwa vor 你呢, oder wenn ein zweiter Satzteil mit 她 das Thema fortführt).
 - Nicht verschoben werden Zeitangaben, die selbst Thema oder Subjekt sind (今天星期六, 今天很冷, 今天天气很好), Zeitspannen (一个星期) und Adverbien wie 很早.
 
 ## grammar.json
@@ -750,7 +750,7 @@ Ein Hinweis kommt bei seinem ersten Anlass, nie zwei auf einmal und nie mitten i
 | Abschnitt | Prüfung | Was |
 | --- | --- | --- |
 | Lernpfad | `course-rules.ts`, `rules.ts` | Lektionen, Sätze, Grammatik, Zusatzwörter, Knoten, Texte und Aufgaben |
-| Satzbau: Zeitangabe vor oder nach dem Subjekt | `order-rules.ts` | jede gefundene Stellung steht unter `alt` oder begründet in `order-exceptions.json` |
+| Satzbau: Zeitangabe vor oder nach dem Subjekt | `order-rules.ts` | die Ausnahmen in `order-exceptions.ts` passen zu Satz und Stellung und sind begründet |
 | Satzbau in den Runden | `plan-rules.ts` | plant alle Runden wie die App und prüft, wann und wie gebaut wird |
 | Übungsteile | `part-rules.ts` | Grenzen je Teil (Abschnitt „Übungsteile“) |
 | Umfang der Texte | `text-shape-rules.ts` | Länge, Absätze, Aufgaben und Fragen auf Chinesisch je Stufe (Abschnitt „Wie lang ein Text ist“) |

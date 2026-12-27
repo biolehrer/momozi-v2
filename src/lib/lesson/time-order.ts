@@ -3,21 +3,26 @@
 // (HSK-Lehrplan 2025, Stufe 1, Nr. 40; Grammatikkarte h1-g39). Bei mehreren Zeitangaben darf auch nur die größere vorn
 // stehen: 早上我七点起床。
 //
-// Diese Datei findet solche Stellen in einem Satz. Sie entscheidet nichts allein: Was beim Satzbau als richtig gilt,
-// steht in den Lerninhalten unter `alt`. Die Inhaltsprüfung verlangt, dass jede gefundene Stellung dort steht oder in
-// scripts/content/order-exceptions.json begründet fehlt, und die Rückmeldung beim Satzbau nennt bei einer solchen
-// Stellung den Grund. Fragewörter (几点, 什么时候) bleiben an ihrem Platz; nur eine Zeitangabe davor wandert mit
-// (你晚上几点睡觉 → 晚上你几点睡觉). Reine Rechenlogik ohne Svelte-Zustand.
+// Diese Datei findet solche Stellen in einem Satz. Beim Satzbau und beim Tippen zählt jede gefundene Stellung als
+// richtig (acceptedOrders), auch ohne Eintrag unter `alt`, außer sie steht mit Begründung in order-exceptions.ts; die
+// Rückmeldung nennt dann den Grund. So bleibt richtiges Chinesisch auch in Sätzen richtig, bei deren Schreiben
+// niemand an die zweite Stellung gedacht hat. Fragewörter (几点, 什么时候) bleiben an ihrem Platz; nur eine Zeitangabe
+// davor wandert mit (你晚上几点睡觉 → 晚上你几点睡觉). Reine Rechenlogik ohne Svelte-Zustand.
 import type { Sentence } from '../content.ts'
 import { plainHanzi } from '../sentence.ts'
 import { clausesOf, punctuationOf } from './answer.ts'
 import { PRONOUNS } from './distractors.ts'
+import { ORDER_EXCEPTIONS } from './order-exceptions.ts'
 
 /** Zeitwörter, die allein eine Zeitangabe sind (Zeichen); zusammengesetzte Angaben wie 八点 oder 星期一 erkennt timeBlock */
 export const TIME_WORDS: ReadonlySet<string> = new Set([
   ...['今天', '明天', '昨天', '前天', '后天', '今年', '明年', '去年', '前年', '后年', '今晚'],
   ...['早上', '上午', '中午', '下午', '晚上', '白天', '现在', '周末', '星期日', '星期天', '每天'],
   ...['刚才', '最近', '平时', '以前', '以后', '春天', '夏天', '秋天', '冬天'],
+  // ab HSK 2: Tageszeiten, Abschnitte im Jahr, Zeiträume und Rückblicke (年初我… / 我年初…)
+  ...['早晨', '清晨', '傍晚', '凌晨', '半夜', '夜里', '深夜', '今早', '昨晚', '明早', '当天', '那天', '第二天'],
+  ...['年初', '年底', '年末', '月初', '月底', '元旦', '春节', '假期', '寒假', '暑假', '这几天', '前几天'],
+  ...['当时', '那时', '那时候', '小时候', '后来', '当年', '目前', '如今', '将来', '今后', '近来', '近期', '平常', '改天'],
 ])
 
 /** Wörter für Personen, die (auch nach einem Pronomen: 我妈妈, 王老师) Subjekt sein können (Zeichen) */
@@ -25,7 +30,15 @@ export const PERSON_WORDS: ReadonlySet<string> = new Set([
   ...['妈妈', '爸爸', '哥哥', '姐姐', '弟弟', '妹妹', '儿子', '女儿', '爷爷', '奶奶', '叔叔', '阿姨', '丈夫', '妻子'],
   ...['孩子', '朋友', '男朋友', '女朋友', '小朋友', '家人', '老师', '同学', '同学们', '同事', '学生', '大学生'],
   ...['中学生', '小学生', '医生', '先生', '小姐', '女士', '服务员', '司机', '经理'],
+  ...['大家', '大妈', '大爷', '教授', '大夫', '主任', '师傅', '老板', '校长', '邻居', '护士', '记者'],
 ])
+
+/** Familiennamen, die nur mit Anrede (高老师) oder mit 小/老 davor (小周, 老李) ein Subjekt sind, allein nicht (高 = groß) */
+const SURNAMES: ReadonlySet<string> = new Set(['高', '白', '张', '周', '常', '马', '赵', '黄', '孙', '林'])
+
+/** Jahre und was in ihnen liegt (明年 + 春节): zusammen eine Zeitangabe */
+const YEARS = new Set(['今年', '明年', '去年', '前年', '后年'])
+const YEAR_PARTS = new Set(['春节', '元旦', '寒假', '暑假', '年初', '年底', '年末', '假期'])
 
 const NUMBER = new Set([...'零一二三四五六七八九十百两'])
 /** Fragewörter: Eine Zeitangabe, die fragt (几点, 什么时候, 星期几), bleibt an ihrem Platz */
@@ -41,7 +54,13 @@ function timeUnits(c: readonly string[], i: number): number[] {
   }
   while (j < c.length) {
     const t = c[j]
-    if (TIME_WORDS.has(t)) j++
+    if (TIME_WORDS.has(t)) {
+      j++
+      // 明年春节, 去年年底: ein Zeitpunkt, nicht zwei Angaben (丽娜明年春节… ja, 明年丽娜春节… nicht)
+      if (YEARS.has(t) && YEAR_PARTS.has(c[j])) j++
+      // 年初的时候: ein folgendes 的时候 gehört zur Zeitangabe
+      if (c[j] === '的' && c[j + 1] === '时候') j += 2
+    }
     else if (t === '每' && ['天', '年', '周'].includes(c[j + 1])) j += 2
     else if (t === '每' && c[j + 1] === '个' && ['星期', '月'].includes(c[j + 2])) j += 3
     else if (['上', '下', '这'].includes(t) && c[j + 1] === '个' && ['星期', '月', '周末'].includes(c[j + 2])) j += 3
@@ -73,6 +92,8 @@ function timeUnits(c: readonly string[], i: number): number[] {
 function subjectLength(c: readonly string[], i: number, isName: (hanzi: string) => boolean): number {
   let j = i
   if (j < c.length && (PRONOUNS.has(c[j]) || isName(c[j]))) j++
+  else if ((c[j] === '小' || c[j] === '老') && (isName(c[j + 1] ?? '') || SURNAMES.has(c[j + 1]))) j += 2
+  else if (SURNAMES.has(c[j]) && PERSON_WORDS.has(c[j + 1])) j++
   while (j < c.length && PERSON_WORDS.has(c[j])) j++
   return j - i
 }
@@ -146,7 +167,24 @@ export function timeOrders(s: Pick<Sentence, 'zh' | 'words'>, isName: (hanzi: st
   return out
 }
 
+/** Stellungen, die bewusst nicht als richtig gelten: Satz-ID → Stellung (mit Satzzeichen) → Begründung */
+export type OrderExceptions = Record<string, Record<string, string> | string>
+
+/**
+ * Stellungen aus timeOrders, die beim Satzbau als richtig gelten: alle außer denen, die `exceptions` für diesen Satz
+ * begründet ausschließt (Standard: order-exceptions.ts)
+ */
+export function acceptedOrders(
+  s: Pick<Sentence, 'zh' | 'words'> & { id?: string },
+  isName?: (hanzi: string) => boolean,
+  exceptions: OrderExceptions = ORDER_EXCEPTIONS,
+): string[] {
+  const skip = s.id ? exceptions[s.id] : undefined
+  const own = timeOrders(s, isName)
+  return typeof skip === 'object' ? own.filter((t) => typeof skip[t] !== 'string') : own
+}
+
 /** Ist die gebaute Antwort (Zeichen ohne Satzzeichen) eine solche Stellung? Für den Grund in der Rückmeldung */
-export function isTimeOrder(s: Pick<Sentence, 'zh' | 'words'>, answer: string, isName?: (hanzi: string) => boolean): boolean {
-  return timeOrders(s, isName).some((t) => plainHanzi(t) === answer)
+export function isTimeOrder(s: Pick<Sentence, 'zh' | 'words'> & { id?: string }, answer: string, isName?: (hanzi: string) => boolean): boolean {
+  return acceptedOrders(s, isName).some((t) => plainHanzi(t) === answer)
 }

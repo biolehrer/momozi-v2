@@ -174,7 +174,7 @@
 
   /** Satz: wie beim Satzbau gewertet; bei einer anderen richtigen Wortstellung mit Grund und Markierung */
   function finishSentence(s: Sentence, answer: string) {
-    const res = answer ? checkBuild(s, [{ s: answer }], isAddress) : false
+    const res = answer ? checkBuild(s, [{ s: answer }], isAddress, false, (h) => nameHanzi.has(h)) : false
     result = res === false ? 'wrong' : res === 'exact' ? 'right' : 'alt'
     answerCue(res !== false)
     if (res !== 'alt' && res !== 'anrede') return onresult(res !== false, { typed: answer })
