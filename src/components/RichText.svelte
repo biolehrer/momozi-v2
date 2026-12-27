@@ -10,6 +10,9 @@
   // `pinyin` je Wort (Pinyin-Stufe ab HSK 3, lib/pinyin/pinyin-mode.ts): Pinyin nur über den Wörtern, die es zeigen; ein
   // Wort, dessen Schlüssel sich nicht bestimmen lässt, zeigt es. Pinyin in Klammern entfällt nur, wenn die Stelle davor
   // ganz mit Pinyin dasteht.
+  // `overhang`: Pinyin je Wort als eine Zeile über den Zeichen, die die Zeichen nicht verbreitert und an den Seiten
+  // überstehen darf (Beispielsatz auf der Karte „Neues Wort“: alle Zeichen gleich breit). Steht in Sätzen, in denen nur
+  // einzelne Wörter Pinyin zeigen; über jedem Wort würden sich die Silben nebeneinander berühren.
   // `mark`: diese Zeichenfolge ist, wo sie als eigenes Wort dasteht, rot unterstrichen (das Wort im Beispielsatz zu einem
   // Wort); die Zerlegung des Satzes bleibt dabei dieselbe.
   import { numSyllableToMarked } from '../lib/pinyin/pinyin'
@@ -20,7 +23,13 @@
   import { isHanChar, wordKeyOf, zhTextParts, type ZhChar, type ZhReader } from '../lib/zh-text'
   import { showsPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
 
-  let { text, reader, pinyin = false, mark }: { text: string; reader?: ZhReader; pinyin?: PinyinShow; mark?: string } = $props()
+  let {
+    text,
+    reader,
+    pinyin = false,
+    mark,
+    overhang = false,
+  }: { text: string; reader?: ZhReader; pinyin?: PinyinShow; mark?: string; overhang?: boolean } = $props()
 
   /** Silben braucht es für das Pinyin über den Zeichen und für die Tonfarben, die Zerlegung auch für `mark` */
   const parts = $derived(zhTextParts(text, pinyin || app.settings.toneColors || mark ? reader : undefined))
@@ -33,6 +42,30 @@
     const key = reader ? wordKeyOf(w, reader) : undefined
     return !key || showsPinyin(pinyin, key)
   }
+  /**
+   * overhang: Stehen zwei Wörter mit Pinyin nebeneinander, bekommt das zweite so viel Abstand, dass sich ihre Silben
+   * nicht berühren; sonst bleibt alles dicht. Neu gemessen, wenn sich die Größe ändert (Schriftgröße, Zeilenumbruch).
+   */
+  function spread(el: HTMLElement) {
+    const fit = () => {
+      const words = [...el.querySelectorAll<HTMLElement>(':scope > .w')]
+      for (const w of words) w.style.marginLeft = ''
+      const over = (w: HTMLElement) => {
+        const py = w.querySelector<HTMLElement>(':scope > .wpy')
+        return py ? Math.max(0, (py.offsetWidth - w.offsetWidth) / 2) : -1
+      }
+      for (let i = 1; i < words.length; i++) {
+        const a = over(words[i - 1])
+        const b = over(words[i])
+        if (a >= 0 && b >= 0 && a + b > 0) words[i].style.marginLeft = `${a + b + 3}px`
+      }
+    }
+    fit()
+    const ro = new ResizeObserver(fit)
+    ro.observe(el)
+    void document.fonts?.ready.then(fit)
+    return () => ro.disconnect()
+  }
   /** Pinyin in Klammern an Stelle i: entfällt, wenn die Stelle davor schon ganz mit Pinyin dasteht */
   const readingShown = (i: number): boolean => {
     const before = parts[i - 1]
@@ -42,10 +75,14 @@
 
 {#each parts as p, i (i)}{#if p.kind === 'de'}{p.text}{:else if p.kind === 'reading'}{#if readingShown(i)}{p.text}{/if}{:else if p.kind === 'zh'}<span
       class="zh-inline"
+      class:oh={overhang}
       lang="zh-Hans"
-      >{#if p.words}{#each p.words as w, j (j)}{@const tones = colored ? syllableColors(w.map((c) => c.syl)) : []}{@const py = shows(w)}{@const lines = py ? tipLines(w) : []}{@const mk = isMark(w)}{#if j}<wbr />{/if}{#snippet chars()}{#each w as c, k (k)}{#if c.syl && py}<ruby
+      {@attach overhang ? spread : undefined}
+      >{#if p.words}{#each p.words as w, j (j)}{@const tones = colored ? syllableColors(w.map((c) => c.syl)) : []}{@const py = shows(w)}{@const lines = py ? tipLines(w) : []}{@const mk = isMark(w)}{#if j}<wbr />{/if}{#snippet chars()}{#if overhang && py && w.some((c) => c.syl)}<span class="wpy" aria-hidden="true"
+                >{#each w as c, k (k)}{#if c.syl}<span class:shift={marked(c)}>{numSyllableToMarked(c.syl)}</span>{/if}{/each}</span
+              >{#each w as c, k (k)}<span class={toneClass(tones[k])} class:mk={mk && isHanChar(c.ch)}>{c.ch}</span>{/each}{:else}{#each w as c, k (k)}{#if c.syl && py}<ruby
                   ><span class={toneClass(tones[k])} class:mk={mk && isHanChar(c.ch)}>{c.ch}</span><rt class:shift={marked(c)}>{numSyllableToMarked(c.syl)}</rt></ruby
-                >{:else}<span class={toneClass(tones[k])} class:mk={mk && isHanChar(c.ch)}>{c.ch}</span>{/if}{/each}{/snippet}{#if lines.length}<span
+                >{:else}<span class={toneClass(tones[k])} class:mk={mk && isHanChar(c.ch)}>{c.ch}</span>{/if}{/each}{/if}{/snippet}{#if lines.length}<span
             class="w tip"
             role="button"
             tabindex="0"
@@ -64,6 +101,28 @@
   /* ein Wort bricht mit Pinyin nicht über zwei Zeilen; zwischen den Wörtern darf die Zeile umbrechen (wbr) */
   .w {
     white-space: nowrap;
+  }
+  /* overhang: Pinyin je Wort über den Zeichen, ohne sie zu verbreitern (steht über, wo es länger ist) */
+  .oh {
+    line-height: 2.1;
+  }
+  .oh .w {
+    position: relative;
+  }
+  .wpy {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 0.15em);
+    transform: translateX(-50%);
+    font-family: var(--font);
+    font-size: max(0.52em, 0.75rem);
+    line-height: 1;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .wpy .shift {
+    color: var(--shift);
+    font-weight: 600;
   }
   ruby {
     ruby-align: center;

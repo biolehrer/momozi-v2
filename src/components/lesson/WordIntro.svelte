@@ -120,9 +120,11 @@
   </div>
 </div>
 
-<!-- Beispielsatz: Satz in eigener Zeile mit Pinyin, die Übersetzung leise darunter, wie die Sätze der Gebrauchszeilen -->
+<!-- Beispielsatz: Satz in eigener Zeile mit Pinyin, die Übersetzung leise darunter, wie die Sätze der Gebrauchszeilen.
+     Das Pinyin steht je Wort über den Zeichen und darf überstehen (RichText overhang), sonst würden Wörter mit Pinyin
+     so breit wie ihr Pinyin und der Satz sähe gesperrt aus -->
 {#snippet example(e: WordExample)}<p class="usage">
-    <span class="usage-ex"><RichText text={e.zh} {reader} {pinyin} /><span class="usage-de">{e.de}</span></span>
+    <span class="usage-ex"><RichText text={e.zh} {reader} {pinyin} overhang /><span class="usage-de">{e.de}</span></span>
   </p>{/snippet}
 
 {#if usageOpen}
