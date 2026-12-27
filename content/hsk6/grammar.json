@@ -1,0 +1,113 @@
+{
+  "level": 6,
+  "grammar": [
+    {
+      "id": "h6-g001",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 412",
+      "title": "Die anderen, er, ich: 人家",
+      "summary": "人家 (rénjia) heißt „die anderen, andere Leute“. Oft meint es eine bestimmte Person, von der gerade die Rede ist, und klingt dann höflich oder ein wenig vorwurfsvoll: „der da, die da“. 这是人家的东西。 Das gehört jemand anderem.",
+      "explain": [
+        "Ohne Namen meint 人家 andere Leute im Allgemeinen: 人家都下班了 (rénjia dōu xiàbān le) „die anderen haben alle schon Feierabend“. Mit einem Namen dahinter zeigt es auf eine Person, oft als Vorbild: 你看人家小周 (nǐ kàn rénjia Xiǎo Zhōu) „schau dir Xiao Zhou an“. Steht die Person schon im Satz davor, ersetzt 人家 ein 他 oder 她: 我们得好好谢谢人家 (wǒmen děi hǎohǎo xièxie rénjia) „wir müssen ihm richtig danken“.",
+        "Im Gespräch kann 人家 auch „ich“ heißen. Das klingt schmollend oder verspielt, wie ein Kind, das sich beschwert: 人家还不想睡觉！ (rénjia hái bù xiǎng shuìjiào) „ich will aber noch nicht schlafen!“. Erwachsene sagen es so nur im Scherz oder unter guten Freunden."
+      ],
+      "patterns": [
+        {
+          "form": "人家 + Verb …",
+          "de": "die anderen …"
+        },
+        {
+          "form": "人家 + Name / 人家 + 的 + Nomen",
+          "de": "der, die da …; das von jemand anderem"
+        },
+        {
+          "form": "… 谢谢人家 / 问问人家",
+          "de": "ihm, ihr (der eben genannten Person)"
+        }
+      ],
+      "examples": [
+        "h6-l02-s27",
+        "h6-l02-s30",
+        "h6-l02-s31",
+        "h6-l02-s32"
+      ],
+      "pitfalls": [
+        "人家 (rénjia) mit leichtem Ton ist nicht dasselbe wie 人家 (rénjiā) mit erstem Ton: Das heißt „Haushalt, Familie“, etwa in 村里有几户人家 „im Dorf wohnen ein paar Familien“.",
+        "Als „ich“ ist 人家 nichts für ernste Gespräche: Im Büro oder bei Fremden sagt man 我."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g009",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Jahresfeier und Jahresprämie (年会, 年终奖)",
+      "summary": "Zum Jahresende feiern viele chinesische Firmen ein 年会 (niánhuì), eine Jahresfeier für alle Angestellten. Sie liegt meist zwischen dem Jahreswechsel und dem Frühlingsfest, oft in einem Hotel oder einem großen Restaurant.",
+      "explain": [
+        "Zum 年会 gehören ein gemeinsames Essen, eine Rede der Leitung und Ehrungen wie 年度优秀员工 (niándù yōuxiù yuángōng) „Mitarbeiter des Jahres“. Die Abteilungen üben dafür eigene Auftritte ein: Lieder, Tänze, kleine Sketche. Höhepunkt ist für viele die Verlosung, das 抽奖 (chōujiǎng).",
+        "Das 年终奖 (niánzhōngjiǎng) ist die Jahresprämie. Ob es sie gibt und wie hoch sie ist, entscheidet jede Firma selbst, oft nach dem Ergebnis des Jahres und der eigenen Leistung. Ausgezahlt wird sie meist vor dem Frühlingsfest, rechtzeitig für die Fahrt nach Hause und die roten Umschläge."
+      ],
+      "patterns": [
+        {
+          "form": "开年会 (kāi niánhuì)",
+          "de": "die Jahresfeier abhalten"
+        },
+        {
+          "form": "发年终奖 (fā niánzhōngjiǎng)",
+          "de": "die Jahresprämie auszahlen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g000",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 428",
+      "title": "Satzende: 啦, 嘛",
+      "summary": "啦 (la) und 嘛 (ma) stehen am Satzende und geben dem Satz eine Stimmung. 啦 ist aus 了 und 啊 (a) zusammengezogen: Es meldet, dass etwas geschehen oder erledigt ist, und klingt dabei lebhaft, froh oder ungeduldig. 我们到啦！ Wir sind da! 嘛 sagt „das ist doch klar“ oder „nun komm schon“. 他是新人嘛。 Er ist eben neu.",
+      "explain": [
+        "啦 steht dort, wo auch 了 stehen könnte, also nach einer Veränderung oder einem Abschluss: 下雪啦！ (xià xuě la) „es schneit!“, 好啦，别哭了 (hǎo la bié kū le) „schon gut, hör auf zu weinen“. In einer Aufzählung schließt 啦 jedes Glied ab: 苹果啦，香蕉啦，什么都有 „Äpfel, Bananen, es gibt alles“.",
+        "嘛 hat drei häufige Aufgaben. Es nennt einen Grund, der doch auf der Hand liegt: 他是孩子嘛 (tā shì háizi ma) „er ist halt ein Kind“. Es macht eine Bitte oder einen Vorschlag weich und zugleich drängend: 你就去嘛 „nun geh doch“. Und es setzt nach dem Thema eine kleine Pause: 这件事嘛，我再想想 „was das angeht: Ich überlege es mir noch“."
+      ],
+      "patterns": [
+        {
+          "form": "Satz + 啦！",
+          "de": "lebhaft: … ist geschehen, … ist so"
+        },
+        {
+          "form": "Grund + 嘛",
+          "de": "… doch, … eben (liegt auf der Hand)"
+        },
+        {
+          "form": "Bitte / Vorschlag + 嘛",
+          "de": "nun … doch"
+        },
+        {
+          "form": "Thema + 嘛，…",
+          "de": "was … angeht, …"
+        }
+      ],
+      "examples": [
+        "h6-l04-s29",
+        "h6-l04-s31",
+        "h6-l04-s32",
+        "h6-l04-s34"
+      ],
+      "pitfalls": [
+        "嘛 ist nicht das Fragewort 吗, auch wenn beide ma klingen: 你是新人吗？ fragt „bist du neu?“, 你是新人嘛 stellt fest „du bist ja neu“.",
+        "啦 und 嘛 gehören in die gesprochene Sprache. In einem Brief, Bericht oder einer Rede vor Fremden lässt man sie weg."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    }
+  ]
+}

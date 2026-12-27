@@ -1,0 +1,177 @@
+{
+  "level": 6,
+  "reviewed": {"by": "Claude", "date": "2026-12-27"},
+  "examples": {
+    "职位|zhi2 wei4": [
+      {"zh": "这个职位要求会说英语。", "de": "Für diese Stelle muss man Englisch können.", "words": ["这个|zhe4 ge5", "职位|zhi2 wei4", "要求|yao1 qiu2", "会|hui4", "说|shuo1", "英语|ying1 yu3"]}
+    ],
+    "岗位|gang3 wei4": [
+      {"zh": "他在这个岗位上工作了十年。", "de": "Er hat zehn Jahre lang auf diesem Posten gearbeitet.", "words": ["他|ta1", "在|zai4", "这个|zhe4 ge5", "岗位|gang3 wei4", "上|shang4", "工作|gong1 zuo4", "了|le5", "十|shi2", "年|nian2"]}
+    ],
+    "录用|lu4 yong4": [
+      {"zh": "公司决定录用她。", "de": "Die Firma hat beschlossen, sie einzustellen.", "words": ["公司|gong1 si1", "决定|jue2 ding4", "录用|lu4 yong4", "她|ta1"]}
+    ],
+    "人事|ren2 shi4": [
+      {"zh": "你的材料请交给人事部门。", "de": "Gib deine Unterlagen bitte bei der Personalabteilung ab.", "words": ["你|ni3", "的|de5", "材料|cai2 liao4", "请|qing3", "交|jiao1", "给|gei3", "人事|ren2 shi4", "部门|bu4 men2"]}
+    ],
+    "职务|zhi2 wu4": [
+      {"zh": "他在公司里担任什么职务？", "de": "Welche Funktion hat er in der Firma?", "words": ["他|ta1", "在|zai4", "公司|gong1 si1", "里|li3", "担任|dan1 ren4", "什么|shen2 me5", "职务|zhi2 wu4"]}
+    ],
+    "薪水|xin1 shui5": [
+      {"zh": "这份工作薪水不高，但是很有意思。", "de": "Diese Arbeit ist nicht gut bezahlt, aber sehr interessant.", "words": ["这|zhe4", "份|fen4", "工作|gong1 zuo4", "薪水|xin1 shui5", "不|bu4", "高|gao1", "但是|dan4 shi4", "很|hen3", "有意思|you3 yi4 si5"]}
+    ],
+    "兼职|jian1 zhi2": [
+      {"zh": "她周末在一家咖啡店做兼职。", "de": "Am Wochenende jobbt sie nebenbei in einem Café.", "words": ["她|ta1", "周末|zhou1 mo4", "在|zai4", "一|yi1", "家|jia1", "咖啡|ka1 fei1", "店|dian4", "做|zuo4", "兼职|jian1 zhi2"]}
+    ],
+    "初步|chu1 bu4": [
+      {"zh": "我们已经有了一个初步的计划。", "de": "Wir haben schon einen vorläufigen Plan.", "words": ["我们|wo3 men5", "已经|yi3 jing1", "有|you3", "了|le5", "一|yi1", "个|ge4", "初步|chu1 bu4", "的|de5", "计划|ji4 hua4"]}
+    ],
+    "期望|qi1 wang4": [
+      {"zh": "父母对他的期望很高。", "de": "Seine Eltern haben hohe Erwartungen an ihn.", "words": ["父母|fu4 mu3", "对|dui4", "他|ta1", "的|de5", "期望|qi1 wang4", "很|hen3", "高|gao1"]}
+    ],
+    "痛快|tong4 kuai4": [
+      {"zh": "他今天看起来不太痛快。", "de": "Er wirkt heute nicht besonders gut gelaunt.", "words": ["他|ta1", "今天|jin1 tian1", "看|kan4", "起来|qi3 lai2", "不|bu4", "太|tai4", "痛快|tong4 kuai4"]},
+      {"sense": "direkt, ohne Umschweife", "zh": "你有什么意见，就痛快地说出来吧。", "de": "Wenn du Einwände hast, sag sie einfach geradeheraus.", "words": ["你|ni3", "有|you3", "什么|shen2 me5", "意见|yi4 jian4", "就|jiu4", "痛快|tong4 kuai4", "地|de5", "说|shuo1", "出来|chu1 lai2", "吧|ba5"]}
+    ],
+    "求职|qiu2 zhi2": [
+      {"zh": "求职的时候，简历很重要。", "de": "Bei der Jobsuche ist der Lebenslauf sehr wichtig.", "words": ["求职|qiu2 zhi2", "的|de5", "时候|shi2 hou5", "简历|jian3 li4", "很|hen3", "重要|zhong4 yao4"]}
+    ],
+    "求|qiu2": [
+      {"zh": "他从来不求别人。", "de": "Er bittet nie jemanden um etwas.", "words": ["他|ta1", "从来|cong2 lai2", "不|bu4", "求|qiu2", "别人|bie2 ren2"]}
+    ],
+    "腊八|la4 ba1": [
+      {"zh": "过了腊八就是年。", "de": "Ist Laba vorbei, steht Neujahr vor der Tür.", "words": ["过|guo4", "了|le5", "腊八|la4 ba1", "就是|jiu4 shi4", "年|nian2"]}
+    ],
+    "腊八粥|la4 ba1 zhou1": [
+      {"zh": "奶奶每年都给我们煮腊八粥。", "de": "Oma kocht uns jedes Jahr Laba-Brei.", "words": ["奶奶|nai3 nai5", "每|mei3", "年|nian2", "都|dou1", "给|gei3", "我们|wo3 men5", "煮|zhu3", "腊八粥|la4 ba1 zhou1"]}
+    ],
+    "才能|cai2 neng2": [
+      {"zh": "这个孩子很有画画的才能。", "de": "Dieses Kind hat Talent zum Malen.", "words": ["这个|zhe4 ge5", "孩子|hai2 zi5", "很|hen3", "有|you3", "画|hua4", "画|hua4", "的|de5", "才能|cai2 neng2"]}
+    ],
+    "夸奖|kua1 jiang3": [
+      {"zh": "老师夸奖他字写得好。", "de": "Der Lehrer lobt ihn für seine schöne Schrift.", "words": ["老师|lao3 shi1", "夸奖|kua1 jiang3", "他|ta1", "字|zi4", "写|xie3", "得|de5", "好|hao3"]}
+    ],
+    "典型|dian3 xing2": [
+      {"zh": "这是一个很典型的例子。", "de": "Das ist ein sehr typisches Beispiel.", "words": ["这|zhe4", "是|shi4", "一|yi1", "个|ge4", "很|hen3", "典型|dian3 xing2", "的|de5", "例子|li4 zi5"]}
+    ],
+    "称作|cheng1 zuo4": [
+      {"zh": "这道菜在当地被称作“猫耳朵”。", "de": "Dieses Gericht wird dort „Katzenohren“ genannt.", "words": ["这|zhe4", "道|dao4", "菜|cai4", "在|zai4", "当地|dang1 di4", "被|bei4", "称作|cheng1 zuo4", "猫|mao1", "耳朵|er3 duo5"]}
+    ],
+    "奉献|feng4 xian4": [
+      {"zh": "她把一生都奉献给了教育。", "de": "Sie hat ihr ganzes Leben der Bildung gewidmet.", "words": ["她|ta1", "把|ba3", "一生|yi4 sheng1", "都|dou1", "奉献|feng4 xian4", "给|gei3", "了|le5", "教育|jiao4 yu4"]}
+    ],
+    "交谈|jiao1 tan2": [
+      {"zh": "他们用英语交谈了一会儿。", "de": "Sie haben sich eine Weile auf Englisch unterhalten.", "words": ["他们|ta1 men5", "用|yong4", "英语|ying1 yu3", "交谈|jiao1 tan2", "了|le5", "一会儿|yi2 hui4 r5"]}
+    ],
+    "露|lu4": [
+      {"zh": "他听了以后，露出了满意的表情。", "de": "Als er das hörte, machte er ein zufriedenes Gesicht.", "words": ["他|ta1", "听|ting1", "了|le5", "以后|yi3 hou4", "露|lu4", "出|chu1", "了|le5", "满意|man3 yi4", "的|de5", "表情|biao3 qing2"]}
+    ],
+    "人家|ren2 jia5": [
+      {"zh": "你看人家，每天六点就起床。", "de": "Schau dir die anderen an, die stehen jeden Tag um sechs auf.", "words": ["你|ni3", "看|kan4", "人家|ren2 jia5", "每|mei3", "天|tian1", "六|liu4", "点|dian3", "就|jiu4", "起床|qi3 chuang2"]},
+      {"sense": "ich (umg.)", "zh": "人家都等你半天了！", "de": "Ich warte schon ewig auf dich!", "words": ["人家|ren2 jia5", "都|dou1", "等|deng3", "你|ni3", "半天|ban4 tian1", "了|le5"]}
+    ],
+    "年度|nian2 du4": [
+      {"zh": "公司的新年度从四月开始。", "de": "Das neue Geschäftsjahr der Firma beginnt im April.", "words": ["公司|gong1 si1", "的|de5", "新|xin1", "年度|nian2 du4", "从|cong2", "四|si4", "月|yue4", "开始|kai1 shi3"]}
+    ],
+    "评选|ping2 xuan3": [
+      {"zh": "学校每年都评选优秀学生。", "de": "Die Schule kürt jedes Jahr die besten Schüler.", "words": ["学校|xue2 xiao4", "每|mei3", "年|nian2", "都|dou1", "评选|ping2 xuan3", "优秀|you1 xiu4", "学生|xue2 sheng1"]}
+    ],
+    "年会|nian2 hui4": [
+      {"zh": "我们公司每年一月开年会。", "de": "Unsere Firma hat jedes Jahr im Januar ihre Jahresfeier.", "words": ["我们|wo3 men5", "公司|gong1 si1", "每|mei3", "年|nian2", "一|yi1", "月|yue4", "开|kai1", "年会|nian2 hui4"]}
+    ],
+    "荣誉|rong2 yu4": [
+      {"zh": "这是我们全家的荣誉。", "de": "Das ist eine Ehre für unsere ganze Familie.", "words": ["这|zhe4", "是|shi4", "我们|wo3 men5", "全|quan2", "家|jia1", "的|de5", "荣誉|rong2 yu4"]}
+    ],
+    "当选|dang1 xuan3": [
+      {"zh": "这次谁会当选呢？", "de": "Wer wird diesmal wohl gewählt?", "words": ["这|zhe4", "次|ci4", "谁|shei2", "会|hui4", "当选|dang1 xuan3", "呢|ne5"]}
+    ],
+    "年终|nian2 zhong1": [
+      {"zh": "年终的时候，大家都很忙。", "de": "Zum Jahresende haben alle viel zu tun.", "words": ["年终|nian2 zhong1", "的|de5", "时候|shi2 hou5", "大家|da4 jia1", "都|dou1", "很|hen3", "忙|mang2"]}
+    ],
+    "扣|kou4": [
+      {"zh": "天冷，把衣服扣上吧。", "de": "Es ist kalt, mach die Knöpfe zu.", "words": ["天|tian1", "冷|leng3", "把|ba3", "衣服|yi1 fu5", "扣|kou4", "上|shang4", "吧|ba5"]},
+      {"sense": "abziehen", "zh": "迟到一次扣五十块钱。", "de": "Für jedes Zuspätkommen werden fünfzig Yuan abgezogen.", "words": ["迟到|chi2 dao4", "一|yi1", "次|ci4", "扣|kou4", "五|wu3", "十|shi2", "块|kuai4", "钱|qian2"]}
+    ],
+    "多余|duo1 yu2": [
+      {"zh": "你的担心是多余的。", "de": "Deine Sorgen sind überflüssig.", "words": ["你|ni3", "的|de5", "担心|dan1 xin1", "是|shi4", "多余|duo1 yu2", "的|de5"]},
+      {"sense": "übrig, überschüssig", "zh": "把多余的钱存起来吧。", "de": "Leg das übrige Geld zurück.", "words": ["把|ba3", "多余|duo1 yu2", "的|de5", "钱|qian2", "存|cun2", "起来|qi3 lai2", "吧|ba5"]}
+    ],
+    "机制|ji1 zhi4": [
+      {"zh": "这个机制还不太完善。", "de": "Dieser Mechanismus ist noch nicht ganz ausgereift.", "words": ["这个|zhe4 ge5", "机制|ji1 zhi4", "还|hai2", "不|bu4", "太|tai4", "完善|wan2 shan4"]}
+    ],
+    "激励|ji1 li4": [
+      {"zh": "这个故事激励了很多年轻人。", "de": "Diese Geschichte hat viele junge Leute motiviert.", "words": ["这个|zhe4 ge5", "故事|gu4 shi5", "激励|ji1 li4", "了|le5", "很|hen3", "多|duo1", "年轻|nian2 qing1", "人|ren2"]}
+    ],
+    "鼓舞|gu3 wu3": [
+      {"zh": "这个好消息让大家很受鼓舞。", "de": "Die gute Nachricht hat allen viel Mut gemacht.", "words": ["这个|zhe4 ge5", "好|hao3", "消息|xiao1 xi5", "让|rang4", "大家|da4 jia1", "很|hen3", "受|shou4", "鼓舞|gu3 wu3"]}
+    ],
+    "总裁|zong3 cai2": [
+      {"zh": "公司的总裁明天来参观。", "de": "Der Vorstandsvorsitzende der Firma kommt morgen zu Besuch.", "words": ["公司|gong1 si1", "的|de5", "总裁|zong3 cai2", "明天|ming2 tian1", "来|lai2", "参观|can1 guan1"]}
+    ],
+    "抽奖|chou1 jiang3": [
+      {"zh": "买东西满一百块就可以抽奖。", "de": "Ab hundert Yuan Einkauf darf man an der Verlosung teilnehmen.", "words": ["买|mai3", "东西|dong1 xi5", "满|man3", "一|yi1", "百|bai3", "块|kuai4", "就|jiu4", "可以|ke3 yi3", "抽奖|chou1 jiang3"]}
+    ],
+    "奖品|jiang3 pin3": [
+      {"zh": "这次的奖品是一台电脑。", "de": "Der Preis ist diesmal ein Computer.", "words": ["这|zhe4", "次|ci4", "的|de5", "奖品|jiang3 pin3", "是|shi4", "一|yi1", "台|tai2", "电脑|dian4 nao3"]}
+    ],
+    "相连|xiang1 lian2": [
+      {"zh": "这两个城市由一座大桥相连。", "de": "Die beiden Städte sind durch eine große Brücke verbunden.", "words": ["这|zhe4", "两|liang3", "个|ge4", "城市|cheng2 shi4", "由|you2", "一|yi1", "座|zuo4", "大|da4", "桥|qiao2", "相连|xiang1 lian2"]}
+    ],
+    "彩票|cai3 piao4": [
+      {"zh": "一张彩票两块钱。", "de": "Ein Los kostet zwei Yuan.", "words": ["一|yi1", "张|zhang1", "彩票|cai3 piao4", "两|liang3", "块|kuai4", "钱|qian2"]}
+    ],
+    "中奖|zhong4 jiang3": [
+      {"zh": "听说他中奖了！", "de": "Ich habe gehört, er hat gewonnen!", "words": ["听说|ting1 shuo1", "他|ta1", "中奖|zhong4 jiang3", "了|le5"]}
+    ],
+    "名额|ming2 e2": [
+      {"zh": "这次比赛只有十个名额。", "de": "Bei diesem Wettbewerb gibt es nur zehn Plätze.", "words": ["这|zhe4", "次|ci4", "比赛|bi3 sai4", "只有|zhi3 you3", "十|shi2", "个|ge4", "名额|ming2 e2"]}
+    ],
+    "剩余|sheng4 yu2": [
+      {"zh": "剩余的时间不多了。", "de": "Viel Zeit bleibt nicht mehr.", "words": ["剩余|sheng4 yu2", "的|de5", "时间|shi2 jian1", "不|bu4", "多|duo1", "了|le5"]}
+    ],
+    "局|ju2": [
+      {"zh": "他在交通局工作。", "de": "Er arbeitet bei der Verkehrsbehörde.", "words": ["他|ta1", "在|zai4", "交通|jiao1 tong1", "局|ju2", "工作|gong1 zuo4"]},
+      {"sense": "Partie (Spiel)", "zh": "这一局他赢了。", "de": "Diese Partie hat er gewonnen.", "words": ["这|zhe4", "一|yi1", "局|ju2", "他|ta1", "赢|ying2", "了|le5"]}
+    ],
+    "啦|la5": [
+      {"zh": "下雪啦！", "de": "Es schneit!", "words": ["下|xia4", "雪|xue3", "啦|la5"]}
+    ],
+    "嘛|ma5": [
+      {"zh": "有问题就问嘛！", "de": "Wenn du eine Frage hast, frag doch einfach!", "words": ["有|you3", "问题|wen4 ti2", "就|jiu4", "问|wen4", "嘛|ma5"]}
+    ],
+    "券|quan4": [
+      {"zh": "这张券只能在周末用。", "de": "Dieser Gutschein gilt nur am Wochenende.", "words": ["这|zhe4", "张|zhang1", "券|quan4", "只能|zhi3 neng2", "在|zai4", "周末|zhou1 mo4", "用|yong4"]}
+    ],
+    "黑暗|hei1 an4": [
+      {"zh": "黑暗中，他听到了一个声音。", "de": "In der Dunkelheit hörte er eine Stimme.", "words": ["黑暗|hei1 an4", "中|zhong1", "他|ta1", "听|ting1", "到|dao4", "了|le5", "一|yi1", "个|ge4", "声音|sheng1 yin1"]}
+    ],
+    "引|yin3": [
+      {"zh": "他在前面引路。", "de": "Er geht voraus und zeigt den Weg.", "words": ["他|ta1", "在|zai4", "前面|qian2 mian4", "引|yin3", "路|lu4"]}
+    ],
+    "打动|da3 dong4": [
+      {"zh": "这部电影打动了很多观众。", "de": "Dieser Film hat viele Zuschauer bewegt.", "words": ["这|zhe4", "部|bu4", "电影|dian4 ying3", "打动|da3 dong4", "了|le5", "很|hen3", "多|duo1", "观众|guan1 zhong4"]}
+    ],
+    "不顾|bu2 gu4": [
+      {"zh": "他不顾自己的安全，救出了那个孩子。", "de": "Ohne Rücksicht auf seine eigene Sicherheit rettete er das Kind.", "words": ["他|ta1", "不顾|bu2 gu4", "自己|zi4 ji3", "的|de5", "安全|an1 quan2", "救|jiu4", "出|chu1", "了|le5", "那个|na4 ge5", "孩子|hai2 zi5"]}
+    ],
+    "支撑|zhi1 cheng1": [
+      {"zh": "这座老房子只靠几根木头支撑着。", "de": "Das alte Haus wird nur noch von ein paar Holzbalken gestützt.", "words": ["这|zhe4", "座|zuo4", "老|lao3", "房子|fang2 zi5", "只|zhi3", "靠|kao4", "几|ji3", "根|gen1", "木头|mu4 tou5", "支撑|zhi1 cheng1", "着|zhe5"]}
+    ],
+    "地方|di4 fang1": [
+      {"zh": "他在一家地方电视台工作。", "de": "Er arbeitet bei einem regionalen Fernsehsender.", "words": ["他|ta1", "在|zai4", "一|yi1", "家|jia1", "地方|di4 fang1", "电视台|dian4 shi4 tai2", "工作|gong1 zuo4"]}
+    ],
+    "内衣|nei4 yi1": [
+      {"zh": "内衣最好用手洗。", "de": "Unterwäsche wäscht man am besten von Hand.", "words": ["内衣|nei4 yi1", "最好|zui4 hao3", "用|yong4", "手|shou3", "洗|xi3"]}
+    ],
+    "本命年|ben3 ming4 nian2": [
+      {"zh": "今年是我的本命年。", "de": "Dieses Jahr ist mein eigenes Tierkreisjahr.", "words": ["今年|jin1 nian2", "是|shi4", "我|wo3", "的|de5", "本命年|ben3 ming4 nian2"]}
+    ],
+    "公|gong1": [
+      {"zh": "这些钱是公家的，不能乱花。", "de": "Das ist öffentliches Geld, das darf man nicht verschwenden.", "words": ["这些|zhe4 xie1", "钱|qian2", "是|shi4", "公|gong1", "家|jia1", "的|de5", "不|bu4", "能|neng2", "乱|luan4", "花|hua1"]},
+      {"sense": "männlich (Tier)", "zh": "这两只小狗都是公的。", "de": "Die beiden Welpen sind Männchen.", "words": ["这|zhe4", "两|liang3", "只|zhi1", "小|xiao3", "狗|gou3", "都|dou1", "是|shi4", "公|gong1", "的|de5"]}
+    ],
+    "散|san3": [
+      {"zh": "我的鞋带散了。", "de": "Mein Schnürsenkel ist aufgegangen.", "words": ["我|wo3", "的|de5", "鞋|xie2", "带|dai4", "散|san3", "了|le5"]}
+    ]
+  }
+}

@@ -1,0 +1,1388 @@
+{
+  "level": 6,
+  "units": [
+    {
+      "id": "h6-u01",
+      "title": "Die Zusage",
+      "icon": "ticket",
+      "goal": "Du lernst, über Stellen und Verträge zu sprechen, jemanden zu loben und zu ermutigen und eine Feier mit Verlosung zu erzählen.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h6-l01",
+          "title": "Ja, ich bleibe",
+          "goal": "Du kannst über eine Stelle, einen Vertrag und das Gehalt sprechen und eine Zusage geben.",
+          "scene": "Am Montag sagt Lena Frau Jiang zu. Die Personalabteilung bereitet den Vertrag vor.",
+          "kind": "neu",
+          "words": [
+            "职位|zhi2 wei4",
+            "岗位|gang3 wei4",
+            "录用|lu4 yong4",
+            "人事|ren2 shi4",
+            "职务|zhi2 wu4",
+            "薪水|xin1 shui5",
+            "兼职|jian1 zhi2",
+            "初步|chu1 bu4",
+            "期望|qi1 wang4",
+            "痛快|tong4 kuai4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l01-s01",
+            "h6-l01-s02",
+            "h6-l01-s03",
+            "h6-l01-s04",
+            "h6-l01-s05",
+            "h6-l01-s06",
+            "h6-l01-s07",
+            "h6-l01-s25",
+            "h6-l01-s11",
+            "h6-l01-s08",
+            "h6-l01-s12",
+            "h6-l01-s13",
+            "h6-l01-s16",
+            "h6-l01-s17",
+            "h6-l01-s54",
+            "h6-l01-s14",
+            "h6-l01-s15",
+            "h6-l01-s18",
+            "h6-l01-s50",
+            "h6-l01-s42",
+            "h6-l01-s43",
+            "h6-l01-s44",
+            "h6-l01-s45",
+            "h6-l01-s21",
+            "h6-l01-s22",
+            "h6-l01-s26",
+            "h6-l01-s27",
+            "h6-l01-s28",
+            "h6-l01-s29",
+            "h6-l01-s30",
+            "h6-l01-s33",
+            "h6-l01-s34",
+            "h6-l01-s35",
+            "h6-l01-s36",
+            "h6-l01-s37",
+            "h6-l01-s38",
+            "h6-l01-s56",
+            "h6-l01-s23",
+            "h6-l01-s24",
+            "h6-l01-s52",
+            "h6-l01-s53",
+            "h6-l01-s55",
+            "h6-l01-s46",
+            "h6-l01-s47",
+            "h6-l01-s48"
+          ],
+          "practice": [
+            "h6-l01-s09",
+            "h6-l01-s19",
+            "h6-l01-s20",
+            "h6-l01-s51",
+            "h6-l01-s31",
+            "h6-l01-s32",
+            "h6-l01-s40",
+            "h6-l01-s41",
+            "h6-l01-s39"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l01-b05",
+            "h6-l01-b21",
+            "h6-l01-b06",
+            "h6-l01-b09",
+            "h6-l01-b13",
+            "h6-l01-b14"
+          ],
+          "write": [
+            "岗位|gang3 wei4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l01-s08",
+              "gap": 5,
+              "wrong": [
+                "使用|shi3 yong4",
+                "利用|li4 yong4"
+              ]
+            },
+            {
+              "s": "h6-l01-s23",
+              "gap": 14,
+              "wrong": [
+                "痛苦|tong4 ku3",
+                "快乐|kuai4 le4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "职位|zhi2 wei4",
+                "岗位|gang3 wei4"
+              ],
+              "sentences": [
+                "h6-l01-s01",
+                "h6-l01-s02",
+                "h6-l01-s03",
+                "h6-l01-s04",
+                "h6-l01-s05",
+                "h6-l01-s06",
+                "h6-l01-s07",
+                "h6-l01-s25"
+              ],
+              "practice": [
+                "h6-l01-s09"
+              ]
+            },
+            {
+              "words": [
+                "录用|lu4 yong4",
+                "人事|ren2 shi4"
+              ],
+              "sentences": [
+                "h6-l01-s11",
+                "h6-l01-s08",
+                "h6-l01-s12",
+                "h6-l01-s13",
+                "h6-l01-s16",
+                "h6-l01-s17",
+                "h6-l01-s54"
+              ],
+              "practice": [
+                "h6-l01-s19",
+                "h6-l01-s20"
+              ]
+            },
+            {
+              "words": [
+                "职务|zhi2 wu4"
+              ],
+              "sentences": [
+                "h6-l01-s14",
+                "h6-l01-s15",
+                "h6-l01-s18",
+                "h6-l01-s50",
+                "h6-l01-s42",
+                "h6-l01-s43",
+                "h6-l01-s44",
+                "h6-l01-s45"
+              ],
+              "practice": [
+                "h6-l01-s51"
+              ],
+              "fresh": [
+                "h6-l01-b05",
+                "h6-l01-b21",
+                "h6-l01-b06"
+              ]
+            },
+            {
+              "words": [
+                "薪水|xin1 shui5",
+                "兼职|jian1 zhi2"
+              ],
+              "sentences": [
+                "h6-l01-s21",
+                "h6-l01-s22",
+                "h6-l01-s26",
+                "h6-l01-s27",
+                "h6-l01-s28",
+                "h6-l01-s29",
+                "h6-l01-s30"
+              ],
+              "practice": [
+                "h6-l01-s31",
+                "h6-l01-s32"
+              ]
+            },
+            {
+              "words": [
+                "初步|chu1 bu4",
+                "期望|qi1 wang4"
+              ],
+              "sentences": [
+                "h6-l01-s33",
+                "h6-l01-s34",
+                "h6-l01-s35",
+                "h6-l01-s36",
+                "h6-l01-s37",
+                "h6-l01-s38",
+                "h6-l01-s56"
+              ],
+              "practice": [
+                "h6-l01-s40",
+                "h6-l01-s41"
+              ]
+            },
+            {
+              "words": [
+                "痛快|tong4 kuai4"
+              ],
+              "sentences": [
+                "h6-l01-s23",
+                "h6-l01-s24",
+                "h6-l01-s52",
+                "h6-l01-s53",
+                "h6-l01-s55",
+                "h6-l01-s46",
+                "h6-l01-s47",
+                "h6-l01-s48"
+              ],
+              "practice": [
+                "h6-l01-s39"
+              ],
+              "fresh": [
+                "h6-l01-b09",
+                "h6-l01-b13",
+                "h6-l01-b14"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-cv01",
+          "title": "Ja!",
+          "goal": "Du spielst Lena, sagst Frau Jiang zu und klärst Gehalt, Teilzeit und Vertrag.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l02",
+          "title": "Laba im Verlag",
+          "goal": "Du kannst über Jobsuche und Talente sprechen, jemanden loben und über andere reden, ohne den Namen zu wiederholen.",
+          "scene": "Zum Laba-Fest bringt Herr Bai Brei mit. Xiao Chang erzählt, wie er Arbeit gesucht hat.",
+          "kind": "neu",
+          "words": [
+            "求职|qiu2 zhi2",
+            "求|qiu2",
+            "才能|cai2 neng2",
+            "夸奖|kua1 jiang3",
+            "典型|dian3 xing2",
+            "称作|cheng1 zuo4",
+            "奉献|feng4 xian4",
+            "交谈|jiao1 tan2",
+            "露|lu4",
+            "人家|ren2 jia5"
+          ],
+          "extra": [
+            "腊八|la4 ba1",
+            "腊八粥|la4 ba1 zhou1"
+          ],
+          "grammar": [
+            "h6-g001"
+          ],
+          "sentences": [
+            "h6-l02-s01",
+            "h6-l02-s02",
+            "h6-l02-s03",
+            "h6-l02-s04",
+            "h6-l02-s05",
+            "h6-l02-s06",
+            "h6-l02-s07",
+            "h6-l02-s10",
+            "h6-l02-s11",
+            "h6-l02-s12",
+            "h6-l02-s13",
+            "h6-l02-s14",
+            "h6-l02-s15",
+            "h6-l02-s16",
+            "h6-l02-s17",
+            "h6-l02-s51",
+            "h6-l02-s19",
+            "h6-l02-s20",
+            "h6-l02-s22",
+            "h6-l02-s23",
+            "h6-l02-s24",
+            "h6-l02-s53",
+            "h6-l02-s54",
+            "h6-l02-s21",
+            "h6-l02-s28",
+            "h6-l02-s29",
+            "h6-l02-s33",
+            "h6-l02-s34",
+            "h6-l02-s35",
+            "h6-l02-s49",
+            "h6-l02-s56",
+            "h6-l02-s27",
+            "h6-l02-s30",
+            "h6-l02-s31",
+            "h6-l02-s32",
+            "h6-l02-s38",
+            "h6-l02-s39",
+            "h6-l02-s55",
+            "h6-l02-s42",
+            "h6-l02-s43",
+            "h6-l02-s44",
+            "h6-l02-s45",
+            "h6-l02-s46",
+            "h6-l02-s47",
+            "h6-l02-s50",
+            "h6-l02-s52"
+          ],
+          "practice": [
+            "h6-l02-s08",
+            "h6-l02-s09",
+            "h6-l02-s25",
+            "h6-l02-s26",
+            "h6-l02-s36",
+            "h6-l02-s40",
+            "h6-l02-s41",
+            "h6-l02-s48"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l02-b10",
+            "h6-l02-b11",
+            "h6-l02-b14",
+            "h6-l02-b17"
+          ],
+          "write": [
+            "夸奖|kua1 jiang3"
+          ],
+          "drills": [
+            {
+              "s": "h6-l02-s14",
+              "gap": 4,
+              "wrong": [
+                "批评|pi1 ping2",
+                "骄傲|jiao1 ao4"
+              ]
+            },
+            {
+              "s": "h6-l02-s21",
+              "gap": 8,
+              "wrong": [
+                "交通|jiao1 tong1",
+                "交换|jiao1 huan4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "求职|qiu2 zhi2",
+                "求|qiu2"
+              ],
+              "extra": [
+                "腊八|la4 ba1",
+                "腊八粥|la4 ba1 zhou1"
+              ],
+              "sentences": [
+                "h6-l02-s01",
+                "h6-l02-s02",
+                "h6-l02-s03",
+                "h6-l02-s04",
+                "h6-l02-s05",
+                "h6-l02-s06",
+                "h6-l02-s07"
+              ],
+              "practice": [
+                "h6-l02-s08",
+                "h6-l02-s09"
+              ]
+            },
+            {
+              "words": [
+                "才能|cai2 neng2",
+                "夸奖|kua1 jiang3",
+                "典型|dian3 xing2"
+              ],
+              "sentences": [
+                "h6-l02-s10",
+                "h6-l02-s11",
+                "h6-l02-s12",
+                "h6-l02-s13",
+                "h6-l02-s14",
+                "h6-l02-s15",
+                "h6-l02-s16",
+                "h6-l02-s17",
+                "h6-l02-s51"
+              ]
+            },
+            {
+              "words": [
+                "称作|cheng1 zuo4",
+                "奉献|feng4 xian4"
+              ],
+              "sentences": [
+                "h6-l02-s19",
+                "h6-l02-s20",
+                "h6-l02-s22",
+                "h6-l02-s23",
+                "h6-l02-s24",
+                "h6-l02-s53",
+                "h6-l02-s54"
+              ],
+              "practice": [
+                "h6-l02-s25",
+                "h6-l02-s26"
+              ]
+            },
+            {
+              "words": [
+                "交谈|jiao1 tan2",
+                "露|lu4"
+              ],
+              "sentences": [
+                "h6-l02-s21",
+                "h6-l02-s28",
+                "h6-l02-s29",
+                "h6-l02-s33",
+                "h6-l02-s34",
+                "h6-l02-s35",
+                "h6-l02-s49",
+                "h6-l02-s56"
+              ],
+              "practice": [
+                "h6-l02-s36"
+              ]
+            },
+            {
+              "words": [
+                "人家|ren2 jia5"
+              ],
+              "grammar": [
+                "h6-g001"
+              ],
+              "sentences": [
+                "h6-l02-s27",
+                "h6-l02-s30",
+                "h6-l02-s31",
+                "h6-l02-s32",
+                "h6-l02-s38",
+                "h6-l02-s39",
+                "h6-l02-s55"
+              ],
+              "practice": [
+                "h6-l02-s40",
+                "h6-l02-s41"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l02-s42",
+                "h6-l02-s43",
+                "h6-l02-s44",
+                "h6-l02-s45",
+                "h6-l02-s46",
+                "h6-l02-s47",
+                "h6-l02-s50",
+                "h6-l02-s52"
+              ],
+              "practice": [
+                "h6-l02-s48"
+              ],
+              "fresh": [
+                "h6-l02-b10",
+                "h6-l02-b11",
+                "h6-l02-b14",
+                "h6-l02-b17"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l03",
+          "title": "Wer wird gewählt?",
+          "goal": "Du kannst über Wahlen und Ehrungen in einer Firma sprechen, über Prämien und Abzüge reden und sagen, was Menschen motiviert.",
+          "scene": "Der Verlag plant die Jahresfeier. Wer wird Mitarbeiter des Jahres, wer bekommt eine Prämie?",
+          "kind": "neu",
+          "words": [
+            "年度|nian2 du4",
+            "评选|ping2 xuan3",
+            "荣誉|rong2 yu4",
+            "当选|dang1 xuan3",
+            "年终|nian2 zhong1",
+            "扣|kou4",
+            "多余|duo1 yu2",
+            "机制|ji1 zhi4",
+            "激励|ji1 li4",
+            "鼓舞|gu3 wu3",
+            "总裁|zong3 cai2"
+          ],
+          "extra": [
+            "年会|nian2 hui4"
+          ],
+          "grammar": [
+            "h6-g009"
+          ],
+          "sentences": [
+            "h6-l03-s01",
+            "h6-l03-s02",
+            "h6-l03-s03",
+            "h6-l03-s04",
+            "h6-l03-s05",
+            "h6-l03-s06",
+            "h6-l03-s07",
+            "h6-l03-s11",
+            "h6-l03-s09",
+            "h6-l03-s12",
+            "h6-l03-s13",
+            "h6-l03-s14",
+            "h6-l03-s15",
+            "h6-l03-s56",
+            "h6-l03-s19",
+            "h6-l03-s20",
+            "h6-l03-s21",
+            "h6-l03-s17",
+            "h6-l03-s22",
+            "h6-l03-s23",
+            "h6-l03-s25",
+            "h6-l03-s26",
+            "h6-l03-s51",
+            "h6-l03-s28",
+            "h6-l03-s29",
+            "h6-l03-s24",
+            "h6-l03-s30",
+            "h6-l03-s31",
+            "h6-l03-s32",
+            "h6-l03-s33",
+            "h6-l03-s54",
+            "h6-l03-s36",
+            "h6-l03-s37",
+            "h6-l03-s38",
+            "h6-l03-s39",
+            "h6-l03-s40",
+            "h6-l03-s41",
+            "h6-l03-s55",
+            "h6-l03-s44",
+            "h6-l03-s45",
+            "h6-l03-s46",
+            "h6-l03-s47",
+            "h6-l03-s48",
+            "h6-l03-s49",
+            "h6-l03-s52",
+            "h6-l03-s53"
+          ],
+          "practice": [
+            "h6-l03-s08",
+            "h6-l03-s10",
+            "h6-l03-s16",
+            "h6-l03-s18",
+            "h6-l03-s34",
+            "h6-l03-s42",
+            "h6-l03-s43",
+            "h6-l03-s50"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l02-b04",
+            "h6-l02-b08",
+            "h6-l02-b21",
+            "h6-l02-b22",
+            "h6-l03-b02",
+            "h6-l03-b11",
+            "h6-l03-b14"
+          ],
+          "write": [
+            "奉献|feng4 xian4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l03-s09",
+              "gap": 13,
+              "wrong": [
+                "当然|dang1 ran2",
+                "选择|xuan3 ze2"
+              ]
+            },
+            {
+              "s": "h6-l03-s24",
+              "gap": 5,
+              "wrong": [
+                "激动|ji1 dong4",
+                "鼓掌|gu3 zhang3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "年度|nian2 du4",
+                "评选|ping2 xuan3"
+              ],
+              "extra": [
+                "年会|nian2 hui4"
+              ],
+              "grammar": [
+                "h6-g009"
+              ],
+              "sentences": [
+                "h6-l03-s01",
+                "h6-l03-s02",
+                "h6-l03-s03",
+                "h6-l03-s04",
+                "h6-l03-s05",
+                "h6-l03-s06",
+                "h6-l03-s07"
+              ],
+              "practice": [
+                "h6-l03-s08",
+                "h6-l03-s10"
+              ]
+            },
+            {
+              "words": [
+                "荣誉|rong2 yu4",
+                "当选|dang1 xuan3"
+              ],
+              "sentences": [
+                "h6-l03-s11",
+                "h6-l03-s09",
+                "h6-l03-s12",
+                "h6-l03-s13",
+                "h6-l03-s14",
+                "h6-l03-s15",
+                "h6-l03-s56"
+              ],
+              "practice": [
+                "h6-l03-s16",
+                "h6-l03-s18"
+              ]
+            },
+            {
+              "words": [
+                "年终|nian2 zhong1",
+                "扣|kou4",
+                "多余|duo1 yu2"
+              ],
+              "sentences": [
+                "h6-l03-s19",
+                "h6-l03-s20",
+                "h6-l03-s21",
+                "h6-l03-s17",
+                "h6-l03-s22",
+                "h6-l03-s23",
+                "h6-l03-s25",
+                "h6-l03-s26",
+                "h6-l03-s51"
+              ]
+            },
+            {
+              "words": [
+                "机制|ji1 zhi4",
+                "激励|ji1 li4",
+                "鼓舞|gu3 wu3"
+              ],
+              "sentences": [
+                "h6-l03-s28",
+                "h6-l03-s29",
+                "h6-l03-s24",
+                "h6-l03-s30",
+                "h6-l03-s31",
+                "h6-l03-s32",
+                "h6-l03-s33",
+                "h6-l03-s54"
+              ],
+              "practice": [
+                "h6-l03-s34"
+              ]
+            },
+            {
+              "words": [
+                "总裁|zong3 cai2"
+              ],
+              "sentences": [
+                "h6-l03-s36",
+                "h6-l03-s37",
+                "h6-l03-s38",
+                "h6-l03-s39",
+                "h6-l03-s40",
+                "h6-l03-s41",
+                "h6-l03-s55"
+              ],
+              "practice": [
+                "h6-l03-s42",
+                "h6-l03-s43"
+              ],
+              "fresh": [
+                "h6-l02-b04",
+                "h6-l02-b08",
+                "h6-l02-b21"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l03-s44",
+                "h6-l03-s45",
+                "h6-l03-s46",
+                "h6-l03-s47",
+                "h6-l03-s48",
+                "h6-l03-s49",
+                "h6-l03-s52",
+                "h6-l03-s53"
+              ],
+              "practice": [
+                "h6-l03-s50"
+              ],
+              "fresh": [
+                "h6-l02-b22",
+                "h6-l03-b02",
+                "h6-l03-b11",
+                "h6-l03-b14"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st37",
+          "title": "Was ist eine Jahresfeier wert?",
+          "goal": "Du liest einen Zeitungsartikel darüber, was Firmen und Angestellte von Jahresfeiern halten, und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-tr01",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ja, ich bleibe“, „Laba im Verlag“ und „Wer wird gewählt?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l04",
+          "title": "Die Verlosung",
+          "goal": "Du kannst von einer Feier mit Verlosung erzählen, über Glück und Gewinne sprechen und mit 啦 und 嘛 lebendig reden.",
+          "scene": "Jahresfeier in einem Hotel. Xiao Chang moderiert die Verlosung, Lena hat die Nummer 44.",
+          "kind": "neu",
+          "words": [
+            "抽奖|chou1 jiang3",
+            "奖品|jiang3 pin3",
+            "相连|xiang1 lian2",
+            "彩票|cai3 piao4",
+            "中奖|zhong4 jiang3",
+            "名额|ming2 e2",
+            "剩余|sheng4 yu2",
+            "局|ju2",
+            "啦|la5",
+            "嘛|ma5",
+            "券|quan4",
+            "黑暗|hei1 an4"
+          ],
+          "grammar": [
+            "h6-g000"
+          ],
+          "sentences": [
+            "h6-l04-s01",
+            "h6-l04-s02",
+            "h6-l04-s03",
+            "h6-l04-s04",
+            "h6-l04-s05",
+            "h6-l04-s06",
+            "h6-l04-s07",
+            "h6-l04-s08",
+            "h6-l04-s10",
+            "h6-l04-s11",
+            "h6-l04-s12",
+            "h6-l04-s13",
+            "h6-l04-s14",
+            "h6-l04-s15",
+            "h6-l04-s16",
+            "h6-l04-s19",
+            "h6-l04-s20",
+            "h6-l04-s21",
+            "h6-l04-s22",
+            "h6-l04-s23",
+            "h6-l04-s24",
+            "h6-l04-s25",
+            "h6-l04-s26",
+            "h6-l04-s28",
+            "h6-l04-s29",
+            "h6-l04-s30",
+            "h6-l04-s31",
+            "h6-l04-s32",
+            "h6-l04-s33",
+            "h6-l04-s34",
+            "h6-l04-s37",
+            "h6-l04-s38",
+            "h6-l04-s39",
+            "h6-l04-s40",
+            "h6-l04-s41",
+            "h6-l04-s42",
+            "h6-l04-s43",
+            "h6-l04-s46",
+            "h6-l04-s47",
+            "h6-l04-s48",
+            "h6-l04-s49",
+            "h6-l04-s50",
+            "h6-l04-s51",
+            "h6-l04-s52",
+            "h6-l04-s53",
+            "h6-l04-s54"
+          ],
+          "practice": [
+            "h6-l04-s09",
+            "h6-l04-s17",
+            "h6-l04-s18",
+            "h6-l04-s27",
+            "h6-l04-s35",
+            "h6-l04-s36",
+            "h6-l04-s44",
+            "h6-l04-s45"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l03-b16",
+            "h6-l03-b25",
+            "h6-l04-b13",
+            "h6-l04-b14"
+          ],
+          "write": [
+            "券|quan4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l04-s20",
+              "gap": 12,
+              "wrong": [
+                "名单|ming2 dan1",
+                "名字|ming2 zi5"
+              ]
+            },
+            {
+              "s": "h6-l04-s11",
+              "gap": 5,
+              "wrong": [
+                "邮票|you2 piao4",
+                "门票|men2 piao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "抽奖|chou1 jiang3",
+                "奖品|jiang3 pin3",
+                "相连|xiang1 lian2"
+              ],
+              "sentences": [
+                "h6-l04-s01",
+                "h6-l04-s02",
+                "h6-l04-s03",
+                "h6-l04-s04",
+                "h6-l04-s05",
+                "h6-l04-s06",
+                "h6-l04-s07",
+                "h6-l04-s08"
+              ],
+              "practice": [
+                "h6-l04-s09"
+              ]
+            },
+            {
+              "words": [
+                "彩票|cai3 piao4",
+                "中奖|zhong4 jiang3"
+              ],
+              "sentences": [
+                "h6-l04-s10",
+                "h6-l04-s11",
+                "h6-l04-s12",
+                "h6-l04-s13",
+                "h6-l04-s14",
+                "h6-l04-s15",
+                "h6-l04-s16"
+              ],
+              "practice": [
+                "h6-l04-s17",
+                "h6-l04-s18"
+              ]
+            },
+            {
+              "words": [
+                "名额|ming2 e2",
+                "剩余|sheng4 yu2",
+                "局|ju2"
+              ],
+              "sentences": [
+                "h6-l04-s19",
+                "h6-l04-s20",
+                "h6-l04-s21",
+                "h6-l04-s22",
+                "h6-l04-s23",
+                "h6-l04-s24",
+                "h6-l04-s25",
+                "h6-l04-s26"
+              ],
+              "practice": [
+                "h6-l04-s27"
+              ]
+            },
+            {
+              "words": [
+                "啦|la5",
+                "嘛|ma5"
+              ],
+              "grammar": [
+                "h6-g000"
+              ],
+              "sentences": [
+                "h6-l04-s28",
+                "h6-l04-s29",
+                "h6-l04-s30",
+                "h6-l04-s31",
+                "h6-l04-s32",
+                "h6-l04-s33",
+                "h6-l04-s34"
+              ],
+              "practice": [
+                "h6-l04-s35",
+                "h6-l04-s36"
+              ]
+            },
+            {
+              "words": [
+                "券|quan4",
+                "黑暗|hei1 an4"
+              ],
+              "sentences": [
+                "h6-l04-s37",
+                "h6-l04-s38",
+                "h6-l04-s39",
+                "h6-l04-s40",
+                "h6-l04-s41",
+                "h6-l04-s42",
+                "h6-l04-s43"
+              ],
+              "practice": [
+                "h6-l04-s44",
+                "h6-l04-s45"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l04-s46",
+                "h6-l04-s47",
+                "h6-l04-s48",
+                "h6-l04-s49",
+                "h6-l04-s50",
+                "h6-l04-s51",
+                "h6-l04-s52",
+                "h6-l04-s53",
+                "h6-l04-s54"
+              ],
+              "fresh": [
+                "h6-l03-b16",
+                "h6-l03-b25",
+                "h6-l04-b13",
+                "h6-l04-b14"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st01",
+          "title": "Nummer vierundvierzig",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l05",
+          "title": "Die Rede",
+          "goal": "Du kannst von einer Rede erzählen, sagen, was dich berührt, und über Bräuche zum eigenen Tierkreisjahr sprechen.",
+          "scene": "Frau Jiang stellt Lena allen vor. Am Sonntag geht Lena mit Xinyi und dem Gutschein einkaufen.",
+          "kind": "neu",
+          "words": [
+            "引|yin3",
+            "打动|da3 dong4",
+            "不顾|bu2 gu4",
+            "支撑|zhi1 cheng1",
+            "地方|di4 fang1",
+            "内衣|nei4 yi1",
+            "公|gong1",
+            "散|san3"
+          ],
+          "extra": [
+            "本命年|ben3 ming4 nian2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l05-s01",
+            "h6-l05-s02",
+            "h6-l05-s03",
+            "h6-l05-s04",
+            "h6-l05-s05",
+            "h6-l05-s06",
+            "h6-l05-s07",
+            "h6-l05-s08",
+            "h6-l05-s10",
+            "h6-l05-s11",
+            "h6-l05-s12",
+            "h6-l05-s13",
+            "h6-l05-s14",
+            "h6-l05-s15",
+            "h6-l05-s16",
+            "h6-l05-s19",
+            "h6-l05-s20",
+            "h6-l05-s21",
+            "h6-l05-s22",
+            "h6-l05-s23",
+            "h6-l05-s24",
+            "h6-l05-s25",
+            "h6-l05-s27",
+            "h6-l05-s28",
+            "h6-l05-s29",
+            "h6-l05-s30",
+            "h6-l05-s31",
+            "h6-l05-s32",
+            "h6-l05-s33",
+            "h6-l05-s34",
+            "h6-l05-s36",
+            "h6-l05-s37",
+            "h6-l05-s38",
+            "h6-l05-s39",
+            "h6-l05-s40",
+            "h6-l05-s41",
+            "h6-l05-s42",
+            "h6-l05-s45",
+            "h6-l05-s46",
+            "h6-l05-s47",
+            "h6-l05-s48",
+            "h6-l05-s49",
+            "h6-l05-s50",
+            "h6-l05-s51",
+            "h6-l05-s52",
+            "h6-l05-s53"
+          ],
+          "practice": [
+            "h6-l05-s09",
+            "h6-l05-s17",
+            "h6-l05-s18",
+            "h6-l05-s26",
+            "h6-l05-s35",
+            "h6-l05-s43",
+            "h6-l05-s44"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l04-b01",
+            "h6-l04-b02",
+            "h6-l04-b06",
+            "h6-l04-b09",
+            "h6-l04-b18",
+            "h6-l04-b19",
+            "h6-l05-b09",
+            "h6-l05-b12",
+            "h6-l05-b19",
+            "h6-l05-b20"
+          ],
+          "drills": [
+            {
+              "s": "h6-l05-s06",
+              "gap": 6,
+              "wrong": [
+                "打算|da3 suan4",
+                "打开|da3 kai1"
+              ]
+            },
+            {
+              "s": "h6-l05-s10",
+              "gap": 11,
+              "wrong": [
+                "不过|bu2 guo4",
+                "不够|bu2 gou4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "引|yin3",
+                "打动|da3 dong4"
+              ],
+              "sentences": [
+                "h6-l05-s01",
+                "h6-l05-s02",
+                "h6-l05-s03",
+                "h6-l05-s04",
+                "h6-l05-s05",
+                "h6-l05-s06",
+                "h6-l05-s07",
+                "h6-l05-s08"
+              ],
+              "practice": [
+                "h6-l05-s09"
+              ]
+            },
+            {
+              "words": [
+                "不顾|bu2 gu4",
+                "支撑|zhi1 cheng1"
+              ],
+              "sentences": [
+                "h6-l05-s10",
+                "h6-l05-s11",
+                "h6-l05-s12",
+                "h6-l05-s13",
+                "h6-l05-s14",
+                "h6-l05-s15",
+                "h6-l05-s16"
+              ],
+              "practice": [
+                "h6-l05-s17",
+                "h6-l05-s18"
+              ]
+            },
+            {
+              "words": [
+                "地方|di4 fang1"
+              ],
+              "sentences": [
+                "h6-l05-s19",
+                "h6-l05-s20",
+                "h6-l05-s21",
+                "h6-l05-s22",
+                "h6-l05-s23",
+                "h6-l05-s24",
+                "h6-l05-s25"
+              ],
+              "practice": [
+                "h6-l05-s26"
+              ],
+              "fresh": [
+                "h6-l04-b01",
+                "h6-l04-b02",
+                "h6-l04-b06",
+                "h6-l04-b09",
+                "h6-l04-b18",
+                "h6-l04-b19"
+              ]
+            },
+            {
+              "words": [
+                "内衣|nei4 yi1"
+              ],
+              "extra": [
+                "本命年|ben3 ming4 nian2"
+              ],
+              "sentences": [
+                "h6-l05-s27",
+                "h6-l05-s28",
+                "h6-l05-s29",
+                "h6-l05-s30",
+                "h6-l05-s31",
+                "h6-l05-s32",
+                "h6-l05-s33",
+                "h6-l05-s34"
+              ],
+              "practice": [
+                "h6-l05-s35"
+              ]
+            },
+            {
+              "words": [
+                "公|gong1",
+                "散|san3"
+              ],
+              "sentences": [
+                "h6-l05-s36",
+                "h6-l05-s37",
+                "h6-l05-s38",
+                "h6-l05-s39",
+                "h6-l05-s40",
+                "h6-l05-s41",
+                "h6-l05-s42"
+              ],
+              "practice": [
+                "h6-l05-s43",
+                "h6-l05-s44"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l05-s45",
+                "h6-l05-s46",
+                "h6-l05-s47",
+                "h6-l05-s48",
+                "h6-l05-s49",
+                "h6-l05-s50",
+                "h6-l05-s51",
+                "h6-l05-s52",
+                "h6-l05-s53"
+              ],
+              "fresh": [
+                "h6-l05-b09",
+                "h6-l05-b12",
+                "h6-l05-b19",
+                "h6-l05-b20"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-pc01",
+          "title": "Die erste Stelle",
+          "goal": "Du hörst eine Folge über die erste Stelle, Jahresfeiern und Jahresprämien und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-t01",
+          "title": "Test: Die Zusage",
+          "goal": "Du zeigst, dass du über Stellen, Lob und Auszeichnungen und eine Feier mit Verlosung sprechen und 人家, 啦 und 嘛 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l01-s06",
+            "h6-l01-s07",
+            "h6-l01-s08",
+            "h6-l01-s27",
+            "h6-l01-s33",
+            "h6-l01-s50",
+            "h6-l01-s53",
+            "h6-l01-s54",
+            "h6-l01-s56",
+            "h6-l02-s07",
+            "h6-l02-s13",
+            "h6-l02-s14",
+            "h6-l02-s28",
+            "h6-l02-s49",
+            "h6-l02-s54",
+            "h6-l02-s55",
+            "h6-l03-s11",
+            "h6-l03-s12",
+            "h6-l03-s17",
+            "h6-l03-s22",
+            "h6-l03-s23",
+            "h6-l03-s39",
+            "h6-l03-s54",
+            "h6-l04-s01",
+            "h6-l04-s11",
+            "h6-l04-s25",
+            "h6-l04-s30",
+            "h6-l04-s32",
+            "h6-l04-s38",
+            "h6-l04-s39",
+            "h6-l05-s04",
+            "h6-l05-s07",
+            "h6-l05-s23",
+            "h6-l05-s28",
+            "h6-l05-s37",
+            "h6-l05-s39",
+            "h6-l05-s49",
+            "h6-l05-s51"
+          ],
+          "write": [
+            "岗位|gang3 wei4",
+            "夸奖|kua1 jiang3",
+            "奉献|feng4 xian4",
+            "券|quan4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l01-s06",
+                "h6-l01-s07",
+                "h6-l01-s08",
+                "h6-l01-s27",
+                "h6-l01-s33",
+                "h6-l01-s50",
+                "h6-l01-s53",
+                "h6-l01-s54"
+              ]
+            },
+            {
+              "review": [
+                "h6-l01-s56",
+                "h6-l02-s07",
+                "h6-l02-s13",
+                "h6-l02-s14",
+                "h6-l02-s28",
+                "h6-l02-s49",
+                "h6-l02-s54",
+                "h6-l02-s55"
+              ]
+            },
+            {
+              "review": [
+                "h6-l03-s11",
+                "h6-l03-s12",
+                "h6-l03-s17",
+                "h6-l03-s22",
+                "h6-l03-s23",
+                "h6-l03-s39",
+                "h6-l03-s54",
+                "h6-l04-s01"
+              ]
+            },
+            {
+              "review": [
+                "h6-l04-s11",
+                "h6-l04-s25",
+                "h6-l04-s30",
+                "h6-l04-s32",
+                "h6-l04-s38",
+                "h6-l04-s39",
+                "h6-l05-s04",
+                "h6-l05-s07"
+              ]
+            },
+            {
+              "review": [
+                "h6-l05-s23",
+                "h6-l05-s28",
+                "h6-l05-s37",
+                "h6-l05-s39",
+                "h6-l05-s49",
+                "h6-l05-s51"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-l02-zeichen",
+          "after": "h6-l02"
+        },
+        {
+          "id": "h6-u01-zeichen",
+          "after": "h6-pc01"
+        }
+      ]
+    }
+  ]
+}

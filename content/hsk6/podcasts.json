@@ -1,0 +1,1311 @@
+{
+  "level": 6,
+  "podcasts": [
+    {
+      "id": "h6-pc01",
+      "title": "Die erste Stelle",
+      "scene": "Lena ist zu Gast. Xinyi und Haoran sprechen mit ihr über die erste Stelle, Jahresfeiern und Prämien.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc01-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc01-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天我们又请来了丽娜。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "又|you4",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/wo3 men5/you4/qing3/lai2/le5/li4 na4 .",
+          "de": "Ich bin Haoran. Heute haben wir wieder Lena eingeladen.",
+          "lit": "Ich bin Haoran. Heute haben wir wieder Lena hergebeten."
+        },
+        {
+          "id": "h6-pc01-03",
+          "who": "lena",
+          "zh": "大家好！这次我是带着好消息来的。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "是|shi4",
+            "带|dai4",
+            "着|zhe5",
+            "好|hao3",
+            "消息|xiao1 xi5",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "da4 jia1/hao3 ! zhe4/ci4/wo3/shi4/dai4/zhe5/hao3/xiao1 xi5/lai2/de5 .",
+          "de": "Hallo zusammen! Diesmal bringe ich gute Nachrichten mit.",
+          "lit": "Hallo alle! Diesmal bin ich mit einer guten Nachricht gekommen."
+        },
+        {
+          "id": "h6-pc01-04",
+          "who": "xinyi",
+          "zh": "我早就知道了，可是还是你自己告诉大家吧。",
+          "words": [
+            "我|wo3",
+            "早|zao3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "还是|hai2 shi5",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "吧|ba5"
+          ],
+          "spoken": "wo2/zao3/jiu4/zhi1 dao4/le5 , ke3 shi4/hai2 shi5/ni3/zi4 ji3/gao4 su5/da4 jia1/ba5 .",
+          "de": "Ich weiß es ja schon längst, aber erzähl du es selbst allen.",
+          "lit": "Ich habe es längst gewusst, aber sag du es lieber selbst allen."
+        },
+        {
+          "id": "h6-pc01-05",
+          "who": "lena",
+          "zh": "我找到工作了！从七月起，我就正式在出版社上班，负责一套给德国孩子的中文书。",
+          "words": [
+            "我|wo3",
+            "找|zhao3",
+            "到|dao4",
+            "工作|gong1 zuo4",
+            "了|le5",
+            "从|cong2",
+            "七|qi1",
+            "月|yue4",
+            "起|qi3",
+            "我|wo3",
+            "就|jiu4",
+            "正式|zheng4 shi4",
+            "在|zai4",
+            "出版社|chu1 ban3 she4",
+            "上班|shang4 ban1",
+            "负责|fu4 ze2",
+            "一|yi1",
+            "套|tao4",
+            "给|gei3",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "中文|zhong1 wen2",
+            "书|shu1"
+          ],
+          "spoken": "wo2/zhao3/dao4/gong1 zuo4/le5 ! cong2/qi1/yue4/qi3 , wo3/jiu4/zheng4 shi4/zai4/chu1 ban3 she4/shang4 ban1 , fu4 ze2/yi2/tao4/gei3/de2 guo2/hai2 zi5/de5/zhong1 wen2/shu1 .",
+          "de": "Ich habe eine Stelle! Ab Juli arbeite ich fest im Verlag und bin für eine Reihe chinesischer Bücher für deutsche Kinder verantwortlich.",
+          "lit": "Ich habe Arbeit gefunden! Ab Juli gehe ich offiziell im Verlag zur Arbeit und bin für eine Reihe chinesischer Bücher für deutsche Kinder verantwortlich."
+        },
+        {
+          "id": "h6-pc01-06",
+          "who": "haoran",
+          "zh": "恭喜恭喜！那今天我们就聊一聊第一份工作。",
+          "words": [
+            "恭喜|gong1 xi3",
+            "恭喜|gong1 xi3",
+            "那|na4",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "聊|liao2",
+            "一|yi1",
+            "聊|liao2",
+            "第|di4",
+            "一|yi1",
+            "份|fen4",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "gong1 xi3/gong1 xi3 ! na4/jin1 tian1/wo3 men5/jiu4/liao2/yi4/liao2/di4/yi1/fen4/gong1 zuo4 .",
+          "de": "Herzlichen Glückwunsch! Dann sprechen wir heute über die erste Stelle.",
+          "lit": "Glückwunsch, Glückwunsch! Dann plaudern wir heute ein wenig über die erste Arbeit."
+        },
+        {
+          "id": "h6-pc01-07",
+          "who": "haoran",
+          "zh": "丽娜，你一共投了多少份简历？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "一共|yi2 gong4",
+            "投|tou2",
+            "了|le5",
+            "多少|duo1 shao5",
+            "份|fen4",
+            "简历|jian3 li4"
+          ],
+          "spoken": "li4 na4 , ni3/yi2 gong4/tou2/le5/duo1 shao5/fen4/jian3 li4 ?",
+          "de": "Lena, wie viele Bewerbungen hast du insgesamt geschickt?",
+          "lit": "Lena, wie viele Lebensläufe hast du insgesamt eingereicht?"
+        },
+        {
+          "id": "h6-pc01-08",
+          "who": "lena",
+          "zh": "一份也没投。去年九月我开始在出版社实习，新年以前，江主任问我愿不愿意留下来。",
+          "words": [
+            "一|yi1",
+            "份|fen4",
+            "也|ye3",
+            "没|mei2",
+            "投|tou2",
+            "去年|qu4 nian2",
+            "九|jiu3",
+            "月|yue4",
+            "我|wo3",
+            "开始|kai1 shi3",
+            "在|zai4",
+            "出版社|chu1 ban3 she4",
+            "实习|shi2 xi2",
+            "新年|xin1 nian2",
+            "以前|yi3 qian2",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "问|wen4",
+            "我|wo3",
+            "愿|yuan4",
+            "不|bu4",
+            "愿意|yuan4 yi4",
+            "留下|liu2 xia5",
+            "来|lai2"
+          ],
+          "spoken": "yi2/fen4/ye3/mei2/tou2 . qu4 nian2/jiu3/yue4/wo3/kai1 shi3/zai4/chu1 ban3 she4/shi2 xi2 , xin1 nian2/yi3 qian2 , jiang1/zhu3 ren4/wen4/wo3/yuan4/bu5/yuan4 yi4/liu2 xia5/lai2 .",
+          "de": "Keine einzige. Letzten September habe ich mit dem Praktikum im Verlag angefangen, und vor Neujahr hat mich Frau Jiang gefragt, ob ich bleiben möchte.",
+          "lit": "Nicht einen habe ich eingereicht. Letzten September habe ich angefangen, im Verlag ein Praktikum zu machen, vor Neujahr hat Frau Jiang mich gefragt, ob ich bleiben will oder nicht."
+        },
+        {
+          "id": "h6-pc01-09",
+          "who": "xinyi",
+          "zh": "你的运气真好。听说你们出版社的小常，投了六十多份简历，才找到这份工作。",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "运气|yun4 qi5",
+            "真|zhen1",
+            "好|hao3",
+            "听说|ting1 shuo1",
+            "你们|ni3 men5",
+            "出版社|chu1 ban3 she4",
+            "的|de5",
+            "小|xiao3",
+            "常|chang2",
+            "投|tou2",
+            "了|le5",
+            "六|liu4",
+            "十|shi2",
+            "多|duo1",
+            "份|fen4",
+            "简历|jian3 li4",
+            "才|cai2",
+            "找|zhao3",
+            "到|dao4",
+            "这|zhe4",
+            "份|fen4",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "ni3/de5/yun4 qi5/zhen1/hao3 . ting1 shuo1/ni3 men5/chu1 ban3 she4/de5/xiao3/chang2 , tou2/le5/liu4/shi2/duo1/fen4/jian3 li4 , cai2/zhao3/dao4/zhe4/fen4/gong1 zuo4 .",
+          "de": "Du hast wirklich Glück. Wie ich höre, hat Xiao Chang aus eurem Verlag über sechzig Bewerbungen geschickt, bevor er diese Stelle bekommen hat.",
+          "lit": "Dein Glück ist wirklich gut. Ich habe gehört, Xiao Chang aus eurem Verlag hat über sechzig Lebensläufe eingereicht, erst dann hat er diese Arbeit gefunden."
+        },
+        {
+          "id": "h6-pc01-10",
+          "who": "lena",
+          "zh": "是啊。他前年毕业以后，求职求了半年，那时候他甚至想去开出租车。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "他|ta1",
+            "前年|qian2 nian2",
+            "毕业|bi4 ye4",
+            "以后|yi3 hou4",
+            "求职|qiu2 zhi2",
+            "求|qiu2",
+            "了|le5",
+            "半|ban4",
+            "年|nian2",
+            "那|na4",
+            "时候|shi2 hou5",
+            "他|ta1",
+            "甚至|shen4 zhi4",
+            "想|xiang3",
+            "去|qu4",
+            "开|kai1",
+            "出租车|chu1 zu1 che1"
+          ],
+          "spoken": "shi4/a5 . ta1/qian2 nian2/bi4 ye4/yi3 hou4 , qiu2 zhi2/qiu2/le5/ban4/nian2 , na4/shi2 hou5/ta1/shen4 zhi4/xiang3/qu4/kai1/chu1 zu1 che1 .",
+          "de": "Ja. Nach seinem Abschluss vorletztes Jahr hat er ein halbes Jahr gesucht; damals hat er sogar überlegt, Taxi zu fahren.",
+          "lit": "Ja. Nachdem er vorletztes Jahr seinen Abschluss gemacht hatte, hat er ein halbes Jahr Arbeit gesucht, damals hat er sogar daran gedacht, Taxi zu fahren."
+        },
+        {
+          "id": "h6-pc01-11",
+          "who": "haoran",
+          "zh": "开出租车也不错啊，我爸爸开了二十多年呢。",
+          "words": [
+            "开|kai1",
+            "出租车|chu1 zu1 che1",
+            "也|ye3",
+            "不错|bu2 cuo4",
+            "啊|a5",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "开|kai1",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "呢|ne5"
+          ],
+          "spoken": "kai1/chu1 zu1 che1/ye3/bu2 cuo4/a5 , wo3/ba4 ba5/kai1/le5/er4/shi2/duo1/nian2/ne5 .",
+          "de": "Taxi fahren ist doch auch nicht schlecht, mein Vater macht das seit über zwanzig Jahren.",
+          "lit": "Taxi fahren ist auch nicht schlecht, mein Papa fährt schon über zwanzig Jahre."
+        },
+        {
+          "id": "h6-pc01-12",
+          "who": "xinyi",
+          "zh": "浩然，你以前在公司上班，感觉怎么样？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "以前|yi3 qian2",
+            "在|zai4",
+            "公司|gong1 si1",
+            "上班|shang4 ban1",
+            "感觉|gan3 jue2",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "hao4 ran2 , ni2/yi3 qian2/zai4/gong1 si1/shang4 ban1 , gan3 jue2/zen3 me5 yang4 ?",
+          "de": "Haoran, wie war das früher, als du noch in der Firma gearbeitet hast?",
+          "lit": "Haoran, du hast früher in der Firma gearbeitet, wie hat sich das angefühlt?"
+        },
+        {
+          "id": "h6-pc01-13",
+          "who": "haoran",
+          "zh": "我大学毕业以后，在一家自行车公司干了好几年。",
+          "words": [
+            "我|wo3",
+            "大学|da4 xue2",
+            "毕业|bi4 ye4",
+            "以后|yi3 hou4",
+            "在|zai4",
+            "一|yi1",
+            "家|jia1",
+            "自行车|zi4 xing2 che1",
+            "公司|gong1 si1",
+            "干|gan4",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "年|nian2"
+          ],
+          "spoken": "wo3/da4 xue2/bi4 ye4/yi3 hou4 , zai4/yi4/jia1/zi4 xing2 che1/gong1 si1/gan4/le5/hao2/ji3/nian2 .",
+          "de": "Nach dem Studium habe ich einige Jahre bei einer Fahrradfirma gearbeitet.",
+          "lit": "Nachdem ich die Uni abgeschlossen hatte, habe ich in einer Fahrradfirma etliche Jahre gearbeitet."
+        },
+        {
+          "id": "h6-pc01-14",
+          "who": "haoran",
+          "zh": "薪水不低，可是我每天晚上十点才下班，周末甚至也常常加班。",
+          "words": [
+            "薪水|xin1 shui5",
+            "不|bu4",
+            "低|di1",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "才|cai2",
+            "下班|xia4 ban1",
+            "周末|zhou1 mo4",
+            "甚至|shen4 zhi4",
+            "也|ye3",
+            "常常|chang2 chang2",
+            "加班|jia1 ban1"
+          ],
+          "spoken": "xin1 shui5/bu4/di1 , ke3 shi4/wo2/mei3/tian1/wan3 shang5/shi2/dian3/cai2/xia4 ban1 , zhou1 mo4/shen4 zhi4/ye3/chang2 chang2/jia1 ban1 .",
+          "de": "Das Gehalt war nicht schlecht, aber ich hatte jeden Abend erst um zehn Feierabend und habe sogar am Wochenende oft Überstunden gemacht.",
+          "lit": "Das Gehalt war nicht niedrig, aber ich hatte jeden Abend erst um zehn Feierabend, am Wochenende habe ich sogar auch oft Überstunden gemacht."
+        },
+        {
+          "id": "h6-pc01-15",
+          "who": "xinyi",
+          "zh": "所以你后来离开了公司，开了包子店。",
+          "words": [
+            "所以|suo3 yi3",
+            "你|ni3",
+            "后来|hou4 lai2",
+            "离开|li2 kai1",
+            "了|le5",
+            "公司|gong1 si1",
+            "开|kai1",
+            "了|le5",
+            "包子|bao1 zi5",
+            "店|dian4"
+          ],
+          "spoken": "suo2 yi2/ni3/hou4 lai2/li2 kai1/le5/gong1 si1 , kai1/le5/bao1 zi5/dian4 .",
+          "de": "Deshalb hast du die Firma dann verlassen und den Baozi-Laden aufgemacht.",
+          "lit": "Darum hast du später die Firma verlassen und einen Baozi-Laden eröffnet."
+        },
+        {
+          "id": "h6-pc01-16",
+          "who": "haoran",
+          "zh": "对。我走的时候，老板说每个月多给我三千块，我也没留下。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "走|zou3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "老板|lao3 ban3",
+            "说|shuo1",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "多|duo1",
+            "给|gei3",
+            "我|wo3",
+            "三|san1",
+            "千|qian1",
+            "块|kuai4",
+            "我|wo3",
+            "也|ye3",
+            "没|mei2",
+            "留下|liu2 xia5"
+          ],
+          "spoken": "dui4 . wo2/zou3/de5/shi2 hou5 , lao2 ban3/shuo1/mei3/ge5/yue4/duo1/gei2/wo3/san1/qian1/kuai4 , wo2/ye3/mei2/liu2 xia5 .",
+          "de": "Genau. Als ich ging, hat mir der Chef dreitausend Yuan mehr im Monat angeboten, und ich bin trotzdem nicht geblieben.",
+          "lit": "Richtig. Als ich wegging, sagte der Chef, er gebe mir jeden Monat dreitausend mehr, ich bin trotzdem nicht geblieben."
+        },
+        {
+          "id": "h6-pc01-17",
+          "who": "lena",
+          "zh": "三千块也不少啊！你当时不后悔吗？",
+          "words": [
+            "三|san1",
+            "千|qian1",
+            "块|kuai4",
+            "也|ye3",
+            "不|bu4",
+            "少|shao3",
+            "啊|a5",
+            "你|ni3",
+            "当时|dang1 shi2",
+            "不|bu4",
+            "后悔|hou4 hui3",
+            "吗|ma5"
+          ],
+          "spoken": "san1/qian1/kuai4/ye3/bu4/shao3/a5 ! ni3/dang1 shi2/bu2/hou4 hui3/ma5 ?",
+          "de": "Dreitausend ist ja nicht wenig! Hast du es damals nicht bereut?",
+          "lit": "Dreitausend Yuan ist auch nicht wenig! Hast du es damals nicht bereut?"
+        },
+        {
+          "id": "h6-pc01-18",
+          "who": "haoran",
+          "zh": "一点儿也不后悔。由于是自己的店，现在比以前更累，可是每天都很开心。",
+          "words": [
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "后悔|hou4 hui3",
+            "由于|you2 yu2",
+            "是|shi4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "店|dian4",
+            "现在|xian4 zai4",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "更|geng4",
+            "累|lei4",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "很|hen3",
+            "开心|kai1 xin1"
+          ],
+          "spoken": "yi4 dian2 r5/ye3/bu2/hou4 hui3 . you2 yu2/shi4/zi4 ji3/de5/dian4 , xian4 zai4/bi2/yi3 qian2/geng4/lei4 , ke3 shi4/mei3/tian1/dou1/hen3/kai1 xin1 .",
+          "de": "Kein bisschen. Weil es mein eigener Laden ist, ist es jetzt anstrengender als früher, aber ich bin jeden Tag froh.",
+          "lit": "Kein bisschen bereut. Weil es mein eigener Laden ist, ist es jetzt anstrengender als früher, aber ich bin jeden Tag froh."
+        },
+        {
+          "id": "h6-pc01-19",
+          "who": "xinyi",
+          "zh": "对于刚开始工作的年轻人来说，什么最重要？薪水，还是兴趣？",
+          "words": [
+            "对于|dui4 yu2",
+            "刚|gang1",
+            "开始|kai1 shi3",
+            "工作|gong1 zuo4",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "来|lai2",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "薪水|xin1 shui5",
+            "还是|hai2 shi5",
+            "兴趣|xing4 qu4"
+          ],
+          "spoken": "dui4 yu2/gang1/kai1 shi3/gong1 zuo4/de5/nian2 qing1/ren2/lai2/shuo1 , shen2 me5/zui4/zhong4 yao4 ? xin1 shui5 , hai2 shi5/xing4 qu4 ?",
+          "de": "Was ist für junge Leute, die gerade anfangen zu arbeiten, am wichtigsten? Das Gehalt oder das Interesse?",
+          "lit": "Was junge Leute betrifft, die gerade anfangen zu arbeiten, was ist am wichtigsten? Gehalt oder Interesse?"
+        },
+        {
+          "id": "h6-pc01-20",
+          "who": "lena",
+          "zh": "我觉得是兴趣。江主任一开始就告诉我，我们的薪水比大公司低一点儿，可是我不在乎。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "是|shi4",
+            "兴趣|xing4 qu4",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "一|yi1",
+            "开始|kai1 shi3",
+            "就|jiu4",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "我们|wo3 men5",
+            "的|de5",
+            "薪水|xin1 shui5",
+            "比|bi3",
+            "大|da4",
+            "公司|gong1 si1",
+            "低|di1",
+            "一点儿|yi4 dian3 r5",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "不|bu4",
+            "在乎|zai4 hu5"
+          ],
+          "spoken": "wo3/jue2 de5/shi4/xing4 qu4 . jiang1/zhu3 ren4/yi4/kai1 shi3/jiu4/gao4 su5/wo3 , wo3 men5/de5/xin1 shui5/bi3/da4/gong1 si1/di1/yi4 dian3 r5 , ke3 shi4/wo3/bu2/zai4 hu5 .",
+          "de": "Ich finde, das Interesse. Frau Jiang hat mir gleich zu Anfang gesagt, dass sie etwas weniger zahlen als große Firmen, aber das ist mir egal.",
+          "lit": "Ich finde, es ist das Interesse. Frau Jiang hat mir gleich am Anfang gesagt, unser Gehalt ist etwas niedriger als bei großen Firmen, aber mir ist es egal."
+        },
+        {
+          "id": "h6-pc01-21",
+          "who": "haoran",
+          "zh": "可是薪水太低的话，房租怎么办？",
+          "words": [
+            "可是|ke3 shi4",
+            "薪水|xin1 shui5",
+            "太|tai4",
+            "低|di1",
+            "的话|de5 hua4",
+            "房租|fang2 zu1",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "ke3 shi4/xin1 shui5/tai4/di1/de5 hua4 , fang2 zu1/zen3 me5 ban4 ?",
+          "de": "Aber wenn das Gehalt zu niedrig ist, wie bezahlt man dann die Miete?",
+          "lit": "Aber falls das Gehalt zu niedrig ist, was macht man mit der Miete?"
+        },
+        {
+          "id": "h6-pc01-22",
+          "who": "lena",
+          "zh": "我跟欣怡一起住，房租不贵。反正我也很少买东西。",
+          "words": [
+            "我|wo3",
+            "跟|gen1",
+            "欣怡|xin1 yi2",
+            "一起|yi4 qi3",
+            "住|zhu4",
+            "房租|fang2 zu1",
+            "不|bu4",
+            "贵|gui4",
+            "反正|fan3 zheng4",
+            "我|wo3",
+            "也|ye3",
+            "很|hen3",
+            "少|shao3",
+            "买|mai3",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "wo3/gen1/xin1 yi2/yi4 qi3/zhu4 , fang2 zu1/bu2/gui4 . fan3 zheng4/wo2/ye2/hen2/shao2/mai3/dong1 xi5 .",
+          "de": "Ich wohne mit Xinyi zusammen, die Miete ist nicht teuer. Ich kaufe ja sowieso selten etwas.",
+          "lit": "Ich wohne mit Xinyi zusammen, die Miete ist nicht teuer. Ohnehin kaufe ich auch sehr selten Sachen."
+        },
+        {
+          "id": "h6-pc01-23",
+          "who": "xinyi",
+          "zh": "没错，她平时很少逛商场。可是今天下午，她居然在商场花了一千五百多块！",
+          "words": [
+            "没|mei2",
+            "错|cuo4",
+            "她|ta1",
+            "平时|ping2 shi2",
+            "很|hen3",
+            "少|shao3",
+            "逛|guang4",
+            "商场|shang1 chang3",
+            "可是|ke3 shi4",
+            "今天|jin1 tian1",
+            "下午|xia4 wu3",
+            "她|ta1",
+            "居然|ju1 ran2",
+            "在|zai4",
+            "商场|shang1 chang3",
+            "花|hua1",
+            "了|le5",
+            "一|yi1",
+            "千|qian1",
+            "五|wu3",
+            "百|bai3",
+            "多|duo1",
+            "块|kuai4"
+          ],
+          "spoken": "mei2/cuo4 , ta1/ping2 shi2/hen2/shao3/guang4/shang1 chang3 . ke3 shi4/jin1 tian1/xia4 wu3 , ta1/ju1 ran2/zai4/shang1 chang3/hua1/le5/yi4/qian1/wu2/bai3/duo1/kuai4 !",
+          "de": "Stimmt, sie geht sonst kaum ins Kaufhaus. Aber heute Nachmittag hat sie dort doch tatsächlich über tausendfünfhundert Yuan ausgegeben!",
+          "lit": "Richtig, sie bummelt normalerweise sehr selten durchs Kaufhaus. Aber heute Nachmittag hat sie im Kaufhaus doch tatsächlich über tausendfünfhundert Yuan ausgegeben!"
+        },
+        {
+          "id": "h6-pc01-24",
+          "who": "lena",
+          "zh": "那不是我的钱，是购物券！昨天晚上出版社开年会，我抽奖抽到了最大的奖：一张三千块的购物券。",
+          "words": [
+            "那|na4",
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "钱|qian2",
+            "是|shi4",
+            "购物|gou4 wu4",
+            "券|quan4",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "出版社|chu1 ban3 she4",
+            "开|kai1",
+            "年会|nian2 hui4",
+            "我|wo3",
+            "抽奖|chou1 jiang3",
+            "抽|chou1",
+            "到|dao4",
+            "了|le5",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "奖|jiang3",
+            "一|yi1",
+            "张|zhang1",
+            "三|san1",
+            "千|qian1",
+            "块|kuai4",
+            "的|de5",
+            "购物|gou4 wu4",
+            "券|quan4"
+          ],
+          "spoken": "na4/bu2/shi4/wo3/de5/qian2 , shi4/gou4 wu4/quan4 ! zuo2 tian1/wan3 shang5/chu1 ban3 she4/kai1/nian2 hui4 , wo3/chou1 jiang3/chou1/dao4/le5/zui4/da4/de5/jiang3 : yi4/zhang1/san1/qian1/kuai4/de5/gou4 wu4/quan4 .",
+          "de": "Das war nicht mein Geld, das war ein Gutschein! Gestern Abend war die Jahresfeier des Verlags, und ich habe bei der Verlosung den Hauptpreis gezogen: einen Einkaufsgutschein über dreitausend Yuan.",
+          "lit": "Das ist nicht mein Geld, das ist ein Einkaufsgutschein! Gestern Abend hielt der Verlag die Jahresfeier ab, bei der Verlosung habe ich den größten Preis gezogen: einen Einkaufsgutschein über dreitausend Yuan."
+        },
+        {
+          "id": "h6-pc01-25",
+          "who": "haoran",
+          "zh": "三千块！你的号码一定很好吧？",
+          "words": [
+            "三|san1",
+            "千|qian1",
+            "块|kuai4",
+            "你|ni3",
+            "的|de5",
+            "号码|hao4 ma3",
+            "一定|yi2 ding4",
+            "很|hen3",
+            "好|hao3",
+            "吧|ba5"
+          ],
+          "spoken": "san1/qian1/kuai4 ! ni3/de5/hao4 ma3/yi2 ding4/hen2/hao3/ba5 ?",
+          "de": "Dreitausend! Du hattest bestimmt eine gute Nummer, oder?",
+          "lit": "Dreitausend Yuan! Deine Nummer war bestimmt sehr gut, oder?"
+        },
+        {
+          "id": "h6-pc01-26",
+          "who": "lena",
+          "zh": "四十四号。大家都笑我，说这个号码不好。可是最后总裁亲自抽出来的，就是四十四号。",
+          "words": [
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "我|wo3",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "号码|hao4 ma3",
+            "不|bu4",
+            "好|hao3",
+            "可是|ke3 shi4",
+            "最后|zui4 hou4",
+            "总裁|zong3 cai2",
+            "亲自|qin1 zi4",
+            "抽|chou1",
+            "出来|chu1 lai2",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4"
+          ],
+          "spoken": "si4/shi2/si4/hao4 . da4 jia1/dou1/xiao4/wo3 , shuo1/zhe4 ge5/hao4 ma3/bu4/hao3 . ke3 shi4/zui4 hou4/zong3 cai2/qin1 zi4/chou1/chu1 lai5/de5 , jiu4 shi4/si4/shi2/si4/hao4 .",
+          "de": "Die Vierundvierzig. Alle haben mich ausgelacht und gesagt, die Nummer sei schlecht. Aber die Nummer, die der Generaldirektor am Ende selbst gezogen hat, war genau die Vierundvierzig.",
+          "lit": "Nummer vierundvierzig. Alle haben über mich gelacht und gesagt, diese Nummer sei nicht gut. Aber was der Generaldirektor am Ende persönlich herausgezogen hat, war genau Nummer vierundvierzig."
+        },
+        {
+          "id": "h6-pc01-27",
+          "who": "xinyi",
+          "zh": "所以说，号码好不好，谁也说不清楚。",
+          "words": [
+            "所以|suo3 yi3",
+            "说|shuo1",
+            "号码|hao4 ma3",
+            "好|hao3",
+            "不|bu4",
+            "好|hao3",
+            "谁|shei2",
+            "也|ye3",
+            "说|shuo1",
+            "不|bu4",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "suo2 yi3/shuo1 , hao4 ma2/hao3/bu5/hao3 , shei2/ye3/shuo1/bu4/qing1 chu5 .",
+          "de": "Man sieht also: Ob eine Nummer Glück bringt, kann keiner sagen.",
+          "lit": "Darum gesagt: Ob eine Nummer gut oder nicht gut ist, kann niemand klar sagen."
+        },
+        {
+          "id": "h6-pc01-28",
+          "who": "haoran",
+          "zh": "说到年会，上个星期我们店也开了年会。",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "年会|nian2 hui4",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "店|dian4",
+            "也|ye3",
+            "开|kai1",
+            "了|le5",
+            "年会|nian2 hui4"
+          ],
+          "spoken": "shuo1/dao4/nian2 hui4 , shang4/ge5/xing1 qi1/wo3 men5/dian4/ye3/kai1/le5/nian2 hui4 .",
+          "de": "Apropos Jahresfeier: Unser Laden hatte letzte Woche auch eine.",
+          "lit": "Wo wir von Jahresfeiern reden, letzte Woche hat unser Laden auch eine Jahresfeier abgehalten."
+        },
+        {
+          "id": "h6-pc01-29",
+          "who": "lena",
+          "zh": "你们店人那么少，也开年会？",
+          "words": [
+            "你们|ni3 men5",
+            "店|dian4",
+            "人|ren2",
+            "那么|na4 me5",
+            "少|shao3",
+            "也|ye3",
+            "开|kai1",
+            "年会|nian2 hui4"
+          ],
+          "spoken": "ni3 men5/dian4/ren2/na4 me5/shao3 , ye3/kai1/nian2 hui4 ?",
+          "de": "Ihr seid doch so wenige im Laden, und trotzdem eine Jahresfeier?",
+          "lit": "In eurem Laden sind so wenige Leute, ihr haltet auch eine Jahresfeier ab?"
+        },
+        {
+          "id": "h6-pc01-30",
+          "who": "haoran",
+          "zh": "当然！马师傅、小周和送包子的那个学生，再加上我，一起吃了一顿火锅。",
+          "words": [
+            "当然|dang1 ran2",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "小|xiao3",
+            "周|zhou1",
+            "和|he2",
+            "送|song4",
+            "包子|bao1 zi5",
+            "的|de5",
+            "那个|na4 ge5",
+            "学生|xue2 sheng1",
+            "再|zai4",
+            "加上|jia1 shang4",
+            "我|wo3",
+            "一起|yi4 qi3",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "顿|dun4",
+            "火锅|huo3 guo1"
+          ],
+          "spoken": "dang1 ran2 ! ma3/shi1 fu5 , xiao3/zhou1/he2/song4/bao1 zi5/de5/na4 ge5/xue2 sheng1 , zai4/jia1 shang4/wo3 , yi4 qi3/chi1/le5/yi2/dun4/huo3 guo1 .",
+          "de": "Natürlich! Meister Ma, Xiao Zhou, der Student, der die Baozi ausliefert, und ich haben zusammen Feuertopf gegessen.",
+          "lit": "Natürlich! Meister Ma, Xiao Zhou und der Student, der Baozi ausliefert, dazu noch ich, wir haben zusammen eine Mahlzeit Feuertopf gegessen."
+        },
+        {
+          "id": "h6-pc01-31",
+          "who": "haoran",
+          "zh": "此外，为了激励大家，我今年第一次给他们发了年终奖。",
+          "words": [
+            "此外|ci3 wai4",
+            "为了|wei4 le5",
+            "激励|ji1 li4",
+            "大家|da4 jia1",
+            "我|wo3",
+            "今年|jin1 nian2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "给|gei3",
+            "他们|ta1 men5",
+            "发|fa1",
+            "了|le5",
+            "年终|nian2 zhong1",
+            "奖|jiang3"
+          ],
+          "spoken": "ci3 wai4 , wei4 le5/ji1 li4/da4 jia1 , wo3/jin1 nian2/di4/yi1/ci4/gei3/ta1 men5/fa1/le5/nian2 zhong1/jiang3 .",
+          "de": "Außerdem habe ich ihnen dieses Jahr zum ersten Mal eine Jahresprämie gezahlt, als Ansporn.",
+          "lit": "Außerdem habe ich ihnen, um alle anzuspornen, dieses Jahr zum ersten Mal eine Jahresprämie ausgezahlt."
+        },
+        {
+          "id": "h6-pc01-32",
+          "who": "xinyi",
+          "zh": "那老板自己呢？老板有没有年终奖？",
+          "words": [
+            "那|na4",
+            "老板|lao3 ban3",
+            "自己|zi4 ji3",
+            "呢|ne5",
+            "老板|lao3 ban3",
+            "有|you3",
+            "没有|mei2 you3",
+            "年终|nian2 zhong1",
+            "奖|jiang3"
+          ],
+          "spoken": "na4/lao2 ban3/zi4 ji3/ne5 ? lao2 ban2/you3/mei2 you3/nian2 zhong1/jiang3 ?",
+          "de": "Und der Chef selbst? Bekommt der Chef auch eine Jahresprämie?",
+          "lit": "Und der Chef selbst? Hat der Chef eine Jahresprämie oder nicht?"
+        },
+        {
+          "id": "h6-pc01-33",
+          "who": "haoran",
+          "zh": "老板的年终奖，就是过年的时候能好好休息几天。",
+          "words": [
+            "老板|lao3 ban3",
+            "的|de5",
+            "年终|nian2 zhong1",
+            "奖|jiang3",
+            "就是|jiu4 shi4",
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "能|neng2",
+            "好好|hao3 hao3",
+            "休息|xiu1 xi5",
+            "几|ji3",
+            "天|tian1"
+          ],
+          "spoken": "lao2 ban3/de5/nian2 zhong1/jiang3 , jiu4 shi4/guo4 nian2/de5/shi2 hou5/neng2/hao2 hao3/xiu1 xi5/ji3/tian1 .",
+          "de": "Die Jahresprämie des Chefs ist, dass er sich übers Frühlingsfest ein paar Tage richtig ausruhen kann.",
+          "lit": "Die Jahresprämie des Chefs ist eben, dass er sich zum Frühlingsfest ein paar Tage gut ausruhen kann."
+        },
+        {
+          "id": "h6-pc01-34",
+          "who": "lena",
+          "zh": "浩然，你们明年的年会也可以抽奖啊。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你们|ni3 men5",
+            "明年|ming2 nian2",
+            "的|de5",
+            "年会|nian2 hui4",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "抽奖|chou1 jiang3",
+            "啊|a5"
+          ],
+          "spoken": "hao4 ran2 , ni3 men5/ming2 nian2/de5/nian2 hui4/ye2/ke2 yi3/chou1 jiang3/a5 .",
+          "de": "Haoran, ihr könntet nächstes Jahr bei eurer Jahresfeier auch etwas verlosen.",
+          "lit": "Haoran, bei eurer Jahresfeier nächstes Jahr könnt ihr auch eine Verlosung machen."
+        },
+        {
+          "id": "h6-pc01-35",
+          "who": "haoran",
+          "zh": "好主意！奖品就是四十四个包子。",
+          "words": [
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "奖品|jiang3 pin3",
+            "就是|jiu4 shi4",
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "hao2/zhu3 yi5 ! jiang2 pin3/jiu4 shi4/si4/shi2/si4/ge5/bao1 zi5 .",
+          "de": "Gute Idee! Der Preis sind vierundvierzig Baozi.",
+          "lit": "Gute Idee! Der Preis sind eben vierundvierzig Baozi."
+        },
+        {
+          "id": "h6-pc01-36",
+          "who": "xinyi",
+          "zh": "四十四个包子？谁吃得了啊？",
+          "words": [
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "谁|shei2",
+            "吃|chi1",
+            "得|de5",
+            "了|liao3",
+            "啊|a5"
+          ],
+          "spoken": "si4/shi2/si4/ge5/bao1 zi5 ? shei2/chi1/de5/liao3/a5 ?",
+          "de": "Vierundvierzig Baozi? Wer soll die denn schaffen?",
+          "lit": "Vierundvierzig Baozi? Wer kann die aufessen?"
+        },
+        {
+          "id": "h6-pc01-37",
+          "who": "haoran",
+          "zh": "我啊！可惜，老板没有名额。",
+          "words": [
+            "我|wo3",
+            "啊|a5",
+            "可惜|ke3 xi1",
+            "老板|lao3 ban3",
+            "没有|mei2 you3",
+            "名额|ming2 e2"
+          ],
+          "spoken": "wo3/a5 ! ke3 xi1 , lao2 ban3/mei2 you3/ming2 e2 .",
+          "de": "Ich! Leider hat der Chef keinen Platz bei der Verlosung.",
+          "lit": "Ich! Schade, der Chef hat keinen Platz."
+        },
+        {
+          "id": "h6-pc01-38",
+          "who": "xinyi",
+          "zh": "好，今天就聊到这里。谢谢丽娜，祝你工作顺利！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "聊|liao2",
+            "到|dao4",
+            "这里|zhe4 li3",
+            "谢谢|xie4 xie5",
+            "丽娜|li4 na4",
+            "祝|zhu4",
+            "你|ni3",
+            "工作|gong1 zuo4",
+            "顺利|shun4 li4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/liao2/dao4/zhe4 li5 . xie4 xie5/li4 na4 , zhu4/ni3/gong1 zuo4/shun4 li4 !",
+          "de": "Gut, das war es für heute. Danke, Lena, und viel Erfolg bei der Arbeit!",
+          "lit": "Gut, heute plaudern wir bis hierher. Danke, Lena, ich wünsche dir, dass die Arbeit gut läuft!"
+        },
+        {
+          "id": "h6-pc01-39",
+          "who": "lena",
+          "zh": "谢谢你们！大家再见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你们|ni3 men5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "xie4 xie5/ni3 men5 ! da4 jia1/zai4 jian4 !",
+          "de": "Danke euch! Tschüss zusammen!",
+          "lit": "Danke euch! Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h6-pc01-08",
+          "q": {
+            "id": "h6-pc01-q1",
+            "zh": "丽娜一共投了多少份简历？",
+            "words": [
+              "丽娜|li4 na4",
+              "一共|yi2 gong4",
+              "投|tou2",
+              "了|le5",
+              "多少|duo1 shao5",
+              "份|fen4",
+              "简历|jian3 li4"
+            ],
+            "spoken": "li4 na4/yi2 gong4/tou2/le5/duo1 shao5/fen4/jian3 li4 ?",
+            "de": "Wie viele Bewerbungen hat Lena geschickt?"
+          },
+          "options": [
+            {
+              "id": "h6-pc01-q1a",
+              "zh": "一份也没投。",
+              "words": [
+                "一|yi1",
+                "份|fen4",
+                "也|ye3",
+                "没|mei2",
+                "投|tou2"
+              ],
+              "spoken": "yi2/fen4/ye3/mei2/tou2 .",
+              "de": "Keine einzige."
+            },
+            {
+              "id": "h6-pc01-q1b",
+              "zh": "六十多份。",
+              "words": [
+                "六|liu4",
+                "十|shi2",
+                "多|duo1",
+                "份|fen4"
+              ],
+              "spoken": "liu4/shi2/duo1/fen4 .",
+              "de": "Über sechzig."
+            },
+            {
+              "id": "h6-pc01-q1c",
+              "zh": "十几份。",
+              "words": [
+                "十|shi2",
+                "几|ji3",
+                "份|fen4"
+              ],
+              "spoken": "shi2/ji3/fen4 .",
+              "de": "Zehn bis zwanzig."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was wollte Xiao Chang bei der Stellensuche sogar einmal machen?",
+          "options": [
+            "Taxi fahren",
+            "einen Laden aufmachen",
+            "nach Deutschland gehen"
+          ],
+          "answer": 0,
+          "at": "h6-pc01-10"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc01-11"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc01-12",
+          "at": "h6-pc01-14",
+          "q": {
+            "id": "h6-pc01-q2",
+            "zh": "浩然以前在公司上班，感觉怎么样？",
+            "words": [
+              "浩然|hao4 ran2",
+              "以前|yi3 qian2",
+              "在|zai4",
+              "公司|gong1 si1",
+              "上班|shang4 ban1",
+              "感觉|gan3 jue2",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "hao4 ran2/yi3 qian2/zai4/gong1 si1/shang4 ban1 , gan3 jue2/zen3 me5 yang4 ?",
+            "de": "Wie war es für Haoran, als er früher in der Firma arbeitete?"
+          },
+          "options": [
+            {
+              "id": "h6-pc01-q2a",
+              "zh": "薪水不低，可是常常加班。",
+              "words": [
+                "薪水|xin1 shui5",
+                "不|bu4",
+                "低|di1",
+                "可是|ke3 shi4",
+                "常常|chang2 chang2",
+                "加班|jia1 ban1"
+              ],
+              "spoken": "xin1 shui5/bu4/di1 , ke3 shi4/chang2 chang2/jia1 ban1 .",
+              "de": "Das Gehalt war nicht schlecht, aber er machte oft Überstunden."
+            },
+            {
+              "id": "h6-pc01-q2b",
+              "zh": "薪水很低，可是一点儿也不忙。",
+              "words": [
+                "薪水|xin1 shui5",
+                "很|hen3",
+                "低|di1",
+                "可是|ke3 shi4",
+                "一点儿|yi4 dian3 r5",
+                "也|ye3",
+                "不|bu4",
+                "忙|mang2"
+              ],
+              "spoken": "xin1 shui5/hen3/di1 , ke3 shi4/yi4 dian2 r5/ye3/bu4/mang2 .",
+              "de": "Das Gehalt war niedrig, aber er hatte gar nichts zu tun."
+            },
+            {
+              "id": "h6-pc01-q2c",
+              "zh": "他每天下午四点就下班了。",
+              "words": [
+                "他|ta1",
+                "每|mei3",
+                "天|tian1",
+                "下午|xia4 wu3",
+                "四|si4",
+                "点|dian3",
+                "就|jiu4",
+                "下班|xia4 ban1",
+                "了|le5"
+              ],
+              "spoken": "ta1/mei3/tian1/xia4 wu3/si4/dian3/jiu4/xia4 ban1/le5 .",
+              "de": "Er hatte jeden Tag um vier Uhr nachmittags Feierabend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Haorans Chef ihm angeboten, als er ging?",
+          "options": [
+            "dreitausend Yuan mehr im Monat",
+            "einen Posten als Leiter",
+            "mehr Urlaub"
+          ],
+          "answer": 0,
+          "at": "h6-pc01-16"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc01-24",
+          "q": {
+            "id": "h6-pc01-q3",
+            "zh": "丽娜的购物券是怎么来的？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "购物|gou4 wu4",
+              "券|quan4",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "来|lai2",
+              "的|de5"
+            ],
+            "spoken": "li4 na4/de5/gou4 wu4/quan4/shi4/zen3 me5/lai2/de5 ?",
+            "de": "Woher hat Lena den Gutschein?"
+          },
+          "options": [
+            {
+              "id": "h6-pc01-q3a",
+              "zh": "她在年会上抽奖抽到的。",
+              "words": [
+                "她|ta1",
+                "在|zai4",
+                "年会|nian2 hui4",
+                "上|shang4",
+                "抽奖|chou1 jiang3",
+                "抽|chou1",
+                "到|dao4",
+                "的|de5"
+              ],
+              "spoken": "ta1/zai4/nian2 hui4/shang4/chou1 jiang3/chou1/dao4/de5 .",
+              "de": "Sie hat ihn auf der Jahresfeier bei der Verlosung gewonnen."
+            },
+            {
+              "id": "h6-pc01-q3b",
+              "zh": "江主任送给她的。",
+              "words": [
+                "江|jiang1",
+                "主任|zhu3 ren4",
+                "送|song4",
+                "给|gei3",
+                "她|ta1",
+                "的|de5"
+              ],
+              "spoken": "jiang1/zhu3 ren4/song4/gei3/ta1/de5 .",
+              "de": "Frau Jiang hat ihn ihr geschenkt."
+            },
+            {
+              "id": "h6-pc01-q3c",
+              "zh": "她自己花钱买的。",
+              "words": [
+                "她|ta1",
+                "自己|zi4 ji3",
+                "花|hua1",
+                "钱|qian2",
+                "买|mai3",
+                "的|de5"
+              ],
+              "spoken": "ta1/zi4 ji3/hua1/qian2/mai3/de5 .",
+              "de": "Sie hat ihn selbst gekauft."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie hat Haorans Laden seine Jahresfeier gefeiert?",
+          "options": [
+            "mit einem gemeinsamen Feuertopf",
+            "in einem Hotel mit Programm",
+            "gar nicht"
+          ],
+          "answer": 0,
+          "at": "h6-pc01-30"
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc01-31",
+          "gap": 2,
+          "wrong": [
+            "剩余|sheng4 yu2",
+            "黑暗|hei1 an4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc01-33",
+          "q": {
+            "id": "h6-pc01-q4",
+            "zh": "老板的年终奖是什么？",
+            "words": [
+              "老板|lao3 ban3",
+              "的|de5",
+              "年终|nian2 zhong1",
+              "奖|jiang3",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "lao2 ban3/de5/nian2 zhong1/jiang3/shi4/shen2 me5 ?",
+            "de": "Was ist die Jahresprämie des Chefs?"
+          },
+          "options": [
+            {
+              "id": "h6-pc01-q4a",
+              "zh": "过年的时候能好好休息几天。",
+              "words": [
+                "过年|guo4 nian2",
+                "的|de5",
+                "时候|shi2 hou5",
+                "能|neng2",
+                "好好|hao3 hao3",
+                "休息|xiu1 xi5",
+                "几|ji3",
+                "天|tian1"
+              ],
+              "spoken": "guo4 nian2/de5/shi2 hou5/neng2/hao2 hao3/xiu1 xi5/ji3/tian1 .",
+              "de": "Übers Frühlingsfest ein paar Tage ausruhen."
+            },
+            {
+              "id": "h6-pc01-q4b",
+              "zh": "三千块钱。",
+              "words": [
+                "三|san1",
+                "千|qian1",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "san1/qian1/kuai4/qian2 .",
+              "de": "Dreitausend Yuan."
+            },
+            {
+              "id": "h6-pc01-q4c",
+              "zh": "四十四个包子。",
+              "words": [
+                "四|si4",
+                "十|shi2",
+                "四|si4",
+                "个|ge4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "si4/shi2/si4/ge5/bao1 zi5 .",
+              "de": "Vierundvierzig Baozi."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll es bei der Verlosung im Laden nächstes Jahr zu gewinnen geben?",
+          "options": [
+            "vierundvierzig Baozi",
+            "einen Einkaufsgutschein",
+            "einen Feuertopf"
+          ],
+          "answer": 0,
+          "at": "h6-pc01-35"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc01-03",
+            "h6-pc01-18",
+            "h6-pc01-26",
+            "h6-pc01-37"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "求职|qiu2 zhi2",
+            "激励|ji1 li4",
+            "名额|ming2 e2",
+            "抽奖|chou1 jiang3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "level": 6,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-27"
+  },
+  "words": {
+    "求职|qiu2 zhi2": {
+      "wrong": [
+        "要求|yao1 qiu2",
+        "职业|zhi2 ye4",
+        "请求|qing3 qiu2"
+      ]
+    },
+    "年终|nian2 zhong1": {
+      "wrong": [
+        "年轻|nian2 qing1",
+        "终于|zhong1 yu2",
+        "年级|nian2 ji2"
+      ]
+    },
+    "抽奖|chou1 jiang3": {
+      "wrong": [
+        "奖金|jiang3 jin1",
+        "奖励|jiang3 li4",
+        "抽|chou1"
+      ]
+    },
+    "内衣|nei4 yi1": {
+      "wrong": [
+        "内容|nei4 rong2",
+        "毛衣|mao2 yi1",
+        "上衣|shang4 yi1"
+      ]
+    }
+  }
+}
