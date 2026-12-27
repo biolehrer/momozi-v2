@@ -6,7 +6,10 @@ import {
   archBridge,
   archRail,
   crescent,
+  firecrackers,
   flakes,
+  lanternString,
+  bigDrum,
   type InkClass,
   lampAt,
   bareTree,
@@ -1172,11 +1175,264 @@ function eisfest(c: Ctx) {
   })
 }
 
+/**
+ * Bauernhaus im Nordosten (东北): breiter Backsteinbau mit flachem Satteldach und Schnee, lange Fensterreihe mit
+ * Scherenschnitten, Tür mit roten Spruchbändern und 福, freistehender Schornstein am Giebel (跨海烟囱) mit Rauch,
+ * Mais- und Chilizöpfe; `v` wählt Fensterzahl, Schornsteinseite, Zaun, Laternenstange. Boden bei y
+ */
+function neHouse(b: Bag, x: number, y: number, w: number, h: number, v: number, r: () => number) {
+  const wins = 2 + (v % 3)
+  const chim = v % 2 ? 1 : -1
+  put(b, 'wall', rect(x, y - h, w, h))
+  // Backsteinlagen als feine Linien
+  let brick = ''
+  for (let yy = y - h * 0.1; yy > y - h; yy -= h * 0.12) brick += `M${f(x)} ${f(yy)} H${f(x + w)}`
+  put(b, 'farline', brick)
+  // Dach mit Schnee und Ziegelfirst
+  const rh = h * (0.55 + (v % 2) * 0.12)
+  const thatch = v % 3 === 2
+  put(b, thatch ? 'glow' : 'roof', `M${f(x - w * 0.05)} ${f(y - h + h * 0.04)} L${f(x + w * 0.5)} ${f(y - h - rh)} L${f(x + w * 1.05)} ${f(y - h + h * 0.04)} Z`)
+  if (thatch) {
+    let st = ''
+    for (let k = 1; k < 12; k++) st += `M${f(x - w * 0.05 + (k * w * 1.1) / 12)} ${f(y - h + h * 0.04)} L${f(x + w * 0.5 + ((k - 6) * w * 0.02))} ${f(y - h - rh * 0.7)}`
+    put(b, 'twig', st)
+  } else {
+    let tl = ''
+    for (let k = 1; k < 4; k++) tl += `M${f(x - w * 0.05 + (k * w * 0.55) / 4)} ${f(y - h + h * 0.04 - (k * (rh + h * 0.04)) / 4)} H${f(x + w * 1.05 - (k * w * 0.55) / 4)}`
+    put(b, 'farline', tl)
+  }
+  put(b, 'snow', `M${f(x - w * 0.03)} ${f(y - h - h * 0.02)} L${f(x + w * 0.5)} ${f(y - h - rh)} L${f(x + w * 1.03)} ${f(y - h - h * 0.02)} q${f(-w * 0.2)} ${f(-h * 0.06)} ${f(-w * 0.32)} ${f(-h * 0.02)} T${f(x + w * 0.5)} ${f(y - h - rh * 0.78)} q${f(-w * 0.15)} ${f(rh * 0.3)} ${f(-w * 0.3)} ${f(rh * 0.5)} T${f(x - w * 0.03)} ${f(y - h - h * 0.02)} Z`)
+  // Tür in der Mitte oder etwas versetzt, mit Spruchbändern und 福
+  const dx = x + w * (0.42 + ((v * 7) % 3) * 0.06)
+  const dw = w * 0.12
+  put(b, 'roof', rect(dx, y - h * 0.72, dw, h * 0.72))
+  put(b, 'accent', rect(dx - w * 0.035, y - h * 0.72, w * 0.025, h * 0.66) + rect(dx + dw + w * 0.01, y - h * 0.72, w * 0.025, h * 0.66) + rect(dx - w * 0.03, y - h * 0.82, dw + w * 0.06, h * 0.07))
+  put(b, 'accent', `M${f(dx + dw / 2)} ${f(y - h * 0.5)} l${f(dw * 0.3)} ${f(dw * 0.3)} l${f(-dw * 0.3)} ${f(dw * 0.3)} l${f(-dw * 0.3)} ${f(-dw * 0.3)} Z`)
+  // Fenster mit Gitter und roten Scherenschnitten
+  let lat = ''
+  let cut = ''
+  const slots: number[] = []
+  for (let k = 0; k < wins; k++) {
+    const left = k < wins / 2
+    const span = left ? dx - x - w * 0.08 : x + w - (dx + dw) - w * 0.08
+    const n = left ? Math.ceil(wins / 2) : Math.floor(wins / 2)
+    const idx = left ? k : k - Math.ceil(wins / 2)
+    const ww = (span / Math.max(1, n)) * 0.78
+    const wx = (left ? x + w * 0.04 : dx + dw + w * 0.04) + idx * (span / Math.max(1, n)) + (span / Math.max(1, n) - ww) / 2
+    slots.push(wx)
+    const wy = y - h * 0.78
+    put(b, 'glow', rect(wx, wy, ww, h * 0.5))
+    lat += rect(wx, wy, ww, h * 0.5)
+    for (let q = 1; q < 4; q++) lat += `M${f(wx + (ww * q) / 4)} ${f(wy)} V${f(wy + h * 0.5)}`
+    lat += `M${f(wx)} ${f(wy + h * 0.25)} H${f(wx + ww)}`
+    cut += circle(wx + ww * 0.25, wy + h * 0.13, h * 0.05) + circle(wx + ww * 0.75, wy + h * 0.37, h * 0.05)
+  }
+  put(b, 'twig', lat)
+  put(b, 'accent', cut)
+  // Mais- und Chilizöpfe unter der Traufe
+  let corn = ''
+  let chili = ''
+  for (const t of v % 2 ? [0.06, 0.94] : [0.06]) {
+    const cx = x + w * t
+    for (let k = 0; k < 5; k++) corn += `M${f(cx)} ${f(y - h + k * h * 0.1)} q${f(h * 0.05)} ${f(h * 0.05)} 0 ${f(h * 0.1)} q${f(-h * 0.05)} ${f(-h * 0.05)} 0 ${f(-h * 0.1)} Z`
+  }
+  const cx = x + w * (v % 2 ? 0.32 : 0.9)
+  for (let k = 0; k < 5; k++) chili += `M${f(cx - h * 0.02)} ${f(y - h + k * h * 0.08)} q${f(h * 0.02)} ${f(h * 0.1)} ${f(h * 0.04)} 0 Z`
+  put(b, 'glow', corn)
+  put(b, 'accent', chili)
+  // freistehender Schornstein am Giebel, mit Rauch
+  const sx = chim > 0 ? x + w + w * 0.08 : x - w * 0.12
+  put(b, 'arch', rect(sx, y - h - rh * 1.1, w * 0.05, h + rh * 1.1) + rect(chim > 0 ? x + w : sx + w * 0.05, y - h * 0.18, w * 0.08, h * 0.12))
+  put(b, 'snow', rect(sx - w * 0.006, y - h - rh * 1.14, w * 0.062, h * 0.05))
+  put(b, 'twig', `M${f(sx + w * 0.025)} ${f(y - h - rh * 1.2)} c${f(-w * 0.04)} ${f(-h * 0.3)} ${f(w * 0.06)} ${f(-h * 0.4)} ${f(w * 0.01)} ${f(-h * 0.8)} c${f(-w * 0.04)} ${f(-h * 0.25)} ${f(w * 0.05)} ${f(-h * 0.35)} ${f(w * 0.06)} ${f(-h * 0.6)}`)
+  // Holzzaun (木障子) oder Laternenstange
+  if (v % 3 === 1) {
+    let fence = ''
+    const fx = chim > 0 ? x - w * 0.36 : x + w + w * 0.04
+    for (let k = 0; k < 10; k++) fence += `M${f(fx + k * w * 0.033)} ${f(y)} l${f((r() - 0.5) * h * 0.04)} ${f(-h * (0.42 + r() * 0.12))}`
+    put(b, 'ink', fence + `M${f(fx)} ${f(y - h * 0.3)} H${f(fx + w * 0.32)}`)
+  } else {
+    const lx = chim > 0 ? x - w * 0.12 : x + w + w * 0.14
+    put(b, 'ink', `M${f(lx)} ${f(y)} V${f(y - h * 2.3)}`)
+    const l = hangLantern(lx, y - h * 2.2, h * 0.2)
+    put(b, 'accent', l.red)
+    put(b, 'glow', l.gold)
+  }
+  void slots
+}
+
+/** Holzstapel (柴火垛) mit Schnee: gestapelte Scheite, Stirnseiten als Kreise; Boden bei y */
+function woodpile(b: Bag, x: number, y: number, w: number, h: number) {
+  put(b, 'arch', `M${f(x)} ${f(y)} V${f(y - h * 0.8)} Q${f(x + w * 0.5)} ${f(y - h * 1.1)} ${f(x + w)} ${f(y - h * 0.8)} V${f(y)} Z`)
+  let ends = ''
+  for (let yy = y - h * 0.1; yy > y - h * 0.8; yy -= h * 0.16) for (let xx = x + h * 0.08; xx < x + w; xx += h * 0.16) ends += circle(xx, yy, h * 0.06)
+  put(b, 'wall', ends)
+  put(b, 'snow', `M${f(x - w * 0.02)} ${f(y - h * 0.8)} Q${f(x + w * 0.5)} ${f(y - h * 1.16)} ${f(x + w * 1.02)} ${f(y - h * 0.8)} Q${f(x + w * 0.5)} ${f(y - h * 0.98)} ${f(x - w * 0.02)} ${f(y - h * 0.8)} Z`)
+}
+
+/** Strohmiete: runder Haufen mit Spitze und Schneehaube; Boden bei y */
+function strawStack(b: Bag, x: number, y: number, h: number) {
+  put(b, 'glow', smooth([[x - h * 0.45, y, 1], [x - h * 0.42, y - h * 0.5], [x - h * 0.2, y - h * 0.85], [x, y - h], [x + h * 0.2, y - h * 0.85], [x + h * 0.42, y - h * 0.5], [x + h * 0.45, y, 1]]))
+  let st = ''
+  for (let k = -3; k <= 3; k++) st += `M${f(x + k * h * 0.12)} ${f(y)} Q${f(x + k * h * 0.08)} ${f(y - h * 0.5)} ${f(x + k * h * 0.02)} ${f(y - h * 0.85)}`
+  put(b, 'twig', st)
+  put(b, 'snow', smooth([[x - h * 0.3, y - h * 0.72], [x, y - h * 1.02], [x + h * 0.3, y - h * 0.72], [x, y - h * 0.8]]))
+}
+
+/**
+ * Yangge-Tänzer auf Stelzen (高跷秧歌): Stelzen unter weiten Hosen, Jacke, rote Schärpe, in einer Hand der Fächer, in
+ * der anderen ein langes rotes Seidentuch, Blumen im Kopfschmuck; Stelzenfuß auf y, Höhe s. `kind` 0 Frau, 1 Mann, 2 Alter mit Pfeife
+ */
+function stiltDancer(c: Ctx, x: number, y: number, s: number, dir: number, phase: number, kind: number) {
+  const { out } = c
+  const d = dir
+  const foot = y - s * 0.3
+  const lift = Math.sin(phase * Math.PI * 2) * s * 0.03
+  // Stelzen
+  add(out, 'ink', `M${f(x - s * 0.04)} ${f(y)} L${f(x - s * 0.05)} ${f(foot)} M${f(x + s * 0.05)} ${f(y - lift)} L${f(x + s * 0.06)} ${f(foot - lift)}`)
+  const hip = { x, y: foot - s * 0.3 }
+  const neck = { x: x + d * s * 0.02, y: hip.y - s * 0.24 }
+  // weite Hosen bis über die Stelzen
+  add(out, kind === 1 ? 'roof' : 'leaf', smooth([[hip.x - s * 0.07, hip.y], [hip.x + s * 0.08, hip.y], [x + s * 0.09, foot - lift - s * 0.01, 1], [x + s * 0.02, foot - lift + s * 0.02, 1], [x, hip.y + s * 0.12], [x - s * 0.02, foot + s * 0.02, 1], [x - s * 0.09, foot, 1]]))
+  // Jacke mit Schärpe
+  add(out, kind === 0 ? 'accent' : 'glow', smooth([[neck.x - s * 0.06, neck.y + s * 0.02], [neck.x + s * 0.06, neck.y + s * 0.02], [hip.x + s * 0.1, hip.y + s * 0.04, 1], [hip.x - s * 0.1, hip.y + s * 0.04, 1]]))
+  add(out, kind === 0 ? 'glow' : 'accent', `M${f(hip.x - s * 0.09)} ${f(hip.y - s * 0.02)} H${f(hip.x + s * 0.09)} v${f(s * 0.03)} H${f(hip.x - s * 0.09)} Z`)
+  // Arme: einer hoch mit Fächer, einer zur Seite mit Seidentuch
+  const sh = { x: neck.x, y: neck.y + s * 0.04 }
+  const up = { x: sh.x + d * s * 0.16, y: sh.y - s * (0.16 + Math.sin(phase * 6.3) * 0.04) }
+  const side = { x: sh.x - d * s * 0.2, y: sh.y + s * 0.04 }
+  add(out, 'ink', `M${f(sh.x)} ${f(sh.y)} Q${f(sh.x + d * s * 0.12)} ${f(sh.y - s * 0.02)} ${f(up.x)} ${f(up.y)} M${f(sh.x)} ${f(sh.y)} Q${f(sh.x - d * s * 0.1)} ${f(sh.y + s * 0.06)} ${f(side.x)} ${f(side.y)}`)
+  if (kind === 2) {
+    // Alter mit langer Pfeife und Hut
+    add(out, 'ink', `M${f(up.x)} ${f(up.y)} L${f(up.x + d * s * 0.14)} ${f(up.y + s * 0.08)}`)
+    add(out, 'roof', `M${f(neck.x - s * 0.1)} ${f(neck.y - s * 0.16)} H${f(neck.x + s * 0.1)} L${f(neck.x + s * 0.05)} ${f(neck.y - s * 0.22)} H${f(neck.x - s * 0.05)} Z`)
+  } else {
+    const fr = s * 0.1
+    add(out, 'glow', `M${f(up.x)} ${f(up.y)} L${f(up.x - fr)} ${f(up.y - fr * 0.6)} A${f(fr * 1.15)} ${f(fr * 1.15)} 0 0 1 ${f(up.x + fr)} ${f(up.y - fr * 0.6)} Z`)
+    add(out, 'twig', `M${f(up.x)} ${f(up.y)} L${f(up.x)} ${f(up.y - fr * 1.15)} M${f(up.x)} ${f(up.y)} L${f(up.x - fr * 0.6)} ${f(up.y - fr)} M${f(up.x)} ${f(up.y)} L${f(up.x + fr * 0.6)} ${f(up.y - fr)}`)
+  }
+  // langes Seidentuch in Wellen
+  const w2 = s * 0.035
+  const sx = side.x
+  const sy = side.y
+  add(out, 'accent', `M${f(sx)} ${f(sy)} q${f(-d * s * 0.08)} ${f(s * 0.08)} ${f(-d * s * 0.04)} ${f(s * 0.18)} t${f(-d * s * 0.06)} ${f(s * 0.16)} l${f(d * w2)} ${f(w2 * 0.3)} q${f(-d * s * 0.02)} ${f(-s * 0.08)} ${f(d * s * 0.05)} ${f(-s * 0.16)} T${f(sx + d * w2)} ${f(sy)} Z`)
+  // Kopf und Kopfschmuck
+  add(out, 'inkfill', circle(neck.x, neck.y - s * 0.06, s * 0.055))
+  if (kind === 0) add(out, 'blossom', circle(neck.x - s * 0.04, neck.y - s * 0.11, s * 0.03) + circle(neck.x + s * 0.03, neck.y - s * 0.12, s * 0.028) + circle(neck.x, neck.y - s * 0.13, s * 0.024))
+  if (kind === 1) add(out, 'accent', `M${f(neck.x - s * 0.06)} ${f(neck.y - s * 0.09)} h${f(s * 0.12)} v${f(s * 0.03)} h${f(-s * 0.12)} Z`)
+}
+
+/**
+ * HSK 6, Neujahr im Norden: Dorf im Nordosten am ersten Neujahrstag. Breite Backsteinhäuser mit Schnee, roten
+ * Spruchbändern, Scherenschnitten, Mais- und Chilizöpfen, freistehenden Schornsteinen; Holzstapel, Strohmieten, Birken,
+ * Laternen an Stangen. In der Mitte auf dem Dorfplatz die Yangge-Truppe auf Stelzen mit Fächern und Seidentüchern, die
+ * große Trommel und Becken. Unten Familien auf dem Weg zum Neujahrsbesuch, Kinder mit Knallern
+ */
+function yangge(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * (0.78 + r() * 0.1), 0.08)
+  mountains(c, 'far2', 'sanft', { base: 0.44, top: 0.32, vary: 0.04, wide: [1.4, 2.2], gap: [-0.3, 0.2], shoulders: 1 })
+  mountains(c, 'far', 'sanft', { base: 0.46, top: 0.36, vary: 0.03, wide: [1, 1.6], gap: [-0.2, 0.3], shoulders: 1 })
+  const y0 = H * 0.48
+  const mx = between(c, W * (0.48 + r() * 0.06))
+  const b: Bag = {}
+  type Item = 'haus' | 'holz' | 'stroh' | 'birken' | 'stangen'
+  const seq: Item[] = ['birken', 'haus', 'holz', 'haus', 'stroh', 'birken', 'haus', 'stangen', 'haus', 'holz', 'birken', 'haus', 'stroh']
+  let x = -H * 0.05 + r() * H * 0.1
+  let i = 0
+  let v = Math.floor(r() * 6)
+  while (x < W + H * 0.1) {
+    if (x + H * 0.5 > mx - H * 0.62 && x < mx + H * 0.6) {
+      x = mx + H * 0.62
+      continue
+    }
+    const it = seq[i++ % seq.length]
+    if (it === 'haus') {
+      const w = H * (0.36 + r() * 0.2)
+      const h = H * (0.12 + r() * 0.04)
+      neHouse(b, x + H * 0.12, y0, w, h, v++, r)
+      x += w + H * 0.26
+    } else if (it === 'holz') {
+      woodpile(b, x, y0, H * 0.14, H * 0.07)
+      x += H * 0.18
+    } else if (it === 'stroh') {
+      strawStack(b, x + H * 0.08, y0, H * 0.13)
+      if (r() < 0.6) strawStack(b, x + H * 0.2, y0, H * 0.1)
+      x += H * 0.3
+    } else if (it === 'stangen') {
+      for (let k = 0; k < 2; k++) {
+        const lx = x + H * (0.04 + k * 0.1)
+        put(b, 'ink', `M${f(lx)} ${f(y0)} V${f(y0 - H * 0.3)}`)
+        const l = hangLantern(lx, y0 - H * 0.29, H * 0.03)
+        put(b, 'accent', l.red)
+        put(b, 'glow', l.gold)
+      }
+      x += H * 0.22
+    } else {
+      for (let k = 0; k < 3; k++) rimeBirch(b, x + H * (0.04 + k * 0.06), y0, H * (0.24 + r() * 0.1), r)
+      x += H * 0.24
+    }
+  }
+  emit(c, b)
+  // Hauptmotiv: Dorfplatz mit Lichterbogen, Trommel und der Stelzentruppe
+  {
+    const a = H * 0.6
+    const ls = lanternString(mx - a, mx + a, y0 - H * 0.36, H * 0.03, 11, H * 0.014)
+    add(out, 'ink', `M${f(mx - a)} ${f(y0)} V${f(y0 - H * 0.38)} M${f(mx + a)} ${f(y0)} V${f(y0 - H * 0.38)}` + ls.line)
+    add(out, 'accent', ls.bodies)
+    // große Trommel auf dem Gestell, Trommler, Beckenschläger
+    const dr = bigDrum(mx - H * 0.46, y0, H * 0.16)
+    add(out, 'ink', dr.stand)
+    add(out, 'accent', dr.drum)
+    add(out, 'glow', dr.gold)
+    const dm = figure(mx - H * 0.36, y0, H * 0.16, -1, 'jubel')
+    add(out, 'ink', dm.body)
+    add(out, 'inkfill', dm.torso + dm.head)
+    const cy = figure(mx + H * 0.5, y0, H * 0.15, -1, 'jubel')
+    add(out, 'ink', cy.body)
+    add(out, 'inkfill', cy.torso + cy.head)
+    add(out, 'glow', circle(cy.hand.x, cy.hand.y, H * 0.016) + circle(cy.hand.x - H * 0.05, cy.hand.y, H * 0.016))
+    const kinds = [0, 1, 0, 2, 0, 1]
+    for (let k = 0; k < 6; k++) stiltDancer(c, mx - H * 0.27 + k * H * 0.13, y0 + H * 0.005, H * (0.28 + (k % 2) * 0.02), k % 3 === 2 ? -1 : 1, r(), kinds[k])
+  }
+  mist(c, 0.5, 0.12)
+  foreBank(c, 'schnee')
+  // unten: Familien zum Neujahrsbesuch mit Geschenken, Kinder mit Knallern, Zuschauer
+  const Y = H * 0.975
+  lowSpots(c, 110 + r() * 60, 170, 36).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3], [0, 2, 1, 3])
+    if (k === 0) {
+      // Familie mit Geschenkkarton und Kind an der Hand
+      const hand = coatPerson(c, x, H * 0.12, 1, 'trag')
+      add(out, 'accent', rect(hand.x - H * 0.014, hand.y - H * 0.03, H * 0.03, H * 0.028))
+      add(out, 'glow', rect(hand.x - H * 0.014, hand.y - H * 0.018, H * 0.03, H * 0.004))
+      coatPerson(c, x + H * 0.07, H * 0.115, 1, 'geh')
+      person(c, x + H * 0.12, H * 0.07, 1, 'geh')
+    } else if (k === 1) {
+      // Knallerkette am Ast, Kinder halten sich die Ohren zu
+      const fc = firecrackers(x, Y - H * 0.14, H * 0.1)
+      add(out, 'ink', fc.cord + `M${f(x - H * 0.04)} ${f(Y)} L${f(x)} ${f(Y - H * 0.15)}`)
+      add(out, 'accent', fc.reds)
+      person(c, x + H * 0.07, H * 0.07, -1, 'jubel')
+    } else if (k === 2) {
+      // Gastgeber verbeugt sich vor den Gästen (拜年)
+      const h1 = coatPerson(c, x, H * 0.12, 1, 'steh')
+      void h1
+      coatPerson(c, x + H * 0.08, H * 0.115, -1, 'trag')
+    } else {
+      // Lena und Xinyi mit Mützen schauen der Truppe zu
+      const hand = coatPerson(c, x, H * 0.115, 1, 'schau')
+      add(out, 'inkfill', rect(hand.x - H * 0.008, hand.y - H * 0.012, H * 0.018, H * 0.012))
+      coatPerson(c, x + H * 0.075, H * 0.12, 1, 'steh')
+    }
+  })
+}
+
 export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   laba,
   buecherturm,
   eisfest,
-  yangge: sketch,
+  yangge,
   laternenraetsel: sketch,
   chengyu: sketch,
   'gruene-mauer': sketch,
@@ -1233,6 +1489,19 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
         emit(c, b, ['halo', 'water', 'wall', 'inkfill', 'glow', 'farline', 'twig', 'snow'])
       })
       ground(0.86)
+      return true
+    }
+    case 'yangge': {
+      hills2(0.74, 'sanft', 0.56, [50, 70], [-8, 6])
+      scaled(k, 60, (c) => {
+        const b: Bag = {}
+        neHouse(b, 4, y, 30, 9, 1, seeded(2))
+        strawStack(b, 44, y, 9)
+        emit(c, b)
+        const kinds = [0, 1, 0]
+        for (let q = 0; q < 3; q++) stiltDancer(c, 56 + q * 9, y + 1, 22, 1, q * 0.3, kinds[q])
+      })
+      ground(0.88)
       return true
     }
     default:
