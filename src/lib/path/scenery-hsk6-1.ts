@@ -28,6 +28,7 @@ import {
   lanternString,
   bigDrum,
   type InkClass,
+  type InkShape,
   lampAt,
   bareTree,
   between,
@@ -63,6 +64,85 @@ export const SCENES_HSK6_1 = ['laba', 'buecherturm', 'eisfest', 'yangge', 'later
 type Scene = (typeof SCENES_HSK6_1)[number]
 
 /* ------------------------------------------------------------- eigene Helfer ------------------------------------------------------------- */
+
+/** Verschiebt einen Pfad um (dx, dy); absolute Befehle werden versetzt, relative bleiben */
+function shiftPath(d: string, dx: number, dy: number): string {
+  const tok = d.match(/[MLHVCSQTAZmlhvcsqtaz]|-?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?/g) ?? []
+  let out = ''
+  let cmd = ''
+  let k = 0
+  for (const t of tok) {
+    if (/[A-Za-z]/.test(t)) {
+      cmd = t
+      k = 0
+      out += t
+      continue
+    }
+    let v = Number(t)
+    const abs = cmd === cmd.toUpperCase()
+    if (abs) {
+      if (cmd === 'H') v += dx
+      else if (cmd === 'V') v += dy
+      else if (cmd === 'A') {
+        const j = k % 7
+        if (j === 5) v += dx
+        else if (j === 6) v += dy
+      } else if (cmd !== 'Z') v += k % 2 === 0 ? dx : dy
+    }
+    out += (out.length && !/[A-Za-z]$/.test(out) ? ' ' : '') + f(v)
+    k++
+  }
+  return out
+}
+
+/**
+ * Zeichnet eine Reihe hinten kleiner: `draw` bekommt ein Ctx mit H·s (alle Maße und die Grundlinie H·0,48 schrumpfen mit),
+ * danach rückt alles so, dass die Grundlinie bei H·(0,48 − lift) liegt. So bekommen die Bauten dasselbe Verhältnis zu den
+ * Leuten und Bäumen wie in HSK 5, und zwei Reihen mit verschiedenem s geben Tiefe statt einer geraden Linie
+ */
+function backRow(c: Ctx, s: number, lift: number, draw: (cv: Ctx) => void) {
+  const tmp: InkShape[] = []
+  draw({ ...c, H: c.H * s, out: tmp })
+  const dy = c.H * 0.48 * (1 - s) - c.H * lift
+  for (const sh of tmp) c.out.push({ c: sh.c, d: shiftPath(sh.d, 0, dy) })
+}
+
+/**
+ * Sanft welliger Boden für die hintere Reihe, damit nicht alles auf einer geraden Linie steht: zeichnet ihn als `mid`
+ * und gibt die Bodenhöhe je x zurück. In den Bereichen `flat` (z. B. Dorfplatz, Hauptmotiv) läuft er auf y0 aus
+ */
+function terrain(c: Ctx, y0: number, amp: number, flat: [number, number][]): (x: number) => number {
+  const { W, H, r } = c
+  const k1 = (Math.PI * 2) / (H * (1.4 + r() * 0.6))
+  const k2 = (Math.PI * 2) / (H * (0.6 + r() * 0.3))
+  const p1 = r() * 6
+  const p2 = r() * 6
+  const fade = H * 0.25
+  const lift = (x: number) => {
+    let a = amp * (0.55 + 0.45 * Math.sin(x * k1 + p1)) * (0.75 + 0.25 * Math.sin(x * k2 + p2))
+    for (const [x0, x1] of flat) {
+      const d = x < x0 ? x0 - x : x > x1 ? x - x1 : 0
+      a *= Math.min(1, d / fade) ** 2 * (3 - 2 * Math.min(1, d / fade))
+    }
+    return a
+  }
+  let d = `M-20 ${f(y0 + H * 0.01)}`
+  for (let x = -20; x <= W + 20; x += H * 0.04) d += ` L${f(x)} ${f(y0 - lift(x))}`
+  d += ` L${f(W + 20)} ${f(y0 + H * 0.01)} Z`
+  add(c.out, 'mid', d)
+  return (x: number) => y0 - lift(x)
+}
+
+/** Steinterrasse (台基) unter einer Halle: weißer Sockel mit Brüstung und Mitteltreppe; Boden bei y, Höhe th */
+function terrace(b: Bag, cx: number, y: number, w: number, th: number) {
+  put(b, 'wall', rect(cx - w / 2, y - th, w, th + 1))
+  let bal = `M${f(cx - w / 2)} ${f(y - th - th * 0.35)} H${f(cx - w * 0.08)} M${f(cx + w * 0.08)} ${f(y - th - th * 0.35)} H${f(cx + w / 2)}`
+  for (let x = cx - w / 2; x <= cx + w / 2 + 0.1; x += w / 14) if (Math.abs(x - cx) > w * 0.08) bal += `M${f(x)} ${f(y - th)} v${f(-th * 0.4)}`
+  let st = ''
+  const n = Math.max(3, Math.round(th / 3))
+  for (let k = 1; k < n; k++) st += `M${f(cx - w * 0.07 - k * 0.6)} ${f(y - (th * k) / n)} H${f(cx + w * 0.07 + k * 0.6)}`
+  put(b, 'farline', bal + st)
+}
 
 /** Fester Zufall für kleine Bilder (Mini-Helfer mit `() => 0.5` legen sonst alles auf einen Punkt) */
 function seeded(n: number): () => number {
@@ -313,104 +393,111 @@ function laba(c: Ctx) {
   const y0 = H * 0.48
   const mx = between(c, W * (0.5 + r() * 0.06))
   const hotelX = Math.max(mx + H * 1.4, W - H * 0.9 - r() * H * 0.3)
-  // ferne Hutong-Dächer und ein paar Wohntürme hinter den Mauern
-  let far = ''
-  for (let x = -20 + r() * 30; x < W; x += H * (0.1 + r() * 0.06)) {
-    const w = H * (0.08 + r() * 0.05)
-    if (r() < 0.16) far += rect(x, y0 - H * (0.14 + r() * 0.08), w * 0.6, H * 0.2)
-    far += roof(x + w / 2, y0 - H * 0.04, w, H * 0.035) + rect(x + w * 0.1, y0 - H * 0.04, w * 0.8, H * 0.04)
-  }
-  add(out, 'far', far)
-  // niedrige rote Tempelmauer mit gelber Kappe hinter den Hallen, zuerst gezeichnet
-  add(out, 'accent', rect(-20, y0 - H * 0.04, Math.min(hotelX - H * 0.5, W) + 20, H * 0.04))
-  add(out, 'roof', rect(-20, y0 - H * 0.048, Math.min(hotelX - H * 0.5, W) + 20, H * 0.009))
-  const b: Bag = {}
-  // Folge links → rechts: Ehrentore, Torhalle, Glocken-/Trommelturm, Halle der Himmelskönige, Haupthalle, (Wanfu), Halle
-  type Item = 'tore' | 'torhalle' | 'turm' | 'halle' | 'haupthalle' | 'baeume' | 'zypressen' | 'ofen'
-  const seq: Item[] = ['zypressen', 'tore', 'baeume', 'torhalle', 'turm', 'halle', 'zypressen', 'haupthalle', 'ofen', 'baeume', 'halle', 'zypressen', 'turm', 'baeume', 'halle']
-  let x = -H * 0.05 + r() * H * 0.1
-  let i = 0
-  const smokeAt: number[] = []
-  while (x < hotelX - H * 0.6) {
-    if (x + H * 0.4 > mx - H * 0.5 && x < mx + H * 0.5) {
-      x = mx + H * 0.52
-      continue
+  backRow(c, 0.75, 0, (cv) => {
+    const { H, out } = cv
+    const y0 = H * 0.48
+    // ferne Hutong-Dächer und ein paar Wohntürme hinter den Mauern
+    let far = ''
+    for (let x = -20 + r() * 30; x < W; x += H * (0.1 + r() * 0.06)) {
+      const w = H * (0.08 + r() * 0.05)
+      if (r() < 0.16) far += rect(x, y0 - H * (0.14 + r() * 0.08), w * 0.6, H * 0.2)
+      far += roof(x + w / 2, y0 - H * 0.04, w, H * 0.035) + rect(x + w * 0.1, y0 - H * 0.04, w * 0.8, H * 0.04)
     }
-    const it = seq[i++ % seq.length]
-    if (it === 'tore') {
-      for (let k = 0; k < 3; k++) woodArch(b, x + H * 0.17 + k * H * 0.38, y0 + H * 0.005, H * 0.34, true)
-      x += H * 1.2
-    } else if (it === 'torhalle') {
-      templeHall(b, x + H * 0.16, y0, H * 0.3, H * 0.2, { tiles: 'glow', snow: true, bays: 3 })
-      x += H * 0.38
-    } else if (it === 'turm') {
-      // Glocken- oder Trommelturm: Sockel, Obergeschoss mit Bogenöffnung, doppeltes Dach
-      const cx = x + H * 0.1
-      put(b, 'wall', rect(cx - H * 0.08, y0 - H * 0.09, H * 0.16, H * 0.09))
-      put(b, 'inkfill', `M${f(cx - H * 0.02)} ${f(y0)} v${f(-H * 0.05)} q${f(H * 0.02)} ${f(-H * 0.022)} ${f(H * 0.04)} 0 v${f(H * 0.05)} Z`)
-      put(b, 'accent', rect(cx - H * 0.065, y0 - H * 0.16, H * 0.13, H * 0.07))
-      put(b, 'glow', circle(cx, y0 - H * 0.125, H * 0.018))
-      const ra = hallRoof(cx, y0 - H * 0.16, H * 0.2, H * 0.05)
-      const rb = hallRoof(cx, y0 - H * 0.2, H * 0.15, H * 0.05)
-      put(b, 'accent', rect(cx - H * 0.045, y0 - H * 0.2, H * 0.09, H * 0.04))
-      put(b, 'glow', ra.tiles + rb.tiles)
-      put(b, 'roof', ra.ridge + rb.ridge)
-      put(b, 'snow', snowRoof(cx, y0 - H * 0.16, H * 0.19, H * 0.048) + snowRoof(cx, y0 - H * 0.2, H * 0.14, H * 0.048))
-      x += H * 0.24
-    } else if (it === 'halle' || it === 'haupthalle') {
-      const big = it === 'haupthalle'
-      const w = H * (big ? 0.5 : 0.36)
-      templeHall(b, x + w / 2 + H * 0.02, y0, w, H * (big ? 0.28 : 0.22), { tiles: 'glow', snow: true, double: big, bays: big ? 7 : 5, lit: big })
-      smokeAt.push(x + w / 2)
-      x += w + H * 0.1
-    } else if (it === 'zypressen') {
-      for (let k = 0; k < 2; k++) oldCypress(b, x + H * 0.05 + k * H * 0.09, y0 - H * 0.02, H * (0.2 + r() * 0.07), r)
-      x += H * 0.24
-    } else if (it === 'baeume') {
-      put(b, 'ink', bareTree(x + H * 0.06, y0 - H * 0.02, H * (0.2 + r() * 0.05), r) + bareTree(x + H * 0.14, y0 - H * 0.02, H * (0.16 + r() * 0.04), r, -1))
-      x += H * 0.22
-    } else {
-      // Räuchergefäß vor der Halle
-      incenseBurner(b, x + H * 0.06, y0 + H * 0.01, H * 0.06)
-      x += H * 0.14
+    add(out, 'far', far)
+    // niedrige rote Tempelmauer mit gelber Kappe hinter den Hallen, zuerst gezeichnet
+    add(out, 'accent', rect(-20, y0 - H * 0.04, Math.min(hotelX - H * 0.5, W) + 20, H * 0.04))
+    add(out, 'roof', rect(-20, y0 - H * 0.048, Math.min(hotelX - H * 0.5, W) + 20, H * 0.009))
+    const b: Bag = {}
+    // Folge links → rechts: Ehrentore, Torhalle, Glocken-/Trommelturm, Halle der Himmelskönige, Haupthalle, (Wanfu), Halle
+    type Item = 'tore' | 'torhalle' | 'turm' | 'halle' | 'haupthalle' | 'baeume' | 'zypressen' | 'ofen'
+    const seq: Item[] = ['zypressen', 'tore', 'baeume', 'torhalle', 'turm', 'halle', 'zypressen', 'haupthalle', 'ofen', 'baeume', 'halle', 'zypressen', 'turm', 'baeume', 'halle']
+    let x = -H * 0.05 + r() * H * 0.1
+    let i = 0
+    const smokeAt: number[] = []
+    while (x < hotelX - H * 0.6) {
+      if (x + H * 0.4 > mx - H * 0.5 && x < mx + H * 0.5) {
+        x = mx + H * 0.52
+        continue
+      }
+      const it = seq[i++ % seq.length]
+      if (it === 'tore') {
+        for (let k = 0; k < 3; k++) woodArch(b, x + H * 0.17 + k * H * 0.38, y0 + H * 0.005, H * 0.34, true)
+        x += H * 1.2
+      } else if (it === 'torhalle') {
+        terrace(b, x + H * 0.16, y0, H * 0.36, H * 0.025)
+        templeHall(b, x + H * 0.16, y0 - H * 0.025, H * 0.3, H * 0.2, { tiles: 'glow', snow: true, bays: 3 })
+        x += H * 0.38
+      } else if (it === 'turm') {
+        // Glocken- oder Trommelturm: Sockel, Obergeschoss mit Bogenöffnung, doppeltes Dach
+        const cx = x + H * 0.1
+        put(b, 'wall', rect(cx - H * 0.08, y0 - H * 0.09, H * 0.16, H * 0.09))
+        put(b, 'inkfill', `M${f(cx - H * 0.02)} ${f(y0)} v${f(-H * 0.05)} q${f(H * 0.02)} ${f(-H * 0.022)} ${f(H * 0.04)} 0 v${f(H * 0.05)} Z`)
+        put(b, 'accent', rect(cx - H * 0.065, y0 - H * 0.16, H * 0.13, H * 0.07))
+        put(b, 'glow', circle(cx, y0 - H * 0.125, H * 0.018))
+        const ra = hallRoof(cx, y0 - H * 0.16, H * 0.2, H * 0.05)
+        const rb = hallRoof(cx, y0 - H * 0.2, H * 0.15, H * 0.05)
+        put(b, 'accent', rect(cx - H * 0.045, y0 - H * 0.2, H * 0.09, H * 0.04))
+        put(b, 'glow', ra.tiles + rb.tiles)
+        put(b, 'roof', ra.ridge + rb.ridge)
+        put(b, 'snow', snowRoof(cx, y0 - H * 0.16, H * 0.19, H * 0.048) + snowRoof(cx, y0 - H * 0.2, H * 0.14, H * 0.048))
+        x += H * 0.24
+      } else if (it === 'halle' || it === 'haupthalle') {
+        const big = it === 'haupthalle'
+        const w = H * (big ? 0.5 : 0.36)
+        const th = H * (big ? 0.08 : 0.035 + r() * 0.025)
+        terrace(b, x + w / 2 + H * 0.02, y0, w * 1.18, th)
+        templeHall(b, x + w / 2 + H * 0.02, y0 - th, w, H * (big ? 0.28 : 0.22), { tiles: 'glow', snow: true, double: big, bays: big ? 7 : 5, lit: big })
+        smokeAt.push(x + w / 2)
+        x += w + H * 0.1
+      } else if (it === 'zypressen') {
+        for (let k = 0; k < 2; k++) oldCypress(b, x + H * 0.05 + k * H * 0.09, y0 - H * 0.02, H * (0.2 + r() * 0.07), r)
+        x += H * 0.24
+      } else if (it === 'baeume') {
+        put(b, 'ink', bareTree(x + H * 0.06, y0 - H * 0.02, H * (0.2 + r() * 0.05), r) + bareTree(x + H * 0.14, y0 - H * 0.02, H * (0.16 + r() * 0.04), r, -1))
+        x += H * 0.22
+      } else {
+        // Räuchergefäß vor der Halle
+        incenseBurner(b, x + H * 0.06, y0 + H * 0.01, H * 0.06)
+        x += H * 0.14
+      }
     }
-  }
-  const wt = wanfuPavilion(b, mx, y0, H * 0.76, true)
-  oldCypress(b, mx - H * 0.5, y0 - H * 0.01, H * 0.24, r)
-  oldCypress(b, mx + H * 0.48, y0 - H * 0.01, H * 0.22, r)
-  void wt
-  emit(c, b)
-  // rechts im Abend: die Stadt mit Fenstern und das Hotel mit roten Laternen und Spruchband
-  {
-    const t: Bag = {}
-    let lit = ''
-    for (let x = hotelX - H * 0.55; x < W + 10; x += H * (0.14 + r() * 0.06)) {
-      if (Math.abs(x - hotelX) < H * 0.3) continue
-      const w = H * (0.09 + r() * 0.04)
-      const h = H * (0.16 + r() * 0.12)
-      put(t, 'arch-far', rect(x, y0 - h, w, h))
-      for (let fy = y0 - h + H * 0.02; fy < y0 - H * 0.03; fy += H * 0.025)
-        for (let fx = x + w * 0.15; fx < x + w * 0.8; fx += H * 0.02) if (r() < 0.35) lit += rect(fx, fy, H * 0.009, H * 0.011)
+    const wt = wanfuPavilion(b, mx, y0, H * 0.76, true)
+    oldCypress(b, mx - H * 0.5, y0 - H * 0.01, H * 0.24, r)
+    oldCypress(b, mx + H * 0.48, y0 - H * 0.01, H * 0.22, r)
+    void wt
+    emit(cv, b)
+    // rechts im Abend: die Stadt mit Fenstern und das Hotel mit roten Laternen und Spruchband
+    {
+      const t: Bag = {}
+      let lit = ''
+      for (let x = hotelX - H * 0.55; x < W + 10; x += H * (0.14 + r() * 0.06)) {
+        if (Math.abs(x - hotelX) < H * 0.3) continue
+        const w = H * (0.09 + r() * 0.04)
+        const h = H * (0.16 + r() * 0.12)
+        put(t, 'arch-far', rect(x, y0 - h, w, h))
+        for (let fy = y0 - h + H * 0.02; fy < y0 - H * 0.03; fy += H * 0.025)
+          for (let fx = x + w * 0.15; fx < x + w * 0.8; fx += H * 0.02) if (r() < 0.35) lit += rect(fx, fy, H * 0.009, H * 0.011)
+      }
+      const hw = H * 0.32
+      const hh = H * 0.36
+      put(t, 'arch-far', rect(hotelX - hw / 2, y0 - hh, hw, hh) + rect(hotelX - hw * 0.4, y0 - hh - H * 0.03, hw * 0.8, H * 0.03))
+      for (let fy = y0 - hh + H * 0.03; fy < y0 - H * 0.1; fy += H * 0.03)
+        for (let fx = hotelX - hw * 0.42; fx < hotelX + hw * 0.4; fx += H * 0.026) lit += rect(fx, fy, H * 0.012, H * 0.014)
+      // Krone mit Schild, senkrechtes Spruchband, Vordach, Festsaal im Erdgeschoss hell, Laternen an der Traufe
+      put(t, 'arch-far', rect(hotelX - hw * 0.25, y0 - hh - H * 0.06, hw * 0.5, H * 0.03) + rect(hotelX - H * 0.003, y0 - hh - H * 0.1, H * 0.006, H * 0.04))
+      put(t, 'accent', rect(hotelX + hw * 0.36, y0 - hh * 0.8, H * 0.03, hh * 0.55))
+      put(t, 'roof', `M${f(hotelX - hw * 0.62)} ${f(y0 - H * 0.085)} H${f(hotelX + hw * 0.62)} L${f(hotelX + hw * 0.55)} ${f(y0 - H * 0.07)} H${f(hotelX - hw * 0.55)} Z`)
+      put(t, 'glow', rect(hotelX - hw * 0.44, y0 - H * 0.068, hw * 0.88, H * 0.06))
+      put(t, 'accent', rect(hotelX - hw * 0.3, y0 - H * 0.12, hw * 0.6, H * 0.026))
+      emit(cv, t)
+      add(out, 'glow', lit)
+      for (let k = -2; k <= 2; k++) {
+        const l = hangLantern(hotelX + k * hw * 0.26, y0 - H * 0.07, H * 0.022)
+        add(out, 'accent', l.red)
+        add(out, 'glow', l.gold)
+      }
     }
-    const hw = H * 0.32
-    const hh = H * 0.36
-    put(t, 'arch-far', rect(hotelX - hw / 2, y0 - hh, hw, hh) + rect(hotelX - hw * 0.4, y0 - hh - H * 0.03, hw * 0.8, H * 0.03))
-    for (let fy = y0 - hh + H * 0.03; fy < y0 - H * 0.1; fy += H * 0.03)
-      for (let fx = hotelX - hw * 0.42; fx < hotelX + hw * 0.4; fx += H * 0.026) lit += rect(fx, fy, H * 0.012, H * 0.014)
-    // Krone mit Schild, senkrechtes Spruchband, Vordach, Festsaal im Erdgeschoss hell, Laternen an der Traufe
-    put(t, 'arch-far', rect(hotelX - hw * 0.25, y0 - hh - H * 0.06, hw * 0.5, H * 0.03) + rect(hotelX - H * 0.003, y0 - hh - H * 0.1, H * 0.006, H * 0.04))
-    put(t, 'accent', rect(hotelX + hw * 0.36, y0 - hh * 0.8, H * 0.03, hh * 0.55))
-    put(t, 'roof', `M${f(hotelX - hw * 0.62)} ${f(y0 - H * 0.085)} H${f(hotelX + hw * 0.62)} L${f(hotelX + hw * 0.55)} ${f(y0 - H * 0.07)} H${f(hotelX - hw * 0.55)} Z`)
-    put(t, 'glow', rect(hotelX - hw * 0.44, y0 - H * 0.068, hw * 0.88, H * 0.06))
-    put(t, 'accent', rect(hotelX - hw * 0.3, y0 - H * 0.12, hw * 0.6, H * 0.026))
-    emit(c, t)
-    add(out, 'glow', lit)
-    for (let k = -2; k <= 2; k++) {
-      const l = hangLantern(hotelX + k * hw * 0.26, y0 - H * 0.07, H * 0.022)
-      add(out, 'accent', l.red)
-      add(out, 'glow', l.gold)
-    }
-  }
+  })
   mist(c, 0.48, 0.13)
   foreBank(c, 'schnee')
   // unten: Kessel mit Laba-Brei und Schlange, Leute mit Räucherstäbchen, Thermosflaschen, zum Hotel ein Taxi
@@ -666,132 +753,136 @@ function buecherturm(c: Ctx) {
   mountains(c, 'far2', 'sanft', { base: 0.42, top: 0.24, vary: 0.06, wide: [1.2, 2], gap: [-0.3, 0.3], shoulders: 1 })
   const y0 = H * 0.48
   const mx = between(c, W * (0.46 + r() * 0.06))
-  const tw = H * 0.64
   const nightX = Math.max(mx + H * 1.3, W - H * 0.8 - r() * H * 0.3)
-  // ferne verschneite Kiefern auf dem Hügel hinter dem Park
-  const fb: Bag = {}
-  for (let x = -10 + r() * 20; x < nightX - H * 0.4; x += H * (0.07 + r() * 0.09)) farPine(fb, x, y0 - H * 0.04, H * (0.12 + r() * 0.08), r, true)
-  emit(c, fb)
-  // graue Hofmauer mit Ziegelkappe hinter allem
-  let wall = rect(-20, y0 - H * 0.07, nightX - H * 0.3, H * 0.07)
-  wall += `M-20 ${f(y0 - H * 0.07)} H${f(nightX - H * 0.32)}`
-  add(out, 'wall', wall)
-  add(out, 'roof', `M-20 ${f(y0 - H * 0.07)} H${f(nightX - H * 0.32)} l${f(-H * 0.01)} ${f(-H * 0.014)} H-20 Z`)
-  add(out, 'snow', `M-20 ${f(y0 - H * 0.084)} H${f(nightX - H * 0.34)} l${f(-H * 0.004)} ${f(-H * 0.006)} H-20 Z`)
-  const b: Bag = {}
-  type Item = 'kiefern' | 'haus' | 'bambus' | 'felsberg' | 'mondtor' | 'stele' | 'gang' | 'baum'
-  const seq: Item[] = ['kiefern', 'haus', 'bambus', 'mondtor', 'felsberg', 'kiefern', 'stele', 'gang', 'baum', 'bambus', 'kiefern', 'haus']
-  let x = -H * 0.05 + r() * H * 0.1
-  let i = 0
-  let lit = 2
-  while (x < nightX - H * 0.55) {
-    if (x + H * 0.36 > mx - tw * 0.62 && x < mx + tw * 0.66) {
-      x = mx + tw * 0.68
-      continue
-    }
-    const it = seq[i++ % seq.length]
-    if (it === 'kiefern') {
-      pine(b, x + H * 0.06, y0, H * (0.3 + r() * 0.08), r, 1, false, true)
-      pine(b, x + H * 0.16, y0, H * (0.24 + r() * 0.06), r, -1, false, true)
-      x += H * 0.26
-    } else if (it === 'haus') {
-      const w = H * (0.34 + r() * 0.06)
-      shelfHall(b, x + w / 2, y0, w, H * 0.14, lit)
-      lit = lit === 2 ? 1 : 3
-      x += w + H * 0.06
-    } else if (it === 'bambus') {
-      bambooGrove(b, x + H * 0.06, y0, H * 0.24, r, 6)
-      put(b, 'snow', circle(x + H * 0.04, y0 - H * 0.2, H * 0.012) + circle(x + H * 0.1, y0 - H * 0.17, H * 0.01))
-      x += H * 0.18
-    } else if (it === 'felsberg') {
-      rockery(b, x + H * 0.24, y0, H * 0.48, r)
-      x += H * 0.52
-    } else if (it === 'mondtor') {
-      // Mondtor in der Mauer
-      const cx = x + H * 0.08
-      put(b, 'arch-far', circle(cx, y0 - H * 0.05, H * 0.05))
-      put(b, 'wall', `M${f(cx - H * 0.05)} ${f(y0)} A${f(H * 0.05)} ${f(H * 0.05)} 0 1 1 ${f(cx + H * 0.05)} ${f(y0)} Z`)
-      put(b, 'snow', `M${f(cx - H * 0.08)} ${f(y0 - H * 0.12)} h${f(H * 0.16)} v${f(H * 0.008)} h${f(-H * 0.16)} Z`)
-      x += H * 0.18
-    } else if (it === 'stele') {
-      // Stelenpavillon: Schildkröte mit Steintafel unter einem Pyramidendach
-      const cx = x + H * 0.1
-      put(b, 'wall', rect(cx - H * 0.1, y0 - H * 0.02, H * 0.2, H * 0.02) + rect(cx - H * 0.025, y0 - H * 0.12, H * 0.05, H * 0.1))
-      put(b, 'leaf', rect(cx - H * 0.09, y0 - H * 0.14, H * 0.012, H * 0.12) + rect(cx + H * 0.078, y0 - H * 0.14, H * 0.012, H * 0.12))
-      const rf = hallRoof(cx, y0 - H * 0.14, H * 0.24, H * 0.08)
-      put(b, 'roof', rf.tiles + rf.ridge)
-      put(b, 'snow', snowRoof(cx, y0 - H * 0.14, H * 0.23, H * 0.075))
-      x += H * 0.24
-    } else if (it === 'gang') {
-      corridor(b, x + H * 0.02, y0, H * 0.5, H)
-      x += H * 0.56
-    } else {
-      put(b, 'ink', bareTree(x + H * 0.08, y0, H * (0.24 + r() * 0.06), r))
-      x += H * 0.18
-    }
-  }
-  // Hauptmotiv: Turm, Teich davor mit Steinbrücke und Taihu-Felsen, Kiefern daneben
-  const top = bookTower(b, mx, y0 - H * 0.02, tw, true)
-  void top
-  pine(b, mx - tw * 0.7, y0, H * 0.3, r, 1, false, true)
-  pine(b, mx + tw * 0.72, y0, H * 0.27, r, -1, false, true)
-  emit(c, b)
-  {
-    const p: Bag = {}
-    const px0 = mx - tw * 0.46
-    const px1 = mx + tw * 0.5
-    const py = y0 + H * 0.005
-    put(p, 'wall', rect(px0 - H * 0.01, py - H * 0.012, px1 - px0 + H * 0.02, H * 0.012))
-    put(p, 'water', `M${f(px0)} ${f(py)} H${f(px1)} q${f(H * 0.03)} ${f(H * 0.05)} ${f(-H * 0.05)} ${f(H * 0.075)} H${f(px0 + H * 0.05)} q${f(-H * 0.08)} ${f(-H * 0.03)} ${f(-H * 0.05)} ${f(-H * 0.075)} Z`)
-    // Spiegelbild der Säulen und der hellen Fenster
-    let mir = ''
-    for (let k = 0; k <= 6; k++) mir += `M${f(mx - tw * 0.43 + (k * tw * 0.86) / 6)} ${f(py + H * 0.008)} v${f(H * 0.05)}`
-    put(p, 'farline', mir)
-    put(p, 'glow', rect(mx - tw * 0.43 + (2 * tw * 0.86) / 6 + H * 0.006, py + H * 0.012, (2 * tw * 0.86) / 6 - H * 0.012, H * 0.03))
-    let rip = ''
-    for (let k = 0; k < 14; k++) rip += `M${f(px0 + H * 0.05 + r() * (px1 - px0 - H * 0.16))} ${f(py + H * (0.015 + r() * 0.05))} h${f(H * (0.03 + r() * 0.04))}`
-    put(p, 'ripple', rip)
-    put(p, 'farline', `M${f(px0)} ${f(py)} H${f(px1)}`)
-    put(p, 'snow', `M${f(px0 + H * 0.1)} ${f(py + H * 0.02)} h${f(H * 0.12)} q${f(-H * 0.02)} ${f(H * 0.012)} ${f(-H * 0.12)} 0 Z`)
-    // Steinbrücke links über den Zulauf, Taihu-Felsen rechts
-    const bx = px0 + H * 0.02
-    put(p, 'wall', archBridge(bx, py + H * 0.04, H * 0.22))
-    put(p, 'farline', archRail(bx, py + H * 0.04, H * 0.22))
-    put(p, 'snow', `M${f(bx - H * 0.08)} ${f(py + H * 0.02)} Q${f(bx)} ${f(py - H * 0.03)} ${f(bx + H * 0.08)} ${f(py + H * 0.02)} Q${f(bx)} ${f(py - H * 0.018)} ${f(bx - H * 0.08)} ${f(py + H * 0.02)} Z`)
-    taihu(p, px1 - H * 0.02, py + H * 0.03, H * 0.16, r)
-    taihu(p, px1 + H * 0.06, py + H * 0.035, H * 0.1, r)
-    bambooGrove(p, px1 + H * 0.12, py + H * 0.02, H * 0.2, r, 4)
-    emit(c, p)
-  }
-  // rechts in der Nacht: Hochschulgebäude, nur ein Fenster hell
-  {
-    const t: Bag = {}
-    let dark = ''
-    let one = ''
-    for (let x = nightX - H * 0.45; x < W + 10; x += H * (0.16 + r() * 0.08)) {
-      const w = H * (0.12 + r() * 0.06)
-      const h = H * (0.14 + r() * 0.1)
-      put(t, 'arch-far', rect(x, y0 - h, w, h))
-      for (let fy = y0 - h + H * 0.025; fy < y0 - H * 0.03; fy += H * 0.03)
-        for (let fx = x + w * 0.12; fx < x + w * 0.82; fx += H * 0.024) dark += rect(fx, fy, H * 0.012, H * 0.014)
-    }
-    // das Institut: breiter Bau mit Vordach, ganz oben das eine helle Fenster
-    const iw = H * 0.42
-    const ih = H * 0.3
-    const ix = nightX
-    put(t, 'arch-far', rect(ix - iw / 2, y0 - ih, iw, ih))
-    put(t, 'roof', rect(ix - iw * 0.54, y0 - ih - H * 0.012, iw * 1.08, H * 0.014) + rect(ix - iw * 0.2, y0 - H * 0.07, iw * 0.4, H * 0.01))
-    for (let fy = y0 - ih + H * 0.03; fy < y0 - H * 0.09; fy += H * 0.04)
-      for (let fx = ix - iw * 0.44; fx < ix + iw * 0.4; fx += H * 0.04) {
-        if (!one && fy > y0 - ih + H * 0.06 && fx > ix) one = rect(fx, fy, H * 0.024, H * 0.026)
-        else dark += rect(fx, fy, H * 0.024, H * 0.026)
+  backRow(c, 0.75, 0, (cv) => {
+    const { H, out } = cv
+    const y0 = H * 0.48
+    const tw = H * 0.64
+    // ferne verschneite Kiefern auf dem Hügel hinter dem Park
+    const fb: Bag = {}
+    for (let x = -10 + r() * 20; x < nightX - H * 0.4; x += H * (0.07 + r() * 0.09)) farPine(fb, x, y0 - H * 0.04, H * (0.12 + r() * 0.08), r, true)
+    emit(cv, fb)
+    // graue Hofmauer mit Ziegelkappe hinter allem
+    let wall = rect(-20, y0 - H * 0.07, nightX - H * 0.3, H * 0.07)
+    wall += `M-20 ${f(y0 - H * 0.07)} H${f(nightX - H * 0.32)}`
+    add(out, 'wall', wall)
+    add(out, 'roof', `M-20 ${f(y0 - H * 0.07)} H${f(nightX - H * 0.32)} l${f(-H * 0.01)} ${f(-H * 0.014)} H-20 Z`)
+    add(out, 'snow', `M-20 ${f(y0 - H * 0.084)} H${f(nightX - H * 0.34)} l${f(-H * 0.004)} ${f(-H * 0.006)} H-20 Z`)
+    const b: Bag = {}
+    type Item = 'kiefern' | 'haus' | 'bambus' | 'felsberg' | 'mondtor' | 'stele' | 'gang' | 'baum'
+    const seq: Item[] = ['kiefern', 'haus', 'bambus', 'mondtor', 'felsberg', 'kiefern', 'stele', 'gang', 'baum', 'bambus', 'kiefern', 'haus']
+    let x = -H * 0.05 + r() * H * 0.1
+    let i = 0
+    let lit = 2
+    while (x < nightX - H * 0.55) {
+      if (x + H * 0.36 > mx - tw * 0.62 && x < mx + tw * 0.66) {
+        x = mx + tw * 0.68
+        continue
       }
-    put(t, 'inkfill', dark)
-    emit(c, t)
-    const [ox, oy] = one.slice(1).split(' ').map(Number)
-    add(out, 'halo', circle(ox + H * 0.012, oy + H * 0.013, H * 0.05))
-    add(out, 'glow', one)
-  }
+      const it = seq[i++ % seq.length]
+      if (it === 'kiefern') {
+        pine(b, x + H * 0.06, y0, H * (0.3 + r() * 0.08), r, 1, false, true)
+        pine(b, x + H * 0.16, y0, H * (0.24 + r() * 0.06), r, -1, false, true)
+        x += H * 0.26
+      } else if (it === 'haus') {
+        const w = H * (0.34 + r() * 0.06)
+        shelfHall(b, x + w / 2, y0, w, H * 0.14, lit)
+        lit = lit === 2 ? 1 : 3
+        x += w + H * 0.06
+      } else if (it === 'bambus') {
+        bambooGrove(b, x + H * 0.06, y0, H * 0.24, r, 6)
+        put(b, 'snow', circle(x + H * 0.04, y0 - H * 0.2, H * 0.012) + circle(x + H * 0.1, y0 - H * 0.17, H * 0.01))
+        x += H * 0.18
+      } else if (it === 'felsberg') {
+        rockery(b, x + H * 0.24, y0, H * 0.48, r)
+        x += H * 0.52
+      } else if (it === 'mondtor') {
+        // Mondtor in der Mauer
+        const cx = x + H * 0.08
+        put(b, 'arch-far', circle(cx, y0 - H * 0.05, H * 0.05))
+        put(b, 'wall', `M${f(cx - H * 0.05)} ${f(y0)} A${f(H * 0.05)} ${f(H * 0.05)} 0 1 1 ${f(cx + H * 0.05)} ${f(y0)} Z`)
+        put(b, 'snow', `M${f(cx - H * 0.08)} ${f(y0 - H * 0.12)} h${f(H * 0.16)} v${f(H * 0.008)} h${f(-H * 0.16)} Z`)
+        x += H * 0.18
+      } else if (it === 'stele') {
+        // Stelenpavillon: Schildkröte mit Steintafel unter einem Pyramidendach
+        const cx = x + H * 0.1
+        put(b, 'wall', rect(cx - H * 0.1, y0 - H * 0.02, H * 0.2, H * 0.02) + rect(cx - H * 0.025, y0 - H * 0.12, H * 0.05, H * 0.1))
+        put(b, 'leaf', rect(cx - H * 0.09, y0 - H * 0.14, H * 0.012, H * 0.12) + rect(cx + H * 0.078, y0 - H * 0.14, H * 0.012, H * 0.12))
+        const rf = hallRoof(cx, y0 - H * 0.14, H * 0.24, H * 0.08)
+        put(b, 'roof', rf.tiles + rf.ridge)
+        put(b, 'snow', snowRoof(cx, y0 - H * 0.14, H * 0.23, H * 0.075))
+        x += H * 0.24
+      } else if (it === 'gang') {
+        corridor(b, x + H * 0.02, y0, H * 0.5, H)
+        x += H * 0.56
+      } else {
+        put(b, 'ink', bareTree(x + H * 0.08, y0, H * (0.24 + r() * 0.06), r))
+        x += H * 0.18
+      }
+    }
+    // Hauptmotiv: Turm, Teich davor mit Steinbrücke und Taihu-Felsen, Kiefern daneben
+    const top = bookTower(b, mx, y0 - H * 0.02, tw, true)
+    void top
+    pine(b, mx - tw * 0.7, y0, H * 0.3, r, 1, false, true)
+    pine(b, mx + tw * 0.72, y0, H * 0.27, r, -1, false, true)
+    emit(cv, b)
+    {
+      const p: Bag = {}
+      const px0 = mx - tw * 0.46
+      const px1 = mx + tw * 0.5
+      const py = y0 + H * 0.005
+      put(p, 'wall', rect(px0 - H * 0.01, py - H * 0.012, px1 - px0 + H * 0.02, H * 0.012))
+      put(p, 'water', `M${f(px0)} ${f(py)} H${f(px1)} q${f(H * 0.03)} ${f(H * 0.05)} ${f(-H * 0.05)} ${f(H * 0.075)} H${f(px0 + H * 0.05)} q${f(-H * 0.08)} ${f(-H * 0.03)} ${f(-H * 0.05)} ${f(-H * 0.075)} Z`)
+      // Spiegelbild der Säulen und der hellen Fenster
+      let mir = ''
+      for (let k = 0; k <= 6; k++) mir += `M${f(mx - tw * 0.43 + (k * tw * 0.86) / 6)} ${f(py + H * 0.008)} v${f(H * 0.05)}`
+      put(p, 'farline', mir)
+      put(p, 'glow', rect(mx - tw * 0.43 + (2 * tw * 0.86) / 6 + H * 0.006, py + H * 0.012, (2 * tw * 0.86) / 6 - H * 0.012, H * 0.03))
+      let rip = ''
+      for (let k = 0; k < 14; k++) rip += `M${f(px0 + H * 0.05 + r() * (px1 - px0 - H * 0.16))} ${f(py + H * (0.015 + r() * 0.05))} h${f(H * (0.03 + r() * 0.04))}`
+      put(p, 'ripple', rip)
+      put(p, 'farline', `M${f(px0)} ${f(py)} H${f(px1)}`)
+      put(p, 'snow', `M${f(px0 + H * 0.1)} ${f(py + H * 0.02)} h${f(H * 0.12)} q${f(-H * 0.02)} ${f(H * 0.012)} ${f(-H * 0.12)} 0 Z`)
+      // Steinbrücke links über den Zulauf, Taihu-Felsen rechts
+      const bx = px0 + H * 0.02
+      put(p, 'wall', archBridge(bx, py + H * 0.04, H * 0.22))
+      put(p, 'farline', archRail(bx, py + H * 0.04, H * 0.22))
+      put(p, 'snow', `M${f(bx - H * 0.08)} ${f(py + H * 0.02)} Q${f(bx)} ${f(py - H * 0.03)} ${f(bx + H * 0.08)} ${f(py + H * 0.02)} Q${f(bx)} ${f(py - H * 0.018)} ${f(bx - H * 0.08)} ${f(py + H * 0.02)} Z`)
+      taihu(p, px1 - H * 0.02, py + H * 0.03, H * 0.16, r)
+      taihu(p, px1 + H * 0.06, py + H * 0.035, H * 0.1, r)
+      bambooGrove(p, px1 + H * 0.12, py + H * 0.02, H * 0.2, r, 4)
+      emit(cv, p)
+    }
+    // rechts in der Nacht: Hochschulgebäude, nur ein Fenster hell
+    {
+      const t: Bag = {}
+      let dark = ''
+      let one = ''
+      for (let x = nightX - H * 0.45; x < W + 10; x += H * (0.16 + r() * 0.08)) {
+        const w = H * (0.12 + r() * 0.06)
+        const h = H * (0.14 + r() * 0.1)
+        put(t, 'arch-far', rect(x, y0 - h, w, h))
+        for (let fy = y0 - h + H * 0.025; fy < y0 - H * 0.03; fy += H * 0.03)
+          for (let fx = x + w * 0.12; fx < x + w * 0.82; fx += H * 0.024) dark += rect(fx, fy, H * 0.012, H * 0.014)
+      }
+      // das Institut: breiter Bau mit Vordach, ganz oben das eine helle Fenster
+      const iw = H * 0.42
+      const ih = H * 0.3
+      const ix = nightX
+      put(t, 'arch-far', rect(ix - iw / 2, y0 - ih, iw, ih))
+      put(t, 'roof', rect(ix - iw * 0.54, y0 - ih - H * 0.012, iw * 1.08, H * 0.014) + rect(ix - iw * 0.2, y0 - H * 0.07, iw * 0.4, H * 0.01))
+      for (let fy = y0 - ih + H * 0.03; fy < y0 - H * 0.09; fy += H * 0.04)
+        for (let fx = ix - iw * 0.44; fx < ix + iw * 0.4; fx += H * 0.04) {
+          if (!one && fy > y0 - ih + H * 0.06 && fx > ix) one = rect(fx, fy, H * 0.024, H * 0.026)
+          else dark += rect(fx, fy, H * 0.024, H * 0.026)
+        }
+      put(t, 'inkfill', dark)
+      emit(cv, t)
+      const [ox, oy] = one.slice(1).split(' ').map(Number)
+      add(out, 'halo', circle(ox + H * 0.012, oy + H * 0.013, H * 0.05))
+      add(out, 'glow', one)
+    }
+  })
   mist(c, 0.48, 0.13)
   foreBank(c, 'schnee')
   // unten: Studenten mit Büchern und Thermosflasche, einer fegt Schnee, Rad mit Bücherkorb, am Abend die Laterne
@@ -1054,99 +1145,103 @@ function eisfest(c: Ctx) {
   const y0 = H * 0.48
   const mx = between(c, W * (0.44 + r() * 0.06))
   const riverX = Math.max(mx + H * 1.5, W - H * 1.3)
-  // ferne Stadtlichter
-  let far = ''
-  let farLit = ''
-  for (let x = -20 + r() * 30; x < riverX; x += H * (0.09 + r() * 0.06)) {
-    const w = H * (0.06 + r() * 0.05)
-    const h = H * (0.08 + r() * 0.1)
-    far += rect(x, y0 - h, w, h)
-    for (let q = 0; q < 3; q++) if (r() < 0.6) farLit += rect(x + w * (0.2 + r() * 0.5), y0 - h * (0.3 + r() * 0.5), H * 0.008, H * 0.01)
-  }
-  add(out, 'far', far)
-  add(out, 'glow', farLit)
-  const b: Bag = {}
-  type Item = 'birken' | 'skulptur' | 'rutsche' | 'halle' | 'turm' | 'mauer'
-  const seq: Item[] = ['birken', 'skulptur', 'rutsche', 'birken', 'halle', 'mauer', 'turm', 'halle', 'birken', 'mauer']
-  let x = -H * 0.05 + r() * H * 0.1
-  let i = 0
-  const slides: [number, number, number, number][] = []
-  while (x < riverX - H * 0.4) {
-    if (x + H * 0.36 > mx - H * 0.62 && x < mx + H * 0.5) {
-      x = mx + H * 0.52
-      continue
+  backRow(c, 0.75, 0, (cv) => {
+    const { H, out } = cv
+    const y0 = H * 0.48
+    // ferne Stadtlichter
+    let far = ''
+    let farLit = ''
+    for (let x = -20 + r() * 30; x < riverX; x += H * (0.09 + r() * 0.06)) {
+      const w = H * (0.06 + r() * 0.05)
+      const h = H * (0.08 + r() * 0.1)
+      far += rect(x, y0 - h, w, h)
+      for (let q = 0; q < 3; q++) if (r() < 0.6) farLit += rect(x + w * (0.2 + r() * 0.5), y0 - h * (0.3 + r() * 0.5), H * 0.008, H * 0.01)
     }
-    const it = seq[i++ % seq.length]
-    if (it === 'birken') {
-      for (let k = 0; k < 3; k++) rimeBirch(b, x + H * (0.04 + k * 0.07), y0 + H * 0.005, H * (0.24 + r() * 0.1), r)
-      x += H * 0.26
-    } else if (it === 'skulptur') {
-      // Schneeskulptur: weißer Block mit gemeißeltem Tempel, Wolken und Kranichen
-      const sw = H * 0.48
-      const sh = H * 0.26
-      const sx = x + H * 0.02
-      put(b, 'wall', smooth([[sx, y0, 1], [sx + sw * 0.02, y0 - sh * 0.7], [sx + sw * 0.2, y0 - sh * 0.95], [sx + sw * 0.5, y0 - sh], [sx + sw * 0.8, y0 - sh * 0.92], [sx + sw, y0 - sh * 0.6], [sx + sw, y0, 1]]))
-      const tc = sx + sw * 0.5
-      const rr = hallRoof(tc, y0 - sh * 0.45, sw * 0.42, sh * 0.2)
-      put(b, 'farline', rr.tiles + rect(tc - sw * 0.16, y0 - sh * 0.45, sw * 0.32, sh * 0.3) + `M${f(tc - sw * 0.16)} ${f(y0 - sh * 0.15)} H${f(tc + sw * 0.16)}`)
-      let cl = ''
-      for (const [cx2, cy2, cw] of [[0.16, 0.62, 0.14], [0.84, 0.55, 0.12], [0.3, 0.25, 0.1], [0.72, 0.2, 0.1]] as const) cl += cloudStroke(sx + sw * cx2 - (sw * cw) / 2, y0 - sh * cy2, sw * cw)
-      put(b, 'farline', cl)
-      put(b, 'farline', `M${f(sx + sw * 0.62)} ${f(y0 - sh * 0.82)} q${f(sw * 0.05)} ${f(-sh * 0.08)} ${f(sw * 0.1)} 0 M${f(sx + sw * 0.67)} ${f(y0 - sh * 0.82)} l${f(sw * 0.06)} ${f(sh * 0.03)}`)
-      x += sw + H * 0.06
-    } else if (it === 'rutsche') {
-      // Eisturm mit langer Rutsche nach rechts unten
-      const tx = x + H * 0.06
-      const top = iceBuild(b, 'mauer', tx, y0, H * 0.14)
-      put(b, 'water', rect(tx - H * 0.05, y0 - H * 0.2, H * 0.1, H * 0.2 - (y0 - top)))
-      put(b, 'farline', `M${f(tx - H * 0.05)} ${f(y0 - H * 0.1)} H${f(tx + H * 0.05)} M${f(tx - H * 0.05)} ${f(y0 - H * 0.15)} H${f(tx + H * 0.05)}`)
-      put(b, 'glow', rect(tx - H * 0.015, y0 - H * 0.18, H * 0.03, H * 0.04))
-      slides.push([tx + H * 0.05, y0 - H * 0.19, tx + H * 0.5, y0 - H * 0.01])
-      x += H * 0.56
-    } else if (it === 'halle') {
-      iceBuild(b, 'halle', x + H * 0.16, y0, H * 0.3)
-      x += H * 0.38
-    } else if (it === 'turm') {
-      iceBuild(b, 'pagode', x + H * 0.08, y0, H * 0.1)
-      x += H * 0.2
-    } else {
-      iceBuild(b, 'mauer', x + H * 0.24, y0, H * 0.46)
-      x += H * 0.52
+    add(out, 'far', far)
+    add(out, 'glow', farLit)
+    const b: Bag = {}
+    type Item = 'birken' | 'skulptur' | 'rutsche' | 'halle' | 'turm' | 'mauer'
+    const seq: Item[] = ['birken', 'skulptur', 'rutsche', 'birken', 'halle', 'mauer', 'turm', 'halle', 'birken', 'mauer']
+    let x = -H * 0.05 + r() * H * 0.1
+    let i = 0
+    const slides: [number, number, number, number][] = []
+    while (x < riverX - H * 0.4) {
+      if (x + H * 0.36 > mx - H * 0.62 && x < mx + H * 0.5) {
+        x = mx + H * 0.52
+        continue
+      }
+      const it = seq[i++ % seq.length]
+      if (it === 'birken') {
+        for (let k = 0; k < 3; k++) rimeBirch(b, x + H * (0.04 + k * 0.07), y0 + H * 0.005, H * (0.24 + r() * 0.1), r)
+        x += H * 0.26
+      } else if (it === 'skulptur') {
+        // Schneeskulptur: weißer Block mit gemeißeltem Tempel, Wolken und Kranichen
+        const sw = H * 0.48
+        const sh = H * 0.26
+        const sx = x + H * 0.02
+        put(b, 'wall', smooth([[sx, y0, 1], [sx + sw * 0.02, y0 - sh * 0.7], [sx + sw * 0.2, y0 - sh * 0.95], [sx + sw * 0.5, y0 - sh], [sx + sw * 0.8, y0 - sh * 0.92], [sx + sw, y0 - sh * 0.6], [sx + sw, y0, 1]]))
+        const tc = sx + sw * 0.5
+        const rr = hallRoof(tc, y0 - sh * 0.45, sw * 0.42, sh * 0.2)
+        put(b, 'farline', rr.tiles + rect(tc - sw * 0.16, y0 - sh * 0.45, sw * 0.32, sh * 0.3) + `M${f(tc - sw * 0.16)} ${f(y0 - sh * 0.15)} H${f(tc + sw * 0.16)}`)
+        let cl = ''
+        for (const [cx2, cy2, cw] of [[0.16, 0.62, 0.14], [0.84, 0.55, 0.12], [0.3, 0.25, 0.1], [0.72, 0.2, 0.1]] as const) cl += cloudStroke(sx + sw * cx2 - (sw * cw) / 2, y0 - sh * cy2, sw * cw)
+        put(b, 'farline', cl)
+        put(b, 'farline', `M${f(sx + sw * 0.62)} ${f(y0 - sh * 0.82)} q${f(sw * 0.05)} ${f(-sh * 0.08)} ${f(sw * 0.1)} 0 M${f(sx + sw * 0.67)} ${f(y0 - sh * 0.82)} l${f(sw * 0.06)} ${f(sh * 0.03)}`)
+        x += sw + H * 0.06
+      } else if (it === 'rutsche') {
+        // Eisturm mit langer Rutsche nach rechts unten
+        const tx = x + H * 0.06
+        const top = iceBuild(b, 'mauer', tx, y0, H * 0.14)
+        put(b, 'water', rect(tx - H * 0.05, y0 - H * 0.2, H * 0.1, H * 0.2 - (y0 - top)))
+        put(b, 'farline', `M${f(tx - H * 0.05)} ${f(y0 - H * 0.1)} H${f(tx + H * 0.05)} M${f(tx - H * 0.05)} ${f(y0 - H * 0.15)} H${f(tx + H * 0.05)}`)
+        put(b, 'glow', rect(tx - H * 0.015, y0 - H * 0.18, H * 0.03, H * 0.04))
+        slides.push([tx + H * 0.05, y0 - H * 0.19, tx + H * 0.5, y0 - H * 0.01])
+        x += H * 0.56
+      } else if (it === 'halle') {
+        iceBuild(b, 'halle', x + H * 0.16, y0, H * 0.3)
+        x += H * 0.38
+      } else if (it === 'turm') {
+        iceBuild(b, 'pagode', x + H * 0.08, y0, H * 0.1)
+        x += H * 0.2
+      } else {
+        iceBuild(b, 'mauer', x + H * 0.24, y0, H * 0.46)
+        x += H * 0.52
+      }
     }
-  }
-  // Hauptmotiv: Eistor links, Eispagode rechts daneben, Eismauer dazwischen
-  iceBuild(b, 'mauer', mx - H * 0.04, y0, H * 0.9)
-  iceBuild(b, 'tor', mx - H * 0.28, y0, H * 0.46)
-  iceBuild(b, 'pagode', mx + H * 0.26, y0, H * 0.14)
-  emit(c, b, ['halo', 'water', 'arch-far', 'roof', 'wall', 'arch', 'leaf', 'inkfill', 'glow', 'midline', 'farline', 'twig', 'ink', 'accent', 'snow'])
-  for (const [x0, y1, x1, y2] of slides) {
-    add(out, 'water', `M${f(x0)} ${f(y1)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9)} ${f(x1)} ${f(y2)} v${f(H * 0.012)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.016)} ${f(x0)} ${f(y1 + H * 0.016)} Z`)
-    add(out, 'glow', `M${f(x0)} ${f(y1 + H * 0.004)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.004)} ${f(x1)} ${f(y2 + H * 0.004)} v${f(H * 0.003)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.007)} ${f(x0)} ${f(y1 + H * 0.007)} Z`)
-    // Kinder rutschen
-    for (const t of [0.25, 0.62]) {
-      const kx = x0 + (x1 - x0) * t
-      const ky = y1 + (y2 - y1) * (1 - (1 - t) * (1 - t)) - H * 0.004
-      const kid = figure(kx, ky, H * 0.05, 1, 'sitz')
-      add(out, 'ink', kid.body)
-      add(out, 'inkfill', kid.torso + kid.head)
-      add(out, 'accent', circle(kx, ky - H * 0.05 * 0.88, H * 0.006))
+    // Hauptmotiv: Eistor links, Eispagode rechts daneben, Eismauer dazwischen
+    iceBuild(b, 'mauer', mx - H * 0.04, y0, H * 0.9)
+    iceBuild(b, 'tor', mx - H * 0.28, y0, H * 0.46)
+    iceBuild(b, 'pagode', mx + H * 0.26, y0, H * 0.14)
+    emit(cv, b, ['halo', 'water', 'arch-far', 'roof', 'wall', 'arch', 'leaf', 'inkfill', 'glow', 'midline', 'farline', 'twig', 'ink', 'accent', 'snow'])
+    for (const [x0, y1, x1, y2] of slides) {
+      add(out, 'water', `M${f(x0)} ${f(y1)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9)} ${f(x1)} ${f(y2)} v${f(H * 0.012)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.016)} ${f(x0)} ${f(y1 + H * 0.016)} Z`)
+      add(out, 'glow', `M${f(x0)} ${f(y1 + H * 0.004)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.004)} ${f(x1)} ${f(y2 + H * 0.004)} v${f(H * 0.003)} Q${f(x0 + (x1 - x0) * 0.4)} ${f(y1 + (y2 - y1) * 0.9 + H * 0.007)} ${f(x0)} ${f(y1 + H * 0.007)} Z`)
+      // Kinder rutschen
+      for (const t of [0.25, 0.62]) {
+        const kx = x0 + (x1 - x0) * t
+        const ky = y1 + (y2 - y1) * (1 - (1 - t) * (1 - t)) - H * 0.004
+        const kid = figure(kx, ky, H * 0.05, 1, 'sitz')
+        add(out, 'ink', kid.body)
+        add(out, 'inkfill', kid.torso + kid.head)
+        add(out, 'accent', circle(kx, ky - H * 0.05 * 0.88, H * 0.006))
+      }
     }
-  }
-  // rechts: der Songhua mit der alten Eisenbrücke und dem Nachtzug
-  {
-    const by = y0 - H * 0.07
-    let truss = rect(riverX - H * 0.2, by, W - riverX + H * 0.4, H * 0.008)
-    for (let px = riverX - H * 0.1; px < W + 20; px += H * 0.36) {
-      truss += `M${f(px)} ${f(by)} Q${f(px + H * 0.18)} ${f(by - H * 0.07)} ${f(px + H * 0.36)} ${f(by)}`
-      for (let q = 1; q < 6; q++) truss += `M${f(px + q * H * 0.06)} ${f(by)} L${f(px + q * H * 0.06 + H * 0.03)} ${f(by - H * 0.05 * Math.sin((q / 6) * Math.PI))}`
-      truss += `M${f(px)} ${f(by + H * 0.008)} v${f(H * 0.07)}`
+    // rechts: der Songhua mit der alten Eisenbrücke und dem Nachtzug
+    {
+      const by = y0 - H * 0.07
+      let truss = rect(riverX - H * 0.2, by, W - riverX + H * 0.4, H * 0.008)
+      for (let px = riverX - H * 0.1; px < W + 20; px += H * 0.36) {
+        truss += `M${f(px)} ${f(by)} Q${f(px + H * 0.18)} ${f(by - H * 0.07)} ${f(px + H * 0.36)} ${f(by)}`
+        for (let q = 1; q < 6; q++) truss += `M${f(px + q * H * 0.06)} ${f(by)} L${f(px + q * H * 0.06 + H * 0.03)} ${f(by - H * 0.05 * Math.sin((q / 6) * Math.PI))}`
+        truss += `M${f(px)} ${f(by + H * 0.008)} v${f(H * 0.07)}`
+      }
+      add(out, 'farline', truss)
+      const tr = train(riverX + H * 0.1, by, H * 0.14, 6)
+      add(out, 'far', tr.cars)
+      add(out, 'glow', tr.windows)
+      add(out, 'water', `M${f(riverX - H * 0.3)} ${f(y0)} H${f(W + 20)} V${f(y0 + H * 0.04)} H${f(riverX - H * 0.3)} Z`)
     }
-    add(out, 'farline', truss)
-    const tr = train(riverX + H * 0.1, by, H * 0.14, 6)
-    add(out, 'far', tr.cars)
-    add(out, 'glow', tr.windows)
-    add(out, 'water', `M${f(riverX - H * 0.3)} ${f(y0)} H${f(W + 20)} V${f(y0 + H * 0.04)} H${f(riverX - H * 0.3)} Z`)
-  }
+  })
   mist(c, 0.48, 0.13)
   foreBank(c, 'schnee')
   // unten auf dem Eis
@@ -1340,66 +1435,71 @@ function yangge(c: Ctx) {
   mountains(c, 'far', 'sanft', { base: 0.46, top: 0.36, vary: 0.03, wide: [1, 1.6], gap: [-0.2, 0.3], shoulders: 1 })
   const y0 = H * 0.48
   const mx = between(c, W * (0.48 + r() * 0.06))
-  const b: Bag = {}
-  type Item = 'haus' | 'holz' | 'stroh' | 'birken' | 'stangen'
-  const seq: Item[] = ['birken', 'haus', 'holz', 'haus', 'stroh', 'birken', 'haus', 'stangen', 'haus', 'holz', 'birken', 'haus', 'stroh']
-  let x = -H * 0.05 + r() * H * 0.1
-  let i = 0
-  let v = Math.floor(r() * 6)
-  while (x < W + H * 0.1) {
-    if (x + H * 0.5 > mx - H * 0.62 && x < mx + H * 0.6) {
-      x = mx + H * 0.62
-      continue
-    }
-    const it = seq[i++ % seq.length]
-    if (it === 'haus') {
-      const w = H * (0.36 + r() * 0.2)
-      const h = H * (0.12 + r() * 0.04)
-      neHouse(b, x + H * 0.12, y0, w, h, v++, r)
-      x += w + H * 0.26
-    } else if (it === 'holz') {
-      woodpile(b, x, y0, H * 0.14, H * 0.07)
-      x += H * 0.18
-    } else if (it === 'stroh') {
-      strawStack(b, x + H * 0.08, y0, H * 0.13)
-      if (r() < 0.6) strawStack(b, x + H * 0.2, y0, H * 0.1)
-      x += H * 0.3
-    } else if (it === 'stangen') {
-      for (let k = 0; k < 2; k++) {
-        const lx = x + H * (0.04 + k * 0.1)
-        put(b, 'ink', `M${f(lx)} ${f(y0)} V${f(y0 - H * 0.3)}`)
-        const l = hangLantern(lx, y0 - H * 0.29, H * 0.03)
-        put(b, 'accent', l.red)
-        put(b, 'glow', l.gold)
+  backRow(c, 0.75, 0, (cv) => {
+    const { H, out } = cv
+    const y0 = H * 0.48
+    const g = terrain(cv, y0, H * 0.16, [[mx - H * 0.62, mx + H * 0.6]])
+    const b: Bag = {}
+    type Item = 'haus' | 'holz' | 'stroh' | 'birken' | 'stangen'
+    const seq: Item[] = ['birken', 'haus', 'holz', 'haus', 'stroh', 'birken', 'haus', 'stangen', 'haus', 'holz', 'birken', 'haus', 'stroh']
+    let x = -H * 0.05 + r() * H * 0.1
+    let i = 0
+    let v = Math.floor(r() * 6)
+    while (x < W + H * 0.1) {
+      if (x + H * 0.5 > mx - H * 0.62 && x < mx + H * 0.6) {
+        x = mx + H * 0.62
+        continue
       }
-      x += H * 0.22
-    } else {
-      for (let k = 0; k < 3; k++) rimeBirch(b, x + H * (0.04 + k * 0.06), y0, H * (0.24 + r() * 0.1), r)
-      x += H * 0.24
+      const it = seq[i++ % seq.length]
+      if (it === 'haus') {
+        const w = H * (0.36 + r() * 0.2)
+        const h = H * (0.12 + r() * 0.04)
+        neHouse(b, x + H * 0.12, Math.max(g(x + H * 0.12), g(x + H * 0.12 + w)) , w, h, v++, r)
+        x += w + H * 0.26
+      } else if (it === 'holz') {
+        woodpile(b, x, g(x + H * 0.07), H * 0.14, H * 0.07)
+        x += H * 0.18
+      } else if (it === 'stroh') {
+        strawStack(b, x + H * 0.08, g(x + H * 0.08), H * 0.13)
+        if (r() < 0.6) strawStack(b, x + H * 0.2, g(x + H * 0.2), H * 0.1)
+        x += H * 0.3
+      } else if (it === 'stangen') {
+        for (let k = 0; k < 2; k++) {
+          const lx = x + H * (0.04 + k * 0.1)
+          put(b, 'ink', `M${f(lx)} ${f(g(lx))} V${f(g(lx) - H * 0.3)}`)
+          const l = hangLantern(lx, g(lx) - H * 0.29, H * 0.03)
+          put(b, 'accent', l.red)
+          put(b, 'glow', l.gold)
+        }
+        x += H * 0.22
+      } else {
+        for (let k = 0; k < 3; k++) rimeBirch(b, x + H * (0.04 + k * 0.06), g(x + H * (0.04 + k * 0.06)), H * (0.24 + r() * 0.1), r)
+        x += H * 0.24
+      }
     }
-  }
-  emit(c, b)
-  // Hauptmotiv: Dorfplatz mit Lichterbogen, Trommel und der Stelzentruppe
-  {
-    const a = H * 0.6
-    const ls = lanternString(mx - a, mx + a, y0 - H * 0.36, H * 0.03, 11, H * 0.014)
-    add(out, 'ink', `M${f(mx - a)} ${f(y0)} V${f(y0 - H * 0.38)} M${f(mx + a)} ${f(y0)} V${f(y0 - H * 0.38)}` + ls.line)
-    add(out, 'accent', ls.bodies)
-    // große Trommel auf dem Gestell, Trommler, Beckenschläger
-    const dr = bigDrum(mx - H * 0.46, y0, H * 0.16)
-    add(out, 'ink', dr.stand)
-    add(out, 'accent', dr.drum)
-    add(out, 'glow', dr.gold)
-    const dm = figure(mx - H * 0.36, y0, H * 0.16, -1, 'jubel')
-    add(out, 'ink', dm.body)
-    add(out, 'inkfill', dm.torso + dm.head)
-    const cy = figure(mx + H * 0.5, y0, H * 0.15, -1, 'jubel')
-    add(out, 'ink', cy.body)
-    add(out, 'inkfill', cy.torso + cy.head)
-    add(out, 'glow', circle(cy.hand.x, cy.hand.y, H * 0.016) + circle(cy.hand.x - H * 0.05, cy.hand.y, H * 0.016))
-    const kinds = [0, 1, 0, 2, 0, 1]
-    for (let k = 0; k < 6; k++) stiltDancer(c, mx - H * 0.27 + k * H * 0.13, y0 + H * 0.005, H * (0.28 + (k % 2) * 0.02), k % 3 === 2 ? -1 : 1, r(), kinds[k])
-  }
+    emit(cv, b)
+    // Hauptmotiv: Dorfplatz mit Lichterbogen, Trommel und der Stelzentruppe
+    {
+      const a = H * 0.6
+      const ls = lanternString(mx - a, mx + a, y0 - H * 0.3, H * 0.03, 11, H * 0.014)
+      add(out, 'ink', `M${f(mx - a)} ${f(y0)} V${f(y0 - H * 0.32)} M${f(mx + a)} ${f(y0)} V${f(y0 - H * 0.32)}` + ls.line)
+      add(out, 'accent', ls.bodies)
+      // große Trommel auf dem Gestell, Trommler, Beckenschläger
+      const dr = bigDrum(mx - H * 0.46, y0, H * 0.12)
+      add(out, 'ink', dr.stand)
+      add(out, 'accent', dr.drum)
+      add(out, 'glow', dr.gold)
+      const dm = figure(mx - H * 0.37, y0, H * 0.13, -1, 'jubel')
+      add(out, 'ink', dm.body)
+      add(out, 'inkfill', dm.torso + dm.head)
+      const cy = figure(mx + H * 0.5, y0, H * 0.13, -1, 'jubel')
+      add(out, 'ink', cy.body)
+      add(out, 'inkfill', cy.torso + cy.head)
+      add(out, 'glow', circle(cy.hand.x, cy.hand.y, H * 0.016) + circle(cy.hand.x - H * 0.05, cy.hand.y, H * 0.016))
+      const kinds = [0, 1, 0, 2, 0, 1]
+      for (let k = 0; k < 6; k++) stiltDancer(cv, mx - H * 0.27 + k * H * 0.11, y0 + H * 0.005, H * (0.2 + (k % 2) * 0.015), k % 3 === 2 ? -1 : 1, r(), kinds[k])
+    }
+  })
   mist(c, 0.5, 0.12)
   foreBank(c, 'schnee')
   // unten: Familien zum Neujahrsbesuch mit Geschenken, Kinder mit Knallern, Zuschauer
@@ -1454,6 +1554,17 @@ function laneHouse6(b: Bag, x: number, y: number, w: number, H: number, v: numbe
     put(b, 'glow', lat)
     put(b, 'twig', lat)
     put(b, 'roof', `M${f(lx - H * 0.03)} ${f(wallTop - H * 0.09)} L${f(lx + lw * 0.1)} ${f(wallTop - H * 0.15)} H${f(lx + lw * 0.9)} L${f(lx + lw + H * 0.03)} ${f(wallTop - H * 0.09)} Z`)
+  }
+  if (v === 0 || v === 3) {
+    // hinter der Mauer schaut das Dach des Haupthauses im Hof heraus, mit Giebelwand
+    const rw = w * (v === 0 ? 0.62 : 0.5)
+    const rx = x + w * (v === 0 ? 0.08 : 0.06)
+    const rh = H * (v === 0 ? 0.07 : 0.055)
+    put(b, 'arch-far', rect(rx + rw * 0.06, wallTop - rh * 0.5, rw * 0.88, rh * 0.5))
+    put(b, 'roof', `M${f(rx)} ${f(wallTop - rh * 0.45)} L${f(rx + rw * 0.12)} ${f(wallTop - rh)} H${f(rx + rw * 0.88)} L${f(rx + rw)} ${f(wallTop - rh * 0.45)} Z`)
+    let tl = ''
+    for (let k = 1; k < 10; k++) tl += `M${f(rx + rw * (0.08 + k * 0.084))} ${f(wallTop - rh * 0.96)} v${f(rh * 0.46)}`
+    put(b, 'twig', tl)
   }
   put(b, v === 1 ? 'wall' : 'arch-far', rect(x, wallTop, w, h))
   if (v !== 1) {
@@ -1577,47 +1688,51 @@ function laternenraetsel(c: Ctx) {
   add(out, 'cloud', cloudStroke(moonX - H * 0.3, H * 0.2, H * 0.3))
   const y0 = H * 0.48
   const mx = between(c, W * (0.36 + r() * 0.06))
-  // ferne Dächer der Altstadt und der Trommelturm
-  let far = ''
-  for (let x = -20 + r() * 30; x < W; x += H * (0.08 + r() * 0.05)) {
-    const w = H * (0.07 + r() * 0.05)
-    far += roof(x + w / 2, y0 - H * 0.12, w, H * 0.04) + rect(x + w * 0.1, y0 - H * 0.12, w * 0.8, H * 0.12)
-  }
-  add(out, 'far', far)
-  const bt: Bag = {}
-  bellTower(bt, W * (0.8 + r() * 0.1), y0 - H * 0.1, H * 0.3, true, true)
-  emit(c, bt, ['arch-far', 'roof', 'wall', 'arch', 'inkfill', 'glow'])
-  const b: Bag = {}
-  const eaves: number[][] = []
-  let x = -H * 0.05 + r() * H * 0.08
-  let v = Math.floor(r() * 4)
-  let i = 0
-  while (x < W + H * 0.1) {
-    if (x + H * 0.4 > mx - H * 0.44 && x < mx + H * 0.5) {
-      x = mx + H * 0.5
-      continue
+  backRow(c, 0.75, 0, (cv) => {
+    const { H, out } = cv
+    const y0 = H * 0.48
+    // ferne Dächer der Altstadt und der Trommelturm
+    let far = ''
+    for (let x = -20 + r() * 30; x < W; x += H * (0.08 + r() * 0.05)) {
+      const w = H * (0.07 + r() * 0.05)
+      far += roof(x + w / 2, y0 - H * 0.12, w, H * 0.04) + rect(x + w * 0.1, y0 - H * 0.12, w * 0.8, H * 0.12)
     }
-    if (i++ % 3 === 2) {
-      put(b, 'ink', bareTree(x + H * 0.06, y0, H * (0.28 + r() * 0.08), r))
-      x += H * 0.12
-      continue
+    add(out, 'far', far)
+    const bt: Bag = {}
+    bellTower(bt, W * (0.8 + r() * 0.1), y0 - H * 0.1, H * 0.3, true, true)
+    emit(cv, bt, ['arch-far', 'roof', 'wall', 'arch', 'inkfill', 'glow'])
+    const b: Bag = {}
+    const eaves: number[][] = []
+    let x = -H * 0.05 + r() * H * 0.08
+    let v = Math.floor(r() * 4)
+    let i = 0
+    while (x < W + H * 0.1) {
+      if (x + H * 0.4 > mx - H * 0.44 && x < mx + H * 0.5) {
+        x = mx + H * 0.5
+        continue
+      }
+      if (i++ % 3 === 2) {
+        put(b, 'ink', bareTree(x + H * 0.06, y0, H * (0.24 + r() * 0.1), r))
+        x += H * (0.1 + r() * 0.08)
+        continue
+      }
+      const w = H * (0.34 + r() * 0.16)
+      const top = laneHouse6(b, x, y0, w, H, v++ % 4)
+      eaves.push([x + w * 0.1, top], [x + w * 0.9, top])
+      x += w + H * (0.02 + r() * 0.04)
     }
-    const w = H * (0.34 + r() * 0.16)
-    const top = laneHouse6(b, x, y0, w, H, v++ % 4)
-    eaves.push([x + w * 0.1, top], [x + w * 0.9, top])
-    x += w + H * (0.02 + r() * 0.04)
-  }
-  courtCafe(b, mx, y0, H * 0.74)
-  eaves.push([mx - H * 0.34, y0 - H * 0.2], [mx + H * 0.34, y0 - H * 0.2])
-  emit(c, b, ['arch-far', 'wall', 'roof', 'arch', 'leaf', 'inkfill', 'glow', 'midline', 'farline', 'twig', 'ink', 'accent'])
-  // Leinen mit Laternen und Rätseln zwischen benachbarten Traufen, quer über die Gasse
-  eaves.sort((a, b2) => a[0] - b2[0])
-  for (let k = 1; k < eaves.length; k++) {
-    const [ax, ay] = eaves[k - 1]
-    const [bx, by] = eaves[k]
-    if (bx - ax < H * 0.18 || bx - ax > H * 0.9) continue
-    riddleLine(c, ax, ay - H * 0.01, bx, by - H * 0.01, Math.max(4, Math.round((bx - ax) / (H * 0.06))))
-  }
+    courtCafe(b, mx, y0, H * 0.74)
+    eaves.push([mx - H * 0.34, y0 - H * 0.2], [mx + H * 0.34, y0 - H * 0.2])
+    emit(cv, b, ['arch-far', 'wall', 'roof', 'arch', 'leaf', 'inkfill', 'glow', 'midline', 'farline', 'twig', 'ink', 'accent'])
+    // Leinen mit Laternen und Rätseln zwischen benachbarten Traufen, quer über die Gasse
+    eaves.sort((a, b2) => a[0] - b2[0])
+    for (let k = 1; k < eaves.length; k++) {
+      const [ax, ay] = eaves[k - 1]
+      const [bx, by] = eaves[k]
+      if (bx - ax < H * 0.18 || bx - ax > H * 0.9) continue
+      riddleLine(cv, ax, ay - H * 0.01, bx, by - H * 0.01, Math.max(4, Math.round((bx - ax) / (H * 0.06))))
+    }
+  })
   mist(c, 0.5, 0.12)
   foreBank(c, 'wiese')
   // unten: Leute lesen Zettel und raten, Tangyuan-Stand, Kinder mit Hasenlaternen
@@ -2227,61 +2342,69 @@ function oldTram(c: Ctx, x: number, y: number, s: number, wireY: number) {
 function qianmen(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, W * (0.2 + r() * 0.1), 0.08)
-  const y0 = H * 0.48
   const mx = between(c, W * (0.42 + r() * 0.06))
-  const chainX = Math.max(mx + H * 1.4, W - H * 0.9)
   // ferne Stadt, der Pfeilturm hinter dem Tor
   let far = ''
-  for (let x = -20 + r() * 30; x < W; x += H * (0.1 + r() * 0.06)) {
-    const w = H * (0.08 + r() * 0.05)
-    far += roof(x + w / 2, y0 - H * 0.14, w, H * 0.04) + rect(x + w * 0.1, y0 - H * 0.14, w * 0.8, H * 0.14)
+  const yf = H * 0.43
+  for (let x = -20 + r() * 30; x < W; x += H * (0.08 + r() * 0.05)) {
+    const w = H * (0.06 + r() * 0.04)
+    const h = H * (0.06 + r() * 0.05)
+    far += roof(x + w / 2, yf - h, w, H * 0.03) + rect(x + w * 0.1, yf - h, w * 0.8, h)
   }
   add(out, 'far', far)
-  const tb: Bag = {}
-  arrowTower(tb, mx + H * 0.04, y0 - H * 0.07, H * 0.4)
-  emit(c, tb, ['arch-far', 'roof', 'wall', 'arch', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'accent', 'glow'])
-  mist(c, 0.36, 0.1)
-  const b: Bag = {}
-  let x = -H * 0.05 + r() * H * 0.08
-  let v = Math.floor(r() * 4)
-  let i = 0
-  while (x < chainX - H * 0.4) {
-    if (x + H * 0.36 > mx - H * 0.5 && x < mx + H * 0.5) {
-      x = mx + H * 0.52
-      continue
+  backRow(c, 0.8, 0.03, (cv) => {
+    const tb: Bag = {}
+    arrowTower(tb, mx + cv.H * 0.04, cv.H * 0.48 - cv.H * 0.07, cv.H * 0.4)
+    emit(cv, tb, ['arch-far', 'roof', 'wall', 'arch', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'accent', 'glow'])
+  })
+  mist(c, 0.38, 0.1)
+  const wireY = H * 0.48 - H * 0.18
+  backRow(c, 0.75, 0, (cv) => {
+    const H = cv.H
+    const y0 = H * 0.48
+    const chainX = Math.max(mx + H * 1.6, W - H * 1.1)
+    const b: Bag = {}
+    let x = -H * 0.05 + r() * H * 0.08
+    let v = Math.floor(r() * 4)
+    let i = 0
+    while (x < chainX - H * 0.4) {
+      if (x + H * 0.36 > mx - H * 0.62 && x < mx + H * 0.62) {
+        x = mx + H * 0.66
+        continue
+      }
+      if (i++ % 2 === 1) {
+        willowTree(b, x + H * 0.1, y0, H * (0.32 + r() * 0.06), r)
+        x += H * (0.24 + r() * 0.06)
+        continue
+      }
+      const w = H * (0.24 + r() * 0.12)
+      const h = H * (0.18 + r() * 0.06)
+      oldShop(b, x, y0, w, h, v++)
+      x += w + H * (0.04 + r() * 0.06)
     }
-    if (i++ % 3 === 2) {
-      willowTree(b, x + H * 0.06, y0, H * (0.26 + r() * 0.06), r)
-      x += H * 0.16
-      continue
+    // die Filiale der Kette: glatte Glasfront, Logo, Topfbäumchen
+    {
+      const cw = W - chainX + H * 0.1
+      const ch = H * 0.24
+      put(b, 'arch-far', rect(chainX, y0 - ch, cw, ch))
+      let gl = ''
+      for (let xx = chainX + H * 0.02; xx < W; xx += H * 0.06) gl += `M${f(xx)} ${f(y0 - ch * 0.8)} V${f(y0)}`
+      put(b, 'farline', gl + `M${f(chainX)} ${f(y0 - ch * 0.8)} H${f(W + 20)}`)
+      put(b, 'glow', rect(chainX + H * 0.04, y0 - ch * 0.96, H * 0.18, ch * 0.12))
+      put(b, 'accent', circle(chainX + H * 0.025, y0 - ch * 0.9, ch * 0.05))
     }
-    const w = H * (0.26 + r() * 0.12)
-    const h = H * (0.18 + r() * 0.06)
-    oldShop(b, x, y0, w, h, v++)
-    x += w + H * 0.02
-  }
-  // die Filiale der Kette: glatte Glasfront, Logo, Topfbäumchen
-  {
-    const cw = W - chainX + H * 0.1
-    const ch = H * 0.22
-    put(b, 'arch-far', rect(chainX, y0 - ch, cw, ch))
-    let gl = ''
-    for (let xx = chainX + H * 0.02; xx < W; xx += H * 0.06) gl += `M${f(xx)} ${f(y0 - ch * 0.8)} V${f(y0)}`
-    put(b, 'farline', gl + `M${f(chainX)} ${f(y0 - ch * 0.8)} H${f(W + 20)}`)
-    put(b, 'glow', rect(chainX + H * 0.04, y0 - ch * 0.96, H * 0.18, ch * 0.12))
-    put(b, 'accent', circle(chainX + H * 0.025, y0 - ch * 0.9, ch * 0.05))
-  }
-  fiveArch(b, mx, y0, H * 0.74)
-  emit(c, b)
-  // Fahrdraht über der Straße, Masten, die Straßenbahn
-  const wireY = y0 - H * 0.24
-  const wireEnd = mx - H * 0.42
+    fiveArch(b, mx, y0, H * 1.0)
+    emit(cv, b)
+  })
+  // Fahrdraht über der Straße, Masten, die Straßenbahn in Häuserhöhe von unten
+  const y0 = H * 0.48
+  const wireEnd = mx - H * 0.4
   let wire = `M-20 ${f(wireY)} H${f(wireEnd)}`
-  for (let x2 = H * 0.3; x2 < wireEnd; x2 += H * 0.9) wire += `M${f(x2)} ${f(y0)} V${f(wireY - H * 0.02)} h${f(H * 0.03)}`
+  for (let x2 = H * 0.3; x2 < wireEnd; x2 += H * 0.9) wire += `M${f(x2)} ${f(y0)} V${f(wireY - H * 0.015)} h${f(H * 0.025)}`
   add(out, 'ink', wire)
-  const tx = Math.max(H * 0.1, mx - H * 1.3 - r() * H * 0.4)
-  add(out, 'farline', `M-20 ${f(y0 + H * 0.004)} H${f(W + 20)} M-20 ${f(y0 + H * 0.012)} H${f(W + 20)}`)
-  oldTram(c, tx, y0 + H * 0.004, H * 0.42, wireY)
+  const tx = Math.max(H * 0.1, mx - H * 1.1 - r() * H * 0.4)
+  add(out, 'farline', `M-20 ${f(y0 + H * 0.004)} H${f(W + 20)} M-20 ${f(y0 + H * 0.01)} H${f(W + 20)}`)
+  oldTram(c, tx, y0 + H * 0.004, H * 0.25, wireY)
   mist(c, 0.5, 0.12)
   foreBank(c, 'wiese')
   // unten: Spaziergänger, Rikscha, Lena mit Mappe, Kind mit Zuckerfigur
@@ -2443,65 +2566,72 @@ function qingming(c: Ctx) {
   mist(c, 0.3, 0.1)
   const y0 = H * 0.48
   const mx = between(c, W * (0.48 + r() * 0.06))
-  const b: Bag = {}
-  type Item = 'terrasse' | 'haeuser' | 'graeber' | 'pfirsich' | 'weide' | 'bruecke'
-  const seq: Item[] = ['terrasse', 'haeuser', 'pfirsich', 'graeber', 'weide', 'terrasse', 'bruecke', 'haeuser', 'graeber', 'pfirsich', 'weide']
-  let x = -H * 0.05 + r() * H * 0.08
-  let i = 0
-  while (x < W + H * 0.1) {
-    if (x + H * 0.4 > mx - H * 0.58 && x < mx + H * 0.56) {
-      x = mx + H * 0.58
-      continue
-    }
-    const it = seq[i++ % seq.length]
-    if (it === 'terrasse') {
-      terraceSlope(b, x + H * 0.36, y0, H * 0.72, H * 0.22, r)
-      x += H * 0.7
-    } else if (it === 'haeuser') {
-      // Steinhäuser am Hang, gestaffelt, mit Pferdekopfgiebeln
-      for (let k = 0; k < 3; k++) {
-        const hw = H * (0.13 + r() * 0.05)
-        const hh = hw * (0.6 + r() * 0.2)
-        const hx = x + k * H * 0.12
-        const hy = y0 - (k % 2) * H * 0.05
-        if (k % 2) put(b, 'mid', `M${f(hx - H * 0.04)} ${f(y0)} L${f(hx)} ${f(hy)} H${f(hx + hw)} L${f(hx + hw + H * 0.04)} ${f(y0)} Z`)
-        const g = gableHouse(hx, hy, hw, hh)
-        put(b, 'wall', g.wall)
-        put(b, 'roof', g.caps)
+  backRow(c, 0.75, 0, (cv) => {
+    const { H, out } = cv
+    const y0 = H * 0.48
+    const g = terrain(cv, y0, H * 0.18, [[mx - H * 0.58, mx + H * 0.56]])
+    const b: Bag = {}
+    type Item = 'terrasse' | 'haeuser' | 'graeber' | 'pfirsich' | 'weide' | 'bruecke'
+    const seq: Item[] = ['terrasse', 'haeuser', 'pfirsich', 'graeber', 'weide', 'terrasse', 'bruecke', 'haeuser', 'graeber', 'pfirsich', 'weide']
+    let x = -H * 0.05 + r() * H * 0.08
+    let i = 0
+    while (x < W + H * 0.1) {
+      if (x + H * 0.4 > mx - H * 0.58 && x < mx + H * 0.56) {
+        x = mx + H * 0.58
+        continue
       }
-      x += H * 0.42
-    } else if (it === 'graeber') {
-      put(b, 'mid', `M${f(x)} ${f(y0)} Q${f(x + H * 0.12)} ${f(y0 - H * 0.14)} ${f(x + H * 0.3)} ${f(y0 - H * 0.12)} T${f(x + H * 0.5)} ${f(y0)} Z`)
-      graveMound(b, x + H * 0.16, y0 - H * 0.07, H * 0.07)
-      graveMound(b, x + H * 0.3, y0 - H * 0.08, H * 0.06)
-      pine(b, x + H * 0.42, y0 - H * 0.03, H * 0.18, r, -1)
-      x += H * 0.52
-    } else if (it === 'pfirsich') {
-      const p = peachTree(x + H * 0.08, y0, H * (0.22 + r() * 0.06), r)
-      put(b, 'ink', p.branches)
-      put(b, 'blossom', p.blossoms)
-      x += H * 0.2
-    } else if (it === 'weide') {
-      willowTree(b, x + H * 0.08, y0, H * (0.28 + r() * 0.05), r)
-      x += H * 0.2
-    } else {
-      put(b, 'water', `M${f(x)} ${f(y0 + H * 0.005)} H${f(x + H * 0.4)} V${f(y0 + H * 0.06)} H${f(x)} Z`)
-      put(b, 'wall', archBridge(x + H * 0.2, y0 + H * 0.04, H * 0.34))
-      put(b, 'farline', archRail(x + H * 0.2, y0 + H * 0.04, H * 0.34))
-      x += H * 0.44
+      const it = seq[i++ % seq.length]
+      if (it === 'terrasse') {
+        terraceSlope(b, x + H * 0.36, g(x + H * 0.36) + H * 0.04, H * 0.72, H * 0.24, r)
+        x += H * 0.7
+      } else if (it === 'haeuser') {
+        // Steinhäuser am Hang, gestaffelt, mit Pferdekopfgiebeln
+        for (let k = 0; k < 3; k++) {
+          const hw = H * (0.13 + r() * 0.05)
+          const hh = hw * (0.6 + r() * 0.2)
+          const hx = x + k * H * 0.12
+          const gy = Math.max(g(hx), g(hx + hw))
+          const hy = gy - (k % 2) * H * 0.05
+          if (k % 2) put(b, 'mid', `M${f(hx - H * 0.04)} ${f(gy + 1)} L${f(hx)} ${f(hy)} H${f(hx + hw)} L${f(hx + hw + H * 0.04)} ${f(gy + 1)} Z`)
+          const gh = gableHouse(hx, hy, hw, hh)
+          put(b, 'wall', gh.wall)
+          put(b, 'roof', gh.caps)
+        }
+        x += H * 0.42
+      } else if (it === 'graeber') {
+        const gy = g(x + H * 0.25)
+        put(b, 'mid', `M${f(x)} ${f(y0)} Q${f(x + H * 0.12)} ${f(gy - H * 0.14)} ${f(x + H * 0.3)} ${f(gy - H * 0.12)} T${f(x + H * 0.5)} ${f(y0)} Z`)
+        graveMound(b, x + H * 0.16, gy - H * 0.07, H * 0.07)
+        graveMound(b, x + H * 0.3, gy - H * 0.08, H * 0.06)
+        pine(b, x + H * 0.42, gy - H * 0.03, H * 0.18, r, -1)
+        x += H * 0.52
+      } else if (it === 'pfirsich') {
+        const p = peachTree(x + H * 0.08, g(x + H * 0.08), H * (0.22 + r() * 0.06), r)
+        put(b, 'ink', p.branches)
+        put(b, 'blossom', p.blossoms)
+        x += H * 0.2
+      } else if (it === 'weide') {
+        willowTree(b, x + H * 0.08, g(x + H * 0.08), H * (0.28 + r() * 0.05), r)
+        x += H * 0.2
+      } else {
+        put(b, 'water', `M${f(x)} ${f(y0 + H * 0.005)} H${f(x + H * 0.4)} V${f(y0 + H * 0.06)} H${f(x)} Z`)
+        put(b, 'wall', archBridge(x + H * 0.2, y0 + H * 0.04, H * 0.34))
+        put(b, 'farline', archRail(x + H * 0.2, y0 + H * 0.04, H * 0.34))
+        x += H * 0.44
+      }
     }
-  }
-  // Ahnenhalle mit halbrundem Teich und zwei alten Kampferbäumen am Dorfeingang
-  const tb: Bag = {}
-  dotTree(tb, mx - H * 0.5, y0, H * 0.34, r)
-  dotTree(tb, mx + H * 0.5, y0, H * 0.3, r)
-  emit(c, tb)
-  emit(c, b, ['mid', 'water', 'arch-far', 'roof', 'wall', 'arch', 'glow', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'blossom', 'accent', 'snow'])
-  const hb: Bag = {}
-  ancestralHall(hb, mx, y0 - H * 0.01, H * 0.72)
-  emit(c, hb)
-  add(out, 'water', `M${f(mx - H * 0.3)} ${f(y0 + H * 0.005)} H${f(mx + H * 0.3)} Q${f(mx + H * 0.28)} ${f(y0 + H * 0.06)} ${f(mx)} ${f(y0 + H * 0.065)} Q${f(mx - H * 0.28)} ${f(y0 + H * 0.06)} ${f(mx - H * 0.3)} ${f(y0 + H * 0.005)} Z`)
-  add(out, 'ripple', `M${f(mx - H * 0.12)} ${f(y0 + H * 0.03)} h${f(H * 0.08)} M${f(mx + H * 0.04)} ${f(y0 + H * 0.045)} h${f(H * 0.1)}`)
+    // Ahnenhalle mit halbrundem Teich und zwei alten Kampferbäumen am Dorfeingang
+    const tb: Bag = {}
+    dotTree(tb, mx - H * 0.5, y0, H * 0.34, r)
+    dotTree(tb, mx + H * 0.5, y0, H * 0.3, r)
+    emit(cv, tb)
+    emit(cv, b, ['mid', 'water', 'arch-far', 'roof', 'wall', 'arch', 'glow', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'blossom', 'accent', 'snow'])
+    const hb: Bag = {}
+    ancestralHall(hb, mx, y0 - H * 0.01, H * 0.72)
+    emit(cv, hb)
+    add(out, 'water', `M${f(mx - H * 0.3)} ${f(y0 + H * 0.005)} H${f(mx + H * 0.3)} Q${f(mx + H * 0.28)} ${f(y0 + H * 0.06)} ${f(mx)} ${f(y0 + H * 0.065)} Q${f(mx - H * 0.28)} ${f(y0 + H * 0.06)} ${f(mx - H * 0.3)} ${f(y0 + H * 0.005)} Z`)
+    add(out, 'ripple', `M${f(mx - H * 0.12)} ${f(y0 + H * 0.03)} h${f(H * 0.08)} M${f(mx + H * 0.04)} ${f(y0 + H * 0.045)} h${f(H * 0.1)}`)
+  })
   // Nieselregen über allem
   let rain = ''
   const n = Math.round((W * H * 0.55) / 1400)
@@ -2653,68 +2783,74 @@ function ditan(c: Ctx) {
   const y0 = H * 0.48
   const mx = between(c, W * (0.42 + r() * 0.06))
   const clinicX = Math.max(mx + H * 1.3, W - H * 0.9)
-  // ferne Stadt, der Klinikbau rechts mit grünem Ziegeldach
-  const hr = highrises(r, -20, clinicX - H * 0.4, y0 - H * 0.04, H, false)
-  add(out, 'far', hr.body)
-  {
-    const t: Bag = {}
-    const cw = H * 0.6
-    const ch = H * 0.24
-    put(t, 'arch-far', rect(clinicX - cw / 2, y0 - ch, cw, ch) + rect(clinicX - cw * 0.2, y0 - ch - H * 0.08, cw * 0.4, H * 0.08))
-    let win = ''
-    for (let fy = y0 - ch + H * 0.03; fy < y0 - H * 0.03; fy += H * 0.035) for (let fx = clinicX - cw * 0.45; fx < clinicX + cw * 0.44; fx += H * 0.03) win += rect(fx, fy, H * 0.016, H * 0.02)
-    put(t, 'farline', win)
-    const r1 = hallRoof(clinicX, y0 - ch, cw * 1.1, H * 0.06)
-    const r2 = hallRoof(clinicX, y0 - ch - H * 0.08, cw * 0.5, H * 0.06)
-    put(t, 'leaf', r1.tiles + r2.tiles)
-    put(t, 'roof', r1.ridge + r2.ridge)
-    // rotes Kreuz am Eingang
-    put(t, 'accent', rect(clinicX - H * 0.004, y0 - H * 0.09, H * 0.008, H * 0.03) + rect(clinicX - H * 0.015, y0 - H * 0.079, H * 0.03, H * 0.008))
-    emit(c, t, ['arch-far', 'leaf', 'roof', 'farline', 'accent'])
-  }
-  const b: Bag = {}
-  type Item = 'zypressen' | 'paulownie' | 'kastanie' | 'gang' | 'mauer'
-  const seq: Item[] = ['zypressen', 'paulownie', 'gang', 'kastanie', 'zypressen', 'mauer', 'paulownie', 'zypressen', 'kastanie']
-  let x = -H * 0.05 + r() * H * 0.08
-  let i = 0
-  while (x < W + H * 0.1) {
-    if (x + H * 0.36 > mx - H * 0.8 && x < mx + H * 0.8) {
-      x = mx + H * 0.82
-      continue
+  backRow(c, 0.72, 0, (cv) => {
+    const { H, out } = cv
+    const y0 = H * 0.48
+    // ferne Stadt, der Klinikbau rechts mit grünem Ziegeldach
+    const hr = highrises(r, -20, clinicX - H * 0.4, y0 - H * 0.04, H, false)
+    add(out, 'far', hr.body)
+    {
+      const t: Bag = {}
+      const cw = H * 0.6
+      const ch = H * 0.24
+      put(t, 'arch-far', rect(clinicX - cw / 2, y0 - ch, cw, ch) + rect(clinicX - cw * 0.2, y0 - ch - H * 0.08, cw * 0.4, H * 0.08))
+      let win = ''
+      for (let fy = y0 - ch + H * 0.03; fy < y0 - H * 0.03; fy += H * 0.035) for (let fx = clinicX - cw * 0.45; fx < clinicX + cw * 0.44; fx += H * 0.03) win += rect(fx, fy, H * 0.016, H * 0.02)
+      put(t, 'farline', win)
+      const r1 = hallRoof(clinicX, y0 - ch, cw * 1.1, H * 0.06)
+      const r2 = hallRoof(clinicX, y0 - ch - H * 0.08, cw * 0.5, H * 0.06)
+      put(t, 'leaf', r1.tiles + r2.tiles)
+      put(t, 'roof', r1.ridge + r2.ridge)
+      // rotes Kreuz am Eingang
+      put(t, 'accent', rect(clinicX - H * 0.004, y0 - H * 0.09, H * 0.008, H * 0.03) + rect(clinicX - H * 0.015, y0 - H * 0.079, H * 0.03, H * 0.008))
+      emit(cv, t, ['arch-far', 'leaf', 'roof', 'farline', 'accent'])
     }
-    if (x > clinicX - H * 0.4 && x < clinicX + H * 0.36) {
-      // vor der Klinik nur niedrige Büsche und eine Paulownie
-      paulownia(b, x + H * 0.1, y0, H * 0.3, r)
-      x += H * 0.28
-      continue
+    const g = terrain(cv, y0, H * 0.11, [[mx - H * 0.78, mx + H * 0.78]])
+    const b: Bag = {}
+    type Item = 'zypressen' | 'paulownie' | 'kastanie' | 'gang' | 'mauer'
+    const seq: Item[] = ['zypressen', 'paulownie', 'gang', 'kastanie', 'zypressen', 'mauer', 'paulownie', 'zypressen', 'kastanie']
+    let x = -H * 0.05 + r() * H * 0.08
+    let i = 0
+    while (x < W + H * 0.1) {
+      if (x + H * 0.36 > mx - H * 0.8 && x < mx + H * 0.8) {
+        x = mx + H * 0.82
+        continue
+      }
+      if (x > clinicX - H * 0.4 && x < clinicX + H * 0.36) {
+        // vor der Klinik nur niedrige Büsche und eine Paulownie
+        paulownia(b, x + H * 0.1, g(x + H * 0.1), H * 0.3, r)
+        x += H * 0.28
+        continue
+      }
+      const it = seq[i++ % seq.length]
+      if (it === 'zypressen') {
+        for (let k = 0; k < 3; k++) oldCypress(b, x + H * (0.05 + k * 0.09), g(x + H * (0.05 + k * 0.09)), H * (0.26 + r() * 0.08), r)
+        x += H * 0.32
+      } else if (it === 'paulownie') {
+        paulownia(b, x + H * 0.14, g(x + H * 0.14), H * (0.36 + r() * 0.04), r)
+        x += H * 0.3
+      } else if (it === 'kastanie') {
+        chestnut(b, x + H * 0.12, g(x + H * 0.12), H * (0.3 + r() * 0.05), r)
+        x += H * 0.28
+      } else if (it === 'gang') {
+        corridor(b, x + H * 0.02, Math.max(g(x), g(x + H * 0.5)), H * 0.5, H)
+        x += H * 0.56
+      } else {
+        // rote Parkmauer mit gelber Kappe und Mondtor, dahinter eine Zypresse
+        const wy = Math.max(g(x), g(x + H * 0.42))
+        oldCypress(b, x + H * 0.3, wy - H * 0.04, H * 0.26, r)
+        const mh = H * 0.1
+        put(b, 'accent', rect(x, wy - mh, H * 0.42, mh + H * 0.01))
+        put(b, 'glow', `M${f(x - H * 0.006)} ${f(wy - mh)} H${f(x + H * 0.426)} l${f(-H * 0.01)} ${f(-H * 0.016)} H${f(x + H * 0.004)} Z`)
+        put(b, 'snow', `M${f(x + H * 0.15)} ${f(wy)} A${f(H * 0.055)} ${f(H * 0.055)} 0 1 1 ${f(x + H * 0.24)} ${f(wy)} Z`)
+        x += H * 0.48
+      }
     }
-    const it = seq[i++ % seq.length]
-    if (it === 'zypressen') {
-      for (let k = 0; k < 3; k++) oldCypress(b, x + H * (0.05 + k * 0.09), y0, H * (0.26 + r() * 0.08), r)
-      x += H * 0.32
-    } else if (it === 'paulownie') {
-      paulownia(b, x + H * 0.14, y0, H * (0.36 + r() * 0.04), r)
-      x += H * 0.3
-    } else if (it === 'kastanie') {
-      chestnut(b, x + H * 0.12, y0, H * (0.3 + r() * 0.05), r)
-      x += H * 0.28
-    } else if (it === 'gang') {
-      corridor(b, x + H * 0.02, y0, H * 0.5, H)
-      x += H * 0.56
-    } else {
-      // rote Parkmauer mit gelber Kappe und Mondtor, dahinter eine Zypresse
-      oldCypress(b, x + H * 0.3, y0 - H * 0.04, H * 0.26, r)
-      const mh = H * 0.1
-      put(b, 'accent', rect(x, y0 - mh, H * 0.42, mh))
-      put(b, 'glow', `M${f(x - H * 0.006)} ${f(y0 - mh)} H${f(x + H * 0.426)} l${f(-H * 0.01)} ${f(-H * 0.016)} H${f(x + H * 0.004)} Z`)
-      put(b, 'snow', `M${f(x + H * 0.15)} ${f(y0)} A${f(H * 0.055)} ${f(H * 0.055)} 0 1 1 ${f(x + H * 0.24)} ${f(y0)} Z`)
-      x += H * 0.48
-    }
-  }
-  oldCypress(b, mx - H * 0.8, y0, H * 0.36, r)
-  oldCypress(b, mx + H * 0.8, y0, H * 0.34, r)
-  emit(c, b, ['arch-far', 'roof', 'wall', 'arch', 'ground', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'accent', 'glow', 'blossom', 'snow'])
-  earthAltar(c, mx, y0, H * 1.4)
+    oldCypress(b, mx - H * 0.8, y0, H * 0.36, r)
+    oldCypress(b, mx + H * 0.8, y0, H * 0.34, r)
+    emit(cv, b, ['arch-far', 'roof', 'wall', 'arch', 'ground', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'accent', 'glow', 'blossom', 'snow'])
+    earthAltar(cv, mx, y0, H * 1.4)
+  })
   mist(c, 0.5, 0.12)
   foreBank(c, 'wiese')
   // unten: Taiji, Xiangqi, Rollator, Rollstuhl, Vogelkäfige
@@ -2881,7 +3017,7 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
         fiveArch(b, 46, y, 40)
         oldShop(b, 70, y, 16, 12, 2)
         emit(c, b)
-        oldTram(c, 8, y + 1, 22, y - 14)
+        oldTram(c, 9, y + 1, 16, y - 11)
       })
       ground(0.86)
       return true
