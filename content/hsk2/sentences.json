@@ -524,6 +524,176 @@
       "of": "h2-l01-s27"
     },
     {
+      "id": "h2-l01-b01",
+      "zh": "你爸爸坐地铁去医院吗？不，他开车去。",
+      "words": [
+        "你|ni3",
+        "爸爸|ba4 ba5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "吗|ma5",
+        "不|bu4",
+        "他|ta1",
+        "开车|kai1 che1",
+        "去|qu4"
+      ],
+      "spoken": "ni3/ba4 ba5/zuo4/di4 tie3/qu4/yi1 yuan4/ma5 ? bu4 , ta1/kai1 che1/qu4 .",
+      "de": "Fährt dein Vater mit der U-Bahn ins Krankenhaus? Nein, er fährt mit dem Auto."
+    },
+    {
+      "id": "h2-l01-b02",
+      "zh": "火车票多少钱？一百二十块。",
+      "words": [
+        "火车|huo3 che1",
+        "票|piao4",
+        "多少|duo1 shao5",
+        "钱|qian2",
+        "一|yi1",
+        "百|bai3",
+        "二|er4",
+        "十|shi2",
+        "块|kuai4"
+      ],
+      "spoken": "huo3 che1/piao4/duo1 shao5/qian2 ? yi4/bai3/er4/shi2/kuai4 .",
+      "de": "Was kostet die Zugfahrkarte? Hundertzwanzig Yuan."
+    },
+    {
+      "id": "h2-l01-b03",
+      "zh": "医院旁边有一家很好的饭店。",
+      "words": [
+        "医院|yi1 yuan4",
+        "旁边|pang2 bian1",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "很|hen3",
+        "好|hao3",
+        "的|de5",
+        "饭店|fan4 dian4"
+      ],
+      "spoken": "yi1 yuan4/pang2 bian1/you3/yi4/jia1/hen2/hao3/de5/fan4 dian4 .",
+      "de": "Neben dem Krankenhaus gibt es ein sehr gutes Restaurant."
+    },
+    {
+      "id": "h2-l01-b04",
+      "zh": "我的手机呢？在你左边的桌子上。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "呢|ne5",
+        "在|zai4",
+        "你|ni3",
+        "左边|zuo3 bian5",
+        "的|de5",
+        "桌子|zhuo1 zi5",
+        "上|shang4"
+      ],
+      "spoken": "wo3/de5/shou3 ji1/ne5 ? zai4/ni2/zuo3 bian5/de5/zhuo1 zi5/shang5 .",
+      "de": "Wo ist mein Handy? Auf dem Tisch links von dir."
+    },
+    {
+      "id": "h2-l01-b05",
+      "zh": "我们学校后面有一家很小的书店。",
+      "words": [
+        "我们|wo3 men5",
+        "学校|xue2 xiao4",
+        "后面|hou4 mian4",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "很|hen3",
+        "小|xiao3",
+        "的|de5",
+        "书店|shu1 dian4"
+      ],
+      "spoken": "wo3 men5/xue2 xiao4/hou4 mian5/you3/yi4/jia1/hen2/xiao3/de5/shu1 dian4 .",
+      "de": "Hinter unserer Uni gibt es eine sehr kleine Buchhandlung."
+    },
+    {
+      "id": "h2-l01-b06",
+      "zh": "电影院后面的饭店不太贵。",
+      "words": [
+        "电影院|dian4 ying3 yuan4",
+        "后面|hou4 mian4",
+        "的|de5",
+        "饭店|fan4 dian4",
+        "不|bu4",
+        "太|tai4",
+        "贵|gui4"
+      ],
+      "spoken": "dian4 ying3 yuan4/hou4 mian5/de5/fan4 dian4/bu2/tai4/gui4 .",
+      "de": "Das Restaurant hinter dem Kino ist nicht sehr teuer."
+    },
+    {
+      "id": "h2-l01-b07",
+      "zh": "你的杯子就在电脑旁边。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "杯子|bei1 zi5",
+        "就|jiu4",
+        "在|zai4",
+        "电脑|dian4 nao3",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "ni3/de5/bei1 zi5/jiu4/zai4/dian4 nao3/pang2 bian1 .",
+      "de": "Deine Tasse ist gleich neben dem Computer."
+    },
+    {
+      "id": "h2-l01-b08",
+      "zh": "那家超市就在电影院左边。",
+      "words": [
+        "那|na4",
+        "家|jia1",
+        "超市|chao1 shi4",
+        "就|jiu4",
+        "在|zai4",
+        "电影院|dian4 ying3 yuan4",
+        "左边|zuo3 bian5"
+      ],
+      "spoken": "na4/jia1/chao1 shi4/jiu4/zai4/dian4 ying3 yuan4/zuo3 bian5 .",
+      "de": "Der Supermarkt ist gleich links vom Kino."
+    },
+    {
+      "id": "h2-l01-b09",
+      "zh": "地铁里人太多了，我们坐出租车去吧。",
+      "words": [
+        "地铁|di4 tie3",
+        "里|li3",
+        "人|ren2",
+        "太|tai4",
+        "多|duo1",
+        "了|le5",
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "出租车|chu1 zu1 che1",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "di4 tie3/li5/ren2/tai4/duo1/le5 , wo3 men5/zuo4/chu1 zu1 che1/qu4/ba5 .",
+      "de": "In der U-Bahn sind zu viele Leute, lass uns mit dem Taxi fahren."
+    },
+    {
+      "id": "h2-l01-b10",
+      "zh": "你看，前面那个人是不是保罗？",
+      "words": [
+        "你|ni3",
+        "看|kan4",
+        "前面|qian2 mian4",
+        "那个|na4 ge5",
+        "人|ren2",
+        "是|shi4",
+        "不|bu4",
+        "是|shi4",
+        "保罗|bao3 luo2"
+      ],
+      "spoken": "ni3/kan4 , qian2 mian5/na4 ge5/ren2/shi4/bu5/shi4/bao3 luo2 ?",
+      "de": "Schau mal, ist der Mann da vorn Paul?"
+    },
+    {
       "id": "h2-l02-s01",
       "zh": "饭馆离这儿远吗？",
       "words": [
@@ -972,6 +1142,190 @@
       "of": "h2-l02-s23"
     },
     {
+      "id": "h2-l02-b01",
+      "zh": "保罗家离医院不太远，开车要二十分钟。",
+      "words": [
+        "保罗|bao3 luo2",
+        "家|jia1",
+        "离|li2",
+        "医院|yi1 yuan4",
+        "不|bu4",
+        "太|tai4",
+        "远|yuan3",
+        "开车|kai1 che1",
+        "要|yao4",
+        "二|er4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "bao3 luo2/jia1/li2/yi1 yuan4/bu2/tai4/yuan3 , kai1 che1/yao4/er4/shi2/fen1 zhong1 .",
+      "de": "Paul wohnt nicht sehr weit vom Krankenhaus, mit dem Auto braucht er zwanzig Minuten."
+    },
+    {
+      "id": "h2-l02-b02",
+      "zh": "这家饭馆离我们学校很近，菜也很好吃。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "离|li2",
+        "我们|wo3 men5",
+        "学校|xue2 xiao4",
+        "很|hen3",
+        "近|jin4",
+        "菜|cai4",
+        "也|ye3",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/li2/wo3 men5/xue2 xiao4/hen3/jin4 , cai4/ye2/hen2/hao3 chi1 .",
+      "de": "Dieses Restaurant ist ganz nah an unserer Uni, und das Essen ist auch sehr gut."
+    },
+    {
+      "id": "h2-l02-b03",
+      "zh": "走路去超市要十分钟，开车要三分钟。",
+      "words": [
+        "走路|zou3 lu4",
+        "去|qu4",
+        "超市|chao1 shi4",
+        "要|yao4",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "开车|kai1 che1",
+        "要|yao4",
+        "三|san1",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "zou3 lu4/qu4/chao1 shi4/yao4/shi2/fen1 zhong1 , kai1 che1/yao4/san1/fen1 zhong1 .",
+      "de": "Zu Fuß braucht man zehn Minuten zum Supermarkt, mit dem Auto drei."
+    },
+    {
+      "id": "h2-l02-b04",
+      "zh": "我们坐了五站，下车走路去饭馆。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "了|le5",
+        "五|wu3",
+        "站|zhan4",
+        "下|xia4",
+        "车|che1",
+        "走路|zou3 lu4",
+        "去|qu4",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "wo3 men5/zuo4/le5/wu3/zhan4 , xia4/che1/zou3 lu4/qu4/fan4 guan3 .",
+      "de": "Wir sind fünf Stationen gefahren, ausgestiegen und zu Fuß zum Restaurant gegangen."
+    },
+    {
+      "id": "h2-l02-b05",
+      "zh": "从浩然家到那家包子店要一个小时。",
+      "words": [
+        "从|cong2",
+        "浩然|hao4 ran2",
+        "家|jia1",
+        "到|dao4",
+        "那|na4",
+        "家|jia1",
+        "包子|bao1 zi5",
+        "店|dian4",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "cong2/hao4 ran2/jia1/dao4/na4/jia1/bao1 zi5/dian4/yao4/yi2/ge5/xiao3 shi2 .",
+      "de": "Von Haorans Wohnung bis zu dem Baozi-Laden braucht man eine Stunde."
+    },
+    {
+      "id": "h2-l02-b06",
+      "zh": "王老师从星期一到星期五都上课。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "从|cong2",
+        "星期|xing1 qi1",
+        "一|yi1",
+        "到|dao4",
+        "星期|xing1 qi1",
+        "五|wu3",
+        "都|dou1",
+        "上课|shang4 ke4"
+      ],
+      "spoken": "wang2/lao3 shi1/cong2/xing1 qi1/yi1/dao4/xing1 qi1/wu3/dou1/shang4 ke4 .",
+      "de": "Herr Wang hat von Montag bis Freitag Unterricht."
+    },
+    {
+      "id": "h2-l02-b07",
+      "zh": "从下午两点到五点，欣怡都在上课。",
+      "words": [
+        "从|cong2",
+        "下午|xia4 wu3",
+        "两|liang3",
+        "点|dian3",
+        "到|dao4",
+        "五|wu3",
+        "点|dian3",
+        "欣怡|xin1 yi2",
+        "都|dou1",
+        "在|zai4",
+        "上课|shang4 ke4"
+      ],
+      "spoken": "cong2/xia4 wu2/liang2/dian3/dao4/wu2/dian3 , xin1 yi2/dou1/zai4/shang4 ke4 .",
+      "de": "Von zwei bis fünf Uhr nachmittags hat Xinyi Unterricht."
+    },
+    {
+      "id": "h2-l02-b08",
+      "zh": "路上车太多了，我们走路去吧。",
+      "words": [
+        "路上|lu4 shang5",
+        "车|che1",
+        "太|tai4",
+        "多|duo1",
+        "了|le5",
+        "我们|wo3 men5",
+        "走路|zou3 lu4",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "lu4 shang5/che1/tai4/duo1/le5 , wo3 men5/zou3 lu4/qu4/ba5 .",
+      "de": "Auf der Straße sind zu viele Autos, gehen wir zu Fuß."
+    },
+    {
+      "id": "h2-l02-b09",
+      "zh": "你在路上吗？我们都在饭馆等你呢。",
+      "words": [
+        "你|ni3",
+        "在|zai4",
+        "路上|lu4 shang5",
+        "吗|ma5",
+        "我们|wo3 men5",
+        "都|dou1",
+        "在|zai4",
+        "饭馆|fan4 guan3",
+        "等|deng3",
+        "你|ni3",
+        "呢|ne5"
+      ],
+      "spoken": "ni3/zai4/lu4 shang5/ma5 ? wo3 men5/dou1/zai4/fan4 guan2/deng2/ni3/ne5 .",
+      "de": "Bist du unterwegs? Wir warten alle im Restaurant auf dich."
+    },
+    {
+      "id": "h2-l02-b10",
+      "zh": "我们在路上吃了一些水果。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "路上|lu4 shang5",
+        "吃|chi1",
+        "了|le5",
+        "一些|yi4 xie1",
+        "水果|shui3 guo3"
+      ],
+      "spoken": "wo3 men5/zai4/lu4 shang5/chi1/le5/yi4 xie1/shui2 guo3 .",
+      "de": "Wir haben unterwegs etwas Obst gegessen."
+    },
+    {
       "id": "h2-l03-s01",
       "zh": "往前走。",
       "words": [
@@ -1408,6 +1762,200 @@
       "of": "h2-l03-s24"
     },
     {
+      "id": "h2-l03-b01",
+      "zh": "书店不远，往右走，就在超市旁边。",
+      "words": [
+        "书店|shu1 dian4",
+        "不|bu4",
+        "远|yuan3",
+        "往|wang3",
+        "右|you4",
+        "走|zou3",
+        "就|jiu4",
+        "在|zai4",
+        "超市|chao1 shi4",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "shu1 dian4/bu4/yuan3 , wang3/you4/zou3 , jiu4/zai4/chao1 shi4/pang2 bian1 .",
+      "de": "Die Buchhandlung ist nicht weit, geh nach rechts, sie ist gleich neben dem Supermarkt."
+    },
+    {
+      "id": "h2-l03-b02",
+      "zh": "去医院往左走，去学校往右走。",
+      "words": [
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "往|wang3",
+        "左|zuo3",
+        "走|zou3",
+        "去|qu4",
+        "学校|xue2 xiao4",
+        "往|wang3",
+        "右|you4",
+        "走|zou3"
+      ],
+      "spoken": "qu4/yi1 yuan4/wang2/zuo2/zou3 , qu4/xue2 xiao4/wang3/you4/zou3 .",
+      "de": "Zum Krankenhaus geht man nach links, zur Uni nach rechts."
+    },
+    {
+      "id": "h2-l03-b03",
+      "zh": "很多中学生坐公交车上学。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "中学生|zhong1 xue2 sheng1",
+        "坐|zuo4",
+        "公交车|gong1 jiao1 che1",
+        "上学|shang4 xue2"
+      ],
+      "spoken": "hen3/duo1/zhong1 xue2 sheng1/zuo4/gong1 jiao1 che1/shang4 xue2 .",
+      "de": "Viele Mittelschüler fahren mit dem Bus zur Schule."
+    },
+    {
+      "id": "h2-l03-b04",
+      "zh": "妈妈不喜欢坐地铁，她喜欢坐公交车。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "她|ta1",
+        "喜欢|xi3 huan5",
+        "坐|zuo4",
+        "公交车|gong1 jiao1 che1"
+      ],
+      "spoken": "ma1 ma5/bu4/xi3 huan5/zuo4/di4 tie3 , ta1/xi3 huan5/zuo4/gong1 jiao1 che1 .",
+      "de": "Mama fährt nicht gern U-Bahn, sie fährt gern Bus."
+    },
+    {
+      "id": "h2-l03-b05",
+      "zh": "这路公交车不去医院，你坐十四路吧。",
+      "words": [
+        "这|zhe4",
+        "路|lu4",
+        "公交车|gong1 jiao1 che1",
+        "不|bu4",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "你|ni3",
+        "坐|zuo4",
+        "十|shi2",
+        "四|si4",
+        "路|lu4",
+        "吧|ba5"
+      ],
+      "spoken": "zhe4/lu4/gong1 jiao1 che1/bu2/qu4/yi1 yuan4 , ni3/zuo4/shi2/si4/lu4/ba5 .",
+      "de": "Dieser Bus fährt nicht zum Krankenhaus, nimm die 14."
+    },
+    {
+      "id": "h2-l03-b06",
+      "zh": "去火车站坐几路公交车？",
+      "words": [
+        "去|qu4",
+        "火车|huo3 che1",
+        "站|zhan4",
+        "坐|zuo4",
+        "几|ji3",
+        "路|lu4",
+        "公交车|gong1 jiao1 che1"
+      ],
+      "spoken": "qu4/huo3 che1/zhan4/zuo4/ji3/lu4/gong1 jiao1 che1 ?",
+      "de": "Mit welcher Buslinie fährt man zum Bahnhof?"
+    },
+    {
+      "id": "h2-l03-b07",
+      "zh": "超市在一楼，书店在二楼。",
+      "words": [
+        "超市|chao1 shi4",
+        "在|zai4",
+        "一|yi1",
+        "楼|lou2",
+        "书店|shu1 dian4",
+        "在|zai4",
+        "二|er4",
+        "楼|lou2"
+      ],
+      "spoken": "chao1 shi4/zai4/yi4/lou2 , shu1 dian4/zai4/er4/lou2 .",
+      "de": "Der Supermarkt ist im Erdgeschoss, die Buchhandlung im ersten Stock."
+    },
+    {
+      "id": "h2-l03-b08",
+      "zh": "坐十四路要二十分钟，坐地铁要十分钟。",
+      "words": [
+        "坐|zuo4",
+        "十|shi2",
+        "四|si4",
+        "路|lu4",
+        "要|yao4",
+        "二|er4",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "要|yao4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "zuo4/shi2/si4/lu4/yao4/er4/shi2/fen1 zhong1 , zuo4/di4 tie3/yao4/shi2/fen1 zhong1 .",
+      "de": "Mit der 14 braucht man zwanzig Minuten, mit der U-Bahn zehn."
+    },
+    {
+      "id": "h2-l03-b09",
+      "zh": "我住在十号楼，你住在几号楼？",
+      "words": [
+        "我|wo3",
+        "住|zhu4",
+        "在|zai4",
+        "十|shi2",
+        "号|hao4",
+        "楼|lou2",
+        "你|ni3",
+        "住|zhu4",
+        "在|zai4",
+        "几|ji3",
+        "号|hao4",
+        "楼|lou2"
+      ],
+      "spoken": "wo3/zhu4/zai4/shi2/hao4/lou2 , ni3/zhu4/zai4/ji3/hao4/lou2 ?",
+      "de": "Ich wohne in Haus 10, und in welchem Haus wohnst du?"
+    },
+    {
+      "id": "h2-l03-b10",
+      "zh": "我不认识路，我问一下那个人吧。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "认识|ren4 shi5",
+        "路|lu4",
+        "我|wo3",
+        "问|wen4",
+        "一下|yi2 xia4",
+        "那个|na4 ge5",
+        "人|ren2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/bu2/ren4 shi5/lu4 , wo3/wen4/yi2 xia4/na4 ge5/ren2/ba5 .",
+      "de": "Ich kenne den Weg nicht, ich frage mal den Mann da."
+    },
+    {
+      "id": "h2-l03-b11",
+      "zh": "我家楼里有一家小超市。",
+      "words": [
+        "我|wo3",
+        "家|jia1",
+        "楼|lou2",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "小|xiao3",
+        "超市|chao1 shi4"
+      ],
+      "spoken": "wo3/jia1/lou2/li5/you3/yi4/jia1/xiao3/chao1 shi4 .",
+      "de": "In meinem Haus gibt es einen kleinen Supermarkt."
+    },
+    {
       "id": "h2-l04-s01",
       "zh": "我给你开门。",
       "words": [
@@ -1831,6 +2379,178 @@
       "spoken": "hai2 zi5/men5/zai4/men2 kou2/deng3/ba4 ba5 .",
       "de": "Die Kinder warten an der Tür auf ihren Papa.",
       "of": "h2-l04-s24"
+    },
+    {
+      "id": "h2-l04-b01",
+      "zh": "门口的车是谁的？是保罗的。",
+      "words": [
+        "门口|men2 kou3",
+        "的|de5",
+        "车|che1",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5",
+        "是|shi4",
+        "保罗|bao3 luo2",
+        "的|de5"
+      ],
+      "spoken": "men2 kou3/de5/che1/shi4/shei2/de5 ? shi4/bao3 luo2/de5 .",
+      "de": "Wem gehört das Auto vor der Tür? Paul."
+    },
+    {
+      "id": "h2-l04-b02",
+      "zh": "超市门口有很多人，我们明天再来吧。",
+      "words": [
+        "超市|chao1 shi4",
+        "门口|men2 kou3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "我们|wo3 men5",
+        "明天|ming2 tian1",
+        "再|zai4",
+        "来|lai2",
+        "吧|ba5"
+      ],
+      "spoken": "chao1 shi4/men2 kou2/you2/hen3/duo1/ren2 , wo3 men5/ming2 tian1/zai4/lai2/ba5 .",
+      "de": "Vor dem Supermarkt sind viele Leute, kommen wir morgen wieder.",
+      "alt": [
+        "超市门口有很多人，明天我们再来吧。"
+      ]
+    },
+    {
+      "id": "h2-l04-b03",
+      "zh": "外边下雨了，我不想出门。",
+      "words": [
+        "外边|wai4 bian5",
+        "下雨|xia4 yu3",
+        "了|le5",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "出门|chu1 men2"
+      ],
+      "spoken": "wai4 bian5/xia4 yu3/le5 , wo3/bu4/xiang3/chu1 men2 .",
+      "de": "Draußen regnet es, ich will nicht aus dem Haus."
+    },
+    {
+      "id": "h2-l04-b04",
+      "zh": "爸爸每天七点出门上班。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "每|mei3",
+        "天|tian1",
+        "七|qi1",
+        "点|dian3",
+        "出门|chu1 men2",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "ba4 ba5/mei3/tian1/qi1/dian3/chu1 men2/shang4 ban1 .",
+      "de": "Papa geht jeden Tag um sieben aus dem Haus zur Arbeit.",
+      "alt": [
+        "每天爸爸七点出门上班。",
+        "每天七点爸爸出门上班。"
+      ]
+    },
+    {
+      "id": "h2-l04-b05",
+      "zh": "孩子们在房间里，你进去看一下吧。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "在|zai4",
+        "房间|fang2 jian1",
+        "里|li3",
+        "你|ni3",
+        "进去|jin4 qu4",
+        "看|kan4",
+        "一下|yi2 xia4",
+        "吧|ba5"
+      ],
+      "spoken": "hai2 zi5/men5/zai4/fang2 jian1/li5 , ni3/jin4 qu5/kan4/yi2 xia4/ba5 .",
+      "de": "Die Kinder sind im Zimmer, geh doch mal rein und schau."
+    },
+    {
+      "id": "h2-l04-b06",
+      "zh": "下雨了，小狗不想出去。",
+      "words": [
+        "下雨|xia4 yu3",
+        "了|le5",
+        "小|xiao3",
+        "狗|gou3",
+        "不|bu4",
+        "想|xiang3",
+        "出去|chu1 qu4"
+      ],
+      "spoken": "xia4 yu3/le5 , xiao2/gou3/bu4/xiang3/chu1 qu5 .",
+      "de": "Es regnet, der kleine Hund will nicht raus."
+    },
+    {
+      "id": "h2-l04-b07",
+      "zh": "老师进来了，大家都不说话了。",
+      "words": [
+        "老师|lao3 shi1",
+        "进来|jin4 lai2",
+        "了|le5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "不|bu4",
+        "说话|shuo1 hua4",
+        "了|le5"
+      ],
+      "spoken": "lao3 shi1/jin4 lai5/le5 , da4 jia1/dou1/bu4/shuo1 hua4/le5 .",
+      "de": "Der Lehrer kommt herein, und alle hören auf zu reden."
+    },
+    {
+      "id": "h2-l04-b08",
+      "zh": "你出去吗？给我买一杯茶吧。",
+      "words": [
+        "你|ni3",
+        "出去|chu1 qu4",
+        "吗|ma5",
+        "给|gei3",
+        "我|wo3",
+        "买|mai3",
+        "一|yi1",
+        "杯|bei1",
+        "茶|cha2",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/chu1 qu5/ma5 ? gei2/wo2/mai3/yi4/bei1/cha2/ba5 .",
+      "de": "Gehst du raus? Kauf mir doch einen Tee."
+    },
+    {
+      "id": "h2-l04-b09",
+      "zh": "车里太热了，我想出去。",
+      "words": [
+        "车|che1",
+        "里|li3",
+        "太|tai4",
+        "热|re4",
+        "了|le5",
+        "我|wo3",
+        "想|xiang3",
+        "出去|chu1 qu4"
+      ],
+      "spoken": "che1/li5/tai4/re4/le5 , wo2/xiang3/chu1 qu5 .",
+      "de": "Im Auto ist es zu heiß, ich will raus."
+    },
+    {
+      "id": "h2-l04-b10",
+      "zh": "医生出来了，他说你爸爸没事。",
+      "words": [
+        "医生|yi1 sheng1",
+        "出来|chu1 lai2",
+        "了|le5",
+        "他|ta1",
+        "说|shuo1",
+        "你|ni3",
+        "爸爸|ba4 ba5",
+        "没事|mei2 shi4"
+      ],
+      "spoken": "yi1 sheng1/chu1 lai5/le5 , ta1/shuo1/ni3/ba4 ba5/mei2 shi4 .",
+      "de": "Der Arzt ist herausgekommen und sagt, dass deinem Vater nichts fehlt."
     },
     {
       "id": "h2-l05-s01",
@@ -2407,6 +3127,177 @@
       "spoken": "hong2 se4/de5/duo1 shao5/qian2 ?",
       "de": "Was kostet die rote?",
       "of": "h2-l05-s30"
+    },
+    {
+      "id": "h2-l05-b01",
+      "zh": "商场里有一家很大的书店。",
+      "words": [
+        "商场|shang1 chang3",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "书店|shu1 dian4"
+      ],
+      "spoken": "shang1 chang3/li5/you3/yi4/jia1/hen3/da4/de5/shu1 dian4 .",
+      "de": "Im Kaufhaus gibt es eine große Buchhandlung."
+    },
+    {
+      "id": "h2-l05-b02",
+      "zh": "你的包里有什么？有书和手机。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "包|bao1",
+        "里|li3",
+        "有|you3",
+        "什么|shen2 me5",
+        "有|you3",
+        "书|shu1",
+        "和|he2",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "ni3/de5/bao1/li5/you3/shen2 me5 ? you3/shu1/he2/shou3 ji1 .",
+      "de": "Was ist in deiner Tasche? Bücher und ein Handy."
+    },
+    {
+      "id": "h2-l05-b03",
+      "zh": "保罗有两个杯子，白色的是他女儿的。",
+      "words": [
+        "保罗|bao3 luo2",
+        "有|you3",
+        "两|liang3",
+        "个|ge4",
+        "杯子|bei1 zi5",
+        "白色|bai2 se4",
+        "的|de5",
+        "是|shi4",
+        "他|ta1",
+        "女儿|nv3 er2",
+        "的|de5"
+      ],
+      "spoken": "bao3 luo2/you2/liang3/ge5/bei1 zi5 , bai2 se4/de5/shi4/ta1/nv3 er2/de5 .",
+      "de": "Paul hat zwei Tassen, die weiße gehört seiner Tochter."
+    },
+    {
+      "id": "h2-l05-b04",
+      "zh": "黑色的包太贵了，我们买白色的吧。",
+      "words": [
+        "黑色|hei1 se4",
+        "的|de5",
+        "包|bao1",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5",
+        "我们|wo3 men5",
+        "买|mai3",
+        "白色|bai2 se4",
+        "的|de5",
+        "吧|ba5"
+      ],
+      "spoken": "hei1 se4/de5/bao1/tai4/gui4/le5 , wo3 men5/mai3/bai2 se4/de5/ba5 .",
+      "de": "Die schwarze Tasche ist zu teuer, kaufen wir die weiße."
+    },
+    {
+      "id": "h2-l05-b05",
+      "zh": "保罗的女儿喜欢穿绿色的衣服。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "女儿|nv3 er2",
+        "喜欢|xi3 huan5",
+        "穿|chuan1",
+        "绿色|lv4 se4",
+        "的|de5",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "bao3 luo2/de5/nv3 er2/xi3 huan5/chuan1/lv4 se4/de5/yi1 fu5 .",
+      "de": "Pauls Tochter trägt gern grüne Sachen."
+    },
+    {
+      "id": "h2-l05-b06",
+      "zh": "欣怡喜欢红色，她的手机也是红色的。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "喜欢|xi3 huan5",
+        "红色|hong2 se4",
+        "她|ta1",
+        "的|de5",
+        "手机|shou3 ji1",
+        "也|ye3",
+        "是|shi4",
+        "红色|hong2 se4",
+        "的|de5"
+      ],
+      "spoken": "xin1 yi2/xi3 huan5/hong2 se4 , ta1/de5/shou3 ji1/ye3/shi4/hong2 se4/de5 .",
+      "de": "Xinyi mag Rot, auch ihr Handy ist rot."
+    },
+    {
+      "id": "h2-l05-b07",
+      "zh": "你想坐公交车还是走路去？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "坐|zuo4",
+        "公交车|gong1 jiao1 che1",
+        "还是|hai2 shi5",
+        "走路|zou3 lu4",
+        "去|qu4"
+      ],
+      "spoken": "ni2/xiang3/zuo4/gong1 jiao1 che1/hai2 shi5/zou3 lu4/qu4 ?",
+      "de": "Willst du mit dem Bus fahren oder zu Fuß gehen?"
+    },
+    {
+      "id": "h2-l05-b08",
+      "zh": "你哥哥在柏林还是在汉堡？在柏林。",
+      "words": [
+        "你|ni3",
+        "哥哥|ge1 ge5",
+        "在|zai4",
+        "柏林|bo2 lin2",
+        "还是|hai2 shi5",
+        "在|zai4",
+        "汉堡|han4 bao3",
+        "在|zai4",
+        "柏林|bo2 lin2"
+      ],
+      "spoken": "ni3/ge1 ge5/zai4/bo2 lin2/hai2 shi5/zai4/han4 bao3 ? zai4/bo2 lin2 .",
+      "de": "Ist dein Bruder in Berlin oder in Hamburg? In Berlin."
+    },
+    {
+      "id": "h2-l05-b09",
+      "zh": "礼物不要太贵，妈妈不喜欢。",
+      "words": [
+        "礼物|li3 wu4",
+        "不要|bu2 yao4",
+        "太|tai4",
+        "贵|gui4",
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "喜欢|xi3 huan5"
+      ],
+      "spoken": "li3 wu4/bu2 yao4/tai4/gui4 , ma1 ma5/bu4/xi3 huan5 .",
+      "de": "Das Geschenk soll nicht zu teuer sein, das mag Mama nicht."
+    },
+    {
+      "id": "h2-l05-b10",
+      "zh": "这是你的礼物还是你妹妹的？",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "你|ni3",
+        "的|de5",
+        "礼物|li3 wu4",
+        "还是|hai2 shi5",
+        "你|ni3",
+        "妹妹|mei4 mei5",
+        "的|de5"
+      ],
+      "spoken": "zhe4/shi4/ni3/de5/li3 wu4/hai2 shi5/ni3/mei4 mei5/de5 ?",
+      "de": "Ist das dein Geschenk oder das deiner Schwester?"
     },
     {
       "id": "h2-l06-s01",
@@ -2986,6 +3877,184 @@
       "spoken": "hao4 ran2/zai4/wang3 shang5/hua1/le5/duo1 shao5/qian2 ?",
       "de": "Wie viel hat Haoran im Netz ausgegeben?",
       "of": "h2-l06-s26"
+    },
+    {
+      "id": "h2-l06-b01",
+      "zh": "李女士的妈妈不会上网，她去商店买东西。",
+      "words": [
+        "李|li3",
+        "女士|nv3 shi4",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "会|hui4",
+        "上网|shang4 wang3",
+        "她|ta1",
+        "去|qu4",
+        "商店|shang1 dian4",
+        "买|mai3",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "li2/nv3 shi4/de5/ma1 ma5/bu2/hui4/shang4 wang3 , ta1/qu4/shang1 dian4/mai3/dong1 xi5 .",
+      "de": "Frau Lis Mutter kann nicht ins Internet, sie kauft im Laden ein."
+    },
+    {
+      "id": "h2-l06-b02",
+      "zh": "那家饭馆不错，我们明天去吃吧。",
+      "words": [
+        "那|na4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "不错|bu2 cuo4",
+        "我们|wo3 men5",
+        "明天|ming2 tian1",
+        "去|qu4",
+        "吃|chi1",
+        "吧|ba5"
+      ],
+      "spoken": "na4/jia1/fan4 guan3/bu2 cuo4 , wo3 men5/ming2 tian1/qu4/chi1/ba5 .",
+      "de": "Das Restaurant ist nicht schlecht, lass uns morgen dort essen.",
+      "alt": [
+        "那家饭馆不错，明天我们去吃吧。"
+      ]
+    },
+    {
+      "id": "h2-l06-b03",
+      "zh": "保罗的狗比我家的狗大。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "狗|gou3",
+        "比|bi3",
+        "我|wo3",
+        "家|jia1",
+        "的|de5",
+        "狗|gou3",
+        "大|da4"
+      ],
+      "spoken": "bao3 luo2/de5/gou2/bi2/wo3/jia1/de5/gou3/da4 .",
+      "de": "Pauls Hund ist größer als unser Hund."
+    },
+    {
+      "id": "h2-l06-b04",
+      "zh": "今天比昨天冷，我不想出门。",
+      "words": [
+        "今天|jin1 tian1",
+        "比|bi3",
+        "昨天|zuo2 tian1",
+        "冷|leng3",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "出门|chu1 men2"
+      ],
+      "spoken": "jin1 tian1/bi3/zuo2 tian1/leng3 , wo3/bu4/xiang3/chu1 men2 .",
+      "de": "Heute ist es kälter als gestern, ich will nicht aus dem Haus."
+    },
+    {
+      "id": "h2-l06-b05",
+      "zh": "这个星期我花了五百块，太多了。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "我|wo3",
+        "花|hua1",
+        "了|le5",
+        "五|wu3",
+        "百|bai3",
+        "块|kuai4",
+        "太|tai4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "zhe4/ge5/xing1 qi1/wo3/hua1/le5/wu2/bai3/kuai4 , tai4/duo1/le5 .",
+      "de": "Diese Woche habe ich fünfhundert Yuan ausgegeben, das ist zu viel.",
+      "alt": [
+        "我这个星期花了五百块，太多了。"
+      ]
+    },
+    {
+      "id": "h2-l06-b06",
+      "zh": "坐出租车要花一百块，我们坐地铁吧。",
+      "words": [
+        "坐|zuo4",
+        "出租车|chu1 zu1 che1",
+        "要|yao4",
+        "花|hua1",
+        "一|yi1",
+        "百|bai3",
+        "块|kuai4",
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "吧|ba5"
+      ],
+      "spoken": "zuo4/chu1 zu1 che1/yao4/hua1/yi4/bai3/kuai4 , wo3 men5/zuo4/di4 tie3/ba5 .",
+      "de": "Mit dem Taxi gibt man hundert Yuan aus, nehmen wir die U-Bahn."
+    },
+    {
+      "id": "h2-l06-b07",
+      "zh": "这个包一万块？太贵了！",
+      "words": [
+        "这个|zhe4 ge5",
+        "包|bao1",
+        "一|yi1",
+        "万|wan4",
+        "块|kuai4",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5"
+      ],
+      "spoken": "zhe4 ge5/bao1/yi2/wan4/kuai4 ? tai4/gui4/le5 !",
+      "de": "Diese Tasche kostet zehntausend Yuan? Viel zu teuer!"
+    },
+    {
+      "id": "h2-l06-b08",
+      "zh": "我们学校有两万个学生。",
+      "words": [
+        "我们|wo3 men5",
+        "学校|xue2 xiao4",
+        "有|you3",
+        "两|liang3",
+        "万|wan4",
+        "个|ge4",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "wo3 men5/xue2 xiao4/you2/liang3/wan4/ge5/xue2 sheng1 .",
+      "de": "Unsere Uni hat zwanzigtausend Studenten."
+    },
+    {
+      "id": "h2-l06-b09",
+      "zh": "网上的手机比商店里的便宜吗？",
+      "words": [
+        "网上|wang3 shang5",
+        "的|de5",
+        "手机|shou3 ji1",
+        "比|bi3",
+        "商店|shang1 dian4",
+        "里|li3",
+        "的|de5",
+        "便宜|pian2 yi5",
+        "吗|ma5"
+      ],
+      "spoken": "wang3 shang5/de5/shou3 ji1/bi3/shang1 dian4/li5/de5/pian2 yi5/ma5 ?",
+      "de": "Sind Handys im Netz billiger als im Laden?"
+    },
+    {
+      "id": "h2-l06-b10",
+      "zh": "欣怡不喜欢在网上买衣服。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "xin1 yi2/bu4/xi3 huan5/zai4/wang3 shang5/mai3/yi1 fu5 .",
+      "de": "Xinyi kauft nicht gern Kleidung im Netz."
     },
     {
       "id": "h2-l07-s01",
@@ -3685,6 +4754,220 @@
       "of": "h2-l07-s24"
     },
     {
+      "id": "h2-l07-b01",
+      "zh": "这条路上的饭馆都很贵。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "路|lu4",
+        "上|shang4",
+        "的|de5",
+        "饭馆|fan4 guan3",
+        "都|dou1",
+        "很|hen3",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4/tiao2/lu4/shang5/de5/fan4 guan3/dou1/hen3/gui4 .",
+      "de": "Die Restaurants in dieser Straße sind alle sehr teuer."
+    },
+    {
+      "id": "h2-l07-b02",
+      "zh": "你喜欢那条绿色的裤子吗？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "那|na4",
+        "条|tiao2",
+        "绿色|lv4 se4",
+        "的|de5",
+        "裤子|ku4 zi5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xi3 huan5/na4/tiao2/lv4 se4/de5/ku4 zi5/ma5 ?",
+      "de": "Gefällt dir die grüne Hose?"
+    },
+    {
+      "id": "h2-l07-b03",
+      "zh": "王老师的课很长，有两个小时。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "的|de5",
+        "课|ke4",
+        "很|hen3",
+        "长|chang2",
+        "有|you3",
+        "两|liang3",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "wang2/lao3 shi1/de5/ke4/hen3/chang2 , you2/liang3/ge5/xiao3 shi2 .",
+      "de": "Herr Wangs Unterricht ist lang, er dauert zwei Stunden."
+    },
+    {
+      "id": "h2-l07-b04",
+      "zh": "她的名字太长了，我不会写。",
+      "words": [
+        "她|ta1",
+        "的|de5",
+        "名字|ming2 zi5",
+        "太|tai4",
+        "长|chang2",
+        "了|le5",
+        "我|wo3",
+        "不|bu4",
+        "会|hui4",
+        "写|xie3"
+      ],
+      "spoken": "ta1/de5/ming2 zi5/tai4/chang2/le5 , wo3/bu2/hui4/xie3 .",
+      "de": "Ihr Name ist zu lang, ich kann ihn nicht schreiben."
+    },
+    {
+      "id": "h2-l07-b05",
+      "zh": "我哥哥比我大三岁，他在柏林上大学。",
+      "words": [
+        "我|wo3",
+        "哥哥|ge1 ge5",
+        "比|bi3",
+        "我|wo3",
+        "大|da4",
+        "三|san1",
+        "岁|sui4",
+        "他|ta1",
+        "在|zai4",
+        "柏林|bo2 lin2",
+        "上|shang4",
+        "大学|da4 xue2"
+      ],
+      "spoken": "wo3/ge1 ge5/bi2/wo3/da4/san1/sui4 , ta1/zai4/bo2 lin2/shang4/da4 xue2 .",
+      "de": "Mein Bruder ist drei Jahre älter als ich, er studiert in Berlin."
+    },
+    {
+      "id": "h2-l07-b06",
+      "zh": "这块手表比我的手机贵多了。",
+      "words": [
+        "这|zhe4",
+        "块|kuai4",
+        "手表|shou3 biao3",
+        "比|bi3",
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "贵|gui4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "zhe4/kuai4/shou2 biao2/bi2/wo3/de5/shou3 ji1/gui4/duo1/le5 .",
+      "de": "Diese Uhr ist viel teurer als mein Handy."
+    },
+    {
+      "id": "h2-l07-b07",
+      "zh": "我去拿两杯茶，你们在这儿等我。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "拿|na2",
+        "两|liang3",
+        "杯|bei1",
+        "茶|cha2",
+        "你们|ni3 men5",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "等|deng3",
+        "我|wo3"
+      ],
+      "spoken": "wo3/qu4/na2/liang3/bei1/cha2 , ni3 men5/zai4/zhe4 r5/deng2/wo3 .",
+      "de": "Ich hole zwei Tassen Tee, wartet hier auf mich."
+    },
+    {
+      "id": "h2-l07-b08",
+      "zh": "你的手表呢？是不是妹妹拿了？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "手表|shou3 biao3",
+        "呢|ne5",
+        "是|shi4",
+        "不|bu4",
+        "是|shi4",
+        "妹妹|mei4 mei5",
+        "拿|na2",
+        "了|le5"
+      ],
+      "spoken": "ni3/de5/shou2 biao3/ne5 ? shi4/bu5/shi4/mei4 mei5/na2/le5 ?",
+      "de": "Wo ist deine Uhr? Hat deine Schwester sie genommen?"
+    },
+    {
+      "id": "h2-l07-b09",
+      "zh": "北京的地铁票没有汉堡的贵。",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "地铁|di4 tie3",
+        "票|piao4",
+        "没有|mei2 you3",
+        "汉堡|han4 bao3",
+        "的|de5",
+        "贵|gui4"
+      ],
+      "spoken": "bei3 jing1/de5/di4 tie3/piao4/mei2 you3/han4 bao3/de5/gui4 .",
+      "de": "Die U-Bahn-Fahrkarte in Peking ist nicht so teuer wie in Hamburg."
+    },
+    {
+      "id": "h2-l07-b10",
+      "zh": "我在学校的房间没有我家的大。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "的|de5",
+        "房间|fang2 jian1",
+        "没有|mei2 you3",
+        "我|wo3",
+        "家|jia1",
+        "的|de5",
+        "大|da4"
+      ],
+      "spoken": "wo3/zai4/xue2 xiao4/de5/fang2 jian1/mei2 you2/wo3/jia1/de5/da4 .",
+      "de": "Mein Zimmer an der Uni ist nicht so groß wie das zu Hause."
+    },
+    {
+      "id": "h2-l07-b11",
+      "zh": "网上的衣服有商场的好看吗？",
+      "words": [
+        "网上|wang3 shang5",
+        "的|de5",
+        "衣服|yi1 fu5",
+        "有|you3",
+        "商场|shang1 chang3",
+        "的|de5",
+        "好看|hao3 kan4",
+        "吗|ma5"
+      ],
+      "spoken": "wang3 shang5/de5/yi1 fu5/you3/shang1 chang3/de5/hao3 kan4/ma5 ?",
+      "de": "Ist die Kleidung im Netz so schön wie im Kaufhaus?"
+    },
+    {
+      "id": "h2-l07-b12",
+      "zh": "这条裤子比那条便宜一点儿，我要这条。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "比|bi3",
+        "那|na4",
+        "条|tiao2",
+        "便宜|pian2 yi5",
+        "一点儿|yi4 dian3 r5",
+        "我|wo3",
+        "要|yao4",
+        "这|zhe4",
+        "条|tiao2"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/bi3/na4/tiao2/pian2 yi5/yi4 dian3 r5 , wo3/yao4/zhe4/tiao2 .",
+      "de": "Diese Hose ist etwas billiger als die andere, ich nehme diese."
+    },
+    {
       "id": "h2-l08-s01",
       "zh": "我要送给妈妈一个包。",
       "words": [
@@ -4326,6 +5609,216 @@
       "of": "h2-l08-s31"
     },
     {
+      "id": "h2-l08-b01",
+      "zh": "我想送给王老师一本德国的书。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "送|song4",
+        "给|gei3",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "一|yi1",
+        "本|ben3",
+        "德国|de2 guo2",
+        "的|de5",
+        "书|shu1"
+      ],
+      "spoken": "wo2/xiang3/song4/gei3/wang2/lao3 shi1/yi4/ben3/de2 guo2/de5/shu1 .",
+      "de": "Ich möchte Herrn Wang ein deutsches Buch schenken."
+    },
+    {
+      "id": "h2-l08-b02",
+      "zh": "妈妈送给我一块手表，我很喜欢。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "送|song4",
+        "给|gei3",
+        "我|wo3",
+        "一|yi1",
+        "块|kuai4",
+        "手表|shou3 biao3",
+        "我|wo3",
+        "很|hen3",
+        "喜欢|xi3 huan5"
+      ],
+      "spoken": "ma1 ma5/song4/gei2/wo3/yi2/kuai4/shou2 biao3 , wo2/hen2/xi3 huan5 .",
+      "de": "Mama hat mir eine Uhr geschenkt, ich mag sie sehr."
+    },
+    {
+      "id": "h2-l08-b03",
+      "zh": "门口有一个书包，是谁的？",
+      "words": [
+        "门口|men2 kou3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "书包|shu1 bao1",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5"
+      ],
+      "spoken": "men2 kou2/you3/yi2/ge5/shu1 bao1 , shi4/shei2/de5 ?",
+      "de": "Vor der Tür liegt eine Schultasche, wem gehört sie?"
+    },
+    {
+      "id": "h2-l08-b04",
+      "zh": "小学生的书包里东西太多了。",
+      "words": [
+        "小学生|xiao3 xue2 sheng1",
+        "的|de5",
+        "书包|shu1 bao1",
+        "里|li3",
+        "东西|dong1 xi5",
+        "太|tai4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "xiao3 xue2 sheng1/de5/shu1 bao1/li5/dong1 xi5/tai4/duo1/le5 .",
+      "de": "In den Schultaschen der Grundschüler ist zu viel drin."
+    },
+    {
+      "id": "h2-l08-b05",
+      "zh": "这些苹果都是好的，没有坏的。",
+      "words": [
+        "这些|zhe4 xie1",
+        "苹果|ping2 guo3",
+        "都|dou1",
+        "是|shi4",
+        "好|hao3",
+        "的|de5",
+        "没有|mei2 you3",
+        "坏|huai4",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/ping2 guo3/dou1/shi4/hao3/de5 , mei2 you3/huai4/de5 .",
+      "de": "Diese Äpfel sind alle gut, keiner ist schlecht."
+    },
+    {
+      "id": "h2-l08-b06",
+      "zh": "保罗的车坏了，他今天坐地铁上班。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "车|che1",
+        "坏|huai4",
+        "了|le5",
+        "他|ta1",
+        "今天|jin1 tian1",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "bao3 luo2/de5/che1/huai4/le5 , ta1/jin1 tian1/zuo4/di4 tie3/shang4 ban1 .",
+      "de": "Pauls Auto ist kaputt, heute fährt er mit der U-Bahn zur Arbeit.",
+      "alt": [
+        "保罗的车坏了，今天他坐地铁上班。"
+      ]
+    },
+    {
+      "id": "h2-l08-b07",
+      "zh": "这件衣服是新的吗？不是，是我姐姐的。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "是|shi4",
+        "新|xin1",
+        "的|de5",
+        "吗|ma5",
+        "不|bu4",
+        "是|shi4",
+        "是|shi4",
+        "我|wo3",
+        "姐姐|jie3 jie5",
+        "的|de5"
+      ],
+      "spoken": "zhe4/jian4/yi1 fu5/shi4/xin1/de5/ma5 ? bu2/shi4 , shi4/wo2/jie3 jie5/de5 .",
+      "de": "Ist das Kleidungsstück neu? Nein, es ist von meiner Schwester."
+    },
+    {
+      "id": "h2-l08-b08",
+      "zh": "这个杯子是坏的，你拿那个吧。",
+      "words": [
+        "这个|zhe4 ge5",
+        "杯子|bei1 zi5",
+        "是|shi4",
+        "坏|huai4",
+        "的|de5",
+        "你|ni3",
+        "拿|na2",
+        "那个|na4 ge5",
+        "吧|ba5"
+      ],
+      "spoken": "zhe4 ge5/bei1 zi5/shi4/huai4/de5 , ni3/na2/na4 ge5/ba5 .",
+      "de": "Diese Tasse ist kaputt, nimm die andere."
+    },
+    {
+      "id": "h2-l08-b09",
+      "zh": "汉堡那么远，你妈妈怎么来？",
+      "words": [
+        "汉堡|han4 bao3",
+        "那么|na4 me5",
+        "远|yuan3",
+        "你|ni3",
+        "妈妈|ma1 ma5",
+        "怎么|zen3 me5",
+        "来|lai2"
+      ],
+      "spoken": "han4 bao3/na4 me5/yuan3 , ni3/ma1 ma5/zen3 me5/lai2 ?",
+      "de": "Hamburg ist so weit weg, wie kommt deine Mutter her?"
+    },
+    {
+      "id": "h2-l08-b10",
+      "zh": "这么多礼物，都是给你家人的吗？",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "礼物|li3 wu4",
+        "都|dou1",
+        "是|shi4",
+        "给|gei3",
+        "你|ni3",
+        "家人|jia1 ren2",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 me5/duo1/li3 wu4 , dou1/shi4/gei2/ni3/jia1 ren2/de5/ma5 ?",
+      "de": "So viele Geschenke, sind die alle für deine Familie?"
+    },
+    {
+      "id": "h2-l08-b11",
+      "zh": "这个字这样写，不是那样写。",
+      "words": [
+        "这个|zhe4 ge5",
+        "字|zi4",
+        "这样|zhe4 yang4",
+        "写|xie3",
+        "不|bu4",
+        "是|shi4",
+        "那样|na4 yang4",
+        "写|xie3"
+      ],
+      "spoken": "zhe4 ge5/zi4/zhe4 yang4/xie3 , bu2/shi4/na4 yang4/xie3 .",
+      "de": "Dieses Zeichen schreibt man so, nicht so."
+    },
+    {
+      "id": "h2-l08-b12",
+      "zh": "那么贵的手表，我不想买。",
+      "words": [
+        "那么|na4 me5",
+        "贵|gui4",
+        "的|de5",
+        "手表|shou3 biao3",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "买|mai3"
+      ],
+      "spoken": "na4 me5/gui4/de5/shou2 biao3 , wo3/bu4/xiang2/mai3 .",
+      "de": "So eine teure Uhr will ich nicht kaufen."
+    },
+    {
       "id": "h2-l09-s01",
       "zh": "你的爱好是什么？",
       "words": [
@@ -4854,6 +6347,182 @@
       "of": "h2-l09-s27"
     },
     {
+      "id": "h2-l09-b01",
+      "zh": "李女士的爱好是唱歌和看书。",
+      "words": [
+        "李|li3",
+        "女士|nv3 shi4",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "是|shi4",
+        "唱|chang4",
+        "歌|ge1",
+        "和|he2",
+        "看|kan4",
+        "书|shu1"
+      ],
+      "spoken": "li2/nv3 shi4/de5/ai4 hao4/shi4/chang4/ge1/he2/kan4/shu1 .",
+      "de": "Frau Lis Hobbys sind Singen und Lesen."
+    },
+    {
+      "id": "h2-l09-b02",
+      "zh": "昨天的电影很有意思，你也去看吧。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "的|de5",
+        "电影|dian4 ying3",
+        "很|hen3",
+        "有意思|you3 yi4 si5",
+        "你|ni3",
+        "也|ye3",
+        "去|qu4",
+        "看|kan4",
+        "吧|ba5"
+      ],
+      "spoken": "zuo2 tian1/de5/dian4 ying2/hen2/you3 yi4 si5 , ni2/ye3/qu4/kan4/ba5 .",
+      "de": "Der Film gestern war sehr interessant, geh ihn dir auch ansehen."
+    },
+    {
+      "id": "h2-l09-b03",
+      "zh": "保罗的儿子每个星期六踢足球。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "儿子|er2 zi5",
+        "每|mei3",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "六|liu4",
+        "踢|ti1",
+        "足球|zu2 qiu2"
+      ],
+      "spoken": "bao3 luo2/de5/er2 zi5/mei3/ge5/xing1 qi1/liu4/ti1/zu2 qiu2 .",
+      "de": "Pauls Sohn spielt jeden Samstag Fußball."
+    },
+    {
+      "id": "h2-l09-b04",
+      "zh": "下午我们去打篮球，你来不来？",
+      "words": [
+        "下午|xia4 wu3",
+        "我们|wo3 men5",
+        "去|qu4",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "你|ni3",
+        "来|lai2",
+        "不|bu4",
+        "来|lai2"
+      ],
+      "spoken": "xia4 wu2/wo3 men5/qu4/da3/lan2 qiu2 , ni3/lai2/bu5/lai2 ?",
+      "de": "Nachmittags gehen wir Basketball spielen, kommst du mit?",
+      "alt": [
+        "我们下午去打篮球，你来不来？"
+      ]
+    },
+    {
+      "id": "h2-l09-b05",
+      "zh": "保罗的狗每天都想玩球。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "狗|gou3",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "想|xiang3",
+        "玩|wan2",
+        "球|qiu2"
+      ],
+      "spoken": "bao3 luo2/de5/gou2/mei3/tian1/dou1/xiang3/wan2/qiu2 .",
+      "de": "Pauls Hund will jeden Tag mit dem Ball spielen."
+    },
+    {
+      "id": "h2-l09-b06",
+      "zh": "晚上电视上有足球，浩然不出门了。",
+      "words": [
+        "晚上|wan3 shang5",
+        "电视|dian4 shi4",
+        "上|shang4",
+        "有|you3",
+        "足球|zu2 qiu2",
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "出门|chu1 men2",
+        "了|le5"
+      ],
+      "spoken": "wan3 shang5/dian4 shi4/shang5/you3/zu2 qiu2 , hao4 ran2/bu4/chu1 men2/le5 .",
+      "de": "Abends kommt Fußball im Fernsehen, Haoran geht nicht mehr aus dem Haus."
+    },
+    {
+      "id": "h2-l09-b07",
+      "zh": "我觉得王老师的课最有意思。",
+      "words": [
+        "我|wo3",
+        "觉得|jue2 de5",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "的|de5",
+        "课|ke4",
+        "最|zui4",
+        "有意思|you3 yi4 si5"
+      ],
+      "spoken": "wo3/jue2 de5/wang2/lao3 shi1/de5/ke4/zui4/you3 yi4 si5 .",
+      "de": "Ich finde Herrn Wangs Unterricht am interessantesten."
+    },
+    {
+      "id": "h2-l09-b08",
+      "zh": "你家的小狗多漂亮啊！",
+      "words": [
+        "你|ni3",
+        "家|jia1",
+        "的|de5",
+        "小|xiao3",
+        "狗|gou3",
+        "多|duo1",
+        "漂亮|piao4 liang5",
+        "啊|a5"
+      ],
+      "spoken": "ni3/jia1/de5/xiao2/gou3/duo1/piao4 liang5/a5 !",
+      "de": "Wie hübsch euer kleiner Hund ist!"
+    },
+    {
+      "id": "h2-l09-b09",
+      "zh": "欣怡最喜欢红色，她的东西都是红色的。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "红色|hong2 se4",
+        "她|ta1",
+        "的|de5",
+        "东西|dong1 xi5",
+        "都|dou1",
+        "是|shi4",
+        "红色|hong2 se4",
+        "的|de5"
+      ],
+      "spoken": "xin1 yi2/zui4/xi3 huan5/hong2 se4 , ta1/de5/dong1 xi5/dou1/shi4/hong2 se4/de5 .",
+      "de": "Xinyi mag Rot am liebsten, ihre Sachen sind alle rot."
+    },
+    {
+      "id": "h2-l09-b10",
+      "zh": "这家饭馆的饺子最好吃，也最便宜。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "的|de5",
+        "饺子|jiao3 zi5",
+        "最|zui4",
+        "好吃|hao3 chi1",
+        "也|ye3",
+        "最|zui4",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/de5/jiao3 zi5/zui4/hao3 chi1 , ye3/zui4/pian2 yi5 .",
+      "de": "Die Jiaozi in diesem Restaurant sind am leckersten und auch am billigsten."
+    },
+    {
       "id": "h2-l10-s01",
       "zh": "保罗每天早上跑步。",
       "words": [
@@ -5342,6 +7011,187 @@
       "spoken": "lan2 qiu2/you3 yi4 si5/ma5 ?",
       "de": "Macht Basketball Spaß?",
       "of": "h2-l10-s26"
+    },
+    {
+      "id": "h2-l10-b01",
+      "zh": "欣怡每天早上跑步，七点去上课。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "跑步|pao3 bu4",
+        "七|qi1",
+        "点|dian3",
+        "去|qu4",
+        "上课|shang4 ke4"
+      ],
+      "spoken": "xin1 yi2/mei3/tian1/zao3 shang5/pao3 bu4 , qi1/dian3/qu4/shang4 ke4 .",
+      "de": "Xinyi läuft jeden Morgen und geht um sieben zum Unterricht.",
+      "alt": [
+        "每天欣怡早上跑步，七点去上课。",
+        "每天早上欣怡跑步，七点去上课。"
+      ]
+    },
+    {
+      "id": "h2-l10-b02",
+      "zh": "下雨了，我今天不跑步了。",
+      "words": [
+        "下雨|xia4 yu3",
+        "了|le5",
+        "我|wo3",
+        "今天|jin1 tian1",
+        "不|bu4",
+        "跑步|pao3 bu4",
+        "了|le5"
+      ],
+      "spoken": "xia4 yu3/le5 , wo3/jin1 tian1/bu4/pao3 bu4/le5 .",
+      "de": "Es regnet, heute laufe ich nicht.",
+      "alt": [
+        "下雨了，今天我不跑步了。"
+      ]
+    },
+    {
+      "id": "h2-l10-b03",
+      "zh": "我哥哥经常在网上看电影。",
+      "words": [
+        "我|wo3",
+        "哥哥|ge1 ge5",
+        "经常|jing1 chang2",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "看|kan4",
+        "电影|dian4 ying3"
+      ],
+      "spoken": "wo3/ge1 ge5/jing1 chang2/zai4/wang3 shang5/kan4/dian4 ying3 .",
+      "de": "Mein großer Bruder schaut oft Filme im Netz."
+    },
+    {
+      "id": "h2-l10-b04",
+      "zh": "你经常去那家饭馆吗？有时去。",
+      "words": [
+        "你|ni3",
+        "经常|jing1 chang2",
+        "去|qu4",
+        "那|na4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "吗|ma5",
+        "有时|you3 shi2",
+        "去|qu4"
+      ],
+      "spoken": "ni3/jing1 chang2/qu4/na4/jia1/fan4 guan3/ma5 ? you3 shi2/qu4 .",
+      "de": "Gehst du oft in das Restaurant? Ab und zu."
+    },
+    {
+      "id": "h2-l10-b05",
+      "zh": "我妹妹觉得足球没意思。",
+      "words": [
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "觉得|jue2 de5",
+        "足球|zu2 qiu2",
+        "没意思|mei2 yi4 si5"
+      ],
+      "spoken": "wo3/mei4 mei5/jue2 de5/zu2 qiu2/mei2 yi4 si5 .",
+      "de": "Meine Schwester findet Fußball langweilig."
+    },
+    {
+      "id": "h2-l10-b06",
+      "zh": "那本书很长，也很没意思。",
+      "words": [
+        "那|na4",
+        "本|ben3",
+        "书|shu1",
+        "很|hen3",
+        "长|chang2",
+        "也|ye3",
+        "很|hen3",
+        "没意思|mei2 yi4 si5"
+      ],
+      "spoken": "na4/ben3/shu1/hen3/chang2 , ye2/hen3/mei2 yi4 si5 .",
+      "de": "Das Buch ist lang und auch sehr langweilig."
+    },
+    {
+      "id": "h2-l10-b07",
+      "zh": "欣怡经常跟朋友一起去商场买东西。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "经常|jing1 chang2",
+        "跟|gen1",
+        "朋友|peng2 you5",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "商场|shang1 chang3",
+        "买|mai3",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "xin1 yi2/jing1 chang2/gen1/peng2 you5/yi4 qi3/qu4/shang1 chang2/mai3/dong1 xi5 .",
+      "de": "Xinyi geht oft mit Freunden im Kaufhaus einkaufen."
+    },
+    {
+      "id": "h2-l10-b08",
+      "zh": "你跟谁一起住？我跟我爸爸妈妈一起住。",
+      "words": [
+        "你|ni3",
+        "跟|gen1",
+        "谁|shei2",
+        "一起|yi4 qi3",
+        "住|zhu4",
+        "我|wo3",
+        "跟|gen1",
+        "我|wo3",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "一起|yi4 qi3",
+        "住|zhu4"
+      ],
+      "spoken": "ni3/gen1/shei2/yi4 qi3/zhu4 ? wo3/gen1/wo3/ba4 ba5/ma1 ma5/yi4 qi3/zhu4 .",
+      "de": "Mit wem wohnst du zusammen? Mit meinen Eltern."
+    },
+    {
+      "id": "h2-l10-b09",
+      "zh": "明天早上六点我在你家门口等你，我们一起跑步。",
+      "words": [
+        "明天|ming2 tian1",
+        "早上|zao3 shang5",
+        "六|liu4",
+        "点|dian3",
+        "我|wo3",
+        "在|zai4",
+        "你|ni3",
+        "家|jia1",
+        "门口|men2 kou3",
+        "等|deng3",
+        "你|ni3",
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "ming2 tian1/zao3 shang5/liu4/dian2/wo3/zai4/ni3/jia1/men2 kou2/deng2/ni3 , wo3 men5/yi4 qi2/pao3 bu4 .",
+      "de": "Morgen früh um sechs warte ich vor deiner Tür auf dich, und wir laufen zusammen.",
+      "alt": [
+        "我明天早上六点在你家门口等你，我们一起跑步。",
+        "明天我早上六点在你家门口等你，我们一起跑步。",
+        "明天早上我六点在你家门口等你，我们一起跑步。"
+      ]
+    },
+    {
+      "id": "h2-l10-b10",
+      "zh": "你经常跑步吗？不，我不喜欢运动。",
+      "words": [
+        "你|ni3",
+        "经常|jing1 chang2",
+        "跑步|pao3 bu4",
+        "吗|ma5",
+        "不|bu4",
+        "我|wo3",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "ni3/jing1 chang2/pao3 bu4/ma5 ? bu4 , wo3/bu4/xi3 huan5/yun4 dong4 .",
+      "de": "Läufst du oft? Nein, ich mag keinen Sport."
     },
     {
       "id": "h2-l11-s01",
@@ -5851,6 +7701,182 @@
       "of": "h2-l11-s26"
     },
     {
+      "id": "h2-l11-b01",
+      "zh": "保罗的女儿七岁，她会游泳了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "女儿|nv3 er2",
+        "七|qi1",
+        "岁|sui4",
+        "她|ta1",
+        "会|hui4",
+        "游泳|you2 yong3",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/de5/nv3 er2/qi1/sui4 , ta1/hui4/you2 yong3/le5 .",
+      "de": "Pauls Tochter ist sieben, sie kann jetzt schwimmen."
+    },
+    {
+      "id": "h2-l11-b02",
+      "zh": "快走吧，公交车来了！",
+      "words": [
+        "快|kuai4",
+        "走|zou3",
+        "吧|ba5",
+        "公交车|gong1 jiao1 che1",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "kuai4/zou3/ba5 , gong1 jiao1 che1/lai2/le5 !",
+      "de": "Schnell, gehen wir, der Bus kommt!"
+    },
+    {
+      "id": "h2-l11-b03",
+      "zh": "王老师说汉语说得很慢。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "说|shuo1",
+        "汉语|han4 yu3",
+        "说|shuo1",
+        "得|de5",
+        "很|hen3",
+        "慢|man4"
+      ],
+      "spoken": "wang2/lao3 shi1/shuo1/han4 yu3/shuo1/de5/hen3/man4 .",
+      "de": "Herr Wang spricht sehr langsam Chinesisch."
+    },
+    {
+      "id": "h2-l11-b04",
+      "zh": "浩然的姐姐做饭做得很好。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "姐姐|jie3 jie5",
+        "做饭|zuo4 fan4",
+        "做|zuo4",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "hao4 ran2/de5/jie3 jie5/zuo4 fan4/zuo4/de5/hen2/hao3 .",
+      "de": "Haorans Schwester kocht sehr gut."
+    },
+    {
+      "id": "h2-l11-b05",
+      "zh": "你汉字写得真漂亮！谢谢，我每天都写。",
+      "words": [
+        "你|ni3",
+        "汉字|han4 zi4",
+        "写|xie3",
+        "得|de5",
+        "真|zhen1",
+        "漂亮|piao4 liang5",
+        "谢谢|xie4 xie5",
+        "我|wo3",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "写|xie3"
+      ],
+      "spoken": "ni3/han4 zi4/xie3/de5/zhen1/piao4 liang5 ! xie4 xie5 , wo2/mei3/tian1/dou1/xie3 .",
+      "de": "Du schreibst die Zeichen wirklich schön! Danke, ich schreibe jeden Tag.",
+      "alt": [
+        "你汉字写得真漂亮！谢谢，每天我都写。"
+      ]
+    },
+    {
+      "id": "h2-l11-b06",
+      "zh": "昨天晚上你睡得好吗？",
+      "words": [
+        "昨天|zuo2 tian1",
+        "晚上|wan3 shang5",
+        "你|ni3",
+        "睡|shui4",
+        "得|de5",
+        "好|hao3",
+        "吗|ma5"
+      ],
+      "spoken": "zuo2 tian1/wan3 shang5/ni3/shui4/de5/hao3/ma5 ?",
+      "de": "Hast du gestern Nacht gut geschlafen?",
+      "alt": [
+        "你昨天晚上睡得好吗？",
+        "昨天你晚上睡得好吗？"
+      ]
+    },
+    {
+      "id": "h2-l11-b07",
+      "zh": "保罗开车开得比我爸爸快。",
+      "words": [
+        "保罗|bao3 luo2",
+        "开车|kai1 che1",
+        "开|kai1",
+        "得|de5",
+        "比|bi3",
+        "我|wo3",
+        "爸爸|ba4 ba5",
+        "快|kuai4"
+      ],
+      "spoken": "bao3 luo2/kai1 che1/kai1/de5/bi2/wo3/ba4 ba5/kuai4 .",
+      "de": "Paul fährt schneller Auto als mein Vater."
+    },
+    {
+      "id": "h2-l11-b08",
+      "zh": "欣怡说德语说得没有你好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "德语|de2 yu3",
+        "说|shuo1",
+        "得|de5",
+        "没有|mei2 you3",
+        "你|ni3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/shuo1/de2 yu3/shuo1/de5/mei2 you2/ni2/hao3 .",
+      "de": "Xinyi spricht nicht so gut Deutsch wie du."
+    },
+    {
+      "id": "h2-l11-b09",
+      "zh": "李女士每天走路上班，走得很快。",
+      "words": [
+        "李|li3",
+        "女士|nv3 shi4",
+        "每|mei3",
+        "天|tian1",
+        "走路|zou3 lu4",
+        "上班|shang4 ban1",
+        "走|zou3",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "li2/nv3 shi4/mei3/tian1/zou3 lu4/shang4 ban1 , zou3/de5/hen3/kuai4 .",
+      "de": "Frau Li geht jeden Tag zu Fuß zur Arbeit, sie geht sehr schnell.",
+      "alt": [
+        "每天李女士走路上班，走得很快。"
+      ]
+    },
+    {
+      "id": "h2-l11-b10",
+      "zh": "你来得太晚了，饺子都没有了。",
+      "words": [
+        "你|ni3",
+        "来|lai2",
+        "得|de5",
+        "太|tai4",
+        "晚|wan3",
+        "了|le5",
+        "饺子|jiao3 zi5",
+        "都|dou1",
+        "没有|mei2 you3",
+        "了|le5"
+      ],
+      "spoken": "ni3/lai2/de5/tai4/wan3/le5 , jiao3 zi5/dou1/mei2 you3/le5 .",
+      "de": "Du kommst zu spät, die Jiaozi sind alle weg."
+    },
+    {
       "id": "h2-l12-s01",
       "zh": "晚上很多人在广场上跳舞。",
       "words": [
@@ -6341,6 +8367,170 @@
       "of": "h2-l12-s25"
     },
     {
+      "id": "h2-l12-b01",
+      "zh": "广场上人太多了，我们回家吧。",
+      "words": [
+        "广场|guang3 chang3",
+        "上|shang4",
+        "人|ren2",
+        "太|tai4",
+        "多|duo1",
+        "了|le5",
+        "我们|wo3 men5",
+        "回|hui2",
+        "家|jia1",
+        "吧|ba5"
+      ],
+      "spoken": "guang2 chang3/shang5/ren2/tai4/duo1/le5 , wo3 men5/hui2/jia1/ba5 .",
+      "de": "Auf dem Platz sind zu viele Leute, gehen wir nach Hause."
+    },
+    {
+      "id": "h2-l12-b02",
+      "zh": "我妈妈很喜欢跳舞，我爸爸不喜欢。",
+      "words": [
+        "我|wo3",
+        "妈妈|ma1 ma5",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "跳舞|tiao4 wu3",
+        "我|wo3",
+        "爸爸|ba4 ba5",
+        "不|bu4",
+        "喜欢|xi3 huan5"
+      ],
+      "spoken": "wo3/ma1 ma5/hen2/xi3 huan5/tiao4 wu3 , wo3/ba4 ba5/bu4/xi3 huan5 .",
+      "de": "Meine Mutter tanzt sehr gern, mein Vater nicht."
+    },
+    {
+      "id": "h2-l12-b03",
+      "zh": "王老师一会儿来，你们等等他。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "一会儿|yi2 hui4 r5",
+        "来|lai2",
+        "你们|ni3 men5",
+        "等等|deng3 deng5",
+        "他|ta1"
+      ],
+      "spoken": "wang2/lao3 shi1/yi2 hui4 r5/lai2 , ni3 men5/deng3 deng5/ta1 .",
+      "de": "Herr Wang kommt gleich, wartet ein bisschen auf ihn."
+    },
+    {
+      "id": "h2-l12-b04",
+      "zh": "你听听，外边下雨了。",
+      "words": [
+        "你|ni3",
+        "听听|ting1 ting5",
+        "外边|wai4 bian5",
+        "下雨|xia4 yu3",
+        "了|le5"
+      ],
+      "spoken": "ni3/ting1 ting5 , wai4 bian5/xia4 yu3/le5 .",
+      "de": "Hör mal, draußen regnet es."
+    },
+    {
+      "id": "h2-l12-b05",
+      "zh": "浩然吃了饭不想动，在家看电视。",
+      "words": [
+        "浩然|hao4 ran2",
+        "吃|chi1",
+        "了|le5",
+        "饭|fan4",
+        "不|bu4",
+        "想|xiang3",
+        "动|dong4",
+        "在|zai4",
+        "家|jia1",
+        "看|kan4",
+        "电视|dian4 shi4"
+      ],
+      "spoken": "hao4 ran2/chi1/le5/fan4/bu4/xiang3/dong4 , zai4/jia1/kan4/dian4 shi4 .",
+      "de": "Nach dem Essen mag Haoran sich nicht bewegen und sieht zu Hause fern."
+    },
+    {
+      "id": "h2-l12-b06",
+      "zh": "大家休息一下，动一动。",
+      "words": [
+        "大家|da4 jia1",
+        "休息|xiu1 xi5",
+        "一下|yi2 xia4",
+        "动|dong4",
+        "一|yi1",
+        "动|dong4"
+      ],
+      "spoken": "da4 jia1/xiu1 xi5/yi2 xia4 , dong4/yi2/dong4 .",
+      "de": "Macht alle mal eine Pause und bewegt euch ein bisschen."
+    },
+    {
+      "id": "h2-l12-b07",
+      "zh": "保罗跑了步，去医院上班。",
+      "words": [
+        "保罗|bao3 luo2",
+        "跑|pao3|跑步",
+        "了|le5",
+        "步|bu4|跑步",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "bao3 luo2/pao3/le5/bu4 , qu4/yi1 yuan4/shang4 ban1 .",
+      "de": "Paul ist gelaufen und dann ins Krankenhaus zur Arbeit gegangen."
+    },
+    {
+      "id": "h2-l12-b08",
+      "zh": "下了班，李女士经常去游泳。",
+      "words": [
+        "下|xia4|下班",
+        "了|le5",
+        "班|ban1|下班",
+        "李|li3",
+        "女士|nv3 shi4",
+        "经常|jing1 chang2",
+        "去|qu4",
+        "游泳|you2 yong3"
+      ],
+      "spoken": "xia4/le5/ban1 , li2/nv3 shi4/jing1 chang2/qu4/you2 yong3 .",
+      "de": "Nach Feierabend geht Frau Li oft schwimmen."
+    },
+    {
+      "id": "h2-l12-b09",
+      "zh": "你跳舞跳得真好！你每天都来吗？",
+      "words": [
+        "你|ni3",
+        "跳舞|tiao4 wu3",
+        "跳|tiao4|跳舞",
+        "得|de5",
+        "真|zhen1",
+        "好|hao3",
+        "你|ni3",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "来|lai2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/tiao4 wu3/tiao4/de5/zhen1/hao3 ! ni2/mei3/tian1/dou1/lai2/ma5 ?",
+      "de": "Du tanzt wirklich gut! Kommst du jeden Tag?"
+    },
+    {
+      "id": "h2-l12-b10",
+      "zh": "一会儿我们去吃饭，你想吃什么？",
+      "words": [
+        "一会儿|yi2 hui4 r5",
+        "我们|wo3 men5",
+        "去|qu4",
+        "吃|chi1",
+        "饭|fan4",
+        "你|ni3",
+        "想|xiang3",
+        "吃|chi1",
+        "什么|shen2 me5"
+      ],
+      "spoken": "yi2 hui4 r5/wo3 men5/qu4/chi1/fan4 , ni2/xiang3/chi1/shen2 me5 ?",
+      "de": "Wir gehen gleich essen, was möchtest du essen?"
+    },
+    {
       "id": "h2-l13-s01",
       "zh": "你累吗？",
       "words": [
@@ -6806,6 +8996,180 @@
       "of": "h2-l13-s09"
     },
     {
+      "id": "h2-l13-b01",
+      "zh": "昨天晚上我睡得太晚了，今天很累。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "晚上|wan3 shang5",
+        "我|wo3",
+        "睡|shui4",
+        "得|de5",
+        "太|tai4",
+        "晚|wan3",
+        "了|le5",
+        "今天|jin1 tian1",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "zuo2 tian1/wan3 shang5/wo3/shui4/de5/tai4/wan3/le5 , jin1 tian1/hen3/lei4 .",
+      "de": "Ich bin gestern Abend zu spät schlafen gegangen, heute bin ich sehr müde.",
+      "alt": [
+        "我昨天晚上睡得太晚了，今天很累。",
+        "昨天我晚上睡得太晚了，今天很累。"
+      ]
+    },
+    {
+      "id": "h2-l13-b02",
+      "zh": "我妹妹感冒了，今天没去上学。",
+      "words": [
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "感冒|gan3 mao4",
+        "了|le5",
+        "今天|jin1 tian1",
+        "没|mei2",
+        "去|qu4",
+        "上学|shang4 xue2"
+      ],
+      "spoken": "wo3/mei4 mei5/gan3 mao4/le5 , jin1 tian1/mei2/qu4/shang4 xue2 .",
+      "de": "Meine Schwester ist erkältet und heute nicht zur Schule gegangen."
+    },
+    {
+      "id": "h2-l13-b03",
+      "zh": "保罗身体很好，他经常运动。",
+      "words": [
+        "保罗|bao3 luo2",
+        "身体|shen1 ti3",
+        "很|hen3",
+        "好|hao3",
+        "他|ta1",
+        "经常|jing1 chang2",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "bao3 luo2/shen1 ti2/hen2/hao3 , ta1/jing1 chang2/yun4 dong4 .",
+      "de": "Paul ist sehr fit, er macht oft Sport."
+    },
+    {
+      "id": "h2-l13-b04",
+      "zh": "妈妈头疼，想在房间里休息。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "头|tou2",
+        "疼|teng2",
+        "想|xiang3",
+        "在|zai4",
+        "房间|fang2 jian1",
+        "里|li3",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ma1 ma5/tou2/teng2 , xiang3/zai4/fang2 jian1/li5/xiu1 xi5 .",
+      "de": "Mama hat Kopfschmerzen und möchte sich im Zimmer ausruhen."
+    },
+    {
+      "id": "h2-l13-b05",
+      "zh": "你哪儿不舒服？头疼，也有点儿累。",
+      "words": [
+        "你|ni3",
+        "哪儿|na3 r5",
+        "不|bu4",
+        "舒服|shu1 fu5",
+        "头|tou2",
+        "疼|teng2",
+        "也|ye3",
+        "有点儿|you3 dian3 r5",
+        "累|lei4"
+      ],
+      "spoken": "ni2/na3 r5/bu4/shu1 fu5 ? tou2/teng2 , ye2/you2 dian3 r5/lei4 .",
+      "de": "Wo fehlt es dir? Ich habe Kopfschmerzen und bin auch etwas müde."
+    },
+    {
+      "id": "h2-l13-b06",
+      "zh": "李医生说，浩然身体没有问题。",
+      "words": [
+        "李|li3",
+        "医生|yi1 sheng1",
+        "说|shuo1",
+        "浩然|hao4 ran2",
+        "身体|shen1 ti3",
+        "没有|mei2 you3",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "li3/yi1 sheng1/shuo1 , hao4 ran2/shen1 ti3/mei2 you3/wen4 ti2 .",
+      "de": "Doktor Li sagt, Haoran fehlt körperlich nichts."
+    },
+    {
+      "id": "h2-l13-b07",
+      "zh": "你为什么不吃饭呢？我不舒服。",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "吃|chi1",
+        "饭|fan4",
+        "呢|ne5",
+        "我|wo3",
+        "不|bu4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/bu4/chi1/fan4/ne5 ? wo3/bu4/shu1 fu5 .",
+      "de": "Warum isst du denn nichts? Mir geht es nicht gut."
+    },
+    {
+      "id": "h2-l13-b08",
+      "zh": "小狗为什么不想出去呢？外边太冷了。",
+      "words": [
+        "小|xiao3",
+        "狗|gou3",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "想|xiang3",
+        "出去|chu1 qu4",
+        "呢|ne5",
+        "外边|wai4 bian5",
+        "太|tai4",
+        "冷|leng3",
+        "了|le5"
+      ],
+      "spoken": "xiao2/gou3/wei4 shen2 me5/bu4/xiang3/chu1 qu5/ne5 ? wai4 bian5/tai4/leng3/le5 .",
+      "de": "Warum will der kleine Hund denn nicht raus? Draußen ist es zu kalt."
+    },
+    {
+      "id": "h2-l13-b09",
+      "zh": "欣怡为什么没来上课？她感冒了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "为什么|wei4 shen2 me5",
+        "没|mei2",
+        "来|lai2",
+        "上课|shang4 ke4",
+        "她|ta1",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/wei4 shen2 me5/mei2/lai2/shang4 ke4 ? ta1/gan3 mao4/le5 .",
+      "de": "Warum ist Xinyi nicht zum Unterricht gekommen? Sie ist erkältet."
+    },
+    {
+      "id": "h2-l13-b10",
+      "zh": "今天我不太舒服，不去跳舞了。",
+      "words": [
+        "今天|jin1 tian1",
+        "我|wo3",
+        "不|bu4",
+        "太|tai4",
+        "舒服|shu1 fu5",
+        "不|bu4",
+        "去|qu4",
+        "跳舞|tiao4 wu3",
+        "了|le5"
+      ],
+      "spoken": "jin1 tian1/wo3/bu2/tai4/shu1 fu5 , bu2/qu4/tiao4 wu3/le5 .",
+      "de": "Heute geht es mir nicht so gut, ich gehe nicht tanzen.",
+      "alt": [
+        "我今天不太舒服，不去跳舞了。"
+      ]
+    },
+    {
       "id": "h2-l14-s01",
       "zh": "因为工作太多，所以他很累。",
       "words": [
@@ -7221,6 +9585,191 @@
       "spoken": "ni2/gan3 mao4/le5 , wei4 shen2 me5/bu2/zai4/jia1/xiu1 xi5 ?",
       "de": "Du bist erkältet, warum ruhst du dich nicht zu Hause aus?",
       "of": "h2-l14-s18"
+    },
+    {
+      "id": "h2-l14-b01",
+      "zh": "因为今天下雨，所以我们坐出租车去。",
+      "words": [
+        "因为|yin1 wei4",
+        "今天|jin1 tian1",
+        "下雨|xia4 yu3",
+        "所以|suo3 yi3",
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "出租车|chu1 zu1 che1",
+        "去|qu4"
+      ],
+      "spoken": "yin1 wei4/jin1 tian1/xia4 yu3 , suo2 yi2/wo3 men5/zuo4/chu1 zu1 che1/qu4 .",
+      "de": "Weil es heute regnet, fahren wir mit dem Taxi."
+    },
+    {
+      "id": "h2-l14-b02",
+      "zh": "保罗每天跑步，所以身体很好。",
+      "words": [
+        "保罗|bao3 luo2",
+        "每|mei3",
+        "天|tian1",
+        "跑步|pao3 bu4",
+        "所以|suo3 yi3",
+        "身体|shen1 ti3",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "bao3 luo2/mei3/tian1/pao3 bu4 , suo2 yi3/shen1 ti2/hen2/hao3 .",
+      "de": "Paul läuft jeden Tag, deshalb ist er sehr fit.",
+      "alt": [
+        "每天保罗跑步，所以身体很好。"
+      ]
+    },
+    {
+      "id": "h2-l14-b03",
+      "zh": "因为浩然喜欢吃包子，所以他经常去那家饭馆。",
+      "words": [
+        "因为|yin1 wei4",
+        "浩然|hao4 ran2",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "包子|bao1 zi5",
+        "所以|suo3 yi3",
+        "他|ta1",
+        "经常|jing1 chang2",
+        "去|qu4",
+        "那|na4",
+        "家|jia1",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "yin1 wei4/hao4 ran2/xi3 huan5/chi1/bao1 zi5 , suo2 yi3/ta1/jing1 chang2/qu4/na4/jia1/fan4 guan3 .",
+      "de": "Weil Haoran gern Baozi isst, geht er oft in das Restaurant."
+    },
+    {
+      "id": "h2-l14-b04",
+      "zh": "我不喜欢坐地铁，因为人太多了。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "因为|yin1 wei4",
+        "人|ren2",
+        "太|tai4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "wo3/bu4/xi3 huan5/zuo4/di4 tie3 , yin1 wei4/ren2/tai4/duo1/le5 .",
+      "de": "Ich fahre nicht gern U-Bahn, weil zu viele Leute drin sind."
+    },
+    {
+      "id": "h2-l14-b05",
+      "zh": "这家饭馆的菜很好吃，但是有点儿贵。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "的|de5",
+        "菜|cai4",
+        "很|hen3",
+        "好吃|hao3 chi1",
+        "但是|dan4 shi4",
+        "有点儿|you3 dian3 r5",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/de5/cai4/hen2/hao3 chi1 , dan4 shi4/you2 dian3 r5/gui4 .",
+      "de": "Das Essen in diesem Restaurant ist sehr gut, aber etwas teuer."
+    },
+    {
+      "id": "h2-l14-b06",
+      "zh": "我想给妈妈打电话，但汉堡现在是早上四点。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "打电话|da3 dian4 hua4",
+        "但|dan4",
+        "汉堡|han4 bao3",
+        "现在|xian4 zai4",
+        "是|shi4",
+        "早上|zao3 shang5",
+        "四|si4",
+        "点|dian3"
+      ],
+      "spoken": "wo2/xiang2/gei3/ma1 ma5/da3 dian4 hua4 , dan4/han4 bao3/xian4 zai4/shi4/zao3 shang5/si4/dian3 .",
+      "de": "Ich möchte Mama anrufen, aber in Hamburg ist es jetzt vier Uhr früh."
+    },
+    {
+      "id": "h2-l14-b07",
+      "zh": "我姐姐很忙，但是她每天都给我打电话。",
+      "words": [
+        "我|wo3",
+        "姐姐|jie3 jie5",
+        "很|hen3",
+        "忙|mang2",
+        "但是|dan4 shi4",
+        "她|ta1",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "给|gei3",
+        "我|wo3",
+        "打电话|da3 dian4 hua4"
+      ],
+      "spoken": "wo2/jie3 jie5/hen3/mang2 , dan4 shi4/ta1/mei3/tian1/dou1/gei2/wo2/da3 dian4 hua4 .",
+      "de": "Meine Schwester ist sehr beschäftigt, aber sie ruft mich jeden Tag an."
+    },
+    {
+      "id": "h2-l14-b08",
+      "zh": "因为他不是北京人，所以不认识路。",
+      "words": [
+        "因为|yin1 wei4",
+        "他|ta1",
+        "不|bu4",
+        "是|shi4",
+        "北京|bei3 jing1",
+        "人|ren2",
+        "所以|suo3 yi3",
+        "不|bu4",
+        "认识|ren4 shi5",
+        "路|lu4"
+      ],
+      "spoken": "yin1 wei4/ta1/bu2/shi4/bei3 jing1/ren2 , suo2 yi3/bu2/ren4 shi5/lu4 .",
+      "de": "Weil er nicht aus Peking ist, kennt er den Weg nicht."
+    },
+    {
+      "id": "h2-l14-b09",
+      "zh": "那件衣服很漂亮，但我没买，太贵了。",
+      "words": [
+        "那|na4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "很|hen3",
+        "漂亮|piao4 liang5",
+        "但|dan4",
+        "我|wo3",
+        "没|mei2",
+        "买|mai3",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5"
+      ],
+      "spoken": "na4/jian4/yi1 fu5/hen3/piao4 liang5 , dan4/wo3/mei2/mai3 , tai4/gui4/le5 .",
+      "de": "Das Kleidungsstück war sehr schön, aber ich habe es nicht gekauft, es war zu teuer."
+    },
+    {
+      "id": "h2-l14-b10",
+      "zh": "我想去跳舞，但是我不会。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "去|qu4",
+        "跳舞|tiao4 wu3",
+        "但是|dan4 shi4",
+        "我|wo3",
+        "不|bu4",
+        "会|hui4"
+      ],
+      "spoken": "wo2/xiang3/qu4/tiao4 wu3 , dan4 shi4/wo3/bu2/hui4 .",
+      "de": "Ich will tanzen gehen, aber ich kann es nicht."
     },
     {
       "id": "h2-l15-s01",
@@ -7683,6 +10232,181 @@
       "spoken": "li4 na4/gei3/hao4 ran2/mai3/yao4 .",
       "de": "Lena kauft Medizin für Haoran.",
       "of": "h2-l15-s26"
+    },
+    {
+      "id": "h2-l15-b01",
+      "zh": "药店离这儿不远，走路要五分钟。",
+      "words": [
+        "药店|yao4 dian4",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "不|bu4",
+        "远|yuan3",
+        "走路|zou3 lu4",
+        "要|yao4",
+        "五|wu3",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "yao4 dian4/li2/zhe4 r5/bu4/yuan3 , zou3 lu4/yao4/wu3/fen1 zhong1 .",
+      "de": "Die Apotheke ist nicht weit von hier, zu Fuß sind es fünf Minuten."
+    },
+    {
+      "id": "h2-l15-b02",
+      "zh": "我去药店，你要什么东西吗？",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "药店|yao4 dian4",
+        "你|ni3",
+        "要|yao4",
+        "什么|shen2 me5",
+        "东西|dong1 xi5",
+        "吗|ma5"
+      ],
+      "spoken": "wo3/qu4/yao4 dian4 , ni3/yao4/shen2 me5/dong1 xi5/ma5 ?",
+      "de": "Ich gehe zur Apotheke, brauchst du etwas?"
+    },
+    {
+      "id": "h2-l15-b03",
+      "zh": "王老师已经回家了，你明天再来吧。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "已经|yi3 jing1",
+        "回|hui2",
+        "家|jia1",
+        "了|le5",
+        "你|ni3",
+        "明天|ming2 tian1",
+        "再|zai4",
+        "来|lai2",
+        "吧|ba5"
+      ],
+      "spoken": "wang2/lao3 shi1/yi3 jing1/hui2/jia1/le5 , ni3/ming2 tian1/zai4/lai2/ba5 .",
+      "de": "Herr Wang ist schon nach Hause gegangen, komm morgen wieder.",
+      "alt": [
+        "王老师已经回家了，明天你再来吧。"
+      ]
+    },
+    {
+      "id": "h2-l15-b04",
+      "zh": "你还没吃药呢？快吃吧。",
+      "words": [
+        "你|ni3",
+        "还|hai2",
+        "没|mei2",
+        "吃|chi1",
+        "药|yao4",
+        "呢|ne5",
+        "快|kuai4",
+        "吃|chi1",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/hai2/mei2/chi1/yao4/ne5 ? kuai4/chi1/ba5 .",
+      "de": "Du hast deine Medizin noch nicht genommen? Nimm sie schnell."
+    },
+    {
+      "id": "h2-l15-b05",
+      "zh": "我洗了手，现在可以吃了吗？",
+      "words": [
+        "我|wo3",
+        "洗|xi3",
+        "了|le5",
+        "手|shou3",
+        "现在|xian4 zai4",
+        "可以|ke3 yi3",
+        "吃|chi1",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "wo2/xi3/le5/shou3 , xian4 zai4/ke2 yi3/chi1/le5/ma5 ?",
+      "de": "Ich habe mir die Hände gewaschen, darf ich jetzt essen?"
+    },
+    {
+      "id": "h2-l15-b06",
+      "zh": "保罗的女儿不喜欢洗手。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "女儿|nv3 er2",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "洗|xi3",
+        "手|shou3"
+      ],
+      "spoken": "bao3 luo2/de5/nv3 er2/bu4/xi3 huan5/xi2/shou3 .",
+      "de": "Pauls Tochter wäscht sich nicht gern die Hände."
+    },
+    {
+      "id": "h2-l15-b07",
+      "zh": "外边很冷，明天可能下雪。",
+      "words": [
+        "外边|wai4 bian5",
+        "很|hen3",
+        "冷|leng3",
+        "明天|ming2 tian1",
+        "可能|ke3 neng2",
+        "下|xia4",
+        "雪|xue3"
+      ],
+      "spoken": "wai4 bian5/hen2/leng3 , ming2 tian1/ke3 neng2/xia4/xue3 .",
+      "de": "Draußen ist es sehr kalt, morgen schneit es vielleicht."
+    },
+    {
+      "id": "h2-l15-b08",
+      "zh": "你是王老师的学生吧？对，我是。",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "的|de5",
+        "学生|xue2 sheng1",
+        "吧|ba5",
+        "对|dui4",
+        "我|wo3",
+        "是|shi4"
+      ],
+      "spoken": "ni3/shi4/wang2/lao3 shi1/de5/xue2 sheng1/ba5 ? dui4 , wo3/shi4 .",
+      "de": "Du bist Herrn Wangs Studentin, oder? Ja, bin ich."
+    },
+    {
+      "id": "h2-l15-b09",
+      "zh": "浩然可能在睡觉，我们晚上再给他打电话吧。",
+      "words": [
+        "浩然|hao4 ran2",
+        "可能|ke3 neng2",
+        "在|zai4",
+        "睡觉|shui4 jiao4",
+        "我们|wo3 men5",
+        "晚上|wan3 shang5",
+        "再|zai4",
+        "给|gei3",
+        "他|ta1",
+        "打电话|da3 dian4 hua4",
+        "吧|ba5"
+      ],
+      "spoken": "hao4 ran2/ke3 neng2/zai4/shui4 jiao4 , wo3 men5/wan3 shang5/zai4/gei3/ta1/da3 dian4 hua4/ba5 .",
+      "de": "Haoran schläft vielleicht, rufen wir ihn am Abend noch einmal an.",
+      "alt": [
+        "浩然可能在睡觉，晚上我们再给他打电话吧。"
+      ]
+    },
+    {
+      "id": "h2-l15-b10",
+      "zh": "药店几点开门？早上八点。",
+      "words": [
+        "药店|yao4 dian4",
+        "几|ji3",
+        "点|dian3",
+        "开|kai1",
+        "门|men2",
+        "早上|zao3 shang5",
+        "八|ba1",
+        "点|dian3"
+      ],
+      "spoken": "yao4 dian4/ji2/dian3/kai1/men2 ? zao3 shang5/ba1/dian3 .",
+      "de": "Wann macht die Apotheke auf? Um acht Uhr morgens."
     },
     {
       "id": "h2-l16-s01",
@@ -8244,6 +10968,215 @@
       "of": "h2-l16-s28"
     },
     {
+      "id": "h2-l16-b01",
+      "zh": "天已经晚了，那就别去了。",
+      "words": [
+        "天|tian1",
+        "已经|yi3 jing1",
+        "晚|wan3",
+        "了|le5",
+        "那|na4",
+        "就|jiu4",
+        "别|bie2",
+        "去|qu4",
+        "了|le5"
+      ],
+      "spoken": "tian1/yi3 jing1/wan3/le5 , na4/jiu4/bie2/qu4/le5 .",
+      "de": "Es ist schon spät, dann geh lieber nicht mehr."
+    },
+    {
+      "id": "h2-l16-b02",
+      "zh": "李女士每天早上喝一杯咖啡。",
+      "words": [
+        "李|li3",
+        "女士|nv3 shi4",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "喝|he1",
+        "一|yi1",
+        "杯|bei1",
+        "咖啡|ka1 fei1"
+      ],
+      "spoken": "li2/nv3 shi4/mei3/tian1/zao3 shang5/he1/yi4/bei1/ka1 fei1 .",
+      "de": "Frau Li trinkt jeden Morgen eine Tasse Kaffee.",
+      "alt": [
+        "每天李女士早上喝一杯咖啡。",
+        "每天早上李女士喝一杯咖啡。"
+      ]
+    },
+    {
+      "id": "h2-l16-b03",
+      "zh": "你喝红茶还是绿茶？都可以。",
+      "words": [
+        "你|ni3",
+        "喝|he1",
+        "红茶|hong2 cha2",
+        "还是|hai2 shi5",
+        "绿茶|lv4 cha2",
+        "都|dou1",
+        "可以|ke3 yi3"
+      ],
+      "spoken": "ni3/he1/hong2 cha2/hai2 shi5/lv4 cha2 ? dou1/ke2 yi3 .",
+      "de": "Trinkst du Schwarztee oder grünen Tee? Beides ist gut."
+    },
+    {
+      "id": "h2-l16-b04",
+      "zh": "别在床上吃东西！",
+      "words": [
+        "别|bie2",
+        "在|zai4",
+        "床|chuang2",
+        "上|shang4",
+        "吃|chi1",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "bie2/zai4/chuang2/shang5/chi1/dong1 xi5 !",
+      "de": "Iss nicht im Bett!"
+    },
+    {
+      "id": "h2-l16-b05",
+      "zh": "下雨了，我们还是在家看电影吧。",
+      "words": [
+        "下雨|xia4 yu3",
+        "了|le5",
+        "我们|wo3 men5",
+        "还是|hai2 shi5",
+        "在|zai4",
+        "家|jia1",
+        "看|kan4",
+        "电影|dian4 ying3",
+        "吧|ba5"
+      ],
+      "spoken": "xia4 yu3/le5 , wo3 men5/hai2 shi5/zai4/jia1/kan4/dian4 ying3/ba5 .",
+      "de": "Es regnet, schauen wir lieber zu Hause einen Film."
+    },
+    {
+      "id": "h2-l16-b06",
+      "zh": "这件太贵了，还是买那件吧。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5",
+        "还是|hai2 shi5",
+        "买|mai3",
+        "那|na4",
+        "件|jian4",
+        "吧|ba5"
+      ],
+      "spoken": "zhe4/jian4/tai4/gui4/le5 , hai2 shi5/mai3/na4/jian4/ba5 .",
+      "de": "Das hier ist zu teuer, kauf lieber das andere."
+    },
+    {
+      "id": "h2-l16-b07",
+      "zh": "孩子们，别看电视了，快去睡觉！",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "别|bie2",
+        "看|kan4",
+        "电视|dian4 shi4",
+        "了|le5",
+        "快|kuai4",
+        "去|qu4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "hai2 zi5/men5 , bie2/kan4/dian4 shi4/le5 , kuai4/qu4/shui4 jiao4 !",
+      "de": "Kinder, hört auf fernzusehen und geht schnell schlafen!"
+    },
+    {
+      "id": "h2-l16-b08",
+      "zh": "我不喝咖啡，还是给我一杯绿茶吧。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "喝|he1",
+        "咖啡|ka1 fei1",
+        "还是|hai2 shi5",
+        "给|gei3",
+        "我|wo3",
+        "一|yi1",
+        "杯|bei1",
+        "绿茶|lv4 cha2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/bu4/he1/ka1 fei1 , hai2 shi5/gei2/wo3/yi4/bei1/lv4 cha2/ba5 .",
+      "de": "Ich trinke keinen Kaffee, gib mir lieber einen grünen Tee."
+    },
+    {
+      "id": "h2-l16-b09",
+      "zh": "我妹妹十六岁，自己坐火车去柏林。",
+      "words": [
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "十|shi2",
+        "六|liu4",
+        "岁|sui4",
+        "自己|zi4 ji3",
+        "坐|zuo4",
+        "火车|huo3 che1",
+        "去|qu4",
+        "柏林|bo2 lin2"
+      ],
+      "spoken": "wo3/mei4 mei5/shi2/liu4/sui4 , zi4 ji3/zuo4/huo3 che1/qu4/bo2 lin2 .",
+      "de": "Meine Schwester ist sechzehn und fährt allein mit dem Zug nach Berlin."
+    },
+    {
+      "id": "h2-l16-b10",
+      "zh": "浩然不做饭，他自己也说他不会。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "做饭|zuo4 fan4",
+        "他|ta1",
+        "自己|zi4 ji3",
+        "也|ye3",
+        "说|shuo1",
+        "他|ta1",
+        "不|bu4",
+        "会|hui4"
+      ],
+      "spoken": "hao4 ran2/bu2/zuo4 fan4 , ta1/zi4 ji2/ye3/shuo1/ta1/bu2/hui4 .",
+      "de": "Haoran kocht nicht, er sagt selbst, dass er es nicht kann."
+    },
+    {
+      "id": "h2-l16-b11",
+      "zh": "你自己的杯子呢？别拿我的！",
+      "words": [
+        "你|ni3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "杯子|bei1 zi5",
+        "呢|ne5",
+        "别|bie2",
+        "拿|na2",
+        "我|wo3",
+        "的|de5"
+      ],
+      "spoken": "ni3/zi4 ji3/de5/bei1 zi5/ne5 ? bie2/na2/wo3/de5 !",
+      "de": "Wo ist deine eigene Tasse? Nimm nicht meine!"
+    },
+    {
+      "id": "h2-l16-b12",
+      "zh": "你自己去吧，我在床上休息一下。",
+      "words": [
+        "你|ni3",
+        "自己|zi4 ji3",
+        "去|qu4",
+        "吧|ba5",
+        "我|wo3",
+        "在|zai4",
+        "床|chuang2",
+        "上|shang4",
+        "休息|xiu1 xi5",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "ni3/zi4 ji3/qu4/ba5 , wo3/zai4/chuang2/shang5/xiu1 xi5/yi2 xia4 .",
+      "de": "Geh allein, ich ruhe mich ein bisschen im Bett aus."
+    },
+    {
       "id": "h2-l17-s01",
       "zh": "我们明天考试。",
       "words": [
@@ -8757,6 +11690,190 @@
       "spoken": "kao3 shi4/zai4/san1/ling2/er4/jiao4 shi4 .",
       "de": "Die Prüfung ist in Raum 302.",
       "of": "h2-l17-s26"
+    },
+    {
+      "id": "h2-l17-b01",
+      "zh": "我们班有十二个学生，两个是美国人。",
+      "words": [
+        "我们|wo3 men5",
+        "班|ban1",
+        "有|you3",
+        "十|shi2",
+        "二|er4",
+        "个|ge4",
+        "学生|xue2 sheng1",
+        "两|liang3",
+        "个|ge4",
+        "是|shi4",
+        "美国|mei3 guo2",
+        "人|ren2"
+      ],
+      "spoken": "wo3 men5/ban1/you3/shi2/er4/ge5/xue2 sheng1 , liang3/ge5/shi4/mei3 guo2/ren2 .",
+      "de": "In unserer Klasse sind zwölf Studenten, zwei davon sind Amerikaner."
+    },
+    {
+      "id": "h2-l17-b02",
+      "zh": "教室里太热了，你开一下门吧。",
+      "words": [
+        "教室|jiao4 shi4",
+        "里|li3",
+        "太|tai4",
+        "热|re4",
+        "了|le5",
+        "你|ni3",
+        "开|kai1",
+        "一下|yi2 xia4",
+        "门|men2",
+        "吧|ba5"
+      ],
+      "spoken": "jiao4 shi4/li5/tai4/re4/le5 , ni3/kai1/yi2 xia4/men2/ba5 .",
+      "de": "Im Klassenzimmer ist es zu heiß, mach doch mal die Tür auf."
+    },
+    {
+      "id": "h2-l17-b03",
+      "zh": "电影快要开始了，你在哪儿？",
+      "words": [
+        "电影|dian4 ying3",
+        "快要|kuai4 yao4",
+        "开始|kai1 shi3",
+        "了|le5",
+        "你|ni3",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "dian4 ying3/kuai4 yao4/kai1 shi3/le5 , ni3/zai4/na3 r5 ?",
+      "de": "Der Film fängt gleich an, wo bist du?"
+    },
+    {
+      "id": "h2-l17-b04",
+      "zh": "九点就要上课了，你快起床！",
+      "words": [
+        "九|jiu3",
+        "点|dian3",
+        "就|jiu4",
+        "要|yao4",
+        "上课|shang4 ke4",
+        "了|le5",
+        "你|ni3",
+        "快|kuai4",
+        "起床|qi3 chuang2"
+      ],
+      "spoken": "jiu2/dian3/jiu4/yao4/shang4 ke4/le5 , ni3/kuai4/qi3 chuang2 !",
+      "de": "Um neun beginnt der Unterricht, steh schnell auf!"
+    },
+    {
+      "id": "h2-l17-b05",
+      "zh": "我哥哥明天考汉语，今天在家准备。",
+      "words": [
+        "我|wo3",
+        "哥哥|ge1 ge5",
+        "明天|ming2 tian1",
+        "考|kao3",
+        "汉语|han4 yu3",
+        "今天|jin1 tian1",
+        "在|zai4",
+        "家|jia1",
+        "准备|zhun3 bei4"
+      ],
+      "spoken": "wo3/ge1 ge5/ming2 tian1/kao3/han4 yu3 , jin1 tian1/zai4/jia1/zhun3 bei4 .",
+      "de": "Mein Bruder hat morgen eine Chinesischprüfung und bereitet sich heute zu Hause vor.",
+      "alt": [
+        "明天我哥哥考汉语，今天在家准备。"
+      ]
+    },
+    {
+      "id": "h2-l17-b06",
+      "zh": "欣怡每天晚上准备考试，十二点睡觉。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "准备|zhun3 bei4",
+        "考试|kao3 shi4",
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "xin1 yi2/mei3/tian1/wan3 shang5/zhun3 bei4/kao3 shi4 , shi2/er4/dian3/shui4 jiao4 .",
+      "de": "Xinyi bereitet sich jeden Abend auf die Prüfung vor und geht um zwölf schlafen.",
+      "alt": [
+        "每天欣怡晚上准备考试，十二点睡觉。",
+        "每天晚上欣怡准备考试，十二点睡觉。"
+      ]
+    },
+    {
+      "id": "h2-l17-b07",
+      "zh": "都十二点了，你还不睡觉？",
+      "words": [
+        "都|dou1",
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "了|le5",
+        "你|ni3",
+        "还|hai2",
+        "不|bu4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "dou1/shi2/er4/dian3/le5 , ni3/hai2/bu2/shui4 jiao4 ?",
+      "de": "Es ist schon zwölf, und du gehst immer noch nicht schlafen?"
+    },
+    {
+      "id": "h2-l17-b08",
+      "zh": "都三月了，北京还这么冷！",
+      "words": [
+        "都|dou1",
+        "三|san1",
+        "月|yue4",
+        "了|le5",
+        "北京|bei3 jing1",
+        "还|hai2",
+        "这么|zhe4 me5",
+        "冷|leng3"
+      ],
+      "spoken": "dou1/san1/yue4/le5 , bei3 jing1/hai2/zhe4 me5/leng3 !",
+      "de": "Es ist schon März, und in Peking ist es immer noch so kalt!"
+    },
+    {
+      "id": "h2-l17-b09",
+      "zh": "李老师的班在三楼，王老师的班在二楼。",
+      "words": [
+        "李|li3",
+        "老师|lao3 shi1",
+        "的|de5",
+        "班|ban1",
+        "在|zai4",
+        "三|san1",
+        "楼|lou2",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "的|de5",
+        "班|ban1",
+        "在|zai4",
+        "二|er4",
+        "楼|lou2"
+      ],
+      "spoken": "li2/lao3 shi1/de5/ban1/zai4/san1/lou2 , wang2/lao3 shi1/de5/ban1/zai4/er4/lou2 .",
+      "de": "Herr Lis Kurs ist im zweiten Stock, Herr Wangs Kurs im ersten."
+    },
+    {
+      "id": "h2-l17-b10",
+      "zh": "快要考试了，我妹妹还在玩手机。",
+      "words": [
+        "快要|kuai4 yao4",
+        "考试|kao3 shi4",
+        "了|le5",
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "还|hai2",
+        "在|zai4",
+        "玩|wan2",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "kuai4 yao4/kao3 shi4/le5 , wo3/mei4 mei5/hai2/zai4/wan2/shou3 ji1 .",
+      "de": "Bald ist Prüfung, und meine Schwester spielt immer noch am Handy."
     },
     {
       "id": "h2-l18-s01",
@@ -9306,6 +12423,181 @@
       "of": "h2-l18-s27"
     },
     {
+      "id": "h2-l18-b01",
+      "zh": "你有笔和本子吗？我的都在家。",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "笔|bi3",
+        "和|he2",
+        "本子|ben3 zi5",
+        "吗|ma5",
+        "我|wo3",
+        "的|de5",
+        "都|dou1",
+        "在|zai4",
+        "家|jia1"
+      ],
+      "spoken": "ni2/you2/bi3/he2/ben3 zi5/ma5 ? wo3/de5/dou1/zai4/jia1 .",
+      "de": "Hast du Stift und Heft? Meine sind alle zu Hause."
+    },
+    {
+      "id": "h2-l18-b02",
+      "zh": "这本书里有很多新词。",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "新|xin1",
+        "词|ci2"
+      ],
+      "spoken": "zhe4/ben3/shu1/li5/you2/hen3/duo1/xin1/ci2 .",
+      "de": "In diesem Buch gibt es viele neue Wörter."
+    },
+    {
+      "id": "h2-l18-b03",
+      "zh": "我看错了，这不是我的书包。",
+      "words": [
+        "我|wo3",
+        "看|kan4",
+        "错|cuo4",
+        "了|le5",
+        "这|zhe4",
+        "不|bu4",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "书包|shu1 bao1"
+      ],
+      "spoken": "wo3/kan4/cuo4/le5 , zhe4/bu2/shi4/wo3/de5/shu1 bao1 .",
+      "de": "Ich habe mich versehen, das ist nicht meine Schultasche."
+    },
+    {
+      "id": "h2-l18-b04",
+      "zh": "王老师说得太快，我没听懂。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "说|shuo1",
+        "得|de5",
+        "太|tai4",
+        "快|kuai4",
+        "我|wo3",
+        "没|mei2",
+        "听|ting1",
+        "懂|dong3"
+      ],
+      "spoken": "wang2/lao3 shi1/shuo1/de5/tai4/kuai4 , wo3/mei2/ting1/dong3 .",
+      "de": "Herr Wang spricht zu schnell, ich habe es nicht verstanden."
+    },
+    {
+      "id": "h2-l18-b05",
+      "zh": "你记得保罗家在几号楼吗？",
+      "words": [
+        "你|ni3",
+        "记得|ji4 de5",
+        "保罗|bao3 luo2",
+        "家|jia1",
+        "在|zai4",
+        "几|ji3",
+        "号|hao4",
+        "楼|lou2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/ji4 de5/bao3 luo2/jia1/zai4/ji3/hao4/lou2/ma5 ?",
+      "de": "Weißt du noch, in welchem Haus Paul wohnt?"
+    },
+    {
+      "id": "h2-l18-b06",
+      "zh": "别忘了，明天早上八点考试。",
+      "words": [
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "明天|ming2 tian1",
+        "早上|zao3 shang5",
+        "八|ba1",
+        "点|dian3",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "bie2/wang4/le5 , ming2 tian1/zao3 shang5/ba1/dian2/kao3 shi4 .",
+      "de": "Vergiss nicht, morgen früh um acht ist die Prüfung."
+    },
+    {
+      "id": "h2-l18-b07",
+      "zh": "你给我打电话的时候，我正洗衣服呢。",
+      "words": [
+        "你|ni3",
+        "给|gei3",
+        "我|wo3",
+        "打电话|da3 dian4 hua4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "我|wo3",
+        "正|zheng4",
+        "洗|xi3",
+        "衣服|yi1 fu5",
+        "呢|ne5"
+      ],
+      "spoken": "ni2/gei2/wo2/da3 dian4 hua4/de5/shi2 hou5 , wo3/zheng4/xi3/yi1 fu5/ne5 .",
+      "de": "Als du mich angerufen hast, habe ich gerade Wäsche gewaschen."
+    },
+    {
+      "id": "h2-l18-b08",
+      "zh": "别说话，孩子们正睡觉呢。",
+      "words": [
+        "别|bie2",
+        "说话|shuo1 hua4",
+        "孩子|hai2 zi5",
+        "们|men5",
+        "正|zheng4",
+        "睡觉|shui4 jiao4",
+        "呢|ne5"
+      ],
+      "spoken": "bie2/shuo1 hua4 , hai2 zi5/men5/zheng4/shui4 jiao4/ne5 .",
+      "de": "Sei leise, die Kinder schlafen gerade."
+    },
+    {
+      "id": "h2-l18-b09",
+      "zh": "我记得他姓王，但是忘了他叫什么。",
+      "words": [
+        "我|wo3",
+        "记得|ji4 de5",
+        "他|ta1",
+        "姓|xing4",
+        "王|wang2",
+        "但是|dan4 shi4",
+        "忘|wang4",
+        "了|le5",
+        "他|ta1",
+        "叫|jiao4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "wo3/ji4 de5/ta1/xing4/wang2 , dan4 shi4/wang4/le5/ta1/jiao4/shen2 me5 .",
+      "de": "Ich weiß noch, dass er mit Nachnamen Wang heißt, aber seinen Vornamen habe ich vergessen."
+    },
+    {
+      "id": "h2-l18-b10",
+      "zh": "欣怡正看书呢，别给她打电话。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "正|zheng4",
+        "看|kan4",
+        "书|shu1",
+        "呢|ne5",
+        "别|bie2",
+        "给|gei3",
+        "她|ta1",
+        "打电话|da3 dian4 hua4"
+      ],
+      "spoken": "xin1 yi2/zheng4/kan4/shu1/ne5 , bie2/gei3/ta1/da3 dian4 hua4 .",
+      "de": "Xinyi liest gerade, ruf sie nicht an."
+    },
+    {
       "id": "h2-l19-s01",
       "zh": "我做完了。",
       "words": [
@@ -9572,19 +12864,6 @@
       "de": "Hast du mein Heft genommen?"
     },
     {
-      "id": "h2-l19-v04",
-      "zh": "这些词我都记得。",
-      "words": [
-        "这些|zhe4 xie1",
-        "词|ci2",
-        "我|wo3",
-        "都|dou1",
-        "记得|ji4 de5"
-      ],
-      "spoken": "zhe4 xie1/ci2/wo3/dou1/ji4 de5 .",
-      "de": "Diese Wörter kenne ich alle noch."
-    },
-    {
       "id": "h2-l19-v05",
       "zh": "第二题你写了什么？",
       "words": [
@@ -9599,6 +12878,19 @@
       "spoken": "di4/er4/ti2/ni2/xie3/le5/shen2 me5 ?",
       "de": "Was hast du bei Aufgabe zwei geschrieben?",
       "of": "h2-l19-s13"
+    },
+    {
+      "id": "h2-l19-v04",
+      "zh": "这些词我都记得。",
+      "words": [
+        "这些|zhe4 xie1",
+        "词|ci2",
+        "我|wo3",
+        "都|dou1",
+        "记得|ji4 de5"
+      ],
+      "spoken": "zhe4 xie1/ci2/wo3/dou1/ji4 de5 .",
+      "de": "Diese Wörter kenne ich alle noch."
     },
     {
       "id": "h2-l19-s17",
@@ -9846,6 +13138,205 @@
       "spoken": "xin1 yi2/kao3/de5/zen3 me5 yang4 ?",
       "de": "Wie ist Xinyis Prüfung gelaufen?",
       "of": "h2-l19-s28"
+    },
+    {
+      "id": "h2-l19-b01",
+      "zh": "我看完那本书了，你要吗？",
+      "words": [
+        "我|wo3",
+        "看|kan4",
+        "完|wan2",
+        "那|na4",
+        "本|ben3",
+        "书|shu1",
+        "了|le5",
+        "你|ni3",
+        "要|yao4",
+        "吗|ma5"
+      ],
+      "spoken": "wo3/kan4/wan2/na4/ben3/shu1/le5 , ni3/yao4/ma5 ?",
+      "de": "Ich habe das Buch ausgelesen, willst du es?"
+    },
+    {
+      "id": "h2-l19-b02",
+      "zh": "第二题很长，我没做完。",
+      "words": [
+        "第|di4",
+        "二|er4",
+        "题|ti2",
+        "很|hen3",
+        "长|chang2",
+        "我|wo3",
+        "没|mei2",
+        "做|zuo4",
+        "完|wan2"
+      ],
+      "spoken": "di4/er4/ti2/hen3/chang2 , wo3/mei2/zuo4/wan2 .",
+      "de": "Aufgabe zwei war sehr lang, ich bin nicht fertig geworden."
+    },
+    {
+      "id": "h2-l19-b03",
+      "zh": "妈妈已经准备好了，我们走吧。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "已经|yi3 jing1",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "了|le5",
+        "我们|wo3 men5",
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "ma1 ma5/yi3 jing1/zhun3 bei4/hao3/le5 , wo3 men5/zou3/ba5 .",
+      "de": "Mama ist schon fertig, gehen wir."
+    },
+    {
+      "id": "h2-l19-b04",
+      "zh": "你学会了几个新词？",
+      "words": [
+        "你|ni3",
+        "学|xue2",
+        "会|hui4",
+        "了|le5",
+        "几|ji3",
+        "个|ge4",
+        "新|xin1",
+        "词|ci2"
+      ],
+      "spoken": "ni3/xue2/hui4/le5/ji3/ge5/xin1/ci2 ?",
+      "de": "Wie viele neue Wörter hast du gelernt?"
+    },
+    {
+      "id": "h2-l19-b05",
+      "zh": "那件衣服我已经洗了。",
+      "words": [
+        "那|na4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "我|wo3",
+        "已经|yi3 jing1",
+        "洗|xi3",
+        "了|le5"
+      ],
+      "spoken": "na4/jian4/yi1 fu5/wo2/yi3 jing1/xi3/le5 .",
+      "de": "Das Kleidungsstück habe ich schon gewaschen."
+    },
+    {
+      "id": "h2-l19-b06",
+      "zh": "你的书我看完了，明天给你。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "书|shu1",
+        "我|wo3",
+        "看|kan4",
+        "完|wan2",
+        "了|le5",
+        "明天|ming2 tian1",
+        "给|gei3",
+        "你|ni3"
+      ],
+      "spoken": "ni3/de5/shu1/wo3/kan4/wan2/le5 , ming2 tian1/gei2/ni3 .",
+      "de": "Dein Buch habe ich ausgelesen, ich gebe es dir morgen."
+    },
+    {
+      "id": "h2-l19-b07",
+      "zh": "吃饭时，浩然的猫也想吃。",
+      "words": [
+        "吃|chi1",
+        "饭|fan4",
+        "时|shi2",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "猫|mao1",
+        "也|ye3",
+        "想|xiang3",
+        "吃|chi1"
+      ],
+      "spoken": "chi1/fan4/shi2 , hao4 ran2/de5/mao1/ye2/xiang3/chi1 .",
+      "de": "Beim Essen will Haorans Katze auch etwas haben."
+    },
+    {
+      "id": "h2-l19-b08",
+      "zh": "上课时别玩手机，王老师不喜欢。",
+      "words": [
+        "上课|shang4 ke4",
+        "时|shi2",
+        "别|bie2",
+        "玩|wan2",
+        "手机|shou3 ji1",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "不|bu4",
+        "喜欢|xi3 huan5"
+      ],
+      "spoken": "shang4 ke4/shi2/bie2/wan2/shou3 ji1 , wang2/lao3 shi1/bu4/xi3 huan5 .",
+      "de": "Spiel im Unterricht nicht am Handy, das mag Herr Wang nicht."
+    },
+    {
+      "id": "h2-l19-b09",
+      "zh": "吃完饭再走吧，外边在下雨。",
+      "words": [
+        "吃|chi1",
+        "完|wan2",
+        "饭|fan4",
+        "再|zai4",
+        "走|zou3",
+        "吧|ba5",
+        "外边|wai4 bian5",
+        "在|zai4",
+        "下雨|xia4 yu3"
+      ],
+      "spoken": "chi1/wan2/fan4/zai4/zou3/ba5 , wai4 bian5/zai4/xia4 yu3 .",
+      "de": "Iss erst fertig und geh dann, draußen regnet es."
+    },
+    {
+      "id": "h2-l19-b10",
+      "zh": "妈妈下了班再做饭。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "下|xia4|下班",
+        "了|le5",
+        "班|ban1|下班",
+        "再|zai4",
+        "做饭|zuo4 fan4"
+      ],
+      "spoken": "ma1 ma5/xia4/le5/ban1/zai4/zuo4 fan4 .",
+      "de": "Mama kocht erst nach Feierabend."
+    },
+    {
+      "id": "h2-l19-b11",
+      "zh": "这些菜我都吃完了，太好吃了！",
+      "words": [
+        "这些|zhe4 xie1",
+        "菜|cai4",
+        "我|wo3",
+        "都|dou1",
+        "吃|chi1",
+        "完|wan2",
+        "了|le5",
+        "太|tai4",
+        "好吃|hao3 chi1",
+        "了|le5"
+      ],
+      "spoken": "zhe4 xie1/cai4/wo3/dou1/chi1/wan2/le5 , tai4/hao3 chi1/le5 !",
+      "de": "Dieses Essen habe ich ganz aufgegessen, es war so lecker!"
+    },
+    {
+      "id": "h2-l19-b12",
+      "zh": "孩子们写完字再出去玩。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "写|xie3",
+        "完|wan2",
+        "字|zi4",
+        "再|zai4",
+        "出去|chu1 qu4",
+        "玩|wan2"
+      ],
+      "spoken": "hai2 zi5/men5/xie3/wan2/zi4/zai4/chu1 qu5/wan2 .",
+      "de": "Die Kinder schreiben erst die Zeichen fertig und gehen dann raus spielen."
     },
     {
       "id": "h2-l20-s01",
@@ -10227,6 +13718,140 @@
       "spoken": "ta1/kao3/de5/hen2/hao3 .",
       "de": "Sie hat in der Prüfung gut abgeschnitten.",
       "of": "h2-l20-s19"
+    },
+    {
+      "id": "h2-l20-b01",
+      "zh": "我妹妹今年上高中了，她很喜欢。",
+      "words": [
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "今年|jin1 nian2",
+        "上|shang4",
+        "高中|gao1 zhong1",
+        "了|le5",
+        "她|ta1",
+        "很|hen3",
+        "喜欢|xi3 huan5"
+      ],
+      "spoken": "wo3/mei4 mei5/jin1 nian2/shang4/gao1 zhong1/le5 , ta1/hen2/xi3 huan5 .",
+      "de": "Meine Schwester ist dieses Jahr in die Oberstufe gekommen und mag es sehr.",
+      "alt": [
+        "今年我妹妹上高中了，她很喜欢。"
+      ]
+    },
+    {
+      "id": "h2-l20-b02",
+      "zh": "保罗的儿子在班里考了第三名。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "儿子|er2 zi5",
+        "在|zai4",
+        "班|ban1",
+        "里|li3",
+        "考|kao3",
+        "了|le5",
+        "第|di4",
+        "三|san1",
+        "名|ming2"
+      ],
+      "spoken": "bao3 luo2/de5/er2 zi5/zai4/ban1/li5/kao3/le5/di4/san1/ming2 .",
+      "de": "Pauls Sohn ist in seiner Klasse Dritter geworden."
+    },
+    {
+      "id": "h2-l20-b03",
+      "zh": "保罗教他的孩子们写汉字。",
+      "words": [
+        "保罗|bao3 luo2",
+        "教|jiao1",
+        "他|ta1",
+        "的|de5",
+        "孩子|hai2 zi5",
+        "们|men5",
+        "写|xie3",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "bao3 luo2/jiao1/ta1/de5/hai2 zi5/men5/xie3/han4 zi4 .",
+      "de": "Paul bringt seinen Kindern bei, Zeichen zu schreiben."
+    },
+    {
+      "id": "h2-l20-b04",
+      "zh": "医生不让浩然喝咖啡。",
+      "words": [
+        "医生|yi1 sheng1",
+        "不|bu4",
+        "让|rang4",
+        "浩然|hao4 ran2",
+        "喝|he1",
+        "咖啡|ka1 fei1"
+      ],
+      "spoken": "yi1 sheng1/bu2/rang4/hao4 ran2/he1/ka1 fei1 .",
+      "de": "Der Arzt lässt Haoran keinen Kaffee trinken."
+    },
+    {
+      "id": "h2-l20-b05",
+      "zh": "妈妈叫我晚上早一点儿回家。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "叫|jiao4",
+        "我|wo3",
+        "晚上|wan3 shang5",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "回|hui2",
+        "家|jia1"
+      ],
+      "spoken": "ma1 ma5/jiao4/wo2/wan3 shang5/zao3/yi4 dian3 r5/hui2/jia1 .",
+      "de": "Mama sagt, ich soll abends etwas früher nach Hause kommen."
+    },
+    {
+      "id": "h2-l20-b06",
+      "zh": "我想请你们来我家吃饭。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "请|qing3",
+        "你们|ni3 men5",
+        "来|lai2",
+        "我|wo3",
+        "家|jia1",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "wo2/xiang2/qing2/ni3 men5/lai2/wo3/jia1/chi1/fan4 .",
+      "de": "Ich möchte euch zu mir nach Hause zum Essen einladen."
+    },
+    {
+      "id": "h2-l20-b07",
+      "zh": "让我看看你的本子。",
+      "words": [
+        "让|rang4",
+        "我|wo3",
+        "看看|kan4 kan5",
+        "你|ni3",
+        "的|de5",
+        "本子|ben3 zi5"
+      ],
+      "spoken": "rang4/wo3/kan4 kan5/ni3/de5/ben3 zi5 .",
+      "de": "Lass mich mal dein Heft sehen."
+    },
+    {
+      "id": "h2-l20-b08",
+      "zh": "哥哥教我打篮球，他打得很好。",
+      "words": [
+        "哥哥|ge1 ge5",
+        "教|jiao1",
+        "我|wo3",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "他|ta1",
+        "打|da3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "ge1 ge5/jiao1/wo2/da3/lan2 qiu2 , ta1/da3/de5/hen2/hao3 .",
+      "de": "Mein Bruder bringt mir Basketball bei, er spielt sehr gut."
     },
     {
       "id": "h2-l21-s01",
@@ -10664,6 +14289,195 @@
       "spoken": "ye2 ye5/mai3/le5/yi4/tiao2/yu2 .",
       "de": "Opa hat einen Fisch gekauft.",
       "of": "h2-l21-s21"
+    },
+    {
+      "id": "h2-l21-b01",
+      "zh": "浩然每年都回家过年。",
+      "words": [
+        "浩然|hao4 ran2",
+        "每|mei3",
+        "年|nian2",
+        "都|dou1",
+        "回|hui2",
+        "家|jia1",
+        "过年|guo4 nian2"
+      ],
+      "spoken": "hao4 ran2/mei3/nian2/dou1/hui2/jia1/guo4 nian2 .",
+      "de": "Haoran fährt jedes Jahr zum Frühlingsfest nach Hause.",
+      "alt": [
+        "每年浩然都回家过年。"
+      ]
+    },
+    {
+      "id": "h2-l21-b02",
+      "zh": "爷爷奶奶不会上网，我们给他们打电话。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "奶奶|nai3 nai5",
+        "不|bu4",
+        "会|hui4",
+        "上网|shang4 wang3",
+        "我们|wo3 men5",
+        "给|gei3",
+        "他们|ta1 men5",
+        "打电话|da3 dian4 hua4"
+      ],
+      "spoken": "ye2 ye5/nai3 nai5/bu2/hui4/shang4 wang3 , wo3 men5/gei3/ta1 men5/da3 dian4 hua4 .",
+      "de": "Oma und Opa können nicht ins Internet, wir rufen sie an."
+    },
+    {
+      "id": "h2-l21-b03",
+      "zh": "那个女孩儿五岁多，已经会写很多字了。",
+      "words": [
+        "那个|na4 ge5",
+        "女孩儿|nv3 hai2 r5",
+        "五|wu3",
+        "岁|sui4",
+        "多|duo1",
+        "已经|yi3 jing1",
+        "会|hui4",
+        "写|xie3",
+        "很|hen3",
+        "多|duo1",
+        "字|zi4",
+        "了|le5"
+      ],
+      "spoken": "na4 ge5/nv3 hai2 r5/wu3/sui4/duo1 , yi3 jing1/hui4/xie2/hen3/duo1/zi4/le5 .",
+      "de": "Das Mädchen ist gut fünf und kann schon viele Zeichen schreiben."
+    },
+    {
+      "id": "h2-l21-b04",
+      "zh": "那家饭馆一天卖两百多个包子。",
+      "words": [
+        "那|na4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "一|yi1",
+        "天|tian1",
+        "卖|mai4",
+        "两|liang3",
+        "百|bai3",
+        "多|duo1",
+        "个|ge4",
+        "包子|bao1 zi5"
+      ],
+      "spoken": "na4/jia1/fan4 guan3/yi4/tian1/mai4/liang2/bai3/duo1/ge5/bao1 zi5 .",
+      "de": "Das Restaurant verkauft am Tag über zweihundert Baozi."
+    },
+    {
+      "id": "h2-l21-b05",
+      "zh": "过年的时候，小孩儿可以很晚睡觉。",
+      "words": [
+        "过年|guo4 nian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "小孩儿|xiao3 hai2 r5",
+        "可以|ke3 yi3",
+        "很|hen3",
+        "晚|wan3",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "guo4 nian2/de5/shi2 hou5 , xiao3 hai2 r5/ke2 yi2/hen2/wan3/shui4 jiao4 .",
+      "de": "Zum Frühlingsfest dürfen Kinder sehr spät schlafen gehen."
+    },
+    {
+      "id": "h2-l21-b06",
+      "zh": "男孩儿们在外边踢足球，女孩儿们在房间里唱歌。",
+      "words": [
+        "男孩儿|nan2 hai2 r5",
+        "们|men5",
+        "在|zai4",
+        "外边|wai4 bian5",
+        "踢|ti1",
+        "足球|zu2 qiu2",
+        "女孩儿|nv3 hai2 r5",
+        "们|men5",
+        "在|zai4",
+        "房间|fang2 jian1",
+        "里|li3",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "nan2 hai2 r5/men5/zai4/wai4 bian5/ti1/zu2 qiu2 , nv3 hai2 r5/men5/zai4/fang2 jian1/li5/chang4/ge1 .",
+      "de": "Die Jungen spielen draußen Fußball, die Mädchen singen im Zimmer."
+    },
+    {
+      "id": "h2-l21-b07",
+      "zh": "那个男孩儿是谁？他是我弟弟的同学。",
+      "words": [
+        "那个|na4 ge5",
+        "男孩儿|nan2 hai2 r5",
+        "是|shi4",
+        "谁|shei2",
+        "他|ta1",
+        "是|shi4",
+        "我|wo3",
+        "弟弟|di4 di5",
+        "的|de5",
+        "同学|tong2 xue2"
+      ],
+      "spoken": "na4 ge5/nan2 hai2 r5/shi4/shei2 ? ta1/shi4/wo3/di4 di5/de5/tong2 xue2 .",
+      "de": "Wer ist der Junge? Er ist ein Mitschüler meines Bruders."
+    },
+    {
+      "id": "h2-l21-b08",
+      "zh": "保罗的狗不吃鱼，浩然的猫很爱吃。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "狗|gou3",
+        "不|bu4",
+        "吃|chi1",
+        "鱼|yu2",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "猫|mao1",
+        "很|hen3",
+        "爱|ai4",
+        "吃|chi1"
+      ],
+      "spoken": "bao3 luo2/de5/gou3/bu4/chi1/yu2 , hao4 ran2/de5/mao1/hen3/ai4/chi1 .",
+      "de": "Pauls Hund frisst keinen Fisch, Haorans Katze frisst ihn sehr gern."
+    },
+    {
+      "id": "h2-l21-b09",
+      "zh": "爷爷喜欢吃鱼，奶奶每个星期都给他做。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "鱼|yu2",
+        "奶奶|nai3 nai5",
+        "每|mei3",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "都|dou1",
+        "给|gei3",
+        "他|ta1",
+        "做|zuo4"
+      ],
+      "spoken": "ye2 ye5/xi3 huan5/chi1/yu2 , nai3 nai5/mei3/ge5/xing1 qi1/dou1/gei3/ta1/zuo4 .",
+      "de": "Opa isst gern Fisch, Oma macht ihm jede Woche welchen.",
+      "alt": [
+        "爷爷喜欢吃鱼，每个星期奶奶都给他做。"
+      ]
+    },
+    {
+      "id": "h2-l21-b10",
+      "zh": "奶奶给每个小孩儿一百块钱。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "给|gei3",
+        "每|mei3",
+        "个|ge4",
+        "小孩儿|xiao3 hai2 r5",
+        "一|yi1",
+        "百|bai3",
+        "块|kuai4",
+        "钱|qian2"
+      ],
+      "spoken": "nai3 nai5/gei2/mei3/ge5/xiao3 hai2 r5/yi4/bai3/kuai4/qian2 .",
+      "de": "Oma gibt jedem Kind hundert Yuan."
     },
     {
       "id": "h2-l22-s01",
@@ -11165,6 +14979,188 @@
       "de": "Sie lacht gern, ihr Mann nicht.",
       "lit": "Sie lacht gern, ihr Mann lacht nicht gern.",
       "of": "h2-l22-s26"
+    },
+    {
+      "id": "h2-l22-b01",
+      "zh": "我的中国朋友和她丈夫都在德国工作。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "中国|zhong1 guo2",
+        "朋友|peng2 you5",
+        "和|he2",
+        "她|ta1",
+        "丈夫|zhang4 fu5",
+        "都|dou1",
+        "在|zai4",
+        "德国|de2 guo2",
+        "工作|gong1 zuo4"
+      ],
+      "spoken": "wo3/de5/zhong1 guo2/peng2 you5/he2/ta1/zhang4 fu5/dou1/zai4/de2 guo2/gong1 zuo4 .",
+      "de": "Meine chinesische Freundin und ihr Mann arbeiten beide in Deutschland."
+    },
+    {
+      "id": "h2-l22-b02",
+      "zh": "你妻子喜欢什么？我想送给她一个礼物。",
+      "words": [
+        "你|ni3",
+        "妻子|qi1 zi5",
+        "喜欢|xi3 huan5",
+        "什么|shen2 me5",
+        "我|wo3",
+        "想|xiang3",
+        "送|song4",
+        "给|gei3",
+        "她|ta1",
+        "一|yi1",
+        "个|ge4",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "ni3/qi1 zi5/xi3 huan5/shen2 me5 ? wo2/xiang3/song4/gei3/ta1/yi2/ge5/li3 wu4 .",
+      "de": "Was mag deine Frau? Ich möchte ihr ein Geschenk machen."
+    },
+    {
+      "id": "h2-l22-b03",
+      "zh": "我们班的美国同学个子很高。",
+      "words": [
+        "我们|wo3 men5",
+        "班|ban1",
+        "的|de5",
+        "美国|mei3 guo2",
+        "同学|tong2 xue2",
+        "个子|ge4 zi5",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "wo3 men5/ban1/de5/mei3 guo2/tong2 xue2/ge4 zi5/hen3/gao1 .",
+      "de": "Unser amerikanischer Mitstudent ist sehr groß."
+    },
+    {
+      "id": "h2-l22-b04",
+      "zh": "我们的新同学美国人，二十岁。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "新|xin1",
+        "同学|tong2 xue2",
+        "美国|mei3 guo2",
+        "人|ren2",
+        "二|er4",
+        "十|shi2",
+        "岁|sui4"
+      ],
+      "spoken": "wo3 men5/de5/xin1/tong2 xue2/mei3 guo2/ren2 , er4/shi2/sui4 .",
+      "de": "Unser neuer Mitstudent ist Amerikaner und zwanzig Jahre alt."
+    },
+    {
+      "id": "h2-l22-b05",
+      "zh": "你爸爸个子高吗？不太高，但我妈妈很高。",
+      "words": [
+        "你|ni3",
+        "爸爸|ba4 ba5",
+        "个子|ge4 zi5",
+        "高|gao1",
+        "吗|ma5",
+        "不|bu4",
+        "太|tai4",
+        "高|gao1",
+        "但|dan4",
+        "我|wo3",
+        "妈妈|ma1 ma5",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "ni3/ba4 ba5/ge4 zi5/gao1/ma5 ? bu2/tai4/gao1 , dan4/wo3/ma1 ma5/hen3/gao1 .",
+      "de": "Ist dein Vater groß? Nicht sehr, aber meine Mutter ist sehr groß."
+    },
+    {
+      "id": "h2-l22-b06",
+      "zh": "保罗的儿子十二岁，已经比他妈妈高了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "儿子|er2 zi5",
+        "十|shi2",
+        "二|er4",
+        "岁|sui4",
+        "已经|yi3 jing1",
+        "比|bi3",
+        "他|ta1",
+        "妈妈|ma1 ma5",
+        "高|gao1",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/de5/er2 zi5/shi2/er4/sui4 , yi3 jing1/bi3/ta1/ma1 ma5/gao1/le5 .",
+      "de": "Pauls Sohn ist zwölf und schon größer als seine Mutter."
+    },
+    {
+      "id": "h2-l22-b07",
+      "zh": "王老师不太爱笑，但他很好。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "不|bu4",
+        "太|tai4",
+        "爱|ai4",
+        "笑|xiao4",
+        "但|dan4",
+        "他|ta1",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "wang2/lao3 shi1/bu2/tai4/ai4/xiao4 , dan4/ta1/hen2/hao3 .",
+      "de": "Herr Wang lacht nicht oft, aber er ist sehr nett."
+    },
+    {
+      "id": "h2-l22-b08",
+      "zh": "我们的教室小小的，但是很舒服。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "教室|jiao4 shi4",
+        "小小|xiao3 xiao3",
+        "的|de5",
+        "但是|dan4 shi4",
+        "很|hen3",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "wo3 men5/de5/jiao4 shi4/xiao2 xiao3/de5 , dan4 shi4/hen3/shu1 fu5 .",
+      "de": "Unser Klassenzimmer ist ganz klein, aber sehr gemütlich."
+    },
+    {
+      "id": "h2-l22-b09",
+      "zh": "爷爷八十多岁，每天早上都去跑步。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "八|ba1",
+        "十|shi2",
+        "多|duo1",
+        "岁|sui4",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "都|dou1",
+        "去|qu4",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "ye2 ye5/ba1/shi2/duo1/sui4 , mei3/tian1/zao3 shang5/dou1/qu4/pao3 bu4 .",
+      "de": "Opa ist über achtzig und geht jeden Morgen laufen."
+    },
+    {
+      "id": "h2-l22-b10",
+      "zh": "那个高高的女孩儿是欣怡的同学。",
+      "words": [
+        "那个|na4 ge5",
+        "高高|gao1 gao1",
+        "的|de5",
+        "女孩儿|nv3 hai2 r5",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "同学|tong2 xue2"
+      ],
+      "spoken": "na4 ge5/gao1 gao1/de5/nv3 hai2 r5/shi4/xin1 yi2/de5/tong2 xue2 .",
+      "de": "Das große Mädchen ist eine Mitstudentin von Xinyi."
     },
     {
       "id": "h2-l23-s01",
@@ -11690,6 +15686,170 @@
       "de": "Was ist auf die Tür gemalt?"
     },
     {
+      "id": "h2-l23-b01",
+      "zh": "本子在书包里面，笔在桌子上面。",
+      "words": [
+        "本子|ben3 zi5",
+        "在|zai4",
+        "书包|shu1 bao1",
+        "里面|li3 mian4",
+        "笔|bi3",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "上面|shang4 mian4"
+      ],
+      "spoken": "ben3 zi5/zai4/shu1 bao1/li3 mian5 , bi3/zai4/zhuo1 zi5/shang4 mian5 .",
+      "de": "Das Heft ist in der Schultasche, der Stift auf dem Tisch."
+    },
+    {
+      "id": "h2-l23-b02",
+      "zh": "外面在下雨，我们在里面等一下吧。",
+      "words": [
+        "外面|wai4 mian4",
+        "在|zai4",
+        "下雨|xia4 yu3",
+        "我们|wo3 men5",
+        "在|zai4",
+        "里面|li3 mian4",
+        "等|deng3",
+        "一下|yi2 xia4",
+        "吧|ba5"
+      ],
+      "spoken": "wai4 mian5/zai4/xia4 yu3 , wo3 men5/zai4/li3 mian5/deng3/yi2 xia4/ba5 .",
+      "de": "Draußen regnet es, warten wir drinnen kurz."
+    },
+    {
+      "id": "h2-l23-b03",
+      "zh": "浩然的电脑开着，他的猫在上面睡觉。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "电脑|dian4 nao3",
+        "开|kai1",
+        "着|zhe5",
+        "他|ta1",
+        "的|de5",
+        "猫|mao1",
+        "在|zai4",
+        "上面|shang4 mian4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "hao4 ran2/de5/dian4 nao3/kai1/zhe5 , ta1/de5/mao1/zai4/shang4 mian5/shui4 jiao4 .",
+      "de": "Haorans Computer ist an, und seine Katze schläft darauf."
+    },
+    {
+      "id": "h2-l23-b04",
+      "zh": "门开着，你进来吧。",
+      "words": [
+        "门|men2",
+        "开|kai1",
+        "着|zhe5",
+        "你|ni3",
+        "进来|jin4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "men2/kai1/zhe5 , ni3/jin4 lai5/ba5 .",
+      "de": "Die Tür ist offen, komm herein."
+    },
+    {
+      "id": "h2-l23-b05",
+      "zh": "保罗的女儿很喜欢画小狗。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "女儿|nv3 er2",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "画|hua4",
+        "小|xiao3",
+        "狗|gou3"
+      ],
+      "spoken": "bao3 luo2/de5/nv3 er2/hen2/xi3 huan5/hua4/xiao2/gou3 .",
+      "de": "Pauls Tochter malt sehr gern kleine Hunde."
+    },
+    {
+      "id": "h2-l23-b06",
+      "zh": "我不吃肉，给我一个鸡蛋吧。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "吃|chi1",
+        "肉|rou4",
+        "给|gei3",
+        "我|wo3",
+        "一|yi1",
+        "个|ge4",
+        "鸡蛋|ji1 dan4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/bu4/chi1/rou4 , gei2/wo3/yi2/ge5/ji1 dan4/ba5 .",
+      "de": "Ich esse kein Fleisch, gib mir doch ein Ei."
+    },
+    {
+      "id": "h2-l23-b07",
+      "zh": "椅子上坐着一个小女孩儿。",
+      "words": [
+        "椅子|yi3 zi5",
+        "上|shang4",
+        "坐|zuo4",
+        "着|zhe5",
+        "一|yi1",
+        "个|ge4",
+        "小|xiao3",
+        "女孩儿|nv3 hai2 r5"
+      ],
+      "spoken": "yi3 zi5/shang5/zuo4/zhe5/yi2/ge5/xiao2/nv3 hai2 r5 .",
+      "de": "Auf dem Stuhl sitzt ein kleines Mädchen."
+    },
+    {
+      "id": "h2-l23-b08",
+      "zh": "超市门口站着很多人。",
+      "words": [
+        "超市|chao1 shi4",
+        "门口|men2 kou3",
+        "站|zhan4",
+        "着|zhe5",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2"
+      ],
+      "spoken": "chao1 shi4/men2 kou3/zhan4/zhe5/hen3/duo1/ren2 .",
+      "de": "Vor dem Supermarkt stehen viele Leute."
+    },
+    {
+      "id": "h2-l23-b09",
+      "zh": "妹妹在画画，别跟她说话。",
+      "words": [
+        "妹妹|mei4 mei5",
+        "在|zai4",
+        "画|hua4",
+        "画|hua4",
+        "别|bie2",
+        "跟|gen1",
+        "她|ta1",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "mei4 mei5/zai4/hua4/hua4 , bie2/gen1/ta1/shuo1 hua4 .",
+      "de": "Meine Schwester malt gerade, sprich nicht mit ihr."
+    },
+    {
+      "id": "h2-l23-b10",
+      "zh": "我的杯子上画着一只猫。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "杯子|bei1 zi5",
+        "上|shang4",
+        "画|hua4",
+        "着|zhe5",
+        "一|yi1",
+        "只|zhi1",
+        "猫|mao1"
+      ],
+      "spoken": "wo3/de5/bei1 zi5/shang5/hua4/zhe5/yi4/zhi1/mao1 .",
+      "de": "Auf meiner Tasse ist eine Katze gemalt."
+    },
+    {
       "id": "h2-l24-s01",
       "zh": "爸爸还没回来。",
       "words": [
@@ -12140,6 +16300,183 @@
       "spoken": "hui2 lai5/de5/shi2 hou5 , yi3 jing1/shi2/yi1/dian3/duo1/le5 .",
       "de": "Als wir zurückkamen, war es schon nach elf.",
       "of": "h2-l24-s04"
+    },
+    {
+      "id": "h2-l24-b01",
+      "zh": "保罗九点回来，你在这儿等一下吧。",
+      "words": [
+        "保罗|bao3 luo2",
+        "九|jiu3",
+        "点|dian3",
+        "回来|hui2 lai2",
+        "你|ni3",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "等|deng3",
+        "一下|yi2 xia4",
+        "吧|ba5"
+      ],
+      "spoken": "bao3 luo2/jiu2/dian3/hui2 lai5 , ni3/zai4/zhe4 r5/deng3/yi2 xia4/ba5 .",
+      "de": "Paul kommt um neun zurück, warte hier kurz.",
+      "alt": [
+        "九点保罗回来，你在这儿等一下吧。"
+      ]
+    },
+    {
+      "id": "h2-l24-b02",
+      "zh": "我们坐地铁回去吧，出租车太贵了。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "回去|hui2 qu4",
+        "吧|ba5",
+        "出租车|chu1 zu1 che1",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/zuo4/di4 tie3/hui2 qu5/ba5 , chu1 zu1 che1/tai4/gui4/le5 .",
+      "de": "Fahren wir mit der U-Bahn zurück, das Taxi ist zu teuer."
+    },
+    {
+      "id": "h2-l24-b03",
+      "zh": "王老师笑着说：你们都考得很好。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "笑|xiao4",
+        "着|zhe5",
+        "说|shuo1",
+        "你们|ni3 men5",
+        "都|dou1",
+        "考|kao3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "wang2/lao3 shi1/xiao4/zhe5/shuo1 : ni3 men5/dou1/kao3/de5/hen2/hao3 .",
+      "de": "Herr Wang sagt lächelnd: Ihr habt alle sehr gut abgeschnitten."
+    },
+    {
+      "id": "h2-l24-b04",
+      "zh": "孩子们正看着电视呢，不想吃饭。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "正|zheng4",
+        "看|kan4",
+        "着|zhe5",
+        "电视|dian4 shi4",
+        "呢|ne5",
+        "不|bu4",
+        "想|xiang3",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "hai2 zi5/men5/zheng4/kan4/zhe5/dian4 shi4/ne5 , bu4/xiang3/chi1/fan4 .",
+      "de": "Die Kinder sehen gerade fern und wollen nicht essen."
+    },
+    {
+      "id": "h2-l24-b05",
+      "zh": "九月一号开学，我妹妹很高兴。",
+      "words": [
+        "九|jiu3",
+        "月|yue4",
+        "一|yi1",
+        "号|hao4",
+        "开学|kai1 xue2",
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "jiu3/yue4/yi1/hao4/kai1 xue2 , wo3/mei4 mei5/hen3/gao1 xing4 .",
+      "de": "Am ersten September beginnt die Schule, meine Schwester freut sich sehr."
+    },
+    {
+      "id": "h2-l24-b06",
+      "zh": "开学了，学校里人很多。",
+      "words": [
+        "开学|kai1 xue2",
+        "了|le5",
+        "学校|xue2 xiao4",
+        "里|li3",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "kai1 xue2/le5 , xue2 xiao4/li5/ren2/hen3/duo1 .",
+      "de": "Das Semester hat begonnen, an der Uni sind viele Leute."
+    },
+    {
+      "id": "h2-l24-b07",
+      "zh": "她高高兴兴地跟朋友们去跳舞了。",
+      "words": [
+        "她|ta1",
+        "高高兴兴|gao1 gao1 xing4 xing4",
+        "地|de5",
+        "跟|gen1",
+        "朋友|peng2 you5",
+        "们|men5",
+        "去|qu4",
+        "跳舞|tiao4 wu3",
+        "了|le5"
+      ],
+      "spoken": "ta1/gao1 gao1 xing4 xing4/de5/gen1/peng2 you5/men5/qu4/tiao4 wu3/le5 .",
+      "de": "Sie ist fröhlich mit ihren Freunden tanzen gegangen."
+    },
+    {
+      "id": "h2-l24-b08",
+      "zh": "请慢慢地写，别写错了。",
+      "words": [
+        "请|qing3",
+        "慢慢|man4 man4",
+        "地|de5",
+        "写|xie3",
+        "别|bie2",
+        "写|xie3",
+        "错|cuo4",
+        "了|le5"
+      ],
+      "spoken": "qing3/man4 man4/de5/xie3 , bie2/xie3/cuo4/le5 .",
+      "de": "Schreib bitte langsam und schreib nichts falsch."
+    },
+    {
+      "id": "h2-l24-b09",
+      "zh": "他唱得很好，大家高兴地听着。",
+      "words": [
+        "他|ta1",
+        "唱|chang4",
+        "得|de5",
+        "很|hen3",
+        "好|hao3",
+        "大家|da4 jia1",
+        "高兴|gao1 xing4",
+        "地|de5",
+        "听|ting1",
+        "着|zhe5"
+      ],
+      "spoken": "ta1/chang4/de5/hen2/hao3 , da4 jia1/gao1 xing4/de5/ting1/zhe5 .",
+      "de": "Er singt sehr gut, und alle hören fröhlich zu."
+    },
+    {
+      "id": "h2-l24-b10",
+      "zh": "妈妈笑着说，我回来得太晚了。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "笑|xiao4",
+        "着|zhe5",
+        "说|shuo1",
+        "我|wo3",
+        "回来|hui2 lai2",
+        "得|de5",
+        "太|tai4",
+        "晚|wan3",
+        "了|le5"
+      ],
+      "spoken": "ma1 ma5/xiao4/zhe5/shuo1 , wo3/hui2 lai5/de5/tai4/wan3/le5 .",
+      "de": "Mama sagt lachend, dass ich zu spät zurückgekommen bin."
     },
     {
       "id": "h2-l25-s01",
@@ -12737,6 +17074,180 @@
       "spoken": "fei1 ji1/wan3/le5/ban4/ge5/xiao3 shi2 .",
       "de": "Das Flugzeug hat eine halbe Stunde Verspätung.",
       "of": "h2-l25-s28"
+    },
+    {
+      "id": "h2-l25-b01",
+      "zh": "机场离我们学校很远，坐地铁要一个多小时。",
+      "words": [
+        "机场|ji1 chang3",
+        "离|li2",
+        "我们|wo3 men5",
+        "学校|xue2 xiao4",
+        "很|hen3",
+        "远|yuan3",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "多|duo1",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "ji1 chang3/li2/wo3 men5/xue2 xiao4/hen2/yuan3 , zuo4/di4 tie3/yao4/yi2/ge5/duo1/xiao3 shi2 .",
+      "de": "Der Flughafen ist weit von unserer Uni, mit der U-Bahn braucht man über eine Stunde."
+    },
+    {
+      "id": "h2-l25-b02",
+      "zh": "别告诉妈妈我感冒了。",
+      "words": [
+        "别|bie2",
+        "告诉|gao4 su5",
+        "妈妈|ma1 ma5",
+        "我|wo3",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "bie2/gao4 su5/ma1 ma5/wo2/gan3 mao4/le5 .",
+      "de": "Sag Mama nicht, dass ich erkältet bin."
+    },
+    {
+      "id": "h2-l25-b03",
+      "zh": "昨天我睡了十个小时，今天不累了。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "我|wo3",
+        "睡|shui4",
+        "了|le5",
+        "十|shi2",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "今天|jin1 tian1",
+        "不|bu4",
+        "累|lei4",
+        "了|le5"
+      ],
+      "spoken": "zuo2 tian1/wo3/shui4/le5/shi2/ge5/xiao3 shi2 , jin1 tian1/bu2/lei4/le5 .",
+      "de": "Gestern habe ich zehn Stunden geschlafen, heute bin ich nicht mehr müde.",
+      "alt": [
+        "我昨天睡了十个小时，今天不累了。"
+      ]
+    },
+    {
+      "id": "h2-l25-b04",
+      "zh": "这周浩然每天工作十二个小时。",
+      "words": [
+        "这|zhe4",
+        "周|zhou1",
+        "浩然|hao4 ran2",
+        "每|mei3",
+        "天|tian1",
+        "工作|gong1 zuo4",
+        "十|shi2",
+        "二|er4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "zhe4/zhou1/hao4 ran2/mei3/tian1/gong1 zuo4/shi2/er4/ge5/xiao3 shi2 .",
+      "de": "Diese Woche arbeitet Haoran jeden Tag zwölf Stunden."
+    },
+    {
+      "id": "h2-l25-b05",
+      "zh": "今天阴天，我不想出去跑步。",
+      "words": [
+        "今天|jin1 tian1",
+        "阴|yin1",
+        "天|tian1",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "出去|chu1 qu4",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "jin1 tian1/yin1/tian1 , wo3/bu4/xiang3/chu1 qu5/pao3 bu4 .",
+      "de": "Heute ist es bewölkt, ich will nicht laufen gehen."
+    },
+    {
+      "id": "h2-l25-b06",
+      "zh": "汉堡经常下雨，晴天不多。",
+      "words": [
+        "汉堡|han4 bao3",
+        "经常|jing1 chang2",
+        "下雨|xia4 yu3",
+        "晴|qing2",
+        "天|tian1",
+        "不|bu4",
+        "多|duo1"
+      ],
+      "spoken": "han4 bao3/jing1 chang2/xia4 yu3 , qing2/tian1/bu4/duo1 .",
+      "de": "In Hamburg regnet es oft, sonnige Tage gibt es nicht viele."
+    },
+    {
+      "id": "h2-l25-b07",
+      "zh": "我一到家就给你打电话。",
+      "words": [
+        "我|wo3",
+        "一|yi1",
+        "到|dao4",
+        "家|jia1",
+        "就|jiu4",
+        "给|gei3",
+        "你|ni3",
+        "打电话|da3 dian4 hua4"
+      ],
+      "spoken": "wo3/yi2/dao4/jia1/jiu4/gei2/ni2/da3 dian4 hua4 .",
+      "de": "Sobald ich zu Hause bin, rufe ich dich an."
+    },
+    {
+      "id": "h2-l25-b08",
+      "zh": "他是外国人，但汉语说得非常好。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "外国|wai4 guo2",
+        "人|ren2",
+        "但|dan4",
+        "汉语|han4 yu3",
+        "说|shuo1",
+        "得|de5",
+        "非常|fei1 chang2",
+        "好|hao3"
+      ],
+      "spoken": "ta1/shi4/wai4 guo2/ren2 , dan4/han4 yu3/shuo1/de5/fei1 chang2/hao3 .",
+      "de": "Er ist Ausländer, spricht aber hervorragend Chinesisch."
+    },
+    {
+      "id": "h2-l25-b09",
+      "zh": "爸爸一上飞机就睡觉了。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "一|yi1",
+        "上|shang4",
+        "飞机|fei1 ji1",
+        "就|jiu4",
+        "睡觉|shui4 jiao4",
+        "了|le5"
+      ],
+      "spoken": "ba4 ba5/yi2/shang4/fei1 ji1/jiu4/shui4 jiao4/le5 .",
+      "de": "Papa ist eingeschlafen, sobald er im Flugzeug saß."
+    },
+    {
+      "id": "h2-l25-b10",
+      "zh": "我等了你半个小时，你去哪儿了？",
+      "words": [
+        "我|wo3",
+        "等|deng3",
+        "了|le5",
+        "你|ni3",
+        "半|ban4",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "你|ni3",
+        "去|qu4",
+        "哪儿|na3 r5",
+        "了|le5"
+      ],
+      "spoken": "wo2/deng3/le5/ni3/ban4/ge5/xiao3 shi2 , ni3/qu4/na3 r5/le5 ?",
+      "de": "Ich habe eine halbe Stunde auf dich gewartet, wo warst du?"
     },
     {
       "id": "h2-l26-s01",
@@ -13351,6 +17862,184 @@
       "of": "h2-l26-s28"
     },
     {
+      "id": "h2-l26-b01",
+      "zh": "护照别忘了，在你的包里。",
+      "words": [
+        "护照|hu4 zhao4",
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "在|zai4",
+        "你|ni3",
+        "的|de5",
+        "包|bao1",
+        "里|li3"
+      ],
+      "spoken": "hu4 zhao4/bie2/wang4/le5 , zai4/ni3/de5/bao1/li5 .",
+      "de": "Vergiss den Pass nicht, er ist in deiner Tasche."
+    },
+    {
+      "id": "h2-l26-b02",
+      "zh": "我们打车去吧，地铁站太远了。",
+      "words": [
+        "我们|wo3 men5",
+        "打车|da3 che1",
+        "去|qu4",
+        "吧|ba5",
+        "地铁|di4 tie3",
+        "站|zhan4",
+        "太|tai4",
+        "远|yuan3",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/da3 che1/qu4/ba5 , di4 tie3/zhan4/tai4/yuan3/le5 .",
+      "de": "Nehmen wir ein Taxi, die U-Bahn-Station ist zu weit."
+    },
+    {
+      "id": "h2-l26-b03",
+      "zh": "这件衣服是在网上买的吗？",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "是|shi4",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4/jian4/yi1 fu5/shi4/zai4/wang3 shang5/mai3/de5/ma5 ?",
+      "de": "Hast du das Kleidungsstück im Netz gekauft?"
+    },
+    {
+      "id": "h2-l26-b04",
+      "zh": "你是什么时候来北京的？去年九月。",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "来|lai2",
+        "北京|bei3 jing1",
+        "的|de5",
+        "去年|qu4 nian2",
+        "九|jiu3",
+        "月|yue4"
+      ],
+      "spoken": "ni3/shi4/shen2 me5/shi2 hou5/lai2/bei3 jing1/de5 ? qu4 nian2/jiu3/yue4 .",
+      "de": "Wann bist du nach Peking gekommen? Letzten September."
+    },
+    {
+      "id": "h2-l26-b05",
+      "zh": "我给你介绍一下，这是我哥哥。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "你|ni3",
+        "介绍|jie4 shao4",
+        "一下|yi2 xia4",
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "哥哥|ge1 ge5"
+      ],
+      "spoken": "wo2/gei2/ni3/jie4 shao4/yi2 xia4 , zhe4/shi4/wo3/ge1 ge5 .",
+      "de": "Ich stelle dir mal vor: Das ist mein Bruder."
+    },
+    {
+      "id": "h2-l26-b06",
+      "zh": "我想问你一件事情。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "问|wen4",
+        "你|ni3",
+        "一|yi1",
+        "件|jian4",
+        "事情|shi4 qing5"
+      ],
+      "spoken": "wo2/xiang3/wen4/ni3/yi2/jian4/shi4 qing5 .",
+      "de": "Ich möchte dich etwas fragen."
+    },
+    {
+      "id": "h2-l26-b07",
+      "zh": "这位是李医生，她跟保罗都在这家医院工作。",
+      "words": [
+        "这|zhe4",
+        "位|wei4",
+        "是|shi4",
+        "李|li3",
+        "医生|yi1 sheng1",
+        "她|ta1",
+        "跟|gen1",
+        "保罗|bao3 luo2",
+        "都|dou1",
+        "在|zai4",
+        "这|zhe4",
+        "家|jia1",
+        "医院|yi1 yuan4",
+        "工作|gong1 zuo4"
+      ],
+      "spoken": "zhe4/wei4/shi4/li3/yi1 sheng1 , ta1/gen1/bao3 luo2/dou1/zai4/zhe4/jia1/yi1 yuan4/gong1 zuo4 .",
+      "de": "Das ist Doktor Li, sie und Paul arbeiten beide in diesem Krankenhaus."
+    },
+    {
+      "id": "h2-l26-b08",
+      "zh": "我们要一间大一点儿的房间。",
+      "words": [
+        "我们|wo3 men5",
+        "要|yao4",
+        "一|yi1",
+        "间|jian1",
+        "大|da4",
+        "一点儿|yi4 dian3 r5",
+        "的|de5",
+        "房间|fang2 jian1"
+      ],
+      "spoken": "wo3 men5/yao4/yi4/jian1/da4/yi4 dian3 r5/de5/fang2 jian1 .",
+      "de": "Wir möchten ein etwas größeres Zimmer."
+    },
+    {
+      "id": "h2-l26-b09",
+      "zh": "这间教室太小了，我们班有二十名学生。",
+      "words": [
+        "这|zhe4",
+        "间|jian1",
+        "教室|jiao4 shi4",
+        "太|tai4",
+        "小|xiao3",
+        "了|le5",
+        "我们|wo3 men5",
+        "班|ban1",
+        "有|you3",
+        "二|er4",
+        "十|shi2",
+        "名|ming2",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "zhe4/jian1/jiao4 shi4/tai4/xiao3/le5 , wo3 men5/ban1/you3/er4/shi2/ming2/xue2 sheng1 .",
+      "de": "Dieses Klassenzimmer ist zu klein, unsere Klasse hat zwanzig Studenten."
+    },
+    {
+      "id": "h2-l26-b10",
+      "zh": "这件事情是谁告诉你的？是浩然。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事情|shi4 qing5",
+        "是|shi4",
+        "谁|shei2",
+        "告诉|gao4 su5",
+        "你|ni3",
+        "的|de5",
+        "是|shi4",
+        "浩然|hao4 ran2"
+      ],
+      "spoken": "zhe4/jian4/shi4 qing5/shi4/shei2/gao4 su5/ni3/de5 ? shi4/hao4 ran2 .",
+      "de": "Wer hat dir das erzählt? Haoran."
+    },
+    {
       "id": "h2-l27-s01",
       "zh": "今天我们去长城。",
       "words": [
@@ -13888,6 +18577,183 @@
       "spoken": "ma1 ma5/shuo1 , ta1/hai2/xiang3/zai4/lai2/yi2/ci4 .",
       "de": "Mama sagt, sie möchte noch einmal kommen.",
       "of": "h2-l27-s27"
+    },
+    {
+      "id": "h2-l27-b01",
+      "zh": "门票不贵，学生五十块。",
+      "words": [
+        "门票|men2 piao4",
+        "不|bu4",
+        "贵|gui4",
+        "学生|xue2 sheng1",
+        "五|wu3",
+        "十|shi2",
+        "块|kuai4"
+      ],
+      "spoken": "men2 piao4/bu2/gui4 , xue2 sheng1/wu3/shi2/kuai4 .",
+      "de": "Der Eintritt ist nicht teuer, für Studenten fünfzig Yuan."
+    },
+    {
+      "id": "h2-l27-b02",
+      "zh": "我们去旅游的时候，小狗在爷爷家。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "旅游|lv3 you2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "小|xiao3",
+        "狗|gou3",
+        "在|zai4",
+        "爷爷|ye2 ye5",
+        "家|jia1"
+      ],
+      "spoken": "wo3 men5/qu4/lv3 you2/de5/shi2 hou5 , xiao2/gou3/zai4/ye2 ye5/jia1 .",
+      "de": "Wenn wir verreisen, ist der kleine Hund bei Opa."
+    },
+    {
+      "id": "h2-l27-b03",
+      "zh": "我去过一次浩然的公司，很大。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "过|guo5",
+        "一|yi1",
+        "次|ci4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "公司|gong1 si1",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "wo3/qu4/guo5/yi2/ci4/hao4 ran2/de5/gong1 si1 , hen3/da4 .",
+      "de": "Ich war einmal in Haorans Firma, sie ist sehr groß."
+    },
+    {
+      "id": "h2-l27-b04",
+      "zh": "欣怡没去过德国，她去过一次日本。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "没|mei2",
+        "去|qu4",
+        "过|guo5",
+        "德国|de2 guo2",
+        "她|ta1",
+        "去|qu4",
+        "过|guo5",
+        "一|yi1",
+        "次|ci4",
+        "日本|ri4 ben3"
+      ],
+      "spoken": "xin1 yi2/mei2/qu4/guo5/de2 guo2 , ta1/qu4/guo5/yi2/ci4/ri4 ben3 .",
+      "de": "Xinyi war noch nie in Deutschland, aber einmal in Japan."
+    },
+    {
+      "id": "h2-l27-b05",
+      "zh": "浩然没出过国，他想去汉堡看看。",
+      "words": [
+        "浩然|hao4 ran2",
+        "没|mei2",
+        "出|chu1|出国",
+        "过|guo5",
+        "国|guo2|出国",
+        "他|ta1",
+        "想|xiang3",
+        "去|qu4",
+        "汉堡|han4 bao3",
+        "看看|kan4 kan5"
+      ],
+      "spoken": "hao4 ran2/mei2/chu1/guo5/guo2 , ta1/xiang3/qu4/han4 bao3/kan4 kan5 .",
+      "de": "Haoran war noch nie im Ausland, er möchte sich mal Hamburg ansehen."
+    },
+    {
+      "id": "h2-l27-b06",
+      "zh": "出国的时候，别忘了你的护照。",
+      "words": [
+        "出国|chu1 guo2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "你|ni3",
+        "的|de5",
+        "护照|hu4 zhao4"
+      ],
+      "spoken": "chu1 guo2/de5/shi2 hou5 , bie2/wang4/le5/ni3/de5/hu4 zhao4 .",
+      "de": "Wenn du ins Ausland reist, vergiss deinen Pass nicht."
+    },
+    {
+      "id": "h2-l27-b07",
+      "zh": "欣怡从小喜欢唱歌，她唱得非常好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "从小|cong2 xiao3",
+        "喜欢|xi3 huan5",
+        "唱|chang4",
+        "歌|ge1",
+        "她|ta1",
+        "唱|chang4",
+        "得|de5",
+        "非常|fei1 chang2",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/cong2 xiao2/xi3 huan5/chang4/ge1 , ta1/chang4/de5/fei1 chang2/hao3 .",
+      "de": "Xinyi singt seit ihrer Kindheit gern, und sie singt hervorragend."
+    },
+    {
+      "id": "h2-l27-b08",
+      "zh": "你小时候爱吃什么？我爱吃饺子。",
+      "words": [
+        "你|ni3",
+        "小时候|xiao3 shi2 hou5",
+        "爱|ai4",
+        "吃|chi1",
+        "什么|shen2 me5",
+        "我|wo3",
+        "爱|ai4",
+        "吃|chi1",
+        "饺子|jiao3 zi5"
+      ],
+      "spoken": "ni2/xiao3 shi2 hou5/ai4/chi1/shen2 me5 ? wo3/ai4/chi1/jiao3 zi5 .",
+      "de": "Was hast du als Kind gern gegessen? Jiaozi."
+    },
+    {
+      "id": "h2-l27-b09",
+      "zh": "我去过三次长城，每次都很累。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "过|guo5",
+        "三|san1",
+        "次|ci4",
+        "长城|chang2 cheng2",
+        "每|mei3",
+        "次|ci4",
+        "都|dou1",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "wo3/qu4/guo5/san1/ci4/chang2 cheng2 , mei3/ci4/dou1/hen3/lei4 .",
+      "de": "Ich war dreimal auf der Großen Mauer, und jedes Mal war ich sehr müde."
+    },
+    {
+      "id": "h2-l27-b10",
+      "zh": "他们一家人每年出国旅游一次。",
+      "words": [
+        "他们|ta1 men5",
+        "一|yi1",
+        "家|jia1",
+        "人|ren2",
+        "每|mei3",
+        "年|nian2",
+        "出国|chu1 guo2",
+        "旅游|lv3 you2",
+        "一|yi1",
+        "次|ci4"
+      ],
+      "spoken": "ta1 men5/yi4/jia1/ren2/mei3/nian2/chu1 guo2/lv3 you2/yi2/ci4 .",
+      "de": "Die Familie verreist jedes Jahr einmal ins Ausland."
     },
     {
       "id": "h2-l27a-s01",
@@ -14627,6 +19493,194 @@
       "of": "h2-l27a-s35"
     },
     {
+      "id": "h2-l27a-b01",
+      "zh": "你去过长城吗？去过，去年去了一次。",
+      "words": [
+        "你|ni3",
+        "去|qu4",
+        "过|guo5",
+        "长城|chang2 cheng2",
+        "吗|ma5",
+        "去|qu4",
+        "过|guo5",
+        "去年|qu4 nian2",
+        "去|qu4",
+        "了|le5",
+        "一|yi1",
+        "次|ci4"
+      ],
+      "spoken": "ni3/qu4/guo5/chang2 cheng2/ma5 ? qu4/guo5 , qu4 nian2/qu4/le5/yi2/ci4 .",
+      "de": "Warst du schon auf der Großen Mauer? Ja, letztes Jahr war ich einmal dort."
+    },
+    {
+      "id": "h2-l27a-b02",
+      "zh": "昨天我去了那家酒店，但他们已经走了。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "我|wo3",
+        "去|qu4",
+        "了|le5",
+        "那|na4",
+        "家|jia1",
+        "酒店|jiu3 dian4",
+        "但|dan4",
+        "他们|ta1 men5",
+        "已经|yi3 jing1",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "zuo2 tian1/wo3/qu4/le5/na4/jia1/jiu3 dian4 , dan4/ta1 men5/yi3 jing1/zou3/le5 .",
+      "de": "Gestern war ich in dem Hotel, aber sie waren schon weg.",
+      "alt": [
+        "我昨天去了那家酒店，但他们已经走了。"
+      ]
+    },
+    {
+      "id": "h2-l27a-b03",
+      "zh": "我妹妹十六岁，还没坐过飞机。",
+      "words": [
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "十|shi2",
+        "六|liu4",
+        "岁|sui4",
+        "还|hai2",
+        "没|mei2",
+        "坐|zuo4",
+        "过|guo5",
+        "飞机|fei1 ji1"
+      ],
+      "spoken": "wo3/mei4 mei5/shi2/liu4/sui4 , hai2/mei2/zuo4/guo5/fei1 ji1 .",
+      "de": "Meine Schwester ist sechzehn und ist noch nie geflogen."
+    },
+    {
+      "id": "h2-l27a-b04",
+      "zh": "我哥哥是在网上买的机票，很便宜。",
+      "words": [
+        "我|wo3",
+        "哥哥|ge1 ge5",
+        "是|shi4",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3",
+        "的|de5",
+        "机票|ji1 piao4",
+        "很|hen3",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "wo3/ge1 ge5/shi4/zai4/wang3 shang5/mai3/de5/ji1 piao4 , hen3/pian2 yi5 .",
+      "de": "Mein Bruder hat das Flugticket im Netz gekauft, es war sehr billig."
+    },
+    {
+      "id": "h2-l27a-b05",
+      "zh": "这两周我们每天都出去玩，太累了！",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "周|zhou1",
+        "我们|wo3 men5",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "出去|chu1 qu4",
+        "玩|wan2",
+        "太|tai4",
+        "累|lei4",
+        "了|le5"
+      ],
+      "spoken": "zhe4/liang3/zhou1/wo3 men5/mei3/tian1/dou1/chu1 qu5/wan2 , tai4/lei4/le5 !",
+      "de": "Diese zwei Wochen waren wir jeden Tag unterwegs, so anstrengend!"
+    },
+    {
+      "id": "h2-l27a-b06",
+      "zh": "爸爸一看见长城就说：太长了！",
+      "words": [
+        "爸爸|ba4 ba5",
+        "一|yi1",
+        "看见|kan4 jian4",
+        "长城|chang2 cheng2",
+        "就|jiu4",
+        "说|shuo1",
+        "太|tai4",
+        "长|chang2",
+        "了|le5"
+      ],
+      "spoken": "ba4 ba5/yi2/kan4 jian4/chang2 cheng2/jiu4/shuo1 : tai4/chang2/le5 !",
+      "de": "Sobald Papa die Große Mauer sah, sagte er: Die ist ja viel zu lang!"
+    },
+    {
+      "id": "h2-l27a-b07",
+      "zh": "妈妈第一次吃饺子，吃了二十个。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "吃|chi1",
+        "饺子|jiao3 zi5",
+        "吃|chi1",
+        "了|le5",
+        "二|er4",
+        "十|shi2",
+        "个|ge4"
+      ],
+      "spoken": "ma1 ma5/di4/yi1/ci4/chi1/jiao3 zi5 , chi1/le5/er4/shi2/ge5 .",
+      "de": "Mama hat zum ersten Mal Jiaozi gegessen: zwanzig Stück."
+    },
+    {
+      "id": "h2-l27a-b08",
+      "zh": "哥哥说，北京的地铁比柏林的新多了。",
+      "words": [
+        "哥哥|ge1 ge5",
+        "说|shuo1",
+        "北京|bei3 jing1",
+        "的|de5",
+        "地铁|di4 tie3",
+        "比|bi3",
+        "柏林|bo2 lin2",
+        "的|de5",
+        "新|xin1",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "ge1 ge5/shuo1 , bei3 jing1/de5/di4 tie2/bi3/bo2 lin2/de5/xin1/duo1/le5 .",
+      "de": "Mein Bruder sagt, die U-Bahn in Peking ist viel neuer als die in Berlin."
+    },
+    {
+      "id": "h2-l27a-b09",
+      "zh": "浩然问我：汉堡有包子吗？",
+      "words": [
+        "浩然|hao4 ran2",
+        "问|wen4",
+        "我|wo3",
+        "汉堡|han4 bao3",
+        "有|you3",
+        "包子|bao1 zi5",
+        "吗|ma5"
+      ],
+      "spoken": "hao4 ran2/wen4/wo3 : han4 bao2/you3/bao1 zi5/ma5 ?",
+      "de": "Haoran fragt mich: Gibt es in Hamburg Baozi?"
+    },
+    {
+      "id": "h2-l27a-b10",
+      "zh": "我们在北京玩了两周，明年还想来。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "玩|wan2",
+        "了|le5",
+        "两|liang3",
+        "周|zhou1",
+        "明年|ming2 nian2",
+        "还|hai2",
+        "想|xiang3",
+        "来|lai2"
+      ],
+      "spoken": "wo3 men5/zai4/bei3 jing1/wan2/le5/liang3/zhou1 , ming2 nian2/hai2/xiang3/lai2 .",
+      "de": "Wir haben zwei Wochen in Peking verbracht und wollen nächstes Jahr wieder kommen."
+    },
+    {
       "id": "h2-l28-s01",
       "zh": "星期六是丽娜的生日。",
       "words": [
@@ -15138,6 +20192,186 @@
       "de": "Am Sonntag hat meine Mutter Geburtstag.",
       "lit": "Sonntag ist der Geburtstag meiner Mutter.",
       "of": "h2-l28-s01"
+    },
+    {
+      "id": "h2-l28-b01",
+      "zh": "妈妈的生日快要到了，我想给她买一块手表。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "的|de5",
+        "生日|sheng1 ri4",
+        "快要|kuai4 yao4",
+        "到|dao4",
+        "了|le5",
+        "我|wo3",
+        "想|xiang3",
+        "给|gei3",
+        "她|ta1",
+        "买|mai3",
+        "一|yi1",
+        "块|kuai4",
+        "手表|shou3 biao3"
+      ],
+      "spoken": "ma1 ma5/de5/sheng1 ri4/kuai4 yao4/dao4/le5 , wo2/xiang2/gei3/ta1/mai3/yi2/kuai4/shou2 biao3 .",
+      "de": "Mamas Geburtstag ist bald, ich möchte ihr eine Uhr kaufen."
+    },
+    {
+      "id": "h2-l28-b02",
+      "zh": "你帮我拿一下这个包，好吗？",
+      "words": [
+        "你|ni3",
+        "帮|bang1",
+        "我|wo3",
+        "拿|na2",
+        "一下|yi2 xia4",
+        "这个|zhe4 ge5",
+        "包|bao1",
+        "好|hao3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/bang1/wo3/na2/yi2 xia4/zhe4 ge5/bao1 , hao3/ma5 ?",
+      "de": "Kannst du mal kurz diese Tasche für mich halten?"
+    },
+    {
+      "id": "h2-l28-b03",
+      "zh": "我想帮妈妈做饭，但是她不让我帮。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "帮|bang1",
+        "妈妈|ma1 ma5",
+        "做饭|zuo4 fan4",
+        "但是|dan4 shi4",
+        "她|ta1",
+        "不|bu4",
+        "让|rang4",
+        "我|wo3",
+        "帮|bang1"
+      ],
+      "spoken": "wo2/xiang3/bang1/ma1 ma5/zuo4 fan4 , dan4 shi4/ta1/bu2/rang4/wo3/bang1 .",
+      "de": "Ich möchte Mama beim Kochen helfen, aber sie lässt mich nicht."
+    },
+    {
+      "id": "h2-l28-b04",
+      "zh": "浩然过生日的时候，他的猫也吃了蛋糕。",
+      "words": [
+        "浩然|hao4 ran2",
+        "过|guo4",
+        "生日|sheng1 ri4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "他|ta1",
+        "的|de5",
+        "猫|mao1",
+        "也|ye3",
+        "吃|chi1",
+        "了|le5",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "hao4 ran2/guo4/sheng1 ri4/de5/shi2 hou5 , ta1/de5/mao1/ye3/chi1/le5/dan4 gao1 .",
+      "de": "Als Haoran Geburtstag gefeiert hat, hat seine Katze auch Kuchen gegessen."
+    },
+    {
+      "id": "h2-l28-b05",
+      "zh": "我很喜欢王老师教的汉语课。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "教|jiao1",
+        "的|de5",
+        "汉语|han4 yu3",
+        "课|ke4"
+      ],
+      "spoken": "wo2/hen2/xi3 huan5/wang2/lao3 shi1/jiao1/de5/han4 yu3/ke4 .",
+      "de": "Ich mag den Chinesischunterricht, den Herr Wang gibt, sehr."
+    },
+    {
+      "id": "h2-l28-b06",
+      "zh": "昨天给你打电话的人是谁？",
+      "words": [
+        "昨天|zuo2 tian1",
+        "给|gei3",
+        "你|ni3",
+        "打电话|da3 dian4 hua4",
+        "的|de5",
+        "人|ren2",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "zuo2 tian1/gei2/ni2/da3 dian4 hua4/de5/ren2/shi4/shei2 ?",
+      "de": "Wer war das, der dich gestern angerufen hat?"
+    },
+    {
+      "id": "h2-l28-b07",
+      "zh": "我们学校有很多会说德语的学生。",
+      "words": [
+        "我们|wo3 men5",
+        "学校|xue2 xiao4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "会|hui4",
+        "说|shuo1",
+        "德语|de2 yu3",
+        "的|de5",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "wo3 men5/xue2 xiao4/you2/hen3/duo1/hui4/shuo1/de2 yu3/de5/xue2 sheng1 .",
+      "de": "An unserer Uni gibt es viele Studenten, die Deutsch sprechen können."
+    },
+    {
+      "id": "h2-l28-b08",
+      "zh": "你买的蛋糕真漂亮，是在哪儿买的？",
+      "words": [
+        "你|ni3",
+        "买|mai3",
+        "的|de5",
+        "蛋糕|dan4 gao1",
+        "真|zhen1",
+        "漂亮|piao4 liang5",
+        "是|shi4",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "买|mai3",
+        "的|de5"
+      ],
+      "spoken": "ni2/mai3/de5/dan4 gao1/zhen1/piao4 liang5 , shi4/zai4/na2 r5/mai3/de5 ?",
+      "de": "Der Kuchen, den du gekauft hast, ist wirklich schön, wo hast du ihn gekauft?"
+    },
+    {
+      "id": "h2-l28-b09",
+      "zh": "帮我的人很多，我很高兴。",
+      "words": [
+        "帮|bang1",
+        "我|wo3",
+        "的|de5",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1",
+        "我|wo3",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "bang1/wo3/de5/ren2/hen3/duo1 , wo2/hen3/gao1 xing4 .",
+      "de": "Viele Leute helfen mir, ich freue mich sehr."
+    },
+    {
+      "id": "h2-l28-b10",
+      "zh": "欣怡做的菜我都喜欢。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "做|zuo4",
+        "的|de5",
+        "菜|cai4",
+        "我|wo3",
+        "都|dou1",
+        "喜欢|xi3 huan5"
+      ],
+      "spoken": "xin1 yi2/zuo4/de5/cai4/wo3/dou1/xi3 huan5 .",
+      "de": "Alles, was Xinyi kocht, mag ich."
     },
     {
       "id": "h2-l29-s01",
@@ -15692,6 +20926,176 @@
       "of": "h2-l29-s28"
     },
     {
+      "id": "h2-l29-b01",
+      "zh": "我们在五楼，你们上来吧。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "五|wu3",
+        "楼|lou2",
+        "你们|ni3 men5",
+        "上来|shang4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zai4/wu3/lou2 , ni3 men5/shang4 lai5/ba5 .",
+      "de": "Wir sind im vierten Stock, kommt herauf."
+    },
+    {
+      "id": "h2-l29-b02",
+      "zh": "一只小猫跑进了我的房间。",
+      "words": [
+        "一|yi1",
+        "只|zhi1",
+        "小|xiao3",
+        "猫|mao1",
+        "跑|pao3",
+        "进|jin4",
+        "了|le5",
+        "我|wo3",
+        "的|de5",
+        "房间|fang2 jian1"
+      ],
+      "spoken": "yi4/zhi1/xiao3/mao1/pao3/jin4/le5/wo3/de5/fang2 jian1 .",
+      "de": "Eine kleine Katze ist in mein Zimmer gelaufen."
+    },
+    {
+      "id": "h2-l29-b03",
+      "zh": "妈妈从包里拿出一本书。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "从|cong2",
+        "包|bao1",
+        "里|li3",
+        "拿|na2",
+        "出|chu1",
+        "一|yi1",
+        "本|ben3",
+        "书|shu1"
+      ],
+      "spoken": "ma1 ma5/cong2/bao1/li5/na2/chu1/yi4/ben3/shu1 .",
+      "de": "Mama nimmt ein Buch aus der Tasche."
+    },
+    {
+      "id": "h2-l29-b04",
+      "zh": "外面太热了，孩子们不想下去玩。",
+      "words": [
+        "外面|wai4 mian4",
+        "太|tai4",
+        "热|re4",
+        "了|le5",
+        "孩子|hai2 zi5",
+        "们|men5",
+        "不|bu4",
+        "想|xiang3",
+        "下去|xia4 qu4",
+        "玩|wan2"
+      ],
+      "spoken": "wai4 mian5/tai4/re4/le5 , hai2 zi5/men5/bu4/xiang3/xia4 qu5/wan2 .",
+      "de": "Draußen ist es zu heiß, die Kinder wollen nicht runter zum Spielen."
+    },
+    {
+      "id": "h2-l29-b05",
+      "zh": "孩子们看见爸爸回来了，都跑过去。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "看见|kan4 jian4",
+        "爸爸|ba4 ba5",
+        "回来|hui2 lai2",
+        "了|le5",
+        "都|dou1",
+        "跑|pao3",
+        "过去|guo4 qu4"
+      ],
+      "spoken": "hai2 zi5/men5/kan4 jian4/ba4 ba5/hui2 lai5/le5 , dou1/pao3/guo4 qu5 .",
+      "de": "Die Kinder sehen, dass Papa zurück ist, und laufen alle zu ihm hin."
+    },
+    {
+      "id": "h2-l29-b06",
+      "zh": "早上六点，保罗已经起来了。",
+      "words": [
+        "早上|zao3 shang5",
+        "六|liu4",
+        "点|dian3",
+        "保罗|bao3 luo2",
+        "已经|yi3 jing1",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "zao3 shang5/liu4/dian3 , bao3 luo2/yi3 jing1/qi3 lai5/le5 .",
+      "de": "Um sechs Uhr morgens ist Paul schon auf."
+    },
+    {
+      "id": "h2-l29-b07",
+      "zh": "王老师走进来的时候，我们都站起来了。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "走|zou3",
+        "进来|jin4 lai2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "我们|wo3 men5",
+        "都|dou1",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "wang2/lao3 shi1/zou3/jin4 lai5/de5/shi2 hou5 , wo3 men5/dou1/zhan4/qi3 lai5/le5 .",
+      "de": "Als Herr Wang hereinkam, sind wir alle aufgestanden."
+    },
+    {
+      "id": "h2-l29-b08",
+      "zh": "他慢慢地站起来，笑着说谢谢。",
+      "words": [
+        "他|ta1",
+        "慢慢|man4 man4",
+        "地|de5",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "笑|xiao4",
+        "着|zhe5",
+        "说|shuo1",
+        "谢谢|xie4 xie5"
+      ],
+      "spoken": "ta1/man4 man4/de5/zhan4/qi3 lai5 , xiao4/zhe5/shuo1/xie4 xie5 .",
+      "de": "Er steht langsam auf und sagt lächelnd danke."
+    },
+    {
+      "id": "h2-l29-b09",
+      "zh": "浩然的猫从床上下来了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "猫|mao1",
+        "从|cong2",
+        "床|chuang2",
+        "上|shang4",
+        "下来|xia4 lai2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/mao1/cong2/chuang2/shang5/xia4 lai5/le5 .",
+      "de": "Haorans Katze ist vom Bett heruntergekommen."
+    },
+    {
+      "id": "h2-l29-b10",
+      "zh": "你过来一下，我给你看一个东西。",
+      "words": [
+        "你|ni3",
+        "过来|guo4 lai2",
+        "一下|yi2 xia4",
+        "我|wo3",
+        "给|gei3",
+        "你|ni3",
+        "看|kan4",
+        "一|yi1",
+        "个|ge4",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "ni3/guo4 lai5/yi2 xia4 , wo2/gei2/ni3/kan4/yi2/ge5/dong1 xi5 .",
+      "de": "Komm mal her, ich zeige dir etwas."
+    },
+    {
       "id": "h2-l30-s01",
       "zh": "春天来了，我们去公园玩吧。",
       "words": [
@@ -16042,6 +21446,143 @@
       "spoken": "wo3 men5/zai4/gong1 yuan2/li5/zou3/le5/liang3/ge5/xiao3 shi2 .",
       "de": "Wir sind zwei Stunden im Park spazieren gegangen.",
       "lit": "Wir sind im Park zwei Stunden gegangen."
+    },
+    {
+      "id": "h2-l30-b01",
+      "zh": "我希望你的感冒早一点儿好。",
+      "words": [
+        "我|wo3",
+        "希望|xi1 wang4",
+        "你|ni3",
+        "的|de5",
+        "感冒|gan3 mao4",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "好|hao3"
+      ],
+      "spoken": "wo3/xi1 wang4/ni3/de5/gan3 mao4/zao3/yi4 dian2 r5/hao3 .",
+      "de": "Ich hoffe, deine Erkältung wird bald besser."
+    },
+    {
+      "id": "h2-l30-b02",
+      "zh": "汉堡的春天经常下雨。",
+      "words": [
+        "汉堡|han4 bao3",
+        "的|de5",
+        "春天|chun1 tian1",
+        "经常|jing1 chang2",
+        "下雨|xia4 yu3"
+      ],
+      "spoken": "han4 bao3/de5/chun1 tian1/jing1 chang2/xia4 yu3 .",
+      "de": "Im Frühling regnet es in Hamburg oft."
+    },
+    {
+      "id": "h2-l30-b03",
+      "zh": "保罗经常在公园里跑步。",
+      "words": [
+        "保罗|bao3 luo2",
+        "经常|jing1 chang2",
+        "在|zai4",
+        "公园|gong1 yuan2",
+        "里|li3",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "bao3 luo2/jing1 chang2/zai4/gong1 yuan2/li5/pao3 bu4 .",
+      "de": "Paul läuft oft im Park."
+    },
+    {
+      "id": "h2-l30-b04",
+      "zh": "虽然浩然唱歌唱得不好，但是他很爱唱。",
+      "words": [
+        "虽然|sui1 ran2",
+        "浩然|hao4 ran2",
+        "唱|chang4",
+        "歌|ge1",
+        "唱|chang4",
+        "得|de5",
+        "不|bu4",
+        "好|hao3",
+        "但是|dan4 shi4",
+        "他|ta1",
+        "很|hen3",
+        "爱|ai4",
+        "唱|chang4"
+      ],
+      "spoken": "sui1 ran2/hao4 ran2/chang4/ge1/chang4/de5/bu4/hao3 , dan4 shi4/ta1/hen3/ai4/chang4 .",
+      "de": "Obwohl Haoran nicht gut singt, singt er sehr gern."
+    },
+    {
+      "id": "h2-l30-b05",
+      "zh": "虽然他是德国人，但是汉字写得比我好。",
+      "words": [
+        "虽然|sui1 ran2",
+        "他|ta1",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2",
+        "但是|dan4 shi4",
+        "汉字|han4 zi4",
+        "写|xie3",
+        "得|de5",
+        "比|bi3",
+        "我|wo3",
+        "好|hao3"
+      ],
+      "spoken": "sui1 ran2/ta1/shi4/de2 guo2/ren2 , dan4 shi4/han4 zi4/xie3/de5/bi2/wo2/hao3 .",
+      "de": "Obwohl er Deutscher ist, schreibt er die Zeichen besser als ich."
+    },
+    {
+      "id": "h2-l30-b06",
+      "zh": "虽然这家酒店有点儿贵，但是离机场很近。",
+      "words": [
+        "虽然|sui1 ran2",
+        "这|zhe4",
+        "家|jia1",
+        "酒店|jiu3 dian4",
+        "有点儿|you3 dian3 r5",
+        "贵|gui4",
+        "但是|dan4 shi4",
+        "离|li2",
+        "机场|ji1 chang3",
+        "很|hen3",
+        "近|jin4"
+      ],
+      "spoken": "sui1 ran2/zhe4/jia1/jiu3 dian4/you2 dian3 r5/gui4 , dan4 shi4/li2/ji1 chang2/hen3/jin4 .",
+      "de": "Obwohl dieses Hotel etwas teuer ist, liegt es ganz nah am Flughafen."
+    },
+    {
+      "id": "h2-l30-b07",
+      "zh": "我希望明年还能来这个公园。",
+      "words": [
+        "我|wo3",
+        "希望|xi1 wang4",
+        "明年|ming2 nian2",
+        "还|hai2",
+        "能|neng2",
+        "来|lai2",
+        "这个|zhe4 ge5",
+        "公园|gong1 yuan2"
+      ],
+      "spoken": "wo3/xi1 wang4/ming2 nian2/hai2/neng2/lai2/zhe4 ge5/gong1 yuan2 .",
+      "de": "Ich hoffe, dass ich nächstes Jahr wieder in diesen Park kommen kann."
+    },
+    {
+      "id": "h2-l30-b08",
+      "zh": "你听，公园里的鸟叫得真好听！",
+      "words": [
+        "你|ni3",
+        "听|ting1",
+        "公园|gong1 yuan2",
+        "里|li3",
+        "的|de5",
+        "鸟|niao3",
+        "叫|jiao4",
+        "得|de5",
+        "真|zhen1",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "ni3/ting1 , gong1 yuan2/li5/de5/niao3/jiao4/de5/zhen1/hao3 ting1 !",
+      "de": "Hör mal, die Vögel im Park zwitschern wirklich schön!"
     },
     {
       "id": "h2-l30a-s01",
