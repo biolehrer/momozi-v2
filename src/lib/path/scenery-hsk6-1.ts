@@ -8,6 +8,8 @@ import {
   crescent,
   firecrackers,
   flakes,
+  chessGroup,
+  wheelchair,
   gableHouse,
   kite,
   peachTree,
@@ -37,7 +39,6 @@ import {
   figure,
   foreBank,
   hangLantern,
-  hills,
   lowOrder,
   lowSpots,
   mist,
@@ -60,17 +61,6 @@ import { scaled } from './scenery-hsk5-1'
 
 export const SCENES_HSK6_1 = ['laba', 'buecherturm', 'eisfest', 'yangge', 'laternenraetsel', 'chengyu', 'gruene-mauer', 'qianmen', 'qingming', 'ditan'] as const
 type Scene = (typeof SCENES_HSK6_1)[number]
-
-/** Vorzeichnung: nur Himmel, Berge, Nebel, Hügel und Boden */
-function sketch(c: Ctx) {
-  const { W, H, r, out } = c
-  sky(c, W * 0.2 + r() * 100)
-  mountains(c, 'far', 'sanft', { base: 0.46, top: 0.2, vary: 0.08, wide: [1, 1.6], gap: [-0.2, 0.4], shoulders: 2 })
-  mist(c, 0.42, 0.18)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
-}
-
 
 /* ------------------------------------------------------------- eigene Helfer ------------------------------------------------------------- */
 
@@ -2501,11 +2491,10 @@ function qingming(c: Ctx) {
       x += H * 0.44
     }
   }
-  // Ahnenhalle mit halbrundem Teich und zwei alten Kampferbäumen
+  // Ahnenhalle mit halbrundem Teich und zwei alten Kampferbäumen am Dorfeingang
   const tb: Bag = {}
-  const ct = dotTreeAt(tb, mx - H * 0.5, y0, H * 0.34, r)
-  void ct
-  dotTreeAt(tb, mx + H * 0.5, y0, H * 0.3, r)
+  dotTree(tb, mx - H * 0.5, y0, H * 0.34, r)
+  dotTree(tb, mx + H * 0.5, y0, H * 0.3, r)
   emit(c, tb)
   emit(c, b, ['mid', 'water', 'arch-far', 'roof', 'wall', 'arch', 'glow', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'blossom', 'accent', 'snow'])
   const hb: Bag = {}
@@ -2556,9 +2545,203 @@ function qingming(c: Ctx) {
   })
 }
 
-/** Kampferbaum am Dorfeingang: dicker Stamm, breite runde Krone aus Laubballen; Boden bei y */
-function dotTreeAt(b: Bag, x: number, y: number, h: number, r: () => number) {
-  dotTree(b, x, y, h, r)
+
+/**
+ * Erdaltar (地坛, 方泽坛) von vorn: hinten die Halle mit gelbem Dach (皇祇室), davor der Altar auf zwei Stufen mit weißen
+ * Marmorbrüstungen und Mitteltreppe, vorn die niedrige rote Umfassungsmauer mit gelber Kappe und in ihrer Mitte das weiße
+ * Marmortor (棂星门) mit drei Durchgängen und Wolkenköpfen auf den Pfosten. Boden bei y, Breite w; zeichnet in Lagen
+ */
+function earthAltar(c: Ctx, cx: number, y: number, w: number) {
+  const { out } = c
+  // hinten: Halle mit gelbem Dach über dem oberen Altar
+  const hw = w * 0.3
+  const hy = y - w * 0.15
+  add(out, 'accent', rect(cx - hw * 0.45, hy - w * 0.075, hw * 0.9, w * 0.075))
+  let lat = ''
+  for (let k = 0; k < 5; k++) lat += rect(cx - hw * 0.4 + k * hw * 0.165, hy - w * 0.065, hw * 0.13, w * 0.05)
+  add(out, 'twig', lat)
+  const hr = hallRoof(cx, hy - w * 0.075, hw * 1.15, w * 0.065)
+  add(out, 'glow', hr.tiles)
+  add(out, 'roof', hr.ridge)
+  // Altar: zwei Stufen weißer Marmor mit Brüstung
+  const tier = (tw: number, ty: number, th: number) => {
+    add(out, 'wall', rect(cx - tw / 2, ty - th, tw, th))
+    let bal = `M${f(cx - tw / 2)} ${f(ty - th - th * 0.55)} H${f(cx + tw / 2)}`
+    for (let x = cx - tw / 2; x <= cx + tw / 2 + 0.1; x += tw / 22) bal += `M${f(x)} ${f(ty - th)} v${f(-th * 0.6)}`
+    add(out, 'farline', bal + `M${f(cx - tw / 2)} ${f(ty - th * 0.45)} H${f(cx + tw / 2)}`)
+  }
+  tier(w * 0.86, y - w * 0.035, w * 0.055)
+  tier(w * 0.58, y - w * 0.105, w * 0.045)
+  add(out, 'wall', `M${f(cx - w * 0.055)} ${f(y - w * 0.035)} L${f(cx - w * 0.035)} ${f(y - w * 0.15)} H${f(cx + w * 0.035)} L${f(cx + w * 0.055)} ${f(y - w * 0.035)} Z`)
+  let st = ''
+  for (let k = 1; k < 6; k++) st += `M${f(cx - w * 0.055 + k * w * 0.0035)} ${f(y - w * 0.035 - k * w * 0.019)} H${f(cx + w * 0.055 - k * w * 0.0035)}`
+  add(out, 'farline', st)
+  // vorn: niedrige rote Mauer mit gelber Kappe, links und rechts vom Tor
+  const gw = w * 0.32
+  const wallH = w * 0.04
+  for (const [x0, x1] of [[cx - w * 0.52, cx - gw / 2], [cx + gw / 2, cx + w * 0.52]]) {
+    add(out, 'accent', rect(x0, y - wallH, x1 - x0, wallH))
+    add(out, 'glow', `M${f(x0 - w * 0.006)} ${f(y - wallH)} H${f(x1 + w * 0.006)} l${f(-w * 0.008)} ${f(-w * 0.012)} H${f(x0 + w * 0.002)} Z`)
+  }
+  // Marmortor: sechs Pfosten mit Wolkenköpfen, drei Durchgänge mit Querbalken
+  let posts = ''
+  let heads = ''
+  let beams = ''
+  const px = (k: number) => cx - gw / 2 + w * 0.01 + (k * (gw - w * 0.02)) / 5
+  for (let k = 0; k < 6; k++) {
+    const x = px(k)
+    posts += rect(x - w * 0.007, y - w * 0.13, w * 0.014, w * 0.13)
+    heads += smooth([[x - w * 0.012, y - w * 0.13], [x - w * 0.011, y - w * 0.145], [x, y - w * 0.153], [x + w * 0.011, y - w * 0.145], [x + w * 0.012, y - w * 0.13]])
+  }
+  for (const k of [0, 2, 4]) {
+    beams += rect(px(k), y - w * 0.112, px(k + 1) - px(k), w * 0.012)
+    beams += rect(px(k) + w * 0.006, y - w * 0.098, px(k + 1) - px(k) - w * 0.012, w * 0.006)
+  }
+  // kurze Mauerstücke zwischen den Durchgängen
+  for (const k of [1, 3]) add(out, 'accent', rect(px(k), y - w * 0.06, px(k + 1) - px(k), w * 0.06))
+  add(out, 'wall', posts + heads + beams)
+}
+
+/** Blühender Blauglockenbaum (泡桐): krummer Stamm, wenige dicke Äste, lila Blütenrispen, noch fast ohne Laub; Boden bei y */
+function paulownia(b: Bag, x: number, y: number, h: number, r: () => number) {
+  let wood = `M${f(x)} ${f(y)} C${f(x + h * 0.02)} ${f(y - h * 0.3)} ${f(x - h * 0.03)} ${f(y - h * 0.45)} ${f(x)} ${f(y - h * 0.55)}`
+  let fl = ''
+  for (let k = 0; k < 6; k++) {
+    const a = -Math.PI * (0.15 + (k / 5) * 0.7)
+    const ex = x + Math.cos(a) * h * (0.32 + r() * 0.1)
+    const ey = y - h * 0.55 + Math.sin(a) * h * (0.38 + r() * 0.08)
+    wood += `M${f(x)} ${f(y - h * 0.55)} Q${f((x + ex) / 2)} ${f(ey + h * 0.06)} ${f(ex)} ${f(ey)}`
+    for (let q = 0; q < 5; q++) {
+      const t = 0.45 + q * 0.13
+      const px = x + (ex - x) * t + (r() - 0.5) * h * 0.06
+      const py = y - h * 0.55 + (ey - (y - h * 0.55)) * t - h * 0.02 + (r() - 0.5) * h * 0.05
+      const ph = h * (0.07 + r() * 0.03)
+      fl += smooth([[px - ph * 0.32, py], [px - ph * 0.2, py - ph * 0.7], [px, py - ph], [px + ph * 0.2, py - ph * 0.7], [px + ph * 0.32, py], [px, py + ph * 0.2]])
+    }
+  }
+  put(b, 'inkfill', wood.replace(/M/g, 'M'))
+  put(b, 'ink', wood)
+  put(b, 'blossom', fl)
+}
+
+/** Rosskastanie im April: runde Krone aus Laubballen, darauf weiße Blütenkerzen; Boden bei y */
+function chestnut(b: Bag, x: number, y: number, h: number, r: () => number) {
+  put(b, 'ink', `M${f(x)} ${f(y)} Q${f(x + h * 0.02)} ${f(y - h * 0.3)} ${f(x)} ${f(y - h * 0.45)}`)
+  let crown = ''
+  let candles = ''
+  for (let k = 0; k < 8; k++) {
+    const a = Math.PI * (k / 7)
+    const cx = x - Math.cos(a) * h * 0.26
+    const cy = y - h * 0.6 - Math.sin(a) * h * 0.24
+    crown += circle(cx, cy, h * (0.12 + r() * 0.04))
+    candles += `M${f(cx - h * 0.015)} ${f(cy - h * 0.02)} L${f(cx)} ${f(cy - h * 0.09)} L${f(cx + h * 0.015)} ${f(cy - h * 0.02)} Z`
+  }
+  crown += circle(x, y - h * 0.68, h * 0.2)
+  put(b, 'leaf', crown)
+  put(b, 'snow', candles)
+}
+
+/**
+ * HSK 6, Im Krankenhaus: April im Park am Erdaltar (地坛). In der Mitte das Marmortor in der roten Mauer, dahinter der
+ * Altar auf zwei Stufen und die Halle mit gelbem Dach; uralte Zypressen, blühende Blauglockenbäume, Rosskastanien mit
+ * weißen Kerzen, ein langer Wandelgang. Rechts hinter den Bäumen Pauls Klinik mit grünem Ziegeldach. Unten alte Leute
+ * beim Taiji und beim Xiangqi, eine Oma mit Rollator, ein Mann im Rollstuhl, vom Enkel geschoben
+ */
+function ditan(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * (0.15 + r() * 0.1), 0.08)
+  const y0 = H * 0.48
+  const mx = between(c, W * (0.42 + r() * 0.06))
+  const clinicX = Math.max(mx + H * 1.3, W - H * 0.9)
+  // ferne Stadt, der Klinikbau rechts mit grünem Ziegeldach
+  const hr = highrises(r, -20, clinicX - H * 0.4, y0 - H * 0.04, H, false)
+  add(out, 'far', hr.body)
+  {
+    const t: Bag = {}
+    const cw = H * 0.6
+    const ch = H * 0.24
+    put(t, 'arch-far', rect(clinicX - cw / 2, y0 - ch, cw, ch) + rect(clinicX - cw * 0.2, y0 - ch - H * 0.08, cw * 0.4, H * 0.08))
+    let win = ''
+    for (let fy = y0 - ch + H * 0.03; fy < y0 - H * 0.03; fy += H * 0.035) for (let fx = clinicX - cw * 0.45; fx < clinicX + cw * 0.44; fx += H * 0.03) win += rect(fx, fy, H * 0.016, H * 0.02)
+    put(t, 'farline', win)
+    const r1 = hallRoof(clinicX, y0 - ch, cw * 1.1, H * 0.06)
+    const r2 = hallRoof(clinicX, y0 - ch - H * 0.08, cw * 0.5, H * 0.06)
+    put(t, 'leaf', r1.tiles + r2.tiles)
+    put(t, 'roof', r1.ridge + r2.ridge)
+    // rotes Kreuz am Eingang
+    put(t, 'accent', rect(clinicX - H * 0.004, y0 - H * 0.09, H * 0.008, H * 0.03) + rect(clinicX - H * 0.015, y0 - H * 0.079, H * 0.03, H * 0.008))
+    emit(c, t, ['arch-far', 'leaf', 'roof', 'farline', 'accent'])
+  }
+  const b: Bag = {}
+  type Item = 'zypressen' | 'paulownie' | 'kastanie' | 'gang' | 'mauer'
+  const seq: Item[] = ['zypressen', 'paulownie', 'gang', 'kastanie', 'zypressen', 'mauer', 'paulownie', 'zypressen', 'kastanie']
+  let x = -H * 0.05 + r() * H * 0.08
+  let i = 0
+  while (x < W + H * 0.1) {
+    if (x + H * 0.36 > mx - H * 0.8 && x < mx + H * 0.8) {
+      x = mx + H * 0.82
+      continue
+    }
+    if (x > clinicX - H * 0.4 && x < clinicX + H * 0.36) {
+      // vor der Klinik nur niedrige Büsche und eine Paulownie
+      paulownia(b, x + H * 0.1, y0, H * 0.3, r)
+      x += H * 0.28
+      continue
+    }
+    const it = seq[i++ % seq.length]
+    if (it === 'zypressen') {
+      for (let k = 0; k < 3; k++) oldCypress(b, x + H * (0.05 + k * 0.09), y0, H * (0.26 + r() * 0.08), r)
+      x += H * 0.32
+    } else if (it === 'paulownie') {
+      paulownia(b, x + H * 0.14, y0, H * (0.36 + r() * 0.04), r)
+      x += H * 0.3
+    } else if (it === 'kastanie') {
+      chestnut(b, x + H * 0.12, y0, H * (0.3 + r() * 0.05), r)
+      x += H * 0.28
+    } else if (it === 'gang') {
+      corridor(b, x + H * 0.02, y0, H * 0.5, H)
+      x += H * 0.56
+    } else {
+      // rote Parkmauer mit gelber Kappe und Mondtor, dahinter eine Zypresse
+      oldCypress(b, x + H * 0.3, y0 - H * 0.04, H * 0.26, r)
+      const mh = H * 0.1
+      put(b, 'accent', rect(x, y0 - mh, H * 0.42, mh))
+      put(b, 'glow', `M${f(x - H * 0.006)} ${f(y0 - mh)} H${f(x + H * 0.426)} l${f(-H * 0.01)} ${f(-H * 0.016)} H${f(x + H * 0.004)} Z`)
+      put(b, 'snow', `M${f(x + H * 0.15)} ${f(y0)} A${f(H * 0.055)} ${f(H * 0.055)} 0 1 1 ${f(x + H * 0.24)} ${f(y0)} Z`)
+      x += H * 0.48
+    }
+  }
+  oldCypress(b, mx - H * 0.8, y0, H * 0.36, r)
+  oldCypress(b, mx + H * 0.8, y0, H * 0.34, r)
+  emit(c, b, ['arch-far', 'roof', 'wall', 'arch', 'ground', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'accent', 'glow', 'blossom', 'snow'])
+  earthAltar(c, mx, y0, H * 1.4)
+  mist(c, 0.5, 0.12)
+  foreBank(c, 'wiese')
+  // unten: Taiji, Xiangqi, Rollator, Rollstuhl, Vogelkäfige
+  const Y = H * 0.975
+  lowSpots(c, 110 + r() * 60, 175, 36).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3], [0, 3, 1, 2])
+    if (k === 0) {
+      for (let q = 0; q < 3; q++) person(c, x + q * H * 0.06, H * (0.11 + (q % 2) * 0.005), 1, 'taiji')
+    } else if (k === 1) {
+      chessGroup(c, x, H * 0.1)
+    } else if (k === 2) {
+      // Oma mit Rollator
+      const hand = person(c, x, H * 0.11, 1, 'schieb')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} h${f(H * 0.01)} L${f(hand.x + H * 0.03)} ${f(Y - H * 0.01)} M${f(hand.x + H * 0.01)} ${f(hand.y)} L${f(hand.x + H * 0.045)} ${f(Y - H * 0.01)} M${f(hand.x + H * 0.015)} ${f(hand.y + H * 0.025)} h${f(H * 0.025)}`)
+      add(out, 'inkfill', circle(hand.x + H * 0.03, Y - H * 0.006, H * 0.006) + circle(hand.x + H * 0.045, Y - H * 0.006, H * 0.006))
+      add(out, 'roof', rect(hand.x + H * 0.014, hand.y + H * 0.012, H * 0.026, H * 0.012))
+    } else {
+      // Opa im Rollstuhl, vom Enkel geschoben
+      const wc = wheelchair(x + H * 0.04, Y, H * 0.1, 1)
+      add(out, 'ink', wc.frame + wc.wheels)
+      const g = figure(x + H * 0.055, Y - H * 0.04, H * 0.1, 1, 'sitz')
+      add(out, 'ink', g.body)
+      add(out, 'inkfill', g.torso + g.head)
+      const hand = person(c, x - H * 0.05, H * 0.115, 1, 'schieb')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} L${f(wc.grip.x)} ${f(wc.grip.y)}`)
+    }
+  })
 }
 
 export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
@@ -2571,7 +2754,7 @@ export const DRAW_HSK6_1: Record<Scene, (c: Ctx) => void> = {
   'gruene-mauer': grueneMauer,
   qianmen,
   qingming,
-  ditan: sketch,
+  ditan,
 }
 
 /** Kleines Bild der Rollen 1–10 für „Alle Rollen“; false, wenn `kind` nicht hierher gehört */
@@ -2715,6 +2898,18 @@ export function miniHsk6_1(kind: string, k: MiniKit): boolean {
         const hb: Bag = {}
         ancestralHall(hb, 58, y, 38)
         emit(c, hb)
+      })
+      ground(0.86)
+      return true
+    }
+    case 'ditan': {
+      hills2(0.5, 'sanft', 0.3, [40, 70], [-6, 6])
+      scaled(k, 64, (c) => {
+        const b: Bag = {}
+        chestnut(b, 12, y, 24, seeded(5))
+        paulownia(b, 76, y, 18, seeded(6))
+        emit(c, b, ['leaf', 'inkfill', 'ink', 'blossom', 'snow'])
+        earthAltar(c, 40, y, 50)
       })
       ground(0.86)
       return true
