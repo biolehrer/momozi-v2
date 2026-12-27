@@ -17,6 +17,8 @@ import {
   type GrammarPoint,
   type PathLesson,
 } from './content.ts'
+import { searchKey } from './pinyin/pinyin.ts'
+import type { TextPart } from './zh-text.ts'
 
 /** Wo eine Regel im Lernpfad erklärt wird: Lektion und Teil (ab 0) */
 export interface RuleSource {
@@ -194,26 +196,42 @@ export function ruleSentences(
   return [...new Set([...point.examples, ...more])].filter((id) => learned.sentences.has(id) && buildable(id))
 }
 
+/** Suchwort aus lateinischen Buchstaben (mit oder ohne Tonzeichen): kann Pinyin sein */
+const LATIN = /^[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+$/i
+
 /**
  * Regeln, deren Titel oder Kurzfassung die Suche enthält, ohne Groß- und Kleinschreibung; mehrere Wörter müssen alle
- * vorkommen („了 Satzende“). Treffer im Titel zuerst: 了 steht in vielen Beispielsätzen, gesucht ist meist die Regel zu
- * 了. Sonst in der Reihenfolge von `rules`. Leere Suche: keine.
+ * vorkommen („了 Satzende“). Ein Suchwort aus lateinischen Buchstaben passt auch auf das Pinyin der chinesischen
+ * Wörter im Titel (`pinyin`: Wörter mit Leerzeichen, Silben ohne Töne zusammen, „ba xiangzi“), ohne Töne und vom
+ * Wortanfang an: „ba“ findet 把, „bǐ“ findet 比 und 比较. Treffer im Titel zuerst: 了 steht in vielen Beispielsätzen,
+ * gesucht ist meist die Regel zu 了. Sonst in der Reihenfolge von `rules`. Leere Suche: keine.
  */
 export function searchRules<R extends { id: string }>(
   rules: readonly R[],
   query: string,
-  text: (id: string) => { title: string; summary: string },
+  text: (id: string) => { title: string; summary: string; pinyin?: string },
 ): R[] {
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean)
   if (!terms.length) return []
   const inTitle: R[] = []
   const inText: R[] = []
   for (const r of rules) {
-    const { title, summary } = text(r.id)
+    const { title, summary, pinyin } = text(r.id)
     const t = title.toLowerCase()
+    const py = pinyin ? ` ${pinyin}` : ''
     const all = `${t} ${summary.toLowerCase()}`
-    if (terms.every((q) => t.includes(q))) inTitle.push(r)
-    else if (terms.every((q) => all.includes(q))) inText.push(r)
+    const inPinyin = (q: string) => !!py && LATIN.test(q) && py.includes(` ${searchKey(q)}`)
+    if (terms.every((q) => t.includes(q) || inPinyin(q))) inTitle.push(r)
+    else if (terms.every((q) => all.includes(q) || inPinyin(q))) inText.push(r)
   }
   return [...inTitle, ...inText]
+}
+
+/** Pinyin der chinesischen Wörter eines Texts für searchRules: je Wort die Silben ohne Töne, Wörter mit Leerzeichen */
+export function pinyinKeyOf(parts: readonly TextPart[]): string {
+  return parts
+    .flatMap((p) => (p.kind === 'zh' && p.words ? p.words : []))
+    .map((w) => searchKey(w.map((c) => c.base ?? c.syl).join('')))
+    .filter(Boolean)
+    .join(' ')
 }

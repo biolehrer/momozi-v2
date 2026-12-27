@@ -16,7 +16,8 @@
     "check:privacy": "node scripts/check-privacy.ts",
     "verify": "npm run check && npm test && npm run check:content && npm run check:privacy && npm run build",
     "import-words": "node scripts/import-momozi.mjs",
-    "import-zerlegung": "node scripts/import-zerlegung.ts"
+    "import-zerlegung": "node scripts/import-zerlegung.ts",
+    "check:audio": "node scripts/audio/check-audio.ts"
   },
   "dependencies": {
     "hanzi-writer": "^3.7.3",

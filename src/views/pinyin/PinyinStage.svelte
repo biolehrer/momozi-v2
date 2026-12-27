@@ -75,6 +75,8 @@
   // erste Übung des Tages: Die Serie zählt sichtbar weiter, die Anzeige leuchtet kurz auf
   const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
   const streakDays = $derived(streakRise?.to ?? streak.days)
+  /** Zahl, die die Serie gerade zeigt (vor dem Weiterrollen die alte), für „Tag“ oder „Tage“ */
+  let streakShown = $state<number>()
   /** zu wenige Aufnahmen für eine Runde */
   let tooFew = $state(false)
   /** Laute, deren genauere Erklärung aufgeklappt ist */
@@ -343,7 +345,7 @@
         {#if streakStarted}
           <div class="streak ignite streak-pop" style="--pop-delay: 0.45s">
             <span class="flame"><Icon name="flame" size={24} /></span>
-            <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={500} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+            <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={500} bind:shown={streakShown} /></strong> {(streakShown ?? streakDays) === 1 ? 'Tag' : 'Tage'} in Folge</span>
           </div>
         {/if}
       </div>

@@ -207,7 +207,7 @@
       <span class="review-text">
         <span class="review-title">Wiederholen</span>
         <span class="review-sub">{dueLine}</span>
-        {#if hasItems}<span class="sr-only">{mix ? 'Zeichen werden mit wiederholt. ' : ''}Gedrückt halten zum Umstellen.</span>{/if}
+        {#if hasItems}<span class="sr-only">{mix ? 'Zeichen werden mit wiederholt. ' : ''}Gedrückt halten oder Kontextmenü-Taste zum Umstellen.</span>{/if}
       </span>
       {#if due}<span class="review-count" aria-hidden="true">{due}</span>{/if}
     </button>

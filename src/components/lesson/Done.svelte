@@ -101,6 +101,8 @@
   // erste Übung des Tages: Die Serie zählt sichtbar weiter (alter Wert, dann der neue), die Anzeige leuchtet kurz auf
   const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
   const streakDays = $derived(streakRise?.to ?? streak.days)
+  /** Zahl, die die Serie gerade zeigt (vor dem Weiterrollen die alte), für „Tag“ oder „Tage“ */
+  let streakShown = $state<number>()
 
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Enter' && !e.repeat) {
@@ -159,7 +161,7 @@
       <div class="rise" style="--d: 0.55s">
         <div class="streak ignite streak-pop" style="--pop-delay: 1s">
           <span class="flame"><Icon name="flame" size={26} /></span>
-          <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+          <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} bind:shown={streakShown} /></strong> {(streakShown ?? streakDays) === 1 ? 'Tag' : 'Tage'} in Folge</span>
         </div>
       </div>
     {/if}
@@ -229,13 +231,13 @@
     padding: 0;
   }
   /* neue Wörter in einer Zeile; mehr als passen, lassen sich seitlich schieben */
+  /* umbrechen statt seitlich scrollen: ein viertes Wort rechts außerhalb sähe niemand */
   .new-words {
     display: flex;
+    flex-wrap: wrap;
     max-width: 100%;
-    justify-content: safe center;
+    justify-content: center;
     gap: 6px;
-    overflow-x: auto;
-    scrollbar-width: none;
   }
   .new-words li {
     flex: none;

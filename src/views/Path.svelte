@@ -524,6 +524,10 @@
    * Rolle in einem Zwischenstand zeichnen: Kante des Papiers bei `edge` (px vom Anfang), dort der Stab mit dem noch
    * eingerollten Papier als Bündel darum. `spin`: gerollter Weg, dreht die Fasern auf dem Bündel mit.
    */
+  // Die Werte des Bündels stehen direkt am Stab und am Bündel, nicht am Papier: CSS-Variablen erben, und am Papier
+  // berechnete der Browser in jedem Bild den Stil aller Knoten der Landschaft neu (in HSK 5 gut 240, Rollenwechsel ruckelte)
+  const ROLL_VARS = ['--rod-dx', '--bundle-r', '--bundle-o', '--bundle-spin'] as const
+  const rollParts = (p: HTMLElement) => [...p.querySelectorAll<HTMLElement>(':scope > .rod.end, :scope > .bundle')]
   function drawRoll(edge: number, spin: number) {
     const p = paper
     if (!p || !layout) return
@@ -531,17 +535,19 @@
     const r = bundleRadius(edge, w)
     p.classList.add('rolling')
     p.style.clipPath = rollClip(edge, r)
-    p.style.setProperty('--rod-dx', `${edge - w}px`)
-    p.style.setProperty('--bundle-r', `${r}px`)
-    p.style.setProperty('--bundle-o', String(bundleOpacity(edge, w)))
-    p.style.setProperty('--bundle-spin', `${spin}px`)
+    for (const el of rollParts(p)) {
+      el.style.setProperty('--rod-dx', `${edge - w}px`)
+      el.style.setProperty('--bundle-r', `${r}px`)
+      el.style.setProperty('--bundle-o', String(bundleOpacity(edge, w)))
+      el.style.setProperty('--bundle-spin', `${spin}px`)
+    }
   }
   function clearRoll() {
     const p = paper
     if (!p) return
     p.classList.remove('rolling')
     p.style.clipPath = ''
-    for (const k of ['--rod-dx', '--bundle-r', '--bundle-o', '--bundle-spin']) p.style.removeProperty(k)
+    for (const el of rollParts(p)) for (const k of ROLL_VARS) el.style.removeProperty(k)
   }
 
   /** eine Rollbewegung nach `plan` abspielen; `slow` streckt sie (Abschluss einer Einheit) */

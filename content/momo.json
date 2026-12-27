@@ -99,6 +99,21 @@
       ]
     },
     {
+      "id": "zwischentest",
+      "where": "Startseite des Zwischentests am Ende von Band 1 (ab HSK 5), vor dem ersten Versuch. Zwei Seiten, ein Tipp blättert weiter. Der Abschlusstest am Ende der Stufe zeigt danach „pruefung“.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Kurz bevor du startest",
+          "text": "Dieser Zwischentest ist ein Übungstest von Momozì über Band 1 von HSK {stufe}, keine offiziell anerkannte Prüfung. Die echte HSK-Prüfung kennt keinen Zwischentest: Sie prüft immer die ganze Stufe, und ein Zertifikat bekommst du nur bei einem offiziellen Prüfungszentrum."
+        },
+        {
+          "text": "Wörter und Grammatik aus Band 1 hast du hier vollständig gelernt, und nur danach wird gefragt. Der Test läuft ab wie die echte Prüfung, mit ihren Aufgabenformen und fester Zeit, nur kürzer. Hier hast du ab {bestehen} Prozent bestanden. Viel Erfolg!",
+          "pose": "freut"
+        }
+      ]
+    },
+    {
       "id": "pinyin",
       "where": "Pinyin-Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt (frühestens nach drei Lektionen).",
       "pose": "erklaert",
