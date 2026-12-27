@@ -1,0 +1,1841 @@
+{
+  "level": 6,
+  "stories": [
+    {
+      "id": "h6-st01",
+      "title": "Nummer vierundvierzig",
+      "scene": "Auf der Jahresfeier des Verlags zieht Lena eine Losnummer, über die alle lachen.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st01-01",
+          "zh": "星期六晚上，出版社的年会在一家酒店举行。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "晚上|wan3 shang5",
+            "出版社|chu1 ban3 she4",
+            "的|de5",
+            "年会|nian2 hui4",
+            "在|zai4",
+            "一|yi1",
+            "家|jia1",
+            "酒店|jiu3 dian4",
+            "举行|ju3 xing2"
+          ],
+          "spoken": "xing1 qi1/liu4/wan3 shang5 , chu1 ban3 she4/de5/nian2 hui4/zai4/yi4/jia1/jiu3 dian4/ju3 xing2 .",
+          "de": "Am Samstagabend findet die Jahresfeier des Verlags in einem Hotel statt.",
+          "lit": "Samstagabend wird die Jahresfeier des Verlags in einem Hotel abgehalten."
+        },
+        {
+          "id": "h6-st01-02",
+          "zh": "进门的时候，每个人都要从一个红盒子里拿一个抽奖号码。",
+          "words": [
+            "进|jin4",
+            "门|men2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "每|mei3",
+            "个人|ge4 ren2",
+            "都|dou1",
+            "要|yao4",
+            "从|cong2",
+            "一|yi1",
+            "个|ge4",
+            "红|hong2",
+            "盒子|he2 zi5",
+            "里|li3",
+            "拿|na2",
+            "一|yi1",
+            "个|ge4",
+            "抽奖|chou1 jiang3",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "jin4/men2/de5/shi2 hou5 , mei3/ge4 ren2/dou1/yao4/cong2/yi2/ge5/hong2/he2 zi5/li3/na2/yi2/ge5/chou1 jiang3/hao4 ma3 .",
+          "de": "Beim Hereinkommen nimmt sich jeder aus einer roten Schachtel eine Losnummer.",
+          "lit": "Beim Eintreten muss jeder aus einer roten Schachtel eine Verlosungsnummer nehmen."
+        },
+        {
+          "id": "h6-st01-03",
+          "zh": "丽娜拿到的是四十四号，同一张桌子的同事看了，都笑了起来。",
+          "words": [
+            "丽娜|li4 na4",
+            "拿|na2",
+            "到|dao4",
+            "的|de5",
+            "是|shi4",
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4",
+            "同一|tong2 yi1",
+            "张|zhang1",
+            "桌子|zhuo1 zi5",
+            "的|de5",
+            "同事|tong2 shi4",
+            "看|kan4",
+            "了|le5",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "li4 na4/na2/dao4/de5/shi4/si4/shi2/si4/hao4 , tong2 yi1/zhang1/zhuo1 zi5/de5/tong2 shi4/kan4/le5 , dou1/xiao4/le5/qi3 lai5 .",
+          "de": "Lena erwischt die Nummer 44; als die Kollegen an ihrem Tisch das sehen, fangen alle an zu lachen.",
+          "lit": "Was Lena bekommen hat, ist Nummer vierundvierzig, die Kollegen am selben Tisch sehen es und fangen alle an zu lachen."
+        },
+        {
+          "id": "h6-st01-04",
+          "zh": "小常告诉她，在中国，很多人不喜欢四，因为四听起来像死。",
+          "words": [
+            "小|xiao3",
+            "常|chang2",
+            "告诉|gao4 su5",
+            "她|ta1",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "四|si4",
+            "因为|yin1 wei4",
+            "四|si4",
+            "听|ting1",
+            "起来|qi3 lai2",
+            "像|xiang4",
+            "死|si3"
+          ],
+          "spoken": "xiao3/chang2/gao4 su5/ta1 , zai4/zhong1 guo2 , hen3/duo1/ren2/bu4/xi3 huan5/si4 , yin1 wei4/si4/ting1/qi3 lai5/xiang4/si3 .",
+          "de": "Xiao Chang erklärt ihr, dass viele Leute in China die Vier nicht mögen, weil sie wie „sterben“ klingt.",
+          "lit": "Xiao Chang sagt ihr, in China mögen viele Menschen die Vier nicht, weil Vier wie „sterben“ klingt."
+        },
+        {
+          "id": "h6-st01-05",
+          "zh": "丽娜却一点儿也不在乎，在德国，大家只怕十三。",
+          "words": [
+            "丽娜|li4 na4",
+            "却|que4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "在乎|zai4 hu5",
+            "在|zai4",
+            "德国|de2 guo2",
+            "大家|da4 jia1",
+            "只|zhi3",
+            "怕|pa4",
+            "十|shi2",
+            "三|san1"
+          ],
+          "spoken": "li4 na4/que4/yi4 dian2 r5/ye3/bu2/zai4 hu5 , zai4/de2 guo2 , da4 jia1/zhi3/pa4/shi2/san1 .",
+          "de": "Lena ist das völlig egal: In Deutschland fürchten sich alle nur vor der Dreizehn.",
+          "lit": "Lena kümmert es aber kein bisschen, in Deutschland fürchten alle nur die Dreizehn."
+        },
+        {
+          "id": "h6-st01-06",
+          "para": true,
+          "zh": "坐在她旁边的白老师小声说，他可以跟她换一下号码。",
+          "words": [
+            "坐|zuo4",
+            "在|zai4",
+            "她|ta1",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "小|xiao3",
+            "声|sheng1",
+            "说|shuo1",
+            "他|ta1",
+            "可以|ke3 yi3",
+            "跟|gen1",
+            "她|ta1",
+            "换|huan4",
+            "一下|yi2 xia4",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "zuo4/zai4/ta1/pang2 bian1/de5/bai2/lao3 shi1/xiao3/sheng1/shuo1 , ta1/ke2 yi3/gen1/ta1/huan4/yi2 xia4/hao4 ma3 .",
+          "de": "Herr Bai, der neben ihr sitzt, sagt leise, er könne mit ihr die Nummer tauschen.",
+          "lit": "Herr Bai, der neben ihr sitzt, sagt mit leiser Stimme, er könne mit ihr einmal die Nummer tauschen."
+        },
+        {
+          "id": "h6-st01-07",
+          "zh": "他的号码是十八号，他说自己年纪大了，什么都不怕。",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "号码|hao4 ma3",
+            "是|shi4",
+            "十|shi2",
+            "八|ba1",
+            "号|hao4",
+            "他|ta1",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "年纪|nian2 ji4",
+            "大|da4",
+            "了|le5",
+            "什么|shen2 me5",
+            "都|dou1",
+            "不|bu4",
+            "怕|pa4"
+          ],
+          "spoken": "ta1/de5/hao4 ma3/shi4/shi2/ba1/hao4 , ta1/shuo1/zi4 ji3/nian2 ji4/da4/le5 , shen2 me5/dou1/bu2/pa4 .",
+          "de": "Er hat die Achtzehn; er sei alt und habe vor nichts mehr Angst.",
+          "lit": "Seine Nummer ist die Achtzehn, er sagt, er selbst sei alt geworden und fürchte nichts."
+        },
+        {
+          "id": "h6-st01-08",
+          "zh": "丽娜心里很感动，可是她没有换：这是她自己拿到的号码，好不好都是她的。",
+          "words": [
+            "丽娜|li4 na4",
+            "心里|xin1 li3",
+            "很|hen3",
+            "感动|gan3 dong4",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "没有|mei2 you3",
+            "换|huan4",
+            "这|zhe4",
+            "是|shi4",
+            "她|ta1",
+            "自己|zi4 ji3",
+            "拿|na2",
+            "到|dao4",
+            "的|de5",
+            "号码|hao4 ma3",
+            "好|hao3",
+            "不|bu4",
+            "好|hao3",
+            "都|dou1",
+            "是|shi4",
+            "她|ta1",
+            "的|de5"
+          ],
+          "spoken": "li4 na4/xin1 li2/hen2/gan3 dong4 , ke3 shi4/ta1/mei2 you3/huan4 : zhe4/shi4/ta1/zi4 ji3/na2/dao4/de5/hao4 ma3 , hao3/bu5/hao3/dou1/shi4/ta1/de5 .",
+          "de": "Lena ist gerührt, aber sie tauscht nicht: Es ist die Nummer, die sie selbst gezogen hat, ob gut oder schlecht, sie gehört ihr.",
+          "lit": "Lena ist im Herzen sehr bewegt, aber sie hat nicht getauscht: Das ist die Nummer, die sie selbst bekommen hat, ob gut oder nicht, sie gehört ihr."
+        },
+        {
+          "id": "h6-st01-09",
+          "para": true,
+          "zh": "吃完饭，抽奖开始了。小常主持抽奖，他自己没有名额，只能帮大家抽。",
+          "words": [
+            "吃|chi1",
+            "完|wan2",
+            "饭|fan4",
+            "抽奖|chou1 jiang3",
+            "开始|kai1 shi3",
+            "了|le5",
+            "小|xiao3",
+            "常|chang2",
+            "主持|zhu3 chi2",
+            "抽奖|chou1 jiang3",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "没有|mei2 you3",
+            "名额|ming2 e2",
+            "只能|zhi3 neng2",
+            "帮|bang1",
+            "大家|da4 jia1",
+            "抽|chou1"
+          ],
+          "spoken": "chi1/wan2/fan4 , chou1 jiang3/kai1 shi3/le5 . xiao3/chang2/zhu3 chi2/chou1 jiang3 , ta1/zi4 ji3/mei2 you3/ming2 e2 , zhi3 neng2/bang1/da4 jia1/chou1 .",
+          "de": "Nach dem Essen beginnt die Verlosung. Xiao Chang moderiert sie; er selbst ist nicht dabei und kann nur für die anderen ziehen.",
+          "lit": "Nachdem man fertig gegessen hat, beginnt die Verlosung. Xiao Chang leitet die Verlosung, er selbst hat keinen Platz, er kann nur für alle ziehen."
+        },
+        {
+          "id": "h6-st01-10",
+          "zh": "第三个号码就是十八号：白老师中奖了，奖品是一斤好茶。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "个|ge4",
+            "号码|hao4 ma3",
+            "就是|jiu4 shi4",
+            "十|shi2",
+            "八|ba1",
+            "号|hao4",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "中奖|zhong4 jiang3",
+            "了|le5",
+            "奖品|jiang3 pin3",
+            "是|shi4",
+            "一|yi1",
+            "斤|jin1",
+            "好|hao3",
+            "茶|cha2"
+          ],
+          "spoken": "di4/san1/ge5/hao4 ma3/jiu4 shi4/shi2/ba1/hao4 : bai2/lao3 shi1/zhong4 jiang3/le5 , jiang2 pin3/shi4/yi4/jin1/hao3/cha2 .",
+          "de": "Gleich die dritte Nummer ist die Achtzehn: Herr Bai gewinnt, und zwar ein Pfund guten Tee.",
+          "lit": "Die dritte Nummer ist schon die Achtzehn: Herr Bai hat gewonnen, der Preis ist ein Pfund guter Tee."
+        },
+        {
+          "id": "h6-st01-11",
+          "zh": "同事们都对丽娜说，要是刚才换了号码，现在拿着茶的就是她了。",
+          "words": [
+            "同事|tong2 shi4",
+            "们|men5",
+            "都|dou1",
+            "对|dui4",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "要是|yao4 shi5",
+            "刚才|gang1 cai2",
+            "换|huan4",
+            "了|le5",
+            "号码|hao4 ma3",
+            "现在|xian4 zai4",
+            "拿|na2",
+            "着|zhe5",
+            "茶|cha2",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "她|ta1",
+            "了|le5"
+          ],
+          "spoken": "tong2 shi4/men5/dou1/dui4/li4 na4/shuo1 , yao4 shi5/gang1 cai2/huan4/le5/hao4 ma3 , xian4 zai4/na2/zhe5/cha2/de5/jiu4 shi4/ta1/le5 .",
+          "de": "Die Kollegen sagen alle zu Lena, hätte sie vorhin getauscht, würde jetzt sie den Tee in der Hand halten.",
+          "lit": "Die Kollegen sagen alle zu Lena, wenn sie vorhin die Nummer getauscht hätte, wäre die, die jetzt den Tee hält, sie."
+        },
+        {
+          "id": "h6-st01-12",
+          "zh": "丽娜笑着说，白老师比她更爱喝茶，这个奖品给他正合适。",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "比|bi3",
+            "她|ta1",
+            "更|geng4",
+            "爱|ai4",
+            "喝|he1",
+            "茶|cha2",
+            "这个|zhe4 ge5",
+            "奖品|jiang3 pin3",
+            "给|gei3",
+            "他|ta1",
+            "正|zheng4",
+            "合适|he2 shi4"
+          ],
+          "spoken": "li4 na4/xiao4/zhe5/shuo1 , bai2/lao3 shi1/bi3/ta1/geng4/ai4/he1/cha2 , zhe4 ge5/jiang2 pin2/gei3/ta1/zheng4/he2 shi4 .",
+          "de": "Lena sagt lachend, Herr Bai trinke ohnehin lieber Tee als sie, der Preis passe genau zu ihm.",
+          "lit": "Lena sagt lachend, Herr Bai trinkt lieber Tee als sie, dieser Preis ist für ihn genau passend."
+        },
+        {
+          "id": "h6-st01-13",
+          "para": true,
+          "zh": "号码一个一个地被抽出来，奖品越来越少，可是一直没有四十四号。",
+          "words": [
+            "号码|hao4 ma3",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "地|de5",
+            "被|bei4",
+            "抽|chou1",
+            "出来|chu1 lai2",
+            "奖品|jiang3 pin3",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "少|shao3",
+            "可是|ke3 shi4",
+            "一直|yi4 zhi2",
+            "没有|mei2 you3",
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4"
+          ],
+          "spoken": "hao4 ma3/yi2/ge5/yi2/ge5/de5/bei4/chou1/chu1 lai5 , jiang2 pin3/yue4/lai2/yue4/shao3 , ke3 shi4/yi4 zhi2/mei2 you3/si4/shi2/si4/hao4 .",
+          "de": "Eine Nummer nach der anderen wird gezogen, die Preise werden immer weniger, aber die Vierundvierzig ist nicht dabei.",
+          "lit": "Die Nummern werden eine nach der anderen herausgezogen, die Preise werden immer weniger, aber die ganze Zeit gibt es keine Vierundvierzig."
+        },
+        {
+          "id": "h6-st01-14",
+          "zh": "抽到第二十九个号码的时候，桌子上剩余的奖品只有一张三千块的购物券了。",
+          "words": [
+            "抽|chou1",
+            "到|dao4",
+            "第|di4",
+            "二|er4",
+            "十|shi2",
+            "九|jiu3",
+            "个|ge4",
+            "号码|hao4 ma3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "剩余|sheng4 yu2",
+            "的|de5",
+            "奖品|jiang3 pin3",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "张|zhang1",
+            "三|san1",
+            "千|qian1",
+            "块|kuai4",
+            "的|de5",
+            "购物|gou4 wu4",
+            "券|quan4",
+            "了|le5"
+          ],
+          "spoken": "chou1/dao4/di4/er4/shi2/jiu3/ge5/hao4 ma3/de5/shi2 hou5 , zhuo1 zi5/shang5/sheng4 yu2/de5/jiang2 pin2/zhi2 you3/yi4/zhang1/san1/qian1/kuai4/de5/gou4 wu4/quan4/le5 .",
+          "de": "Als die neunundzwanzigste Nummer gezogen ist, liegt nur noch ein Einkaufsgutschein über dreitausend Yuan auf dem Tisch.",
+          "lit": "Als bis zur neunundzwanzigsten Nummer gezogen ist, ist der übrige Preis auf dem Tisch nur noch ein Einkaufsgutschein über dreitausend Yuan."
+        },
+        {
+          "id": "h6-st01-15",
+          "zh": "同事们开玩笑说，四十四号今天大概只能回家睡觉了。",
+          "words": [
+            "同事|tong2 shi4",
+            "们|men5",
+            "开玩笑|kai1 wan2 xiao4",
+            "说|shuo1",
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4",
+            "今天|jin1 tian1",
+            "大概|da4 gai4",
+            "只能|zhi3 neng2",
+            "回|hui2",
+            "家|jia1",
+            "睡觉|shui4 jiao4",
+            "了|le5"
+          ],
+          "spoken": "tong2 shi4/men5/kai1 wan2 xiao4/shuo1 , si4/shi2/si4/hao4/jin1 tian1/da4 gai4/zhi3 neng2/hui2/jia1/shui4 jiao4/le5 .",
+          "de": "Die Kollegen scherzen, die Vierundvierzig könne heute wohl nur nach Hause gehen und schlafen.",
+          "lit": "Die Kollegen sagen im Scherz, Nummer vierundvierzig kann heute wahrscheinlich nur nach Hause gehen und schlafen."
+        },
+        {
+          "id": "h6-st01-16",
+          "zh": "丽娜一点儿也不着急，能跟同事们一起热闹热闹，她已经很开心了。",
+          "words": [
+            "丽娜|li4 na4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "着急|zhao2 ji2",
+            "能|neng2",
+            "跟|gen1",
+            "同事|tong2 shi4",
+            "们|men5",
+            "一起|yi4 qi3",
+            "热闹|re4 nao5",
+            "热闹|re4 nao5",
+            "她|ta1",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "开心|kai1 xin1",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/yi4 dian2 r5/ye3/bu4/zhao2 ji2 , neng2/gen1/tong2 shi4/men5/yi4 qi3/re4 nao5/re4 nao5 , ta1/yi3 jing1/hen3/kai1 xin1/le5 .",
+          "de": "Lena macht sich gar nichts daraus; dass sie mit den Kollegen feiern kann, freut sie schon genug.",
+          "lit": "Lena ist kein bisschen ungeduldig, dass sie mit den Kollegen zusammen fröhlich feiern kann, macht sie schon sehr froh."
+        },
+        {
+          "id": "h6-st01-17",
+          "para": true,
+          "zh": "最后一个号码，要请总裁亲自来抽。",
+          "words": [
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "号码|hao4 ma3",
+            "要|yao4",
+            "请|qing3",
+            "总裁|zong3 cai2",
+            "亲自|qin1 zi4",
+            "来|lai2",
+            "抽|chou1"
+          ],
+          "spoken": "zui4 hou4/yi2/ge5/hao4 ma3 , yao4/qing2/zong3 cai2/qin1 zi4/lai2/chou1 .",
+          "de": "Die letzte Nummer soll der Generaldirektor persönlich ziehen.",
+          "lit": "Die letzte Nummer muss man den Generaldirektor bitten, persönlich zu ziehen."
+        },
+        {
+          "id": "h6-st01-18",
+          "zh": "他刚走上舞台，大厅里的灯突然都关了，只有舞台上还有一点儿光。",
+          "words": [
+            "他|ta1",
+            "刚|gang1",
+            "走|zou3",
+            "上|shang4",
+            "舞台|wu3 tai2",
+            "大厅|da4 ting1",
+            "里|li3",
+            "的|de5",
+            "灯|deng1",
+            "突然|tu1 ran2",
+            "都|dou1",
+            "关|guan1",
+            "了|le5",
+            "只有|zhi3 you3",
+            "舞台|wu3 tai2",
+            "上|shang4",
+            "还|hai2",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "光|guang1"
+          ],
+          "spoken": "ta1/gang1/zou3/shang4/wu3 tai2 , da4 ting1/li3/de5/deng1/tu1 ran2/dou1/guan1/le5 , zhi2 you2/wu3 tai2/shang4/hai2/you3/yi4 dian3 r5/guang1 .",
+          "de": "Kaum ist er auf der Bühne, gehen im Saal plötzlich alle Lichter aus; nur auf der Bühne ist noch ein wenig Licht.",
+          "lit": "Er ist gerade auf die Bühne gegangen, da sind die Lampen im Saal plötzlich alle ausgegangen, nur auf der Bühne gibt es noch ein bisschen Licht."
+        },
+        {
+          "id": "h6-st01-19",
+          "zh": "总裁在黑暗里把手伸进红盒子，摸了好一会儿，才拿出一个号码。",
+          "words": [
+            "总裁|zong3 cai2",
+            "在|zai4",
+            "黑暗|hei1 an4",
+            "里|li3",
+            "把|ba3",
+            "手|shou3",
+            "伸|shen1",
+            "进|jin4",
+            "红|hong2",
+            "盒子|he2 zi5",
+            "摸|mo1",
+            "了|le5",
+            "好|hao3",
+            "一会儿|yi2 hui4 r5",
+            "才|cai2",
+            "拿|na2",
+            "出|chu1",
+            "一|yi1",
+            "个|ge4",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "zong3 cai2/zai4/hei1 an4/li2/ba2/shou3/shen1/jin4/hong2/he2 zi5 , mo1/le5/hao3/yi2 hui4 r5 , cai2/na2/chu1/yi2/ge5/hao4 ma3 .",
+          "de": "Im Dunkeln greift der Generaldirektor in die rote Schachtel, tastet eine ganze Weile herum und holt dann eine Nummer heraus.",
+          "lit": "Der Generaldirektor steckt im Dunkeln die Hand in die rote Schachtel, tastet eine gute Weile, erst dann holt er eine Nummer heraus."
+        },
+        {
+          "id": "h6-st01-20",
+          "zh": "他念出来的号码是四十四号。",
+          "words": [
+            "他|ta1",
+            "念|nian4",
+            "出来|chu1 lai2",
+            "的|de5",
+            "号码|hao4 ma3",
+            "是|shi4",
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4"
+          ],
+          "spoken": "ta1/nian4/chu1 lai5/de5/hao4 ma3/shi4/si4/shi2/si4/hao4 .",
+          "de": "Die Nummer, die er vorliest, ist die Vierundvierzig.",
+          "lit": "Die Nummer, die er vorgelesen hat, ist Nummer vierundvierzig."
+        },
+        {
+          "id": "h6-st01-21",
+          "zh": "灯一亮，全大厅的人都转过头来看丽娜，丽娜自己却半天没站起来。",
+          "words": [
+            "灯|deng1",
+            "一|yi1",
+            "亮|liang4",
+            "全|quan2",
+            "大厅|da4 ting1",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "转|zhuan3",
+            "过|guo5",
+            "头|tou2",
+            "来|lai2",
+            "看|kan4",
+            "丽娜|li4 na4",
+            "丽娜|li4 na4",
+            "自己|zi4 ji3",
+            "却|que4",
+            "半天|ban4 tian1",
+            "没|mei2",
+            "站|zhan4",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "deng1/yi2/liang4 , quan2/da4 ting1/de5/ren2/dou1/zhuan3/guo5/tou2/lai2/kan4/li4 na4 , li4 na4/zi4 ji3/que4/ban4 tian1/mei2/zhan4/qi3 lai5 .",
+          "de": "Als das Licht angeht, drehen sich alle im Saal zu Lena um, doch Lena selbst steht eine ganze Weile nicht auf.",
+          "lit": "Sobald das Licht hell wird, drehen die Leute im ganzen Saal alle den Kopf und sehen Lena an, Lena selbst aber ist eine lange Weile nicht aufgestanden."
+        },
+        {
+          "id": "h6-st01-22",
+          "para": true,
+          "zh": "刚才笑她的那几个同事，现在都跑过来问她，明年能不能跟她换号码。",
+          "words": [
+            "刚才|gang1 cai2",
+            "笑|xiao4",
+            "她|ta1",
+            "的|de5",
+            "那|na4",
+            "几|ji3",
+            "个|ge4",
+            "同事|tong2 shi4",
+            "现在|xian4 zai4",
+            "都|dou1",
+            "跑|pao3",
+            "过来|guo4 lai2",
+            "问|wen4",
+            "她|ta1",
+            "明年|ming2 nian2",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "跟|gen1",
+            "她|ta1",
+            "换|huan4",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "gang1 cai2/xiao4/ta1/de5/na4/ji3/ge5/tong2 shi4 , xian4 zai4/dou1/pao3/guo4 lai5/wen4/ta1 , ming2 nian2/neng2/bu5/neng2/gen1/ta1/huan4/hao4 ma3 .",
+          "de": "Die Kollegen, die vorhin über sie gelacht haben, kommen jetzt alle und fragen, ob sie nächstes Jahr mit ihr tauschen dürfen.",
+          "lit": "Die paar Kollegen, die vorhin über sie gelacht haben, laufen jetzt alle herüber und fragen sie, ob sie nächstes Jahr mit ihr die Nummer tauschen können."
+        },
+        {
+          "id": "h6-st01-23",
+          "zh": "第二天早上，丽娜收到了白老师发来的一张画。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "丽娜|li4 na4",
+            "收到|shou1 dao4",
+            "了|le5",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "发|fa1",
+            "来|lai2",
+            "的|de5",
+            "一|yi1",
+            "张|zhang1",
+            "画|hua4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , li4 na4/shou1 dao4/le5/bai2/lao3 shi1/fa1/lai2/de5/yi4/zhang1/hua4 .",
+          "de": "Am nächsten Morgen bekommt Lena von Herrn Bai ein Bild geschickt.",
+          "lit": "Am nächsten Morgen hat Lena ein Bild bekommen, das Herr Bai geschickt hat."
+        },
+        {
+          "id": "h6-st01-24",
+          "zh": "画上是一只小猫，抱着一个大大的四十四。",
+          "words": [
+            "画|hua4",
+            "上|shang4",
+            "是|shi4",
+            "一|yi1",
+            "只|zhi1",
+            "小|xiao3",
+            "猫|mao1",
+            "抱|bao4",
+            "着|zhe5",
+            "一|yi1",
+            "个|ge4",
+            "大大|da4 da4",
+            "的|de5",
+            "四|si4",
+            "十|shi2",
+            "四|si4"
+          ],
+          "spoken": "hua4/shang4/shi4/yi4/zhi1/xiao3/mao1 , bao4/zhe5/yi2/ge5/da4 da4/de5/si4/shi2/si4 .",
+          "de": "Darauf ist eine kleine Katze, die eine riesige Vierundvierzig im Arm hält.",
+          "lit": "Auf dem Bild ist eine kleine Katze, sie hält eine große, große Vierundvierzig im Arm."
+        },
+        {
+          "id": "h6-st01-25",
+          "zh": "画的下面，白老师写着，明年他还想跟丽娜换号码。",
+          "words": [
+            "画|hua4",
+            "的|de5",
+            "下面|xia4 mian4",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "写|xie3",
+            "着|zhe5",
+            "明年|ming2 nian2",
+            "他|ta1",
+            "还|hai2",
+            "想|xiang3",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "换|huan4",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "hua4/de5/xia4 mian5 , bai2/lao3 shi1/xie3/zhe5 , ming2 nian2/ta1/hai2/xiang3/gen1/li4 na4/huan4/hao4 ma3 .",
+          "de": "Darunter hat Herr Bai geschrieben, nächstes Jahr wolle er wieder mit Lena tauschen.",
+          "lit": "Unter dem Bild schreibt Herr Bai, nächstes Jahr möchte er noch mit Lena die Nummer tauschen."
+        },
+        {
+          "id": "h6-st01-26",
+          "zh": "不过这一次，他想要的是四十四号。",
+          "words": [
+            "不过|bu2 guo4",
+            "这|zhe4",
+            "一|yi1",
+            "次|ci4",
+            "他|ta1",
+            "想|xiang3",
+            "要|yao4",
+            "的|de5",
+            "是|shi4",
+            "四|si4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4"
+          ],
+          "spoken": "bu2 guo4/zhe4/yi2/ci4 , ta1/xiang3/yao4/de5/shi4/si4/shi2/si4/hao4 .",
+          "de": "Nur will er diesmal die Vierundvierzig haben.",
+          "lit": "Aber dieses Mal ist das, was er haben will, Nummer vierundvierzig."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum lachen die Kollegen über Lenas Nummer?",
+          "options": [
+            "Die Vier klingt wie „sterben“.",
+            "Die Nummer ist die letzte.",
+            "Lena hat zwei Nummern gezogen."
+          ],
+          "answer": 0,
+          "at": "h6-st01-04"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st01-05",
+          "q": {
+            "id": "h6-st01-q1",
+            "zh": "在德国，大家怕哪个数字？",
+            "words": [
+              "在|zai4",
+              "德国|de2 guo2",
+              "大家|da4 jia1",
+              "怕|pa4",
+              "哪个|na3 ge5",
+              "数字|shu4 zi4"
+            ],
+            "spoken": "zai4/de2 guo2 , da4 jia1/pa4/na3 ge5/shu4 zi4 ?",
+            "de": "Vor welcher Zahl fürchtet man sich in Deutschland?"
+          },
+          "options": [
+            {
+              "id": "h6-st01-q1a",
+              "zh": "十三。",
+              "words": [
+                "十|shi2",
+                "三|san1"
+              ],
+              "spoken": "shi2/san1 .",
+              "de": "Die Dreizehn."
+            },
+            {
+              "id": "h6-st01-q1b",
+              "zh": "四。",
+              "words": [
+                "四|si4"
+              ],
+              "spoken": "si4 .",
+              "de": "Die Vier."
+            },
+            {
+              "id": "h6-st01-q1c",
+              "zh": "十八。",
+              "words": [
+                "十|shi2",
+                "八|ba1"
+              ],
+              "spoken": "shi2/ba1 .",
+              "de": "Die Achtzehn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-st01-06",
+          "at": "h6-st01-08",
+          "q": {
+            "id": "h6-st01-q2",
+            "zh": "丽娜为什么没有跟白老师换号码？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "没有|mei2 you3",
+              "跟|gen1",
+              "白|bai2",
+              "老师|lao3 shi1",
+              "换|huan4",
+              "号码|hao4 ma3"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/mei2 you3/gen1/bai2/lao3 shi1/huan4/hao4 ma3 ?",
+            "de": "Warum tauscht Lena nicht mit Herrn Bai?"
+          },
+          "options": [
+            {
+              "id": "h6-st01-q2a",
+              "zh": "因为这是她自己拿到的号码。",
+              "words": [
+                "因为|yin1 wei4",
+                "这|zhe4",
+                "是|shi4",
+                "她|ta1",
+                "自己|zi4 ji3",
+                "拿|na2",
+                "到|dao4",
+                "的|de5",
+                "号码|hao4 ma3"
+              ],
+              "spoken": "yin1 wei4/zhe4/shi4/ta1/zi4 ji3/na2/dao4/de5/hao4 ma3 .",
+              "de": "Weil sie die Nummer selbst gezogen hat."
+            },
+            {
+              "id": "h6-st01-q2b",
+              "zh": "因为白老师的号码不好。",
+              "words": [
+                "因为|yin1 wei4",
+                "白|bai2",
+                "老师|lao3 shi1",
+                "的|de5",
+                "号码|hao4 ma3",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "yin1 wei4/bai2/lao3 shi1/de5/hao4 ma3/bu4/hao3 .",
+              "de": "Weil Herr Bais Nummer schlecht ist."
+            },
+            {
+              "id": "h6-st01-q2c",
+              "zh": "因为小常不让他们换。",
+              "words": [
+                "因为|yin1 wei4",
+                "小|xiao3",
+                "常|chang2",
+                "不|bu4",
+                "让|rang4",
+                "他们|ta1 men5",
+                "换|huan4"
+              ],
+              "spoken": "yin1 wei4/xiao3/chang2/bu2/rang4/ta1 men5/huan4 .",
+              "de": "Weil Xiao Chang es nicht erlaubt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kann Xiao Chang bei der Verlosung nicht gewinnen?",
+          "options": [
+            "Er moderiert und hat keinen Platz.",
+            "Er ist zu spät gekommen.",
+            "Er hat seine Nummer verloren."
+          ],
+          "answer": 0,
+          "at": "h6-st01-09"
+        },
+        {
+          "q": "Was gewinnt Herr Bai?",
+          "options": [
+            "ein Pfund guten Tee",
+            "ein Handy",
+            "einen roten Umschlag"
+          ],
+          "answer": 0,
+          "at": "h6-st01-10"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st01-14",
+          "q": {
+            "id": "h6-st01-q3",
+            "zh": "最后剩余的奖品是什么？",
+            "words": [
+              "最后|zui4 hou4",
+              "剩余|sheng4 yu2",
+              "的|de5",
+              "奖品|jiang3 pin3",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zui4 hou4/sheng4 yu2/de5/jiang2 pin3/shi4/shen2 me5 ?",
+            "de": "Welcher Preis ist am Ende noch übrig?"
+          },
+          "options": [
+            {
+              "id": "h6-st01-q3a",
+              "zh": "一张三千块的购物券。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "三|san1",
+                "千|qian1",
+                "块|kuai4",
+                "的|de5",
+                "购物|gou4 wu4",
+                "券|quan4"
+              ],
+              "spoken": "yi4/zhang1/san1/qian1/kuai4/de5/gou4 wu4/quan4 .",
+              "de": "Ein Einkaufsgutschein über dreitausend Yuan."
+            },
+            {
+              "id": "h6-st01-q3b",
+              "zh": "一斤好茶。",
+              "words": [
+                "一|yi1",
+                "斤|jin1",
+                "好|hao3",
+                "茶|cha2"
+              ],
+              "spoken": "yi4/jin1/hao3/cha2 .",
+              "de": "Ein Pfund guten Tee."
+            },
+            {
+              "id": "h6-st01-q3c",
+              "zh": "一个新手机。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "新|xin1",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "yi2/ge5/xin1/shou3 ji1 .",
+              "de": "Ein neues Handy."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st01-14",
+          "gap": 12,
+          "wrong": [
+            "名额|ming2 e2",
+            "黑暗|hei1 an4"
+          ]
+        },
+        {
+          "q": "Wer zieht die letzte Nummer?",
+          "options": [
+            "der Generaldirektor",
+            "Frau Jiang",
+            "Herr Bai"
+          ],
+          "answer": 0,
+          "at": "h6-st01-17"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st01-22",
+          "q": {
+            "id": "h6-st01-q4",
+            "zh": "总裁抽完奖以后，那几个同事想做什么？",
+            "words": [
+              "总裁|zong3 cai2",
+              "抽|chou1",
+              "完|wan2",
+              "奖|jiang3",
+              "以后|yi3 hou4",
+              "那|na4",
+              "几|ji3",
+              "个|ge4",
+              "同事|tong2 shi4",
+              "想|xiang3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zong3 cai2/chou1/wan2/jiang2/yi3 hou4 , na4/ji3/ge5/tong2 shi4/xiang3/zuo4/shen2 me5 ?",
+            "de": "Was wollen die Kollegen, nachdem der Generaldirektor gezogen hat?"
+          },
+          "options": [
+            {
+              "id": "h6-st01-q4a",
+              "zh": "明年跟丽娜换号码。",
+              "words": [
+                "明年|ming2 nian2",
+                "跟|gen1",
+                "丽娜|li4 na4",
+                "换|huan4",
+                "号码|hao4 ma3"
+              ],
+              "spoken": "ming2 nian2/gen1/li4 na4/huan4/hao4 ma3 .",
+              "de": "Nächstes Jahr mit Lena die Nummer tauschen."
+            },
+            {
+              "id": "h6-st01-q4b",
+              "zh": "再抽一次奖。",
+              "words": [
+                "再|zai4",
+                "抽|chou1",
+                "一|yi1",
+                "次|ci4",
+                "奖|jiang3"
+              ],
+              "spoken": "zai4/chou1/yi2/ci4/jiang3 .",
+              "de": "Noch einmal losen."
+            },
+            {
+              "id": "h6-st01-q4c",
+              "zh": "请丽娜吃饭。",
+              "words": [
+                "请|qing3",
+                "丽娜|li4 na4",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "qing3/li4 na4/chi1/fan4 .",
+              "de": "Lena zum Essen einladen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist auf Herrn Bais Bild zu sehen?",
+          "options": [
+            "eine kleine Katze mit einer großen Vierundvierzig",
+            "ein Päckchen Tee",
+            "der Generaldirektor auf der Bühne"
+          ],
+          "answer": 0,
+          "at": "h6-st01-24"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "抽奖|chou1 jiang3",
+            "奖品|jiang3 pin3",
+            "剩余|sheng4 yu2",
+            "黑暗|hei1 an4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-st37",
+      "title": "Was ist eine Jahresfeier wert?",
+      "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
+      "speakers": {},
+      "form": "artikel",
+      "lines": [
+        {
+          "id": "h6-st37-01",
+          "look": "title",
+          "zh": "一场年会，值得吗？",
+          "words": [
+            "一|yi1",
+            "场|chang3",
+            "年会|nian2 hui4",
+            "值得|zhi2 de2",
+            "吗|ma5"
+          ],
+          "spoken": "yi4/chang3/nian2 hui4 , zhi2 de2/ma5 ?",
+          "de": "Ist eine Jahresfeier das wert?",
+          "lit": "Eine Jahresfeier, lohnt sie sich?"
+        },
+        {
+          "id": "h6-st37-02",
+          "zh": "每到年底，很多公司都忙着准备年会。",
+          "words": [
+            "每|mei3",
+            "到|dao4",
+            "年底|nian2 di3",
+            "很|hen3",
+            "多|duo1",
+            "公司|gong1 si1",
+            "都|dou1",
+            "忙|mang2",
+            "着|zhe5",
+            "准备|zhun3 bei4",
+            "年会|nian2 hui4"
+          ],
+          "spoken": "mei3/dao4/nian2 di3 , hen3/duo1/gong1 si1/dou1/mang2/zhe5/zhun3 bei4/nian2 hui4 .",
+          "de": "Jedes Jahr zum Jahresende sind viele Firmen mit der Vorbereitung ihrer Jahresfeier beschäftigt.",
+          "lit": "Jedes Mal, wenn das Jahresende kommt, sind viele Firmen beschäftigt, die Jahresfeier vorzubereiten."
+        },
+        {
+          "id": "h6-st37-03",
+          "zh": "吃饭、看节目、发红包，一场大型年会要花几十万块，甚至几百万块。",
+          "words": [
+            "吃|chi1",
+            "饭|fan4",
+            "看|kan4",
+            "节目|jie2 mu4",
+            "发|fa1",
+            "红包|hong2 bao1",
+            "一|yi1",
+            "场|chang3",
+            "大型|da4 xing2",
+            "年会|nian2 hui4",
+            "要|yao4",
+            "花|hua1",
+            "几|ji3",
+            "十|shi2",
+            "万|wan4",
+            "块|kuai4",
+            "甚至|shen4 zhi4",
+            "几|ji3",
+            "百|bai3",
+            "万|wan4",
+            "块|kuai4"
+          ],
+          "spoken": "chi1/fan4 , kan4/jie2 mu4 , fa1/hong2 bao1 , yi4/chang3/da4 xing2/nian2 hui4/yao4/hua1/ji3/shi2/wan4/kuai4 , shen4 zhi4/ji2/bai3/wan4/kuai4 .",
+          "de": "Essen, ein Programm, rote Umschläge: Eine große Jahresfeier kostet Hunderttausende Yuan, manchmal sogar Millionen.",
+          "lit": "Essen, Programm ansehen, rote Umschläge verteilen, eine große Jahresfeier kostet einige Hunderttausend Yuan, sogar einige Millionen Yuan."
+        },
+        {
+          "id": "h6-st37-04",
+          "zh": "然而，对于年会，员工们的看法并不一样。",
+          "words": [
+            "然而|ran2 er2",
+            "对于|dui4 yu2",
+            "年会|nian2 hui4",
+            "员工|yuan2 gong1",
+            "们|men5",
+            "的|de5",
+            "看法|kan4 fa3",
+            "并|bing4",
+            "不|bu4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "ran2 er2 , dui4 yu2/nian2 hui4 , yuan2 gong1/men5/de5/kan4 fa3/bing4/bu4/yi2 yang4 .",
+          "de": "Doch was die Jahresfeier angeht, sind sich die Angestellten keineswegs einig.",
+          "lit": "Jedoch, was die Jahresfeier betrifft, sind die Ansichten der Angestellten überhaupt nicht gleich."
+        },
+        {
+          "id": "h6-st37-05",
+          "para": true,
+          "zh": "十二月，一家网站对五千多名公司员工做了一项调查。",
+          "words": [
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "一|yi1",
+            "家|jia1",
+            "网站|wang3 zhan4",
+            "对|dui4",
+            "五|wu3",
+            "千|qian1",
+            "多|duo1",
+            "名|ming2",
+            "公司|gong1 si1",
+            "员工|yuan2 gong1",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "项|xiang4",
+            "调查|diao4 cha2"
+          ],
+          "spoken": "shi2/er4/yue4 , yi4/jia1/wang3 zhan4/dui4/wu3/qian1/duo1/ming2/gong1 si1/yuan2 gong1/zuo4/le5/yi2/xiang4/diao4 cha2 .",
+          "de": "Im Dezember hat eine Website über fünftausend Angestellte von Firmen befragt.",
+          "lit": "Im Dezember hat eine Website bei über fünftausend Firmenangestellten eine Umfrage gemacht."
+        },
+        {
+          "id": "h6-st37-06",
+          "zh": "结果显示，喜欢年会节目的人只有百分之三十。",
+          "words": [
+            "结果|jie2 guo3",
+            "显示|xian3 shi4",
+            "喜欢|xi3 huan5",
+            "年会|nian2 hui4",
+            "节目|jie2 mu4",
+            "的|de5",
+            "人|ren2",
+            "只有|zhi3 you3",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "三|san1",
+            "十|shi2"
+          ],
+          "spoken": "jie2 guo2/xian3 shi4 , xi3 huan5/nian2 hui4/jie2 mu4/de5/ren2/zhi2 you2/bai3/fen1/zhi1/san1/shi2 .",
+          "de": "Das Ergebnis zeigt, dass nur dreißig Prozent das Programm der Jahresfeier mögen.",
+          "lit": "Das Ergebnis zeigt, die Leute, die das Programm der Jahresfeier mögen, sind nur dreißig Prozent."
+        },
+        {
+          "id": "h6-st37-07",
+          "zh": "大家最希望得到的是年终奖，其次是多放几天假。",
+          "words": [
+            "大家|da4 jia1",
+            "最|zui4",
+            "希望|xi1 wang4",
+            "得到|de2 dao4",
+            "的|de5",
+            "是|shi4",
+            "年终|nian2 zhong1",
+            "奖|jiang3",
+            "其次|qi2 ci4",
+            "是|shi4",
+            "多|duo1",
+            "放|fang4",
+            "几|ji3",
+            "天|tian1",
+            "假|jia3"
+          ],
+          "spoken": "da4 jia1/zui4/xi1 wang4/de2 dao4/de5/shi4/nian2 zhong1/jiang3 , qi2 ci4/shi4/duo1/fang4/ji3/tian1/jia3 .",
+          "de": "Am meisten wünschen sich alle eine Jahresprämie, an zweiter Stelle ein paar zusätzliche freie Tage.",
+          "lit": "Was alle am meisten zu bekommen hoffen, ist die Jahresprämie, an zweiter Stelle, ein paar Tage mehr freizugeben."
+        },
+        {
+          "id": "h6-st37-08",
+          "zh": "还有不少人说，年会上他们最怕的，是被领导叫上台表演节目。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "不|bu4",
+            "少|shao3",
+            "人|ren2",
+            "说|shuo1",
+            "年会|nian2 hui4",
+            "上|shang4",
+            "他们|ta1 men5",
+            "最|zui4",
+            "怕|pa4",
+            "的|de5",
+            "是|shi4",
+            "被|bei4",
+            "领导|ling3 dao3",
+            "叫|jiao4",
+            "上|shang4",
+            "台|tai2",
+            "表演|biao3 yan3",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "hai2/you3/bu4/shao3/ren2/shuo1 , nian2 hui4/shang4/ta1 men5/zui4/pa4/de5 , shi4/bei4/ling2 dao3/jiao4/shang4/tai2/biao2 yan3/jie2 mu4 .",
+          "de": "Viele sagen außerdem, am meisten fürchten sie auf der Feier, vom Chef zu einem Auftritt auf die Bühne gerufen zu werden.",
+          "lit": "Es gibt noch nicht wenige, die sagen, was sie auf der Jahresfeier am meisten fürchten, ist, von der Leitung auf die Bühne gerufen zu werden, um eine Nummer aufzuführen."
+        },
+        {
+          "id": "h6-st37-09",
+          "zh": "由于年会常常在周末举行，不少人觉得自己少了一个休息日。",
+          "words": [
+            "由于|you2 yu2",
+            "年会|nian2 hui4",
+            "常常|chang2 chang2",
+            "在|zai4",
+            "周末|zhou1 mo4",
+            "举行|ju3 xing2",
+            "不|bu4",
+            "少|shao3",
+            "人|ren2",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "少|shao3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "休息|xiu1 xi5",
+            "日|ri4"
+          ],
+          "spoken": "you2 yu2/nian2 hui4/chang2 chang2/zai4/zhou1 mo4/ju3 xing2 , bu4/shao3/ren2/jue2 de5/zi4 ji2/shao3/le5/yi2/ge5/xiu1 xi5/ri4 .",
+          "de": "Weil die Feier oft am Wochenende stattfindet, haben nicht wenige das Gefühl, einen freien Tag zu verlieren.",
+          "lit": "Weil die Jahresfeier oft am Wochenende abgehalten wird, finden nicht wenige, dass ihnen ein Ruhetag fehlt."
+        },
+        {
+          "id": "h6-st37-10",
+          "para": true,
+          "zh": "对于公司来说，年会却不只是为了热闹。",
+          "words": [
+            "对于|dui4 yu2",
+            "公司|gong1 si1",
+            "来|lai2",
+            "说|shuo1",
+            "年会|nian2 hui4",
+            "却|que4",
+            "不|bu4",
+            "只是|zhi3 shi4",
+            "为了|wei4 le5",
+            "热闹|re4 nao5"
+          ],
+          "spoken": "dui4 yu2/gong1 si1/lai2/shuo1 , nian2 hui4/que4/bu4/zhi3 shi4/wei4 le5/re4 nao5 .",
+          "de": "Für die Firmen dagegen geht es bei der Jahresfeier nicht nur ums Feiern.",
+          "lit": "Was die Firmen betrifft, ist die Jahresfeier dagegen nicht nur für die Geselligkeit da."
+        },
+        {
+          "id": "h6-st37-11",
+          "zh": "一家公司的负责人说，在年会上，员工能认识别的部门的同事，大家的关系会更近。",
+          "words": [
+            "一|yi1",
+            "家|jia1",
+            "公司|gong1 si1",
+            "的|de5",
+            "负责人|fu4 ze2 ren2",
+            "说|shuo1",
+            "在|zai4",
+            "年会|nian2 hui4",
+            "上|shang4",
+            "员工|yuan2 gong1",
+            "能|neng2",
+            "认识|ren4 shi5",
+            "别的|bie2 de5",
+            "部门|bu4 men2",
+            "的|de5",
+            "同事|tong2 shi4",
+            "大家|da4 jia1",
+            "的|de5",
+            "关系|guan1 xi4",
+            "会|hui4",
+            "更|geng4",
+            "近|jin4"
+          ],
+          "spoken": "yi4/jia1/gong1 si1/de5/fu4 ze2 ren2/shuo1 , zai4/nian2 hui4/shang4 , yuan2 gong1/neng2/ren4 shi5/bie2 de5/bu4 men2/de5/tong2 shi4 , da4 jia1/de5/guan1 xi4/hui4/geng4/jin4 .",
+          "de": "Der Leiter einer Firma sagt, auf der Feier lernen die Angestellten Kollegen aus anderen Abteilungen kennen, und alle rücken näher zusammen.",
+          "lit": "Der Verantwortliche einer Firma sagt, auf der Jahresfeier können Angestellte Kollegen aus anderen Abteilungen kennenlernen, die Beziehungen aller werden enger."
+        },
+        {
+          "id": "h6-st37-12",
+          "zh": "此外，年会上常常评选年度优秀员工，努力工作的人能得到荣誉，别人也会受到激励。",
+          "words": [
+            "此外|ci3 wai4",
+            "年会|nian2 hui4",
+            "上|shang4",
+            "常常|chang2 chang2",
+            "评选|ping2 xuan3",
+            "年度|nian2 du4",
+            "优秀|you1 xiu4",
+            "员工|yuan2 gong1",
+            "努力|nu3 li4",
+            "工作|gong1 zuo4",
+            "的|de5",
+            "人|ren2",
+            "能|neng2",
+            "得到|de2 dao4",
+            "荣誉|rong2 yu4",
+            "别人|bie2 ren2",
+            "也|ye3",
+            "会|hui4",
+            "受到|shou4 dao4",
+            "激励|ji1 li4"
+          ],
+          "spoken": "ci3 wai4 , nian2 hui4/shang4/chang2 chang2/ping2 xuan3/nian2 du4/you1 xiu4/yuan2 gong1 , nu3 li4/gong1 zuo4/de5/ren2/neng2/de2 dao4/rong2 yu4 , bie2 ren2/ye3/hui4/shou4 dao4/ji1 li4 .",
+          "de": "Außerdem werden auf der Feier oft die Mitarbeiter des Jahres gekürt: Wer sich anstrengt, wird geehrt, und das spornt auch die anderen an.",
+          "lit": "Außerdem wählt man auf der Jahresfeier oft die hervorragenden Angestellten des Jahres, wer fleißig arbeitet, kann eine Ehre bekommen, andere werden auch angespornt."
+        },
+        {
+          "id": "h6-st37-13",
+          "para": true,
+          "zh": "尽管如此，今年不少公司都把年会办得比以前简单。",
+          "words": [
+            "尽管|jin3 guan3",
+            "如此|ru2 ci3",
+            "今年|jin1 nian2",
+            "不|bu4",
+            "少|shao3",
+            "公司|gong1 si1",
+            "都|dou1",
+            "把|ba3",
+            "年会|nian2 hui4",
+            "办|ban4",
+            "得|de5",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "简单|jian3 dan1"
+          ],
+          "spoken": "jin2 guan3/ru2 ci3 , jin1 nian2/bu4/shao3/gong1 si1/dou1/ba3/nian2 hui4/ban4/de5/bi2/yi3 qian2/jian3 dan1 .",
+          "de": "Trotzdem feiern dieses Jahr viele Firmen bescheidener als früher.",
+          "lit": "Obwohl es so ist, richten dieses Jahr nicht wenige Firmen die Jahresfeier einfacher aus als früher."
+        },
+        {
+          "id": "h6-st37-14",
+          "zh": "有的公司不去酒店了，就在公司里一起吃顿饭。",
+          "words": [
+            "有的|you3 de5",
+            "公司|gong1 si1",
+            "不|bu4",
+            "去|qu4",
+            "酒店|jiu3 dian4",
+            "了|le5",
+            "就|jiu4",
+            "在|zai4",
+            "公司|gong1 si1",
+            "里|li3",
+            "一起|yi4 qi3",
+            "吃|chi1",
+            "顿|dun4",
+            "饭|fan4"
+          ],
+          "spoken": "you3 de5/gong1 si1/bu2/qu4/jiu3 dian4/le5 , jiu4/zai4/gong1 si1/li5/yi4 qi3/chi1/dun4/fan4 .",
+          "de": "Manche gehen nicht mehr ins Hotel, sondern essen einfach in der Firma zusammen.",
+          "lit": "Manche Firmen gehen nicht mehr ins Hotel, sie essen einfach in der Firma zusammen eine Mahlzeit."
+        },
+        {
+          "id": "h6-st37-15",
+          "zh": "省下来的钱，有的发给员工，有的用来给大家多放一天假。",
+          "words": [
+            "省|sheng3",
+            "下来|xia4 lai2",
+            "的|de5",
+            "钱|qian2",
+            "有的|you3 de5",
+            "发|fa1",
+            "给|gei3",
+            "员工|yuan2 gong1",
+            "有的|you3 de5",
+            "用来|yong4 lai2",
+            "给|gei3",
+            "大家|da4 jia1",
+            "多|duo1",
+            "放|fang4",
+            "一|yi1",
+            "天|tian1",
+            "假|jia3"
+          ],
+          "spoken": "sheng3/xia4 lai5/de5/qian2 , you3 de5/fa1/gei3/yuan2 gong1 , you3 de5/yong4 lai2/gei3/da4 jia1/duo1/fang4/yi4/tian1/jia3 .",
+          "de": "Das gesparte Geld bekommen bei manchen die Angestellten, bei anderen gibt es dafür einen freien Tag mehr.",
+          "lit": "Das gesparte Geld geben manche den Angestellten, manche verwenden es, um allen einen Tag mehr freizugeben."
+        },
+        {
+          "id": "h6-st37-16",
+          "zh": "一位员工说，只要年终奖不少，年会简单一点儿也没关系。",
+          "words": [
+            "一|yi1",
+            "位|wei4",
+            "员工|yuan2 gong1",
+            "说|shuo1",
+            "只要|zhi3 yao4",
+            "年终|nian2 zhong1",
+            "奖|jiang3",
+            "不|bu4",
+            "少|shao3",
+            "年会|nian2 hui4",
+            "简单|jian3 dan1",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "没关系|mei2 guan1 xi5"
+          ],
+          "spoken": "yi2/wei4/yuan2 gong1/shuo1 , zhi3 yao4/nian2 zhong1/jiang3/bu4/shao3 , nian2 hui4/jian3 dan1/yi4 dian2 r5/ye3/mei2 guan1 xi5 .",
+          "de": "Ein Angestellter sagt, solange die Jahresprämie nicht kleiner wird, darf die Feier ruhig etwas einfacher sein.",
+          "lit": "Ein Angestellter sagt, solange die Jahresprämie nicht wenig ist, macht es auch nichts, wenn die Jahresfeier etwas einfacher ist."
+        },
+        {
+          "id": "h6-st37-17",
+          "para": true,
+          "zh": "有意思的是，很多人说，年会上最让人期待的，还是最后能不能拿到一个大红包。",
+          "words": [
+            "有意思|you3 yi4 si5",
+            "的|de5",
+            "是|shi4",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "说|shuo1",
+            "年会|nian2 hui4",
+            "上|shang4",
+            "最|zui4",
+            "让|rang4",
+            "人|ren2",
+            "期待|qi1 dai4",
+            "的|de5",
+            "还是|hai2 shi5",
+            "最后|zui4 hou4",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "拿|na2",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "红包|hong2 bao1"
+          ],
+          "spoken": "you3 yi4 si5/de5/shi4 , hen3/duo1/ren2/shuo1 , nian2 hui4/shang4/zui4/rang4/ren2/qi1 dai4/de5 , hai2 shi5/zui4 hou4/neng2/bu5/neng2/na2/dao4/yi2/ge5/da4/hong2 bao1 .",
+          "de": "Interessanterweise sagen viele, das Spannendste an einer Jahresfeier sei immer noch, ob man am Ende einen dicken roten Umschlag bekommt.",
+          "lit": "Interessant ist, viele sagen, was auf der Jahresfeier am meisten erwarten lässt, ist immer noch, ob man am Ende einen großen roten Umschlag bekommen kann."
+        },
+        {
+          "id": "h6-st37-18",
+          "zh": "也有人觉得，忙了一年，大家能坐在一起热闹热闹，就已经很好了。",
+          "words": [
+            "也|ye3",
+            "有|you3",
+            "人|ren2",
+            "觉得|jue2 de5",
+            "忙|mang2",
+            "了|le5",
+            "一|yi1",
+            "年|nian2",
+            "大家|da4 jia1",
+            "能|neng2",
+            "坐|zuo4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "热闹|re4 nao5",
+            "热闹|re4 nao5",
+            "就|jiu4",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "ye2/you3/ren2/jue2 de5 , mang2/le5/yi4/nian2 , da4 jia1/neng2/zuo4/zai4/yi4 qi3/re4 nao5/re4 nao5 , jiu4/yi3 jing1/hen2/hao3/le5 .",
+          "de": "Andere finden, nach einem Jahr voller Arbeit sei es schon schön genug, einmal gemeinsam zu feiern.",
+          "lit": "Es gibt auch Leute, die finden, nachdem man ein Jahr beschäftigt war, ist es schon sehr gut, wenn alle zusammensitzen und es lustig haben können."
+        },
+        {
+          "id": "h6-st37-19",
+          "zh": "看来，年会开不开、怎么开，最好先问一问员工自己。",
+          "words": [
+            "看来|kan4 lai2",
+            "年会|nian2 hui4",
+            "开|kai1",
+            "不|bu4",
+            "开|kai1",
+            "怎么|zen3 me5",
+            "开|kai1",
+            "最好|zui4 hao3",
+            "先|xian1",
+            "问|wen4",
+            "一|yi1",
+            "问|wen4",
+            "员工|yuan2 gong1",
+            "自己|zi4 ji3"
+          ],
+          "spoken": "kan4 lai2 , nian2 hui4/kai1/bu5/kai1 , zen3 me5/kai1 , zui4 hao3/xian1/wen4/yi2/wen4/yuan2 gong1/zi4 ji3 .",
+          "de": "Ob und wie man feiert, fragt man also am besten zuerst die Angestellten selbst.",
+          "lit": "Wie es aussieht, ob man die Jahresfeier abhält und wie, fragt man am besten zuerst die Angestellten selbst."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kostet eine große Jahresfeier laut dem Artikel?",
+          "options": [
+            "Hunderttausende Yuan, manchmal sogar Millionen",
+            "ein paar Tausend Yuan",
+            "nur ein Abendessen"
+          ],
+          "answer": 0,
+          "at": "h6-st37-03"
+        },
+        {
+          "q": "Wie viele mögen das Programm der Jahresfeier?",
+          "options": [
+            "dreißig Prozent",
+            "die Hälfte",
+            "fast alle"
+          ],
+          "answer": 0,
+          "at": "h6-st37-06"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st37-07",
+          "q": {
+            "id": "h6-st37-q1",
+            "zh": "员工最希望得到什么？",
+            "words": [
+              "员工|yuan2 gong1",
+              "最|zui4",
+              "希望|xi1 wang4",
+              "得到|de2 dao4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "yuan2 gong1/zui4/xi1 wang4/de2 dao4/shen2 me5 ?",
+            "de": "Was wünschen sich die Angestellten am meisten?"
+          },
+          "options": [
+            {
+              "id": "h6-st37-q1a",
+              "zh": "年终奖。",
+              "words": [
+                "年终|nian2 zhong1",
+                "奖|jiang3"
+              ],
+              "spoken": "nian2 zhong1/jiang3 .",
+              "de": "Eine Jahresprämie."
+            },
+            {
+              "id": "h6-st37-q1b",
+              "zh": "一个好的节目。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "好|hao3",
+                "的|de5",
+                "节目|jie2 mu4"
+              ],
+              "spoken": "yi2/ge5/hao3/de5/jie2 mu4 .",
+              "de": "Ein gutes Programm."
+            },
+            {
+              "id": "h6-st37-q1c",
+              "zh": "在酒店吃饭。",
+              "words": [
+                "在|zai4",
+                "酒店|jiu3 dian4",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "zai4/jiu3 dian4/chi1/fan4 .",
+              "de": "Ein Essen im Hotel."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sind manche von der Jahresfeier nicht begeistert?",
+          "options": [
+            "Sie findet oft am Wochenende statt.",
+            "Sie ist zu kurz.",
+            "Es gibt dort nichts zu essen."
+          ],
+          "answer": 0,
+          "at": "h6-st37-09"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st37-10",
+          "at": "h6-st37-12",
+          "q": {
+            "id": "h6-st37-q2",
+            "zh": "对公司来说，年会有什么好处？",
+            "words": [
+              "对|dui4",
+              "公司|gong1 si1",
+              "来|lai2",
+              "说|shuo1",
+              "年会|nian2 hui4",
+              "有|you3",
+              "什么|shen2 me5",
+              "好处|hao3 chu4"
+            ],
+            "spoken": "dui4/gong1 si1/lai2/shuo1 , nian2 hui4/you3/shen2 me5/hao3 chu4 ?",
+            "de": "Welche Vorteile hat die Jahresfeier für die Firmen?"
+          },
+          "options": [
+            {
+              "id": "h6-st37-q2a",
+              "zh": "员工能认识别的部门的同事，也能受到激励。",
+              "words": [
+                "员工|yuan2 gong1",
+                "能|neng2",
+                "认识|ren4 shi5",
+                "别的|bie2 de5",
+                "部门|bu4 men2",
+                "的|de5",
+                "同事|tong2 shi4",
+                "也|ye3",
+                "能|neng2",
+                "受到|shou4 dao4",
+                "激励|ji1 li4"
+              ],
+              "spoken": "yuan2 gong1/neng2/ren4 shi5/bie2 de5/bu4 men2/de5/tong2 shi4 , ye3/neng2/shou4 dao4/ji1 li4 .",
+              "de": "Die Angestellten lernen Kollegen aus anderen Abteilungen kennen und werden angespornt."
+            },
+            {
+              "id": "h6-st37-q2b",
+              "zh": "公司能省下很多钱。",
+              "words": [
+                "公司|gong1 si1",
+                "能|neng2",
+                "省|sheng3",
+                "下|xia4",
+                "很|hen3",
+                "多|duo1",
+                "钱|qian2"
+              ],
+              "spoken": "gong1 si1/neng2/sheng3/xia4/hen3/duo1/qian2 .",
+              "de": "Die Firma spart viel Geld."
+            },
+            {
+              "id": "h6-st37-q2c",
+              "zh": "员工能多放几天假。",
+              "words": [
+                "员工|yuan2 gong1",
+                "能|neng2",
+                "多|duo1",
+                "放|fang4",
+                "几|ji3",
+                "天|tian1",
+                "假|jia3"
+              ],
+              "spoken": "yuan2 gong1/neng2/duo1/fang4/ji3/tian1/jia3 .",
+              "de": "Die Angestellten bekommen mehr freie Tage."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st37-12",
+          "gap": 14,
+          "wrong": [
+            "机制|ji1 zhi4",
+            "多余|duo1 yu2"
+          ]
+        },
+        {
+          "q": "Was machen dieses Jahr viele Firmen anders?",
+          "options": [
+            "Sie feiern bescheidener als früher.",
+            "Sie feiern zweimal im Jahr.",
+            "Sie laden auch die Familien ein."
+          ],
+          "answer": 0,
+          "at": "h6-st37-13"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st37-15",
+          "q": {
+            "id": "h6-st37-q3",
+            "zh": "省下来的钱，公司用来做什么？",
+            "words": [
+              "省|sheng3",
+              "下来|xia4 lai2",
+              "的|de5",
+              "钱|qian2",
+              "公司|gong1 si1",
+              "用来|yong4 lai2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "sheng3/xia4 lai5/de5/qian2 , gong1 si1/yong4 lai2/zuo4/shen2 me5 ?",
+            "de": "Wofür verwenden die Firmen das gesparte Geld?"
+          },
+          "options": [
+            {
+              "id": "h6-st37-q3a",
+              "zh": "发给员工，或者给大家多放一天假。",
+              "words": [
+                "发|fa1",
+                "给|gei3",
+                "员工|yuan2 gong1",
+                "或者|huo4 zhe3",
+                "给|gei3",
+                "大家|da4 jia1",
+                "多|duo1",
+                "放|fang4",
+                "一|yi1",
+                "天|tian1",
+                "假|jia3"
+              ],
+              "spoken": "fa1/gei3/yuan2 gong1 , huo4 zhe2/gei3/da4 jia1/duo1/fang4/yi4/tian1/jia3 .",
+              "de": "Sie geben es den Angestellten oder einen freien Tag mehr."
+            },
+            {
+              "id": "h6-st37-q3b",
+              "zh": "去更好的酒店。",
+              "words": [
+                "去|qu4",
+                "更|geng4",
+                "好|hao3",
+                "的|de5",
+                "酒店|jiu3 dian4"
+              ],
+              "spoken": "qu4/geng4/hao3/de5/jiu3 dian4 .",
+              "de": "Für ein besseres Hotel."
+            },
+            {
+              "id": "h6-st37-q3c",
+              "zh": "请更有名的人表演节目。",
+              "words": [
+                "请|qing3",
+                "更|geng4",
+                "有名|you3 ming2",
+                "的|de5",
+                "人|ren2",
+                "表演|biao3 yan3",
+                "节目|jie2 mu4"
+              ],
+              "spoken": "qing3/geng4/you3 ming2/de5/ren2/biao2 yan3/jie2 mu4 .",
+              "de": "Für berühmtere Künstler im Programm."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Worauf freuen sich viele bei der Jahresfeier am meisten?",
+          "options": [
+            "auf einen dicken roten Umschlag am Ende",
+            "auf das Programm",
+            "auf die Rede des Chefs"
+          ],
+          "answer": 0,
+          "at": "h6-st37-17"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st37-19",
+          "q": {
+            "id": "h6-st37-q4",
+            "zh": "文章最后说，应该怎么办？",
+            "words": [
+              "文章|wen2 zhang1",
+              "最后|zui4 hou4",
+              "说|shuo1",
+              "应该|ying1 gai1",
+              "怎么办|zen3 me5 ban4"
+            ],
+            "spoken": "wen2 zhang1/zui4 hou4/shuo1 , ying1 gai1/zen3 me5 ban4 ?",
+            "de": "Was empfiehlt der Artikel am Schluss?"
+          },
+          "options": [
+            {
+              "id": "h6-st37-q4a",
+              "zh": "先问一问员工自己。",
+              "words": [
+                "先|xian1",
+                "问|wen4",
+                "一|yi1",
+                "问|wen4",
+                "员工|yuan2 gong1",
+                "自己|zi4 ji3"
+              ],
+              "spoken": "xian1/wen4/yi2/wen4/yuan2 gong1/zi4 ji3 .",
+              "de": "Erst einmal die Angestellten selbst fragen."
+            },
+            {
+              "id": "h6-st37-q4b",
+              "zh": "以后不开年会了。",
+              "words": [
+                "以后|yi3 hou4",
+                "不|bu4",
+                "开|kai1",
+                "年会|nian2 hui4",
+                "了|le5"
+              ],
+              "spoken": "yi3 hou4/bu4/kai1/nian2 hui4/le5 .",
+              "de": "Künftig keine Jahresfeier mehr abhalten."
+            },
+            {
+              "id": "h6-st37-q4c",
+              "zh": "年会都在酒店开。",
+              "words": [
+                "年会|nian2 hui4",
+                "都|dou1",
+                "在|zai4",
+                "酒店|jiu3 dian4",
+                "开|kai1"
+              ],
+              "spoken": "nian2 hui4/dou1/zai4/jiu3 dian4/kai1 .",
+              "de": "Jahresfeiern immer im Hotel abhalten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "评选|ping2 xuan3",
+            "激励|ji1 li4",
+            "荣誉|rong2 yu4",
+            "年度|nian2 du4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    }
+  ]
+}

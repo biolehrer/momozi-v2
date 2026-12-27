@@ -1,0 +1,1425 @@
+{
+  "level": 6,
+  "conversations": [
+    {
+      "id": "h6-cv01",
+      "title": "Ja!",
+      "scene": "Am ersten Montag im neuen Jahr kommt Lena in Frau Jiangs Büro, um ihr eine Antwort zu geben.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "jiang": {
+          "name": "江主任",
+          "de": "Frau Jiang",
+          "voice": "f"
+        },
+        "chang": {
+          "name": "小常",
+          "de": "Xiao Chang",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv01-01",
+          "who": "jiang",
+          "zh": "丽娜，新年好！快请坐。上个星期我跟你说的事，你考虑得怎么样了？",
+          "words": [
+            "丽娜|li4 na4",
+            "新年|xin1 nian2",
+            "好|hao3",
+            "快|kuai4",
+            "请|qing3",
+            "坐|zuo4",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "跟|gen1",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "事|shi4",
+            "你|ni3",
+            "考虑|kao3 lv4",
+            "得|de5",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , xin1 nian2/hao3 ! kuai4/qing3/zuo4 . shang4/ge5/xing1 qi1/wo3/gen1/ni3/shuo1/de5/shi4 , ni2/kao3 lv4/de5/zen3 me5 yang4/le5 ?",
+          "de": "Lena, frohes neues Jahr! Setz dich doch. Hast du dir die Sache von letzter Woche überlegt?",
+          "lit": "Lena, frohes neues Jahr! Setz dich schnell. Die Sache, die ich dir letzte Woche gesagt habe, wie weit hast du sie bedacht?"
+        },
+        {
+          "id": "h6-cv01-02",
+          "who": "lena",
+          "zh": "江主任新年好！我考虑好了：我愿意留下来，接受这个职位。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "新年|xin1 nian2",
+            "好|hao3",
+            "我|wo3",
+            "考虑|kao3 lv4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "愿意|yuan4 yi4",
+            "留下|liu2 xia5",
+            "来|lai2",
+            "接受|jie1 shou4",
+            "这个|zhe4 ge5",
+            "职位|zhi2 wei4"
+          ],
+          "spoken": "jiang1/zhu3 ren4/xin1 nian2/hao3 ! wo2/kao3 lv4/hao3/le5 : wo3/yuan4 yi4/liu2 xia5/lai2 , jie1 shou4/zhe4 ge5/zhi2 wei4 .",
+          "de": "Frohes neues Jahr, Frau Jiang! Ich habe es mir überlegt: Ich bleibe gern und nehme die Stelle an.",
+          "lit": "Frau Jiang, frohes neues Jahr! Ich habe es fertig bedacht: Ich bin bereit zu bleiben und diese Stelle anzunehmen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "江主任新年好！我还没考虑呢，我们下个月再说吧。",
+                "words": [
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "新年|xin1 nian2",
+                  "好|hao3",
+                  "我|wo3",
+                  "还|hai2",
+                  "没|mei2",
+                  "考虑|kao3 lv4",
+                  "呢|ne5",
+                  "我们|wo3 men5",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "再说|zai4 shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "jiang1/zhu3 ren4/xin1 nian2/hao3 ! wo3/hai2/mei2/kao3 lv4/ne5 , wo3 men5/xia4/ge5/yue4/zai4 shuo1/ba5 .",
+                "de": "Frohes neues Jahr, Frau Jiang! Ich habe noch gar nicht darüber nachgedacht, reden wir nächsten Monat weiter.",
+                "why": "Lena ist gekommen, um zuzusagen; sie hat eine ganze Woche überlegt."
+              },
+              {
+                "zh": "江主任新年好！谢谢您，可是我决定回德国了。",
+                "words": [
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "新年|xin1 nian2",
+                  "好|hao3",
+                  "谢谢|xie4 xie5",
+                  "您|nin2",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "决定|jue2 ding4",
+                  "回|hui2",
+                  "德国|de2 guo2",
+                  "了|le5"
+                ],
+                "spoken": "jiang1/zhu3 ren4/xin1 nian2/hao3 ! xie4 xie5/nin2 , ke3 shi4/wo3/jue2 ding4/hui2/de2 guo2/le5 .",
+                "de": "Frohes neues Jahr, Frau Jiang! Danke, aber ich habe beschlossen, nach Deutschland zurückzugehen.",
+                "why": "Lena bleibt in Peking und nimmt die Stelle an."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-03",
+          "who": "jiang",
+          "zh": "太好了！我还一直担心你会回德国呢。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "还|hai2",
+            "一直|yi4 zhi2",
+            "担心|dan1 xin1",
+            "你|ni3",
+            "会|hui4",
+            "回|hui2",
+            "德国|de2 guo2",
+            "呢|ne5"
+          ],
+          "spoken": "tai4/hao3/le5 ! wo3/hai2/yi4 zhi2/dan1 xin1/ni3/hui4/hui2/de2 guo2/ne5 .",
+          "de": "Wunderbar! Ich hatte schon die ganze Zeit Sorge, dass du nach Deutschland zurückgehst.",
+          "lit": "Zu gut! Ich habe mir die ganze Zeit noch Sorgen gemacht, dass du nach Deutschland zurückgehen würdest."
+        },
+        {
+          "id": "h6-cv01-04",
+          "who": "lena",
+          "zh": "我的确犹豫了一个星期。我妈妈说，我毕竟已经在北京生活了四年，她赞成我留下来。",
+          "words": [
+            "我|wo3",
+            "的确|di2 que4",
+            "犹豫|you2 yu4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "我|wo3",
+            "毕竟|bi4 jing4",
+            "已经|yi3 jing1",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "生活|sheng1 huo2",
+            "了|le5",
+            "四|si4",
+            "年|nian2",
+            "她|ta1",
+            "赞成|zan4 cheng2",
+            "我|wo3",
+            "留下|liu2 xia5",
+            "来|lai2"
+          ],
+          "spoken": "wo3/di2 que4/you2 yu4/le5/yi2/ge5/xing1 qi1 . wo3/ma1 ma5/shuo1 , wo3/bi4 jing4/yi3 jing1/zai4/bei3 jing1/sheng1 huo2/le5/si4/nian2 , ta1/zan4 cheng2/wo3/liu2 xia5/lai2 .",
+          "de": "Ich habe tatsächlich eine Woche gezögert. Meine Mutter meinte, ich lebe schließlich schon vier Jahre in Peking, und sie ist dafür, dass ich bleibe.",
+          "lit": "Ich habe wirklich eine Woche gezögert. Meine Mutter sagt, ich habe schließlich schon vier Jahre in Peking gelebt, sie befürwortet, dass ich bleibe.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我一分钟就决定了，没有问别人。",
+                "words": [
+                  "我|wo3",
+                  "一|yi1",
+                  "分钟|fen1 zhong1",
+                  "就|jiu4",
+                  "决定|jue2 ding4",
+                  "了|le5",
+                  "没有|mei2 you3",
+                  "问|wen4",
+                  "别人|bie2 ren2"
+                ],
+                "spoken": "wo3/yi4/fen1 zhong1/jiu4/jue2 ding4/le5 , mei2 you3/wen4/bie2 ren2 .",
+                "de": "Ich habe mich in einer Minute entschieden und niemanden gefragt.",
+                "why": "Lena hat eine Woche gezögert und mit ihrer Mutter gesprochen."
+              },
+              {
+                "zh": "我妈妈不赞成，她希望我马上回国。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "不|bu4",
+                  "赞成|zan4 cheng2",
+                  "她|ta1",
+                  "希望|xi1 wang4",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "回|hui2",
+                  "国|guo2"
+                ],
+                "spoken": "wo3/ma1 ma5/bu2/zan4 cheng2 , ta1/xi1 wang4/wo2/ma3 shang4/hui2/guo2 .",
+                "de": "Meine Mutter ist dagegen, sie möchte, dass ich sofort heimkomme.",
+                "why": "Lenas Mutter ist dafür, dass Lena in Peking bleibt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-05",
+          "who": "jiang",
+          "zh": "那我们先说说具体的安排。从七月起，你的工作岗位就在我们部门，职务是中文儿童图书负责人。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "先|xian1",
+            "说说|shuo1 shuo5",
+            "具体|ju4 ti3",
+            "的|de5",
+            "安排|an1 pai2",
+            "从|cong2",
+            "七|qi1",
+            "月|yue4",
+            "起|qi3",
+            "你|ni3",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "岗位|gang3 wei4",
+            "就|jiu4",
+            "在|zai4",
+            "我们|wo3 men5",
+            "部门|bu4 men2",
+            "职务|zhi2 wu4",
+            "是|shi4",
+            "中文|zhong1 wen2",
+            "儿童|er2 tong2",
+            "图书|tu2 shu1",
+            "负责人|fu4 ze2 ren2"
+          ],
+          "spoken": "na4/wo3 men5/xian1/shuo1 shuo5/ju4 ti3/de5/an1 pai2 . cong2/qi1/yue4/qi3 , ni3/de5/gong1 zuo4/gang3 wei4/jiu4/zai4/wo3 men5/bu4 men2 , zhi2 wu4/shi4/zhong1 wen2/er2 tong2/tu2 shu1/fu4 ze2 ren2 .",
+          "de": "Dann besprechen wir zuerst die Einzelheiten. Ab Juli ist dein Arbeitsplatz in unserer Abteilung, deine Funktion: Verantwortliche für chinesische Kinderbücher.",
+          "lit": "Dann sprechen wir zuerst über die konkreten Regelungen. Ab Juli ist dein Arbeitsposten in unserer Abteilung, die Funktion ist Verantwortliche für chinesische Kinderbücher."
+        },
+        {
+          "id": "h6-cv01-06",
+          "who": "lena",
+          "zh": "负责人？我还是个学生呢，有点儿紧张。",
+          "words": [
+            "负责人|fu4 ze2 ren2",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "个|ge4",
+            "学生|xue2 sheng1",
+            "呢|ne5",
+            "有点儿|you3 dian3 r5",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "fu4 ze2 ren2 ? wo3/hai2 shi5/ge4/xue2 sheng1/ne5 , you2 dian2 r5/jin3 zhang1 .",
+          "de": "Verantwortliche? Ich bin doch noch Studentin, da bin ich etwas nervös.",
+          "lit": "Verantwortliche? Ich bin noch eine Studentin, ich bin ein bisschen nervös.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "负责人？那我的薪水一定很高吧！",
+                "words": [
+                  "负责人|fu4 ze2 ren2",
+                  "那|na4",
+                  "我|wo3",
+                  "的|de5",
+                  "薪水|xin1 shui5",
+                  "一定|yi2 ding4",
+                  "很|hen3",
+                  "高|gao1",
+                  "吧|ba5"
+                ],
+                "spoken": "fu4 ze2 ren2 ? na4/wo3/de5/xin1 shui5/yi2 ding4/hen3/gao1/ba5 !",
+                "de": "Verantwortliche? Dann verdiene ich bestimmt sehr viel!",
+                "why": "Für Lena ist das Gehalt nicht das Wichtigste, und sie ist eher nervös."
+              },
+              {
+                "zh": "负责人？我不想负责，我只想翻译。",
+                "words": [
+                  "负责人|fu4 ze2 ren2",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "负责|fu4 ze2",
+                  "我|wo3",
+                  "只|zhi3",
+                  "想|xiang3",
+                  "翻译|fan1 yi4"
+                ],
+                "spoken": "fu4 ze2 ren2 ? wo3/bu4/xiang3/fu4 ze2 , wo2/zhi2/xiang3/fan1 yi4 .",
+                "de": "Verantwortliche? Ich will keine Verantwortung, ich will nur übersetzen.",
+                "why": "Lena hat gerade zugesagt, die Reihe zu übernehmen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-07",
+          "who": "jiang",
+          "zh": "别紧张，你不是一个人。白老师画画，小常帮忙，我也一直在。",
+          "words": [
+            "别|bie2",
+            "紧张|jin3 zhang1",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "画|hua4",
+            "画|hua4",
+            "小|xiao3",
+            "常|chang2",
+            "帮忙|bang1 mang2",
+            "我|wo3",
+            "也|ye3",
+            "一直|yi4 zhi2",
+            "在|zai4"
+          ],
+          "spoken": "bie2/jin3 zhang1 , ni3/bu2/shi4/yi2/ge4 ren2 . bai2/lao3 shi1/hua4/hua4 , xiao3/chang2/bang1 mang2 , wo2/ye3/yi4 zhi2/zai4 .",
+          "de": "Keine Sorge, du bist nicht allein. Herr Bai malt, Xiao Chang hilft, und ich bin auch immer da.",
+          "lit": "Sei nicht nervös, du bist nicht eine Person allein. Herr Bai malt, Xiao Chang hilft, ich bin auch die ganze Zeit da."
+        },
+        {
+          "id": "h6-cv01-08",
+          "who": "jiang",
+          "zh": "还有薪水的事，我得先说清楚：我们出版社小，给的薪水比大公司低一点儿。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "薪水|xin1 shui5",
+            "的|de5",
+            "事|shi4",
+            "我|wo3",
+            "得|dei3",
+            "先|xian1",
+            "说|shuo1",
+            "清楚|qing1 chu5",
+            "我们|wo3 men5",
+            "出版社|chu1 ban3 she4",
+            "小|xiao3",
+            "给|gei3",
+            "的|de5",
+            "薪水|xin1 shui5",
+            "比|bi3",
+            "大|da4",
+            "公司|gong1 si1",
+            "低|di1",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "hai2/you3/xin1 shui5/de5/shi4 , wo2/dei3/xian1/shuo1/qing1 chu5 : wo3 men5/chu1 ban3 she4/xiao3 , gei3/de5/xin1 shui5/bi3/da4/gong1 si1/di1/yi4 dian3 r5 .",
+          "de": "Und beim Gehalt muss ich gleich ehrlich sein: Wir sind ein kleiner Verlag und zahlen etwas weniger als große Firmen.",
+          "lit": "Noch die Sache mit dem Gehalt, die muss ich zuerst klar sagen: Unser Verlag ist klein, das Gehalt, das wir geben, ist etwas niedriger als bei großen Firmen."
+        },
+        {
+          "id": "h6-cv01-09",
+          "who": "lena",
+          "zh": "没关系，对我来说，薪水不是最重要的。我喜欢给孩子做书。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "对|dui4",
+            "我|wo3",
+            "来|lai2",
+            "说|shuo1",
+            "薪水|xin1 shui5",
+            "不|bu4",
+            "是|shi4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "我|wo3",
+            "喜欢|xi3 huan5",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "做|zuo4",
+            "书|shu1"
+          ],
+          "spoken": "mei2 guan1 xi5 , dui4/wo3/lai2/shuo1 , xin1 shui5/bu2/shi4/zui4/zhong4 yao4/de5 . wo2/xi3 huan5/gei3/hai2 zi5/zuo4/shu1 .",
+          "de": "Das macht nichts, für mich ist das Gehalt nicht das Wichtigste. Ich mache gern Bücher für Kinder.",
+          "lit": "Macht nichts, für mich ist das Gehalt nicht das Wichtigste. Ich mache gern für Kinder Bücher.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我得再考虑一下，最好跟大公司一样。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "得|dei3",
+                  "再|zai4",
+                  "考虑|kao3 lv4",
+                  "一下|yi2 xia4",
+                  "最好|zui4 hao3",
+                  "跟|gen1",
+                  "大|da4",
+                  "公司|gong1 si1",
+                  "一样|yi2 yang4"
+                ],
+                "spoken": "na4/wo2/dei3/zai4/kao3 lv4/yi2 xia4 , zui4 hao3/gen1/da4/gong1 si1/yi2 yang4 .",
+                "de": "Dann muss ich es mir noch einmal überlegen, am besten so viel wie bei großen Firmen.",
+                "why": "Lena hat gerade zugesagt, und das Gehalt ist ihr nicht das Wichtigste."
+              },
+              {
+                "zh": "薪水低？那我七月就不来了。",
+                "words": [
+                  "薪水|xin1 shui5",
+                  "低|di1",
+                  "那|na4",
+                  "我|wo3",
+                  "七|qi1",
+                  "月|yue4",
+                  "就|jiu4",
+                  "不|bu4",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "xin1 shui5/di1 ? na4/wo3/qi1/yue4/jiu4/bu4/lai2/le5 .",
+                "de": "Weniger Gehalt? Dann komme ich im Juli eben nicht.",
+                "why": "Lena will die Stelle, das Gehalt ändert daran nichts."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-10",
+          "who": "jiang",
+          "zh": "好。七月三号正式上班，你能来吗？",
+          "words": [
+            "好|hao3",
+            "七|qi1",
+            "月|yue4",
+            "三|san1",
+            "号|hao4",
+            "正式|zheng4 shi4",
+            "上班|shang4 ban1",
+            "你|ni3",
+            "能|neng2",
+            "来|lai2",
+            "吗|ma5"
+          ],
+          "spoken": "hao3 . qi1/yue4/san1/hao4/zheng4 shi4/shang4 ban1 , ni3/neng2/lai2/ma5 ?",
+          "de": "Gut. Am dritten Juli fängst du offiziell an, kannst du da?",
+          "lit": "Gut. Am dritten Juli offiziell zur Arbeit gehen, kannst du kommen?"
+        },
+        {
+          "id": "h6-cv01-11",
+          "who": "lena",
+          "zh": "能！六月我就毕业了。",
+          "words": [
+            "能|neng2",
+            "六|liu4",
+            "月|yue4",
+            "我|wo3",
+            "就|jiu4",
+            "毕业|bi4 ye4",
+            "了|le5"
+          ],
+          "spoken": "neng2 ! liu4/yue4/wo3/jiu4/bi4 ye4/le5 .",
+          "de": "Ja! Im Juni mache ich meinen Abschluss.",
+          "lit": "Kann ich! Im Juni habe ich schon meinen Abschluss.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "七月？我想先去旅游两个月。",
+                "words": [
+                  "七|qi1",
+                  "月|yue4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "先|xian1",
+                  "去|qu4",
+                  "旅游|lv3 you2",
+                  "两|liang3",
+                  "个|ge4",
+                  "月|yue4"
+                ],
+                "spoken": "qi1/yue4 ? wo2/xiang3/xian1/qu4/lv3 you2/liang3/ge5/yue4 .",
+                "de": "Im Juli? Ich möchte erst zwei Monate verreisen.",
+                "why": "Lena sagt ohne Zögern zu."
+              },
+              {
+                "zh": "我还不知道，我得先问一下高老师。",
+                "words": [
+                  "我|wo3",
+                  "还|hai2",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "得|dei3",
+                  "先|xian1",
+                  "问|wen4",
+                  "一下|yi2 xia4",
+                  "高|gao1",
+                  "老师|lao3 shi1"
+                ],
+                "spoken": "wo3/hai2/bu4/zhi1 dao4 , wo2/dei3/xian1/wen4/yi2 xia4/gao1/lao3 shi1 .",
+                "de": "Das weiß ich noch nicht, ich muss erst Frau Gao fragen.",
+                "why": "Lena weiß, dass sie im Juni fertig ist, und sagt sofort zu."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-12",
+          "who": "jiang",
+          "zh": "你答应得真痛快！",
+          "words": [
+            "你|ni3",
+            "答应|da1 ying5",
+            "得|de5",
+            "真|zhen1",
+            "痛快|tong4 kuai4"
+          ],
+          "spoken": "ni3/da1 ying5/de5/zhen1/tong4 kuai4 !",
+          "de": "Du sagst ja ohne Zögern zu!",
+          "lit": "Du sagst wirklich geradeheraus zu!"
+        },
+        {
+          "id": "h6-cv01-13",
+          "who": "lena",
+          "zh": "毕业以前，我还要写论文。这半年我能不能先做兼职，一个星期来两天？",
+          "words": [
+            "毕业|bi4 ye4",
+            "以前|yi3 qian2",
+            "我|wo3",
+            "还|hai2",
+            "要|yao4",
+            "写|xie3",
+            "论文|lun4 wen2",
+            "这|zhe4",
+            "半|ban4",
+            "年|nian2",
+            "我|wo3",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "先|xian1",
+            "做|zuo4",
+            "兼职|jian1 zhi2",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "来|lai2",
+            "两|liang3",
+            "天|tian1"
+          ],
+          "spoken": "bi4 ye4/yi3 qian2 , wo3/hai2/yao4/xie3/lun4 wen2 . zhe4/ban4/nian2/wo3/neng2/bu5/neng2/xian1/zuo4/jian1 zhi2 , yi2/ge5/xing1 qi1/lai2/liang3/tian1 ?",
+          "de": "Bis zum Abschluss muss ich noch meine Masterarbeit schreiben. Kann ich dieses halbe Jahr erst einmal in Teilzeit arbeiten, zwei Tage die Woche?",
+          "lit": "Vor dem Abschluss muss ich noch die Abschlussarbeit schreiben. Kann ich dieses halbe Jahr zuerst Teilzeit machen, in einer Woche zwei Tage kommen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "毕业以前，我每天都能来，论文以后再写。",
+                "words": [
+                  "毕业|bi4 ye4",
+                  "以前|yi3 qian2",
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "能|neng2",
+                  "来|lai2",
+                  "论文|lun4 wen2",
+                  "以后|yi3 hou4",
+                  "再|zai4",
+                  "写|xie3"
+                ],
+                "spoken": "bi4 ye4/yi3 qian2 , wo2/mei3/tian1/dou1/neng2/lai2 , lun4 wen2/yi3 hou4/zai4/xie3 .",
+                "de": "Bis zum Abschluss kann ich jeden Tag kommen, die Arbeit schreibe ich später.",
+                "why": "Lena muss ihre Masterarbeit fertig schreiben, und Frau Jiang will nicht, dass sie zu viel arbeitet."
+              },
+              {
+                "zh": "毕业以前，我一天也不来了。",
+                "words": [
+                  "毕业|bi4 ye4",
+                  "以前|yi3 qian2",
+                  "我|wo3",
+                  "一|yi1",
+                  "天|tian1",
+                  "也|ye3",
+                  "不|bu4",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "bi4 ye4/yi3 qian2 , wo3/yi4/tian1/ye3/bu4/lai2/le5 .",
+                "de": "Bis zum Abschluss komme ich keinen einzigen Tag mehr.",
+                "why": "Lena möchte bis Juli weiter zwei Tage die Woche im Verlag arbeiten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-14",
+          "who": "jiang",
+          "zh": "当然可以。可是你得答应我一件事：别再每天工作到那么晚了。",
+          "words": [
+            "当然|dang1 ran2",
+            "可以|ke3 yi3",
+            "可是|ke3 shi4",
+            "你|ni3",
+            "得|dei3",
+            "答应|da1 ying5",
+            "我|wo3",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "别|bie2",
+            "再|zai4",
+            "每|mei3",
+            "天|tian1",
+            "工作|gong1 zuo4",
+            "到|dao4",
+            "那么|na4 me5",
+            "晚|wan3",
+            "了|le5"
+          ],
+          "spoken": "dang1 ran2/ke2 yi3 . ke3 shi4/ni2/dei3/da1 ying5/wo3/yi2/jian4/shi4 : bie2/zai4/mei3/tian1/gong1 zuo4/dao4/na4 me5/wan3/le5 .",
+          "de": "Natürlich. Aber du musst mir eins versprechen: Arbeite nicht mehr jeden Tag so lange.",
+          "lit": "Natürlich geht das. Aber du musst mir eine Sache versprechen: Arbeite nicht mehr jeden Tag bis so spät."
+        },
+        {
+          "id": "h6-cv01-15",
+          "who": "lena",
+          "zh": "好，我答应您，晚上九点以前一定回家。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "答应|da1 ying5",
+            "您|nin2",
+            "晚上|wan3 shang5",
+            "九|jiu3",
+            "点|dian3",
+            "以前|yi3 qian2",
+            "一定|yi2 ding4",
+            "回|hui2",
+            "家|jia1"
+          ],
+          "spoken": "hao3 , wo3/da1 ying5/nin2 , wan3 shang5/jiu2/dian2/yi3 qian2/yi2 ding4/hui2/jia1 .",
+          "de": "Gut, versprochen: Vor neun Uhr abends bin ich auf jeden Fall zu Hause.",
+          "lit": "Gut, ich verspreche es Ihnen, vor neun Uhr abends gehe ich bestimmt nach Hause.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不行，我就喜欢晚上工作。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "我|wo3",
+                  "就|jiu4",
+                  "喜欢|xi3 huan5",
+                  "晚上|wan3 shang5",
+                  "工作|gong1 zuo4"
+                ],
+                "spoken": "bu4 xing2 , wo3/jiu4/xi3 huan5/wan3 shang5/gong1 zuo4 .",
+                "de": "Geht nicht, ich arbeite eben gern abends.",
+                "why": "Lena ist höflich und nimmt Frau Jiangs Rat an."
+              },
+              {
+                "zh": "您放心，我从来不加班。",
+                "words": [
+                  "您|nin2",
+                  "放心|fang4 xin1",
+                  "我|wo3",
+                  "从来|cong2 lai2",
+                  "不|bu4",
+                  "加班|jia1 ban1"
+                ],
+                "spoken": "nin2/fang4 xin1 , wo3/cong2 lai2/bu4/jia1 ban1 .",
+                "de": "Keine Sorge, ich mache nie Überstunden.",
+                "why": "Lena arbeitet oft lange, genau das meint Frau Jiang."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-16",
+          "who": "chang",
+          "zh": "江主任，人事部门让我把这些材料送过来。丽娜，你也在啊？",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "人事|ren2 shi4",
+            "部门|bu4 men2",
+            "让|rang4",
+            "我|wo3",
+            "把|ba3",
+            "这些|zhe4 xie1",
+            "材料|cai2 liao4",
+            "送|song4",
+            "过来|guo4 lai2",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "也|ye3",
+            "在|zai4",
+            "啊|a5"
+          ],
+          "spoken": "jiang1/zhu3 ren4 , ren2 shi4/bu4 men2/rang4/wo2/ba3/zhe4 xie1/cai2 liao4/song4/guo4 lai5 . li4 na4 , ni2/ye3/zai4/a5 ?",
+          "de": "Frau Jiang, die Personalabteilung hat mich gebeten, Ihnen diese Unterlagen zu bringen. Lena, du bist auch hier?",
+          "lit": "Frau Jiang, die Personalabteilung hat mich diese Materialien herbringen lassen. Lena, du bist auch da?"
+        },
+        {
+          "id": "h6-cv01-17",
+          "who": "jiang",
+          "zh": "你来得正好！小常，丽娜答应留下来了，七月正式上班。",
+          "words": [
+            "你|ni3",
+            "来|lai2",
+            "得|de5",
+            "正好|zheng4 hao3",
+            "小|xiao3",
+            "常|chang2",
+            "丽娜|li4 na4",
+            "答应|da1 ying5",
+            "留下|liu2 xia5",
+            "来|lai2",
+            "了|le5",
+            "七|qi1",
+            "月|yue4",
+            "正式|zheng4 shi4",
+            "上班|shang4 ban1"
+          ],
+          "spoken": "ni3/lai2/de5/zheng4 hao3 ! xiao3/chang2 , li4 na4/da1 ying5/liu2 xia5/lai2/le5 , qi1/yue4/zheng4 shi4/shang4 ban1 .",
+          "de": "Du kommst gerade recht! Xiao Chang, Lena hat zugesagt zu bleiben, im Juli fängt sie richtig an.",
+          "lit": "Du bist genau richtig gekommen! Xiao Chang, Lena hat zugesagt zu bleiben, im Juli geht sie offiziell zur Arbeit."
+        },
+        {
+          "id": "h6-cv01-18",
+          "who": "chang",
+          "zh": "真的？我就知道你会留下来！",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "我|wo3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "会|hui4",
+            "留下|liu2 xia5",
+            "来|lai2"
+          ],
+          "spoken": "zhen1/de5 ? wo3/jiu4/zhi1 dao4/ni3/hui4/liu2 xia5/lai2 !",
+          "de": "Wirklich? Ich wusste doch, dass du bleibst!",
+          "lit": "Wirklich? Ich habe ja gewusst, dass du bleiben würdest!"
+        },
+        {
+          "id": "h6-cv01-19",
+          "who": "lena",
+          "zh": "以后还要请你多帮忙呢。",
+          "words": [
+            "以后|yi3 hou4",
+            "还|hai2",
+            "要|yao4",
+            "请|qing3",
+            "你|ni3",
+            "多|duo1",
+            "帮忙|bang1 mang2",
+            "呢|ne5"
+          ],
+          "spoken": "yi3 hou4/hai2/yao4/qing2/ni3/duo1/bang1 mang2/ne5 .",
+          "de": "Dann zähle ich in Zukunft auf deine Hilfe.",
+          "lit": "Künftig muss ich dich noch oft um Hilfe bitten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，以后你每天都得给我做咖啡。",
+                "words": [
+                  "对|dui4",
+                  "以后|yi3 hou4",
+                  "你|ni3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "得|dei3",
+                  "给|gei3",
+                  "我|wo3",
+                  "做|zuo4",
+                  "咖啡|ka1 fei1"
+                ],
+                "spoken": "dui4 , yi3 hou4/ni2/mei3/tian1/dou1/dei2/gei2/wo3/zuo4/ka1 fei1 .",
+                "de": "Genau, ab jetzt musst du mir jeden Tag Kaffee machen.",
+                "why": "Lena kommandiert niemanden herum, sie bittet eher um Hilfe."
+              },
+              {
+                "zh": "你是谁？我们认识吗？",
+                "words": [
+                  "你|ni3",
+                  "是|shi4",
+                  "谁|shei2",
+                  "我们|wo3 men5",
+                  "认识|ren4 shi5",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3/shi4/shei2 ? wo3 men5/ren4 shi5/ma5 ?",
+                "de": "Wer bist du? Kennen wir uns?",
+                "why": "Lena kennt Xiao Chang seit ihrem Praktikum im Verlag."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-20",
+          "who": "chang",
+          "zh": "没问题！对了，人事部门说，你先交护照，毕业以后再交别的材料。合同今天下午就能签。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "对|dui4",
+            "了|le5",
+            "人事|ren2 shi4",
+            "部门|bu4 men2",
+            "说|shuo1",
+            "你|ni3",
+            "先|xian1",
+            "交|jiao1",
+            "护照|hu4 zhao4",
+            "毕业|bi4 ye4",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "交|jiao1",
+            "别的|bie2 de5",
+            "材料|cai2 liao4",
+            "合同|he2 tong2",
+            "今天|jin1 tian1",
+            "下午|xia4 wu3",
+            "就|jiu4",
+            "能|neng2",
+            "签|qian1"
+          ],
+          "spoken": "mei2/wen4 ti2 ! dui4/le5 , ren2 shi4/bu4 men2/shuo1 , ni3/xian1/jiao1/hu4 zhao4 , bi4 ye4/yi3 hou4/zai4/jiao1/bie2 de5/cai2 liao4 . he2 tong2/jin1 tian1/xia4 wu3/jiu4/neng2/qian1 .",
+          "de": "Kein Problem! Ach ja, die Personalabteilung sagt, du gibst zuerst deinen Pass ab und die übrigen Unterlagen nach dem Abschluss. Den Vertrag kannst du schon heute Nachmittag unterschreiben.",
+          "lit": "Kein Problem! Richtig, die Personalabteilung sagt, du gibst zuerst den Pass ab, nach dem Abschluss gibst du dann die anderen Materialien ab. Den Vertrag kann man schon heute Nachmittag unterschreiben."
+        },
+        {
+          "id": "h6-cv01-21",
+          "who": "lena",
+          "zh": "今天下午就签？这么快！",
+          "words": [
+            "今天|jin1 tian1",
+            "下午|xia4 wu3",
+            "就|jiu4",
+            "签|qian1",
+            "这么|zhe4 me5",
+            "快|kuai4"
+          ],
+          "spoken": "jin1 tian1/xia4 wu3/jiu4/qian1 ? zhe4 me5/kuai4 !",
+          "de": "Schon heute Nachmittag? So schnell!",
+          "lit": "Heute Nachmittag schon unterschreiben? So schnell!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "合同？我们不是已经签过了吗？",
+                "words": [
+                  "合同|he2 tong2",
+                  "我们|wo3 men5",
+                  "不|bu4",
+                  "是|shi4",
+                  "已经|yi3 jing1",
+                  "签|qian1",
+                  "过|guo5",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "he2 tong2 ? wo3 men5/bu2/shi4/yi3 jing1/qian1/guo5/le5/ma5 ?",
+                "de": "Der Vertrag? Haben wir den nicht schon unterschrieben?",
+                "why": "Lena hat noch keinen Vertrag, sie hat gerade erst zugesagt."
+              },
+              {
+                "zh": "下午不行，我下午要回德国。",
+                "words": [
+                  "下午|xia4 wu3",
+                  "不行|bu4 xing2",
+                  "我|wo3",
+                  "下午|xia4 wu3",
+                  "要|yao4",
+                  "回|hui2",
+                  "德国|de2 guo2"
+                ],
+                "spoken": "xia4 wu3/bu4 xing2 , wo3/xia4 wu3/yao4/hui2/de2 guo2 .",
+                "de": "Nachmittags geht nicht, da fliege ich nach Deutschland.",
+                "why": "Lena bleibt in Peking."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-22",
+          "who": "jiang",
+          "zh": "我这个人就是痛快，事情定了，就不用等了。",
+          "words": [
+            "我|wo3",
+            "这个|zhe4 ge5",
+            "人|ren2",
+            "就是|jiu4 shi4",
+            "痛快|tong4 kuai4",
+            "事情|shi4 qing5",
+            "定|ding4",
+            "了|le5",
+            "就|jiu4",
+            "不用|bu2 yong4",
+            "等|deng3",
+            "了|le5"
+          ],
+          "spoken": "wo3/zhe4 ge5/ren2/jiu4 shi4/tong4 kuai4 , shi4 qing5/ding4/le5 , jiu4/bu2 yong4/deng3/le5 .",
+          "de": "So bin ich eben: Wenn etwas feststeht, braucht man nicht zu warten.",
+          "lit": "Ich als Mensch bin eben geradeheraus, wenn die Sache festgelegt ist, braucht man nicht zu warten."
+        },
+        {
+          "id": "h6-cv01-23",
+          "who": "jiang",
+          "zh": "初步的计划是，第一本书今年十月出版。我对你的期望很高，可是别着急，慢慢来。",
+          "words": [
+            "初步|chu1 bu4",
+            "的|de5",
+            "计划|ji4 hua4",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "本|ben3",
+            "书|shu1",
+            "今年|jin1 nian2",
+            "十|shi2",
+            "月|yue4",
+            "出版|chu1 ban3",
+            "我|wo3",
+            "对|dui4",
+            "你|ni3",
+            "的|de5",
+            "期望|qi1 wang4",
+            "很|hen3",
+            "高|gao1",
+            "可是|ke3 shi4",
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "慢|man4",
+            "慢|man4",
+            "来|lai2"
+          ],
+          "spoken": "chu1 bu4/de5/ji4 hua4/shi4 , di4/yi1/ben3/shu1/jin1 nian2/shi2/yue4/chu1 ban3 . wo3/dui4/ni3/de5/qi1 wang4/hen3/gao1 , ke3 shi4/bie2/zhao2 ji2 , man4/man4/lai2 .",
+          "de": "Nach dem vorläufigen Plan erscheint der erste Band im Oktober. Ich erwarte viel von dir, aber keine Eile, eins nach dem anderen.",
+          "lit": "Der vorläufige Plan ist, dass das erste Buch im Oktober dieses Jahres erscheint. Meine Erwartungen an dich sind hoch, aber sei nicht in Eile, lass dir Zeit."
+        },
+        {
+          "id": "h6-cv01-24",
+          "who": "chang",
+          "zh": "丽娜，签完合同，你可得请客啊！",
+          "words": [
+            "丽娜|li4 na4",
+            "签|qian1",
+            "完|wan2",
+            "合同|he2 tong2",
+            "你|ni3",
+            "可|ke3",
+            "得|dei3",
+            "请客|qing3 ke4",
+            "啊|a5"
+          ],
+          "spoken": "li4 na4 , qian1/wan2/he2 tong2 , ni2/ke2/dei2/qing3 ke4/a5 !",
+          "de": "Lena, wenn der Vertrag unterschrieben ist, musst du aber einen ausgeben!",
+          "lit": "Lena, wenn du den Vertrag fertig unterschrieben hast, musst du aber einladen!"
+        },
+        {
+          "id": "h6-cv01-25",
+          "who": "lena",
+          "zh": "没问题，下班以后我请你吃面！",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "下班|xia4 ban1",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "请|qing3",
+            "你|ni3",
+            "吃|chi1",
+            "面|mian4"
+          ],
+          "spoken": "mei2/wen4 ti2 , xia4 ban1/yi3 hou4/wo2/qing2/ni3/chi1/mian4 !",
+          "de": "Kein Problem, nach der Arbeit lade ich dich zu Nudeln ein!",
+          "lit": "Kein Problem, nach Feierabend lade ich dich zum Nudelessen ein!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那你请我吃面吧。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "你|ni3",
+                  "请|qing3",
+                  "我|wo3",
+                  "吃|chi1",
+                  "面|mian4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , na4/ni2/qing2/wo3/chi1/mian4/ba5 .",
+                "de": "Gut, dann lädst du mich zu Nudeln ein.",
+                "why": "Xiao Chang möchte, dass Lena einlädt, nicht umgekehrt."
+              },
+              {
+                "zh": "不行，我晚上要加班。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "我|wo3",
+                  "晚上|wan3 shang5",
+                  "要|yao4",
+                  "加班|jia1 ban1"
+                ],
+                "spoken": "bu4 xing2 , wo2/wan3 shang5/yao4/jia1 ban1 .",
+                "de": "Geht nicht, heute Abend mache ich Überstunden.",
+                "why": "Lena hat Frau Jiang gerade versprochen, nicht mehr so lange zu arbeiten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv01-26",
+          "who": "chang",
+          "zh": "一碗面？领导就请一碗面啊？",
+          "words": [
+            "一|yi1",
+            "碗|wan3",
+            "面|mian4",
+            "领导|ling3 dao3",
+            "就|jiu4",
+            "请|qing3",
+            "一|yi1",
+            "碗|wan3",
+            "面|mian4",
+            "啊|a5"
+          ],
+          "spoken": "yi4/wan3/mian4 ? ling2 dao3/jiu4/qing3/yi4/wan3/mian4/a5 ?",
+          "de": "Eine Schale Nudeln? Die Chefin spendiert nur eine Schale Nudeln?",
+          "lit": "Eine Schale Nudeln? Die Chefin lädt nur zu einer Schale Nudeln ein?"
+        },
+        {
+          "id": "h6-cv01-27",
+          "who": "lena",
+          "zh": "我七月才当领导呢！到时候再请你吃顿好的。",
+          "words": [
+            "我|wo3",
+            "七|qi1",
+            "月|yue4",
+            "才|cai2",
+            "当|dang1",
+            "领导|ling3 dao3",
+            "呢|ne5",
+            "到|dao4",
+            "时候|shi2 hou5",
+            "再|zai4",
+            "请|qing3",
+            "你|ni3",
+            "吃|chi1",
+            "顿|dun4",
+            "好|hao3",
+            "的|de5"
+          ],
+          "spoken": "wo3/qi1/yue4/cai2/dang1/ling2 dao3/ne5 ! dao4/shi2 hou5/zai4/qing2/ni3/chi1/dun4/hao3/de5 .",
+          "de": "Chefin bin ich erst ab Juli! Dann lade ich dich zu etwas richtig Gutem ein.",
+          "lit": "Ich werde erst im Juli Chefin! Wenn es so weit ist, lade ich dich zu einer guten Mahlzeit ein.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好吧，那我请你去最贵的饭店。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "那|na4",
+                  "我|wo3",
+                  "请|qing3",
+                  "你|ni3",
+                  "去|qu4",
+                  "最|zui4",
+                  "贵|gui4",
+                  "的|de5",
+                  "饭店|fan4 dian4"
+                ],
+                "spoken": "hao3/ba5 , na4/wo2/qing2/ni3/qu4/zui4/gui4/de5/fan4 dian4 .",
+                "de": "Na gut, dann lade ich dich ins teuerste Restaurant ein.",
+                "why": "Lena verdient noch nicht viel und vertröstet Xiao Chang lachend auf den Juli."
+              },
+              {
+                "zh": "一碗面太多了，半碗就够了。",
+                "words": [
+                  "一|yi1",
+                  "碗|wan3",
+                  "面|mian4",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5",
+                  "半|ban4",
+                  "碗|wan3",
+                  "就|jiu4",
+                  "够|gou4",
+                  "了|le5"
+                ],
+                "spoken": "yi4/wan3/mian4/tai4/duo1/le5 , ban4/wan3/jiu4/gou4/le5 .",
+                "de": "Eine Schale ist zu viel, eine halbe reicht.",
+                "why": "Lena macht Xiao Chang kein kleineres, sondern für später ein größeres Angebot."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h6-cv01-04",
+          "q": {
+            "id": "h6-cv01-q1",
+            "zh": "丽娜的妈妈怎么看这件事？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "怎么|zen3 me5",
+              "看|kan4",
+              "这|zhe4",
+              "件|jian4",
+              "事|shi4"
+            ],
+            "spoken": "li4 na4/de5/ma1 ma5/zen3 me5/kan4/zhe4/jian4/shi4 ?",
+            "de": "Was hält Lenas Mutter davon?"
+          },
+          "options": [
+            {
+              "id": "h6-cv01-q1a",
+              "zh": "她赞成丽娜留在北京。",
+              "words": [
+                "她|ta1",
+                "赞成|zan4 cheng2",
+                "丽娜|li4 na4",
+                "留|liu2",
+                "在|zai4",
+                "北京|bei3 jing1"
+              ],
+              "spoken": "ta1/zan4 cheng2/li4 na4/liu2/zai4/bei3 jing1 .",
+              "de": "Sie ist dafür, dass Lena in Peking bleibt."
+            },
+            {
+              "id": "h6-cv01-q1b",
+              "zh": "她希望丽娜马上回国。",
+              "words": [
+                "她|ta1",
+                "希望|xi1 wang4",
+                "丽娜|li4 na4",
+                "马上|ma3 shang4",
+                "回|hui2",
+                "国|guo2"
+              ],
+              "spoken": "ta1/xi1 wang4/li4 na4/ma3 shang4/hui2/guo2 .",
+              "de": "Sie möchte, dass Lena sofort heimkommt."
+            },
+            {
+              "id": "h6-cv01-q1c",
+              "zh": "她还不知道这件事。",
+              "words": [
+                "她|ta1",
+                "还|hai2",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "这|zhe4",
+                "件|jian4",
+                "事|shi4"
+              ],
+              "spoken": "ta1/hai2/bu4/zhi1 dao4/zhe4/jian4/shi4 .",
+              "de": "Sie weiß noch nichts davon."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welche Funktion hat Lena ab Juli?",
+          "options": [
+            "Verantwortliche für chinesische Kinderbücher",
+            "Sekretärin von Frau Jiang",
+            "Übersetzerin in der Personalabteilung"
+          ],
+          "answer": 0,
+          "at": "h6-cv01-05"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv01-12",
+          "gap": 4,
+          "wrong": [
+            "初步|chu1 bu4",
+            "人事|ren2 shi4"
+          ]
+        },
+        {
+          "q": "Was soll Lena Frau Jiang versprechen?",
+          "options": [
+            "nicht mehr jeden Tag so lange zu arbeiten",
+            "jeden Tag pünktlich um acht zu kommen",
+            "im Juli nicht zu verreisen"
+          ],
+          "answer": 0,
+          "at": "h6-cv01-14"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv01-13",
+          "at": "h6-cv01-15",
+          "q": {
+            "id": "h6-cv01-q2",
+            "zh": "七月以前，丽娜打算怎么安排？",
+            "words": [
+              "七|qi1",
+              "月|yue4",
+              "以前|yi3 qian2",
+              "丽娜|li4 na4",
+              "打算|da3 suan4",
+              "怎么|zen3 me5",
+              "安排|an1 pai2"
+            ],
+            "spoken": "qi1/yue4/yi3 qian2 , li4 na4/da3 suan4/zen3 me5/an1 pai2 ?",
+            "de": "Wie will Lena die Zeit bis Juli einteilen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv01-q2a",
+              "zh": "一个星期来出版社两天，还要写论文。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "来|lai2",
+                "出版社|chu1 ban3 she4",
+                "两|liang3",
+                "天|tian1",
+                "还|hai2",
+                "要|yao4",
+                "写|xie3",
+                "论文|lun4 wen2"
+              ],
+              "spoken": "yi2/ge5/xing1 qi1/lai2/chu1 ban3 she4/liang3/tian1 , hai2/yao4/xie3/lun4 wen2 .",
+              "de": "Zwei Tage die Woche im Verlag, daneben schreibt sie ihre Masterarbeit."
+            },
+            {
+              "id": "h6-cv01-q2b",
+              "zh": "每天都来出版社上班。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "都|dou1",
+                "来|lai2",
+                "出版社|chu1 ban3 she4",
+                "上班|shang4 ban1"
+              ],
+              "spoken": "mei3/tian1/dou1/lai2/chu1 ban3 she4/shang4 ban1 .",
+              "de": "Sie kommt jeden Tag zur Arbeit in den Verlag."
+            },
+            {
+              "id": "h6-cv01-q2c",
+              "zh": "先回德国住半年。",
+              "words": [
+                "先|xian1",
+                "回|hui2",
+                "德国|de2 guo2",
+                "住|zhu4",
+                "半|ban4",
+                "年|nian2"
+              ],
+              "spoken": "xian1/hui2/de2 guo2/zhu4/ban4/nian2 .",
+              "de": "Sie geht erst einmal ein halbes Jahr nach Deutschland."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv01-18"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv01-20",
+          "q": {
+            "id": "h6-cv01-q3",
+            "zh": "人事部门要丽娜先交什么？",
+            "words": [
+              "人事|ren2 shi4",
+              "部门|bu4 men2",
+              "要|yao4",
+              "丽娜|li4 na4",
+              "先|xian1",
+              "交|jiao1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ren2 shi4/bu4 men2/yao4/li4 na4/xian1/jiao1/shen2 me5 ?",
+            "de": "Was soll Lena der Personalabteilung zuerst abgeben?"
+          },
+          "options": [
+            {
+              "id": "h6-cv01-q3a",
+              "zh": "护照。",
+              "words": [
+                "护照|hu4 zhao4"
+              ],
+              "spoken": "hu4 zhao4 .",
+              "de": "Ihren Pass."
+            },
+            {
+              "id": "h6-cv01-q3b",
+              "zh": "论文。",
+              "words": [
+                "论文|lun4 wen2"
+              ],
+              "spoken": "lun4 wen2 .",
+              "de": "Ihre Masterarbeit."
+            },
+            {
+              "id": "h6-cv01-q3c",
+              "zh": "照片。",
+              "words": [
+                "照片|zhao4 pian4"
+              ],
+              "spoken": "zhao4 pian4 .",
+              "de": "Fotos."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv01-23",
+          "q": {
+            "id": "h6-cv01-q4",
+            "zh": "第一本书什么时候出版？",
+            "words": [
+              "第|di4",
+              "一|yi1",
+              "本|ben3",
+              "书|shu1",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "出版|chu1 ban3"
+            ],
+            "spoken": "di4/yi1/ben3/shu1/shen2 me5/shi2 hou5/chu1 ban3 ?",
+            "de": "Wann erscheint der erste Band?"
+          },
+          "options": [
+            {
+              "id": "h6-cv01-q4a",
+              "zh": "今年十月。",
+              "words": [
+                "今年|jin1 nian2",
+                "十|shi2",
+                "月|yue4"
+              ],
+              "spoken": "jin1 nian2/shi2/yue4 .",
+              "de": "Im Oktober dieses Jahres."
+            },
+            {
+              "id": "h6-cv01-q4b",
+              "zh": "今年七月。",
+              "words": [
+                "今年|jin1 nian2",
+                "七|qi1",
+                "月|yue4"
+              ],
+              "spoken": "jin1 nian2/qi1/yue4 .",
+              "de": "Im Juli dieses Jahres."
+            },
+            {
+              "id": "h6-cv01-q4c",
+              "zh": "明年。",
+              "words": [
+                "明年|ming2 nian2"
+              ],
+              "spoken": "ming2 nian2 .",
+              "de": "Nächstes Jahr."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wozu lädt Lena Xiao Chang nach der Arbeit ein?",
+          "options": [
+            "zu einer Schale Nudeln",
+            "zu einem Kaffee",
+            "zu Baozi in Haorans Laden"
+          ],
+          "answer": 0,
+          "at": "h6-cv01-25"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv01-09",
+            "h6-cv01-13",
+            "h6-cv01-21"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "职位|zhi2 wei4",
+            "薪水|xin1 shui5",
+            "兼职|jian1 zhi2",
+            "期望|qi1 wang4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    }
+  ]
+}
