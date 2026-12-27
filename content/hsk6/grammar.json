@@ -108,6 +108,67 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g020",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 422",
+      "title": "Wann und wo, schriftlich: 于",
+      "summary": "于 (yú) steht in der Schriftsprache vor einer Zeit oder einem Ort und heißt „in, an, am“. Meist steht es direkt hinter dem Verb: 这所学校成立于一九五零年 (zhè suǒ xuéxiào chénglì yú yījiǔwǔlíng nián)。 Diese Schule wurde 1950 gegründet.",
+      "explain": [
+        "Hinter Verben wie 成立, 出版, 发表, 建, 生 und 毕业 sagt 于 + Zeit, wann etwas geschah: 他生于一九五三年 (tā shēng yú yījiǔwǔsān nián) „er wurde 1953 geboren“. Mit 已 (yǐ) oder 将 (jiāng) steht 于 + Zeit vor dem Verb: 他已于上月离京 (tā yǐ yú shàng yuè lí Jīng) „er hat Peking schon letzten Monat verlassen“, 会议将于下周举行 (huìyì jiāng yú xià zhōu jǔxíng) „die Sitzung findet nächste Woche statt“.",
+        "于 + Ort heißt „in, an“: 毕业于北京大学 (bìyè yú Běijīng Dàxué) „hat an der Peking-Universität abgeschlossen“. Dasselbe 于 steckt in Wörtern, die du schon kennst: 位于 (wèiyú) „liegen in“, 属于 (shǔyú) „gehören zu“.",
+        "Im Gespräch sagt man es anders: 他是一九五三年出生的 (tā shì yījiǔwǔsān nián chūshēng de), 他在北京大学读的书. 于 klingt nach Zeitung, Fachbuch und Lebenslauf."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 于 + Zeit/Ort",
+          "de": "geschah in, an …"
+        },
+        {
+          "form": "已/将 + 于 + Zeit + Verb",
+          "de": "ist schon … / wird … geschehen"
+        }
+      ],
+      "examples": [
+        "h6-l07-s19",
+        "h6-l07-s20",
+        "h6-l07-s21"
+      ],
+      "pitfalls": [
+        "Im Gespräch klingt 于 steif: Auf die Frage, wann du gekommen bist, sagt man 我是去年来的 (wǒ shì qùnián lái de), nicht 我来于去年."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g029",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die Masterarbeit, vom Plan bis zur Verteidigung",
+      "summary": "Eine Masterarbeit (硕士论文, shuòshì lùnwén) beginnt an chinesischen Unis mit einem Plan, dem 开题报告 (kāití bàogào). Am Ende steht die Verteidigung, das 答辩 (dábiàn).",
+      "explain": [
+        "Ein Beispiel ist die Beijing Normal University: Dort stellen die Studierenden ihren Plan in einer kleinen Prüfung vor, bei der die Betreuerin oder der Betreuer (导师) und eine Prüfungsgruppe dabei sind. Später kommt eine Zwischenprüfung (中期考核, zhōngqī kǎohé), die die Uni 2024 als öffentliche Verteidigung angesetzt hat.",
+        "Seit dem 1. Januar 2025 gilt in China ein Gesetz über akademische Grade, das 学位法 (xuéwèifǎ). Danach lesen Fachleute die Arbeit vor der Verteidigung. Beim Master sitzen in der Kommission mindestens drei Personen, und bestanden hat, wer die Stimmen von mindestens zwei Dritteln von ihnen bekommt.",
+        "Wer eine Arbeit von anderen schreiben lässt, abschreibt oder etwas fälscht, bekommt den Abschluss nicht oder verliert ihn wieder."
+      ],
+      "patterns": [
+        {
+          "form": "开题报告 (kāití bàogào)",
+          "de": "Plan der Arbeit, wird vorgestellt"
+        },
+        {
+          "form": "答辩 (dábiàn)",
+          "de": "Verteidigung der Arbeit"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
