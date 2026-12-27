@@ -7,7 +7,7 @@
   import ToneTip from './components/ToneTip.svelte'
   import { audio, audioUrls } from './lib/audio/audio.svelte'
   import { introducedSentencesOf, newWordsOf } from './lib/content'
-  import { course } from './lib/course.svelte'
+  import { course, retryCourse } from './lib/course.svelte'
   import { edgeBounce } from './lib/edge-bounce'
   import { scheduleWarmUp } from './lib/offline.svelte'
   import { routeTarget, targetLocked } from './lib/path/access'
@@ -245,7 +245,17 @@
 {:else}
   <div class="shell" class:nav={!focus} class:narrow {@attach observeFit} {@attach edgeBounce}>
     {#key viewKey}
-      {#if locked}
+      {#if !course.complete && route.path !== '/'}
+        <!-- Die großen Dateien späterer Stufen laden noch (lib/course.svelte.ts): Nur der Lernpfad kommt ohne sie aus -->
+        <div class="splash" role="status" aria-label="Lädt">
+          {#if course.failed}
+            <p class="splash-note">Ein Teil der Lerninhalte konnte nicht laden. Besteht eine Internetverbindung?</p>
+            <button class="btn" onclick={() => void retryCourse(app.wordLists)}>Nochmal versuchen</button>
+          {:else}
+            <Logo size={64} />
+          {/if}
+        </div>
+      {:else if locked}
         <Locked target={locked} />
       {:else if route.path === '/toene-ueben'}
         <TonePractice />

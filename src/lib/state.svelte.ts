@@ -5,7 +5,8 @@ import { loadCourse } from './course.svelte'
 import { loadWordIndex } from './data'
 import { loadMomo } from './momo/momo.svelte'
 import { pinyinModeOf } from './pinyin/pinyin-mode'
-import { loadProgress } from './progress.svelte'
+import { loadProgress, progress } from './progress.svelte'
+import { firstLevels } from './first-levels'
 import { refreshStreak, startStreakClock } from './streak.svelte'
 import { DEFAULT_TEXT_SIZE, isLargeText, rootFontSize, textSizeOf } from './text-size'
 import type { Settings, WordListInfo } from './types'
@@ -77,7 +78,14 @@ export async function initApp() {
   void setWordVoice(app.settings.voice)
   void loadAudioIndex()
   ;[app.wordLists] = await Promise.all([loadWordIndex(), refreshStreak(), loadProgress(), loadMomo()])
-  await loadCourse(app.wordLists)
+  // die großen Dateien späterer Stufen erst nach dem ersten Bild des Pfads (lib/first-levels.ts)
+  const first = firstLevels({
+    hash: location.hash,
+    done: [...progress.lessons.values()].map((l) => l.level),
+    jump: progress.jump,
+    unlockAll: app.settings.unlockAll,
+  })
+  await loadCourse(app.wordLists, first)
   startStreakClock()
   applyTheme()
   app.ready = true
