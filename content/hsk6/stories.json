@@ -32585,6 +32585,1102 @@
       }
     },
     {
+      "id": "h6-st32",
+      "title": "Der Heizlüfter",
+      "scene": "Sonntagabend im Hofhaus: Aus Onkel Lis Fenster kommt Rauch.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st32-01",
+          "zh": "星期天晚上，地铁晚了，丽娜从地铁站出来的时候，比平时晚了不少。",
+          "words": [
+            "星期天|xing1 qi1 tian1",
+            "晚上|wan3 shang5",
+            "地铁|di4 tie3",
+            "晚|wan3",
+            "了|le5",
+            "丽娜|li4 na4",
+            "从|cong2",
+            "地铁|di4 tie3",
+            "站|zhan4",
+            "出来|chu1 lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "比|bi3",
+            "平时|ping2 shi2",
+            "晚|wan3",
+            "了|le5",
+            "不|bu4",
+            "少|shao3"
+          ],
+          "spoken": "xing1 qi1 tian1/wan3 shang5 , di4 tie2/wan3/le5 , li4 na4/cong2/di4 tie3/zhan4/chu1 lai5/de5/shi2 hou5 , bi3/ping2 shi2/wan3/le5/bu4/shao3 .",
+          "de": "Am Sonntagabend hat die U-Bahn Verspätung; als Lena aus der Station kommt, ist sie deutlich später dran als sonst.",
+          "lit": "Sonntagabend ist die U-Bahn spät, als Lena aus der U-Bahn-Station herauskommt, ist es um einiges später als gewöhnlich."
+        },
+        {
+          "id": "h6-st32-02",
+          "zh": "走进胡同的时候，她闻到了烟的味道。",
+          "words": [
+            "走|zou3",
+            "进|jin4",
+            "胡同|hu2 tong4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "闻|wen2",
+            "到|dao4",
+            "了|le5",
+            "烟|yan1",
+            "的|de5",
+            "味道|wei4 dao4"
+          ],
+          "spoken": "zou3/jin4/hu2 tong4/de5/shi2 hou5 , ta1/wen2/dao4/le5/yan1/de5/wei4 dao4 .",
+          "de": "Als sie in die Gasse biegt, riecht sie Rauch.",
+          "lit": "Als sie in die Gasse hineingeht, riecht sie den Geruch von Rauch."
+        },
+        {
+          "id": "h6-st32-03",
+          "zh": "她以为是哪家在做饭，可是越往里走，烟越大。",
+          "words": [
+            "她|ta1",
+            "以为|yi3 wei2",
+            "是|shi4",
+            "哪|na3",
+            "家|jia1",
+            "在|zai4",
+            "做饭|zuo4 fan4",
+            "可是|ke3 shi4",
+            "越|yue4",
+            "往|wang3",
+            "里|li3",
+            "走|zou3",
+            "烟|yan1",
+            "越|yue4",
+            "大|da4"
+          ],
+          "spoken": "ta1/yi3 wei2/shi4/na3/jia1/zai4/zuo4 fan4 , ke3 shi4/yue4/wang2/li2/zou3 , yan1/yue4/da4 .",
+          "de": "Sie denkt, irgendwo wird gekocht, aber je weiter sie hineingeht, desto dichter wird der Rauch.",
+          "lit": "Sie glaubt, irgendeine Familie kocht, aber je weiter sie hineingeht, desto größer wird der Rauch."
+        },
+        {
+          "id": "h6-st32-04",
+          "zh": "到了院子门口，她看见李大爷的窗户里有红光，屋子的角落里已经着火了，那里放着李大爷写书法用的纸。",
+          "words": [
+            "到|dao4",
+            "了|le5",
+            "院子|yuan4 zi5",
+            "门口|men2 kou3",
+            "她|ta1",
+            "看见|kan4 jian4",
+            "李|li3",
+            "大爷|da4 ye5",
+            "的|de5",
+            "窗户|chuang1 hu5",
+            "里|li3",
+            "有|you3",
+            "红|hong2",
+            "光|guang1",
+            "屋子|wu1 zi5",
+            "的|de5",
+            "角落|jiao3 luo4",
+            "里|li3",
+            "已经|yi3 jing1",
+            "着火|zhao2 huo3",
+            "了|le5",
+            "那里|na4 li3",
+            "放|fang4",
+            "着|zhe5",
+            "李|li3",
+            "大爷|da4 ye5",
+            "写|xie3",
+            "书法|shu1 fa3",
+            "用|yong4",
+            "的|de5",
+            "纸|zhi3"
+          ],
+          "spoken": "dao4/le5/yuan4 zi5/men2 kou3 , ta1/kan4 jian4/li3/da4 ye5/de5/chuang1 hu5/li5/you3/hong2/guang1 , wu1 zi5/de5/jiao3 luo4/li2/yi3 jing1/zhao2 huo3/le5 , na4 li5/fang4/zhe5/li3/da4 ye5/xie3/shu1 fa3/yong4/de5/zhi3 .",
+          "de": "Am Hoftor sieht sie rotes Licht in Onkel Lis Fenster: In der Ecke, wo sein Papier für die Kalligrafie liegt, brennt es schon.",
+          "lit": "Am Hoftor angekommen, sieht sie in Onkel Lis Fenster rotes Licht, in der Ecke des Zimmers hat es schon Feuer gefangen, dort liegt das Papier, mit dem Onkel Li Kalligrafie schreibt."
+        },
+        {
+          "id": "h6-st32-05",
+          "para": true,
+          "zh": "丽娜马上喊人，浩然第一个从隔壁跑了出来。其他的人也跟着跑出来了。",
+          "words": [
+            "丽娜|li4 na4",
+            "马上|ma3 shang4",
+            "喊|han3",
+            "人|ren2",
+            "浩然|hao4 ran2",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "从|cong2",
+            "隔壁|ge2 bi4",
+            "跑|pao3",
+            "了|le5",
+            "出来|chu1 lai2",
+            "其他|qi2 ta1",
+            "的|de5",
+            "人|ren2",
+            "也|ye3",
+            "跟|gen1",
+            "着|zhe5",
+            "跑|pao3",
+            "出来|chu1 lai2",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/ma3 shang4/han3/ren2 , hao4 ran2/di4/yi1/ge5/cong2/ge2 bi4/pao3/le5/chu1 lai5 . qi2 ta1/de5/ren2/ye3/gen1/zhe5/pao3/chu1 lai5/le5 .",
+          "de": "Lena ruft sofort um Hilfe, und Haoran kommt als Erster aus dem Nachbarzimmer gelaufen. Die anderen kommen gleich hinterher.",
+          "lit": "Lena ruft sofort Leute, Haoran läuft als Erster aus dem Nachbarraum heraus. Die anderen Leute laufen auch hinterher heraus."
+        },
+        {
+          "id": "h6-st32-06",
+          "zh": "他先把李大爷屋子的电关了，然后拿起一床湿被子，向火扑了过去。",
+          "words": [
+            "他|ta1",
+            "先|xian1",
+            "把|ba3",
+            "李|li3",
+            "大爷|da4 ye5",
+            "屋子|wu1 zi5",
+            "的|de5",
+            "电|dian4",
+            "关|guan1",
+            "了|le5",
+            "然后|ran2 hou4",
+            "拿|na2",
+            "起|qi3",
+            "一|yi1",
+            "床|chuang2",
+            "湿|shi1",
+            "被子|bei4 zi5",
+            "向|xiang4",
+            "火|huo3",
+            "扑|pu1",
+            "了|le5",
+            "过去|guo4 qu4"
+          ],
+          "spoken": "ta1/xian1/ba2/li3/da4 ye5/wu1 zi5/de5/dian4/guan1/le5 , ran2 hou4/na2/qi3/yi4/chuang2/shi1/bei4 zi5 , xiang4/huo3/pu1/le5/guo4 qu5 .",
+          "de": "Zuerst schaltet er in Onkel Lis Zimmer den Strom ab, dann packt er eine nasse Decke und wirft sich damit auf das Feuer.",
+          "lit": "Er schaltet zuerst den Strom von Onkel Lis Zimmer ab, dann nimmt er eine nasse Bettdecke und stürzt sich damit auf das Feuer."
+        },
+        {
+          "id": "h6-st32-07",
+          "zh": "浩然的妈妈跑进厨房，把天然气关了；晓雨扶着姥姥，站到了院子中间的大树下面。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "跑|pao3",
+            "进|jin4",
+            "厨房|chu2 fang2",
+            "把|ba3",
+            "天然气|tian1 ran2 qi4",
+            "关|guan1",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "扶|fu2",
+            "着|zhe5",
+            "姥姥|lao3 lao5",
+            "站|zhan4",
+            "到|dao4",
+            "了|le5",
+            "院子|yuan4 zi5",
+            "中间|zhong1 jian1",
+            "的|de5",
+            "大|da4",
+            "树|shu4",
+            "下面|xia4 mian4"
+          ],
+          "spoken": "hao4 ran2/de5/ma1 ma5/pao3/jin4/chu2 fang2 , ba3/tian1 ran2 qi4/guan1/le5 ; xiao2 yu3/fu2/zhe5/lao3 lao5 , zhan4/dao4/le5/yuan4 zi5/zhong1 jian1/de5/da4/shu4/xia4 mian5 .",
+          "de": "Haorans Mutter rennt in die Küche und dreht das Gas ab; Xiaoyu stützt Oma und bringt sie unter den großen Baum in der Mitte des Hofs.",
+          "lit": "Haorans Mutter läuft in die Küche und dreht das Erdgas ab; Xiaoyu stützt Oma und stellt sich mit ihr unter den großen Baum in der Mitte des Hofs."
+        },
+        {
+          "id": "h6-st32-08",
+          "zh": "王大妈一边打电话报警，一边让大家别乱跑。",
+          "words": [
+            "王|wang2",
+            "大妈|da4 ma1",
+            "一边|yi4 bian1",
+            "打电话|da3 dian4 hua4",
+            "报警|bao4 jing3",
+            "一边|yi4 bian1",
+            "让|rang4",
+            "大家|da4 jia1",
+            "别|bie2",
+            "乱|luan4",
+            "跑|pao3"
+          ],
+          "spoken": "wang2/da4 ma1/yi4 bian1/da3 dian4 hua4/bao4 jing3 , yi4 bian1/rang4/da4 jia1/bie2/luan4/pao3 .",
+          "de": "Tante Wang ruft den Notruf an und sorgt zugleich dafür, dass niemand kopflos herumläuft.",
+          "lit": "Tante Wang telefoniert einerseits, um Alarm zu geben, andererseits sagt sie allen, nicht durcheinanderzulaufen."
+        },
+        {
+          "id": "h6-st32-09",
+          "zh": "李大爷本来在隔壁跟大家一起吃饭，他跑过来看着自己的屋子，半天什么也说不出来。",
+          "words": [
+            "李|li3",
+            "大爷|da4 ye5",
+            "本来|ben3 lai2",
+            "在|zai4",
+            "隔壁|ge2 bi4",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "一起|yi4 qi3",
+            "吃|chi1",
+            "饭|fan4",
+            "他|ta1",
+            "跑|pao3",
+            "过来|guo4 lai2",
+            "看|kan4",
+            "着|zhe5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "屋子|wu1 zi5",
+            "半天|ban4 tian1",
+            "什么|shen2 me5",
+            "也|ye3",
+            "说|shuo1",
+            "不|bu4",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "li3/da4 ye5/ben3 lai2/zai4/ge2 bi4/gen1/da4 jia1/yi4 qi3/chi1/fan4 , ta1/pao3/guo4 lai5/kan4/zhe5/zi4 ji3/de5/wu1 zi5 , ban4 tian1/shen2 me5/ye3/shuo1/bu4/chu1 lai5 .",
+          "de": "Onkel Li hat nebenan mit allen gegessen; er kommt herübergelaufen, starrt auf sein Zimmer und bringt lange kein Wort heraus.",
+          "lit": "Onkel Li war eigentlich nebenan beim gemeinsamen Essen, er läuft herüber, schaut sein eigenes Zimmer an und kann lange keinen Satz sagen."
+        },
+        {
+          "id": "h6-st32-10",
+          "para": true,
+          "zh": "不一会儿，消防车就开进了胡同。比大家想的快多了。",
+          "words": [
+            "不|bu4",
+            "一会儿|yi2 hui4 r5",
+            "消防车|xiao1 fang2 che1",
+            "就|jiu4",
+            "开|kai1",
+            "进|jin4",
+            "了|le5",
+            "胡同|hu2 tong4",
+            "比|bi3",
+            "大家|da4 jia1",
+            "想|xiang3",
+            "的|de5",
+            "快|kuai4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "bu4/yi2 hui4 r5 , xiao1 fang2 che1/jiu4/kai1/jin4/le5/hu2 tong4 . bi3/da4 jia1/xiang3/de5/kuai4/duo1/le5 .",
+          "de": "Kurz darauf fährt das Feuerwehrauto in die Gasse. Das geht viel schneller, als alle gedacht haben.",
+          "lit": "Nach kurzer Zeit fährt das Feuerwehrauto schon in die Gasse hinein. Schneller, als alle gedacht haben."
+        },
+        {
+          "id": "h6-st32-11",
+          "zh": "以前胡同里停满了车，消防车很难进来；改造以后，车都停到了地下，通道很宽。",
+          "words": [
+            "以前|yi3 qian2",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "停|ting2",
+            "满|man3",
+            "了|le5",
+            "车|che1",
+            "消防车|xiao1 fang2 che1",
+            "很|hen3",
+            "难|nan2",
+            "进来|jin4 lai2",
+            "改造|gai3 zao4",
+            "以后|yi3 hou4",
+            "车|che1",
+            "都|dou1",
+            "停|ting2",
+            "到|dao4",
+            "了|le5",
+            "地下|di4 xia4",
+            "通道|tong1 dao4",
+            "很|hen3",
+            "宽|kuan1"
+          ],
+          "spoken": "yi3 qian2/hu2 tong4/li3/ting2/man3/le5/che1 , xiao1 fang2 che1/hen3/nan2/jin4 lai5 ; gai3 zao4/yi3 hou4 , che1/dou1/ting2/dao4/le5/di4 xia4 , tong1 dao4/hen3/kuan1 .",
+          "de": "Früher war die Gasse zugeparkt, und ein Feuerwehrauto kam kaum durch; seit dem Umbau parken alle Autos unter der Erde, und der Weg ist frei.",
+          "lit": "Früher war die Gasse voll geparkt mit Autos, Feuerwehrautos kamen schwer herein; nach dem Umbau parken die Autos alle unter der Erde, der Durchgang ist breit."
+        },
+        {
+          "id": "h6-st32-12",
+          "zh": "三个消防员跑进院子，用灭火器很快就把其他的火扑灭了。",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "消防员|xiao1 fang2 yuan2",
+            "跑|pao3",
+            "进|jin4",
+            "院子|yuan4 zi5",
+            "用|yong4",
+            "灭火器|mie4 huo3 qi4",
+            "很|hen3",
+            "快|kuai4",
+            "就|jiu4",
+            "把|ba3",
+            "其他|qi2 ta1",
+            "的|de5",
+            "火|huo3",
+            "扑灭|pu1 mie4",
+            "了|le5"
+          ],
+          "spoken": "san1/ge5/xiao1 fang2 yuan2/pao3/jin4/yuan4 zi5 , yong4/mie4 huo3 qi4/hen3/kuai4/jiu4/ba3/qi2 ta1/de5/huo3/pu1 mie4/le5 .",
+          "de": "Drei Feuerwehrleute laufen in den Hof und löschen den Rest des Feuers schnell mit Feuerlöschern.",
+          "lit": "Drei Feuerwehrleute laufen in den Hof und löschen mit Feuerlöschern sehr schnell das übrige Feuer."
+        },
+        {
+          "id": "h6-st32-13",
+          "zh": "火灭了，大家这才放了心：一个受伤的人也没有，火也没有烧到别的屋子。",
+          "words": [
+            "火|huo3",
+            "灭|mie4",
+            "了|le5",
+            "大家|da4 jia1",
+            "这|zhe4",
+            "才|cai2",
+            "放|fang4",
+            "了|le5",
+            "心|xin1",
+            "一|yi1",
+            "个|ge4",
+            "受伤|shou4 shang1",
+            "的|de5",
+            "人|ren2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "火|huo3",
+            "也|ye3",
+            "没有|mei2 you3",
+            "烧|shao1",
+            "到|dao4",
+            "别的|bie2 de5",
+            "屋子|wu1 zi5"
+          ],
+          "spoken": "huo3/mie4/le5 , da4 jia1/zhe4/cai2/fang4/le5/xin1 : yi2/ge5/shou4 shang1/de5/ren2/ye3/mei2 you3 , huo2/ye3/mei2 you3/shao1/dao4/bie2 de5/wu1 zi5 .",
+          "de": "Als das Feuer aus ist, atmen alle auf: Niemand ist verletzt, und auf die anderen Zimmer ist das Feuer nicht übergegangen.",
+          "lit": "Das Feuer ist erloschen, erst da sind alle beruhigt: Es gibt keinen einzigen Verletzten, das Feuer hat auch keine anderen Zimmer erreicht."
+        },
+        {
+          "id": "h6-st32-14",
+          "zh": "消防员又检查了一遍，说火是从角落里那个旧电暖气开始的，它的电线已经很旧了。",
+          "words": [
+            "消防员|xiao1 fang2 yuan2",
+            "又|you4",
+            "检查|jian3 cha2",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "说|shuo1",
+            "火|huo3",
+            "是|shi4",
+            "从|cong2",
+            "角落|jiao3 luo4",
+            "里|li3",
+            "那个|na4 ge5",
+            "旧|jiu4",
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "开始|kai1 shi3",
+            "的|de5",
+            "它|ta1",
+            "的|de5",
+            "电线|dian4 xian4",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "旧|jiu4",
+            "了|le5"
+          ],
+          "spoken": "xiao1 fang2 yuan2/you4/jian3 cha2/le5/yi2/bian4 , shuo1/huo3/shi4/cong2/jiao3 luo4/li3/na4 ge5/jiu4/dian4/nuan3 qi4/kai1 shi3/de5 , ta1/de5/dian4 xian4/yi3 jing1/hen3/jiu4/le5 .",
+          "de": "Die Feuerwehrleute sehen noch einmal nach und sagen, das Feuer sei von dem alten Heizlüfter in der Ecke ausgegangen; sein Kabel sei schon sehr alt.",
+          "lit": "Die Feuerwehrleute prüfen noch einmal und sagen, das Feuer habe bei jenem alten Heizlüfter in der Ecke angefangen, dessen Kabel sei schon sehr alt."
+        },
+        {
+          "id": "h6-st32-15",
+          "para": true,
+          "zh": "可是王大妈数了数人，突然发现姥爷不在。",
+          "words": [
+            "可是|ke3 shi4",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "数|shu3",
+            "了|le5",
+            "数|shu3",
+            "人|ren2",
+            "突然|tu1 ran2",
+            "发现|fa1 xian4",
+            "姥爷|lao3 ye5",
+            "不|bu4",
+            "在|zai4"
+          ],
+          "spoken": "ke3 shi4/wang2/da4 ma1/shu3/le5/shu3/ren2 , tu1 ran2/fa1 xian4/lao3 ye5/bu2/zai4 .",
+          "de": "Doch Tante Wang zählt nach und merkt plötzlich, dass Opa fehlt.",
+          "lit": "Aber Tante Wang zählt die Leute und merkt plötzlich, dass Opa nicht da ist."
+        },
+        {
+          "id": "h6-st32-16",
+          "zh": "大家又紧张了起来，浩然和他爸爸马上往姥爷的屋子跑。",
+          "words": [
+            "大家|da4 jia1",
+            "又|you4",
+            "紧张|jin3 zhang1",
+            "了|le5",
+            "起来|qi3 lai2",
+            "浩然|hao4 ran2",
+            "和|he2",
+            "他|ta1",
+            "爸爸|ba4 ba5",
+            "马上|ma3 shang4",
+            "往|wang3",
+            "姥爷|lao3 ye5",
+            "的|de5",
+            "屋子|wu1 zi5",
+            "跑|pao3"
+          ],
+          "spoken": "da4 jia1/you4/jin3 zhang1/le5/qi3 lai5 , hao4 ran2/he2/ta1/ba4 ba5/ma3 shang4/wang2/lao3 ye5/de5/wu1 zi5/pao3 .",
+          "de": "Alle sind wieder in Aufregung, Haoran und sein Vater rennen sofort zu Opas Zimmer.",
+          "lit": "Alle werden wieder nervös, Haoran und sein Vater laufen sofort in Richtung von Opas Zimmer."
+        },
+        {
+          "id": "h6-st32-17",
+          "zh": "就在这个时候，姥爷的门开了。他手里提着李大爷的鸟，慢慢地走了出来。看见院子里这么多人，他还以为来了客人。",
+          "words": [
+            "就|jiu4",
+            "在|zai4",
+            "这个|zhe4 ge5",
+            "时候|shi2 hou5",
+            "姥爷|lao3 ye5",
+            "的|de5",
+            "门|men2",
+            "开|kai1",
+            "了|le5",
+            "他|ta1",
+            "手|shou3",
+            "里|li3",
+            "提|ti2",
+            "着|zhe5",
+            "李|li3",
+            "大爷|da4 ye5",
+            "的|de5",
+            "鸟|niao3",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "走|zou3",
+            "了|le5",
+            "出来|chu1 lai2",
+            "看见|kan4 jian4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "人|ren2",
+            "他|ta1",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "来|lai2",
+            "了|le5",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "jiu4/zai4/zhe4 ge5/shi2 hou5 , lao3 ye5/de5/men2/kai1/le5 . ta1/shou3/li5/ti2/zhe5/li3/da4 ye5/de5/niao3 , man4/man4/de5/zou3/le5/chu1 lai5 . kan4 jian4/yuan4 zi5/li5/zhe4 me5/duo1/ren2 , ta1/hai2/yi3 wei2/lai2/le5/ke4 ren2 .",
+          "de": "Genau in diesem Moment geht Opas Tür auf. Mit Onkel Lis Vogel in der Hand kommt er langsam heraus. Als er so viele Leute im Hof sieht, denkt er, es seien Gäste gekommen.",
+          "lit": "Genau zu diesem Zeitpunkt öffnet sich Opas Tür. Er trägt Onkel Lis Vogel in der Hand und kommt langsam heraus. Als er im Hof so viele Leute sieht, denkt er noch, es seien Gäste gekommen."
+        },
+        {
+          "id": "h6-st32-18",
+          "zh": "原来姥爷耳朵不好，一直在屋子里睡觉，外面的事他什么都没听见，是鸟一直在叫，才把他叫醒了。",
+          "words": [
+            "原来|yuan2 lai2",
+            "姥爷|lao3 ye5",
+            "耳朵|er3 duo5",
+            "不|bu4",
+            "好|hao3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "屋子|wu1 zi5",
+            "里|li3",
+            "睡觉|shui4 jiao4",
+            "外面|wai4 mian4",
+            "的|de5",
+            "事|shi4",
+            "他|ta1",
+            "什么|shen2 me5",
+            "都|dou1",
+            "没|mei2",
+            "听见|ting1 jian4",
+            "是|shi4",
+            "鸟|niao3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "叫|jiao4",
+            "才|cai2",
+            "把|ba3",
+            "他|ta1",
+            "叫|jiao4",
+            "醒|xing3",
+            "了|le5"
+          ],
+          "spoken": "yuan2 lai2/lao3 ye5/er3 duo5/bu4/hao3 , yi4 zhi2/zai4/wu1 zi5/li5/shui4 jiao4 , wai4 mian5/de5/shi4/ta1/shen2 me5/dou1/mei2/ting1 jian4 , shi4/niao3/yi4 zhi2/zai4/jiao4 , cai2/ba3/ta1/jiao4/xing3/le5 .",
+          "de": "Opa hört nämlich schlecht und hatte die ganze Zeit in seinem Zimmer geschlafen. Von allem draußen hat er nichts mitbekommen; erst der Vogel, der unaufhörlich schrie, hat ihn geweckt.",
+          "lit": "Es stellt sich heraus: Opas Ohren sind nicht gut, er hat die ganze Zeit im Zimmer geschlafen, von den Dingen draußen hat er nichts gehört; der Vogel hat die ganze Zeit gerufen und erst dadurch ihn geweckt."
+        },
+        {
+          "id": "h6-st32-19",
+          "para": true,
+          "zh": "李大爷看见鸟，眼泪都流了出来。",
+          "words": [
+            "李|li3",
+            "大爷|da4 ye5",
+            "看见|kan4 jian4",
+            "鸟|niao3",
+            "眼泪|yan3 lei4",
+            "都|dou1",
+            "流|liu2",
+            "了|le5",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "li3/da4 ye5/kan4 jian4/niao3 , yan3 lei4/dou1/liu2/le5/chu1 lai5 .",
+          "de": "Als Onkel Li den Vogel sieht, kommen ihm die Tränen.",
+          "lit": "Onkel Li sieht den Vogel, sogar die Tränen fließen heraus."
+        },
+        {
+          "id": "h6-st32-20",
+          "zh": "他接过鸟，用手摸了摸它的头。",
+          "words": [
+            "他|ta1",
+            "接|jie1",
+            "过|guo5",
+            "鸟|niao3",
+            "用|yong4",
+            "手|shou3",
+            "摸|mo1",
+            "了|le5",
+            "摸|mo1",
+            "它|ta1",
+            "的|de5",
+            "头|tou2"
+          ],
+          "spoken": "ta1/jie1/guo5/niao3 , yong4/shou3/mo1/le5/mo1/ta1/de5/tou2 .",
+          "de": "Er nimmt den Vogel und streicht ihm mit der Hand über den Kopf.",
+          "lit": "Er nimmt den Vogel entgegen und streichelt mit der Hand seinen Kopf."
+        },
+        {
+          "id": "h6-st32-21",
+          "zh": "这只鸟从星期六起就住在姥爷的屋子里，每天晚上都在新电暖气旁边睡觉。",
+          "words": [
+            "这|zhe4",
+            "只|zhi1",
+            "鸟|niao3",
+            "从|cong2",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "起|qi3",
+            "就|jiu4",
+            "住|zhu4",
+            "在|zai4",
+            "姥爷|lao3 ye5",
+            "的|de5",
+            "屋子|wu1 zi5",
+            "里|li3",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "在|zai4",
+            "新|xin1",
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "旁边|pang2 bian1",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "zhe4/zhi1/niao3/cong2/xing1 qi1/liu4/qi3/jiu4/zhu4/zai4/lao3 ye5/de5/wu1 zi5/li5 , mei3/tian1/wan3 shang5/dou1/zai4/xin1/dian4/nuan3 qi4/pang2 bian1/shui4 jiao4 .",
+          "de": "Der Vogel wohnt seit Samstag in Opas Zimmer und schläft jede Nacht neben der neuen Elektroheizung.",
+          "lit": "Dieser Vogel wohnt seit Samstag in Opas Zimmer und schläft jeden Abend neben der neuen elektrischen Heizung."
+        },
+        {
+          "id": "h6-st32-22",
+          "zh": "李大爷的屋子那天晚上不能住了，他只好也搬到了姥爷的屋子里，跟他的鸟住在一起。",
+          "words": [
+            "李|li3",
+            "大爷|da4 ye5",
+            "的|de5",
+            "屋子|wu1 zi5",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "不|bu4",
+            "能|neng2",
+            "住|zhu4",
+            "了|le5",
+            "他|ta1",
+            "只好|zhi3 hao3",
+            "也|ye3",
+            "搬|ban1",
+            "到|dao4",
+            "了|le5",
+            "姥爷|lao3 ye5",
+            "的|de5",
+            "屋子|wu1 zi5",
+            "里|li3",
+            "跟|gen1",
+            "他|ta1",
+            "的|de5",
+            "鸟|niao3",
+            "住|zhu4",
+            "在|zai4",
+            "一起|yi4 qi3"
+          ],
+          "spoken": "li3/da4 ye5/de5/wu1 zi5/na4/tian1/wan3 shang5/bu4/neng2/zhu4/le5 , ta1/zhi2 hao2/ye3/ban1/dao4/le5/lao3 ye5/de5/wu1 zi5/li5 , gen1/ta1/de5/niao3/zhu4/zai4/yi4 qi3 .",
+          "de": "In Onkel Lis Zimmer kann man in dieser Nacht nicht schlafen, also zieht auch er in Opas Zimmer, zu seinem Vogel.",
+          "lit": "Onkel Lis Zimmer kann man in dieser Nacht nicht bewohnen, er muss notgedrungen auch in Opas Zimmer umziehen und mit seinem Vogel zusammenwohnen."
+        },
+        {
+          "id": "h6-st32-23",
+          "zh": "浩然的妈妈给他拿来了一床新被子，王大妈给他煮了一碗热汤。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "给|gei3",
+            "他|ta1",
+            "拿|na2",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "床|chuang2",
+            "新|xin1",
+            "被子|bei4 zi5",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "给|gei3",
+            "他|ta1",
+            "煮|zhu3",
+            "了|le5",
+            "一|yi1",
+            "碗|wan3",
+            "热|re4",
+            "汤|tang1"
+          ],
+          "spoken": "hao4 ran2/de5/ma1 ma5/gei3/ta1/na2/lai2/le5/yi4/chuang2/xin1/bei4 zi5 , wang2/da4 ma1/gei3/ta1/zhu3/le5/yi4/wan3/re4/tang1 .",
+          "de": "Haorans Mutter bringt ihm eine frische Decke, und Tante Wang kocht ihm eine Schüssel heiße Suppe.",
+          "lit": "Haorans Mutter bringt ihm eine neue Bettdecke, Tante Wang kocht ihm eine Schale heiße Suppe."
+        },
+        {
+          "id": "h6-st32-24",
+          "zh": "这个跟大家争论了一个星期、总说电暖气不好的人，那天晚上就睡在电暖气旁边，一直睡到了天亮。",
+          "words": [
+            "这个|zhe4 ge5",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "争论|zheng1 lun4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "总|zong3",
+            "说|shuo1",
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "不|bu4",
+            "好|hao3",
+            "的|de5",
+            "人|ren2",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "就|jiu4",
+            "睡|shui4",
+            "在|zai4",
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "旁边|pang2 bian1",
+            "一直|yi4 zhi2",
+            "睡|shui4",
+            "到|dao4",
+            "了|le5",
+            "天|tian1",
+            "亮|liang4"
+          ],
+          "spoken": "zhe4 ge5/gen1/da4 jia1/zheng1 lun4/le5/yi2/ge5/xing1 qi1 , zong3/shuo1/dian4/nuan3 qi4/bu4/hao3/de5/ren2 , na4/tian1/wan3 shang5/jiu4/shui4/zai4/dian4/nuan3 qi4/pang2 bian1 , yi4 zhi2/shui4/dao4/le5/tian1/liang4 .",
+          "de": "Der Mann, der eine Woche lang mit allen gestritten und immer gesagt hatte, Elektroheizungen taugten nichts, schläft in dieser Nacht direkt neben einer und wacht erst auf, als es hell wird.",
+          "lit": "Dieser Mensch, der mit allen eine Woche lang gestritten und immer gesagt hatte, elektrische Heizungen seien nicht gut, schläft in dieser Nacht neben der elektrischen Heizung und schläft die ganze Zeit, bis es hell wird."
+        },
+        {
+          "id": "h6-st32-25",
+          "zh": "第二天一早，他第一个跑到社区办公室，问修电的师傅什么时候能来。师傅说，当天下午就来。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "一|yi1",
+            "早|zao3",
+            "他|ta1",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "跑|pao3",
+            "到|dao4",
+            "社区|she4 qu1",
+            "办公室|ban4 gong1 shi4",
+            "问|wen4",
+            "修|xiu1",
+            "电|dian4",
+            "的|de5",
+            "师傅|shi1 fu5",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "能|neng2",
+            "来|lai2",
+            "师傅|shi1 fu5",
+            "说|shuo1",
+            "当天|dang4 tian1",
+            "下午|xia4 wu3",
+            "就|jiu4",
+            "来|lai2"
+          ],
+          "spoken": "di4/er4/tian1/yi4/zao3 , ta1/di4/yi1/ge5/pao3/dao4/she4 qu1/ban4 gong1 shi4 , wen4/xiu1/dian4/de5/shi1 fu5/shen2 me5/shi2 hou5/neng2/lai2 . shi1 fu5/shuo1 , dang4 tian1/xia4 wu3/jiu4/lai2 .",
+          "de": "Am nächsten Morgen ist er als Erster im Büro des Viertels und fragt, wann der Elektriker kommen kann. Der Elektriker verspricht, noch am selben Nachmittag zu kommen.",
+          "lit": "Am nächsten Tag früh läuft er als Erster zum Büro des Wohnviertels und fragt, wann der Meister, der Strom repariert, kommen kann. Der Meister sagt, er komme noch am selben Nachmittag."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum denkt Lena zuerst, der Rauch sei harmlos?",
+          "options": [
+            "Sie glaubt, irgendwo wird gekocht.",
+            "Sie glaubt, es ist Nebel.",
+            "Sie glaubt, im Hof wird Kohle verbrannt."
+          ],
+          "answer": 0,
+          "at": "h6-st32-03"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st32-06",
+          "q": {
+            "id": "h6-st32-q1",
+            "zh": "浩然先做了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "先|xian1",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/xian1/zuo4/le5/shen2 me5 ?",
+            "de": "Was macht Haoran zuerst?"
+          },
+          "options": [
+            {
+              "id": "h6-st32-q1a",
+              "zh": "把李大爷屋子的电关了。",
+              "words": [
+                "把|ba3",
+                "李|li3",
+                "大爷|da4 ye5",
+                "屋子|wu1 zi5",
+                "的|de5",
+                "电|dian4",
+                "关|guan1",
+                "了|le5"
+              ],
+              "spoken": "ba2/li3/da4 ye5/wu1 zi5/de5/dian4/guan1/le5 .",
+              "de": "Er schaltet in Onkel Lis Zimmer den Strom ab."
+            },
+            {
+              "id": "h6-st32-q1b",
+              "zh": "打电话报警。",
+              "words": [
+                "打电话|da3 dian4 hua4",
+                "报警|bao4 jing3"
+              ],
+              "spoken": "da3 dian4 hua4/bao4 jing3 .",
+              "de": "Er ruft den Notruf an."
+            },
+            {
+              "id": "h6-st32-q1c",
+              "zh": "把天然气关了。",
+              "words": [
+                "把|ba3",
+                "天然气|tian1 ran2 qi4",
+                "关|guan1",
+                "了|le5"
+              ],
+              "spoken": "ba3/tian1 ran2 qi4/guan1/le5 .",
+              "de": "Er dreht das Gas ab."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Tante Wang, während es brennt?",
+          "options": [
+            "Sie ruft die Feuerwehr und sorgt für Ordnung.",
+            "Sie löscht mit Wasser.",
+            "Sie holt Opa aus seinem Zimmer."
+          ],
+          "answer": 0,
+          "at": "h6-st32-08"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st32-10",
+          "at": "h6-st32-13",
+          "q": {
+            "id": "h6-st32-q2",
+            "zh": "消防车为什么能很快开进胡同？",
+            "words": [
+              "消防车|xiao1 fang2 che1",
+              "为什么|wei4 shen2 me5",
+              "能|neng2",
+              "很|hen3",
+              "快|kuai4",
+              "开|kai1",
+              "进|jin4",
+              "胡同|hu2 tong4"
+            ],
+            "spoken": "xiao1 fang2 che1/wei4 shen2 me5/neng2/hen3/kuai4/kai1/jin4/hu2 tong4 ?",
+            "de": "Warum kann das Feuerwehrauto schnell in die Gasse fahren?"
+          },
+          "options": [
+            {
+              "id": "h6-st32-q2a",
+              "zh": "改造以后，车都停到了地下。",
+              "words": [
+                "改造|gai3 zao4",
+                "以后|yi3 hou4",
+                "车|che1",
+                "都|dou1",
+                "停|ting2",
+                "到|dao4",
+                "了|le5",
+                "地下|di4 xia4"
+              ],
+              "spoken": "gai3 zao4/yi3 hou4 , che1/dou1/ting2/dao4/le5/di4 xia4 .",
+              "de": "Seit dem Umbau parken die Autos unter der Erde."
+            },
+            {
+              "id": "h6-st32-q2b",
+              "zh": "胡同里一直没有车。",
+              "words": [
+                "胡同|hu2 tong4",
+                "里|li3",
+                "一直|yi4 zhi2",
+                "没有|mei2 you3",
+                "车|che1"
+              ],
+              "spoken": "hu2 tong4/li3/yi4 zhi2/mei2 you3/che1 .",
+              "de": "In der Gasse gab es nie Autos."
+            },
+            {
+              "id": "h6-st32-q2c",
+              "zh": "消防车很小。",
+              "words": [
+                "消防车|xiao1 fang2 che1",
+                "很|hen3",
+                "小|xiao3"
+              ],
+              "spoken": "xiao1 fang2 che1/hen2/xiao3 .",
+              "de": "Das Feuerwehrauto ist sehr klein."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st32-12",
+          "gap": 15,
+          "wrong": [
+            "走廊|zou3 lang2",
+            "秩序|zhi4 xu4"
+          ]
+        },
+        {
+          "q": "Warum werden alle wieder nervös?",
+          "options": [
+            "Tante Wang merkt, dass Opa fehlt.",
+            "Das Feuer brennt wieder.",
+            "Onkel Lis Vogel ist weggeflogen."
+          ],
+          "answer": 0,
+          "at": "h6-st32-15"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st32-15",
+          "at": "h6-st32-18",
+          "q": {
+            "id": "h6-st32-q3",
+            "zh": "姥爷为什么没有早一点儿出来？",
+            "words": [
+              "姥爷|lao3 ye5",
+              "为什么|wei4 shen2 me5",
+              "没有|mei2 you3",
+              "早|zao3",
+              "一点儿|yi4 dian3 r5",
+              "出来|chu1 lai2"
+            ],
+            "spoken": "lao3 ye5/wei4 shen2 me5/mei2 you2/zao3/yi4 dian3 r5/chu1 lai5 ?",
+            "de": "Warum ist Opa nicht früher herausgekommen?"
+          },
+          "options": [
+            {
+              "id": "h6-st32-q3a",
+              "zh": "他耳朵不好，在睡觉，什么都没听见。",
+              "words": [
+                "他|ta1",
+                "耳朵|er3 duo5",
+                "不|bu4",
+                "好|hao3",
+                "在|zai4",
+                "睡觉|shui4 jiao4",
+                "什么|shen2 me5",
+                "都|dou1",
+                "没|mei2",
+                "听见|ting1 jian4"
+              ],
+              "spoken": "ta1/er3 duo5/bu4/hao3 , zai4/shui4 jiao4 , shen2 me5/dou1/mei2/ting1 jian4 .",
+              "de": "Er hört schlecht, hat geschlafen und nichts gehört."
+            },
+            {
+              "id": "h6-st32-q3b",
+              "zh": "他在找自己的钱。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "找|zhao3",
+                "自己|zi4 ji3",
+                "的|de5",
+                "钱|qian2"
+              ],
+              "spoken": "ta1/zai4/zhao3/zi4 ji3/de5/qian2 .",
+              "de": "Er hat sein Geld gesucht."
+            },
+            {
+              "id": "h6-st32-q3c",
+              "zh": "他不想离开电暖气。",
+              "words": [
+                "他|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "离开|li2 kai1",
+                "电|dian4",
+                "暖气|nuan3 qi4"
+              ],
+              "spoken": "ta1/bu4/xiang3/li2 kai1/dian4/nuan3 qi4 .",
+              "de": "Er wollte nicht von der Heizung weg."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer hat Opa geweckt?",
+          "options": [
+            "Der Vogel.",
+            "Haoran.",
+            "Die Feuerwehrleute."
+          ],
+          "answer": 0,
+          "at": "h6-st32-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st32-19",
+          "at": "h6-st32-24",
+          "q": {
+            "id": "h6-st32-q4",
+            "zh": "那天晚上李大爷睡得怎么样？",
+            "words": [
+              "那|na4",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "李|li3",
+              "大爷|da4 ye5",
+              "睡|shui4",
+              "得|de5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "na4/tian1/wan3 shang5/li3/da4 ye5/shui4/de5/zen3 me5 yang4 ?",
+            "de": "Wie schläft Onkel Li in dieser Nacht?"
+          },
+          "options": [
+            {
+              "id": "h6-st32-q4a",
+              "zh": "在电暖气旁边一直睡到了天亮。",
+              "words": [
+                "在|zai4",
+                "电|dian4",
+                "暖气|nuan3 qi4",
+                "旁边|pang2 bian1",
+                "一直|yi4 zhi2",
+                "睡|shui4",
+                "到|dao4",
+                "了|le5",
+                "天|tian1",
+                "亮|liang4"
+              ],
+              "spoken": "zai4/dian4/nuan3 qi4/pang2 bian1/yi4 zhi2/shui4/dao4/le5/tian1/liang4 .",
+              "de": "Neben der Elektroheizung schläft er bis zum Morgen durch."
+            },
+            {
+              "id": "h6-st32-q4b",
+              "zh": "一夜都没睡。",
+              "words": [
+                "一|yi1",
+                "夜|ye4",
+                "都|dou1",
+                "没|mei2",
+                "睡|shui4"
+              ],
+              "spoken": "yi2/ye4/dou1/mei2/shui4 .",
+              "de": "Er schläft die ganze Nacht nicht."
+            },
+            {
+              "id": "h6-st32-q4c",
+              "zh": "睡在自己的屋子里。",
+              "words": [
+                "睡|shui4",
+                "在|zai4",
+                "自己|zi4 ji3",
+                "的|de5",
+                "屋子|wu1 zi5",
+                "里|li3"
+              ],
+              "spoken": "shui4/zai4/zi4 ji3/de5/wu1 zi5/li5 .",
+              "de": "Er schläft in seinem eigenen Zimmer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tut Onkel Li am nächsten Morgen?",
+          "options": [
+            "Er fragt im Büro des Viertels, wann der Elektriker kommt.",
+            "Er kauft einen neuen Heizlüfter.",
+            "Er baut seinen Kohleofen wieder auf."
+          ],
+          "answer": 0,
+          "at": "h6-st32-25"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "扑灭|pu1 mie4",
+            "隔壁|ge2 bi4",
+            "通道|tong1 dao4",
+            "角落|jiao3 luo4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
       "id": "h6-st37",
       "title": "Was ist eine Jahresfeier wert?",
       "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
@@ -58275,6 +59371,797 @@
             "学员|xue2 yuan2",
             "嗓子|sang3 zi5",
             "剧本|ju4 ben3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-st68",
+      "title": "Kohle wird zu Strom",
+      "scene": "Am Hoftor hängt ein Aushang des Wohnviertels. Es geht um die letzten zwei Kohleöfen im Hof.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h6-st68-01",
+          "look": "title",
+          "zh": "煤改电通知",
+          "words": [
+            "煤|mei2",
+            "改|gai3",
+            "电|dian4",
+            "通知|tong1 zhi1"
+          ],
+          "spoken": "mei2/gai3/dian4/tong1 zhi1",
+          "de": "Von Kohle auf Strom",
+          "lit": "Mitteilung: Kohle wird zu Strom geändert"
+        },
+        {
+          "id": "h6-st68-02",
+          "zh": "这个院子的各位居民：",
+          "words": [
+            "这个|zhe4 ge5",
+            "院子|yuan4 zi5",
+            "的|de5",
+            "各位|ge4 wei4",
+            "居民|ju1 min2"
+          ],
+          "spoken": "zhe4 ge5/yuan4 zi5/de5/ge4 wei4/ju1 min2 :",
+          "de": "Liebe Bewohnerinnen und Bewohner dieses Hofs,",
+          "lit": "Alle Bewohner dieses Hofs:"
+        },
+        {
+          "id": "h6-st68-03",
+          "zh": "我们社区的老房子改造已经基本完成，厨房和厕所都换成了新的。",
+          "words": [
+            "我们|wo3 men5",
+            "社区|she4 qu1",
+            "的|de5",
+            "老|lao3",
+            "房子|fang2 zi5",
+            "改造|gai3 zao4",
+            "已经|yi3 jing1",
+            "基本|ji1 ben3",
+            "完成|wan2 cheng2",
+            "厨房|chu2 fang2",
+            "和|he2",
+            "厕所|ce4 suo3",
+            "都|dou1",
+            "换|huan4",
+            "成|cheng2",
+            "了|le5",
+            "新|xin1",
+            "的|de5"
+          ],
+          "spoken": "wo3 men5/she4 qu1/de5/lao3/fang2 zi5/gai3 zao4/yi3 jing1/ji1 ben3/wan2 cheng2 , chu2 fang2/he2/ce4 suo3/dou1/huan4/cheng2/le5/xin1/de5 .",
+          "de": "der Umbau der alten Häuser in unserem Viertel ist im Wesentlichen abgeschlossen, Küchen und Toiletten sind erneuert.",
+          "lit": "Der Umbau der alten Häuser unseres Wohnviertels ist schon im Grunde fertig, Küche und Toilette sind alle durch neue ersetzt."
+        },
+        {
+          "id": "h6-st68-04",
+          "zh": "现在，整个胡同只有这个院子还有两个烧煤的炉子。",
+          "words": [
+            "现在|xian4 zai4",
+            "整个|zheng3 ge4",
+            "胡同|hu2 tong4",
+            "只有|zhi3 you3",
+            "这个|zhe4 ge5",
+            "院子|yuan4 zi5",
+            "还|hai2",
+            "有|you3",
+            "两|liang3",
+            "个|ge4",
+            "烧|shao1",
+            "煤|mei2",
+            "的|de5",
+            "炉子|lu2 zi5"
+          ],
+          "spoken": "xian4 zai4 , zheng3 ge4/hu2 tong4/zhi2 you3/zhe4 ge5/yuan4 zi5/hai2/you2/liang3/ge5/shao1/mei2/de5/lu2 zi5 .",
+          "de": "Jetzt gibt es in der ganzen Gasse nur noch in diesem Hof zwei Kohleöfen.",
+          "lit": "Jetzt hat in der ganzen Gasse nur dieser Hof noch zwei Öfen, die Kohle verbrennen."
+        },
+        {
+          "id": "h6-st68-05",
+          "para": true,
+          "zh": "冬天快到了。为了大家的安全，社区决定在十二月二号星期六，把这两个炉子换成电暖气。",
+          "words": [
+            "冬天|dong1 tian1",
+            "快|kuai4",
+            "到|dao4",
+            "了|le5",
+            "为了|wei4 le5",
+            "大家|da4 jia1",
+            "的|de5",
+            "安全|an1 quan2",
+            "社区|she4 qu1",
+            "决定|jue2 ding4",
+            "在|zai4",
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "二|er4",
+            "号|hao4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "把|ba3",
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "炉子|lu2 zi5",
+            "换|huan4",
+            "成|cheng2",
+            "电|dian4",
+            "暖气|nuan3 qi4"
+          ],
+          "spoken": "dong1 tian1/kuai4/dao4/le5 . wei4 le5/da4 jia1/de5/an1 quan2 , she4 qu1/jue2 ding4/zai4/shi2/er4/yue4/er4/hao4/xing1 qi1/liu4 , ba3/zhe4/liang3/ge5/lu2 zi5/huan4/cheng2/dian4/nuan3 qi4 .",
+          "de": "Der Winter steht vor der Tür. Für die Sicherheit aller hat das Viertel beschlossen, diese beiden Öfen am Samstag, dem 2. Dezember, durch Elektroheizungen zu ersetzen.",
+          "lit": "Der Winter kommt bald. Für die Sicherheit aller hat das Wohnviertel beschlossen, am 2. Dezember, Samstag, diese zwei Öfen durch elektrische Heizungen zu ersetzen."
+        },
+        {
+          "id": "h6-st68-06",
+          "zh": "两位师傅会在上午九点到院子里来，大概需要一天。",
+          "words": [
+            "两|liang3",
+            "位|wei4",
+            "师傅|shi1 fu5",
+            "会|hui4",
+            "在|zai4",
+            "上午|shang4 wu3",
+            "九|jiu3",
+            "点|dian3",
+            "到|dao4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "来|lai2",
+            "大概|da4 gai4",
+            "需要|xu1 yao4",
+            "一|yi1",
+            "天|tian1"
+          ],
+          "spoken": "liang3/wei4/shi1 fu5/hui4/zai4/shang4 wu2/jiu2/dian3/dao4/yuan4 zi5/li5/lai2 , da4 gai4/xu1 yao4/yi4/tian1 .",
+          "de": "Zwei Handwerker kommen um neun Uhr morgens in den Hof; die Arbeit dauert etwa einen Tag.",
+          "lit": "Zwei Meister kommen um neun Uhr vormittags in den Hof, ungefähr braucht es einen Tag."
+        },
+        {
+          "id": "h6-st68-07",
+          "zh": "请两家提前把炉子旁边的东西搬走，那天家里最好留一个人。",
+          "words": [
+            "请|qing3",
+            "两|liang3",
+            "家|jia1",
+            "提前|ti2 qian2",
+            "把|ba3",
+            "炉子|lu2 zi5",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "东西|dong1 xi5",
+            "搬|ban1",
+            "走|zou3",
+            "那|na4",
+            "天|tian1",
+            "家|jia1",
+            "里|li3",
+            "最好|zui4 hao3",
+            "留|liu2",
+            "一|yi1",
+            "个人|ge4 ren2"
+          ],
+          "spoken": "qing2/liang3/jia1/ti2 qian2/ba3/lu2 zi5/pang2 bian1/de5/dong1 xi5/ban1/zou3 , na4/tian1/jia1/li5/zui4 hao3/liu2/yi2/ge4 ren2 .",
+          "de": "Die beiden Haushalte werden gebeten, vorher alles neben den Öfen wegzuräumen; an dem Tag sollte am besten jemand zu Hause sein.",
+          "lit": "Bitte die zwei Familien, im Voraus die Sachen neben den Öfen wegzutragen, an dem Tag bleibt zu Hause am besten eine Person."
+        },
+        {
+          "id": "h6-st68-08",
+          "para": true,
+          "zh": "烧煤的炉子虽然暖和，可是每年冬天，北京都有老人因为烧煤中毒，被送进医院。",
+          "words": [
+            "烧|shao1",
+            "煤|mei2",
+            "的|de5",
+            "炉子|lu2 zi5",
+            "虽然|sui1 ran2",
+            "暖和|nuan3 huo5",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "年|nian2",
+            "冬天|dong1 tian1",
+            "北京|bei3 jing1",
+            "都|dou1",
+            "有|you3",
+            "老人|lao3 ren2",
+            "因为|yin1 wei4",
+            "烧|shao1",
+            "煤|mei2",
+            "中毒|zhong4 du2",
+            "被|bei4",
+            "送|song4",
+            "进|jin4",
+            "医院|yi1 yuan4"
+          ],
+          "spoken": "shao1/mei2/de5/lu2 zi5/sui1 ran2/nuan3 huo5 , ke3 shi4/mei3/nian2/dong1 tian1 , bei3 jing1/dou1/you2/lao3 ren2/yin1 wei4/shao1/mei2/zhong4 du2 , bei4/song4/jin4/yi1 yuan4 .",
+          "de": "Kohleöfen sind zwar warm, aber jeden Winter kommen in Peking alte Menschen mit Kohlenmonoxidvergiftung ins Krankenhaus.",
+          "lit": "Öfen, die Kohle verbrennen, sind zwar warm, aber jeden Winter werden in Peking alte Leute wegen Vergiftung beim Kohleverbrennen ins Krankenhaus gebracht."
+        },
+        {
+          "id": "h6-st68-09",
+          "zh": "电暖气没有火，也不会让人中毒，晚上开着睡觉也很安全。",
+          "words": [
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "没有|mei2 you3",
+            "火|huo3",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "让|rang4",
+            "人|ren2",
+            "中毒|zhong4 du2",
+            "晚上|wan3 shang5",
+            "开|kai1",
+            "着|zhe5",
+            "睡觉|shui4 jiao4",
+            "也|ye3",
+            "很|hen3",
+            "安全|an1 quan2"
+          ],
+          "spoken": "dian4/nuan3 qi4/mei2 you2/huo3 , ye3/bu2/hui4/rang4/ren2/zhong4 du2 , wan3 shang5/kai1/zhe5/shui4 jiao4/ye2/hen3/an1 quan2 .",
+          "de": "Eine Elektroheizung hat kein Feuer und vergiftet niemanden; man kann auch nachts mit eingeschalteter Heizung sicher schlafen.",
+          "lit": "Elektrische Heizungen haben kein Feuer und lassen niemanden vergiften, nachts eingeschaltet zu schlafen ist auch sehr sicher."
+        },
+        {
+          "id": "h6-st68-10",
+          "para": true,
+          "zh": "新电暖气的钱，区里补贴三分之二，每家只需要付三分之一。",
+          "words": [
+            "新|xin1",
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "的|de5",
+            "钱|qian2",
+            "区|qu1",
+            "里|li3",
+            "补贴|bu3 tie1",
+            "三|san1",
+            "分|fen1",
+            "之|zhi1",
+            "二|er4",
+            "每|mei3",
+            "家|jia1",
+            "只|zhi3",
+            "需要|xu1 yao4",
+            "付|fu4",
+            "三|san1",
+            "分|fen1",
+            "之|zhi1",
+            "一|yi1"
+          ],
+          "spoken": "xin1/dian4/nuan3 qi4/de5/qian2 , qu1/li2/bu3 tie1/san1/fen1/zhi1/er4 , mei3/jia1/zhi3/xu1 yao4/fu4/san1/fen1/zhi1/yi1 .",
+          "de": "Zwei Drittel der Kosten für die neuen Heizungen zahlt der Bezirk als Zuschuss; jeder Haushalt zahlt nur ein Drittel.",
+          "lit": "Vom Geld für die neuen elektrischen Heizungen bezuschusst der Bezirk zwei Drittel, jede Familie muss nur ein Drittel zahlen."
+        },
+        {
+          "id": "h6-st68-11",
+          "zh": "从晚上十点到早上六点，用电比白天便宜很多。",
+          "words": [
+            "从|cong2",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "到|dao4",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "用|yong4",
+            "电|dian4",
+            "比|bi3",
+            "白天|bai2 tian1",
+            "便宜|pian2 yi5",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "cong2/wan3 shang5/shi2/dian3/dao4/zao3 shang5/liu4/dian3 , yong4/dian4/bi3/bai2 tian1/pian2 yi5/hen3/duo1 .",
+          "de": "Von zehn Uhr abends bis sechs Uhr morgens ist Strom viel billiger als tagsüber.",
+          "lit": "Von zehn Uhr abends bis sechs Uhr morgens ist Strom verbrauchen viel billiger als tagsüber."
+        },
+        {
+          "id": "h6-st68-12",
+          "zh": "新电暖气晚上用便宜的电把热存起来，白天再慢慢放出来，所以白天也很暖和。",
+          "words": [
+            "新|xin1",
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "晚上|wan3 shang5",
+            "用|yong4",
+            "便宜|pian2 yi5",
+            "的|de5",
+            "电|dian4",
+            "把|ba3",
+            "热|re4",
+            "存|cun2",
+            "起来|qi3 lai2",
+            "白天|bai2 tian1",
+            "再|zai4",
+            "慢|man4",
+            "慢|man4",
+            "放|fang4",
+            "出来|chu1 lai2",
+            "所以|suo3 yi3",
+            "白天|bai2 tian1",
+            "也|ye3",
+            "很|hen3",
+            "暖和|nuan3 huo5"
+          ],
+          "spoken": "xin1/dian4/nuan3 qi4/wan3 shang5/yong4/pian2 yi5/de5/dian4/ba3/re4/cun2/qi3 lai5 , bai2 tian1/zai4/man4/man4/fang4/chu1 lai5 , suo2 yi3/bai2 tian1/ye2/hen2/nuan3 huo5 .",
+          "de": "Die neue Heizung speichert nachts mit dem billigen Strom Wärme und gibt sie tagsüber langsam wieder ab; so ist es auch am Tag warm.",
+          "lit": "Die neue elektrische Heizung speichert nachts mit billigem Strom die Wärme und lässt sie tagsüber langsam wieder heraus, darum ist es tagsüber auch sehr warm."
+        },
+        {
+          "id": "h6-st68-13",
+          "para": true,
+          "zh": "我们知道，有的老人用了几十年煤炉子，对这次改造有不同的看法。",
+          "words": [
+            "我们|wo3 men5",
+            "知道|zhi1 dao4",
+            "有的|you3 de5",
+            "老人|lao3 ren2",
+            "用|yong4",
+            "了|le5",
+            "几|ji3",
+            "十|shi2",
+            "年|nian2",
+            "煤|mei2",
+            "炉子|lu2 zi5",
+            "对|dui4",
+            "这|zhe4",
+            "次|ci4",
+            "改造|gai3 zao4",
+            "有|you3",
+            "不同|bu4 tong2",
+            "的|de5",
+            "看法|kan4 fa3"
+          ],
+          "spoken": "wo3 men5/zhi1 dao4 , you3 de5/lao3 ren2/yong4/le5/ji3/shi2/nian2/mei2/lu2 zi5 , dui4/zhe4/ci4/gai3 zao4/you3/bu4 tong2/de5/kan4 fa3 .",
+          "de": "Wir wissen, dass manche ältere Menschen ihren Kohleofen seit Jahrzehnten benutzen und den Umbau anders sehen.",
+          "lit": "Wir wissen, manche alten Leute haben jahrzehntelang Kohleöfen benutzt und haben zu diesem Umbau unterschiedliche Ansichten."
+        },
+        {
+          "id": "h6-st68-14",
+          "zh": "这个星期天晚上七点，社区的工程师会到院子里来，听取大家的意见。",
+          "words": [
+            "这个|zhe4 ge5",
+            "星期天|xing1 qi1 tian1",
+            "晚上|wan3 shang5",
+            "七|qi1",
+            "点|dian3",
+            "社区|she4 qu1",
+            "的|de5",
+            "工程师|gong1 cheng2 shi1",
+            "会|hui4",
+            "到|dao4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "来|lai2",
+            "听取|ting1 qu3",
+            "大家|da4 jia1",
+            "的|de5",
+            "意见|yi4 jian4"
+          ],
+          "spoken": "zhe4 ge5/xing1 qi1 tian1/wan3 shang5/qi1/dian3 , she4 qu1/de5/gong1 cheng2 shi1/hui4/dao4/yuan4 zi5/li5/lai2 , ting1 qu3/da4 jia1/de5/yi4 jian4 .",
+          "de": "Diesen Sonntag um sieben Uhr abends kommt die Ingenieurin des Viertels in den Hof und hört sich an, was alle dazu sagen.",
+          "lit": "Diesen Sonntag abends um sieben Uhr kommt die Ingenieurin des Wohnviertels in den Hof und hört die Meinungen aller an."
+        },
+        {
+          "id": "h6-st68-15",
+          "zh": "有别的问题，也可以到社区办公室找她，时间是星期一到星期五，上午九点到下午五点。",
+          "words": [
+            "有|you3",
+            "别的|bie2 de5",
+            "问题|wen4 ti2",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "到|dao4",
+            "社区|she4 qu1",
+            "办公室|ban4 gong1 shi4",
+            "找|zhao3",
+            "她|ta1",
+            "时间|shi2 jian1",
+            "是|shi4",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "到|dao4",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "上午|shang4 wu3",
+            "九|jiu3",
+            "点|dian3",
+            "到|dao4",
+            "下午|xia4 wu3",
+            "五|wu3",
+            "点|dian3"
+          ],
+          "spoken": "you3/bie2 de5/wen4 ti2 , ye2/ke2 yi3/dao4/she4 qu1/ban4 gong1 shi4/zhao3/ta1 , shi2 jian1/shi4/xing1 qi1/yi1/dao4/xing1 qi1/wu3 , shang4 wu2/jiu2/dian3/dao4/xia4 wu2/wu2/dian3 .",
+          "de": "Mit anderen Fragen kann man sie auch im Büro des Viertels aufsuchen, montags bis freitags von neun bis siebzehn Uhr.",
+          "lit": "Wenn man andere Fragen hat, kann man sie auch im Büro des Wohnviertels suchen, die Zeit ist Montag bis Freitag, vormittags neun Uhr bis nachmittags fünf Uhr."
+        },
+        {
+          "id": "h6-st68-16",
+          "para": true,
+          "zh": "谢谢大家的支持！祝大家过一个又暖和又安全的冬天。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "的|de5",
+            "支持|zhi1 chi2",
+            "祝|zhu4",
+            "大家|da4 jia1",
+            "过|guo5",
+            "一|yi1",
+            "个|ge4",
+            "又|you4",
+            "暖和|nuan3 huo5",
+            "又|you4",
+            "安全|an1 quan2",
+            "的|de5",
+            "冬天|dong1 tian1"
+          ],
+          "spoken": "xie4 xie5/da4 jia1/de5/zhi1 chi2 ! zhu4/da4 jia1/guo5/yi2/ge5/you4/nuan3 huo5/you4/an1 quan2/de5/dong1 tian1 .",
+          "de": "Danke für eure Unterstützung! Wir wünschen allen einen warmen und sicheren Winter.",
+          "lit": "Danke für die Unterstützung aller! Wir wünschen allen, einen sowohl warmen als auch sicheren Winter zu verbringen."
+        },
+        {
+          "id": "h6-st68-17",
+          "look": "sign",
+          "zh": "社区办公室",
+          "words": [
+            "社区|she4 qu1",
+            "办公室|ban4 gong1 shi4"
+          ],
+          "spoken": "she4 qu1/ban4 gong1 shi4",
+          "de": "Büro des Wohnviertels"
+        },
+        {
+          "id": "h6-st68-18",
+          "look": "sign",
+          "zh": "十一月二十四号",
+          "words": [
+            "十|shi2",
+            "一|yi1",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4"
+          ],
+          "spoken": "shi2/yi1/yue4/er4/shi2/si4/hao4",
+          "de": "24. November"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist im Viertel schon fertig?",
+          "options": [
+            "Der Umbau der alten Häuser mit neuen Küchen und Toiletten.",
+            "Eine neue U-Bahn-Station am Eingang der Gasse.",
+            "Ein neues Hochhaus hinter dem Hof."
+          ],
+          "answer": 0,
+          "at": "h6-st68-03"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st68-04",
+          "q": {
+            "id": "h6-st68-q1",
+            "zh": "这个院子还有几个烧煤的炉子？",
+            "words": [
+              "这个|zhe4 ge5",
+              "院子|yuan4 zi5",
+              "还|hai2",
+              "有|you3",
+              "几|ji3",
+              "个|ge4",
+              "烧|shao1",
+              "煤|mei2",
+              "的|de5",
+              "炉子|lu2 zi5"
+            ],
+            "spoken": "zhe4 ge5/yuan4 zi5/hai2/you2/ji3/ge5/shao1/mei2/de5/lu2 zi5 ?",
+            "de": "Wie viele Kohleöfen gibt es in diesem Hof noch?"
+          },
+          "options": [
+            {
+              "id": "h6-st68-q1a",
+              "zh": "两个。",
+              "words": [
+                "两|liang3",
+                "个|ge4"
+              ],
+              "spoken": "liang3/ge5 .",
+              "de": "Zwei."
+            },
+            {
+              "id": "h6-st68-q1b",
+              "zh": "一个也没有了。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "也|ye3",
+                "没有|mei2 you3",
+                "了|le5"
+              ],
+              "spoken": "yi2/ge5/ye3/mei2 you3/le5 .",
+              "de": "Keinen mehr."
+            },
+            {
+              "id": "h6-st68-q1c",
+              "zh": "每家都有一个。",
+              "words": [
+                "每|mei3",
+                "家|jia1",
+                "都|dou1",
+                "有|you3",
+                "一|yi1",
+                "个|ge4"
+              ],
+              "spoken": "mei3/jia1/dou1/you3/yi2/ge5 .",
+              "de": "In jedem Haushalt einen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sollen die beiden Haushalte vorher tun?",
+          "options": [
+            "Alles neben den Öfen wegräumen.",
+            "Neue Heizungen kaufen.",
+            "Am Samstag nicht zu Hause sein."
+          ],
+          "answer": 0,
+          "at": "h6-st68-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st68-08",
+          "at": "h6-st68-09",
+          "q": {
+            "id": "h6-st68-q2",
+            "zh": "社区为什么要换掉煤炉子？",
+            "words": [
+              "社区|she4 qu1",
+              "为什么|wei4 shen2 me5",
+              "要|yao4",
+              "换|huan4",
+              "掉|diao4",
+              "煤|mei2",
+              "炉子|lu2 zi5"
+            ],
+            "spoken": "she4 qu1/wei4 shen2 me5/yao4/huan4/diao4/mei2/lu2 zi5 ?",
+            "de": "Warum will das Viertel die Kohleöfen ersetzen?"
+          },
+          "options": [
+            {
+              "id": "h6-st68-q2a",
+              "zh": "烧煤的炉子可能让人中毒。",
+              "words": [
+                "烧|shao1",
+                "煤|mei2",
+                "的|de5",
+                "炉子|lu2 zi5",
+                "可能|ke3 neng2",
+                "让|rang4",
+                "人|ren2",
+                "中毒|zhong4 du2"
+              ],
+              "spoken": "shao1/mei2/de5/lu2 zi5/ke3 neng2/rang4/ren2/zhong4 du2 .",
+              "de": "Kohleöfen können Menschen vergiften."
+            },
+            {
+              "id": "h6-st68-q2b",
+              "zh": "煤炉子不够暖和。",
+              "words": [
+                "煤|mei2",
+                "炉子|lu2 zi5",
+                "不够|bu2 gou4",
+                "暖和|nuan3 huo5"
+              ],
+              "spoken": "mei2/lu2 zi5/bu2 gou4/nuan3 huo5 .",
+              "de": "Kohleöfen sind nicht warm genug."
+            },
+            {
+              "id": "h6-st68-q2c",
+              "zh": "胡同里买不到煤了。",
+              "words": [
+                "胡同|hu2 tong4",
+                "里|li3",
+                "买|mai3",
+                "不|bu4",
+                "到|dao4",
+                "煤|mei2",
+                "了|le5"
+              ],
+              "spoken": "hu2 tong4/li2/mai3/bu2/dao4/mei2/le5 .",
+              "de": "In der Gasse kann man keine Kohle mehr kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st68-10",
+          "gap": 7,
+          "wrong": [
+            "争论|zheng1 lun4",
+            "听取|ting1 qu3"
+          ]
+        },
+        {
+          "q": "Wann ist Strom billiger?",
+          "options": [
+            "Von zehn Uhr abends bis sechs Uhr morgens.",
+            "Am Wochenende.",
+            "Von neun bis siebzehn Uhr."
+          ],
+          "answer": 0,
+          "at": "h6-st68-11"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st68-12",
+          "q": {
+            "id": "h6-st68-q3",
+            "zh": "为什么新电暖气白天也很暖和？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "新|xin1",
+              "电|dian4",
+              "暖气|nuan3 qi4",
+              "白天|bai2 tian1",
+              "也|ye3",
+              "很|hen3",
+              "暖和|nuan3 huo5"
+            ],
+            "spoken": "wei4 shen2 me5/xin1/dian4/nuan3 qi4/bai2 tian1/ye2/hen2/nuan3 huo5 ?",
+            "de": "Warum ist es mit der neuen Heizung auch tagsüber warm?"
+          },
+          "options": [
+            {
+              "id": "h6-st68-q3a",
+              "zh": "它晚上把热存起来，白天再放出来。",
+              "words": [
+                "它|ta1",
+                "晚上|wan3 shang5",
+                "把|ba3",
+                "热|re4",
+                "存|cun2",
+                "起来|qi3 lai2",
+                "白天|bai2 tian1",
+                "再|zai4",
+                "放|fang4",
+                "出来|chu1 lai2"
+              ],
+              "spoken": "ta1/wan3 shang5/ba3/re4/cun2/qi3 lai5 , bai2 tian1/zai4/fang4/chu1 lai5 .",
+              "de": "Sie speichert nachts Wärme und gibt sie tagsüber ab."
+            },
+            {
+              "id": "h6-st68-q3b",
+              "zh": "白天的电更便宜。",
+              "words": [
+                "白天|bai2 tian1",
+                "的|de5",
+                "电|dian4",
+                "更|geng4",
+                "便宜|pian2 yi5"
+              ],
+              "spoken": "bai2 tian1/de5/dian4/geng4/pian2 yi5 .",
+              "de": "Tagsüber ist Strom billiger."
+            },
+            {
+              "id": "h6-st68-q3c",
+              "zh": "它白天也烧煤。",
+              "words": [
+                "它|ta1",
+                "白天|bai2 tian1",
+                "也|ye3",
+                "烧|shao1",
+                "煤|mei2"
+              ],
+              "spoken": "ta1/bai2 tian1/ye3/shao1/mei2 .",
+              "de": "Sie verbrennt tagsüber auch Kohle."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann kommt die Ingenieurin in den Hof?",
+          "options": [
+            "Am Sonntag um sieben Uhr abends.",
+            "Am Samstag um neun Uhr morgens.",
+            "Jeden Tag von neun bis siebzehn Uhr."
+          ],
+          "answer": 0,
+          "at": "h6-st68-14"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st68-13",
+          "at": "h6-st68-14",
+          "q": {
+            "id": "h6-st68-q4",
+            "zh": "工程师来院子里做什么？",
+            "words": [
+              "工程师|gong1 cheng2 shi1",
+              "来|lai2",
+              "院子|yuan4 zi5",
+              "里|li3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "gong1 cheng2 shi1/lai2/yuan4 zi5/li5/zuo4/shen2 me5 ?",
+            "de": "Was macht die Ingenieurin im Hof?"
+          },
+          "options": [
+            {
+              "id": "h6-st68-q4a",
+              "zh": "听取大家的意见。",
+              "words": [
+                "听取|ting1 qu3",
+                "大家|da4 jia1",
+                "的|de5",
+                "意见|yi4 jian4"
+              ],
+              "spoken": "ting1 qu3/da4 jia1/de5/yi4 jian4 .",
+              "de": "Sie hört sich an, was alle meinen."
+            },
+            {
+              "id": "h6-st68-q4b",
+              "zh": "把炉子换成电暖气。",
+              "words": [
+                "把|ba3",
+                "炉子|lu2 zi5",
+                "换|huan4",
+                "成|cheng2",
+                "电|dian4",
+                "暖气|nuan3 qi4"
+              ],
+              "spoken": "ba3/lu2 zi5/huan4/cheng2/dian4/nuan3 qi4 .",
+              "de": "Sie ersetzt die Öfen durch Heizungen."
+            },
+            {
+              "id": "h6-st68-q4c",
+              "zh": "给大家送煤。",
+              "words": [
+                "给|gei3",
+                "大家|da4 jia1",
+                "送|song4",
+                "煤|mei2"
+              ],
+              "spoken": "gei3/da4 jia1/song4/mei2 .",
+              "de": "Sie bringt allen Kohle."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer hat den Aushang geschrieben?",
+          "options": [
+            "Das Büro des Wohnviertels.",
+            "Die beiden Handwerker.",
+            "Onkel Li und Opa."
+          ],
+          "answer": 0,
+          "at": "h6-st68-17"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "补贴|bu3 tie1",
+            "中毒|zhong4 du2",
+            "改造|gai3 zao4",
+            "听取|ting1 qu3"
           ]
         }
       ],

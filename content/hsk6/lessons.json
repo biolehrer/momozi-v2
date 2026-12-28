@@ -44719,6 +44719,1488 @@
           "after": "h6-st31"
         }
       ]
+    },
+    {
+      "id": "h6-u32",
+      "title": "Ohne Kohle durch den Winter",
+      "icon": "extinguisher",
+      "goal": "Du lernst, über Heizen, Bauarbeiten, Feuer und Brandschutz zu sprechen, und erfährst, wie Peking die Kohle aufgibt.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h6-l153",
+          "title": "Abschied von der Kohle",
+          "goal": "Du kannst über Heizen, Brennstoffe und Gefahren sprechen und einen Streit unter Nachbarn wiedergeben.",
+          "scene": "Das Hofhaus bekommt Strom statt Kohle. Die Nachbarn streiten, ob das im Winter warm genug wird.",
+          "kind": "neu",
+          "words": [
+            "煤|mei2",
+            "暖气|nuan3 qi4",
+            "燃料|ran2 liao4",
+            "天然气|tian1 ran2 qi4",
+            "改造|gai3 zao4",
+            "中毒|zhong4 du2",
+            "毒|du2",
+            "争论|zheng1 lun4",
+            "可行|ke3 xing2",
+            "听取|ting1 qu3"
+          ],
+          "extra": [
+            "炉子|lu2 zi5"
+          ],
+          "grammar": [
+            "h6-g629"
+          ],
+          "sentences": [
+            "h6-l153-s01",
+            "h6-l153-s02",
+            "h6-l153-s03",
+            "h6-l153-s04",
+            "h6-l153-s05",
+            "h6-l153-s06",
+            "h6-l153-s11",
+            "h6-l153-s12",
+            "h6-l153-s13",
+            "h6-l153-s14",
+            "h6-l153-s15",
+            "h6-l153-s16",
+            "h6-l153-s21",
+            "h6-l153-s22",
+            "h6-l153-s23",
+            "h6-l153-s24",
+            "h6-l153-s25",
+            "h6-l153-s26",
+            "h6-l153-s31",
+            "h6-l153-s32",
+            "h6-l153-s33",
+            "h6-l153-s34",
+            "h6-l153-s35",
+            "h6-l153-s36",
+            "h6-l153-s41",
+            "h6-l153-s42",
+            "h6-l153-s43",
+            "h6-l153-s44",
+            "h6-l153-s45",
+            "h6-l153-s46",
+            "h6-l153-s47",
+            "h6-l153-s48",
+            "h6-l153-s49"
+          ],
+          "practice": [
+            "h6-l153-s07",
+            "h6-l153-s08",
+            "h6-l153-s09",
+            "h6-l153-s17",
+            "h6-l153-s19",
+            "h6-l153-s20",
+            "h6-l153-s27",
+            "h6-l153-s28",
+            "h6-l153-s29",
+            "h6-l153-s37",
+            "h6-l153-s38",
+            "h6-l153-s39"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l153-b01",
+            "h6-l153-b02",
+            "h6-l153-b03",
+            "h6-l153-b04",
+            "h6-l153-b05",
+            "h6-l153-b06",
+            "h6-l153-b07",
+            "h6-l153-b08",
+            "h6-l153-b09",
+            "h6-l153-b10",
+            "h6-l153-b11",
+            "h6-l153-b12",
+            "h6-l153-b13",
+            "h6-l153-b14",
+            "h6-l153-b15",
+            "h6-l153-b16",
+            "h6-l153-b17",
+            "h6-l153-b18",
+            "h6-l153-b19",
+            "h6-l153-b20",
+            "h6-l153-b21",
+            "h6-l153-b22",
+            "h6-l153-b23",
+            "h6-l153-b24",
+            "h6-l153-b25",
+            "h6-l153-b26"
+          ],
+          "drills": [
+            {
+              "s": "h6-l153-s24",
+              "gap": 7,
+              "wrong": [
+                "中毒|zhong4 du2",
+                "改造|gai3 zao4"
+              ]
+            },
+            {
+              "s": "h6-l153-s34",
+              "gap": 20,
+              "wrong": [
+                "中毒|zhong4 du2",
+                "燃料|ran2 liao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "煤|mei2",
+                "暖气|nuan3 qi4"
+              ],
+              "extra": [
+                "炉子|lu2 zi5"
+              ],
+              "sentences": [
+                "h6-l153-s01",
+                "h6-l153-s02",
+                "h6-l153-s03",
+                "h6-l153-s04",
+                "h6-l153-s05",
+                "h6-l153-s06"
+              ],
+              "practice": [
+                "h6-l153-s07",
+                "h6-l153-s08",
+                "h6-l153-s09"
+              ]
+            },
+            {
+              "words": [
+                "燃料|ran2 liao4",
+                "天然气|tian1 ran2 qi4",
+                "改造|gai3 zao4"
+              ],
+              "sentences": [
+                "h6-l153-s11",
+                "h6-l153-s12",
+                "h6-l153-s13",
+                "h6-l153-s14",
+                "h6-l153-s15",
+                "h6-l153-s16"
+              ],
+              "practice": [
+                "h6-l153-s17",
+                "h6-l153-s19",
+                "h6-l153-s20"
+              ]
+            },
+            {
+              "words": [
+                "中毒|zhong4 du2",
+                "毒|du2",
+                "争论|zheng1 lun4"
+              ],
+              "sentences": [
+                "h6-l153-s21",
+                "h6-l153-s22",
+                "h6-l153-s23",
+                "h6-l153-s24",
+                "h6-l153-s25",
+                "h6-l153-s26"
+              ],
+              "practice": [
+                "h6-l153-s27",
+                "h6-l153-s28",
+                "h6-l153-s29"
+              ]
+            },
+            {
+              "words": [
+                "可行|ke3 xing2",
+                "听取|ting1 qu3"
+              ],
+              "grammar": [
+                "h6-g629"
+              ],
+              "sentences": [
+                "h6-l153-s31",
+                "h6-l153-s32",
+                "h6-l153-s33",
+                "h6-l153-s34",
+                "h6-l153-s35",
+                "h6-l153-s36"
+              ],
+              "practice": [
+                "h6-l153-s37",
+                "h6-l153-s38",
+                "h6-l153-s39"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l153-s41",
+                "h6-l153-s42",
+                "h6-l153-s43",
+                "h6-l153-s44"
+              ],
+              "fresh": [
+                "h6-l153-b01",
+                "h6-l153-b02",
+                "h6-l153-b03",
+                "h6-l153-b04",
+                "h6-l153-b05",
+                "h6-l153-b06",
+                "h6-l153-b07",
+                "h6-l153-b08",
+                "h6-l153-b09",
+                "h6-l153-b10",
+                "h6-l153-b11",
+                "h6-l153-b12",
+                "h6-l153-b13",
+                "h6-l153-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l153-s45",
+                "h6-l153-s46",
+                "h6-l153-s47",
+                "h6-l153-s48",
+                "h6-l153-s49"
+              ],
+              "fresh": [
+                "h6-l153-b15",
+                "h6-l153-b16",
+                "h6-l153-b17",
+                "h6-l153-b18",
+                "h6-l153-b19",
+                "h6-l153-b20",
+                "h6-l153-b21",
+                "h6-l153-b22",
+                "h6-l153-b23",
+                "h6-l153-b24",
+                "h6-l153-b25",
+                "h6-l153-b26"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-st68",
+          "title": "Kohle wird zu Strom",
+          "goal": "Du liest den Aushang des Wohnviertels zur neuen Heizung und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l154",
+          "title": "Bauarbeiten",
+          "goal": "Du kannst über eine Baustelle, Material und Schäden sprechen und sagen, was keiner erwartet hat.",
+          "scene": "Arbeiter reißen den alten Ofen ab. Ein Wasserrohr geht kaputt, Haorans Vater stopft das Loch.",
+          "kind": "neu",
+          "words": [
+            "工地|gong1 di4",
+            "拆除|chai1 chu2",
+            "砖|zhuan1",
+            "水泥|shui3 ni2",
+            "坚固|jian1 gu4",
+            "精心|jing1 xin1",
+            "管道|guan3 dao4",
+            "自来水|zi4 lai2 shui3",
+            "损坏|sun3 huai4",
+            "料|liao4",
+            "塞|sai1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l154-s01",
+            "h6-l154-s02",
+            "h6-l154-s03",
+            "h6-l154-s04",
+            "h6-l154-s05",
+            "h6-l154-s06",
+            "h6-l154-s11",
+            "h6-l154-s12",
+            "h6-l154-s13",
+            "h6-l154-s14",
+            "h6-l154-s15",
+            "h6-l154-s16",
+            "h6-l154-s21",
+            "h6-l154-s22",
+            "h6-l154-s23",
+            "h6-l154-s24",
+            "h6-l154-s25",
+            "h6-l154-s26",
+            "h6-l154-s31",
+            "h6-l154-s32",
+            "h6-l154-s33",
+            "h6-l154-s34",
+            "h6-l154-s35",
+            "h6-l154-s36",
+            "h6-l154-s41",
+            "h6-l154-s42",
+            "h6-l154-s43",
+            "h6-l154-s44",
+            "h6-l154-s45",
+            "h6-l154-s46",
+            "h6-l154-s47",
+            "h6-l154-s48"
+          ],
+          "practice": [
+            "h6-l154-s07",
+            "h6-l154-s08",
+            "h6-l154-s09",
+            "h6-l154-s17",
+            "h6-l154-s18",
+            "h6-l154-s19",
+            "h6-l154-s27",
+            "h6-l154-s28",
+            "h6-l154-s29",
+            "h6-l154-s37",
+            "h6-l154-s38",
+            "h6-l154-s39"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l154-b01",
+            "h6-l154-b02",
+            "h6-l154-b03",
+            "h6-l154-b04",
+            "h6-l154-b05",
+            "h6-l154-b06",
+            "h6-l154-b07",
+            "h6-l154-b08",
+            "h6-l154-b09",
+            "h6-l154-b10",
+            "h6-l154-b11",
+            "h6-l154-b12",
+            "h6-l154-b13",
+            "h6-l154-b14",
+            "h6-l154-b15",
+            "h6-l154-b16",
+            "h6-l154-b17",
+            "h6-l154-b18",
+            "h6-l154-b19",
+            "h6-l154-b20",
+            "h6-l154-b21",
+            "h6-l154-b22",
+            "h6-l154-b23",
+            "h6-l154-b24",
+            "h6-l154-b25",
+            "h6-l154-b26",
+            "h6-l154-b27",
+            "h6-l154-b28"
+          ],
+          "drills": [
+            {
+              "s": "h6-l154-s22",
+              "gap": 13,
+              "wrong": [
+                "坚固|jian1 gu4",
+                "精心|jing1 xin1"
+              ]
+            },
+            {
+              "s": "h6-l154-s32",
+              "gap": 10,
+              "wrong": [
+                "拆除|chai1 chu2",
+                "损坏|sun3 huai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "工地|gong1 di4",
+                "拆除|chai1 chu2",
+                "砖|zhuan1"
+              ],
+              "sentences": [
+                "h6-l154-s01",
+                "h6-l154-s02",
+                "h6-l154-s03",
+                "h6-l154-s04",
+                "h6-l154-s05",
+                "h6-l154-s06"
+              ],
+              "practice": [
+                "h6-l154-s07",
+                "h6-l154-s08",
+                "h6-l154-s09"
+              ]
+            },
+            {
+              "words": [
+                "水泥|shui3 ni2",
+                "坚固|jian1 gu4",
+                "精心|jing1 xin1"
+              ],
+              "sentences": [
+                "h6-l154-s11",
+                "h6-l154-s12",
+                "h6-l154-s13",
+                "h6-l154-s14",
+                "h6-l154-s15",
+                "h6-l154-s16"
+              ],
+              "practice": [
+                "h6-l154-s17",
+                "h6-l154-s18",
+                "h6-l154-s19"
+              ]
+            },
+            {
+              "words": [
+                "管道|guan3 dao4",
+                "自来水|zi4 lai2 shui3",
+                "损坏|sun3 huai4"
+              ],
+              "sentences": [
+                "h6-l154-s21",
+                "h6-l154-s22",
+                "h6-l154-s23",
+                "h6-l154-s24",
+                "h6-l154-s25",
+                "h6-l154-s26"
+              ],
+              "practice": [
+                "h6-l154-s27",
+                "h6-l154-s28",
+                "h6-l154-s29"
+              ]
+            },
+            {
+              "words": [
+                "料|liao4",
+                "塞|sai1"
+              ],
+              "sentences": [
+                "h6-l154-s31",
+                "h6-l154-s32",
+                "h6-l154-s33",
+                "h6-l154-s34",
+                "h6-l154-s35",
+                "h6-l154-s36"
+              ],
+              "practice": [
+                "h6-l154-s37",
+                "h6-l154-s38",
+                "h6-l154-s39"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l154-s41",
+                "h6-l154-s42",
+                "h6-l154-s43",
+                "h6-l154-s44"
+              ],
+              "fresh": [
+                "h6-l154-b01",
+                "h6-l154-b02",
+                "h6-l154-b03",
+                "h6-l154-b04",
+                "h6-l154-b05",
+                "h6-l154-b06",
+                "h6-l154-b07",
+                "h6-l154-b08",
+                "h6-l154-b09",
+                "h6-l154-b10",
+                "h6-l154-b11",
+                "h6-l154-b12",
+                "h6-l154-b13",
+                "h6-l154-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l154-s45",
+                "h6-l154-s46",
+                "h6-l154-s47",
+                "h6-l154-s48"
+              ],
+              "fresh": [
+                "h6-l154-b15",
+                "h6-l154-b16",
+                "h6-l154-b17",
+                "h6-l154-b18",
+                "h6-l154-b19",
+                "h6-l154-b20",
+                "h6-l154-b21",
+                "h6-l154-b22",
+                "h6-l154-b23",
+                "h6-l154-b24",
+                "h6-l154-b25",
+                "h6-l154-b26",
+                "h6-l154-b27",
+                "h6-l154-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-cv32",
+          "title": "Das alte Rohr",
+          "goal": "Du spielst Lena und hilfst, als bei den Bauarbeiten ein altes Rohr bricht.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l155",
+          "title": "Feuer!",
+          "goal": "Du kannst ein plötzliches Unglück erzählen und mit 不料 sagen, dass etwas Unerwartetes geschah.",
+          "scene": "Abends brennt es nebenan: ein Heizlüfter in der Ecke. Niemand hat damit gerechnet.",
+          "kind": "neu",
+          "words": [
+            "角落|jiao3 luo4",
+            "隔壁|ge2 bi4",
+            "干燥|gan1 zao4",
+            "不料|bu2 liao4",
+            "突发|tu1 fa1",
+            "火灾|huo3 zai1",
+            "点燃|dian3 ran2",
+            "火柴|huo3 chai2",
+            "爆|bao4",
+            "爆炸|bao4 zha4"
+          ],
+          "extra": [
+            "电线|dian4 xian4"
+          ],
+          "grammar": [
+            "h6-g620"
+          ],
+          "sentences": [
+            "h6-l155-s01",
+            "h6-l155-s02",
+            "h6-l155-s03",
+            "h6-l155-s04",
+            "h6-l155-s05",
+            "h6-l155-s06",
+            "h6-l155-s11",
+            "h6-l155-s12",
+            "h6-l155-s13",
+            "h6-l155-s14",
+            "h6-l155-s15",
+            "h6-l155-s16",
+            "h6-l155-s21",
+            "h6-l155-s22",
+            "h6-l155-s23",
+            "h6-l155-s24",
+            "h6-l155-s25",
+            "h6-l155-s26",
+            "h6-l155-s31",
+            "h6-l155-s32",
+            "h6-l155-s33",
+            "h6-l155-s34",
+            "h6-l155-s35",
+            "h6-l155-s36",
+            "h6-l155-s41",
+            "h6-l155-s42",
+            "h6-l155-s43",
+            "h6-l155-s44",
+            "h6-l155-s45",
+            "h6-l155-s46",
+            "h6-l155-s47",
+            "h6-l155-s48"
+          ],
+          "practice": [
+            "h6-l155-s07",
+            "h6-l155-s08",
+            "h6-l155-s09",
+            "h6-l155-s17",
+            "h6-l155-s18",
+            "h6-l155-s19",
+            "h6-l155-s27",
+            "h6-l155-s28",
+            "h6-l155-s29",
+            "h6-l155-s37",
+            "h6-l155-s38",
+            "h6-l155-s39"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l155-b01",
+            "h6-l155-b02",
+            "h6-l155-b03",
+            "h6-l155-b04",
+            "h6-l155-b05",
+            "h6-l155-b06",
+            "h6-l155-b07",
+            "h6-l155-b08",
+            "h6-l155-b09",
+            "h6-l155-b10",
+            "h6-l155-b11",
+            "h6-l155-b12",
+            "h6-l155-b13",
+            "h6-l155-b14",
+            "h6-l155-b15",
+            "h6-l155-b16",
+            "h6-l155-b17",
+            "h6-l155-b18",
+            "h6-l155-b19",
+            "h6-l155-b20",
+            "h6-l155-b21",
+            "h6-l155-b22",
+            "h6-l155-b23",
+            "h6-l155-b24",
+            "h6-l155-b25",
+            "h6-l155-b26",
+            "h6-l155-b27"
+          ],
+          "drills": [
+            {
+              "s": "h6-l155-s13",
+              "gap": 4,
+              "wrong": [
+                "突发|tu1 fa1",
+                "干燥|gan1 zao4"
+              ]
+            },
+            {
+              "s": "h6-l155-s32",
+              "gap": 14,
+              "wrong": [
+                "点燃|dian3 ran2",
+                "火灾|huo3 zai1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "角落|jiao3 luo4",
+                "隔壁|ge2 bi4",
+                "干燥|gan1 zao4"
+              ],
+              "sentences": [
+                "h6-l155-s01",
+                "h6-l155-s02",
+                "h6-l155-s03",
+                "h6-l155-s04",
+                "h6-l155-s05",
+                "h6-l155-s06"
+              ],
+              "practice": [
+                "h6-l155-s07",
+                "h6-l155-s08",
+                "h6-l155-s09"
+              ]
+            },
+            {
+              "words": [
+                "不料|bu2 liao4",
+                "突发|tu1 fa1"
+              ],
+              "grammar": [
+                "h6-g620"
+              ],
+              "sentences": [
+                "h6-l155-s11",
+                "h6-l155-s12",
+                "h6-l155-s13",
+                "h6-l155-s14",
+                "h6-l155-s15",
+                "h6-l155-s16"
+              ],
+              "practice": [
+                "h6-l155-s17",
+                "h6-l155-s18",
+                "h6-l155-s19"
+              ]
+            },
+            {
+              "words": [
+                "火灾|huo3 zai1",
+                "点燃|dian3 ran2",
+                "火柴|huo3 chai2"
+              ],
+              "extra": [
+                "电线|dian4 xian4"
+              ],
+              "sentences": [
+                "h6-l155-s21",
+                "h6-l155-s22",
+                "h6-l155-s23",
+                "h6-l155-s24",
+                "h6-l155-s25",
+                "h6-l155-s26"
+              ],
+              "practice": [
+                "h6-l155-s27",
+                "h6-l155-s28",
+                "h6-l155-s29"
+              ]
+            },
+            {
+              "words": [
+                "爆|bao4",
+                "爆炸|bao4 zha4"
+              ],
+              "sentences": [
+                "h6-l155-s31",
+                "h6-l155-s32",
+                "h6-l155-s33",
+                "h6-l155-s34",
+                "h6-l155-s35",
+                "h6-l155-s36"
+              ],
+              "practice": [
+                "h6-l155-s37",
+                "h6-l155-s38",
+                "h6-l155-s39"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l155-s41",
+                "h6-l155-s42",
+                "h6-l155-s43",
+                "h6-l155-s44"
+              ],
+              "fresh": [
+                "h6-l155-b01",
+                "h6-l155-b02",
+                "h6-l155-b03",
+                "h6-l155-b04",
+                "h6-l155-b05",
+                "h6-l155-b06",
+                "h6-l155-b07",
+                "h6-l155-b08",
+                "h6-l155-b09",
+                "h6-l155-b10",
+                "h6-l155-b11",
+                "h6-l155-b12",
+                "h6-l155-b13",
+                "h6-l155-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l155-s45",
+                "h6-l155-s46",
+                "h6-l155-s47",
+                "h6-l155-s48"
+              ],
+              "fresh": [
+                "h6-l155-b15",
+                "h6-l155-b16",
+                "h6-l155-b17",
+                "h6-l155-b18",
+                "h6-l155-b19",
+                "h6-l155-b20",
+                "h6-l155-b21",
+                "h6-l155-b22",
+                "h6-l155-b23",
+                "h6-l155-b24",
+                "h6-l155-b25",
+                "h6-l155-b26",
+                "h6-l155-b27"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-tr32",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Abschied von der Kohle“, „Bauarbeiten“ und „Feuer!“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l156",
+          "title": "Die Feuerwehr",
+          "goal": "Du kannst erzählen, wie ein Feuer gelöscht wird, und über Fluchtwege und Ordnung sprechen.",
+          "scene": "Die Nachbarn holen Wasser, dann kommt die Feuerwehr durch die enge Gasse. Alle bleiben ruhig.",
+          "kind": "neu",
+          "words": [
+            "扑|pu1",
+            "灭|mie4",
+            "通道|tong1 dao4",
+            "泼|po1",
+            "喷|pen1",
+            "走廊|zou3 lang2",
+            "消防|xiao1 fang2",
+            "扑灭|pu1 mie4",
+            "有序|you3 xu4",
+            "秩序|zhi4 xu4"
+          ],
+          "extra": [
+            "灭火器|mie4 huo3 qi4",
+            "消防员|xiao1 fang2 yuan2",
+            "消防车|xiao1 fang2 che1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l156-s01",
+            "h6-l156-s02",
+            "h6-l156-s03",
+            "h6-l156-s04",
+            "h6-l156-s05",
+            "h6-l156-s06",
+            "h6-l156-s11",
+            "h6-l156-s12",
+            "h6-l156-s13",
+            "h6-l156-s14",
+            "h6-l156-s15",
+            "h6-l156-s16",
+            "h6-l156-s21",
+            "h6-l156-s22",
+            "h6-l156-s23",
+            "h6-l156-s24",
+            "h6-l156-s25",
+            "h6-l156-s26",
+            "h6-l156-s29",
+            "h6-l156-s31",
+            "h6-l156-s32",
+            "h6-l156-s33",
+            "h6-l156-s34",
+            "h6-l156-s35",
+            "h6-l156-s41",
+            "h6-l156-s42",
+            "h6-l156-s43",
+            "h6-l156-s44",
+            "h6-l156-s45",
+            "h6-l156-s46",
+            "h6-l156-s47",
+            "h6-l156-s48"
+          ],
+          "practice": [
+            "h6-l156-s07",
+            "h6-l156-s08",
+            "h6-l156-s09",
+            "h6-l156-s17",
+            "h6-l156-s18",
+            "h6-l156-s19",
+            "h6-l156-s27",
+            "h6-l156-s28",
+            "h6-l156-s37",
+            "h6-l156-s38",
+            "h6-l156-s39"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l156-b01",
+            "h6-l156-b02",
+            "h6-l156-b03",
+            "h6-l156-b04",
+            "h6-l156-b05",
+            "h6-l156-b06",
+            "h6-l156-b07",
+            "h6-l156-b08",
+            "h6-l156-b09",
+            "h6-l156-b10",
+            "h6-l156-b11",
+            "h6-l156-b12",
+            "h6-l156-b13",
+            "h6-l156-b14",
+            "h6-l156-b15",
+            "h6-l156-b16",
+            "h6-l156-b17",
+            "h6-l156-b18",
+            "h6-l156-b19",
+            "h6-l156-b20",
+            "h6-l156-b21",
+            "h6-l156-b22",
+            "h6-l156-b23",
+            "h6-l156-b24",
+            "h6-l156-b25",
+            "h6-l156-b26",
+            "h6-l156-b27"
+          ],
+          "write": [
+            "扑|pu1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l156-s14",
+              "gap": 8,
+              "wrong": [
+                "泼|po1",
+                "扑|pu1"
+              ]
+            },
+            {
+              "s": "h6-l156-s32",
+              "gap": 4,
+              "wrong": [
+                "秩序|zhi4 xu4",
+                "消防|xiao1 fang2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "扑|pu1",
+                "灭|mie4",
+                "通道|tong1 dao4"
+              ],
+              "sentences": [
+                "h6-l156-s01",
+                "h6-l156-s02",
+                "h6-l156-s03",
+                "h6-l156-s04",
+                "h6-l156-s05",
+                "h6-l156-s06"
+              ],
+              "practice": [
+                "h6-l156-s07",
+                "h6-l156-s08",
+                "h6-l156-s09"
+              ]
+            },
+            {
+              "words": [
+                "泼|po1",
+                "喷|pen1",
+                "走廊|zou3 lang2"
+              ],
+              "extra": [
+                "灭火器|mie4 huo3 qi4"
+              ],
+              "sentences": [
+                "h6-l156-s11",
+                "h6-l156-s12",
+                "h6-l156-s13",
+                "h6-l156-s14",
+                "h6-l156-s15",
+                "h6-l156-s16"
+              ],
+              "practice": [
+                "h6-l156-s17",
+                "h6-l156-s18",
+                "h6-l156-s19"
+              ]
+            },
+            {
+              "words": [
+                "消防|xiao1 fang2",
+                "扑灭|pu1 mie4"
+              ],
+              "extra": [
+                "消防员|xiao1 fang2 yuan2",
+                "消防车|xiao1 fang2 che1"
+              ],
+              "sentences": [
+                "h6-l156-s21",
+                "h6-l156-s22",
+                "h6-l156-s23",
+                "h6-l156-s24",
+                "h6-l156-s25",
+                "h6-l156-s26",
+                "h6-l156-s29"
+              ],
+              "practice": [
+                "h6-l156-s27",
+                "h6-l156-s28"
+              ]
+            },
+            {
+              "words": [
+                "有序|you3 xu4",
+                "秩序|zhi4 xu4"
+              ],
+              "sentences": [
+                "h6-l156-s31",
+                "h6-l156-s32",
+                "h6-l156-s33",
+                "h6-l156-s34",
+                "h6-l156-s35"
+              ],
+              "practice": [
+                "h6-l156-s37",
+                "h6-l156-s38",
+                "h6-l156-s39"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l156-s41",
+                "h6-l156-s42",
+                "h6-l156-s43",
+                "h6-l156-s44"
+              ],
+              "fresh": [
+                "h6-l156-b01",
+                "h6-l156-b02",
+                "h6-l156-b03",
+                "h6-l156-b04",
+                "h6-l156-b05",
+                "h6-l156-b06",
+                "h6-l156-b07",
+                "h6-l156-b08",
+                "h6-l156-b09",
+                "h6-l156-b10",
+                "h6-l156-b11",
+                "h6-l156-b12",
+                "h6-l156-b13",
+                "h6-l156-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l156-s45",
+                "h6-l156-s46",
+                "h6-l156-s47",
+                "h6-l156-s48"
+              ],
+              "fresh": [
+                "h6-l156-b15",
+                "h6-l156-b16",
+                "h6-l156-b17",
+                "h6-l156-b18",
+                "h6-l156-b19",
+                "h6-l156-b20",
+                "h6-l156-b21",
+                "h6-l156-b22",
+                "h6-l156-b23",
+                "h6-l156-b24",
+                "h6-l156-b25",
+                "h6-l156-b26",
+                "h6-l156-b27"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-st32",
+          "title": "Der Heizlüfter",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l157",
+          "title": "Nach dem Brand",
+          "goal": "Du kannst einen Schaden beschreiben, Ursachen klären und sagen, wie man Unglück vermeidet.",
+          "scene": "Am nächsten Morgen ist der Schaden klein. Das Nachbarschaftskomitee lädt zu einer Übung ein.",
+          "kind": "neu",
+          "words": [
+            "损伤|sun3 shang1",
+            "限于|xian4 yu2",
+            "清|qing1",
+            "减弱|jian3 ruo4",
+            "难免|nan2 mian3",
+            "以免|yi3 mian3",
+            "足以|zu2 yi3",
+            "社|she4",
+            "活跃|huo2 yue4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l157-s01",
+            "h6-l157-s02",
+            "h6-l157-s03",
+            "h6-l157-s04",
+            "h6-l157-s05",
+            "h6-l157-s06",
+            "h6-l157-s11",
+            "h6-l157-s12",
+            "h6-l157-s13",
+            "h6-l157-s14",
+            "h6-l157-s15",
+            "h6-l157-s16",
+            "h6-l157-s21",
+            "h6-l157-s22",
+            "h6-l157-s23",
+            "h6-l157-s24",
+            "h6-l157-s25",
+            "h6-l157-s26",
+            "h6-l157-s31",
+            "h6-l157-s32",
+            "h6-l157-s33",
+            "h6-l157-s34",
+            "h6-l157-s35",
+            "h6-l157-s36",
+            "h6-l157-s37",
+            "h6-l157-s38",
+            "h6-l157-s39",
+            "h6-l157-s41",
+            "h6-l157-s42",
+            "h6-l157-s43",
+            "h6-l157-s44"
+          ],
+          "practice": [
+            "h6-l157-s07",
+            "h6-l157-s08",
+            "h6-l157-s09",
+            "h6-l157-s17",
+            "h6-l157-s18",
+            "h6-l157-s19",
+            "h6-l157-s27",
+            "h6-l157-s28",
+            "h6-l157-s29"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l157-b01",
+            "h6-l157-b02",
+            "h6-l157-b03",
+            "h6-l157-b04",
+            "h6-l157-b05",
+            "h6-l157-b06",
+            "h6-l157-b07",
+            "h6-l157-b08",
+            "h6-l157-b09",
+            "h6-l157-b10",
+            "h6-l157-b11",
+            "h6-l157-b12",
+            "h6-l157-b13",
+            "h6-l157-b14",
+            "h6-l157-b15",
+            "h6-l157-b16",
+            "h6-l157-b17",
+            "h6-l157-b18",
+            "h6-l157-b19",
+            "h6-l157-b21",
+            "h6-l157-b22",
+            "h6-l157-b23",
+            "h6-l157-b24",
+            "h6-l157-b25",
+            "h6-l157-b26",
+            "h6-l157-b41",
+            "h6-l157-b27",
+            "h6-l157-b28",
+            "h6-l157-b29",
+            "h6-l157-b30",
+            "h6-l157-b31",
+            "h6-l157-b32",
+            "h6-l157-b33",
+            "h6-l157-b34",
+            "h6-l157-b35",
+            "h6-l157-b36",
+            "h6-l157-b37",
+            "h6-l157-b38",
+            "h6-l157-b39",
+            "h6-l157-b40"
+          ],
+          "write": [
+            "化妆|hua4 zhuang1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l157-s15",
+              "gap": 8,
+              "wrong": [
+                "难免|nan2 mian3",
+                "减弱|jian3 ruo4"
+              ]
+            },
+            {
+              "s": "h6-l157-s23",
+              "gap": 5,
+              "wrong": [
+                "减弱|jian3 ruo4",
+                "损伤|sun3 shang1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "损伤|sun3 shang1",
+                "限于|xian4 yu2",
+                "清|qing1"
+              ],
+              "sentences": [
+                "h6-l157-s01",
+                "h6-l157-s02",
+                "h6-l157-s03",
+                "h6-l157-s04",
+                "h6-l157-s05",
+                "h6-l157-s06"
+              ],
+              "practice": [
+                "h6-l157-s07",
+                "h6-l157-s08",
+                "h6-l157-s09"
+              ]
+            },
+            {
+              "words": [
+                "减弱|jian3 ruo4",
+                "难免|nan2 mian3",
+                "以免|yi3 mian3"
+              ],
+              "sentences": [
+                "h6-l157-s11",
+                "h6-l157-s12",
+                "h6-l157-s13",
+                "h6-l157-s14",
+                "h6-l157-s15",
+                "h6-l157-s16"
+              ],
+              "practice": [
+                "h6-l157-s17",
+                "h6-l157-s18",
+                "h6-l157-s19"
+              ]
+            },
+            {
+              "words": [
+                "足以|zu2 yi3",
+                "社|she4",
+                "活跃|huo2 yue4"
+              ],
+              "sentences": [
+                "h6-l157-s21",
+                "h6-l157-s22",
+                "h6-l157-s23",
+                "h6-l157-s24",
+                "h6-l157-s25",
+                "h6-l157-s26"
+              ],
+              "practice": [
+                "h6-l157-s27",
+                "h6-l157-s28",
+                "h6-l157-s29"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l157-s31",
+                "h6-l157-s32",
+                "h6-l157-s33",
+                "h6-l157-s34"
+              ],
+              "fresh": [
+                "h6-l157-b01",
+                "h6-l157-b02",
+                "h6-l157-b03",
+                "h6-l157-b04",
+                "h6-l157-b05",
+                "h6-l157-b06",
+                "h6-l157-b07",
+                "h6-l157-b08",
+                "h6-l157-b09",
+                "h6-l157-b10",
+                "h6-l157-b11",
+                "h6-l157-b12",
+                "h6-l157-b13",
+                "h6-l157-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l157-s35",
+                "h6-l157-s36",
+                "h6-l157-s37",
+                "h6-l157-s38",
+                "h6-l157-s39"
+              ],
+              "fresh": [
+                "h6-l157-b15",
+                "h6-l157-b16",
+                "h6-l157-b17",
+                "h6-l157-b18",
+                "h6-l157-b19",
+                "h6-l157-b21",
+                "h6-l157-b22",
+                "h6-l157-b23",
+                "h6-l157-b24",
+                "h6-l157-b25",
+                "h6-l157-b26",
+                "h6-l157-b41"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l157-s41",
+                "h6-l157-s42",
+                "h6-l157-s43",
+                "h6-l157-s44"
+              ],
+              "fresh": [
+                "h6-l157-b27",
+                "h6-l157-b28",
+                "h6-l157-b29",
+                "h6-l157-b30",
+                "h6-l157-b31",
+                "h6-l157-b32",
+                "h6-l157-b33",
+                "h6-l157-b34",
+                "h6-l157-b35",
+                "h6-l157-b36",
+                "h6-l157-b37",
+                "h6-l157-b38",
+                "h6-l157-b39",
+                "h6-l157-b40"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-pc32",
+          "title": "Warm und sicher",
+          "goal": "Du hörst eine Folge über Heizen in Peking und Hamburg und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-t32",
+          "title": "Test: Ohne Kohle durch den Winter",
+          "goal": "Du zeigst, dass du über Heizen, Bauarbeiten, Feuer und Brandschutz sprechen und 不料 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l153-s02",
+            "h6-l153-s12",
+            "h6-l153-s21",
+            "h6-l153-s24",
+            "h6-l153-s31",
+            "h6-l153-s34",
+            "h6-l153-s36",
+            "h6-l153-s43",
+            "h6-l154-s01",
+            "h6-l154-s04",
+            "h6-l154-s13",
+            "h6-l154-s16",
+            "h6-l154-s22",
+            "h6-l154-s25",
+            "h6-l154-s32",
+            "h6-l154-s36",
+            "h6-l155-s03",
+            "h6-l155-s04",
+            "h6-l155-s11",
+            "h6-l155-s14",
+            "h6-l155-s22",
+            "h6-l155-s24",
+            "h6-l155-s32",
+            "h6-l155-s34",
+            "h6-l156-s03",
+            "h6-l156-s04",
+            "h6-l156-s13",
+            "h6-l156-s14",
+            "h6-l156-s24",
+            "h6-l156-s25",
+            "h6-l156-s32",
+            "h6-l156-s34",
+            "h6-l157-s02",
+            "h6-l157-s04",
+            "h6-l157-s12",
+            "h6-l157-s15",
+            "h6-l157-s22",
+            "h6-l157-s24",
+            "h6-l157-s33",
+            "h6-l157-s37"
+          ],
+          "write": [
+            "扑|pu1",
+            "化妆|hua4 zhuang1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l153-s02",
+                "h6-l153-s12",
+                "h6-l153-s21",
+                "h6-l153-s24",
+                "h6-l153-s31",
+                "h6-l153-s34",
+                "h6-l153-s36",
+                "h6-l153-s43"
+              ]
+            },
+            {
+              "review": [
+                "h6-l154-s01",
+                "h6-l154-s04",
+                "h6-l154-s13",
+                "h6-l154-s16",
+                "h6-l154-s22",
+                "h6-l154-s25",
+                "h6-l154-s32",
+                "h6-l154-s36"
+              ]
+            },
+            {
+              "review": [
+                "h6-l155-s03",
+                "h6-l155-s04",
+                "h6-l155-s11",
+                "h6-l155-s14",
+                "h6-l155-s22",
+                "h6-l155-s24",
+                "h6-l155-s32",
+                "h6-l155-s34"
+              ]
+            },
+            {
+              "review": [
+                "h6-l156-s03",
+                "h6-l156-s04",
+                "h6-l156-s13",
+                "h6-l156-s14",
+                "h6-l156-s24",
+                "h6-l156-s25",
+                "h6-l156-s32",
+                "h6-l156-s34"
+              ]
+            },
+            {
+              "review": [
+                "h6-l157-s02",
+                "h6-l157-s04",
+                "h6-l157-s12",
+                "h6-l157-s15",
+                "h6-l157-s22",
+                "h6-l157-s24",
+                "h6-l157-s33",
+                "h6-l157-s37"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv32-zeichen",
+          "after": "h6-cv32"
+        },
+        {
+          "id": "h6-u32-zeichen",
+          "after": "h6-pc32"
+        }
+      ]
     }
   ]
 }

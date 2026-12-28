@@ -3102,6 +3102,74 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g629",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Heizen ohne Kohle (煤改电)",
+      "summary": "Früher heizten die ebenerdigen Häuser in Pekings Hutongs im Winter mit kleinen Kohleöfen, 小煤炉 (xiǎo méilú). Man verbrannte runde Briketts mit vielen Löchern, „Bienenwaben-Kohle“, 蜂窝煤 (fēngwōméi). Das machte die Winterluft schmutzig, und wer nachts nicht lüftete, konnte sich am Gas des Ofens vergiften (煤气中毒, méiqì zhòngdú). Seit 2001 stellt Peking die Altstadt darum auf Strom um: 煤改电 (méi gǎi diàn), „Kohle wird zu Strom“.",
+      "explain": [
+        "Angefangen hat es in Teilen der Bezirke Dongcheng und Xicheng mitten in der Altstadt; 2009 waren in der Innenstadt schon über 160.000 Haushalte in ebenerdigen Häusern umgestellt (Volkszeitung, 2014). Statt des Ofens stehen nun Speicherheizungen in den Zimmern, 蓄能电暖气 (xùnéng diànnuǎnqì): Sie laden sich nachts mit billigem Strom auf und geben die Wärme am Tag ab. Einen großen Teil der Geräte bezahlt die Stadt.",
+        "Danach ging es in die Dörfer und Vororte am Stadtrand, dort oft mit Wärmepumpen, 空气源热泵 (kōngqìyuán rèbèng), oder mit Erdgas, 天然气. Ganz verschwunden ist die Kohle noch nicht: 2026 berichtet die Pekinger Tageszeitung von einzelnen Siedlungen am Stadtrand, in denen man noch Kohle verbrennt. Für viele Ältere gehört der Ofen zur Erinnerung: Auf ihm stand der Wasserkessel, und im Winter röstete man darauf Süßkartoffeln."
+      ],
+      "patterns": [
+        {
+          "form": "煤改电 (méi gǎi diàn)",
+          "de": "Kohle wird zu Strom: die Heizung umstellen"
+        },
+        {
+          "form": "蜂窝煤 (fēngwōméi)",
+          "de": "Bienenwaben-Kohle, runde Briketts mit Löchern"
+        },
+        {
+          "form": "煤气中毒 (méiqì zhòngdú)",
+          "de": "Vergiftung am Gas des Kohleofens"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g620",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 426",
+      "title": "Unerwartet: 不料",
+      "summary": "不料 (búliào) leitet den zweiten Satzteil ein und sagt: Was jetzt kommt, hat niemand erwartet, oft etwas Unangenehmes. Davor steht, was man vorhatte oder dachte. 他本来想早一点儿回家，不料路上堵车了。 Eigentlich wollte er früher nach Hause, doch unerwartet kam er in einen Stau.",
+      "explain": [
+        "Im ersten Satzteil steht oft 本来, 以为 oder 正 …: Man hat etwas geplant oder erwartet. 不料 steht am Anfang des zweiten Teils, vor dem Subjekt: 我们正吃饭，不料停电了 (wǒmen zhèng chī fàn búliào tíng diàn le) „wir aßen gerade, da fiel unerwartet der Strom aus“. Oft folgen 突然, 却 oder 竟然 und verstärken die Überraschung.",
+        "不料 klingt schriftlich und erzählend; im Gespräch sagt man meist 没想到 (méi xiǎngdào). Die Überraschung kann auch gut sein: 我以为考不上，不料考了全班第一 „ich dachte, ich schaffe es nicht, und wurde unerwartet Klassenbester“. Eigentlich ist 不料 einfach 不 + 料 „vermuten“: „was man nicht vermutet hatte“."
+      ],
+      "patterns": [
+        {
+          "form": "A (本来 / 以为 …)，不料 B",
+          "de": "A, doch unerwartet B"
+        },
+        {
+          "form": "正 …，不料 …",
+          "de": "gerade als …, da …"
+        },
+        {
+          "form": "不料 + 突然 / 却 / 竟然 …",
+          "de": "doch plötzlich / ausgerechnet …"
+        }
+      ],
+      "examples": [
+        "h6-l155-s11",
+        "h6-l155-s12",
+        "h6-l155-s13"
+      ],
+      "pitfalls": [
+        "不料 beginnt keinen Satz aus dem Nichts: Davor muss stehen, was man erwartet oder vorhatte.",
+        "Nicht mit 意外 verwechseln: 意外 ist Adjektiv oder Nomen („unerwartet; Unfall“: 出了意外), 不料 verbindet zwei Satzteile."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

@@ -41943,6 +41943,1444 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv32",
+      "title": "Das alte Rohr",
+      "scene": "Bei den Bauarbeiten ist ein altes Wasserrohr gebrochen. Haorans Vater ärgert sich, Opa erzählt.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "ba": {
+          "name": "浩然的爸爸",
+          "de": "Haorans Vater",
+          "voice": "m"
+        },
+        "shifu": {
+          "name": "师傅",
+          "de": "der Meister",
+          "voice": "m"
+        },
+        "laoye": {
+          "name": "姥爷",
+          "de": "Opa",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv32-01",
+          "who": "ba",
+          "zh": "师傅，这根管道这么老了，你们改造的时候怎么没换？",
+          "words": [
+            "师傅|shi1 fu5",
+            "这|zhe4",
+            "根|gen1",
+            "管道|guan3 dao4",
+            "这么|zhe4 me5",
+            "老|lao3",
+            "了|le5",
+            "你们|ni3 men5",
+            "改造|gai3 zao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "怎么|zen3 me5",
+            "没|mei2",
+            "换|huan4"
+          ],
+          "spoken": "shi1 fu5 , zhe4/gen1/guan3 dao4/zhe4 me5/lao3/le5 , ni3 men5/gai3 zao4/de5/shi2 hou5/zen3 me5/mei2/huan4 ?",
+          "de": "Meister, das Rohr ist so alt, warum haben Sie es beim Umbau nicht ausgetauscht?",
+          "lit": "Meister, dieses Rohr ist so alt, wie kommt es, dass ihr es beim Umbau nicht gewechselt habt?"
+        },
+        {
+          "id": "h6-cv32-02",
+          "who": "shifu",
+          "zh": "我们手里的图上根本没有这根管道。墙里的东西，谁也看不见啊。这种老管道，现在很少见了。",
+          "words": [
+            "我们|wo3 men5",
+            "手|shou3",
+            "里|li3",
+            "的|de5",
+            "图|tu2",
+            "上|shang4",
+            "根本|gen1 ben3",
+            "没有|mei2 you3",
+            "这|zhe4",
+            "根|gen1",
+            "管道|guan3 dao4",
+            "墙|qiang2",
+            "里|li3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "谁|shei2",
+            "也|ye3",
+            "看|kan4",
+            "不见|bu2 jian4",
+            "啊|a5",
+            "这|zhe4",
+            "种|zhong3",
+            "老|lao3",
+            "管道|guan3 dao4",
+            "现在|xian4 zai4",
+            "很|hen3",
+            "少见|shao3 jian4",
+            "了|le5"
+          ],
+          "spoken": "wo3 men5/shou3/li5/de5/tu2/shang4/gen1 ben3/mei2 you3/zhe4/gen1/guan3 dao4 . qiang2/li5/de5/dong1 xi5 , shei2/ye3/kan4/bu2 jian4/a5 . zhe4/zhong2/lao2/guan3 dao4 , xian4 zai4/hen2/shao3 jian4/le5 .",
+          "de": "Auf unserem Plan war dieses Rohr gar nicht eingezeichnet. Was in der Wand steckt, sieht doch keiner. So alte Rohre sieht man heute kaum noch.",
+          "lit": "Auf dem Plan in unseren Händen gibt es dieses Rohr überhaupt nicht. Die Sachen in der Wand kann niemand sehen. Diese Art alte Rohre sieht man heute selten."
+        },
+        {
+          "id": "h6-cv32-03",
+          "who": "lena",
+          "zh": "叔叔，师傅说得对。这根管道在墙里，图上又没有，他们也不知道。",
+          "words": [
+            "叔叔|shu1 shu5",
+            "师傅|shi1 fu5",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "这|zhe4",
+            "根|gen1",
+            "管道|guan3 dao4",
+            "在|zai4",
+            "墙|qiang2",
+            "里|li3",
+            "图|tu2",
+            "上|shang4",
+            "又|you4",
+            "没有|mei2 you3",
+            "他们|ta1 men5",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "shu1 shu5 , shi1 fu5/shuo1/de5/dui4 . zhe4/gen1/guan3 dao4/zai4/qiang2/li5 , tu2/shang4/you4/mei2 you3 , ta1 men5/ye3/bu4/zhi1 dao4 .",
+          "de": "Der Meister hat recht. Das Rohr lag in der Wand und stand nicht im Plan, sie konnten es nicht wissen.",
+          "lit": "Onkel, der Meister hat richtig gesprochen. Dieses Rohr ist in der Wand, auf dem Plan ist es auch nicht, sie wussten es auch nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "叔叔，您说得对，都是师傅的错。",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "您|nin2",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "都|dou1",
+                  "是|shi4",
+                  "师傅|shi1 fu5",
+                  "的|de5",
+                  "错|cuo4"
+                ],
+                "spoken": "shu1 shu5 , nin2/shuo1/de5/dui4 , dou1/shi4/shi1 fu5/de5/cuo4 .",
+                "de": "Sie haben recht, der Meister ist an allem schuld.",
+                "why": "Der Meister konnte das Rohr nicht sehen; Lena will den Streit beruhigen, nicht anheizen."
+              },
+              {
+                "zh": "叔叔，没关系，我们明天再修吧。",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "没关系|mei2 guan1 xi5",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "修|xiu1",
+                  "吧|ba5"
+                ],
+                "spoken": "shu1 shu5 , mei2 guan1 xi5 , wo3 men5/ming2 tian1/zai4/xiu1/ba5 .",
+                "de": "Macht nichts, wir reparieren es morgen.",
+                "why": "Das Rohr ist schon repariert; es geht darum, wer schuld ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv32-04",
+          "who": "ba",
+          "zh": "可是地上全是水，姥爷的屋子差点儿就被水泡了。",
+          "words": [
+            "可是|ke3 shi4",
+            "地|di4",
+            "上|shang4",
+            "全|quan2",
+            "是|shi4",
+            "水|shui3",
+            "姥爷|lao3 ye5",
+            "的|de5",
+            "屋子|wu1 zi5",
+            "差点儿|cha4 dian3 r5",
+            "就|jiu4",
+            "被|bei4",
+            "水|shui3",
+            "泡|pao4",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/di4/shang4/quan2/shi4/shui3 , lao3 ye5/de5/wu1 zi5/cha4 dian3 r5/jiu4/bei4/shui3/pao4/le5 .",
+          "de": "Aber der ganze Boden stand unter Wasser, Opas Zimmer wäre beinahe überschwemmt worden.",
+          "lit": "Aber auf dem Boden ist überall Wasser, Opas Zimmer ist beinahe vom Wasser eingeweicht worden."
+        },
+        {
+          "id": "h6-cv32-05",
+          "who": "shifu",
+          "zh": "所以我说，您那条毛巾塞得真及时。要不是您，地上的砖都要重新铺。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "说|shuo1",
+            "您|nin2",
+            "那|na4",
+            "条|tiao2",
+            "毛巾|mao2 jin1",
+            "塞|sai1",
+            "得|de5",
+            "真|zhen1",
+            "及时|ji2 shi2",
+            "要不是|yao4 bu2 shi4",
+            "您|nin2",
+            "地|di4",
+            "上|shang4",
+            "的|de5",
+            "砖|zhuan1",
+            "都|dou1",
+            "要|yao4",
+            "重新|chong2 xin1",
+            "铺|pu1"
+          ],
+          "spoken": "suo2 yi2/wo3/shuo1 , nin2/na4/tiao2/mao2 jin1/sai1/de5/zhen1/ji2 shi2 . yao4 bu2 shi4/nin2 , di4/shang4/de5/zhuan1/dou1/yao4/chong2 xin1/pu1 .",
+          "de": "Deshalb sage ich ja: Sie haben das Handtuch gerade noch rechtzeitig hineingestopft. Ohne Sie hätten wir den ganzen Ziegelboden neu verlegen müssen.",
+          "lit": "Darum sage ich: Ihr Handtuch ist wirklich rechtzeitig gestopft worden. Wenn nicht Sie gewesen wären, hätten die Ziegel am Boden alle neu verlegt werden müssen."
+        },
+        {
+          "id": "h6-cv32-06",
+          "who": "lena",
+          "zh": "师傅，那这根管道现在修好了吗？以后还会不会坏？",
+          "words": [
+            "师傅|shi1 fu5",
+            "那|na4",
+            "这|zhe4",
+            "根|gen1",
+            "管道|guan3 dao4",
+            "现在|xian4 zai4",
+            "修|xiu1",
+            "好|hao3",
+            "了|le5",
+            "吗|ma5",
+            "以后|yi3 hou4",
+            "还|hai2",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "坏|huai4"
+          ],
+          "spoken": "shi1 fu5 , na4/zhe4/gen1/guan3 dao4/xian4 zai4/xiu1/hao3/le5/ma5 ? yi3 hou4/hai2/hui4/bu5/hui4/huai4 ?",
+          "de": "Meister, ist das Rohr jetzt repariert? Kann es wieder kaputtgehen?",
+          "lit": "Meister, ist dieses Rohr jetzt fertig repariert? Wird es später wieder kaputtgehen oder nicht?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "师傅，那这根管道是谁弄坏的？",
+                "words": [
+                  "师傅|shi1 fu5",
+                  "那|na4",
+                  "这|zhe4",
+                  "根|gen1",
+                  "管道|guan3 dao4",
+                  "是|shi4",
+                  "谁|shei2",
+                  "弄|nong4",
+                  "坏|huai4",
+                  "的|de5"
+                ],
+                "spoken": "shi1 fu5 , na4/zhe4/gen1/guan3 dao4/shi4/shei2/nong4/huai4/de5 ?",
+                "de": "Meister, wer hat das Rohr denn kaputtgemacht?",
+                "why": "Das hat der Vater schon angesprochen; Lena will wissen, ob jetzt alles in Ordnung ist."
+              },
+              {
+                "zh": "师傅，那您什么时候来修这根管道？",
+                "words": [
+                  "师傅|shi1 fu5",
+                  "那|na4",
+                  "您|nin2",
+                  "什么|shen2 me5",
+                  "时候|shi2 hou5",
+                  "来|lai2",
+                  "修|xiu1",
+                  "这|zhe4",
+                  "根|gen1",
+                  "管道|guan3 dao4"
+                ],
+                "spoken": "shi1 fu5 , na4/nin2/shen2 me5/shi2 hou5/lai2/xiu1/zhe4/gen1/guan3 dao4 ?",
+                "de": "Meister, wann kommen Sie, um das Rohr zu reparieren?",
+                "why": "Der Meister hat das Rohr schon repariert."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv32-07",
+          "who": "shifu",
+          "zh": "修好了。我换了一段新的，用的料比原来的好，也坚固多了。",
+          "words": [
+            "修|xiu1",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "换|huan4",
+            "了|le5",
+            "一|yi1",
+            "段|duan4",
+            "新|xin1",
+            "的|de5",
+            "用|yong4",
+            "的|de5",
+            "料|liao4",
+            "比|bi3",
+            "原来|yuan2 lai2",
+            "的|de5",
+            "好|hao3",
+            "也|ye3",
+            "坚固|jian1 gu4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "xiu1/hao3/le5 . wo3/huan4/le5/yi2/duan4/xin1/de5 , yong4/de5/liao4/bi3/yuan2 lai2/de5/hao3 , ye3/jian1 gu4/duo1/le5 .",
+          "de": "Ist repariert. Ich habe ein neues Stück eingesetzt; das Material ist besser als das alte und viel fester.",
+          "lit": "Fertig repariert. Ich habe ein neues Stück gewechselt, das verwendete Material ist besser als das ursprüngliche und auch viel fester."
+        },
+        {
+          "id": "h6-cv32-08",
+          "who": "laoye",
+          "zh": "这根管道啊，是我跟老李一九七八年自己铺的。",
+          "words": [
+            "这|zhe4",
+            "根|gen1",
+            "管道|guan3 dao4",
+            "啊|a5",
+            "是|shi4",
+            "我|wo3",
+            "跟|gen1",
+            "老|lao3",
+            "李|li3",
+            "一|yi1",
+            "九|jiu3",
+            "七|qi1",
+            "八|ba1",
+            "年|nian2",
+            "自己|zi4 ji3",
+            "铺|pu1",
+            "的|de5"
+          ],
+          "spoken": "zhe4/gen1/guan3 dao4/a5 , shi4/wo3/gen1/lao2/li3/yi1/jiu3/qi1/ba1/nian2/zi4 ji3/pu1/de5 .",
+          "de": "Dieses Rohr haben der alte Li und ich 1978 selbst verlegt.",
+          "lit": "Dieses Rohr, das haben ich und der alte Li neunzehnhundertachtundsiebzig selbst verlegt."
+        },
+        {
+          "id": "h6-cv32-09",
+          "who": "lena",
+          "zh": "姥爷，您自己铺的？那时候没有师傅吗？",
+          "words": [
+            "姥爷|lao3 ye5",
+            "您|nin2",
+            "自己|zi4 ji3",
+            "铺|pu1",
+            "的|de5",
+            "那|na4",
+            "时候|shi2 hou5",
+            "没有|mei2 you3",
+            "师傅|shi1 fu5",
+            "吗|ma5"
+          ],
+          "spoken": "lao3 ye5 , nin2/zi4 ji3/pu1/de5 ? na4/shi2 hou5/mei2 you3/shi1 fu5/ma5 ?",
+          "de": "Opa, Sie haben es selbst verlegt? Gab es damals keine Handwerker?",
+          "lit": "Opa, Sie haben es selbst verlegt? Gab es damals keine Meister?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "姥爷，您自己铺的？难道您以前是工程师吗？",
+                "words": [
+                  "姥爷|lao3 ye5",
+                  "您|nin2",
+                  "自己|zi4 ji3",
+                  "铺|pu1",
+                  "的|de5",
+                  "难道|nan2 dao4",
+                  "您|nin2",
+                  "以前|yi3 qian2",
+                  "是|shi4",
+                  "工程师|gong1 cheng2 shi1",
+                  "吗|ma5"
+                ],
+                "spoken": "lao3 ye5 , nin2/zi4 ji3/pu1/de5 ? nan2 dao4/nin2/yi3 qian2/shi4/gong1 cheng2 shi1/ma5 ?",
+                "de": "Opa, Sie haben es selbst verlegt? Waren Sie früher etwa Ingenieur?",
+                "why": "Lena weiß, dass Opa kein Ingenieur war; sie fragt, warum er es selbst gemacht hat."
+              },
+              {
+                "zh": "姥爷，那这根管道一定很新吧？",
+                "words": [
+                  "姥爷|lao3 ye5",
+                  "那|na4",
+                  "这|zhe4",
+                  "根|gen1",
+                  "管道|guan3 dao4",
+                  "一定|yi2 ding4",
+                  "很|hen3",
+                  "新|xin1",
+                  "吧|ba5"
+                ],
+                "spoken": "lao3 ye5 , na4/zhe4/gen1/guan3 dao4/yi2 ding4/hen3/xin1/ba5 ?",
+                "de": "Opa, dann ist das Rohr doch bestimmt ganz neu?",
+                "why": "Ein Rohr von 1978 ist nicht neu; das passt nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv32-10",
+          "who": "laoye",
+          "zh": "那时候哪儿有什么师傅。我们俩下了班就挖，挖了整整一个星期。老李那时候才二十多岁，力气大得很。",
+          "words": [
+            "那|na4",
+            "时候|shi2 hou5",
+            "哪儿|na3 r5",
+            "有|you3",
+            "什么|shen2 me5",
+            "师傅|shi1 fu5",
+            "我们|wo3 men5",
+            "俩|lia3",
+            "下|xia4",
+            "了|le5",
+            "班|ban1",
+            "就|jiu4",
+            "挖|wa1",
+            "挖|wa1",
+            "了|le5",
+            "整整|zheng3 zheng3",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "老|lao3",
+            "李|li3",
+            "那|na4",
+            "时候|shi2 hou5",
+            "才|cai2",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "力气|li4 qi5",
+            "大|da4",
+            "得|de5",
+            "很|hen3"
+          ],
+          "spoken": "na4/shi2 hou5/na2 r5/you3/shen2 me5/shi1 fu5 . wo3 men5/lia3/xia4/le5/ban1/jiu4/wa1 , wa1/le5/zheng2 zheng3/yi2/ge5/xing1 qi1 . lao2/li3/na4/shi2 hou5/cai2/er4/shi2/duo1/sui4 , li4 qi5/da4/de5/hen3 .",
+          "de": "Handwerker, wo hätte es die damals gegeben? Wir beide haben nach Feierabend gegraben, eine ganze Woche lang. Der alte Li war damals erst Anfang zwanzig und unglaublich stark.",
+          "lit": "Wo gab es damals irgendwelche Meister. Wir zwei haben nach der Arbeit gegraben, eine volle Woche lang gegraben. Der alte Li war damals erst über zwanzig, er hatte sehr viel Kraft."
+        },
+        {
+          "id": "h6-cv32-11",
+          "who": "laoye",
+          "zh": "以前院子里没有自来水，每天早上要到胡同口去拿水，冬天水都冻上了。",
+          "words": [
+            "以前|yi3 qian2",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "没有|mei2 you3",
+            "自来水|zi4 lai2 shui3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "要|yao4",
+            "到|dao4",
+            "胡同|hu2 tong4",
+            "口|kou3",
+            "去|qu4",
+            "拿|na2",
+            "水|shui3",
+            "冬天|dong1 tian1",
+            "水|shui3",
+            "都|dou1",
+            "冻|dong4",
+            "上|shang4",
+            "了|le5"
+          ],
+          "spoken": "yi3 qian2/yuan4 zi5/li5/mei2 you3/zi4 lai2 shui3 , mei3/tian1/zao3 shang5/yao4/dao4/hu2 tong4/kou3/qu4/na2/shui3 , dong1 tian1/shui3/dou1/dong4/shang4/le5 .",
+          "de": "Früher gab es im Hof kein Leitungswasser. Jeden Morgen mussten wir am Eingang der Gasse Wasser holen, und im Winter war es gefroren.",
+          "lit": "Früher gab es im Hof kein Leitungswasser, jeden Morgen musste man zum Eingang der Gasse gehen, um Wasser zu holen, im Winter war das Wasser sogar zugefroren."
+        },
+        {
+          "id": "h6-cv32-12",
+          "who": "lena",
+          "zh": "所以这是院子里的第一根自来水管道？那它对您来说真的很重要。",
+          "words": [
+            "所以|suo3 yi3",
+            "这|zhe4",
+            "是|shi4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "根|gen1",
+            "自来水|zi4 lai2 shui3",
+            "管道|guan3 dao4",
+            "那|na4",
+            "它|ta1",
+            "对|dui4",
+            "您|nin2",
+            "来|lai2",
+            "说|shuo1",
+            "真|zhen1",
+            "的|de5",
+            "很|hen3",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "suo2 yi3/zhe4/shi4/yuan4 zi5/li5/de5/di4/yi1/gen1/zi4 lai2 shui2/guan3 dao4 ? na4/ta1/dui4/nin2/lai2/shuo1/zhen1/de5/hen3/zhong4 yao4 .",
+          "de": "Dann war das das erste Leitungswasserrohr im Hof? Dann bedeutet es Ihnen wirklich viel.",
+          "lit": "Also ist das das erste Leitungswasserrohr im Hof? Dann ist es für Sie wirklich sehr wichtig.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "所以这是院子里最新的管道？那换掉也没关系。",
+                "words": [
+                  "所以|suo3 yi3",
+                  "这|zhe4",
+                  "是|shi4",
+                  "院子|yuan4 zi5",
+                  "里|li3",
+                  "最|zui4",
+                  "新|xin1",
+                  "的|de5",
+                  "管道|guan3 dao4",
+                  "那|na4",
+                  "换|huan4",
+                  "掉|diao4",
+                  "也|ye3",
+                  "没关系|mei2 guan1 xi5"
+                ],
+                "spoken": "suo2 yi3/zhe4/shi4/yuan4 zi5/li5/zui4/xin1/de5/guan3 dao4 ? na4/huan4/diao4/ye3/mei2 guan1 xi5 .",
+                "de": "Dann ist das das neueste Rohr im Hof? Dann macht es nichts, wenn es wegkommt.",
+                "why": "Das Rohr ist das älteste, nicht das neueste, und Opa hängt daran."
+              },
+              {
+                "zh": "所以以前您每天都去商店买水？",
+                "words": [
+                  "所以|suo3 yi3",
+                  "以前|yi3 qian2",
+                  "您|nin2",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "去|qu4",
+                  "商店|shang1 dian4",
+                  "买|mai3",
+                  "水|shui3"
+                ],
+                "spoken": "suo2 yi2/yi3 qian2/nin2/mei3/tian1/dou1/qu4/shang1 dian4/mai2/shui3 ?",
+                "de": "Dann haben Sie früher jeden Tag im Laden Wasser gekauft?",
+                "why": "Opa hat Wasser am Eingang der Gasse geholt, nicht gekauft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv32-13",
+          "who": "laoye",
+          "zh": "是啊。水第一次流出来的那天，王大妈还很年轻，高兴得在院子里跳。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "水|shui3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "流|liu2",
+            "出来|chu1 lai2",
+            "的|de5",
+            "那|na4",
+            "天|tian1",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "还|hai2",
+            "很|hen3",
+            "年轻|nian2 qing1",
+            "高兴|gao1 xing4",
+            "得|de5",
+            "在|zai4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "跳|tiao4"
+          ],
+          "spoken": "shi4/a5 . shui3/di4/yi1/ci4/liu2/chu1 lai5/de5/na4/tian1 , wang2/da4 ma1/hai2/hen3/nian2 qing1 , gao1 xing4/de5/zai4/yuan4 zi5/li5/tiao4 .",
+          "de": "Ja. An dem Tag, als zum ersten Mal Wasser herauskam, war Tante Wang noch ganz jung; sie ist vor Freude im Hof herumgesprungen.",
+          "lit": "Ja. An dem Tag, als das Wasser zum ersten Mal herausfloss, war Tante Wang noch sehr jung, sie sprang vor Freude im Hof."
+        },
+        {
+          "id": "h6-cv32-14",
+          "who": "ba",
+          "zh": "姥爷，这件事我还是第一次听您说。",
+          "words": [
+            "姥爷|lao3 ye5",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "听|ting1",
+            "您|nin2",
+            "说|shuo1"
+          ],
+          "spoken": "lao3 ye5 , zhe4/jian4/shi4/wo3/hai2 shi5/di4/yi1/ci4/ting1/nin2/shuo1 .",
+          "de": "Opa, davon höre ich zum ersten Mal.",
+          "lit": "Opa, diese Sache höre ich Sie zum ersten Mal erzählen."
+        },
+        {
+          "id": "h6-cv32-15",
+          "who": "shifu",
+          "zh": "大爷，您放心，我把旧管道留一段给您，做个纪念。",
+          "words": [
+            "大爷|da4 ye5",
+            "您|nin2",
+            "放心|fang4 xin1",
+            "我|wo3",
+            "把|ba3",
+            "旧|jiu4",
+            "管道|guan3 dao4",
+            "留|liu2",
+            "一|yi1",
+            "段|duan4",
+            "给|gei3",
+            "您|nin2",
+            "做|zuo4",
+            "个|ge4",
+            "纪念|ji4 nian4"
+          ],
+          "spoken": "da4 ye5 , nin2/fang4 xin1 , wo2/ba3/jiu4/guan3 dao4/liu2/yi2/duan4/gei3/nin2 , zuo4/ge4/ji4 nian4 .",
+          "de": "Keine Sorge, ich lasse Ihnen ein Stück vom alten Rohr da, als Andenken.",
+          "lit": "Großvater, seien Sie beruhigt, ich lasse Ihnen ein Stück vom alten Rohr, als Andenken."
+        },
+        {
+          "id": "h6-cv32-16",
+          "who": "ba",
+          "zh": "师傅，刚才我说话太急了，您别往心里去。",
+          "words": [
+            "师傅|shi1 fu5",
+            "刚才|gang1 cai2",
+            "我|wo3",
+            "说话|shuo1 hua4",
+            "太|tai4",
+            "急|ji2",
+            "了|le5",
+            "您|nin2",
+            "别|bie2",
+            "往|wang3",
+            "心里|xin1 li3",
+            "去|qu4"
+          ],
+          "spoken": "shi1 fu5 , gang1 cai2/wo3/shuo1 hua4/tai4/ji2/le5 , nin2/bie2/wang3/xin1 li3/qu4 .",
+          "de": "Meister, ich war vorhin zu hitzig. Nehmen Sie es mir nicht übel.",
+          "lit": "Meister, eben habe ich zu hastig gesprochen, nehmen Sie es sich nicht zu Herzen."
+        },
+        {
+          "id": "h6-cv32-17",
+          "who": "shifu",
+          "zh": "没事。换了谁家地上全是水，都会着急。我家里的管道要是坏了，我也一样。",
+          "words": [
+            "没事|mei2 shi4",
+            "换|huan4",
+            "了|le5",
+            "谁|shei2",
+            "家|jia1",
+            "地|di4",
+            "上|shang4",
+            "全|quan2",
+            "是|shi4",
+            "水|shui3",
+            "都|dou1",
+            "会|hui4",
+            "着急|zhao2 ji2",
+            "我|wo3",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "管道|guan3 dao4",
+            "要是|yao4 shi5",
+            "坏|huai4",
+            "了|le5",
+            "我|wo3",
+            "也|ye3",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "mei2 shi4 . huan4/le5/shei2/jia1/di4/shang4/quan2/shi4/shui3 , dou1/hui4/zhao2 ji2 . wo3/jia1/li5/de5/guan3 dao4/yao4 shi5/huai4/le5 , wo2/ye3/yi2 yang4 .",
+          "de": "Schon gut. Jeder wäre aufgeregt, wenn bei ihm der ganze Boden unter Wasser steht. Wenn bei mir zu Hause ein Rohr bricht, geht es mir genauso.",
+          "lit": "Kein Problem. Egal bei wem zu Hause auf dem Boden überall Wasser wäre, jeder würde sich aufregen. Wenn bei mir zu Hause die Leitung kaputtgeht, bin ich genauso."
+        },
+        {
+          "id": "h6-cv32-18",
+          "who": "lena",
+          "zh": "叔叔，师傅忙了一上午了，我们请他喝杯茶吧？",
+          "words": [
+            "叔叔|shu1 shu5",
+            "师傅|shi1 fu5",
+            "忙|mang2",
+            "了|le5",
+            "一|yi1",
+            "上午|shang4 wu3",
+            "了|le5",
+            "我们|wo3 men5",
+            "请|qing3",
+            "他|ta1",
+            "喝|he1",
+            "杯|bei1",
+            "茶|cha2",
+            "吧|ba5"
+          ],
+          "spoken": "shu1 shu5 , shi1 fu5/mang2/le5/yi2/shang4 wu3/le5 , wo3 men5/qing3/ta1/he1/bei1/cha2/ba5 ?",
+          "de": "Der Meister hat den ganzen Vormittag gearbeitet. Sollen wir ihn zu einem Tee einladen?",
+          "lit": "Onkel, der Meister war den ganzen Vormittag beschäftigt, laden wir ihn zu einer Tasse Tee ein?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "叔叔，师傅忙了一上午了，我们让他快走吧？",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "师傅|shi1 fu5",
+                  "忙|mang2",
+                  "了|le5",
+                  "一|yi1",
+                  "上午|shang4 wu3",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "让|rang4",
+                  "他|ta1",
+                  "快|kuai4",
+                  "走|zou3",
+                  "吧|ba5"
+                ],
+                "spoken": "shu1 shu5 , shi1 fu5/mang2/le5/yi2/shang4 wu3/le5 , wo3 men5/rang4/ta1/kuai4/zou3/ba5 ?",
+                "de": "Der Meister hat den ganzen Vormittag gearbeitet, sollen wir ihn schnell wegschicken?",
+                "why": "Nach dem Streit will Lena freundlich sein, nicht unhöflich."
+              },
+              {
+                "zh": "叔叔，我们请师傅明天再来吧？",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "我们|wo3 men5",
+                  "请|qing3",
+                  "师傅|shi1 fu5",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "来|lai2",
+                  "吧|ba5"
+                ],
+                "spoken": "shu1 shu5 , wo3 men5/qing3/shi1 fu5/ming2 tian1/zai4/lai2/ba5 ?",
+                "de": "Sollen wir den Meister bitten, morgen wiederzukommen?",
+                "why": "Der Meister ist heute fertig und arbeitet nachmittags noch bei Onkel Li."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv32-19",
+          "who": "ba",
+          "zh": "对，对。丽娜，你去厨房拿茶叶。",
+          "words": [
+            "对|dui4",
+            "对|dui4",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "去|qu4",
+            "厨房|chu2 fang2",
+            "拿|na2",
+            "茶叶|cha2 ye4"
+          ],
+          "spoken": "dui4 , dui4 . li4 na4 , ni3/qu4/chu2 fang2/na2/cha2 ye4 .",
+          "de": "Ja, genau. Lena, hol bitte den Tee aus der Küche.",
+          "lit": "Richtig, richtig. Lena, geh in die Küche und hol Teeblätter."
+        },
+        {
+          "id": "h6-cv32-20",
+          "who": "laoye",
+          "zh": "别拿厨房的，用我的好茶叶，在我屋子的柜子里。",
+          "words": [
+            "别|bie2",
+            "拿|na2",
+            "厨房|chu2 fang2",
+            "的|de5",
+            "用|yong4",
+            "我|wo3",
+            "的|de5",
+            "好|hao3",
+            "茶叶|cha2 ye4",
+            "在|zai4",
+            "我|wo3",
+            "屋子|wu1 zi5",
+            "的|de5",
+            "柜子|gui4 zi5",
+            "里|li3"
+          ],
+          "spoken": "bie2/na2/chu2 fang2/de5 , yong4/wo3/de5/hao3/cha2 ye4 , zai4/wo3/wu1 zi5/de5/gui4 zi5/li5 .",
+          "de": "Nicht den aus der Küche. Nimm meinen guten Tee, er ist im Schrank in meinem Zimmer.",
+          "lit": "Nimm nicht den der Küche, nimm meine guten Teeblätter, im Schrank meines Zimmers."
+        },
+        {
+          "id": "h6-cv32-21",
+          "who": "lena",
+          "zh": "姥爷，您的好茶叶不是一直留着过年喝吗？",
+          "words": [
+            "姥爷|lao3 ye5",
+            "您|nin2",
+            "的|de5",
+            "好|hao3",
+            "茶叶|cha2 ye4",
+            "不|bu4",
+            "是|shi4",
+            "一直|yi4 zhi2",
+            "留|liu2",
+            "着|zhe5",
+            "过年|guo4 nian2",
+            "喝|he1",
+            "吗|ma5"
+          ],
+          "spoken": "lao3 ye5 , nin2/de5/hao3/cha2 ye4/bu2/shi4/yi4 zhi2/liu2/zhe5/guo4 nian2/he1/ma5 ?",
+          "de": "Opa, heben Sie Ihren guten Tee nicht immer fürs Frühlingsfest auf?",
+          "lit": "Opa, Ihre guten Teeblätter, bewahren Sie die nicht immer auf, um sie zum Neujahr zu trinken?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "姥爷，您的好茶叶不是已经喝完了吗？",
+                "words": [
+                  "姥爷|lao3 ye5",
+                  "您|nin2",
+                  "的|de5",
+                  "好|hao3",
+                  "茶叶|cha2 ye4",
+                  "不|bu4",
+                  "是|shi4",
+                  "已经|yi3 jing1",
+                  "喝|he1",
+                  "完|wan2",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "lao3 ye5 , nin2/de5/hao3/cha2 ye4/bu2/shi4/yi3 jing1/he1/wan2/le5/ma5 ?",
+                "de": "Opa, haben Sie Ihren guten Tee nicht schon ausgetrunken?",
+                "why": "Opa sagt gerade, wo der Tee liegt; also ist noch welcher da."
+              },
+              {
+                "zh": "姥爷，您的好茶叶不是不能喝吗？",
+                "words": [
+                  "姥爷|lao3 ye5",
+                  "您|nin2",
+                  "的|de5",
+                  "好|hao3",
+                  "茶叶|cha2 ye4",
+                  "不|bu4",
+                  "是|shi4",
+                  "不|bu4",
+                  "能|neng2",
+                  "喝|he1",
+                  "吗|ma5"
+                ],
+                "spoken": "lao3 ye5 , nin2/de5/hao3/cha2 ye4/bu2/shi4/bu4/neng2/he1/ma5 ?",
+                "de": "Opa, darf man Ihren guten Tee denn nicht trinken?",
+                "why": "So eine Frage passt nicht; Lena wundert sich, dass Opa ihn heute schon hergibt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv32-22",
+          "who": "laoye",
+          "zh": "今天比过年还热闹。老管道没了，煤炉子也没了，我得跟它们好好告别。",
+          "words": [
+            "今天|jin1 tian1",
+            "比|bi3",
+            "过年|guo4 nian2",
+            "还|hai2",
+            "热闹|re4 nao5",
+            "老|lao3",
+            "管道|guan3 dao4",
+            "没|mei2",
+            "了|le5",
+            "煤|mei2",
+            "炉子|lu2 zi5",
+            "也|ye3",
+            "没|mei2",
+            "了|le5",
+            "我|wo3",
+            "得|dei3",
+            "跟|gen1",
+            "它们|ta1 men5",
+            "好好|hao3 hao3",
+            "告别|gao4 bie2"
+          ],
+          "spoken": "jin1 tian1/bi3/guo4 nian2/hai2/re4 nao5 . lao2/guan3 dao4/mei2/le5 , mei2/lu2 zi5/ye3/mei2/le5 , wo2/dei3/gen1/ta1 men5/hao2 hao3/gao4 bie2 .",
+          "de": "Heute ist mehr los als an Neujahr. Das alte Rohr ist weg, der Kohleofen auch, da muss ich mich richtig von ihnen verabschieden.",
+          "lit": "Heute ist es noch lebhafter als zum Neujahr. Das alte Rohr ist weg, der Kohleofen ist auch weg, ich muss mich von ihnen gut verabschieden."
+        },
+        {
+          "id": "h6-cv32-23",
+          "who": "shifu",
+          "zh": "下午我们还要去李大爷那边，把他的炉子也拆了。他的炉子比您的还老。",
+          "words": [
+            "下午|xia4 wu3",
+            "我们|wo3 men5",
+            "还|hai2",
+            "要|yao4",
+            "去|qu4",
+            "李|li3",
+            "大爷|da4 ye5",
+            "那边|na4 bian1",
+            "把|ba3",
+            "他|ta1",
+            "的|de5",
+            "炉子|lu2 zi5",
+            "也|ye3",
+            "拆|chai1",
+            "了|le5",
+            "他|ta1",
+            "的|de5",
+            "炉子|lu2 zi5",
+            "比|bi3",
+            "您|nin2",
+            "的|de5",
+            "还|hai2",
+            "老|lao3"
+          ],
+          "spoken": "xia4 wu2/wo3 men5/hai2/yao4/qu4/li3/da4 ye5/na4 bian1 , ba3/ta1/de5/lu2 zi5/ye3/chai1/le5 . ta1/de5/lu2 zi5/bi3/nin2/de5/hai2/lao3 .",
+          "de": "Nachmittags müssen wir noch zu Onkel Li und seinen Ofen auch abbauen. Sein Ofen ist noch älter als Ihrer.",
+          "lit": "Nachmittags müssen wir noch zu Onkel Li hinüber und seinen Ofen auch abreißen. Sein Ofen ist noch älter als Ihrer."
+        },
+        {
+          "id": "h6-cv32-24",
+          "who": "lena",
+          "zh": "师傅，李大爷的新电暖气今天能用吗？",
+          "words": [
+            "师傅|shi1 fu5",
+            "李|li3",
+            "大爷|da4 ye5",
+            "的|de5",
+            "新|xin1",
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "今天|jin1 tian1",
+            "能|neng2",
+            "用|yong4",
+            "吗|ma5"
+          ],
+          "spoken": "shi1 fu5 , li3/da4 ye5/de5/xin1/dian4/nuan3 qi4/jin1 tian1/neng2/yong4/ma5 ?",
+          "de": "Meister, kann Onkel Li seine neue Elektroheizung heute schon benutzen?",
+          "lit": "Meister, kann man Onkel Lis neue elektrische Heizung heute benutzen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "师傅，李大爷的新炉子今天能用吗？",
+                "words": [
+                  "师傅|shi1 fu5",
+                  "李|li3",
+                  "大爷|da4 ye5",
+                  "的|de5",
+                  "新|xin1",
+                  "炉子|lu2 zi5",
+                  "今天|jin1 tian1",
+                  "能|neng2",
+                  "用|yong4",
+                  "吗|ma5"
+                ],
+                "spoken": "shi1 fu5 , li3/da4 ye5/de5/xin1/lu2 zi5/jin1 tian1/neng2/yong4/ma5 ?",
+                "de": "Meister, kann Onkel Li seinen neuen Ofen heute benutzen?",
+                "why": "Onkel Li bekommt keinen neuen Ofen, sondern eine Elektroheizung."
+              },
+              {
+                "zh": "师傅，李大爷的鸟今天能用吗？",
+                "words": [
+                  "师傅|shi1 fu5",
+                  "李|li3",
+                  "大爷|da4 ye5",
+                  "的|de5",
+                  "鸟|niao3",
+                  "今天|jin1 tian1",
+                  "能|neng2",
+                  "用|yong4",
+                  "吗|ma5"
+                ],
+                "spoken": "shi1 fu5 , li3/da4 ye5/de5/niao3/jin1 tian1/neng2/yong4/ma5 ?",
+                "de": "Meister, kann man Onkel Lis Vogel heute benutzen?",
+                "why": "Ein Vogel wird nicht benutzt; es geht um die Heizung."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv32-25",
+          "who": "shifu",
+          "zh": "今天还不行。后面还要拉一根线，修电的师傅星期一才能来。",
+          "words": [
+            "今天|jin1 tian1",
+            "还|hai2",
+            "不行|bu4 xing2",
+            "后面|hou4 mian4",
+            "还|hai2",
+            "要|yao4",
+            "拉|la1",
+            "一|yi1",
+            "根|gen1",
+            "线|xian4",
+            "修|xiu1",
+            "电|dian4",
+            "的|de5",
+            "师傅|shi1 fu5",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "才能|cai2 neng2",
+            "来|lai2"
+          ],
+          "spoken": "jin1 tian1/hai2/bu4 xing2 . hou4 mian5/hai2/yao4/la1/yi4/gen1/xian4 , xiu1/dian4/de5/shi1 fu5/xing1 qi1/yi1/cai2 neng2/lai2 .",
+          "de": "Heute noch nicht. Dahinter muss noch eine Leitung gezogen werden, und der Elektriker kann erst am Montag kommen.",
+          "lit": "Heute geht es noch nicht. Dahinter muss noch eine Leitung gezogen werden, der Meister, der Strom repariert, kann erst am Montag kommen."
+        },
+        {
+          "id": "h6-cv32-26",
+          "who": "laoye",
+          "zh": "那老李这两天晚上怎么办？他的鸟最怕冷了。晚上没有暖气，它会生病的。",
+          "words": [
+            "那|na4",
+            "老|lao3",
+            "李|li3",
+            "这|zhe4",
+            "两|liang3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "怎么办|zen3 me5 ban4",
+            "他|ta1",
+            "的|de5",
+            "鸟|niao3",
+            "最|zui4",
+            "怕|pa4",
+            "冷|leng3",
+            "了|le5",
+            "晚上|wan3 shang5",
+            "没有|mei2 you3",
+            "暖气|nuan3 qi4",
+            "它|ta1",
+            "会|hui4",
+            "生病|sheng1 bing4",
+            "的|de5"
+          ],
+          "spoken": "na4/lao2/li3/zhe4/liang3/tian1/wan3 shang5/zen3 me5 ban4 ? ta1/de5/niao3/zui4/pa4/leng3/le5 . wan3 shang5/mei2 you2/nuan3 qi4 , ta1/hui4/sheng1 bing4/de5 .",
+          "de": "Und was macht der alte Li die nächsten zwei Nächte? Sein Vogel verträgt die Kälte am wenigsten. Ohne Heizung wird er nachts krank.",
+          "lit": "Was macht der alte Li dann diese zwei Tage abends? Sein Vogel fürchtet die Kälte am meisten. Wenn es nachts keine Heizung gibt, wird er krank werden."
+        },
+        {
+          "id": "h6-cv32-27",
+          "who": "lena",
+          "zh": "让鸟先住在您的屋子里吧，您的电暖气已经热了。",
+          "words": [
+            "让|rang4",
+            "鸟|niao3",
+            "先|xian1",
+            "住|zhu4",
+            "在|zai4",
+            "您|nin2",
+            "的|de5",
+            "屋子|wu1 zi5",
+            "里|li3",
+            "吧|ba5",
+            "您|nin2",
+            "的|de5",
+            "电|dian4",
+            "暖气|nuan3 qi4",
+            "已经|yi3 jing1",
+            "热|re4",
+            "了|le5"
+          ],
+          "spoken": "rang4/niao3/xian1/zhu4/zai4/nin2/de5/wu1 zi5/li5/ba5 , nin2/de5/dian4/nuan3 qi4/yi3 jing1/re4/le5 .",
+          "de": "Lassen Sie den Vogel doch erst mal in Ihrem Zimmer wohnen, Ihre Elektroheizung ist schon warm.",
+          "lit": "Lassen Sie den Vogel zuerst in Ihrem Zimmer wohnen, Ihre elektrische Heizung ist schon warm.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "让鸟先住在院子里吧，外面空气好。",
+                "words": [
+                  "让|rang4",
+                  "鸟|niao3",
+                  "先|xian1",
+                  "住|zhu4",
+                  "在|zai4",
+                  "院子|yuan4 zi5",
+                  "里|li3",
+                  "吧|ba5",
+                  "外面|wai4 mian4",
+                  "空气|kong1 qi4",
+                  "好|hao3"
+                ],
+                "spoken": "rang4/niao3/xian1/zhu4/zai4/yuan4 zi5/li5/ba5 , wai4 mian5/kong1 qi4/hao3 .",
+                "de": "Lassen Sie den Vogel doch erst mal im Hof wohnen, draußen ist die Luft gut.",
+                "why": "Draußen ist es im Dezember kalt, und der Vogel verträgt keine Kälte."
+              },
+              {
+                "zh": "让老李先把鸟卖了吧。",
+                "words": [
+                  "让|rang4",
+                  "老|lao3",
+                  "李|li3",
+                  "先|xian1",
+                  "把|ba3",
+                  "鸟|niao3",
+                  "卖|mai4",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "rang4/lao2/li3/xian1/ba2/niao3/mai4/le5/ba5 .",
+                "de": "Soll der alte Li den Vogel doch erst mal verkaufen.",
+                "why": "Onkel Li liebt seinen Vogel; das würde Lena nie vorschlagen."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum hat der Meister das Rohr beim Umbau nicht ausgetauscht?",
+          "options": [
+            "Es war in keinem Plan eingezeichnet und lag in der Wand.",
+            "Er hatte kein Material dabei.",
+            "Opa wollte das alte Rohr behalten."
+          ],
+          "answer": 0,
+          "at": "h6-cv32-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv32-04",
+          "at": "h6-cv32-05",
+          "q": {
+            "id": "h6-cv32-q1",
+            "zh": "要不是浩然的爸爸，会怎么样？",
+            "words": [
+              "要不是|yao4 bu2 shi4",
+              "浩然|hao4 ran2",
+              "的|de5",
+              "爸爸|ba4 ba5",
+              "会|hui4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "yao4 bu2 shi4/hao4 ran2/de5/ba4 ba5 , hui4/zen3 me5 yang4 ?",
+            "de": "Was wäre ohne Haorans Vater passiert?"
+          },
+          "options": [
+            {
+              "id": "h6-cv32-q1a",
+              "zh": "地上的砖都要重新铺。",
+              "words": [
+                "地|di4",
+                "上|shang4",
+                "的|de5",
+                "砖|zhuan1",
+                "都|dou1",
+                "要|yao4",
+                "重新|chong2 xin1",
+                "铺|pu1"
+              ],
+              "spoken": "di4/shang4/de5/zhuan1/dou1/yao4/chong2 xin1/pu1 .",
+              "de": "Der Ziegelboden hätte neu verlegt werden müssen."
+            },
+            {
+              "id": "h6-cv32-q1b",
+              "zh": "师傅就不会来了。",
+              "words": [
+                "师傅|shi1 fu5",
+                "就|jiu4",
+                "不|bu4",
+                "会|hui4",
+                "来|lai2",
+                "了|le5"
+              ],
+              "spoken": "shi1 fu5/jiu4/bu2/hui4/lai2/le5 .",
+              "de": "Der Meister wäre nicht gekommen."
+            },
+            {
+              "id": "h6-cv32-q1c",
+              "zh": "姥爷的炉子就不能拆了。",
+              "words": [
+                "姥爷|lao3 ye5",
+                "的|de5",
+                "炉子|lu2 zi5",
+                "就|jiu4",
+                "不|bu4",
+                "能|neng2",
+                "拆|chai1",
+                "了|le5"
+              ],
+              "spoken": "lao3 ye5/de5/lu2 zi5/jiu4/bu4/neng2/chai1/le5 .",
+              "de": "Opas Ofen hätte man nicht abbauen können."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv32-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv32-08",
+          "at": "h6-cv32-11",
+          "q": {
+            "id": "h6-cv32-q2",
+            "zh": "一九七八年以前，院子里的人怎么用水？",
+            "words": [
+              "一|yi1",
+              "九|jiu3",
+              "七|qi1",
+              "八|ba1",
+              "年|nian2",
+              "以前|yi3 qian2",
+              "院子|yuan4 zi5",
+              "里|li3",
+              "的|de5",
+              "人|ren2",
+              "怎么|zen3 me5",
+              "用|yong4",
+              "水|shui3"
+            ],
+            "spoken": "yi1/jiu3/qi1/ba1/nian2/yi3 qian2 , yuan4 zi5/li5/de5/ren2/zen3 me5/yong4/shui3 ?",
+            "de": "Wie kamen die Leute im Hof vor 1978 an Wasser?"
+          },
+          "options": [
+            {
+              "id": "h6-cv32-q2a",
+              "zh": "每天早上到胡同口去拿水。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "早上|zao3 shang5",
+                "到|dao4",
+                "胡同|hu2 tong4",
+                "口|kou3",
+                "去|qu4",
+                "拿|na2",
+                "水|shui3"
+              ],
+              "spoken": "mei3/tian1/zao3 shang5/dao4/hu2 tong4/kou3/qu4/na2/shui3 .",
+              "de": "Sie holten jeden Morgen Wasser am Eingang der Gasse."
+            },
+            {
+              "id": "h6-cv32-q2b",
+              "zh": "用院子里的自来水。",
+              "words": [
+                "用|yong4",
+                "院子|yuan4 zi5",
+                "里|li3",
+                "的|de5",
+                "自来水|zi4 lai2 shui3"
+              ],
+              "spoken": "yong4/yuan4 zi5/li5/de5/zi4 lai2 shui3 .",
+              "de": "Sie nahmen das Leitungswasser im Hof."
+            },
+            {
+              "id": "h6-cv32-q2c",
+              "zh": "去商店买水。",
+              "words": [
+                "去|qu4",
+                "商店|shang1 dian4",
+                "买|mai3",
+                "水|shui3"
+              ],
+              "spoken": "qu4/shang1 dian4/mai2/shui3 .",
+              "de": "Sie kauften Wasser im Laden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tat die junge Tante Wang, als zum ersten Mal Wasser floss?",
+          "options": [
+            "Sie sprang vor Freude im Hof herum.",
+            "Sie weinte.",
+            "Sie holte trotzdem Wasser an der Gasse."
+          ],
+          "answer": 0,
+          "at": "h6-cv32-13"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv32-15",
+          "gap": 14,
+          "wrong": [
+            "料|liao4",
+            "砖|zhuan1"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv32-18",
+            "h6-cv32-21",
+            "h6-cv32-24"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv32-22",
+          "q": {
+            "id": "h6-cv32-q3",
+            "zh": "姥爷为什么今天拿出好茶叶？",
+            "words": [
+              "姥爷|lao3 ye5",
+              "为什么|wei4 shen2 me5",
+              "今天|jin1 tian1",
+              "拿|na2",
+              "出|chu1",
+              "好|hao3",
+              "茶叶|cha2 ye4"
+            ],
+            "spoken": "lao3 ye5/wei4 shen2 me5/jin1 tian1/na2/chu1/hao3/cha2 ye4 ?",
+            "de": "Warum holt Opa heute seinen guten Tee heraus?"
+          },
+          "options": [
+            {
+              "id": "h6-cv32-q3a",
+              "zh": "他要跟老管道和煤炉子告别。",
+              "words": [
+                "他|ta1",
+                "要|yao4",
+                "跟|gen1",
+                "老|lao3",
+                "管道|guan3 dao4",
+                "和|he2",
+                "煤|mei2",
+                "炉子|lu2 zi5",
+                "告别|gao4 bie2"
+              ],
+              "spoken": "ta1/yao4/gen1/lao2/guan3 dao4/he2/mei2/lu2 zi5/gao4 bie2 .",
+              "de": "Er will sich vom alten Rohr und vom Kohleofen verabschieden."
+            },
+            {
+              "id": "h6-cv32-q3b",
+              "zh": "过年的茶叶已经坏了。",
+              "words": [
+                "过年|guo4 nian2",
+                "的|de5",
+                "茶叶|cha2 ye4",
+                "已经|yi3 jing1",
+                "坏|huai4",
+                "了|le5"
+              ],
+              "spoken": "guo4 nian2/de5/cha2 ye4/yi3 jing1/huai4/le5 .",
+              "de": "Der Tee fürs Neujahr ist schon verdorben."
+            },
+            {
+              "id": "h6-cv32-q3c",
+              "zh": "厨房里没有茶叶了。",
+              "words": [
+                "厨房|chu2 fang2",
+                "里|li3",
+                "没有|mei2 you3",
+                "茶叶|cha2 ye4",
+                "了|le5"
+              ],
+              "spoken": "chu2 fang2/li5/mei2 you3/cha2 ye4/le5 .",
+              "de": "In der Küche gibt es keinen Tee mehr."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kann Onkel Li seine neue Heizung heute nicht benutzen?",
+          "options": [
+            "Es fehlt noch eine Leitung, der Elektriker kommt erst Montag.",
+            "Die Heizung ist kaputt.",
+            "Er will lieber seinen Kohleofen."
+          ],
+          "answer": 0,
+          "at": "h6-cv32-25"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv32-27",
+          "q": {
+            "id": "h6-cv32-q4",
+            "zh": "丽娜让李大爷的鸟住在哪儿？",
+            "words": [
+              "丽娜|li4 na4",
+              "让|rang4",
+              "李|li3",
+              "大爷|da4 ye5",
+              "的|de5",
+              "鸟|niao3",
+              "住|zhu4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "li4 na4/rang4/li3/da4 ye5/de5/niao3/zhu4/zai4/na3 r5 ?",
+            "de": "Wo soll Onkel Lis Vogel laut Lena wohnen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv32-q4a",
+              "zh": "住在姥爷的屋子里。",
+              "words": [
+                "住|zhu4",
+                "在|zai4",
+                "姥爷|lao3 ye5",
+                "的|de5",
+                "屋子|wu1 zi5",
+                "里|li3"
+              ],
+              "spoken": "zhu4/zai4/lao3 ye5/de5/wu1 zi5/li5 .",
+              "de": "In Opas Zimmer."
+            },
+            {
+              "id": "h6-cv32-q4b",
+              "zh": "住在院子里。",
+              "words": [
+                "住|zhu4",
+                "在|zai4",
+                "院子|yuan4 zi5",
+                "里|li3"
+              ],
+              "spoken": "zhu4/zai4/yuan4 zi5/li5 .",
+              "de": "Im Hof."
+            },
+            {
+              "id": "h6-cv32-q4c",
+              "zh": "住在丽娜家。",
+              "words": [
+                "住|zhu4",
+                "在|zai4",
+                "丽娜|li4 na4",
+                "家|jia1"
+              ],
+              "spoken": "zhu4/zai4/li4 na4/jia1 .",
+              "de": "Bei Lena zu Hause."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "管道|guan3 dao4",
+            "自来水|zi4 lai2 shui3",
+            "坚固|jian1 gu4",
+            "铺|pu1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
