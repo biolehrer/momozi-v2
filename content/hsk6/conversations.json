@@ -14550,6 +14550,1345 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv12",
+      "title": "Ich habe geklickt",
+      "scene": "Sonntagabend nach der ersten Kursstunde: Opa ruft Lena an. Er hat auf einen Link geklickt.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "yeye": {
+          "name": "爷爷",
+          "de": "Opa",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv12-01",
+          "who": "yeye",
+          "zh": "喂，丽娜吗？我是欣怡的爷爷。不好了，我可能上当了！",
+          "words": [
+            "喂|wei4",
+            "丽娜|li4 na4",
+            "吗|ma5",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "爷爷|ye2 ye5",
+            "不|bu4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "可能|ke3 neng2",
+            "上当|shang4 dang4",
+            "了|le5"
+          ],
+          "spoken": "wei4 , li4 na4/ma5 ? wo3/shi4/xin1 yi2/de5/ye2 ye5 . bu4/hao3/le5 , wo2/ke3 neng2/shang4 dang4/le5 !",
+          "de": "Hallo, Lena? Hier ist Xinyis Opa. Es ist etwas passiert, ich bin vielleicht reingefallen!",
+          "lit": "Hallo, ist das Lena? Ich bin Xinyis Opa. Nicht gut, ich bin vielleicht hereingelegt worden!"
+        },
+        {
+          "id": "h6-cv12-02",
+          "who": "lena",
+          "zh": "爷爷，您别着急，慢慢说。发生了什么事？",
+          "words": [
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "慢|man4",
+            "慢|man4",
+            "说|shuo1",
+            "发生|fa1 sheng1",
+            "了|le5",
+            "什么|shen2 me5",
+            "事|shi4"
+          ],
+          "spoken": "ye2 ye5 , nin2/bie2/zhao2 ji2 , man4/man4/shuo1 . fa1 sheng1/le5/shen2 me5/shi4 ?",
+          "de": "Opa, keine Sorge, erzählen Sie in Ruhe. Was ist denn passiert?",
+          "lit": "Opa, regen Sie sich nicht auf, sprechen Sie langsam. Was für eine Sache ist geschehen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "爷爷，我现在很忙，明天再说吧。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "很|hen3",
+                  "忙|mang2",
+                  "明天|ming2 tian1",
+                  "再说|zai4 shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "ye2 ye5 , wo3/xian4 zai4/hen3/mang2 , ming2 tian1/zai4 shuo1/ba5 .",
+                "de": "Opa, ich habe gerade viel zu tun, reden wir morgen.",
+                "why": "Opa ist aufgeregt, Lena nimmt sich Zeit für ihn."
+              },
+              {
+                "zh": "爷爷，您又把手机摔坏了？",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "您|nin2",
+                  "又|you4",
+                  "把|ba3",
+                  "手机|shou3 ji1",
+                  "摔|shuai1",
+                  "坏|huai4",
+                  "了|le5"
+                ],
+                "spoken": "ye2 ye5 , nin2/you4/ba2/shou3 ji1/shuai1/huai4/le5 ?",
+                "de": "Opa, haben Sie das Handy schon wieder fallen lassen?",
+                "why": "Opa hat nichts von einem kaputten Handy gesagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-03",
+          "who": "yeye",
+          "zh": "我收到一条短信，里面有一个链接。我没多想，就点击了。",
+          "words": [
+            "我|wo3",
+            "收到|shou1 dao4",
+            "一|yi1",
+            "条|tiao2",
+            "短信|duan3 xin4",
+            "里面|li3 mian4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "链接|lian4 jie1",
+            "我|wo3",
+            "没|mei2",
+            "多|duo1",
+            "想|xiang3",
+            "就|jiu4",
+            "点击|dian3 ji1",
+            "了|le5"
+          ],
+          "spoken": "wo3/shou1 dao4/yi4/tiao2/duan3 xin4 , li3 mian5/you3/yi2/ge5/lian4 jie1 . wo3/mei2/duo1/xiang3 , jiu4/dian3 ji1/le5 .",
+          "de": "Ich habe eine SMS bekommen, darin war ein Link. Ohne nachzudenken habe ich draufgeklickt.",
+          "lit": "Ich habe eine SMS bekommen, darin ist ein Link. Ich habe nicht viel gedacht und gleich geklickt."
+        },
+        {
+          "id": "h6-cv12-04",
+          "who": "lena",
+          "zh": "您点击以后，手机上出现了什么？",
+          "words": [
+            "您|nin2",
+            "点击|dian3 ji1",
+            "以后|yi3 hou4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "出现|chu1 xian4",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "nin2/dian3 ji1/yi3 hou4 , shou3 ji1/shang5/chu1 xian4/le5/shen2 me5 ?",
+          "de": "Und was ist nach dem Klicken auf dem Handy erschienen?",
+          "lit": "Nachdem Sie geklickt haben, was ist auf dem Handy erschienen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您快把手机扔了吧！",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "快|kuai4",
+                  "把|ba3",
+                  "手机|shou3 ji1",
+                  "扔|reng1",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/kuai4/ba2/shou3 ji1/reng1/le5/ba5 !",
+                "de": "Dann werfen Sie das Handy schnell weg!",
+                "why": "Erst muss Lena wissen, was genau passiert ist."
+              },
+              {
+                "zh": "没关系，链接都是安全的。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "链接|lian4 jie1",
+                  "都|dou1",
+                  "是|shi4",
+                  "安全|an1 quan2",
+                  "的|de5"
+                ],
+                "spoken": "mei2 guan1 xi5 , lian4 jie1/dou1/shi4/an1 quan2/de5 .",
+                "de": "Keine Sorge, Links sind immer sicher.",
+                "why": "Fremde Links sind gerade nicht immer sicher."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-05",
+          "who": "yeye",
+          "zh": "浏览器自己打开了，上面有好多字，还有一个附件。我的眼镜不在身边，看不清楚。",
+          "words": [
+            "浏览器|liu2 lan3 qi4",
+            "自己|zi4 ji3",
+            "打开|da3 kai1",
+            "了|le5",
+            "上面|shang4 mian4",
+            "有|you3",
+            "好多|hao3 duo1",
+            "字|zi4",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "附件|fu4 jian4",
+            "我|wo3",
+            "的|de5",
+            "眼镜|yan3 jing4",
+            "不|bu4",
+            "在|zai4",
+            "身边|shen1 bian1",
+            "看|kan4",
+            "不|bu4",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "liu2 lan3 qi4/zi4 ji2/da3 kai1/le5 , shang4 mian5/you2/hao3 duo1/zi4 , hai2/you3/yi2/ge5/fu4 jian4 . wo3/de5/yan3 jing4/bu2/zai4/shen1 bian1 , kan4/bu4/qing1 chu5 .",
+          "de": "Der Browser ist von selbst aufgegangen, da steht viel Text, und es gibt einen Anhang. Meine Brille ist nicht hier, ich kann es nicht richtig lesen.",
+          "lit": "Der Browser hat sich selbst geöffnet, darauf sind sehr viele Zeichen, und es gibt noch einen Anhang. Meine Brille ist nicht bei mir, ich sehe es nicht deutlich."
+        },
+        {
+          "id": "h6-cv12-06",
+          "who": "lena",
+          "zh": "您先别再点了。短信是谁发的？这个号码您认识吗？",
+          "words": [
+            "您|nin2",
+            "先|xian1",
+            "别|bie2",
+            "再|zai4",
+            "点|dian3",
+            "了|le5",
+            "短信|duan3 xin4",
+            "是|shi4",
+            "谁|shei2",
+            "发|fa1",
+            "的|de5",
+            "这个|zhe4 ge5",
+            "号码|hao4 ma3",
+            "您|nin2",
+            "认识|ren4 shi5",
+            "吗|ma5"
+          ],
+          "spoken": "nin2/xian1/bie2/zai4/dian3/le5 . duan3 xin4/shi4/shei2/fa1/de5 ? zhe4 ge5/hao4 ma3/nin2/ren4 shi5/ma5 ?",
+          "de": "Klicken Sie erst einmal nichts mehr an. Wer hat die SMS geschickt? Kennen Sie die Nummer?",
+          "lit": "Klicken Sie erst nicht mehr. Wer hat die SMS geschickt? Kennen Sie diese Nummer?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您快把附件也打开看看。",
+                "words": [
+                  "您|nin2",
+                  "快|kuai4",
+                  "把|ba3",
+                  "附件|fu4 jian4",
+                  "也|ye3",
+                  "打开|da3 kai1",
+                  "看看|kan4 kan5"
+                ],
+                "spoken": "nin2/kuai4/ba3/fu4 jian4/ye2/da3 kai1/kan4 kan5 .",
+                "de": "Öffnen Sie schnell auch noch den Anhang.",
+                "why": "Solange unklar ist, woher der Link kommt, soll Opa nichts mehr öffnen."
+              },
+              {
+                "zh": "您把银行卡的号码告诉我，我帮您查一下。",
+                "words": [
+                  "您|nin2",
+                  "把|ba3",
+                  "银行卡|yin2 hang2 ka3",
+                  "的|de5",
+                  "号码|hao4 ma3",
+                  "告诉|gao4 su5",
+                  "我|wo3",
+                  "我|wo3",
+                  "帮|bang1",
+                  "您|nin2",
+                  "查|cha2",
+                  "一下|yi2 xia4"
+                ],
+                "spoken": "nin2/ba3/yin2 hang2 ka3/de5/hao4 ma3/gao4 su5/wo3 , wo3/bang1/nin2/cha2/yi2 xia4 .",
+                "de": "Sagen Sie mir Ihre Kartennummer, ich sehe für Sie nach.",
+                "why": "Nach einer Kartennummer fragen gerade Betrüger."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-07",
+          "who": "yeye",
+          "zh": "不认识。今天上午你们刚讲过，陌生的号码发的链接不能点。我这个人真马虎！",
+          "words": [
+            "不|bu4",
+            "认识|ren4 shi5",
+            "今天|jin1 tian1",
+            "上午|shang4 wu3",
+            "你们|ni3 men5",
+            "刚|gang1",
+            "讲|jiang3",
+            "过|guo5",
+            "陌生|mo4 sheng1",
+            "的|de5",
+            "号码|hao4 ma3",
+            "发|fa1",
+            "的|de5",
+            "链接|lian4 jie1",
+            "不|bu4",
+            "能|neng2",
+            "点|dian3",
+            "我|wo3",
+            "这个|zhe4 ge5",
+            "人|ren2",
+            "真|zhen1",
+            "马虎|ma3 hu5"
+          ],
+          "spoken": "bu2/ren4 shi5 . jin1 tian1/shang4 wu2/ni3 men5/gang1/jiang3/guo5 , mo4 sheng1/de5/hao4 ma3/fa1/de5/lian4 jie1/bu4/neng2/dian3 . wo3/zhe4 ge5/ren2/zhen1/ma3 hu5 !",
+          "de": "Nein. Heute Vormittag habt ihr doch gerade erklärt, dass man Links von fremden Nummern nicht anklickt. Ich bin so schusselig!",
+          "lit": "Ich kenne sie nicht. Heute Vormittag habt ihr gerade gesagt, Links, die fremde Nummern schicken, darf man nicht anklicken. Ich bin wirklich schusselig!"
+        },
+        {
+          "id": "h6-cv12-08",
+          "who": "lena",
+          "zh": "您先别怪自己。您能把短信里的字读给我听吗？",
+          "words": [
+            "您|nin2",
+            "先|xian1",
+            "别|bie2",
+            "怪|guai4",
+            "自己|zi4 ji3",
+            "您|nin2",
+            "能|neng2",
+            "把|ba3",
+            "短信|duan3 xin4",
+            "里|li3",
+            "的|de5",
+            "字|zi4",
+            "读|du2",
+            "给|gei3",
+            "我|wo3",
+            "听|ting1",
+            "吗|ma5"
+          ],
+          "spoken": "nin2/xian1/bie2/guai4/zi4 ji3 . nin2/neng2/ba2/duan3 xin4/li3/de5/zi4/du2/gei2/wo3/ting1/ma5 ?",
+          "de": "Machen Sie sich keine Vorwürfe. Können Sie mir vorlesen, was in der SMS steht?",
+          "lit": "Geben Sie sich zuerst nicht die Schuld. Können Sie mir die Zeichen in der SMS vorlesen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "是啊，您真的太马虎了。",
+                "words": [
+                  "是|shi4",
+                  "啊|a5",
+                  "您|nin2",
+                  "真|zhen1",
+                  "的|de5",
+                  "太|tai4",
+                  "马虎|ma3 hu5",
+                  "了|le5"
+                ],
+                "spoken": "shi4/a5 , nin2/zhen1/de5/tai4/ma3 hu5/le5 .",
+                "de": "Ja, Sie sind wirklich zu schusselig.",
+                "why": "Lena macht Opa keine Vorwürfe, sie will ihn beruhigen."
+              },
+              {
+                "zh": "您把手机给奶奶，让奶奶处理吧。",
+                "words": [
+                  "您|nin2",
+                  "把|ba3",
+                  "手机|shou3 ji1",
+                  "给|gei3",
+                  "奶奶|nai3 nai5",
+                  "让|rang4",
+                  "奶奶|nai3 nai5",
+                  "处理|chu3 li3",
+                  "吧|ba5"
+                ],
+                "spoken": "nin2/ba2/shou3 ji1/gei2/nai3 nai5 , rang4/nai3 nai5/chu2 li3/ba5 .",
+                "de": "Geben Sie das Handy Oma, sie soll sich darum kümmern.",
+                "why": "Lena will selbst herausfinden, was in der SMS steht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-09",
+          "who": "yeye",
+          "zh": "我读啊：这是手机课第一次的文档，请大家回家练习。下面还画了一朵小花。",
+          "words": [
+            "我|wo3",
+            "读|du2",
+            "啊|a5",
+            "这|zhe4",
+            "是|shi4",
+            "手机|shou3 ji1",
+            "课|ke4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "的|de5",
+            "文档|wen2 dang4",
+            "请|qing3",
+            "大家|da4 jia1",
+            "回|hui2",
+            "家|jia1",
+            "练习|lian4 xi2",
+            "下面|xia4 mian4",
+            "还|hai2",
+            "画|hua4",
+            "了|le5",
+            "一|yi1",
+            "朵|duo3",
+            "小|xiao3",
+            "花|hua1"
+          ],
+          "spoken": "wo3/du2/a5 : zhe4/shi4/shou3 ji1/ke4/di4/yi1/ci4/de5/wen2 dang4 , qing3/da4 jia1/hui2/jia1/lian4 xi2 . xia4 mian5/hai2/hua4/le5/yi4/duo2/xiao3/hua1 .",
+          "de": "Ich lese: Das sind die Unterlagen zur ersten Stunde des Handykurses, bitte übt zu Hause. Darunter ist noch eine kleine Blume gemalt.",
+          "lit": "Ich lese: Dies ist das Dokument des ersten Mals des Handyunterrichts, bitte alle zu Hause üben. Darunter ist noch eine kleine Blume gemalt."
+        },
+        {
+          "id": "h6-cv12-10",
+          "who": "lena",
+          "zh": "手机课的文档？还有小花？欣怡就在我旁边，我问问她。",
+          "words": [
+            "手机|shou3 ji1",
+            "课|ke4",
+            "的|de5",
+            "文档|wen2 dang4",
+            "还|hai2",
+            "有|you3",
+            "小|xiao3",
+            "花|hua1",
+            "欣怡|xin1 yi2",
+            "就|jiu4",
+            "在|zai4",
+            "我|wo3",
+            "旁边|pang2 bian1",
+            "我|wo3",
+            "问问|wen4 wen5",
+            "她|ta1"
+          ],
+          "spoken": "shou3 ji1/ke4/de5/wen2 dang4 ? hai2/you2/xiao3/hua1 ? xin1 yi2/jiu4/zai4/wo3/pang2 bian1 , wo3/wen4 wen5/ta1 .",
+          "de": "Unterlagen zum Handykurs? Und eine kleine Blume? Xinyi sitzt gerade neben mir, ich frage sie mal.",
+          "lit": "Das Dokument des Handyunterrichts? Und noch eine kleine Blume? Xinyi ist gerade neben mir, ich frage sie.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那一定是骗子，您快报警！",
+                "words": [
+                  "那|na4",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "骗子|pian4 zi5",
+                  "您|nin2",
+                  "快|kuai4",
+                  "报警|bao4 jing3"
+                ],
+                "spoken": "na4/yi2 ding4/shi4/pian4 zi5 , nin2/kuai4/bao4 jing3 !",
+                "de": "Dann ist es bestimmt ein Betrüger, rufen Sie schnell die Polizei!",
+                "why": "Der Text klingt eher nach dem Kurs, Lena fragt erst nach."
+              },
+              {
+                "zh": "小花是什么意思？我也不知道。",
+                "words": [
+                  "小|xiao3",
+                  "花|hua1",
+                  "是|shi4",
+                  "什么|shen2 me5",
+                  "意思|yi4 si5",
+                  "我|wo3",
+                  "也|ye3",
+                  "不|bu4",
+                  "知道|zhi1 dao4"
+                ],
+                "spoken": "xiao3/hua1/shi4/shen2 me5/yi4 si5 ? wo2/ye3/bu4/zhi1 dao4 .",
+                "de": "Was soll die Blume? Keine Ahnung.",
+                "why": "Lena weiß, wen sie fragen kann: Xinyi sitzt neben ihr."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-11",
+          "who": "xinyi",
+          "zh": "爷爷，那条短信是我发的！我用的是活动中心的手机，所以号码你不认识。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "那|na4",
+            "条|tiao2",
+            "短信|duan3 xin4",
+            "是|shi4",
+            "我|wo3",
+            "发|fa1",
+            "的|de5",
+            "我|wo3",
+            "用|yong4",
+            "的|de5",
+            "是|shi4",
+            "活动|huo2 dong4",
+            "中心|zhong1 xin1",
+            "的|de5",
+            "手机|shou3 ji1",
+            "所以|suo3 yi3",
+            "号码|hao4 ma3",
+            "你|ni3",
+            "不|bu4",
+            "认识|ren4 shi5"
+          ],
+          "spoken": "ye2 ye5 , na4/tiao2/duan3 xin4/shi4/wo3/fa1/de5 ! wo3/yong4/de5/shi4/huo2 dong4/zhong1 xin1/de5/shou3 ji1 , suo2 yi3/hao4 ma2/ni3/bu2/ren4 shi5 .",
+          "de": "Opa, die SMS war von mir! Ich habe sie mit dem Handy des Zentrums geschickt, darum kennst du die Nummer nicht.",
+          "lit": "Opa, diese SMS habe ich geschickt! Ich habe das Handy des Aktivitätenzentrums benutzt, darum kennst du die Nummer nicht."
+        },
+        {
+          "id": "h6-cv12-12",
+          "who": "yeye",
+          "zh": "好你个欣怡！把你爷爷吓得饭都没吃好。",
+          "words": [
+            "好|hao3",
+            "你|ni3",
+            "个|ge4",
+            "欣怡|xin1 yi2",
+            "把|ba3",
+            "你|ni3",
+            "爷爷|ye2 ye5",
+            "吓|xia4",
+            "得|de5",
+            "饭|fan4",
+            "都|dou1",
+            "没|mei2",
+            "吃|chi1",
+            "好|hao3"
+          ],
+          "spoken": "hao2/ni3/ge4/xin1 yi2 ! ba2/ni3/ye2 ye5/xia4/de5/fan4/dou1/mei2/chi1/hao3 .",
+          "de": "Na, du bist mir eine, Xinyi! Deinem Opa ist vor Schreck das Abendessen im Hals stecken geblieben.",
+          "lit": "Du, Xinyi! Du hast deinen Opa so erschreckt, dass er nicht einmal richtig gegessen hat."
+        },
+        {
+          "id": "h6-cv12-13",
+          "who": "xinyi",
+          "zh": "对不起，爷爷。我应该先在课上告诉大家，短信会从中心的号码发。",
+          "words": [
+            "对不起|dui4 bu5 qi3",
+            "爷爷|ye2 ye5",
+            "我|wo3",
+            "应该|ying1 gai1",
+            "先|xian1",
+            "在|zai4",
+            "课|ke4",
+            "上|shang4",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "短信|duan3 xin4",
+            "会|hui4",
+            "从中|cong2 zhong1",
+            "心|xin1",
+            "的|de5",
+            "号码|hao4 ma3",
+            "发|fa1"
+          ],
+          "spoken": "dui4 bu5 qi3 , ye2 ye5 . wo3/ying1 gai1/xian1/zai4/ke4/shang4/gao4 su5/da4 jia1 , duan3 xin4/hui4/cong2 zhong1/xin1/de5/hao4 ma3/fa1 .",
+          "de": "Entschuldige, Opa. Ich hätte in der Stunde sagen sollen, dass die SMS von der Nummer des Zentrums kommt.",
+          "lit": "Entschuldigung, Opa. Ich hätte zuerst im Unterricht allen sagen sollen, dass die SMS von der Nummer des Zentrums geschickt wird."
+        },
+        {
+          "id": "h6-cv12-14",
+          "who": "lena",
+          "zh": "爷爷，您今天做得很好。您记住了那条规矩：不懂就问，问了再做。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "今天|jin1 tian1",
+            "做|zuo4",
+            "得|de5",
+            "很|hen3",
+            "好|hao3",
+            "您|nin2",
+            "记|ji4",
+            "住|zhu4",
+            "了|le5",
+            "那|na4",
+            "条|tiao2",
+            "规矩|gui1 ju5",
+            "不|bu4",
+            "懂|dong3",
+            "就|jiu4",
+            "问|wen4",
+            "问|wen4",
+            "了|le5",
+            "再|zai4",
+            "做|zuo4"
+          ],
+          "spoken": "ye2 ye5 , nin2/jin1 tian1/zuo4/de5/hen2/hao3 . nin2/ji4/zhu4/le5/na4/tiao2/gui1 ju5 : bu4/dong3/jiu4/wen4 , wen4/le5/zai4/zuo4 .",
+          "de": "Opa, Sie haben das heute gut gemacht. Sie haben sich an die Regel gehalten: Wenn man etwas nicht versteht, fragt man, und erst dann handelt man.",
+          "lit": "Opa, Sie haben es heute sehr gut gemacht. Sie haben diese Regel behalten: Wenn man nicht versteht, fragt man, erst gefragt, dann tun.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "爷爷，以后您别用手机了。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "以后|yi3 hou4",
+                  "您|nin2",
+                  "别|bie2",
+                  "用|yong4",
+                  "手机|shou3 ji1",
+                  "了|le5"
+                ],
+                "spoken": "ye2 ye5 , yi3 hou4/nin2/bie2/yong4/shou3 ji1/le5 .",
+                "de": "Opa, benutzen Sie künftig lieber kein Handy mehr.",
+                "why": "Opa soll das Handy gerade lernen; Lena lobt ihn."
+              },
+              {
+                "zh": "爷爷，这种事您不用告诉我们。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "事|shi4",
+                  "您|nin2",
+                  "不用|bu2 yong4",
+                  "告诉|gao4 su5",
+                  "我们|wo3 men5"
+                ],
+                "spoken": "ye2 ye5 , zhe4/zhong3/shi4/nin2/bu2 yong4/gao4 su5/wo3 men5 .",
+                "de": "Opa, so etwas müssen Sie uns nicht erzählen.",
+                "why": "Im Gegenteil: Nachfragen ist genau richtig."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-15",
+          "who": "yeye",
+          "zh": "可是我是先点了，才问的。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "是|shi4",
+            "先|xian1",
+            "点|dian3",
+            "了|le5",
+            "才|cai2",
+            "问|wen4",
+            "的|de5"
+          ],
+          "spoken": "ke3 shi4/wo3/shi4/xian1/dian3/le5 , cai2/wen4/de5 .",
+          "de": "Aber ich habe ja erst geklickt und dann gefragt.",
+          "lit": "Aber ich habe zuerst geklickt und erst dann gefragt."
+        },
+        {
+          "id": "h6-cv12-16",
+          "who": "lena",
+          "zh": "下次先问，再点击。不过这个链接没有问题，附件里是今天的文档，以便大家回家再看一遍。",
+          "words": [
+            "下|xia4",
+            "次|ci4",
+            "先|xian1",
+            "问|wen4",
+            "再|zai4",
+            "点击|dian3 ji1",
+            "不过|bu2 guo4",
+            "这个|zhe4 ge5",
+            "链接|lian4 jie1",
+            "没有|mei2 you3",
+            "问题|wen4 ti2",
+            "附件|fu4 jian4",
+            "里|li3",
+            "是|shi4",
+            "今天|jin1 tian1",
+            "的|de5",
+            "文档|wen2 dang4",
+            "以便|yi3 bian4",
+            "大家|da4 jia1",
+            "回|hui2",
+            "家|jia1",
+            "再|zai4",
+            "看|kan4",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "xia4/ci4/xian1/wen4 , zai4/dian3 ji1 . bu2 guo4/zhe4 ge5/lian4 jie1/mei2 you3/wen4 ti2 , fu4 jian4/li3/shi4/jin1 tian1/de5/wen2 dang4 , yi3 bian4/da4 jia1/hui2/jia1/zai4/kan4/yi2/bian4 .",
+          "de": "Nächstes Mal erst fragen, dann klicken. Aber dieser Link ist in Ordnung: Im Anhang sind die Unterlagen von heute, damit alle sie zu Hause noch einmal ansehen können.",
+          "lit": "Nächstes Mal zuerst fragen, dann klicken. Aber dieser Link hat kein Problem, im Anhang ist das Dokument von heute, damit alle es zu Hause noch einmal ansehen können.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这个链接很危险，您的手机已经坏了。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "链接|lian4 jie1",
+                  "很|hen3",
+                  "危险|wei1 xian3",
+                  "您|nin2",
+                  "的|de5",
+                  "手机|shou3 ji1",
+                  "已经|yi3 jing1",
+                  "坏|huai4",
+                  "了|le5"
+                ],
+                "spoken": "zhe4 ge5/lian4 jie1/hen3/wei1 xian3 , nin2/de5/shou3 ji1/yi3 jing1/huai4/le5 .",
+                "de": "Der Link ist gefährlich, Ihr Handy ist schon kaputt.",
+                "why": "Der Link kommt von Xinyi und ist harmlos."
+              },
+              {
+                "zh": "附件里是欣怡的照片。",
+                "words": [
+                  "附件|fu4 jian4",
+                  "里|li3",
+                  "是|shi4",
+                  "欣怡|xin1 yi2",
+                  "的|de5",
+                  "照片|zhao4 pian4"
+                ],
+                "spoken": "fu4 jian4/li3/shi4/xin1 yi2/de5/zhao4 pian4 .",
+                "de": "Im Anhang sind Fotos von Xinyi.",
+                "why": "Im Anhang sind die Kursunterlagen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-17",
+          "who": "yeye",
+          "zh": "那我怎么打开附件？我点了好几次，都打不开。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "怎么|zen3 me5",
+            "打开|da3 kai1",
+            "附件|fu4 jian4",
+            "我|wo3",
+            "点|dian3",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "次|ci4",
+            "都|dou1",
+            "打|da3",
+            "不|bu4",
+            "开|kai1"
+          ],
+          "spoken": "na4/wo2/zen3 me5/da3 kai1/fu4 jian4 ? wo2/dian3/le5/hao2/ji3/ci4 , dou1/da3/bu4/kai1 .",
+          "de": "Und wie öffne ich den Anhang? Ich habe ein paarmal geklickt, er geht nicht auf.",
+          "lit": "Wie öffne ich dann den Anhang? Ich habe etliche Male geklickt, er lässt sich nie öffnen."
+        },
+        {
+          "id": "h6-cv12-18",
+          "who": "xinyi",
+          "zh": "爷爷，你的手机现在没联网吧？你看看右上角。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "你|ni3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "现在|xian4 zai4",
+            "没|mei2",
+            "联网|lian2 wang3",
+            "吧|ba5",
+            "你|ni3",
+            "看看|kan4 kan5",
+            "右|you4",
+            "上|shang4",
+            "角|jiao3"
+          ],
+          "spoken": "ye2 ye5 , ni3/de5/shou3 ji1/xian4 zai4/mei2/lian2 wang3/ba5 ? ni3/kan4 kan5/you4/shang4/jiao3 .",
+          "de": "Opa, dein Handy ist gerade nicht mit dem Netz verbunden, oder? Schau mal oben rechts.",
+          "lit": "Opa, dein Handy ist jetzt nicht mit dem Netz verbunden, oder? Schau mal die rechte obere Ecke an."
+        },
+        {
+          "id": "h6-cv12-19",
+          "who": "yeye",
+          "zh": "哦，原来网没开！我回家以后就关了，怕花钱。好了，打开了。",
+          "words": [
+            "哦|o4",
+            "原来|yuan2 lai2",
+            "网|wang3",
+            "没|mei2",
+            "开|kai1",
+            "我|wo3",
+            "回|hui2",
+            "家|jia1",
+            "以后|yi3 hou4",
+            "就|jiu4",
+            "关|guan1",
+            "了|le5",
+            "怕|pa4",
+            "花|hua1",
+            "钱|qian2",
+            "好|hao3",
+            "了|le5",
+            "打开|da3 kai1",
+            "了|le5"
+          ],
+          "spoken": "o4 , yuan2 lai2/wang3/mei2/kai1 ! wo3/hui2/jia1/yi3 hou4/jiu4/guan1/le5 , pa4/hua1/qian2 . hao3/le5 , da3 kai1/le5 .",
+          "de": "Ach, das Netz ist ja aus! Ich habe es zu Hause abgeschaltet, weil ich Angst hatte, dass es Geld kostet. So, jetzt ist es auf.",
+          "lit": "Oh, das Netz ist also nicht an! Nach dem Heimkommen habe ich es ausgemacht, aus Angst, Geld auszugeben. Gut, es ist offen."
+        },
+        {
+          "id": "h6-cv12-20",
+          "who": "lena",
+          "zh": "太好了。文档第一页是怎么查询天气，第二页是怎么复制粘贴。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "文档|wen2 dang4",
+            "第|di4",
+            "一|yi1",
+            "页|ye4",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "查询|cha2 xun2",
+            "天气|tian1 qi4",
+            "第|di4",
+            "二|er4",
+            "页|ye4",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "复制|fu4 zhi4",
+            "粘贴|zhan1 tie1"
+          ],
+          "spoken": "tai4/hao3/le5 . wen2 dang4/di4/yi1/ye4/shi4/zen3 me5/cha2 xun2/tian1 qi4 , di4/er4/ye4/shi4/zen3 me5/fu4 zhi4/zhan1 tie1 .",
+          "de": "Prima. Auf der ersten Seite steht, wie man das Wetter abfragt, auf der zweiten, wie man kopiert und einfügt.",
+          "lit": "Sehr gut. Die erste Seite des Dokuments ist, wie man das Wetter abfragt, die zweite Seite ist, wie man kopiert und einfügt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了，现在您可以给骗子回短信了。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "现在|xian4 zai4",
+                  "您|nin2",
+                  "可以|ke3 yi3",
+                  "给|gei3",
+                  "骗子|pian4 zi5",
+                  "回|hui2",
+                  "短信|duan3 xin4",
+                  "了|le5"
+                ],
+                "spoken": "tai4/hao3/le5 , xian4 zai4/nin2/ke2 yi2/gei3/pian4 zi5/hui2/duan3 xin4/le5 .",
+                "de": "Prima, jetzt können Sie dem Betrüger antworten.",
+                "why": "Es gibt keinen Betrüger, die SMS kam von Xinyi."
+              },
+              {
+                "zh": "文档里什么都没有，您不用看。",
+                "words": [
+                  "文档|wen2 dang4",
+                  "里|li3",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "没有|mei2 you3",
+                  "您|nin2",
+                  "不用|bu2 yong4",
+                  "看|kan4"
+                ],
+                "spoken": "wen2 dang4/li3/shen2 me5/dou1/mei2 you3 , nin2/bu2 yong4/kan4 .",
+                "de": "In den Unterlagen steht nichts, Sie brauchen sie nicht anzusehen.",
+                "why": "Die Unterlagen sind zum Üben da."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-21",
+          "who": "yeye",
+          "zh": "看到了！我现在就把这个链接粘贴到家里的群里，让大家也学学。",
+          "words": [
+            "看|kan4",
+            "到|dao4",
+            "了|le5",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "把|ba3",
+            "这个|zhe4 ge5",
+            "链接|lian4 jie1",
+            "粘贴|zhan1 tie1",
+            "到|dao4",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "群|qun2",
+            "里|li3",
+            "让|rang4",
+            "大家|da4 jia1",
+            "也|ye3",
+            "学学|xue2 xue5"
+          ],
+          "spoken": "kan4/dao4/le5 ! wo3/xian4 zai4/jiu4/ba3/zhe4 ge5/lian4 jie1/zhan1 tie1/dao4/jia1/li5/de5/qun2/li3 , rang4/da4 jia1/ye3/xue2 xue5 .",
+          "de": "Ich sehe es! Ich füge den Link gleich in die Familiengruppe ein, dann lernen die anderen auch etwas.",
+          "lit": "Gesehen! Ich füge diesen Link jetzt gleich in die Gruppe der Familie ein, damit alle auch ein bisschen lernen."
+        },
+        {
+          "id": "h6-cv12-22",
+          "who": "xinyi",
+          "zh": "爷爷，别！大家会以为你的手机出了问题！",
+          "words": [
+            "爷爷|ye2 ye5",
+            "别|bie2",
+            "大家|da4 jia1",
+            "会|hui4",
+            "以为|yi3 wei2",
+            "你|ni3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "出|chu1",
+            "了|le5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "ye2 ye5 , bie2 ! da4 jia1/hui4/yi3 wei2/ni3/de5/shou3 ji1/chu1/le5/wen4 ti2 !",
+          "de": "Opa, nicht! Dann denken alle, mit deinem Handy stimmt etwas nicht!",
+          "lit": "Opa, nicht! Alle werden glauben, dein Handy hat ein Problem bekommen!"
+        },
+        {
+          "id": "h6-cv12-23",
+          "who": "lena",
+          "zh": "那您发的时候说一句：这是欣怡发的，不是骗子发的。",
+          "words": [
+            "那|na4",
+            "您|nin2",
+            "发|fa1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "这|zhe4",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "发|fa1",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "骗子|pian4 zi5",
+            "发|fa1",
+            "的|de5"
+          ],
+          "spoken": "na4/nin2/fa1/de5/shi2 hou5/shuo1/yi2/ju4 : zhe4/shi4/xin1 yi2/fa1/de5 , bu2/shi4/pian4 zi5/fa1/de5 .",
+          "de": "Dann schreiben Sie dazu: Das ist von Xinyi, nicht von einem Betrüger.",
+          "lit": "Dann sagen Sie beim Schicken einen Satz: Das hat Xinyi geschickt, nicht ein Betrüger.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您就什么都别说，直接发吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "就|jiu4",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "别|bie2",
+                  "说|shuo1",
+                  "直接|zhi2 jie1",
+                  "发|fa1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/jiu4/shen2 me5/dou1/bie2/shuo1 , zhi2 jie1/fa1/ba5 .",
+                "de": "Dann sagen Sie gar nichts und schicken ihn einfach.",
+                "why": "Ohne Erklärung erschrecken die anderen genauso wie Opa."
+              },
+              {
+                "zh": "那您先给每个人打电话，问能不能发。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "先|xian1",
+                  "给|gei3",
+                  "每|mei3",
+                  "个人|ge4 ren2",
+                  "打电话|da3 dian4 hua4",
+                  "问|wen4",
+                  "能|neng2",
+                  "不|bu4",
+                  "能|neng2",
+                  "发|fa1"
+                ],
+                "spoken": "na4/nin2/xian1/gei2/mei3/ge4 ren2/da3 dian4 hua4 , wen4/neng2/bu5/neng2/fa1 .",
+                "de": "Dann rufen Sie erst jeden an und fragen, ob Sie ihn schicken dürfen.",
+                "why": "Ein kurzer Satz dazu genügt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv12-24",
+          "who": "yeye",
+          "zh": "好！要是他们也吓了一跳，就怪到欣怡头上！",
+          "words": [
+            "好|hao3",
+            "要是|yao4 shi5",
+            "他们|ta1 men5",
+            "也|ye3",
+            "吓|xia4",
+            "了|le5",
+            "一|yi1",
+            "跳|tiao4",
+            "就|jiu4",
+            "怪|guai4",
+            "到|dao4",
+            "欣怡|xin1 yi2",
+            "头|tou2",
+            "上|shang4"
+          ],
+          "spoken": "hao3 ! yao4 shi5/ta1 men5/ye3/xia4/le5/yi2/tiao4 , jiu4/guai4/dao4/xin1 yi2/tou2/shang4 !",
+          "de": "Gut! Und wenn sie sich auch erschrecken, ist Xinyi schuld!",
+          "lit": "Gut! Wenn sie auch einen Schreck bekommen, dann schiebe ich es Xinyi auf den Kopf!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-cv12-01",
+          "at": "h6-cv12-03",
+          "q": {
+            "id": "h6-cv12-q1",
+            "zh": "爷爷为什么给丽娜打电话？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "为什么|wei4 shen2 me5",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "打电话|da3 dian4 hua4"
+            ],
+            "spoken": "ye2 ye5/wei4 shen2 me5/gei3/li4 na4/da3 dian4 hua4 ?",
+            "de": "Warum ruft Opa Lena an?"
+          },
+          "options": [
+            {
+              "id": "h6-cv12-q1a",
+              "zh": "他点击了短信里的一个链接，很担心。",
+              "words": [
+                "他|ta1",
+                "点击|dian3 ji1",
+                "了|le5",
+                "短信|duan3 xin4",
+                "里|li3",
+                "的|de5",
+                "一|yi1",
+                "个|ge4",
+                "链接|lian4 jie1",
+                "很|hen3",
+                "担心|dan1 xin1"
+              ],
+              "spoken": "ta1/dian3 ji1/le5/duan3 xin4/li3/de5/yi2/ge5/lian4 jie1 , hen3/dan1 xin1 .",
+              "de": "Er hat auf einen Link in einer SMS geklickt und macht sich Sorgen."
+            },
+            {
+              "id": "h6-cv12-q1b",
+              "zh": "他的新手机打不开了。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "新|xin1",
+                "手机|shou3 ji1",
+                "打|da3",
+                "不|bu4",
+                "开|kai1",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/xin1/shou3 ji1/da3/bu4/kai1/le5 .",
+              "de": "Sein neues Handy lässt sich nicht einschalten."
+            },
+            {
+              "id": "h6-cv12-q1c",
+              "zh": "他想问下个星期天几点上课。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "问|wen4",
+                "下|xia4",
+                "个|ge4",
+                "星期天|xing1 qi1 tian1",
+                "几|ji3",
+                "点|dian3",
+                "上课|shang4 ke4"
+              ],
+              "spoken": "ta1/xiang3/wen4/xia4/ge5/xing1 qi1 tian1/ji2/dian3/shang4 ke4 .",
+              "de": "Er will wissen, wann nächsten Sonntag der Unterricht beginnt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kann Opa nicht lesen, was im Browser steht?",
+          "options": [
+            "Seine Brille ist nicht da.",
+            "Die Schrift ist auf Englisch.",
+            "Der Bildschirm ist kaputt."
+          ],
+          "answer": 0,
+          "at": "h6-cv12-05"
+        },
+        {
+          "q": "Was haben Lena und Xinyi heute im Kurs gesagt?",
+          "options": [
+            "Links von fremden Nummern soll man nicht anklicken.",
+            "Man soll jeden Link sofort öffnen.",
+            "Man soll SMS nie lesen."
+          ],
+          "answer": 0,
+          "at": "h6-cv12-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv12-08",
+          "at": "h6-cv12-09",
+          "q": {
+            "id": "h6-cv12-q2",
+            "zh": "短信里写了什么？",
+            "words": [
+              "短信|duan3 xin4",
+              "里|li3",
+              "写|xie3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "duan3 xin4/li2/xie3/le5/shen2 me5 ?",
+            "de": "Was steht in der SMS?"
+          },
+          "options": [
+            {
+              "id": "h6-cv12-q2a",
+              "zh": "手机课第一次的文档，请大家回家练习。",
+              "words": [
+                "手机|shou3 ji1",
+                "课|ke4",
+                "第|di4",
+                "一|yi1",
+                "次|ci4",
+                "的|de5",
+                "文档|wen2 dang4",
+                "请|qing3",
+                "大家|da4 jia1",
+                "回|hui2",
+                "家|jia1",
+                "练习|lian4 xi2"
+              ],
+              "spoken": "shou3 ji1/ke4/di4/yi1/ci4/de5/wen2 dang4 , qing3/da4 jia1/hui2/jia1/lian4 xi2 .",
+              "de": "Die Unterlagen zur ersten Kursstunde, bitte zu Hause üben."
+            },
+            {
+              "id": "h6-cv12-q2b",
+              "zh": "您中奖了，请把银行卡号发过来。",
+              "words": [
+                "您|nin2",
+                "中奖|zhong4 jiang3",
+                "了|le5",
+                "请|qing3",
+                "把|ba3",
+                "银行卡|yin2 hang2 ka3",
+                "号|hao4",
+                "发|fa1",
+                "过来|guo4 lai2"
+              ],
+              "spoken": "nin2/zhong4 jiang3/le5 , qing2/ba3/yin2 hang2 ka3/hao4/fa1/guo4 lai5 .",
+              "de": "Sie haben gewonnen, bitte schicken Sie Ihre Kartennummer."
+            },
+            {
+              "id": "h6-cv12-q2c",
+              "zh": "下个星期天不上课。",
+              "words": [
+                "下|xia4",
+                "个|ge4",
+                "星期天|xing1 qi1 tian1",
+                "不|bu4",
+                "上课|shang4 ke4"
+              ],
+              "spoken": "xia4/ge5/xing1 qi1 tian1/bu2/shang4 ke4 .",
+              "de": "Nächsten Sonntag fällt der Unterricht aus."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv12-11"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv12-10",
+          "at": "h6-cv12-11",
+          "q": {
+            "id": "h6-cv12-q3",
+            "zh": "为什么爷爷不认识那个号码？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "爷爷|ye2 ye5",
+              "不|bu4",
+              "认识|ren4 shi5",
+              "那个|na4 ge5",
+              "号码|hao4 ma3"
+            ],
+            "spoken": "wei4 shen2 me5/ye2 ye5/bu2/ren4 shi5/na4 ge5/hao4 ma3 ?",
+            "de": "Warum kennt Opa die Nummer nicht?"
+          },
+          "options": [
+            {
+              "id": "h6-cv12-q3a",
+              "zh": "欣怡是用活动中心的手机发的。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "是|shi4",
+                "用|yong4",
+                "活动|huo2 dong4",
+                "中心|zhong1 xin1",
+                "的|de5",
+                "手机|shou3 ji1",
+                "发|fa1",
+                "的|de5"
+              ],
+              "spoken": "xin1 yi2/shi4/yong4/huo2 dong4/zhong1 xin1/de5/shou3 ji1/fa1/de5 .",
+              "de": "Xinyi hat mit dem Handy des Zentrums geschickt."
+            },
+            {
+              "id": "h6-cv12-q3b",
+              "zh": "那是骗子的号码。",
+              "words": [
+                "那|na4",
+                "是|shi4",
+                "骗子|pian4 zi5",
+                "的|de5",
+                "号码|hao4 ma3"
+              ],
+              "spoken": "na4/shi4/pian4 zi5/de5/hao4 ma3 .",
+              "de": "Es ist die Nummer eines Betrügers."
+            },
+            {
+              "id": "h6-cv12-q3c",
+              "zh": "欣怡换了新的手机。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "换|huan4",
+                "了|le5",
+                "新|xin1",
+                "的|de5",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "xin1 yi2/huan4/le5/xin1/de5/shou3 ji1 .",
+              "de": "Xinyi hat ein neues Handy."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv12-16",
+          "gap": 17,
+          "wrong": [
+            "马虎|ma3 hu5",
+            "联网|lian2 wang3"
+          ]
+        },
+        {
+          "q": "Warum lässt sich der Anhang zuerst nicht öffnen?",
+          "options": [
+            "Opas Handy ist nicht mit dem Netz verbunden.",
+            "Der Anhang ist zu groß.",
+            "Xinyi hat den falschen Anhang geschickt."
+          ],
+          "answer": 0,
+          "at": "h6-cv12-19",
+          "from": "h6-cv12-17"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv12-20",
+          "at": "h6-cv12-21",
+          "q": {
+            "id": "h6-cv12-q4",
+            "zh": "爷爷想把链接发到哪儿？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "想|xiang3",
+              "把|ba3",
+              "链接|lian4 jie1",
+              "发|fa1",
+              "到|dao4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "ye2 ye5/xiang2/ba3/lian4 jie1/fa1/dao4/na3 r5 ?",
+            "de": "Wohin will Opa den Link schicken?"
+          },
+          "options": [
+            {
+              "id": "h6-cv12-q4a",
+              "zh": "家里的群里。",
+              "words": [
+                "家|jia1",
+                "里|li3",
+                "的|de5",
+                "群|qun2",
+                "里|li3"
+              ],
+              "spoken": "jia1/li5/de5/qun2/li3 .",
+              "de": "In die Familiengruppe."
+            },
+            {
+              "id": "h6-cv12-q4b",
+              "zh": "活动中心的手机上。",
+              "words": [
+                "活动|huo2 dong4",
+                "中心|zhong1 xin1",
+                "的|de5",
+                "手机|shou3 ji1",
+                "上|shang4"
+              ],
+              "spoken": "huo2 dong4/zhong1 xin1/de5/shou3 ji1/shang5 .",
+              "de": "An das Handy des Zentrums."
+            },
+            {
+              "id": "h6-cv12-q4c",
+              "zh": "银行。",
+              "words": [
+                "银行|yin2 hang2"
+              ],
+              "spoken": "yin2 hang2 .",
+              "de": "An die Bank."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv12-02",
+            "h6-cv12-08",
+            "h6-cv12-14"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "链接|lian4 jie1",
+            "附件|fu4 jian4",
+            "马虎|ma3 hu5",
+            "粘贴|zhan1 tie1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

@@ -452,6 +452,55 @@
         "规模|gui1 mo2",
         "规定|gui1 ding4"
       ]
+    },
+    "国产|guo2 chan3": {
+      "wrong": [
+        "产品|chan3 pin3",
+        "国际|guo2 ji4",
+        "生产|sheng1 chan3"
+      ]
+    },
+    "联网|lian2 wang3": {
+      "wrong": [
+        "联系|lian2 xi4",
+        "网球|wang3 qiu2",
+        "网页|wang3 ye4"
+      ]
+    },
+    "实时|shi2 shi2": {
+      "wrong": [
+        "实际|shi2 ji4",
+        "及时|ji2 shi2",
+        "时间|shi2 jian1"
+      ]
+    },
+    "多媒体|duo1 mei2 ti3": {
+      "wrong": [
+        "媒体|mei2 ti3",
+        "多数|duo1 shu4",
+        "体育|ti3 yu4"
+      ]
+    },
+    "飞速|fei1 su4": {
+      "wrong": [
+        "飞机|fei1 ji1",
+        "速度|su4 du4",
+        "起飞|qi3 fei1"
+      ]
+    },
+    "数字化|shu4 zi4 hua4": {
+      "wrong": [
+        "数字|shu4 zi4",
+        "变化|bian4 hua4",
+        "数学|shu4 xue2"
+      ]
+    },
+    "钟头|zhong1 tou2": {
+      "wrong": [
+        "闹钟|nao4 zhong1",
+        "头发|tou2 fa5",
+        "分钟|fen1 zhong1"
+      ]
     }
   }
 }

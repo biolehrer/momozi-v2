@@ -15827,6 +15827,1488 @@
           "after": "h6-st11"
         }
       ]
+    },
+    {
+      "id": "h6-u12",
+      "title": "Opa und die KI",
+      "icon": "robot",
+      "goal": "Du lernst, über Handys, das Netz und künstliche Intelligenz zu sprechen, Geräte zu vergleichen und vor Betrug zu warnen.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h6-l55",
+          "title": "Ein neues Handy",
+          "goal": "Du kannst Geräte vergleichen, nach Modell, Leistung und Speicher fragen und eine Störung beschreiben.",
+          "scene": "Opas altes Handy ist kaputt. Im Laden vergleicht er Modelle wie früher Fahrräder.",
+          "kind": "neu",
+          "words": [
+            "新款|xin1 kuan3",
+            "型号|xing2 hao4",
+            "性能|xing4 neng2",
+            "国产|guo2 chan3",
+            "性价比|xing4 jia4 bi3",
+            "容量|rong2 liang4",
+            "存储|cun2 chu3",
+            "启动|qi3 dong4",
+            "运行|yun4 xing2",
+            "故障|gu4 zhang4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l55-s01",
+            "h6-l55-s02",
+            "h6-l55-s03",
+            "h6-l55-s04",
+            "h6-l55-s05",
+            "h6-l55-s06",
+            "h6-l55-s09",
+            "h6-l55-s11",
+            "h6-l55-s12",
+            "h6-l55-s13",
+            "h6-l55-s14",
+            "h6-l55-s15",
+            "h6-l55-s19",
+            "h6-l55-s20",
+            "h6-l55-s21",
+            "h6-l55-s22",
+            "h6-l55-s23",
+            "h6-l55-s24",
+            "h6-l55-s27",
+            "h6-l55-s28",
+            "h6-l55-s29",
+            "h6-l55-s30",
+            "h6-l55-s31",
+            "h6-l55-s32",
+            "h6-l55-s36",
+            "h6-l55-s37",
+            "h6-l55-s38",
+            "h6-l55-s39",
+            "h6-l55-s40",
+            "h6-l55-s10",
+            "h6-l55-s43",
+            "h6-l55-s44",
+            "h6-l55-s45",
+            "h6-l55-s46"
+          ],
+          "practice": [
+            "h6-l55-s07",
+            "h6-l55-s08",
+            "h6-l55-s41",
+            "h6-l55-s16",
+            "h6-l55-s17",
+            "h6-l55-s18",
+            "h6-l55-s25",
+            "h6-l55-s26",
+            "h6-l55-s42",
+            "h6-l55-s33",
+            "h6-l55-s34",
+            "h6-l55-s35"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l55-b01",
+            "h6-l55-b02",
+            "h6-l55-b03",
+            "h6-l55-b04",
+            "h6-l55-b05",
+            "h6-l55-b06",
+            "h6-l55-b07",
+            "h6-l55-b08",
+            "h6-l55-b09",
+            "h6-l55-b10",
+            "h6-l55-b11",
+            "h6-l55-b23",
+            "h6-l55-b12",
+            "h6-l55-b13",
+            "h6-l55-b14",
+            "h6-l55-b15",
+            "h6-l55-b16",
+            "h6-l55-b17",
+            "h6-l55-b18",
+            "h6-l55-b19",
+            "h6-l55-b20",
+            "h6-l55-b21",
+            "h6-l55-b22",
+            "h6-l55-b24"
+          ],
+          "write": [
+            "启动|qi3 dong4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l55-s05",
+              "gap": 6,
+              "wrong": [
+                "新款|xin1 kuan3",
+                "价格|jia4 ge2"
+              ]
+            },
+            {
+              "s": "h6-l55-s22",
+              "gap": 13,
+              "wrong": [
+                "型号|xing2 hao4",
+                "性能|xing4 neng2"
+              ]
+            },
+            {
+              "s": "h6-l55-s33",
+              "gap": 5,
+              "wrong": [
+                "容量|rong2 liang4",
+                "性价比|xing4 jia4 bi3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "新款|xin1 kuan3",
+                "型号|xing2 hao4"
+              ],
+              "sentences": [
+                "h6-l55-s01",
+                "h6-l55-s02",
+                "h6-l55-s03",
+                "h6-l55-s04",
+                "h6-l55-s05",
+                "h6-l55-s06"
+              ],
+              "practice": [
+                "h6-l55-s07",
+                "h6-l55-s08",
+                "h6-l55-s41"
+              ]
+            },
+            {
+              "words": [
+                "性能|xing4 neng2",
+                "国产|guo2 chan3",
+                "性价比|xing4 jia4 bi3"
+              ],
+              "sentences": [
+                "h6-l55-s09",
+                "h6-l55-s11",
+                "h6-l55-s12",
+                "h6-l55-s13",
+                "h6-l55-s14",
+                "h6-l55-s15"
+              ],
+              "practice": [
+                "h6-l55-s16",
+                "h6-l55-s17",
+                "h6-l55-s18"
+              ]
+            },
+            {
+              "words": [
+                "容量|rong2 liang4",
+                "存储|cun2 chu3"
+              ],
+              "sentences": [
+                "h6-l55-s19",
+                "h6-l55-s20",
+                "h6-l55-s21",
+                "h6-l55-s22",
+                "h6-l55-s23",
+                "h6-l55-s24"
+              ],
+              "practice": [
+                "h6-l55-s25",
+                "h6-l55-s26",
+                "h6-l55-s42"
+              ]
+            },
+            {
+              "words": [
+                "启动|qi3 dong4",
+                "运行|yun4 xing2",
+                "故障|gu4 zhang4"
+              ],
+              "sentences": [
+                "h6-l55-s27",
+                "h6-l55-s28",
+                "h6-l55-s29",
+                "h6-l55-s30",
+                "h6-l55-s31",
+                "h6-l55-s32"
+              ],
+              "practice": [
+                "h6-l55-s33",
+                "h6-l55-s34",
+                "h6-l55-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l55-s36",
+                "h6-l55-s37",
+                "h6-l55-s38",
+                "h6-l55-s39",
+                "h6-l55-s40"
+              ],
+              "fresh": [
+                "h6-l55-b01",
+                "h6-l55-b02",
+                "h6-l55-b03",
+                "h6-l55-b04",
+                "h6-l55-b05",
+                "h6-l55-b06",
+                "h6-l55-b07",
+                "h6-l55-b08",
+                "h6-l55-b09",
+                "h6-l55-b10",
+                "h6-l55-b11",
+                "h6-l55-b23"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l55-s10",
+                "h6-l55-s43",
+                "h6-l55-s44",
+                "h6-l55-s45",
+                "h6-l55-s46"
+              ],
+              "fresh": [
+                "h6-l55-b12",
+                "h6-l55-b13",
+                "h6-l55-b14",
+                "h6-l55-b15",
+                "h6-l55-b16",
+                "h6-l55-b17",
+                "h6-l55-b18",
+                "h6-l55-b19",
+                "h6-l55-b20",
+                "h6-l55-b21",
+                "h6-l55-b22",
+                "h6-l55-b24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st48",
+          "title": "Handykurs für Ältere",
+          "goal": "Du liest den Aushang des Nachbarschaftszentrums und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l56",
+          "title": "Die erste Stunde",
+          "goal": "Du kannst erklären, wie man online geht, Links öffnet, etwas nachschlägt und Dateien verschickt, und 以便 nutzen.",
+          "scene": "Erster Kurssonntag: Zwölf Ältere lernen, ins Netz zu gehen, Links zu öffnen und Dateien zu schicken.",
+          "kind": "neu",
+          "words": [
+            "联网|lian2 wang3",
+            "网|wang3",
+            "马虎|ma3 hu5",
+            "点击|dian3 ji1",
+            "链接|lian4 jie1",
+            "浏览器|liu2 lan3 qi4",
+            "查询|cha2 xun2",
+            "以便|yi3 bian4",
+            "文档|wen2 dang4",
+            "附件|fu4 jian4",
+            "粘贴|zhan1 tie1"
+          ],
+          "extra": [
+            "赵|zhao4"
+          ],
+          "grammar": [
+            "h6-g220"
+          ],
+          "sentences": [
+            "h6-l56-s01",
+            "h6-l56-s02",
+            "h6-l56-s03",
+            "h6-l56-s04",
+            "h6-l56-s05",
+            "h6-l56-s06",
+            "h6-l56-s10",
+            "h6-l56-s11",
+            "h6-l56-s12",
+            "h6-l56-s13",
+            "h6-l56-s14",
+            "h6-l56-s19",
+            "h6-l56-s20",
+            "h6-l56-s21",
+            "h6-l56-s22",
+            "h6-l56-s23",
+            "h6-l56-s24",
+            "h6-l56-s28",
+            "h6-l56-s29",
+            "h6-l56-s30",
+            "h6-l56-s31",
+            "h6-l56-s32",
+            "h6-l56-s33",
+            "h6-l56-s37",
+            "h6-l56-s38",
+            "h6-l56-s39",
+            "h6-l56-s40",
+            "h6-l56-s45",
+            "h6-l56-s41",
+            "h6-l56-s42",
+            "h6-l56-s43",
+            "h6-l56-s44",
+            "h6-l56-s46"
+          ],
+          "practice": [
+            "h6-l56-s07",
+            "h6-l56-s08",
+            "h6-l56-s09",
+            "h6-l56-s15",
+            "h6-l56-s16",
+            "h6-l56-s17",
+            "h6-l56-s18",
+            "h6-l56-s25",
+            "h6-l56-s26",
+            "h6-l56-s27",
+            "h6-l56-s34",
+            "h6-l56-s35",
+            "h6-l56-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l56-b01",
+            "h6-l56-b02",
+            "h6-l56-b03",
+            "h6-l56-b04",
+            "h6-l56-b05",
+            "h6-l56-b06",
+            "h6-l56-b07",
+            "h6-l56-b08",
+            "h6-l56-b09",
+            "h6-l56-b10",
+            "h6-l56-b11",
+            "h6-l56-b12",
+            "h6-l56-b13",
+            "h6-l56-b14",
+            "h6-l56-b15",
+            "h6-l56-b16",
+            "h6-l56-b17",
+            "h6-l56-b18",
+            "h6-l56-b19",
+            "h6-l56-b20",
+            "h6-l56-b21",
+            "h6-l56-b22",
+            "h6-l56-b23",
+            "h6-l56-b24"
+          ],
+          "drills": [
+            {
+              "s": "h6-l56-s11",
+              "gap": 9,
+              "wrong": [
+                "网|wang3",
+                "马虎|ma3 hu5"
+              ]
+            },
+            {
+              "s": "h6-l56-s21",
+              "gap": 4,
+              "wrong": [
+                "点击|dian3 ji1",
+                "联网|lian2 wang3"
+              ]
+            },
+            {
+              "s": "h6-l56-s35",
+              "gap": 1,
+              "wrong": [
+                "链接|lian4 jie1",
+                "浏览器|liu2 lan3 qi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "联网|lian2 wang3",
+                "网|wang3",
+                "马虎|ma3 hu5"
+              ],
+              "extra": [
+                "赵|zhao4"
+              ],
+              "sentences": [
+                "h6-l56-s01",
+                "h6-l56-s02",
+                "h6-l56-s03",
+                "h6-l56-s04",
+                "h6-l56-s05",
+                "h6-l56-s06"
+              ],
+              "practice": [
+                "h6-l56-s07",
+                "h6-l56-s08",
+                "h6-l56-s09"
+              ]
+            },
+            {
+              "words": [
+                "点击|dian3 ji1",
+                "链接|lian4 jie1",
+                "浏览器|liu2 lan3 qi4"
+              ],
+              "sentences": [
+                "h6-l56-s10",
+                "h6-l56-s11",
+                "h6-l56-s12",
+                "h6-l56-s13",
+                "h6-l56-s14"
+              ],
+              "practice": [
+                "h6-l56-s15",
+                "h6-l56-s16",
+                "h6-l56-s17",
+                "h6-l56-s18"
+              ]
+            },
+            {
+              "words": [
+                "查询|cha2 xun2",
+                "以便|yi3 bian4"
+              ],
+              "grammar": [
+                "h6-g220"
+              ],
+              "sentences": [
+                "h6-l56-s19",
+                "h6-l56-s20",
+                "h6-l56-s21",
+                "h6-l56-s22",
+                "h6-l56-s23",
+                "h6-l56-s24"
+              ],
+              "practice": [
+                "h6-l56-s25",
+                "h6-l56-s26",
+                "h6-l56-s27"
+              ]
+            },
+            {
+              "words": [
+                "文档|wen2 dang4",
+                "附件|fu4 jian4",
+                "粘贴|zhan1 tie1"
+              ],
+              "sentences": [
+                "h6-l56-s28",
+                "h6-l56-s29",
+                "h6-l56-s30",
+                "h6-l56-s31",
+                "h6-l56-s32",
+                "h6-l56-s33"
+              ],
+              "practice": [
+                "h6-l56-s34",
+                "h6-l56-s35",
+                "h6-l56-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l56-s37",
+                "h6-l56-s38",
+                "h6-l56-s39",
+                "h6-l56-s40",
+                "h6-l56-s45"
+              ],
+              "fresh": [
+                "h6-l56-b01",
+                "h6-l56-b02",
+                "h6-l56-b03",
+                "h6-l56-b04",
+                "h6-l56-b05",
+                "h6-l56-b06",
+                "h6-l56-b07",
+                "h6-l56-b08",
+                "h6-l56-b09",
+                "h6-l56-b10",
+                "h6-l56-b11",
+                "h6-l56-b12"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l56-s41",
+                "h6-l56-s42",
+                "h6-l56-s43",
+                "h6-l56-s44",
+                "h6-l56-s46"
+              ],
+              "fresh": [
+                "h6-l56-b13",
+                "h6-l56-b14",
+                "h6-l56-b15",
+                "h6-l56-b16",
+                "h6-l56-b17",
+                "h6-l56-b18",
+                "h6-l56-b19",
+                "h6-l56-b20",
+                "h6-l56-b21",
+                "h6-l56-b22",
+                "h6-l56-b23",
+                "h6-l56-b24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-cv12",
+          "title": "Ich habe geklickt",
+          "goal": "Du spielst Lena, beruhigst Opa am Telefon und findest heraus, woher der Link kommt.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l57",
+          "title": "Fotos und Wege",
+          "goal": "Du kannst erklären, wie man Fotos scannt, verkleinert, verschickt und ausdruckt und seinen Standort teilt.",
+          "scene": "Zweiter Kurssonntag: Opa scannt alte Fotos und teilt mit Oma, wo er gerade ist.",
+          "kind": "neu",
+          "words": [
+            "扫描|sao3 miao2",
+            "图像|tu2 xiang4",
+            "压缩|ya1 suo1",
+            "传输|chuan2 shu1",
+            "转换|zhuan3 huan4",
+            "输出|shu1 chu1",
+            "多媒体|duo1 mei2 ti3",
+            "实时|shi2 shi2",
+            "定位|ding4 wei4",
+            "精准|jing1 zhun3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l57-s01",
+            "h6-l57-s02",
+            "h6-l57-s03",
+            "h6-l57-s04",
+            "h6-l57-s05",
+            "h6-l57-s06",
+            "h6-l57-s10",
+            "h6-l57-s11",
+            "h6-l57-s12",
+            "h6-l57-s13",
+            "h6-l57-s14",
+            "h6-l57-s18",
+            "h6-l57-s19",
+            "h6-l57-s20",
+            "h6-l57-s21",
+            "h6-l57-s22",
+            "h6-l57-s27",
+            "h6-l57-s28",
+            "h6-l57-s29",
+            "h6-l57-s30",
+            "h6-l57-s31",
+            "h6-l57-s36",
+            "h6-l57-s37",
+            "h6-l57-s38",
+            "h6-l57-s39",
+            "h6-l57-s44",
+            "h6-l57-s40",
+            "h6-l57-s41",
+            "h6-l57-s42",
+            "h6-l57-s43",
+            "h6-l57-s45"
+          ],
+          "practice": [
+            "h6-l57-s07",
+            "h6-l57-s08",
+            "h6-l57-s09",
+            "h6-l57-s15",
+            "h6-l57-s16",
+            "h6-l57-s17",
+            "h6-l57-s23",
+            "h6-l57-s24",
+            "h6-l57-s25",
+            "h6-l57-s26",
+            "h6-l57-s32",
+            "h6-l57-s33",
+            "h6-l57-s34",
+            "h6-l57-s35"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l57-b01",
+            "h6-l57-b02",
+            "h6-l57-b03",
+            "h6-l57-b04",
+            "h6-l57-b05",
+            "h6-l57-b06",
+            "h6-l57-b07",
+            "h6-l57-b08",
+            "h6-l57-b09",
+            "h6-l57-b10",
+            "h6-l57-b11",
+            "h6-l57-b23",
+            "h6-l57-b12",
+            "h6-l57-b13",
+            "h6-l57-b14",
+            "h6-l57-b15",
+            "h6-l57-b16",
+            "h6-l57-b17",
+            "h6-l57-b18",
+            "h6-l57-b19",
+            "h6-l57-b20",
+            "h6-l57-b21",
+            "h6-l57-b22",
+            "h6-l57-b24"
+          ],
+          "write": [
+            "戒指|jie4 zhi5",
+            "轨道|gui3 dao4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l57-s05",
+              "gap": 9,
+              "wrong": [
+                "扫描|sao3 miao2",
+                "戒指|jie4 zhi5"
+              ]
+            },
+            {
+              "s": "h6-l57-s12",
+              "gap": 0,
+              "wrong": [
+                "扫描|sao3 miao2",
+                "图像|tu2 xiang4"
+              ]
+            },
+            {
+              "s": "h6-l57-s29",
+              "gap": 4,
+              "wrong": [
+                "实时|shi2 shi2",
+                "传输|chuan2 shu1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "扫描|sao3 miao2",
+                "图像|tu2 xiang4"
+              ],
+              "sentences": [
+                "h6-l57-s01",
+                "h6-l57-s02",
+                "h6-l57-s03",
+                "h6-l57-s04",
+                "h6-l57-s05",
+                "h6-l57-s06"
+              ],
+              "practice": [
+                "h6-l57-s07",
+                "h6-l57-s08",
+                "h6-l57-s09"
+              ]
+            },
+            {
+              "words": [
+                "压缩|ya1 suo1",
+                "传输|chuan2 shu1"
+              ],
+              "sentences": [
+                "h6-l57-s10",
+                "h6-l57-s11",
+                "h6-l57-s12",
+                "h6-l57-s13",
+                "h6-l57-s14"
+              ],
+              "practice": [
+                "h6-l57-s15",
+                "h6-l57-s16",
+                "h6-l57-s17"
+              ]
+            },
+            {
+              "words": [
+                "转换|zhuan3 huan4",
+                "输出|shu1 chu1",
+                "多媒体|duo1 mei2 ti3"
+              ],
+              "sentences": [
+                "h6-l57-s18",
+                "h6-l57-s19",
+                "h6-l57-s20",
+                "h6-l57-s21",
+                "h6-l57-s22"
+              ],
+              "practice": [
+                "h6-l57-s23",
+                "h6-l57-s24",
+                "h6-l57-s25",
+                "h6-l57-s26"
+              ]
+            },
+            {
+              "words": [
+                "实时|shi2 shi2",
+                "定位|ding4 wei4",
+                "精准|jing1 zhun3"
+              ],
+              "sentences": [
+                "h6-l57-s27",
+                "h6-l57-s28",
+                "h6-l57-s29",
+                "h6-l57-s30",
+                "h6-l57-s31"
+              ],
+              "practice": [
+                "h6-l57-s32",
+                "h6-l57-s33",
+                "h6-l57-s34",
+                "h6-l57-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l57-s36",
+                "h6-l57-s37",
+                "h6-l57-s38",
+                "h6-l57-s39",
+                "h6-l57-s44"
+              ],
+              "fresh": [
+                "h6-l57-b01",
+                "h6-l57-b02",
+                "h6-l57-b03",
+                "h6-l57-b04",
+                "h6-l57-b05",
+                "h6-l57-b06",
+                "h6-l57-b07",
+                "h6-l57-b08",
+                "h6-l57-b09",
+                "h6-l57-b10",
+                "h6-l57-b11",
+                "h6-l57-b23"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l57-s40",
+                "h6-l57-s41",
+                "h6-l57-s42",
+                "h6-l57-s43",
+                "h6-l57-s45"
+              ],
+              "fresh": [
+                "h6-l57-b12",
+                "h6-l57-b13",
+                "h6-l57-b14",
+                "h6-l57-b15",
+                "h6-l57-b16",
+                "h6-l57-b17",
+                "h6-l57-b18",
+                "h6-l57-b19",
+                "h6-l57-b20",
+                "h6-l57-b21",
+                "h6-l57-b22",
+                "h6-l57-b24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-tr12",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ein neues Handy“, „Die erste Stunde“ und „Fotos und Wege“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l58",
+          "title": "Frag die KI",
+          "goal": "Du kannst über künstliche Intelligenz sprechen, gute Anweisungen geben und mit 与其 … 不如 … abwägen.",
+          "scene": "Dritter Kurssonntag: Xinyi zeigt die KI. Opa fragt nach Baozi und nach seinem Dorf.",
+          "kind": "neu",
+          "words": [
+            "人工智能|ren2 gong1 zhi4 neng2",
+            "生成|sheng1 cheng2",
+            "识别|shi2 bie2",
+            "提示|ti2 shi4",
+            "优化|you1 hua4",
+            "指定|zhi3 ding4",
+            "与其|yu3 qi2",
+            "高新技术|gao1 xin1 ji4 shu4",
+            "飞速|fei1 su4",
+            "数字化|shu4 zi4 hua4",
+            "便捷|bian4 jie2"
+          ],
+          "grammar": [
+            "h6-g229",
+            "h6-g230"
+          ],
+          "sentences": [
+            "h6-l58-s01",
+            "h6-l58-s02",
+            "h6-l58-s03",
+            "h6-l58-s04",
+            "h6-l58-s05",
+            "h6-l58-s06",
+            "h6-l58-s10",
+            "h6-l58-s11",
+            "h6-l58-s12",
+            "h6-l58-s13",
+            "h6-l58-s14",
+            "h6-l58-s15",
+            "h6-l58-s19",
+            "h6-l58-s20",
+            "h6-l58-s21",
+            "h6-l58-s22",
+            "h6-l58-s26",
+            "h6-l58-s27",
+            "h6-l58-s28",
+            "h6-l58-s29",
+            "h6-l58-s30",
+            "h6-l58-s35",
+            "h6-l58-s36",
+            "h6-l58-s37",
+            "h6-l58-s38",
+            "h6-l58-s39",
+            "h6-l58-s40",
+            "h6-l58-s41",
+            "h6-l58-s42",
+            "h6-l58-s43",
+            "h6-l58-s44"
+          ],
+          "practice": [
+            "h6-l58-s07",
+            "h6-l58-s08",
+            "h6-l58-s09",
+            "h6-l58-s16",
+            "h6-l58-s17",
+            "h6-l58-s18",
+            "h6-l58-s23",
+            "h6-l58-s24",
+            "h6-l58-s25",
+            "h6-l58-s31",
+            "h6-l58-s32",
+            "h6-l58-s33",
+            "h6-l58-s34"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l58-b01",
+            "h6-l58-b02",
+            "h6-l58-b03",
+            "h6-l58-b04",
+            "h6-l58-b05",
+            "h6-l58-b06",
+            "h6-l58-b07",
+            "h6-l58-b08",
+            "h6-l58-b09",
+            "h6-l58-b10",
+            "h6-l58-b11",
+            "h6-l58-b12",
+            "h6-l58-b13",
+            "h6-l58-b14",
+            "h6-l58-b15",
+            "h6-l58-b16",
+            "h6-l58-b17",
+            "h6-l58-b18",
+            "h6-l58-b19",
+            "h6-l58-b20",
+            "h6-l58-b21",
+            "h6-l58-b22",
+            "h6-l58-b23",
+            "h6-l58-b24"
+          ],
+          "drills": [
+            {
+              "s": "h6-l58-s05",
+              "gap": 12,
+              "wrong": [
+                "生成|sheng1 cheng2",
+                "人工智能|ren2 gong1 zhi4 neng2"
+              ]
+            },
+            {
+              "s": "h6-l58-s12",
+              "gap": 3,
+              "wrong": [
+                "识别|shi2 bie2",
+                "生成|sheng1 cheng2"
+              ]
+            },
+            {
+              "s": "h6-l58-s30",
+              "gap": 3,
+              "wrong": [
+                "飞速|fei1 su4",
+                "指定|zhi3 ding4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "人工智能|ren2 gong1 zhi4 neng2",
+                "生成|sheng1 cheng2",
+                "识别|shi2 bie2"
+              ],
+              "grammar": [
+                "h6-g229"
+              ],
+              "sentences": [
+                "h6-l58-s01",
+                "h6-l58-s02",
+                "h6-l58-s03",
+                "h6-l58-s04",
+                "h6-l58-s05",
+                "h6-l58-s06"
+              ],
+              "practice": [
+                "h6-l58-s07",
+                "h6-l58-s08",
+                "h6-l58-s09"
+              ]
+            },
+            {
+              "words": [
+                "提示|ti2 shi4",
+                "优化|you1 hua4",
+                "指定|zhi3 ding4"
+              ],
+              "sentences": [
+                "h6-l58-s10",
+                "h6-l58-s11",
+                "h6-l58-s12",
+                "h6-l58-s13",
+                "h6-l58-s14",
+                "h6-l58-s15"
+              ],
+              "practice": [
+                "h6-l58-s16",
+                "h6-l58-s17",
+                "h6-l58-s18"
+              ]
+            },
+            {
+              "words": [
+                "与其|yu3 qi2"
+              ],
+              "grammar": [
+                "h6-g230"
+              ],
+              "sentences": [
+                "h6-l58-s19",
+                "h6-l58-s20",
+                "h6-l58-s21",
+                "h6-l58-s22"
+              ],
+              "practice": [
+                "h6-l58-s23",
+                "h6-l58-s24",
+                "h6-l58-s25"
+              ]
+            },
+            {
+              "words": [
+                "高新技术|gao1 xin1 ji4 shu4",
+                "飞速|fei1 su4",
+                "数字化|shu4 zi4 hua4",
+                "便捷|bian4 jie2"
+              ],
+              "sentences": [
+                "h6-l58-s26",
+                "h6-l58-s27",
+                "h6-l58-s28",
+                "h6-l58-s29",
+                "h6-l58-s30"
+              ],
+              "practice": [
+                "h6-l58-s31",
+                "h6-l58-s32",
+                "h6-l58-s33",
+                "h6-l58-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l58-s35",
+                "h6-l58-s36",
+                "h6-l58-s37",
+                "h6-l58-s38",
+                "h6-l58-s39"
+              ],
+              "fresh": [
+                "h6-l58-b01",
+                "h6-l58-b02",
+                "h6-l58-b03",
+                "h6-l58-b04",
+                "h6-l58-b05",
+                "h6-l58-b06",
+                "h6-l58-b07",
+                "h6-l58-b08",
+                "h6-l58-b09",
+                "h6-l58-b10",
+                "h6-l58-b11",
+                "h6-l58-b12"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l58-s40",
+                "h6-l58-s41",
+                "h6-l58-s42",
+                "h6-l58-s43",
+                "h6-l58-s44"
+              ],
+              "fresh": [
+                "h6-l58-b13",
+                "h6-l58-b14",
+                "h6-l58-b15",
+                "h6-l58-b16",
+                "h6-l58-b17",
+                "h6-l58-b18",
+                "h6-l58-b19",
+                "h6-l58-b20",
+                "h6-l58-b21",
+                "h6-l58-b22",
+                "h6-l58-b23",
+                "h6-l58-b24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-pc12",
+          "title": "Die KI und die Baozi",
+          "goal": "Du hörst eine Folge über ein Baozi-Rezept von der KI und über ältere Menschen im Netz und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l59",
+          "title": "Sicher im Netz",
+          "goal": "Du kannst über Sicherheitslücken, Berechtigungen und Betrug im Netz sprechen und jemanden loben.",
+          "scene": "Letzter Kurssonntag, Thema Sicherheit. Mitten in der Stunde bekommt Frau Zhao eine seltsame SMS.",
+          "kind": "neu",
+          "words": [
+            "漏洞|lou4 dong4",
+            "许可|xu3 ke3",
+            "确立|que4 li4",
+            "适宜|shi4 yi2",
+            "来往|lai2 wang3",
+            "绝望|jue2 wang4",
+            "弯曲|wan1 qu1",
+            "钟头|zhong1 tou2",
+            "佩服|pei4 fu2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l59-s01",
+            "h6-l59-s02",
+            "h6-l59-s03",
+            "h6-l59-s04",
+            "h6-l59-s05",
+            "h6-l59-s06",
+            "h6-l59-s10",
+            "h6-l59-s11",
+            "h6-l59-s12",
+            "h6-l59-s13",
+            "h6-l59-s14",
+            "h6-l59-s15",
+            "h6-l59-s19",
+            "h6-l59-s20",
+            "h6-l59-s21",
+            "h6-l59-s22",
+            "h6-l59-s23",
+            "h6-l59-s24",
+            "h6-l59-s28",
+            "h6-l59-s29",
+            "h6-l59-s30",
+            "h6-l59-s31",
+            "h6-l59-s32",
+            "h6-l59-s37",
+            "h6-l59-s38",
+            "h6-l59-s39",
+            "h6-l59-s40",
+            "h6-l59-s41",
+            "h6-l59-s42",
+            "h6-l59-s43",
+            "h6-l59-s44",
+            "h6-l59-s45",
+            "h6-l59-s46",
+            "h6-l59-s47"
+          ],
+          "practice": [
+            "h6-l59-s07",
+            "h6-l59-s08",
+            "h6-l59-s09",
+            "h6-l59-s16",
+            "h6-l59-s17",
+            "h6-l59-s18",
+            "h6-l59-s25",
+            "h6-l59-s26",
+            "h6-l59-s27",
+            "h6-l59-s33",
+            "h6-l59-s34",
+            "h6-l59-s35",
+            "h6-l59-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l59-b01",
+            "h6-l59-b02",
+            "h6-l59-b03",
+            "h6-l59-b04",
+            "h6-l59-b05",
+            "h6-l59-b06",
+            "h6-l59-b07",
+            "h6-l59-b08",
+            "h6-l59-b09",
+            "h6-l59-b10",
+            "h6-l59-b11",
+            "h6-l59-b12",
+            "h6-l59-b13",
+            "h6-l59-b14",
+            "h6-l59-b15",
+            "h6-l59-b16",
+            "h6-l59-b17",
+            "h6-l59-b18",
+            "h6-l59-b19",
+            "h6-l59-b20",
+            "h6-l59-b21",
+            "h6-l59-b22"
+          ],
+          "write": [
+            "佩服|pei4 fu2"
+          ],
+          "drills": [
+            {
+              "s": "h6-l59-s05",
+              "gap": 5,
+              "wrong": [
+                "漏洞|lou4 dong4",
+                "型号|xing2 hao4"
+              ]
+            },
+            {
+              "s": "h6-l59-s14",
+              "gap": 6,
+              "wrong": [
+                "确立|que4 li4",
+                "许可|xu3 ke3"
+              ]
+            },
+            {
+              "s": "h6-l59-s31",
+              "gap": 10,
+              "wrong": [
+                "弯曲|wan1 qu1",
+                "绝望|jue2 wang4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "漏洞|lou4 dong4",
+                "许可|xu3 ke3"
+              ],
+              "sentences": [
+                "h6-l59-s01",
+                "h6-l59-s02",
+                "h6-l59-s03",
+                "h6-l59-s04",
+                "h6-l59-s05",
+                "h6-l59-s06"
+              ],
+              "practice": [
+                "h6-l59-s07",
+                "h6-l59-s08",
+                "h6-l59-s09"
+              ]
+            },
+            {
+              "words": [
+                "确立|que4 li4",
+                "适宜|shi4 yi2"
+              ],
+              "sentences": [
+                "h6-l59-s10",
+                "h6-l59-s11",
+                "h6-l59-s12",
+                "h6-l59-s13",
+                "h6-l59-s14",
+                "h6-l59-s15"
+              ],
+              "practice": [
+                "h6-l59-s16",
+                "h6-l59-s17",
+                "h6-l59-s18"
+              ]
+            },
+            {
+              "words": [
+                "来往|lai2 wang3",
+                "绝望|jue2 wang4"
+              ],
+              "sentences": [
+                "h6-l59-s19",
+                "h6-l59-s20",
+                "h6-l59-s21",
+                "h6-l59-s22",
+                "h6-l59-s23",
+                "h6-l59-s24"
+              ],
+              "practice": [
+                "h6-l59-s25",
+                "h6-l59-s26",
+                "h6-l59-s27"
+              ]
+            },
+            {
+              "words": [
+                "弯曲|wan1 qu1",
+                "钟头|zhong1 tou2",
+                "佩服|pei4 fu2"
+              ],
+              "sentences": [
+                "h6-l59-s28",
+                "h6-l59-s29",
+                "h6-l59-s30",
+                "h6-l59-s31",
+                "h6-l59-s32"
+              ],
+              "practice": [
+                "h6-l59-s33",
+                "h6-l59-s34",
+                "h6-l59-s35",
+                "h6-l59-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l59-s37",
+                "h6-l59-s38",
+                "h6-l59-s39",
+                "h6-l59-s40"
+              ],
+              "fresh": [
+                "h6-l59-b01",
+                "h6-l59-b02",
+                "h6-l59-b03",
+                "h6-l59-b04",
+                "h6-l59-b05",
+                "h6-l59-b06",
+                "h6-l59-b07",
+                "h6-l59-b08",
+                "h6-l59-b09",
+                "h6-l59-b10",
+                "h6-l59-b11",
+                "h6-l59-b12",
+                "h6-l59-b13",
+                "h6-l59-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l59-s41",
+                "h6-l59-s42",
+                "h6-l59-s43",
+                "h6-l59-s44",
+                "h6-l59-s45",
+                "h6-l59-s46",
+                "h6-l59-s47"
+              ],
+              "fresh": [
+                "h6-l59-b15",
+                "h6-l59-b16",
+                "h6-l59-b17",
+                "h6-l59-b18",
+                "h6-l59-b19",
+                "h6-l59-b20",
+                "h6-l59-b21",
+                "h6-l59-b22"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st12",
+          "title": "Opas Video",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-t12",
+          "title": "Test: Opa und die KI",
+          "goal": "Du zeigst, dass du über Handys, das Netz, künstliche Intelligenz und Sicherheit sprechen und 以便 und 与其 … 不如 … nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l55-s02",
+            "h6-l55-s05",
+            "h6-l55-s12",
+            "h6-l55-s14",
+            "h6-l55-s20",
+            "h6-l55-s23",
+            "h6-l55-s28",
+            "h6-l55-s31",
+            "h6-l56-s02",
+            "h6-l56-s05",
+            "h6-l56-s11",
+            "h6-l56-s13",
+            "h6-l56-s20",
+            "h6-l56-s22",
+            "h6-l56-s29",
+            "h6-l56-s32",
+            "h6-l57-s02",
+            "h6-l57-s05",
+            "h6-l57-s11",
+            "h6-l57-s13",
+            "h6-l57-s19",
+            "h6-l57-s21",
+            "h6-l57-s28",
+            "h6-l57-s30",
+            "h6-l58-s02",
+            "h6-l58-s05",
+            "h6-l58-s11",
+            "h6-l58-s14",
+            "h6-l58-s19",
+            "h6-l58-s21",
+            "h6-l58-s26",
+            "h6-l58-s29",
+            "h6-l59-s02",
+            "h6-l59-s05",
+            "h6-l59-s10",
+            "h6-l59-s14",
+            "h6-l59-s20",
+            "h6-l59-s23",
+            "h6-l59-s29",
+            "h6-l59-s31"
+          ],
+          "write": [
+            "启动|qi3 dong4",
+            "戒指|jie4 zhi5",
+            "轨道|gui3 dao4",
+            "佩服|pei4 fu2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l55-s02",
+                "h6-l55-s05",
+                "h6-l55-s12",
+                "h6-l55-s14",
+                "h6-l55-s20",
+                "h6-l55-s23",
+                "h6-l55-s28",
+                "h6-l55-s31"
+              ]
+            },
+            {
+              "review": [
+                "h6-l56-s02",
+                "h6-l56-s05",
+                "h6-l56-s11",
+                "h6-l56-s13",
+                "h6-l56-s20",
+                "h6-l56-s22",
+                "h6-l56-s29",
+                "h6-l56-s32"
+              ]
+            },
+            {
+              "review": [
+                "h6-l57-s02",
+                "h6-l57-s05",
+                "h6-l57-s11",
+                "h6-l57-s13",
+                "h6-l57-s19",
+                "h6-l57-s21",
+                "h6-l57-s28",
+                "h6-l57-s30"
+              ]
+            },
+            {
+              "review": [
+                "h6-l58-s02",
+                "h6-l58-s05",
+                "h6-l58-s11",
+                "h6-l58-s14",
+                "h6-l58-s19",
+                "h6-l58-s21",
+                "h6-l58-s26",
+                "h6-l58-s29"
+              ]
+            },
+            {
+              "review": [
+                "h6-l59-s02",
+                "h6-l59-s05",
+                "h6-l59-s10",
+                "h6-l59-s14",
+                "h6-l59-s20",
+                "h6-l59-s23",
+                "h6-l59-s29",
+                "h6-l59-s31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv12-zeichen",
+          "after": "h6-cv12"
+        },
+        {
+          "id": "h6-u12-zeichen",
+          "after": "h6-st12"
+        }
+      ]
     }
   ]
 }

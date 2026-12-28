@@ -15145,6 +15145,1260 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc12",
+      "title": "Die KI und die Baozi",
+      "scene": "Haoran hat eine KI ein Baozi-Rezept schreiben lassen. Xinyi liest es vor, Meister Ma kennt es schon.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc12-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc12-02",
+          "who": "haoran",
+          "zh": "我是浩然。这个月欣怡和丽娜每个星期天都在活动中心给老人上手机课。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这个|zhe4 ge5",
+            "月|yue4",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "个|ge4",
+            "星期天|xing1 qi1 tian1",
+            "都|dou1",
+            "在|zai4",
+            "活动|huo2 dong4",
+            "中心|zhong1 xin1",
+            "给|gei3",
+            "老人|lao3 ren2",
+            "上|shang4",
+            "手机|shou3 ji1",
+            "课|ke4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . zhe4 ge5/yue4/xin1 yi2/he2/li4 na4/mei3/ge5/xing1 qi1 tian1/dou1/zai4/huo2 dong4/zhong1 xin1/gei2/lao3 ren2/shang4/shou3 ji1/ke4 .",
+          "de": "Ich bin Haoran. Diesen Monat geben Xinyi und Lena jeden Sonntag im Nachbarschaftszentrum einen Handykurs für Ältere.",
+          "lit": "Ich bin Haoran. Diesen Monat geben Xinyi und Lena jeden Sonntag im Aktivitätenzentrum alten Menschen Handyunterricht."
+        },
+        {
+          "id": "h6-pc12-03",
+          "who": "xinyi",
+          "zh": "一共十二个学生，我爷爷八十一岁，年纪最大。上个星期天我们讲了人工智能。",
+          "words": [
+            "一共|yi2 gong4",
+            "十|shi2",
+            "二|er4",
+            "个|ge4",
+            "学生|xue2 sheng1",
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "八|ba1",
+            "十|shi2",
+            "一|yi1",
+            "岁|sui4",
+            "年纪|nian2 ji4",
+            "最|zui4",
+            "大|da4",
+            "上|shang4",
+            "个|ge4",
+            "星期天|xing1 qi1 tian1",
+            "我们|wo3 men5",
+            "讲|jiang3",
+            "了|le5",
+            "人工智能|ren2 gong1 zhi4 neng2"
+          ],
+          "spoken": "yi2 gong4/shi2/er4/ge5/xue2 sheng1 , wo3/ye2 ye5/ba1/shi2/yi1/sui4 , nian2 ji4/zui4/da4 . shang4/ge5/xing1 qi1 tian1/wo3 men5/jiang3/le5/ren2 gong1 zhi4 neng2 .",
+          "de": "Zwölf Teilnehmende, mein Opa ist mit einundachtzig der Älteste. Letzten Sonntag ging es um künstliche Intelligenz.",
+          "lit": "Insgesamt zwölf Schüler, mein Opa ist einundachtzig, am ältesten. Letzten Sonntag haben wir über künstliche Intelligenz gesprochen."
+        },
+        {
+          "id": "h6-pc12-04",
+          "who": "haoran",
+          "zh": "听说你爷爷让人工智能写了一份包子的做法，下课以后还给我打了电话。",
+          "words": [
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "爷爷|ye2 ye5",
+            "让|rang4",
+            "人工智能|ren2 gong1 zhi4 neng2",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "份|fen4",
+            "包子|bao1 zi5",
+            "的|de5",
+            "做法|zuo4 fa3",
+            "下课|xia4 ke4",
+            "以后|yi3 hou4",
+            "还|hai2",
+            "给|gei3",
+            "我|wo3",
+            "打|da3",
+            "了|le5",
+            "电话|dian4 hua4"
+          ],
+          "spoken": "ting1 shuo1/ni3/ye2 ye5/rang4/ren2 gong1 zhi4 neng2/xie3/le5/yi2/fen4/bao1 zi5/de5/zuo4 fa3 , xia4 ke4/yi3 hou4/hai2/gei2/wo2/da3/le5/dian4 hua4 .",
+          "de": "Ich habe gehört, dein Opa hat sich von der KI ein Baozi-Rezept schreiben lassen und mich nach dem Kurs sogar angerufen.",
+          "lit": "Ich habe gehört, dein Opa hat die künstliche Intelligenz eine Anleitung für Baozi schreiben lassen und mich nach dem Unterricht noch angerufen."
+        },
+        {
+          "id": "h6-pc12-05",
+          "who": "xinyi",
+          "zh": "对，于是你说，我们的节目也要试一试。",
+          "words": [
+            "对|dui4",
+            "于是|yu2 shi4",
+            "你|ni3",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "也|ye3",
+            "要|yao4",
+            "试|shi4",
+            "一|yi1",
+            "试|shi4"
+          ],
+          "spoken": "dui4 , yu2 shi4/ni3/shuo1 , wo3 men5/de5/jie2 mu4/ye3/yao4/shi4/yi2/shi4 .",
+          "de": "Genau, und daraufhin hast du gesagt, das probieren wir in unserer Sendung auch aus.",
+          "lit": "Richtig, daraufhin hast du gesagt, unsere Sendung muss es auch einmal versuchen."
+        },
+        {
+          "id": "h6-pc12-06",
+          "who": "haoran",
+          "zh": "今天早上我就试了。我的提示是：给四个人做肉包子，每一步都写清楚，不要超过三百个字。",
+          "words": [
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "我|wo3",
+            "就|jiu4",
+            "试|shi4",
+            "了|le5",
+            "我|wo3",
+            "的|de5",
+            "提示|ti2 shi4",
+            "是|shi4",
+            "给|gei3",
+            "四|si4",
+            "个|ge4",
+            "人|ren2",
+            "做|zuo4",
+            "肉|rou4",
+            "包子|bao1 zi5",
+            "每|mei3",
+            "一|yi1",
+            "步|bu4",
+            "都|dou1",
+            "写|xie3",
+            "清楚|qing1 chu5",
+            "不要|bu2 yao4",
+            "超过|chao1 guo4",
+            "三|san1",
+            "百|bai3",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "jin1 tian1/zao3 shang5/wo3/jiu4/shi4/le5 . wo3/de5/ti2 shi4/shi4 : gei3/si4/ge5/ren2/zuo4/rou4/bao1 zi5 , mei3/yi2/bu4/dou1/xie3/qing1 chu5 , bu2 yao4/chao1 guo4/san1/bai3/ge5/zi4 .",
+          "de": "Heute Morgen habe ich es getan. Meine Anweisung war: Fleisch-Baozi für vier Personen, jeder Schritt klar beschrieben, höchstens dreihundert Zeichen.",
+          "lit": "Heute Morgen habe ich es versucht. Meine Anweisung ist: Für vier Personen Fleisch-Baozi machen, jeden Schritt klar schreiben, nicht mehr als dreihundert Zeichen."
+        },
+        {
+          "id": "h6-pc12-07",
+          "who": "xinyi",
+          "zh": "我来读一下：先把面和水放在一起，水分不能太少，然后放一个小时。",
+          "words": [
+            "我|wo3",
+            "来|lai2",
+            "读|du2",
+            "一下|yi2 xia4",
+            "先|xian1",
+            "把|ba3",
+            "面|mian4",
+            "和|he2",
+            "水|shui3",
+            "放|fang4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "水分|shui3 fen4",
+            "不|bu4",
+            "能|neng2",
+            "太|tai4",
+            "少|shao3",
+            "然后|ran2 hou4",
+            "放|fang4",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "wo3/lai2/du2/yi2 xia4 : xian1/ba3/mian4/he2/shui3/fang4/zai4/yi4 qi3 , shui3 fen4/bu4/neng2/tai4/shao3 , ran2 hou4/fang4/yi2/ge5/xiao3 shi2 .",
+          "de": "Ich lese mal vor: Zuerst Mehl und Wasser zusammengeben, nicht zu wenig Wasser, dann eine Stunde ruhen lassen.",
+          "lit": "Ich lese mal: Zuerst Mehl und Wasser zusammentun, die Feuchtigkeit darf nicht zu wenig sein, dann eine Stunde stehen lassen."
+        },
+        {
+          "id": "h6-pc12-08",
+          "who": "xinyi",
+          "zh": "肉里放一点儿盐和酱油，包好以后再等一会儿，最后用大火做十五分钟。",
+          "words": [
+            "肉|rou4",
+            "里|li3",
+            "放|fang4",
+            "一点儿|yi4 dian3 r5",
+            "盐|yan2",
+            "和|he2",
+            "酱油|jiang4 you2",
+            "包|bao1",
+            "好|hao3",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "等|deng3",
+            "一会儿|yi2 hui4 r5",
+            "最后|zui4 hou4",
+            "用|yong4",
+            "大|da4",
+            "火|huo3",
+            "做|zuo4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "rou4/li3/fang4/yi4 dian3 r5/yan2/he2/jiang4 you2 , bao1/hao2/yi3 hou4/zai4/deng3/yi2 hui4 r5 , zui4 hou4/yong4/da4/huo3/zuo4/shi2/wu3/fen1 zhong1 .",
+          "de": "Ins Fleisch etwas Salz und Sojasoße, nach dem Füllen noch kurz warten, zum Schluss fünfzehn Minuten bei starker Hitze garen.",
+          "lit": "Ins Fleisch ein bisschen Salz und Sojasoße tun, nachdem sie fertig eingewickelt sind, noch eine Weile warten, zuletzt mit großem Feuer fünfzehn Minuten machen."
+        },
+        {
+          "id": "h6-pc12-09",
+          "who": "haoran",
+          "zh": "听起来很专业吧？",
+          "words": [
+            "听|ting1",
+            "起来|qi3 lai2",
+            "很|hen3",
+            "专业|zhuan1 ye4",
+            "吧|ba5"
+          ],
+          "spoken": "ting1/qi3 lai5/hen3/zhuan1 ye4/ba5 ?",
+          "de": "Klingt ziemlich professionell, oder?",
+          "lit": "Hört sich sehr fachmännisch an, oder?"
+        },
+        {
+          "id": "h6-pc12-10",
+          "who": "xinyi",
+          "zh": "是挺专业的。你拿给马师傅看了吗？",
+          "words": [
+            "是|shi4",
+            "挺|ting3",
+            "专业|zhuan1 ye4",
+            "的|de5",
+            "你|ni3",
+            "拿|na2",
+            "给|gei3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "看|kan4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "shi4/ting3/zhuan1 ye4/de5 . ni3/na2/gei2/ma3/shi1 fu5/kan4/le5/ma5 ?",
+          "de": "Ziemlich professionell, ja. Hast du es Meister Ma gezeigt?",
+          "lit": "Es ist ziemlich fachmännisch. Hast du es Meister Ma zum Anschauen gegeben?"
+        },
+        {
+          "id": "h6-pc12-11",
+          "who": "haoran",
+          "zh": "看了。马师傅看了一眼就笑了。他说，写的都对，可是最重要的东西，它一个字也没写。",
+          "words": [
+            "看|kan4",
+            "了|le5",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "就|jiu4",
+            "笑|xiao4",
+            "了|le5",
+            "他|ta1",
+            "说|shuo1",
+            "写|xie3",
+            "的|de5",
+            "都|dou1",
+            "对|dui4",
+            "可是|ke3 shi4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "它|ta1",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "没|mei2",
+            "写|xie3"
+          ],
+          "spoken": "kan4/le5 . ma3/shi1 fu5/kan4/le5/yi4/yan3/jiu4/xiao4/le5 . ta1/shuo1 , xie3/de5/dou1/dui4 , ke3 shi4/zui4/zhong4 yao4/de5/dong1 xi5 , ta1/yi2/ge5/zi4/ye3/mei2/xie3 .",
+          "de": "Ja. Meister Ma hat einen Blick darauf geworfen und gelacht. Er sagt, alles stimmt, aber über das Wichtigste steht kein einziges Wort darin.",
+          "lit": "Ja. Meister Ma hat einmal hingeschaut und gelacht. Er sagt, was geschrieben ist, ist alles richtig, aber das Wichtigste hat es mit keinem Zeichen geschrieben."
+        },
+        {
+          "id": "h6-pc12-12",
+          "who": "xinyi",
+          "zh": "什么东西？",
+          "words": [
+            "什么|shen2 me5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "shen2 me5/dong1 xi5 ?",
+          "de": "Und was ist das?",
+          "lit": "Was für ein Ding?"
+        },
+        {
+          "id": "h6-pc12-13",
+          "who": "haoran",
+          "zh": "手上的感觉。面软不软，要用手摸；肉香不香，要用鼻子闻。他说，这些机器再先进也学不会。",
+          "words": [
+            "手|shou3",
+            "上|shang4",
+            "的|de5",
+            "感觉|gan3 jue2",
+            "面|mian4",
+            "软|ruan3",
+            "不|bu4",
+            "软|ruan3",
+            "要|yao4",
+            "用|yong4",
+            "手|shou3",
+            "摸|mo1",
+            "肉|rou4",
+            "香|xiang1",
+            "不|bu4",
+            "香|xiang1",
+            "要|yao4",
+            "用|yong4",
+            "鼻子|bi2 zi5",
+            "闻|wen2",
+            "他|ta1",
+            "说|shuo1",
+            "这些|zhe4 xie1",
+            "机器|ji1 qi4",
+            "再|zai4",
+            "先进|xian1 jin4",
+            "也|ye3",
+            "学|xue2",
+            "不|bu4",
+            "会|hui4"
+          ],
+          "spoken": "shou3/shang5/de5/gan3 jue2 . mian4/ruan3/bu5/ruan3 , yao4/yong4/shou3/mo1 ; rou4/xiang1/bu5/xiang1 , yao4/yong4/bi2 zi5/wen2 . ta1/shuo1 , zhe4 xie1/ji1 qi4/zai4/xian1 jin4/ye3/xue2/bu2/hui4 .",
+          "de": "Das Gefühl in den Händen. Ob der Teig weich genug ist, ertastet man mit der Hand; ob das Fleisch gut duftet, riecht man mit der Nase. Er sagt, das lernt eine Maschine nie, egal wie fortschrittlich sie ist.",
+          "lit": "Das Gefühl an den Händen. Ob der Teig weich ist, muss man mit der Hand fühlen; ob das Fleisch duftet, muss man mit der Nase riechen. Er sagt, das kann die Maschine nicht lernen, auch wenn sie noch so fortschrittlich ist."
+        },
+        {
+          "id": "h6-pc12-14",
+          "who": "xinyi",
+          "zh": "然而，对于不会做饭的人来说，这样一份做法已经很有用了。",
+          "words": [
+            "然而|ran2 er2",
+            "对于|dui4 yu2",
+            "不|bu4",
+            "会|hui4",
+            "做饭|zuo4 fan4",
+            "的|de5",
+            "人|ren2",
+            "来|lai2",
+            "说|shuo1",
+            "这样|zhe4 yang4",
+            "一|yi1",
+            "份|fen4",
+            "做法|zuo4 fa3",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "有用|you3 yong4",
+            "了|le5"
+          ],
+          "spoken": "ran2 er2 , dui4 yu2/bu2/hui4/zuo4 fan4/de5/ren2/lai2/shuo1 , zhe4 yang4/yi2/fen4/zuo4 fa2/yi3 jing1/hen2/you3 yong4/le5 .",
+          "de": "Allerdings: Für jemanden, der nicht kochen kann, ist so ein Rezept schon sehr nützlich.",
+          "lit": "Jedoch, für Leute, die nicht kochen können, ist so eine Anleitung schon sehr nützlich."
+        },
+        {
+          "id": "h6-pc12-15",
+          "who": "haoran",
+          "zh": "这倒是。我刚开店的时候要是有它，能少走很多路。",
+          "words": [
+            "这|zhe4",
+            "倒|dao4",
+            "是|shi4",
+            "我|wo3",
+            "刚|gang1",
+            "开|kai1",
+            "店|dian4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "要是|yao4 shi5",
+            "有|you3",
+            "它|ta1",
+            "能|neng2",
+            "少|shao3",
+            "走|zou3",
+            "很|hen3",
+            "多|duo1",
+            "路|lu4"
+          ],
+          "spoken": "zhe4/dao4/shi4 . wo3/gang1/kai1/dian4/de5/shi2 hou5/yao4 shi5/you3/ta1 , neng2/shao2/zou2/hen3/duo1/lu4 .",
+          "de": "Das stimmt. Hätte ich das gehabt, als ich den Laden aufgemacht habe, hätte ich mir viele Umwege gespart.",
+          "lit": "Das stimmt allerdings. Wenn ich es gehabt hätte, als ich den Laden gerade eröffnet hatte, hätte ich viel Weg weniger gehen können."
+        },
+        {
+          "id": "h6-pc12-16",
+          "who": "xinyi",
+          "zh": "说到老人，我查了一个数字：二零二五年年底，中国六十岁以上上网的人里，用过人工智能的有三千多万。",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "老人|lao3 ren2",
+            "我|wo3",
+            "查|cha2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "数字|shu4 zi4",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "五|wu3",
+            "年|nian2",
+            "年底|nian2 di3",
+            "中国|zhong1 guo2",
+            "六|liu4",
+            "十|shi2",
+            "岁|sui4",
+            "以上|yi3 shang4",
+            "上网|shang4 wang3",
+            "的|de5",
+            "人|ren2",
+            "里|li3",
+            "用|yong4",
+            "过|guo5",
+            "人工智能|ren2 gong1 zhi4 neng2",
+            "的|de5",
+            "有|you3",
+            "三|san1",
+            "千|qian1",
+            "多|duo1",
+            "万|wan4"
+          ],
+          "spoken": "shuo1/dao4/lao3 ren2 , wo3/cha2/le5/yi2/ge5/shu4 zi4 : er4/ling2/er4/wu3/nian2/nian2 di3 , zhong1 guo2/liu4/shi2/sui4/yi3 shang4/shang4 wang3/de5/ren2/li3 , yong4/guo5/ren2 gong1 zhi4 neng2/de5/you3/san1/qian1/duo1/wan4 .",
+          "de": "Wo wir bei den Älteren sind: Ich habe eine Zahl nachgeschlagen. Ende 2025 hatten in China über dreißig Millionen Menschen ab sechzig, die online sind, schon künstliche Intelligenz benutzt.",
+          "lit": "Apropos alte Menschen, ich habe eine Zahl abgefragt: Ende 2025, unter den Menschen in China ab sechzig, die ins Internet gehen, gab es über dreißig Millionen, die künstliche Intelligenz benutzt haben."
+        },
+        {
+          "id": "h6-pc12-17",
+          "who": "haoran",
+          "zh": "三千多万？比整个上海的人还多！",
+          "words": [
+            "三|san1",
+            "千|qian1",
+            "多|duo1",
+            "万|wan4",
+            "比|bi3",
+            "整个|zheng3 ge4",
+            "上海|shang4 hai3",
+            "的|de5",
+            "人|ren2",
+            "还|hai2",
+            "多|duo1"
+          ],
+          "spoken": "san1/qian1/duo1/wan4 ? bi2/zheng3 ge4/shang4 hai3/de5/ren2/hai2/duo1 !",
+          "de": "Über dreißig Millionen? Das sind ja mehr Menschen, als ganz Shanghai hat!",
+          "lit": "Über dreißig Millionen? Mehr als die Menschen von ganz Shanghai!"
+        },
+        {
+          "id": "h6-pc12-18",
+          "who": "xinyi",
+          "zh": "而且半年里就多了九百多万。",
+          "words": [
+            "而且|er2 qie3",
+            "半|ban4",
+            "年|nian2",
+            "里|li3",
+            "就|jiu4",
+            "多|duo1",
+            "了|le5",
+            "九|jiu3",
+            "百|bai3",
+            "多|duo1",
+            "万|wan4"
+          ],
+          "spoken": "er2 qie3/ban4/nian2/li3/jiu4/duo1/le5/jiu2/bai3/duo1/wan4 .",
+          "de": "Und in einem halben Jahr sind über neun Millionen dazugekommen.",
+          "lit": "Und innerhalb eines halben Jahres sind es über neun Millionen mehr geworden."
+        },
+        {
+          "id": "h6-pc12-19",
+          "who": "haoran",
+          "zh": "为什么老人也喜欢用？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "老人|lao3 ren2",
+            "也|ye3",
+            "喜欢|xi3 huan5",
+            "用|yong4"
+          ],
+          "spoken": "wei4 shen2 me5/lao3 ren2/ye2/xi3 huan5/yong4 ?",
+          "de": "Warum nutzen auch Ältere sie gern?",
+          "lit": "Warum benutzen alte Menschen sie auch gern?"
+        },
+        {
+          "id": "h6-pc12-20",
+          "who": "xinyi",
+          "zh": "因为方便。不用打字，你说什么它都能听懂；看不懂的说明书，拍一张照片，它就能解释。",
+          "words": [
+            "因为|yin1 wei4",
+            "方便|fang1 bian4",
+            "不用|bu2 yong4",
+            "打|da3",
+            "字|zi4",
+            "你|ni3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "它|ta1",
+            "都|dou1",
+            "能|neng2",
+            "听|ting1",
+            "懂|dong3",
+            "看|kan4",
+            "不|bu4",
+            "懂|dong3",
+            "的|de5",
+            "说明书|shuo1 ming2 shu1",
+            "拍|pai1",
+            "一|yi1",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "它|ta1",
+            "就|jiu4",
+            "能|neng2",
+            "解释|jie3 shi4"
+          ],
+          "spoken": "yin1 wei4/fang1 bian4 . bu2 yong4/da3/zi4 , ni3/shuo1/shen2 me5/ta1/dou1/neng2/ting1/dong3 ; kan4/bu4/dong3/de5/shuo1 ming2 shu1 , pai1/yi4/zhang1/zhao4 pian4 , ta1/jiu4/neng2/jie3 shi4 .",
+          "de": "Weil es bequem ist. Man muss nicht tippen, sie versteht alles, was man sagt; eine Gebrauchsanweisung, die man nicht versteht, fotografiert man, und sie erklärt sie.",
+          "lit": "Weil es bequem ist. Man muss keine Schriftzeichen tippen, was du auch sagst, sie kann es verstehen; eine Gebrauchsanweisung, die man nicht versteht, macht man ein Foto, und sie kann sie erklären."
+        },
+        {
+          "id": "h6-pc12-21",
+          "who": "haoran",
+          "zh": "此外，现在很多软件都有给长辈用的模式，字大，声音大，用起来很简单。",
+          "words": [
+            "此外|ci3 wai4",
+            "现在|xian4 zai4",
+            "很|hen3",
+            "多|duo1",
+            "软件|ruan3 jian4",
+            "都|dou1",
+            "有|you3",
+            "给|gei3",
+            "长辈|zhang3 bei4",
+            "用|yong4",
+            "的|de5",
+            "模式|mo2 shi4",
+            "字|zi4",
+            "大|da4",
+            "声音|sheng1 yin1",
+            "大|da4",
+            "用|yong4",
+            "起来|qi3 lai2",
+            "很|hen3",
+            "简单|jian3 dan1"
+          ],
+          "spoken": "ci3 wai4 , xian4 zai4/hen3/duo1/ruan3 jian4/dou1/you2/gei2/zhang3 bei4/yong4/de5/mo2 shi4 , zi4/da4 , sheng1 yin1/da4 , yong4/qi3 lai5/hen2/jian3 dan1 .",
+          "de": "Außerdem haben viele Apps heute einen Modus für Ältere: große Schrift, lauter Ton, ganz einfach zu bedienen.",
+          "lit": "Außerdem haben jetzt viele Softwares einen Modus für die Älteren, die Schrift ist groß, der Ton ist laut, beim Benutzen ist es sehr einfach."
+        },
+        {
+          "id": "h6-pc12-22",
+          "who": "xinyi",
+          "zh": "不过，人工智能也会说错。我爷爷问它老家的事，它说得跟真的一样，可是好几句都不对。",
+          "words": [
+            "不过|bu2 guo4",
+            "人工智能|ren2 gong1 zhi4 neng2",
+            "也|ye3",
+            "会|hui4",
+            "说|shuo1",
+            "错|cuo4",
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "问|wen4",
+            "它|ta1",
+            "老家|lao3 jia1",
+            "的|de5",
+            "事|shi4",
+            "它|ta1",
+            "说|shuo1",
+            "得|de5",
+            "跟|gen1",
+            "真|zhen1",
+            "的|de5",
+            "一样|yi2 yang4",
+            "可是|ke3 shi4",
+            "好|hao3",
+            "几|ji3",
+            "句|ju4",
+            "都|dou1",
+            "不|bu4",
+            "对|dui4"
+          ],
+          "spoken": "bu2 guo4 , ren2 gong1 zhi4 neng2/ye3/hui4/shuo1/cuo4 . wo3/ye2 ye5/wen4/ta1/lao3 jia1/de5/shi4 , ta1/shuo1/de5/gen1/zhen1/de5/yi2 yang4 , ke3 shi4/hao2/ji3/ju4/dou1/bu2/dui4 .",
+          "de": "Aber künstliche Intelligenz kann sich auch irren. Mein Opa hat sie nach seinem Heimatdorf gefragt; sie hat erzählt, als wäre alles wahr, aber mehrere Sätze stimmten nicht.",
+          "lit": "Aber künstliche Intelligenz kann auch falsch sprechen. Mein Opa hat sie nach den Dingen seiner Heimat gefragt, sie hat gesprochen wie echt, aber etliche Sätze waren nicht richtig."
+        },
+        {
+          "id": "h6-pc12-23",
+          "who": "haoran",
+          "zh": "那老人怎么知道它说的对不对？",
+          "words": [
+            "那|na4",
+            "老人|lao3 ren2",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "它|ta1",
+            "说|shuo1",
+            "的|de5",
+            "对|dui4",
+            "不|bu4",
+            "对|dui4"
+          ],
+          "spoken": "na4/lao3 ren2/zen3 me5/zhi1 dao4/ta1/shuo1/de5/dui4/bu5/dui4 ?",
+          "de": "Wie sollen Ältere dann wissen, ob sie recht hat?",
+          "lit": "Wie wissen alte Menschen dann, ob das, was sie sagt, richtig ist oder nicht?"
+        },
+        {
+          "id": "h6-pc12-24",
+          "who": "xinyi",
+          "zh": "我们在课上说：看病、吃药、用钱这些重要的事，一定要问医生、问家里人，不能只听它的。",
+          "words": [
+            "我们|wo3 men5",
+            "在|zai4",
+            "课|ke4",
+            "上|shang4",
+            "说|shuo1",
+            "看病|kan4 bing4",
+            "吃|chi1",
+            "药|yao4",
+            "用|yong4",
+            "钱|qian2",
+            "这些|zhe4 xie1",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "事|shi4",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "问|wen4",
+            "医生|yi1 sheng1",
+            "问|wen4",
+            "家|jia1",
+            "里|li3",
+            "人|ren2",
+            "不|bu4",
+            "能|neng2",
+            "只|zhi3",
+            "听|ting1",
+            "它|ta1",
+            "的|de5"
+          ],
+          "spoken": "wo3 men5/zai4/ke4/shang4/shuo1 : kan4 bing4 , chi1/yao4 , yong4/qian2/zhe4 xie1/zhong4 yao4/de5/shi4 , yi2 ding4/yao4/wen4/yi1 sheng1 , wen4/jia1/li5/ren2 , bu4/neng2/zhi3/ting1/ta1/de5 .",
+          "de": "Im Kurs sagen wir: Bei wichtigen Dingen wie Arzt, Medikamenten und Geld unbedingt den Arzt oder die Familie fragen und nicht nur auf sie hören.",
+          "lit": "Wir sagen im Unterricht: Bei solchen wichtigen Dingen wie Arztbesuch, Medizin nehmen und Geld ausgeben unbedingt den Arzt und die Familie fragen, man darf nicht nur auf sie hören."
+        },
+        {
+          "id": "h6-pc12-25",
+          "who": "haoran",
+          "zh": "我看，与其什么都信它，不如把它当成一个很聪明、可是也会说错的朋友。",
+          "words": [
+            "我|wo3",
+            "看|kan4",
+            "与其|yu3 qi2",
+            "什么|shen2 me5",
+            "都|dou1",
+            "信|xin4",
+            "它|ta1",
+            "不如|bu4 ru2",
+            "把|ba3",
+            "它|ta1",
+            "当成|dang4 cheng2",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "聪明|cong1 ming2",
+            "可是|ke3 shi4",
+            "也|ye3",
+            "会|hui4",
+            "说|shuo1",
+            "错|cuo4",
+            "的|de5",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "wo3/kan4 , yu3 qi2/shen2 me5/dou1/xin4/ta1 , bu4 ru2/ba3/ta1/dang4 cheng2/yi2/ge5/hen3/cong1 ming2 , ke3 shi4/ye3/hui4/shuo1/cuo4/de5/peng2 you5 .",
+          "de": "Ich finde, statt ihr alles zu glauben, sollte man sie lieber wie einen sehr klugen Freund sehen, der sich aber auch mal irrt.",
+          "lit": "Ich finde, statt ihr alles zu glauben, lieber sie als einen sehr klugen Freund betrachten, der aber auch falsch sprechen kann."
+        },
+        {
+          "id": "h6-pc12-26",
+          "who": "xinyi",
+          "zh": "这个说法好！我爷爷最近还想让它帮他写诗。",
+          "words": [
+            "这个|zhe4 ge5",
+            "说法|shuo1 fa3",
+            "好|hao3",
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "最近|zui4 jin4",
+            "还|hai2",
+            "想|xiang3",
+            "让|rang4",
+            "它|ta1",
+            "帮|bang1",
+            "他|ta1",
+            "写|xie3",
+            "诗|shi1"
+          ],
+          "spoken": "zhe4 ge5/shuo1 fa2/hao3 ! wo3/ye2 ye5/zui4 jin4/hai2/xiang3/rang4/ta1/bang1/ta1/xie3/shi1 .",
+          "de": "Schön gesagt! Mein Opa wollte sich neulich sogar ein Gedicht von ihr schreiben lassen.",
+          "lit": "Diese Ausdrucksweise ist gut! Mein Opa wollte sie neulich noch ihm helfen lassen, ein Gedicht zu schreiben."
+        },
+        {
+          "id": "h6-pc12-27",
+          "who": "haoran",
+          "zh": "写给你奶奶的？",
+          "words": [
+            "写|xie3",
+            "给|gei3",
+            "你|ni3",
+            "奶奶|nai3 nai5",
+            "的|de5"
+          ],
+          "spoken": "xie2/gei2/ni2/nai3 nai5/de5 ?",
+          "de": "Für deine Oma?",
+          "lit": "Für deine Oma geschrieben?"
+        },
+        {
+          "id": "h6-pc12-28",
+          "who": "xinyi",
+          "zh": "本来是。可是他后来说，与其让机器写，不如自己写。现在他每天晚上都偷偷写一点儿，不让奶奶看。",
+          "words": [
+            "本来|ben3 lai2",
+            "是|shi4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "后来|hou4 lai2",
+            "说|shuo1",
+            "与其|yu3 qi2",
+            "让|rang4",
+            "机器|ji1 qi4",
+            "写|xie3",
+            "不如|bu4 ru2",
+            "自己|zi4 ji3",
+            "写|xie3",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "偷偷|tou1 tou1",
+            "写|xie3",
+            "一点儿|yi4 dian3 r5",
+            "不|bu4",
+            "让|rang4",
+            "奶奶|nai3 nai5",
+            "看|kan4"
+          ],
+          "spoken": "ben3 lai2/shi4 . ke3 shi4/ta1/hou4 lai2/shuo1 , yu3 qi2/rang4/ji1 qi4/xie3 , bu4 ru2/zi4 ji2/xie3 . xian4 zai4/ta1/mei3/tian1/wan3 shang5/dou1/tou1 tou1/xie3/yi4 dian3 r5 , bu2/rang4/nai3 nai5/kan4 .",
+          "de": "Eigentlich ja. Aber dann hat er gesagt: Statt es eine Maschine schreiben zu lassen, schreibe ich lieber selbst. Jetzt schreibt er jeden Abend heimlich ein bisschen und lässt Oma nichts sehen.",
+          "lit": "Ursprünglich ja. Aber danach sagte er, statt die Maschine schreiben zu lassen, lieber selbst schreiben. Jetzt schreibt er jeden Abend heimlich ein bisschen und lässt Oma es nicht sehen."
+        },
+        {
+          "id": "h6-pc12-29",
+          "who": "haoran",
+          "zh": "下个星期三不是你奶奶的生日吗？",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "不|bu4",
+            "是|shi4",
+            "你|ni3",
+            "奶奶|nai3 nai5",
+            "的|de5",
+            "生日|sheng1 ri4",
+            "吗|ma5"
+          ],
+          "spoken": "xia4/ge5/xing1 qi1/san1/bu2/shi4/ni2/nai3 nai5/de5/sheng1 ri4/ma5 ?",
+          "de": "Ist nicht am Mittwoch der Geburtstag deiner Oma?",
+          "lit": "Ist nächsten Mittwoch nicht der Geburtstag deiner Oma?"
+        },
+        {
+          "id": "h6-pc12-30",
+          "who": "xinyi",
+          "zh": "别说了！我奶奶也听我们的播客。",
+          "words": [
+            "别|bie2",
+            "说|shuo1",
+            "了|le5",
+            "我|wo3",
+            "奶奶|nai3 nai5",
+            "也|ye3",
+            "听|ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "bie2/shuo1/le5 ! wo2/nai3 nai5/ye3/ting1/wo3 men5/de5/bo1 ke4 .",
+          "de": "Psst! Meine Oma hört unseren Podcast auch.",
+          "lit": "Sag nichts mehr! Meine Oma hört unseren Podcast auch."
+        },
+        {
+          "id": "h6-pc12-31",
+          "who": "haoran",
+          "zh": "好好好。那最后，我们让人工智能给今天的节目写一句结束的话吧。",
+          "words": [
+            "好好|hao3 hao3",
+            "好|hao3",
+            "那|na4",
+            "最后|zui4 hou4",
+            "我们|wo3 men5",
+            "让|rang4",
+            "人工智能|ren2 gong1 zhi4 neng2",
+            "给|gei3",
+            "今天|jin1 tian1",
+            "的|de5",
+            "节目|jie2 mu4",
+            "写|xie3",
+            "一|yi1",
+            "句|ju4",
+            "结束|jie2 shu4",
+            "的话|de5 hua4",
+            "吧|ba5"
+          ],
+          "spoken": "hao2 hao2/hao3 . na4/zui4 hou4 , wo3 men5/rang4/ren2 gong1 zhi4 neng2/gei3/jin1 tian1/de5/jie2 mu4/xie3/yi2/ju4/jie2 shu4/de5 hua4/ba5 .",
+          "de": "Schon gut. Dann lassen wir zum Schluss die KI einen Schlusssatz für die heutige Sendung schreiben.",
+          "lit": "Gut, gut, gut. Dann lassen wir zuletzt die künstliche Intelligenz für die heutige Sendung einen Satz zum Beenden schreiben."
+        },
+        {
+          "id": "h6-pc12-32",
+          "who": "xinyi",
+          "zh": "它写的是：谢谢大家收听，我们下次再见。",
+          "words": [
+            "它|ta1",
+            "写|xie3",
+            "的|de5",
+            "是|shi4",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "ta1/xie3/de5/shi4 : xie4 xie5/da4 jia1/shou1 ting1 , wo3 men5/xia4/ci4/zai4 jian4 .",
+          "de": "Sie schreibt: Danke fürs Zuhören, bis zum nächsten Mal.",
+          "lit": "Was sie geschrieben hat, ist: Danke allen fürs Zuhören, wir sehen uns nächstes Mal wieder."
+        },
+        {
+          "id": "h6-pc12-33",
+          "who": "haoran",
+          "zh": "这跟我们每次说的一样嘛！",
+          "words": [
+            "这|zhe4",
+            "跟|gen1",
+            "我们|wo3 men5",
+            "每|mei3",
+            "次|ci4",
+            "说|shuo1",
+            "的|de5",
+            "一样|yi2 yang4",
+            "嘛|ma5"
+          ],
+          "spoken": "zhe4/gen1/wo3 men5/mei3/ci4/shuo1/de5/yi2 yang4/ma5 !",
+          "de": "Das sagen wir doch jedes Mal!",
+          "lit": "Das ist doch genauso wie das, was wir jedes Mal sagen!"
+        },
+        {
+          "id": "h6-pc12-34",
+          "who": "xinyi",
+          "zh": "看来它也认真听了我们的节目。大家下次再见！",
+          "words": [
+            "看来|kan4 lai2",
+            "它|ta1",
+            "也|ye3",
+            "认真|ren4 zhen1",
+            "听|ting1",
+            "了|le5",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "kan4 lai2/ta1/ye3/ren4 zhen1/ting1/le5/wo3 men5/de5/jie2 mu4 . da4 jia1/xia4/ci4/zai4 jian4 !",
+          "de": "Sieht so aus, als hätte sie unsere Sendung auch fleißig gehört. Bis zum nächsten Mal!",
+          "lit": "Es scheint, sie hat auch aufmerksam unsere Sendung gehört. Alle, bis zum nächsten Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-pc12-02",
+          "at": "h6-pc12-03",
+          "q": {
+            "id": "h6-pc12-q1",
+            "zh": "上个星期天的手机课讲了什么？",
+            "words": [
+              "上|shang4",
+              "个|ge4",
+              "星期天|xing1 qi1 tian1",
+              "的|de5",
+              "手机|shou3 ji1",
+              "课|ke4",
+              "讲|jiang3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "shang4/ge5/xing1 qi1 tian1/de5/shou3 ji1/ke4/jiang3/le5/shen2 me5 ?",
+            "de": "Worum ging es letzten Sonntag im Handykurs?"
+          },
+          "options": [
+            {
+              "id": "h6-pc12-q1a",
+              "zh": "人工智能。",
+              "words": [
+                "人工智能|ren2 gong1 zhi4 neng2"
+              ],
+              "spoken": "ren2 gong1 zhi4 neng2 .",
+              "de": "Um künstliche Intelligenz."
+            },
+            {
+              "id": "h6-pc12-q1b",
+              "zh": "怎么拍照片。",
+              "words": [
+                "怎么|zen3 me5",
+                "拍照|pai1 zhao4",
+                "片|pian4"
+              ],
+              "spoken": "zen3 me5/pai1 zhao4/pian4 .",
+              "de": "Ums Fotografieren."
+            },
+            {
+              "id": "h6-pc12-q1c",
+              "zh": "怎么防止上当。",
+              "words": [
+                "怎么|zen3 me5",
+                "防止|fang2 zhi3",
+                "上当|shang4 dang4"
+              ],
+              "spoken": "zen3 me5/fang2 zhi3/shang4 dang4 .",
+              "de": "Darum, wie man nicht auf Betrüger hereinfällt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was war Haorans Anweisung an die KI?",
+          "options": [
+            "Fleisch-Baozi für vier, jeder Schritt klar, höchstens dreihundert Zeichen.",
+            "Ein Gedicht über Baozi für Oma.",
+            "Gemüse-Baozi für zwölf Kursteilnehmende."
+          ],
+          "answer": 0,
+          "at": "h6-pc12-06"
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc12-07",
+          "gap": 12,
+          "wrong": [
+            "性能|xing4 neng2",
+            "附件|fu4 jian4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc12-11",
+          "at": "h6-pc12-13",
+          "q": {
+            "id": "h6-pc12-q2",
+            "zh": "马师傅觉得，那份做法少了什么？",
+            "words": [
+              "马|ma3",
+              "师傅|shi1 fu5",
+              "觉得|jue2 de5",
+              "那|na4",
+              "份|fen4",
+              "做法|zuo4 fa3",
+              "少|shao3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ma3/shi1 fu5/jue2 de5 , na4/fen4/zuo4 fa2/shao3/le5/shen2 me5 ?",
+            "de": "Was fehlt dem Rezept laut Meister Ma?"
+          },
+          "options": [
+            {
+              "id": "h6-pc12-q2a",
+              "zh": "手上的感觉。",
+              "words": [
+                "手|shou3",
+                "上|shang4",
+                "的|de5",
+                "感觉|gan3 jue2"
+              ],
+              "spoken": "shou3/shang5/de5/gan3 jue2 .",
+              "de": "Das Gefühl in den Händen."
+            },
+            {
+              "id": "h6-pc12-q2b",
+              "zh": "盐和酱油。",
+              "words": [
+                "盐|yan2",
+                "和|he2",
+                "酱油|jiang4 you2"
+              ],
+              "spoken": "yan2/he2/jiang4 you2 .",
+              "de": "Salz und Sojasoße."
+            },
+            {
+              "id": "h6-pc12-q2c",
+              "zh": "做的时间。",
+              "words": [
+                "做|zuo4",
+                "的|de5",
+                "时间|shi2 jian1"
+              ],
+              "spoken": "zuo4/de5/shi2 jian1 .",
+              "de": "Die Garzeit."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Für wen ist so ein Rezept laut Xinyi trotzdem nützlich?",
+          "options": [
+            "Für Leute, die nicht kochen können.",
+            "Für Meister Ma.",
+            "Für Leute ohne Handy."
+          ],
+          "answer": 0,
+          "at": "h6-pc12-14"
+        },
+        {
+          "q": "Wie viele Menschen ab sechzig, die online sind, haben in China Ende 2025 schon KI benutzt?",
+          "options": [
+            "Über dreißig Millionen.",
+            "Über drei Millionen.",
+            "Über dreihundert Millionen."
+          ],
+          "answer": 0,
+          "at": "h6-pc12-16"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc12-17"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc12-19",
+          "at": "h6-pc12-20",
+          "q": {
+            "id": "h6-pc12-q3",
+            "zh": "为什么老人也喜欢用人工智能？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "老人|lao3 ren2",
+              "也|ye3",
+              "喜欢|xi3 huan5",
+              "用|yong4",
+              "人工智能|ren2 gong1 zhi4 neng2"
+            ],
+            "spoken": "wei4 shen2 me5/lao3 ren2/ye2/xi3 huan5/yong4/ren2 gong1 zhi4 neng2 ?",
+            "de": "Warum nutzen auch Ältere gern künstliche Intelligenz?"
+          },
+          "options": [
+            {
+              "id": "h6-pc12-q3a",
+              "zh": "不用打字，说什么它都能听懂。",
+              "words": [
+                "不用|bu2 yong4",
+                "打|da3",
+                "字|zi4",
+                "说|shuo1",
+                "什么|shen2 me5",
+                "它|ta1",
+                "都|dou1",
+                "能|neng2",
+                "听|ting1",
+                "懂|dong3"
+              ],
+              "spoken": "bu2 yong4/da3/zi4 , shuo1/shen2 me5/ta1/dou1/neng2/ting1/dong3 .",
+              "de": "Man muss nicht tippen, sie versteht alles, was man sagt."
+            },
+            {
+              "id": "h6-pc12-q3b",
+              "zh": "它从来不说错。",
+              "words": [
+                "它|ta1",
+                "从来|cong2 lai2",
+                "不|bu4",
+                "说|shuo1",
+                "错|cuo4"
+              ],
+              "spoken": "ta1/cong2 lai2/bu4/shuo1/cuo4 .",
+              "de": "Sie irrt sich nie."
+            },
+            {
+              "id": "h6-pc12-q3c",
+              "zh": "用它不花钱。",
+              "words": [
+                "用|yong4",
+                "它|ta1",
+                "不|bu4",
+                "花|hua1",
+                "钱|qian2"
+              ],
+              "spoken": "yong4/ta1/bu4/hua1/qian2 .",
+              "de": "Sie kostet nichts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sollen Ältere bei Arzt, Medikamenten und Geld tun?",
+          "options": [
+            "Den Arzt oder die Familie fragen.",
+            "Nur der KI glauben.",
+            "Gar kein Handy benutzen."
+          ],
+          "answer": 0,
+          "at": "h6-pc12-24"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc12-26",
+          "at": "h6-pc12-28",
+          "q": {
+            "id": "h6-pc12-q4",
+            "zh": "爷爷最后决定怎么写诗？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "最后|zui4 hou4",
+              "决定|jue2 ding4",
+              "怎么|zen3 me5",
+              "写|xie3",
+              "诗|shi1"
+            ],
+            "spoken": "ye2 ye5/zui4 hou4/jue2 ding4/zen3 me5/xie3/shi1 ?",
+            "de": "Wie will Opa das Gedicht am Ende schreiben?"
+          },
+          "options": [
+            {
+              "id": "h6-pc12-q4a",
+              "zh": "自己写，不让机器写。",
+              "words": [
+                "自己|zi4 ji3",
+                "写|xie3",
+                "不|bu4",
+                "让|rang4",
+                "机器|ji1 qi4",
+                "写|xie3"
+              ],
+              "spoken": "zi4 ji2/xie3 , bu2/rang4/ji1 qi4/xie3 .",
+              "de": "Selbst, nicht von einer Maschine."
+            },
+            {
+              "id": "h6-pc12-q4b",
+              "zh": "让人工智能写。",
+              "words": [
+                "让|rang4",
+                "人工智能|ren2 gong1 zhi4 neng2",
+                "写|xie3"
+              ],
+              "spoken": "rang4/ren2 gong1 zhi4 neng2/xie3 .",
+              "de": "Von der künstlichen Intelligenz."
+            },
+            {
+              "id": "h6-pc12-q4c",
+              "zh": "让欣怡帮他写。",
+              "words": [
+                "让|rang4",
+                "欣怡|xin1 yi2",
+                "帮|bang1",
+                "他|ta1",
+                "写|xie3"
+              ],
+              "spoken": "rang4/xin1 yi2/bang1/ta1/xie3 .",
+              "de": "Xinyi soll ihm helfen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc12-05",
+            "h6-pc12-14",
+            "h6-pc12-21",
+            "h6-pc12-25"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "人工智能|ren2 gong1 zhi4 neng2",
+            "提示|ti2 shi4",
+            "与其|yu3 qi2",
+            "酱油|jiang4 you2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

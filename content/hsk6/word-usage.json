@@ -2856,6 +2856,250 @@
         "还原|huan2 yuan2"
       ],
       "why": "修复 heißt „reparieren, wiederherstellen“, bei Wertvollem oder Beziehungen (修复关系). 修, 修理 und 维修 reparieren Geräte. 恢复 und 还原 bringen in den alten Zustand."
+    },
+    {
+      "words": [
+        "型号|xing2 hao4",
+        "类型|lei4 xing2",
+        "模式|mo2 shi4"
+      ],
+      "why": "型号 ist die Modellbezeichnung eines Geräts (手机的型号). 类型 ist ein Typ, eine Art von etwas. 模式 ist ein Muster oder Modus, etwa 长辈模式."
+    },
+    {
+      "words": [
+        "性能|xing4 neng2",
+        "功能|gong1 neng2",
+        "作用|zuo4 yong4",
+        "职务|zhi2 wu4"
+      ],
+      "why": "性能 ist die Leistung eines Geräts: wie gut es arbeitet (性能好). 功能 sind seine Funktionen, also was es kann; 作用 ist die Wirkung. 职务 ist eine Funktion im Amt."
+    },
+    {
+      "words": [
+        "性能|xing4 neng2",
+        "成绩|cheng2 ji4",
+        "表现|biao3 xian4",
+        "成就|cheng2 jiu4",
+        "效率|xiao4 lv4"
+      ],
+      "why": "性能 ist die technische Leistung einer Maschine. 成绩 ist die Leistung in Schule und Sport, 表现 wie sich jemand zeigt, 成就 eine große Leistung, 效率 die Effizienz."
+    },
+    {
+      "words": [
+        "存储|cun2 chu3",
+        "储存|chu3 cun2",
+        "存|cun2",
+        "保存|bao3 cun2",
+        "存放|cun2 fang4"
+      ],
+      "why": "存储 heißt „speichern“ bei Daten und Geräten (存储照片). 储存 lagert Vorräte und Energie, 存放 stellt Dinge ab, 存 legt Geld oder Sachen ab, 保存 heißt „aufbewahren“."
+    },
+    {
+      "words": [
+        "启动|qi3 dong4",
+        "出发|chu1 fa1",
+        "起飞|qi3 fei1"
+      ],
+      "why": "启动 heißt „starten“ bei Maschinen, Programmen und Projekten (启动手机). 出发 heißt „aufbrechen, losfahren“; 起飞 sagt man vom Flugzeug: „abheben“."
+    },
+    {
+      "words": [
+        "运行|yun4 xing2",
+        "跑|pao3",
+        "跑步|pao3 bu4",
+        "行走|xing2 zou3"
+      ],
+      "why": "运行 heißt „laufen“ im Sinn von in Betrieb sein: Programme, Maschinen, Züge (软件在运行). 跑 und 跑步 heißen „rennen, joggen“, 行走 „zu Fuß gehen“."
+    },
+    {
+      "words": [
+        "故障|gu4 zhang4",
+        "缺陷|que1 xian4"
+      ],
+      "why": "故障 ist eine Störung: Ein Gerät läuft nicht mehr richtig (出了故障). 缺陷 ist ein Mangel, den etwas von Anfang an hat."
+    },
+    {
+      "words": [
+        "查询|cha2 xun2",
+        "查|cha2",
+        "查找|cha2 zhao3",
+        "参考|can1 kao3"
+      ],
+      "why": "查询 heißt „abfragen“: Daten oder Auskunft bei einer Stelle (查询天气). 查 und 查找 heißen „nachschlagen, suchen“. 参考 heißt „zum Vergleich heranziehen“."
+    },
+    {
+      "words": [
+        "文档|wen2 dang4",
+        "文件|wen2 jian4",
+        "证件|zheng4 jian4",
+        "文献|wen2 xian4"
+      ],
+      "why": "文档 ist eine Datei am Computer oder Handy (打开文档). 文件 ist ein Dokument, eine Akte, auch eine Datei. 证件 ist ein Ausweis, 文献 ist Fachliteratur."
+    },
+    {
+      "words": [
+        "粘贴|zhan1 tie1",
+        "贴|tie1"
+      ],
+      "why": "粘贴 heißt „einfügen“ am Computer und „ankleben“, eher schriftlich (复制粘贴). 贴 ist das Alltagswort fürs Kleben (贴照片)."
+    },
+    {
+      "words": [
+        "马虎|ma3 hu5",
+        "粗心|cu1 xin1",
+        "随便|sui2 bian4"
+      ],
+      "why": "马虎 heißt „schlampig“ bei der Arbeit, mündlich (做事马虎). 粗心 heißt „unachtsam“: Man übersieht etwas. 随便 heißt „beliebig, wie man will“."
+    },
+    {
+      "words": [
+        "以便|yi3 bian4",
+        "为了|wei4 le5",
+        "以|yi3"
+      ],
+      "why": "以便 heißt „damit, um zu“ und leitet schriftlich den zweiten Satzteil ein (…，以便…). 为了 nennt den Zweck vorne. 以 heißt „um zu“ in festen Ausdrücken."
+    },
+    {
+      "words": [
+        "扫描|sao3 miao2",
+        "扫|sao3"
+      ],
+      "why": "扫描 heißt „scannen“: Fotos, Papiere, Codes (扫描照片). 扫 heißt „kehren, fegen“ und im Alltag auch „scannen“ beim Code (扫码)."
+    },
+    {
+      "words": [
+        "图像|tu2 xiang4",
+        "画|hua4",
+        "图|tu2",
+        "图片|tu2 pian4",
+        "画面|hua4 mian4",
+        "图画|tu2 hua4",
+        "形象|xing2 xiang4"
+      ],
+      "why": "图像 ist ein Bild, das ein Gerät zeigt oder erzeugt. 图片 und 图 sind Bilder und Fotos, 画 und 图画 gemalt, 画面 ist das Bild auf dem Schirm, 形象 das Bild von jemandem."
+    },
+    {
+      "words": [
+        "输出|shu1 chu1",
+        "花|hua1",
+        "花费|hua1 fei4",
+        "期|qi1",
+        "版|ban3",
+        "版本|ban3 ben3"
+      ],
+      "why": "输出 heißt Daten „ausgeben, exportieren“ (输出文件). Geld ausgeben heißt 花 oder 花费. Die Ausgabe einer Zeitschrift ist 期, die eines Buches 版 oder 版本."
+    },
+    {
+      "words": [
+        "传输|chuan2 shu1",
+        "转让|zhuan3 rang4"
+      ],
+      "why": "传输 heißt Daten oder Signale „übertragen“ (传输照片). 转让 heißt Rechte oder Besitz an andere übertragen."
+    },
+    {
+      "words": [
+        "转换|zhuan3 huan4",
+        "换|huan4",
+        "倒|dao3",
+        "更换|geng1 huan4"
+      ],
+      "why": "转换 heißt „umwandeln, umstellen“ in eine andere Form (转换文件). 换 und 更换 heißen „wechseln, austauschen“, 倒 heißt „umsteigen, wechseln“ unterwegs."
+    },
+    {
+      "words": [
+        "精准|jing1 zhun3",
+        "准确|zhun3 que4",
+        "准|zhun3",
+        "仔细|zi3 xi4",
+        "刚|gang1",
+        "刚好|gang1 hao3",
+        "就是|jiu4 shi4",
+        "整|zheng3"
+      ],
+      "why": "精准 heißt „präzise, punktgenau“ (精准定位). 准确 und 准 heißen „genau, richtig“, 仔细 „sorgfältig“. 刚, 刚好, 就是 und 整 heißen „genau“ bei Zeit, Menge oder Zustimmung."
+    },
+    {
+      "words": [
+        "生成|sheng1 cheng2",
+        "产生|chan3 sheng1",
+        "形成|xing2 cheng2",
+        "兴起|xing1 qi3"
+      ],
+      "why": "生成 heißt „erzeugen“, oft von Computer oder KI (生成图片). 产生 heißt „entstehen, hervorrufen“, 形成 „sich bilden“, 兴起 „aufkommen“."
+    },
+    {
+      "words": [
+        "识别|shi2 bie2",
+        "区别|qu1 bie2",
+        "分别|fen1 bie2",
+        "认|ren4"
+      ],
+      "why": "识别 heißt „erkennen, unterscheiden“, genau hinsehend oder per Technik (识别声音). 区别 und 分别 heißen „unterscheiden“, 认 heißt „erkennen“ bei Bekannten."
+    },
+    {
+      "words": [
+        "提示|ti2 shi4",
+        "提醒|ti2 xing3",
+        "指出|zhi3 chu1",
+        "线索|xian4 suo3"
+      ],
+      "why": "提示 ist ein Hinweis, auch auf dem Bildschirm (系统提示). 提醒 heißt „erinnern, Bescheid geben“, 指出 „auf etwas hinweisen“. 线索 ist ein Hinweis bei der Suche."
+    },
+    {
+      "words": [
+        "指定|zhi3 ding4",
+        "确立|que4 li4",
+        "定|ding4",
+        "规定|gui1 ding4",
+        "确定|que4 ding4",
+        "制定|zhi4 ding4",
+        "认定|ren4 ding4"
+      ],
+      "why": "指定 heißt „bestimmen“: eine Person, einen Ort, eine Zeit (指定地点). 确立 heißt Regeln oder Ziele fest etablieren. 定, 确定 „festlegen“, 规定 Regel, 制定 „ausarbeiten“, 认定 „überzeugt sein“."
+    },
+    {
+      "words": [
+        "许可|xu3 ke3",
+        "让|rang4",
+        "允许|yun3 xu3",
+        "准|zhun3"
+      ],
+      "why": "许可 ist die Erlaubnis, schriftlich, oft amtlich (得到许可). 允许 heißt „erlauben“, 让 „lassen“. 准 erlaubt oder verbietet in Regeln (不准拍照)."
+    },
+    {
+      "words": [
+        "适宜|shi4 yi2",
+        "合适|he2 shi4",
+        "适合|shi4 he2",
+        "适当|shi4 dang4",
+        "适用|shi4 yong4"
+      ],
+      "why": "适宜 heißt „geeignet, zuträglich“, schriftlich, etwa beim Wetter (适宜旅游). 合适 und 适合 sind die Alltagswörter, 适当 heißt „angemessen“, 适用 „anwendbar“."
+    },
+    {
+      "words": [
+        "来往|lai2 wang3",
+        "联系|lian2 xi4",
+        "交往|jiao1 wang3",
+        "接触|jie1 chu4"
+      ],
+      "why": "来往 heißt „miteinander zu tun haben“ (跟邻居来往). 联系 ist Kontakt per Telefon oder Brief, 交往 Umgang und Freundschaft, 接触 „in Berührung kommen“."
+    },
+    {
+      "words": [
+        "佩服|pei4 fu2",
+        "羡慕|xian4 mu4",
+        "欣赏|xin1 shang3"
+      ],
+      "why": "佩服 heißt „bewundern“ aus Respekt vor Können oder Mut (我很佩服他). 羡慕 heißt „beneiden“: Man hätte es selbst gern. 欣赏 heißt „schätzen, genießen“."
+    },
+    {
+      "words": [
+        "钟头|zhong1 tou2",
+        "小时|xiao3 shi2",
+        "时|shi2"
+      ],
+      "why": "钟头 heißt „Stunde“ als Dauer, mündlich (两个钟头). 小时 ist das gewöhnliche Wort, 时 steht schriftlich und bei Uhrzeiten."
     }
   ],
   "examples": {}

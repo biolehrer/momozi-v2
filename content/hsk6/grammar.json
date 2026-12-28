@@ -1214,6 +1214,106 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g220",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 459",
+      "title": "Damit: …，以便 …",
+      "summary": "以便 (yǐbiàn) verbindet zwei Satzteile: Vorn steht, was man tut, hinter 以便 steht, wozu: damit etwas danach leichter oder überhaupt möglich ist. Es klingt schriftlich und steht gern in Bitten, Hinweisen und Berichten. 请留下您的电话，以便我们联系您。 Bitte hinterlassen Sie Ihre Telefonnummer, damit wir Sie erreichen können.",
+      "explain": [
+        "以便 steht am Anfang des zweiten Satzteils, nach dem Komma. Danach kommt, was durch das Erste möglich werden soll: 以便联系 (yǐbiàn liánxì) „damit man Kontakt aufnehmen kann“, 以便以后再看 (yǐbiàn yǐhòu zài kàn) „damit man es später noch einmal ansehen kann“. Oft hat der zweite Teil eine andere Person als Subjekt: 我把钥匙放在门口，以便你回来的时候拿。",
+        "Im Gespräch sagt man dafür meist 好 (hǎo) oder setzt den Zweck mit 为了 (wèile) nach vorn: 你把电话写下来，好联系 (nǐ bǎ diànhuà xiě xiàlai hǎo liánxì) „schreib die Nummer auf, dann können wir uns melden“; 为了联系方便，请留下电话。 以便 passt besser zu Aushängen, Briefen und Ansagen."
+      ],
+      "patterns": [
+        {
+          "form": "A，以便 B",
+          "de": "A tun, damit B (leichter) möglich ist"
+        },
+        {
+          "form": "请 …，以便 …",
+          "de": "bitte …, damit …"
+        },
+        {
+          "form": "为了 B，A",
+          "de": "um B zu …, A tun (Zweck vorn)"
+        }
+      ],
+      "examples": [
+        "h6-l56-s21",
+        "h6-l56-s22",
+        "h6-l56-s23"
+      ],
+      "pitfalls": [
+        "以便 steht nicht am Satzanfang: nicht 以便联系，请留下电话, sondern 请留下电话，以便联系. Wer den Zweck nach vorn stellen will, nimmt 为了: 为了联系方便，请留下电话。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g229",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Ältere im digitalen Alltag (银发族)",
+      "summary": "Ältere Menschen heißen in China gern 银发族 (yínfàzú) „die Silberhaarigen“. Wer heute ohne Smartphone lebt, hat es schwer: Bezahlen, Arzttermine, Bus und Taxi, vieles geht über das Handy. Trotzdem sind viele Ältere längst online, und immer mehr probieren auch künstliche Intelligenz aus.",
+      "explain": [
+        "Im November 2020 hat der Staatsrat einen Plan beschlossen, wie man den Älteren im digitalen Alltag hilft (国办发〔2020〕45号, vom 15. November, veröffentlicht am 24. November). Darin steht unter anderem: Niemand darf Bargeld ablehnen; Krankenhäuser behalten Schalter, an denen Menschen bei Anmeldung und Bezahlung helfen; und Apps sollen eine einfache Fassung mit großer Schrift und Sprache bekommen.",
+        "Diese Fassung heißt in vielen Apps 长辈模式 (zhǎngbèi móshì) „Modus für die Älteren“ oder 关怀模式 (guānhuái móshì) „Fürsorge-Modus“. Für die Kluft zwischen Jung und Alt gibt es ein eigenes Wort: 数字鸿沟 (shùzì hónggōu) „digitaler Graben“. Ende 2025 hatten 30,9 Millionen Menschen ab 60 schon künstliche Intelligenz benutzt, 9,4 Millionen mehr als ein halbes Jahr davor (CNNIC, 57. Bericht zur Internetentwicklung, Februar 2026). Wie Lena und Xinyi bringen in vielen Wohnvierteln Freiwillige, Enkel und Nachbarn den Älteren das Handy bei."
+      ],
+      "patterns": [
+        {
+          "form": "银发族 (yínfàzú)",
+          "de": "die Älteren, „die Silberhaarigen“"
+        },
+        {
+          "form": "长辈模式 (zhǎngbèi móshì)",
+          "de": "Modus für Ältere: große Schrift, einfache Bedienung"
+        },
+        {
+          "form": "数字鸿沟 (shùzì hónggōu)",
+          "de": "digitale Kluft"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g230",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan)",
+      "title": "Lieber … als …: 与其 …，不如 …",
+      "summary": "与其 A，不如 B (yǔqí A, bùrú B) wägt zwei Möglichkeiten ab und entscheidet sich für die zweite: Statt A ist B besser. 与其自己想半天，不如问问人工智能。 Statt selbst lange zu grübeln, frag lieber die KI.",
+      "explain": [
+        "与其 (yǔqí) steht vor der Möglichkeit, die man verwirft, 不如 (bùrú) vor der, die man vorzieht. Beide Teile sind meist Verben oder kurze Sätze: 与其坐车，不如走路 (yǔqí zuò chē, bùrú zǒulù) „statt mit dem Bus zu fahren, lieber zu Fuß gehen“. Mit 还不如 (hái bùrú) klingt der zweite Teil noch etwas stärker: Das wäre sogar besser.",
+        "不如 kennt man schon als „nicht so gut wie“: 我的汉语不如他 (wǒ de Hànyǔ bùrú tā) „mein Chinesisch ist nicht so gut wie seins“. In 与其 … 不如 … steckt dasselbe: A ist nicht so gut wie B. Das Muster klingt etwas überlegt und steht im Gespräch gern bei Ratschlägen."
+      ],
+      "patterns": [
+        {
+          "form": "与其 A，不如 B",
+          "de": "statt A lieber B"
+        },
+        {
+          "form": "与其 A，还不如 (hái bùrú) B",
+          "de": "statt A wäre B sogar besser"
+        }
+      ],
+      "examples": [
+        "h6-l58-s19",
+        "h6-l58-s21",
+        "h6-l58-s22"
+      ],
+      "pitfalls": [
+        "Das Bessere steht immer hinten nach 不如, nicht nach 与其: 与其在家等，不如去看看 (yǔqí zài jiā děng bùrú qù kànkan) heißt „statt zu Hause zu warten, lieber hingehen und nachsehen“. Wer die Teile vertauscht, sagt das Gegenteil."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
