@@ -376,6 +376,250 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g081",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 432",
+      "title": "Mit Mühe: 好不容易, 好容易",
+      "summary": "好不容易 (hǎobù róngyì) und 好容易 (hǎoróngyì) heißen beide „mit Mühe und Not, endlich“: Etwas hat lange gedauert oder war schwer, aber am Ende hat es geklappt. Danach steht oft 才 (cái). 我好不容易才找到他 (wǒ hǎobù róngyì cái zhǎodào tā)。 Ich habe ihn erst nach langem Suchen gefunden.",
+      "explain": [
+        "Das 不 verneint hier nichts: Vor einem Verb bedeuten 好不容易 und 好容易 dasselbe. Meist folgt 才: 好容易才买到票 (hǎoróngyì cái mǎidào piào) „erst mit Mühe eine Karte bekommen“. Es kann auch am Satzanfang stehen: 好不容易到了周末，又要加班 (hǎobù róngyì dàole zhōumò yòu yào jiābān) „endlich ist Wochenende, und schon wieder Überstunden“.",
+        "Oft sagt der Satz danach, warum es schade wäre, das mühsam Erreichte wieder zu verlieren: 他好不容易才考上，为什么不干了？ (tā hǎobù róngyì cái kǎoshàng wèishénme bú gàn le) „er hat die Prüfung mit so viel Mühe bestanden, warum hört er auf?“ Im Gespräch ist 好不容易 häufiger als 好容易."
+      ],
+      "patterns": [
+        {
+          "form": "好不容易 / 好容易 + 才 + Verb",
+          "de": "mit Mühe und Not, endlich"
+        },
+        {
+          "form": "好不容易 + Ereignis，…",
+          "de": "endlich ist es so weit, und (dann) …"
+        }
+      ],
+      "examples": [
+        "h6-l21-s03",
+        "h6-l21-s05",
+        "h6-l21-s07"
+      ],
+      "pitfalls": [
+        "Ohne Verb danach, als Aussage über eine Sache, gilt das 不 wieder: 这件事好容易 heißt „das ist ganz leicht“, 这件事好不容易 „das ist gar nicht leicht“. „Mit Mühe“ heißen beide nur vor einem Verb, oft mit 才."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g080",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 411",
+      "title": "Nachsilben: -化, -式, -型 (xíng), -性",
+      "summary": "Vier Silben machen aus einem Wort ein neues, ähnlich wie „-isieren“, „-art“, „-typ“ und „-keit“ im Deutschen: -化 (huà) „zu etwas werden“, -式 (shì) „Art, Stil“, -型 (xíng) „Typ, Größe“, -性 (xìng) „Eigenschaft“. 这是一家小型咖啡店 (zhè shì yì jiā xiǎoxíng kāfēidiàn)。 Das ist ein kleines Café.",
+      "explain": [
+        "-化 steht hinter Adjektiven und Nomen und sagt, dass etwas so wird oder so gemacht wird: 现代化 (xiàndàihuà) „modern machen, Modernisierung“, 数字化 (shùzìhuà) „Digitalisierung“. -性 macht eine Eigenschaft daraus, wie „-keit“ oder „-heit“: 重要性 (zhòngyàoxìng) „Wichtigkeit“, 个性 (gèxìng) „Persönlichkeit“, 一次性 (yícìxìng) „Einweg-, nur einmal“.",
+        "-式 heißt „Art, Stil, Form“: 中式 (zhōngshì) „im chinesischen Stil“, 西式 (xīshì) „westlich“, 正式 (zhèngshì) „förmlich, offiziell“. -型 (xíng) heißt „Typ, Bauart, Größe“: 大型 (dàxíng) „groß, Groß-“, 小型 (xiǎoxíng) „klein, Klein-“, 新型 (xīnxíng) „neuartig“. Wörter mit -式 (shì) und -型 (xíng) stehen meist vor einem Nomen: 新型的机器 (xīnxíng de jīqì) „eine Maschine neuer Bauart“."
+      ],
+      "patterns": [
+        {
+          "form": "Adjektiv / Nomen + 化",
+          "de": "zu etwas werden, -isieren"
+        },
+        {
+          "form": "Wort + 性",
+          "de": "Eigenschaft: -keit, -heit"
+        },
+        {
+          "form": "Wort + 式",
+          "de": "Art, Stil"
+        },
+        {
+          "form": "Wort + 型 (xíng)",
+          "de": "Typ, Bauart, Größe"
+        }
+      ],
+      "examples": [
+        "h6-l22-s17",
+        "h6-l22-s19",
+        "h6-l22-s21"
+      ],
+      "pitfalls": [
+        "型 (xíng) „Typ“ und 形 (xíng) „Form, Gestalt“ klingen gleich und sehen ähnlich aus. Hinter Größen und bei Arten steht 型 (xíng): 大型, 小型, 类型 (lèixíng) „Art, Typ“. 形 (xíng) steht in Wörtern für die Form: 形式 (xíngshì) „Form“, 形状 (xíngzhuàng) „Gestalt“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g089",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Das Laternenfest (元宵节)",
+      "summary": "Am 15. Tag des ersten Mondmonats, beim ersten Vollmond des Jahres, endet die Zeit des Frühlingsfests mit dem Laternenfest, 元宵节 (Yuánxiāojié). Überall hängen Laternen, man rät Rätsel, die an den Laternen hängen, 猜灯谜 (cāi dēngmí), und isst runde Bällchen aus Klebreismehl: Rund heißt hier, die Familie ist beisammen. 2028 fällt das Fest auf Mittwoch, den 9. Februar.",
+      "explain": [
+        "Im Norden heißen die Bällchen 元宵 (yuánxiāo): Die süße Füllung wird in einem Korb so lange in Klebreismehl gewälzt, bis sie eine Hülle hat; man sagt, sie werden „gerollt“, 滚 (gǔn). Im Süden heißen sie 汤圆 (tāngyuán) und werden mit der Hand gewickelt, 包 (bāo), wie Jiaozi; ihre Füllung kann süß oder herzhaft sein. Beide werden gekocht und sind sehr klebrig: Ältere Menschen und Kinder essen besser nicht zu viele.",
+        "Zum Fest gehören auch Trommeln und Tänze mit Drachen und Löwen. Weil es so laut und fröhlich zugeht, sagt man 闹元宵 (nào yuánxiāo), „das Laternenfest ausgelassen feiern“. Seit 2008 steht das Laternenfest auf der Liste des nationalen immateriellen Kulturerbes Chinas."
+      ],
+      "patterns": [
+        {
+          "form": "元宵节 (Yuánxiāojié)",
+          "de": "Laternenfest, 15. Tag des ersten Mondmonats"
+        },
+        {
+          "form": "猜灯谜 (cāi dēngmí)",
+          "de": "Laternenrätsel raten"
+        },
+        {
+          "form": "闹元宵 (nào yuánxiāo)",
+          "de": "das Laternenfest ausgelassen feiern"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g100",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 413",
+      "title": "Zählwörter: 扇 (shàn), 卷 (juàn)",
+      "summary": "Zwei Zählwörter für bestimmte Dinge. 扇 (shàn) zählt Türen, Tore und Fenster, also Dinge, die man auf- und zumacht. 卷 (juàn) zählt die Bände eines Werks oder einer Reihe. 一扇窗 (yí shàn chuāng) „ein Fenster“.",
+      "explain": [
+        "Für Türen und Fenster sagt man im Gespräch auch 个 (gè): 一个窗户. 扇 (shàn) klingt genauer und steht gern in Beschreibungen: 两扇大窗户 (liǎng shàn dà chuānghu) „zwei große Fenster“, 一扇红门 (yí shàn hóng mén) „ein rotes Tor“. Bei einem Tor mit zwei Flügeln zählt 扇 (shàn) die Flügel: 两扇门 (liǎng shàn mén).",
+        "卷 (juàn) zählt Bände: 这套书一共四卷 (zhè tào shū yígòng sì juàn) „die Reihe hat vier Bände“, 第一卷 (dì yī juàn) „Band 1“. Ein einzelnes Buch zählt man weiter mit 本 (běn); 卷 (juàn) sagt, welcher Teil eines größeren Werks gemeint ist. Für etwas Aufgerolltes, etwa 一卷纸 (yì juǎn zhǐ) „eine Rolle Papier“, liest man das Zeichen im dritten Ton: 卷 (juǎn)."
+      ],
+      "patterns": [
+        {
+          "form": "一扇 (yí shàn) + 门 / 窗 / 窗户",
+          "de": "eine Tür, ein Fenster"
+        },
+        {
+          "form": "第 + Zahl + 卷 (juàn)",
+          "de": "Band Nummer …"
+        },
+        {
+          "form": "一共 + Zahl + 卷 (juàn)",
+          "de": "insgesamt … Bände"
+        }
+      ],
+      "examples": [
+        "h6-l27-s29",
+        "h6-l27-s30",
+        "h6-l27-s31"
+      ],
+      "pitfalls": [
+        "卷 (juàn) heißt nicht „Buch“: nicht 我买了一卷书 (wǒ mǎi le yí juàn shū), sondern 我买了一本书 (wǒ mǎi le yì běn shū). 卷 (juàn) steht nur bei Bänden eines Werks, mit Zahl oder 第."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g109",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Chengyu-Geschichten für Kinder (成语故事)",
+      "summary": "Ein 成语 (chéngyǔ) ist eine feste Wendung, meist aus vier Zeichen. Viele stammen aus alten Texten und fassen eine ganze Geschichte in vier Silben. Chinesische Kinder lernen sie früh und oft zuerst als Geschichte: im Bilderbuch, im Zeichentrickfilm oder von den Eltern vor dem Schlafen.",
+      "explain": [
+        "守株待兔 (shǒuzhūdàitù) „am Baumstumpf auf Hasen warten“ stammt aus dem Buch 韩非子 (Hánfēizǐ): Ein Bauer sieht, wie ein Hase gegen einen Baumstumpf rennt und stirbt. Danach wartet er jeden Tag dort, statt sein Feld zu bestellen. Man sagt es über jemanden, der auf Glück wartet, statt etwas zu tun.",
+        "画蛇添足 (huàshétiānzú) „der Schlange Füße malen“ stammt aus dem 战国策 (Zhànguó cè): Wer zuerst eine Schlange malt, bekommt den Wein. Der Schnellste malt noch Füße dazu und verliert, denn eine Schlange hat keine. Man sagt es, wenn jemand etwas durch Unnötiges verdirbt. Früher lasen Kinder solche Geschichten oft als 连环画 (liánhuánhuà): kleine Bildbändchen mit einem Bild und ein paar Zeilen auf jeder Seite."
+      ],
+      "patterns": [
+        {
+          "form": "讲成语故事 (jiǎng chéngyǔ gùshi)",
+          "de": "eine Chengyu-Geschichte erzählen"
+        },
+        {
+          "form": "这个成语出自 … (chūzì)",
+          "de": "dieses Chengyu stammt aus …"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g120",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 410",
+      "title": "Vorsilben: 超-, 多-, 反-, 无-, 亚 (yà)-, 准-",
+      "summary": "Einige Zeichen stehen vor anderen Wörtern wie eine Vorsilbe und geben ihnen eine feste Bedeutung, ähnlich wie im Deutschen „über-“ oder „-los“. 超 (chāo) heißt „über-, mehr als“, 多 (duō) „viel-, mehr-“, 反 (fǎn) „gegen-, umgekehrt“, 无 (wú) „ohne, -los“, 亚 (yà) „an zweiter Stelle“ und 准 (zhǔn) „künftig, so gut wie“. 他获得了亚军 (tā huòdé le yàjūn)。 Er ist Zweiter geworden.",
+      "explain": [
+        "超越 (chāoyuè) heißt „übertreffen“, 超过 (chāoguò) „überholen, mehr sein als“, 超市 (chāoshì) ist der „Supermarkt“. Gesprochen steht 超 auch vor Adjektiven: 超好吃 (chāo hǎochī) „super lecker“. 多 heißt „viele davon“: 多数 (duōshù) „die meisten“, 多样 (duōyàng) „vielfältig“.",
+        "反 kehrt um: 反对 (fǎnduì) „dagegen sein“, 反作用 (fǎnzuòyòng) „Gegenwirkung“. 无 heißt „ohne“: 无数 (wúshù) „unzählig“, 无法 (wúfǎ) „keine Möglichkeit haben“, 无所谓 (wúsuǒwèi) „egal, gleichgültig“.",
+        "亚 (yà) heißt „gleich nach dem Ersten“: 亚军 (yàjūn) ist der zweite Platz nach dem 冠军 (guànjūn). In 亚洲 (Yàzhōu) „Asien“ gibt 亚 (yà) nur den Klang wieder. 准 vor einer Person heißt „künftig, bald“: 准新娘 (zhǔn xīnniáng) „die künftige Braut“, 准妈妈 (zhǔn māma) „die werdende Mutter“."
+      ],
+      "patterns": [
+        {
+          "form": "超 + Wort: 超越, 超过, 超市",
+          "de": "über-, mehr als"
+        },
+        {
+          "form": "多 + Wort: 多数, 多样",
+          "de": "viel-, mehr-"
+        },
+        {
+          "form": "反 + Wort: 反对, 反作用",
+          "de": "gegen-, umgekehrt"
+        },
+        {
+          "form": "无 + Wort: 无数, 无法, 无所谓",
+          "de": "ohne, -los"
+        },
+        {
+          "form": "亚 (yà) + Wort: 亚军",
+          "de": "an zweiter Stelle"
+        },
+        {
+          "form": "准 + Person: 准新娘, 准妈妈",
+          "de": "künftig, werdend"
+        }
+      ],
+      "examples": [
+        "h6-l33-s02",
+        "h6-l33-s03",
+        "h6-l33-s04"
+      ],
+      "pitfalls": [
+        "Nicht jedes 准 oder 超 ist eine Vorsilbe: In 准时 (zhǔnshí) „pünktlich“ heißt 准 „genau“. Und 亚 (yà) allein heißt nicht „Zweiter“: „Er ist Zweiter“ heißt 他是亚军 oder 他是第二名, nicht 他是亚 (tā shì yà)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g129",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: 植树节 und die „Grüne Mauer“ 三北防护林 (Sānběi fánghùlín)",
+      "summary": "Seit 1979 ist der 12. März in China der Tag des Baumpflanzens, 植树节 (zhíshùjié); im Februar 1979 hat der Ständige Ausschuss des Nationalen Volkskongresses ihn festgelegt. An diesem Tag und in den Wochen davor pflanzen Schulen, Arbeitsstellen und Familien im ganzen Land Bäume.",
+      "explain": [
+        "Am 13. Dezember 1981 beschloss der Volkskongress das freiwillige Pflanzen aller Bürger, 全民义务植树 (quánmín yìwù zhíshù), das eigentlich eine Pflicht ist: Nach den Regeln des Staatsrats vom 27. Februar 1982 soll jeder Mann von 11 bis 60 und jede Frau von 11 bis 55 Jahren drei bis fünf Bäume im Jahr pflanzen.",
+        "1978 begann der Staat das Programm 三北防护林 (Sānběi fánghùlín): Schutzwälder in den „drei Norden“, also im Nordwesten, im Norden und im Nordosten, von Xinjiang bis Heilongjiang. Sie sollen Wind und Sand aufhalten; man nennt sie auch 绿色长城 (lǜsè chángchéng), die „Grüne Mauer“. In den Gebieten des Programms ist der Waldanteil von 5,05 auf 13,84 Prozent gestiegen (Xinhua, Oktober 2024).",
+        "In ganz China ist heute mehr als ein Viertel des Landes Wald (Xinhua, Dezember 2025); von 2021 bis 2025 kam etwa ein Viertel der neuen Grünflächen der Welt aus China. Sandstürme gibt es trotzdem: Der vom 15. März 2021 war nach dem Wetteramt der stärkste seit zehn Jahren, sein Staub kam vor allem aus der Mongolei."
+      ],
+      "patterns": [
+        {
+          "form": "植树节 (zhíshùjié)",
+          "de": "Tag des Baumpflanzens, 12. März"
+        },
+        {
+          "form": "种树 (zhòng shù)",
+          "de": "Bäume pflanzen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

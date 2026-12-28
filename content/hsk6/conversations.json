@@ -5353,6 +5353,3954 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv05",
+      "title": "Ein Name für das Café",
+      "scene": "Abends sitzen alle müde im fast fertigen Café. Nur ein Name fehlt noch.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "jj": {
+          "name": "姐姐",
+          "de": "Haorans Schwester",
+          "voice": "f"
+        },
+        "hj": {
+          "name": "画家",
+          "de": "der Maler",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv05-01",
+          "who": "jj",
+          "zh": "好容易才把画挂好了！浩然已经回家睡觉了，明天他四点就得起床。",
+          "words": [
+            "好容易|hao3 rong2 yi4",
+            "才|cai2",
+            "把|ba3",
+            "画|hua4",
+            "挂|gua4",
+            "好|hao3",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "已经|yi3 jing1",
+            "回|hui2",
+            "家|jia1",
+            "睡觉|shui4 jiao4",
+            "了|le5",
+            "明天|ming2 tian1",
+            "他|ta1",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "得|dei3",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "hao3 rong2 yi4/cai2/ba3/hua4/gua4/hao3/le5 ! hao4 ran2/yi3 jing1/hui2/jia1/shui4 jiao4/le5 , ming2 tian1/ta1/si4/dian3/jiu4/dei2/qi3 chuang2 .",
+          "de": "Endlich hängt das Bild! Haoran ist schon nach Hause schlafen gegangen, morgen muss er um vier aufstehen.",
+          "lit": "Erst mit Mühe haben wir das Bild fertig aufgehängt! Haoran ist schon nach Hause gegangen und schläft, morgen muss er schon um vier Uhr aufstehen."
+        },
+        {
+          "id": "h6-cv05-02",
+          "who": "hj",
+          "zh": "桌子摆好了，灯笼也挂上了。现在只差一件事：店还没有名字。",
+          "words": [
+            "桌子|zhuo1 zi5",
+            "摆|bai3",
+            "好|hao3",
+            "了|le5",
+            "灯笼|deng1 long5",
+            "也|ye3",
+            "挂|gua4",
+            "上|shang4",
+            "了|le5",
+            "现在|xian4 zai4",
+            "只|zhi3",
+            "差|cha4",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "店|dian4",
+            "还|hai2",
+            "没有|mei2 you3",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "zhuo1 zi5/bai2/hao3/le5 , deng1 long5/ye3/gua4/shang4/le5 . xian4 zai4/zhi3/cha4/yi2/jian4/shi4 : dian4/hai2/mei2 you3/ming2 zi5 .",
+          "de": "Die Tische stehen, die Laternen hängen auch. Jetzt fehlt nur noch eins: Das Café hat noch keinen Namen.",
+          "lit": "Die Tische sind aufgestellt, die Laternen sind auch aufgehängt. Jetzt fehlt nur eine Sache: Der Laden hat noch keinen Namen."
+        },
+        {
+          "id": "h6-cv05-03",
+          "who": "lena",
+          "zh": "什么？星期三就开业了，还没有名字？",
+          "words": [
+            "什么|shen2 me5",
+            "星期|xing1 qi1",
+            "三|san1",
+            "就|jiu4",
+            "开业|kai1 ye4",
+            "了|le5",
+            "还|hai2",
+            "没有|mei2 you3",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "shen2 me5 ? xing1 qi1/san1/jiu4/kai1 ye4/le5 , hai2/mei2 you3/ming2 zi5 ?",
+          "de": "Was? Am Mittwoch macht ihr schon auf und habt noch keinen Namen?",
+          "lit": "Was? Am Mittwoch wird schon eröffnet, und es gibt noch keinen Namen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "什么？下个月才开业，不着急。",
+                "words": [
+                  "什么|shen2 me5",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "才|cai2",
+                  "开业|kai1 ye4",
+                  "不|bu4",
+                  "着急|zhao2 ji2"
+                ],
+                "spoken": "shen2 me5 ? xia4/ge5/yue4/cai2/kai1 ye4 , bu4/zhao2 ji2 .",
+                "de": "Was? Ihr macht doch erst nächsten Monat auf, keine Eile.",
+                "why": "Das Café eröffnet schon am Mittwoch, am Laternenfest."
+              },
+              {
+                "zh": "名字不重要，我们回家睡觉吧。",
+                "words": [
+                  "名字|ming2 zi5",
+                  "不|bu4",
+                  "重要|zhong4 yao4",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "睡觉|shui4 jiao4",
+                  "吧|ba5"
+                ],
+                "spoken": "ming2 zi5/bu2/zhong4 yao4 , wo3 men5/hui2/jia1/shui4 jiao4/ba5 .",
+                "de": "Der Name ist nicht wichtig, lasst uns nach Hause schlafen gehen.",
+                "why": "Ohne Namen gibt es kein Schild, und Lena will helfen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-04",
+          "who": "jj",
+          "zh": "名字的事困扰了我们一个多月。我们想了二十多个，可是没有一个让人满意。",
+          "words": [
+            "名字|ming2 zi5",
+            "的|de5",
+            "事|shi4",
+            "困扰|kun4 rao3",
+            "了|le5",
+            "我们|wo3 men5",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "月|yue4",
+            "我们|wo3 men5",
+            "想|xiang3",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "个|ge4",
+            "可是|ke3 shi4",
+            "没有|mei2 you3",
+            "一|yi1",
+            "个|ge4",
+            "让|rang4",
+            "人|ren2",
+            "满意|man3 yi4"
+          ],
+          "spoken": "ming2 zi5/de5/shi4/kun4 rao3/le5/wo3 men5/yi2/ge5/duo1/yue4 . wo3 men5/xiang3/le5/er4/shi2/duo1/ge5 , ke3 shi4/mei2 you3/yi2/ge5/rang4/ren2/man3 yi4 .",
+          "de": "Die Namensfrage plagt uns seit über einem Monat. Wir haben uns über zwanzig ausgedacht, aber keiner hat uns gefallen.",
+          "lit": "Die Sache mit dem Namen hat uns über einen Monat zu schaffen gemacht. Wir haben über zwanzig ausgedacht, aber keiner hat einen zufrieden gemacht."
+        },
+        {
+          "id": "h6-cv05-05",
+          "who": "xinyi",
+          "zh": "星期一做牌子的人就要来了，今天晚上一定得想出一个来。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "做|zuo4",
+            "牌子|pai2 zi5",
+            "的|de5",
+            "人|ren2",
+            "就|jiu4",
+            "要|yao4",
+            "来|lai2",
+            "了|le5",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "一定|yi2 ding4",
+            "得|dei3",
+            "想|xiang3",
+            "出|chu1",
+            "一|yi1",
+            "个|ge4",
+            "来|lai2"
+          ],
+          "spoken": "xing1 qi1/yi1/zuo4/pai2 zi5/de5/ren2/jiu4/yao4/lai2/le5 , jin1 tian1/wan3 shang5/yi2 ding4/dei2/xiang3/chu1/yi2/ge5/lai2 .",
+          "de": "Am Montag kommt schon der Mann, der das Schild macht. Heute Abend müssen wir uns unbedingt einen ausdenken.",
+          "lit": "Am Montag kommt der Mensch, der das Schild macht, heute Abend müssen wir unbedingt einen ausdenken."
+        },
+        {
+          "id": "h6-cv05-06",
+          "who": "hj",
+          "zh": "我先说一个。这儿以前是修自行车的，叫“轮子咖啡”怎么样？",
+          "words": [
+            "我|wo3",
+            "先|xian1",
+            "说|shuo1",
+            "一|yi1",
+            "个|ge4",
+            "这儿|zhe4 r5",
+            "以前|yi3 qian2",
+            "是|shi4",
+            "修|xiu1",
+            "自行车|zi4 xing2 che1",
+            "的|de5",
+            "叫|jiao4",
+            "轮子|lun2 zi5",
+            "咖啡|ka1 fei1",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "wo3/xian1/shuo1/yi2/ge5 . zhe4 r5/yi3 qian2/shi4/xiu1/zi4 xing2 che1/de5 , jiao4/lun2 zi5/ka1 fei1/zen3 me5 yang4 ?",
+          "de": "Ich fange an. Hier war früher eine Fahrradwerkstatt. Wie wäre „Café Rad“?",
+          "lit": "Ich sage zuerst einen. Hier hat man früher Fahrräder repariert, wie wäre es mit „Rad-Kaffee“?"
+        },
+        {
+          "id": "h6-cv05-07",
+          "who": "lena",
+          "zh": "有创意！可是客人一听这个名字，会以为这儿还修自行车。",
+          "words": [
+            "有|you3",
+            "创意|chuang4 yi4",
+            "可是|ke3 shi4",
+            "客人|ke4 ren2",
+            "一|yi1",
+            "听|ting1",
+            "这个|zhe4 ge5",
+            "名字|ming2 zi5",
+            "会|hui4",
+            "以为|yi3 wei2",
+            "这儿|zhe4 r5",
+            "还|hai2",
+            "修|xiu1",
+            "自行车|zi4 xing2 che1"
+          ],
+          "spoken": "you3/chuang4 yi4 ! ke3 shi4/ke4 ren2/yi4/ting1/zhe4 ge5/ming2 zi5 , hui4/yi3 wei2/zhe4 r5/hai2/xiu1/zi4 xing2 che1 .",
+          "de": "Originell! Aber bei dem Namen denken die Gäste doch, dass man hier immer noch Fahrräder repariert.",
+          "lit": "Kreativ! Aber sobald die Gäste diesen Namen hören, werden sie glauben, dass man hier noch Fahrräder repariert.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了，就叫这个吧！",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "就|jiu4",
+                  "叫|jiao4",
+                  "这个|zhe4 ge5",
+                  "吧|ba5"
+                ],
+                "spoken": "tai4/hao3/le5 , jiu4/jiao4/zhe4 ge5/ba5 !",
+                "de": "Super, nehmen wir den!",
+                "why": "Dann wäre die Suche schon vorbei, aber Lena findet, dass der Name nach einer Werkstatt klingt."
+              },
+              {
+                "zh": "这儿以前是卖菜的吗？",
+                "words": [
+                  "这儿|zhe4 r5",
+                  "以前|yi3 qian2",
+                  "是|shi4",
+                  "卖|mai4",
+                  "菜|cai4",
+                  "的|de5",
+                  "吗|ma5"
+                ],
+                "spoken": "zhe4 r5/yi3 qian2/shi4/mai4/cai4/de5/ma5 ?",
+                "de": "War hier früher ein Gemüseladen?",
+                "why": "Der Maler hat gerade gesagt, dass hier eine Fahrradwerkstatt war."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-08",
+          "who": "jj",
+          "zh": "丽娜说得对。名字至关重要，要有个性，还要让人一看就知道是喝咖啡的地方。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "名字|ming2 zi5",
+            "至关重要|zhi4 guan1 zhong4 yao4",
+            "要|yao4",
+            "有|you3",
+            "个性|ge4 xing4",
+            "还|hai2",
+            "要|yao4",
+            "让|rang4",
+            "人|ren2",
+            "一|yi1",
+            "看|kan4",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "是|shi4",
+            "喝|he1",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "地方|di4 fang5"
+          ],
+          "spoken": "li4 na4/shuo1/de5/dui4 . ming2 zi5/zhi4 guan1 zhong4 yao4 , yao4/you3/ge4 xing4 , hai2/yao4/rang4/ren2/yi2/kan4/jiu4/zhi1 dao4/shi4/he1/ka1 fei1/de5/di4 fang5 .",
+          "de": "Lena hat recht. Der Name ist entscheidend: Er braucht Persönlichkeit, und man muss auf einen Blick sehen, dass man hier Kaffee trinkt.",
+          "lit": "Lena hat richtig gesprochen. Der Name ist äußerst wichtig, er muss Individualität haben und muss die Leute auf einen Blick wissen lassen, dass es ein Ort zum Kaffeetrinken ist."
+        },
+        {
+          "id": "h6-cv05-09",
+          "who": "xinyi",
+          "zh": "那就简单一点儿，叫“胡同咖啡”。",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "简单|jian3 dan1",
+            "一点儿|yi4 dian3 r5",
+            "叫|jiao4",
+            "胡同|hu2 tong4",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "na4/jiu4/jian3 dan1/yi4 dian3 r5 , jiao4/hu2 tong4/ka1 fei1 .",
+          "de": "Dann eben etwas einfacher: „Hutong-Café“.",
+          "lit": "Dann eben ein bisschen einfacher, „Hutong-Kaffee“ nennen."
+        },
+        {
+          "id": "h6-cv05-10",
+          "who": "lena",
+          "zh": "这个名字很简单，可是叫“胡同咖啡”的店太多了，这条街上就有两家。",
+          "words": [
+            "这个|zhe4 ge5",
+            "名字|ming2 zi5",
+            "很|hen3",
+            "简单|jian3 dan1",
+            "可是|ke3 shi4",
+            "叫|jiao4",
+            "胡同|hu2 tong4",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "店|dian4",
+            "太|tai4",
+            "多|duo1",
+            "了|le5",
+            "这|zhe4",
+            "条|tiao2",
+            "街|jie1",
+            "上|shang4",
+            "就|jiu4",
+            "有|you3",
+            "两|liang3",
+            "家|jia1"
+          ],
+          "spoken": "zhe4 ge5/ming2 zi5/hen2/jian3 dan1 , ke3 shi4/jiao4/hu2 tong4/ka1 fei1/de5/dian4/tai4/duo1/le5 , zhe4/tiao2/jie1/shang5/jiu4/you2/liang3/jia1 .",
+          "de": "Der Name ist schön einfach, aber es gibt zu viele „Hutong-Cafés“. Allein in dieser Straße sind es zwei.",
+          "lit": "Dieser Name ist sehr einfach, aber Läden, die „Hutong-Kaffee“ heißen, gibt es zu viele, in dieser Straße gibt es gleich zwei.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这个名字太长了，客人记不住。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "名字|ming2 zi5",
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "客人|ke4 ren2",
+                  "记|ji4",
+                  "不|bu4",
+                  "住|zhu4"
+                ],
+                "spoken": "zhe4 ge5/ming2 zi5/tai4/chang2/le5 , ke4 ren2/ji4/bu2/zhu4 .",
+                "de": "Der Name ist zu lang, den können sich die Gäste nicht merken.",
+                "why": "„Hutong-Café“ ist kurz; Lena stört, dass es schon so viele davon gibt."
+              },
+              {
+                "zh": "胡同？我们的店不是在大街上吗？",
+                "words": [
+                  "胡同|hu2 tong4",
+                  "我们|wo3 men5",
+                  "的|de5",
+                  "店|dian4",
+                  "不|bu4",
+                  "是|shi4",
+                  "在|zai4",
+                  "大|da4",
+                  "街|jie1",
+                  "上|shang4",
+                  "吗|ma5"
+                ],
+                "spoken": "hu2 tong4 ? wo3 men5/de5/dian4/bu2/shi4/zai4/da4/jie1/shang5/ma5 ?",
+                "de": "Hutong? Unser Café liegt doch an einer großen Straße, oder?",
+                "why": "Das Café liegt in einer kleinen Gasse im Hutong."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-11",
+          "who": "hj",
+          "zh": "那加一点儿外国的感觉呢？丽娜，你是汉堡人，你说叫什么好？",
+          "words": [
+            "那|na4",
+            "加|jia1",
+            "一点儿|yi4 dian3 r5",
+            "外国|wai4 guo2",
+            "的|de5",
+            "感觉|gan3 jue2",
+            "呢|ne5",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "是|shi4",
+            "汉堡|han4 bao3",
+            "人|ren2",
+            "你|ni3",
+            "说|shuo1",
+            "叫|jiao4",
+            "什么|shen2 me5",
+            "好|hao3"
+          ],
+          "spoken": "na4/jia1/yi4 dian3 r5/wai4 guo2/de5/gan3 jue2/ne5 ? li4 na4 , ni3/shi4/han4 bao3/ren2 , ni3/shuo1/jiao4/shen2 me5/hao3 ?",
+          "de": "Und wenn wir etwas Ausländisches hineinbringen? Lena, du bist aus Hamburg, was schlägst du vor?",
+          "lit": "Und wenn wir ein bisschen ausländisches Gefühl dazutun? Lena, du bist Hamburgerin, sag du, wie wir es gut nennen?"
+        },
+        {
+          "id": "h6-cv05-12",
+          "who": "lena",
+          "zh": "就叫“汉堡咖啡”吧！我想家的时候，就来这儿喝一杯。",
+          "words": [
+            "就|jiu4",
+            "叫|jiao4",
+            "汉堡|han4 bao3",
+            "咖啡|ka1 fei1",
+            "吧|ba5",
+            "我|wo3",
+            "想|xiang3",
+            "家|jia1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "就|jiu4",
+            "来|lai2",
+            "这儿|zhe4 r5",
+            "喝|he1",
+            "一|yi1",
+            "杯|bei1"
+          ],
+          "spoken": "jiu4/jiao4/han4 bao3/ka1 fei1/ba5 ! wo2/xiang3/jia1/de5/shi2 hou5 , jiu4/lai2/zhe4 r5/he1/yi4/bei1 .",
+          "de": "Nennt es doch „Café Hamburg“! Wenn ich Heimweh habe, komme ich hierher und trinke eine Tasse.",
+          "lit": "Nennt es einfach „Hamburg-Kaffee“! Wenn ich an zu Hause denke, komme ich hierher und trinke eine Tasse.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "在德国，大家只喝茶，不喝咖啡。",
+                "words": [
+                  "在|zai4",
+                  "德国|de2 guo2",
+                  "大家|da4 jia1",
+                  "只|zhi3",
+                  "喝|he1",
+                  "茶|cha2",
+                  "不|bu4",
+                  "喝|he1",
+                  "咖啡|ka1 fei1"
+                ],
+                "spoken": "zai4/de2 guo2 , da4 jia1/zhi3/he1/cha2 , bu4/he1/ka1 fei1 .",
+                "de": "In Deutschland trinkt man nur Tee und keinen Kaffee.",
+                "why": "Das stimmt nicht: In Deutschland trinkt man viel Kaffee."
+              },
+              {
+                "zh": "我不知道，我又不是汉堡人。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "又|you4",
+                  "不|bu4",
+                  "是|shi4",
+                  "汉堡|han4 bao3",
+                  "人|ren2"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 , wo3/you4/bu2/shi4/han4 bao3/ren2 .",
+                "de": "Keine Ahnung, ich bin ja nicht aus Hamburg.",
+                "why": "Lena kommt aus Hamburg."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-13",
+          "who": "xinyi",
+          "zh": "“汉堡咖啡”？客人一看，还以为我们卖汉堡呢！",
+          "words": [
+            "汉堡|han4 bao3",
+            "咖啡|ka1 fei1",
+            "客人|ke4 ren2",
+            "一|yi1",
+            "看|kan4",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "我们|wo3 men5",
+            "卖|mai4",
+            "汉堡|han4 bao3",
+            "呢|ne5"
+          ],
+          "spoken": "han4 bao3/ka1 fei1 ? ke4 ren2/yi2/kan4 , hai2/yi3 wei2/wo3 men5/mai4/han4 bao3/ne5 !",
+          "de": "„Café Hamburg“? Die Gäste denken doch, wir verkaufen Hamburger!",
+          "lit": "„Hamburg-Kaffee“? Wenn die Gäste es sehen, glauben sie noch, wir verkaufen Hamburger!",
+          "note": "汉堡 ist Hamburg, aber auch das Wort für Hamburger."
+        },
+        {
+          "id": "h6-cv05-14",
+          "who": "jj",
+          "zh": "不行不行。我们好容易才找到这个地方，名字不能这么随便。",
+          "words": [
+            "不行|bu4 xing2",
+            "不行|bu4 xing2",
+            "我们|wo3 men5",
+            "好容易|hao3 rong2 yi4",
+            "才|cai2",
+            "找|zhao3",
+            "到|dao4",
+            "这个|zhe4 ge5",
+            "地方|di4 fang5",
+            "名字|ming2 zi5",
+            "不|bu4",
+            "能|neng2",
+            "这么|zhe4 me5",
+            "随便|sui2 bian4"
+          ],
+          "spoken": "bu4 xing2/bu4 xing2 . wo3 men5/hao3 rong2 yi4/cai2/zhao3/dao4/zhe4 ge5/di4 fang5 , ming2 zi5/bu4/neng2/zhe4 me5/sui2 bian4 .",
+          "de": "Nein, nein. Wir haben so lange nach diesem Raum gesucht, da darf der Name nicht so beliebig sein.",
+          "lit": "Geht nicht, geht nicht. Wir haben erst mit Mühe diesen Ort gefunden, der Name darf nicht so beliebig sein."
+        },
+        {
+          "id": "h6-cv05-15",
+          "who": "lena",
+          "zh": "那我们先排除这三个，再想想别的。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "先|xian1",
+            "排除|pai2 chu2",
+            "这|zhe4",
+            "三|san1",
+            "个|ge4",
+            "再|zai4",
+            "想想|xiang3 xiang5",
+            "别的|bie2 de5"
+          ],
+          "spoken": "na4/wo3 men5/xian1/pai2 chu2/zhe4/san1/ge5 , zai4/xiang3 xiang5/bie2 de5 .",
+          "de": "Dann streichen wir erst mal diese drei und überlegen weiter.",
+          "lit": "Dann schließen wir zuerst diese drei aus und denken noch an andere.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们就用这三个名字吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "就|jiu4",
+                  "用|yong4",
+                  "这|zhe4",
+                  "三|san1",
+                  "个|ge4",
+                  "名字|ming2 zi5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/jiu4/yong4/zhe4/san1/ge5/ming2 zi5/ba5 .",
+                "de": "Dann nehmen wir eben alle drei Namen.",
+                "why": "Ein Café braucht einen Namen, und keiner der drei hat gepasst."
+              },
+              {
+                "zh": "那我们明年再想吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "明年|ming2 nian2",
+                  "再|zai4",
+                  "想|xiang3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/ming2 nian2/zai4/xiang3/ba5 .",
+                "de": "Dann überlegen wir nächstes Jahr weiter.",
+                "why": "Am Montag kommt schon der Mann für das Schild."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-16",
+          "who": "hj",
+          "zh": "我累得一点儿创意都没有了。",
+          "words": [
+            "我|wo3",
+            "累|lei4",
+            "得|de5",
+            "一点儿|yi4 dian3 r5",
+            "创意|chuang4 yi4",
+            "都|dou1",
+            "没有|mei2 you3",
+            "了|le5"
+          ],
+          "spoken": "wo3/lei4/de5/yi4 dian3 r5/chuang4 yi4/dou1/mei2 you3/le5 .",
+          "de": "Ich bin so müde, mir fällt gar nichts Originelles mehr ein.",
+          "lit": "Ich bin so müde, dass ich überhaupt keine kreative Idee mehr habe."
+        },
+        {
+          "id": "h6-cv05-17",
+          "who": "lena",
+          "zh": "等一下，你们看门口那幅画。大家都在想名字，只有它在睡觉。",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "你们|ni3 men5",
+            "看|kan4",
+            "门口|men2 kou3",
+            "那|na4",
+            "幅|fu2",
+            "画|hua4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "在|zai4",
+            "想|xiang3",
+            "名字|ming2 zi5",
+            "只有|zhi3 you3",
+            "它|ta1",
+            "在|zai4",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "deng3/yi2 xia4 , ni3 men5/kan4/men2 kou3/na4/fu2/hua4 . da4 jia1/dou1/zai4/xiang3/ming2 zi5 , zhi2 you3/ta1/zai4/shui4 jiao4 .",
+          "de": "Moment, schaut mal das Bild neben der Tür an. Wir zerbrechen uns alle den Kopf, nur sie schläft.",
+          "lit": "Wartet mal, seht ihr das Bild am Eingang an. Alle denken über einen Namen nach, nur sie schläft.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "等一下，我们叫“丽娜咖啡”吧。",
+                "words": [
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "我们|wo3 men5",
+                  "叫|jiao4",
+                  "丽娜|li4 na4",
+                  "咖啡|ka1 fei1",
+                  "吧|ba5"
+                ],
+                "spoken": "deng3/yi2 xia4 , wo3 men5/jiao4/li4 na4/ka1 fei1/ba5 .",
+                "de": "Moment, nennen wir es doch „Café Lena“.",
+                "why": "Das Café gehört der Schwester und ihrem Mann, nicht Lena."
+              },
+              {
+                "zh": "等一下，门口那幅画不美观，拿下来吧。",
+                "words": [
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "门口|men2 kou3",
+                  "那|na4",
+                  "幅|fu2",
+                  "画|hua4",
+                  "不|bu4",
+                  "美观|mei3 guan1",
+                  "拿|na2",
+                  "下来|xia4 lai2",
+                  "吧|ba5"
+                ],
+                "spoken": "deng3/yi2 xia4 , men2 kou3/na4/fu2/hua4/bu4/mei3 guan1 , na2/xia4 lai5/ba5 .",
+                "de": "Moment, das Bild neben der Tür sieht nicht gut aus, nehmen wir es ab.",
+                "why": "Es ist das beste Bild des Malers, und die Schwester hat es gerade erst aufgehängt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-18",
+          "who": "xinyi",
+          "zh": "是浩然的猫！它在画里睡得真香。",
+          "words": [
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "猫|mao1",
+            "它|ta1",
+            "在|zai4",
+            "画|hua4",
+            "里|li3",
+            "睡|shui4",
+            "得|de5",
+            "真|zhen1",
+            "香|xiang1"
+          ],
+          "spoken": "shi4/hao4 ran2/de5/mao1 ! ta1/zai4/hua4/li3/shui4/de5/zhen1/xiang1 .",
+          "de": "Das ist Haorans Katze! Auf dem Bild schläft sie ganz tief.",
+          "lit": "Es ist Haorans Katze! Sie schläft im Bild wirklich süß."
+        },
+        {
+          "id": "h6-cv05-19",
+          "who": "lena",
+          "zh": "叫“猫画咖啡”怎么样？有猫，有画，还有咖啡。",
+          "words": [
+            "叫|jiao4",
+            "猫|mao1",
+            "画|hua4",
+            "咖啡|ka1 fei1",
+            "怎么样|zen3 me5 yang4",
+            "有|you3",
+            "猫|mao1",
+            "有|you3",
+            "画|hua4",
+            "还|hai2",
+            "有|you3",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "jiao4/mao1/hua4/ka1 fei1/zen3 me5 yang4 ? you3/mao1 , you3/hua4 , hai2/you3/ka1 fei1 .",
+          "de": "Wie wäre „Café Katzenbild“? Es gibt eine Katze, Bilder und Kaffee.",
+          "lit": "Wie wäre es, „Katzenbild-Kaffee“ zu nennen? Es gibt eine Katze, es gibt Bilder, und es gibt auch Kaffee.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "叫“小狗咖啡”怎么样？",
+                "words": [
+                  "叫|jiao4",
+                  "小|xiao3",
+                  "狗|gou3",
+                  "咖啡|ka1 fei1",
+                  "怎么样|zen3 me5 yang4"
+                ],
+                "spoken": "jiao4/xiao2/gou3/ka1 fei1/zen3 me5 yang4 ?",
+                "de": "Wie wäre „Café Hündchen“?",
+                "why": "Auf dem Bild ist eine Katze, kein Hund."
+              },
+              {
+                "zh": "叫“猫画咖啡”？不行，客人都不喜欢猫。",
+                "words": [
+                  "叫|jiao4",
+                  "猫|mao1",
+                  "画|hua4",
+                  "咖啡|ka1 fei1",
+                  "不行|bu4 xing2",
+                  "客人|ke4 ren2",
+                  "都|dou1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "猫|mao1"
+                ],
+                "spoken": "jiao4/mao1/hua4/ka1 fei1 ? bu4 xing2 , ke4 ren2/dou1/bu4/xi3 huan5/mao1 .",
+                "de": "„Café Katzenbild“? Geht nicht, die Gäste mögen alle keine Katzen.",
+                "why": "Lena hat die Idee gerade selbst gehabt und findet sie gut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-20",
+          "who": "jj",
+          "zh": "猫画咖啡……简单，好听，又有我们自己的特色。我喜欢！",
+          "words": [
+            "猫|mao1",
+            "画|hua4",
+            "咖啡|ka1 fei1",
+            "简单|jian3 dan1",
+            "好听|hao3 ting1",
+            "又|you4",
+            "有|you3",
+            "我们|wo3 men5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "特色|te4 se4",
+            "我|wo3",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "mao1/hua4/ka1 fei1/jian3 dan1 , hao3 ting1 , you4/you2/wo3 men5/zi4 ji3/de5/te4 se4 . wo2/xi3 huan5 !",
+          "de": "Café Katzenbild … einfach, klingt schön und ist ganz unser eigenes. Gefällt mir!",
+          "lit": "Katzenbild-Kaffee … einfach, klingt gut und hat auch unsere eigene Besonderheit. Ich mag es!"
+        },
+        {
+          "id": "h6-cv05-21",
+          "who": "hj",
+          "zh": "我画了十几年画，最受欢迎的竟然是一只猫。",
+          "words": [
+            "我|wo3",
+            "画|hua4",
+            "了|le5",
+            "十|shi2",
+            "几|ji3",
+            "年|nian2",
+            "画|hua4",
+            "最|zui4",
+            "受|shou4",
+            "欢迎|huan1 ying2",
+            "的|de5",
+            "竟然|jing4 ran2",
+            "是|shi4",
+            "一|yi1",
+            "只|zhi1",
+            "猫|mao1"
+          ],
+          "spoken": "wo3/hua4/le5/shi2/ji3/nian2/hua4 , zui4/shou4/huan1 ying2/de5/jing4 ran2/shi4/yi4/zhi1/mao1 .",
+          "de": "Ich male seit über zehn Jahren, und am beliebtesten ist ausgerechnet eine Katze.",
+          "lit": "Ich habe über zehn Jahre gemalt, das Beliebteste ist unerwartet eine Katze."
+        },
+        {
+          "id": "h6-cv05-22",
+          "who": "lena",
+          "zh": "这说明你画猫画得最好！明天我就告诉浩然。",
+          "words": [
+            "这|zhe4",
+            "说明|shuo1 ming2",
+            "你|ni3",
+            "画|hua4",
+            "猫|mao1",
+            "画|hua4",
+            "得|de5",
+            "最好|zui4 hao3",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "就|jiu4",
+            "告诉|gao4 su5",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "zhe4/shuo1 ming2/ni3/hua4/mao1/hua4/de5/zui4 hao3 ! ming2 tian1/wo3/jiu4/gao4 su5/hao4 ran2 .",
+          "de": "Das zeigt doch, dass du Katzen am besten malst! Morgen sage ich es Haoran.",
+          "lit": "Das erklärt, dass du Katzen malend am besten malst! Morgen sage ich es gleich Haoran.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这说明你应该换一个工作。",
+                "words": [
+                  "这|zhe4",
+                  "说明|shuo1 ming2",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "换|huan4",
+                  "一|yi1",
+                  "个|ge4",
+                  "工作|gong1 zuo4"
+                ],
+                "spoken": "zhe4/shuo1 ming2/ni3/ying1 gai1/huan4/yi2/ge5/gong1 zuo4 .",
+                "de": "Das zeigt, dass du dir eine andere Arbeit suchen solltest.",
+                "why": "Das wäre gemein; Lena mag seine Bilder."
+              },
+              {
+                "zh": "这说明猫不喜欢你。",
+                "words": [
+                  "这|zhe4",
+                  "说明|shuo1 ming2",
+                  "猫|mao1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "你|ni3"
+                ],
+                "spoken": "zhe4/shuo1 ming2/mao1/bu4/xi3 huan5/ni3 .",
+                "de": "Das zeigt, dass die Katze dich nicht mag.",
+                "why": "Die Katze schlief bei seinem ersten Besuch die ganze Zeit neben ihm, und Lena will ihn loben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-23",
+          "who": "xinyi",
+          "zh": "浩然知道了一定会说：我的猫给你们找了个好名字，我喝咖啡得免费！",
+          "words": [
+            "浩然|hao4 ran2",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "说|shuo1",
+            "我|wo3",
+            "的|de5",
+            "猫|mao1",
+            "给|gei3",
+            "你们|ni3 men5",
+            "找|zhao3",
+            "了|le5",
+            "个|ge4",
+            "好|hao3",
+            "名字|ming2 zi5",
+            "我|wo3",
+            "喝|he1",
+            "咖啡|ka1 fei1",
+            "得|dei3",
+            "免费|mian3 fei4"
+          ],
+          "spoken": "hao4 ran2/zhi1 dao4/le5/yi2 ding4/hui4/shuo1 : wo3/de5/mao1/gei2/ni3 men5/zhao3/le5/ge4/hao3/ming2 zi5 , wo3/he1/ka1 fei1/dei2/mian3 fei4 !",
+          "de": "Wenn Haoran das erfährt, sagt er bestimmt: Meine Katze hat euch einen guten Namen besorgt, also trinke ich umsonst!",
+          "lit": "Wenn Haoran es erfährt, wird er bestimmt sagen: Meine Katze hat euch einen guten Namen gefunden, wenn ich Kaffee trinke, muss es kostenlos sein!"
+        },
+        {
+          "id": "h6-cv05-24",
+          "who": "jj",
+          "zh": "免费？那他每天都要来了！",
+          "words": [
+            "免费|mian3 fei4",
+            "那|na4",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "要|yao4",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "mian3 fei4 ? na4/ta1/mei3/tian1/dou1/yao4/lai2/le5 !",
+          "de": "Umsonst? Dann kommt er ja jeden Tag!",
+          "lit": "Kostenlos? Dann wird er jeden Tag kommen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Haoran nicht mehr dabei?",
+          "options": [
+            "Er muss morgen um vier aufstehen.",
+            "Er ist beleidigt wegen des Bildes.",
+            "Er arbeitet heute Abend noch im Laden."
+          ],
+          "answer": 0,
+          "at": "h6-cv05-01"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv05-03",
+          "q": {
+            "id": "h6-cv05-q1",
+            "zh": "咖啡店星期几开业？",
+            "words": [
+              "咖啡|ka1 fei1",
+              "店|dian4",
+              "星期|xing1 qi1",
+              "几|ji3",
+              "开业|kai1 ye4"
+            ],
+            "spoken": "ka1 fei1/dian4/xing1 qi1/ji3/kai1 ye4 ?",
+            "de": "An welchem Tag macht das Café auf?"
+          },
+          "options": [
+            {
+              "id": "h6-cv05-q1a",
+              "zh": "星期三。",
+              "words": [
+                "星期|xing1 qi1",
+                "三|san1"
+              ],
+              "spoken": "xing1 qi1/san1 .",
+              "de": "Am Mittwoch."
+            },
+            {
+              "id": "h6-cv05-q1b",
+              "zh": "星期一。",
+              "words": [
+                "星期|xing1 qi1",
+                "一|yi1"
+              ],
+              "spoken": "xing1 qi1/yi1 .",
+              "de": "Am Montag."
+            },
+            {
+              "id": "h6-cv05-q1c",
+              "zh": "星期天。",
+              "words": [
+                "星期天|xing1 qi1 tian1"
+              ],
+              "spoken": "xing1 qi1 tian1 .",
+              "de": "Am Sonntag."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv05-04",
+          "q": {
+            "id": "h6-cv05-q2",
+            "zh": "名字的事困扰了他们多长时间？",
+            "words": [
+              "名字|ming2 zi5",
+              "的|de5",
+              "事|shi4",
+              "困扰|kun4 rao3",
+              "了|le5",
+              "他们|ta1 men5",
+              "多|duo1",
+              "长|chang2",
+              "时间|shi2 jian1"
+            ],
+            "spoken": "ming2 zi5/de5/shi4/kun4 rao3/le5/ta1 men5/duo1/chang2/shi2 jian1 ?",
+            "de": "Wie lange plagt sie die Namensfrage schon?"
+          },
+          "options": [
+            {
+              "id": "h6-cv05-q2a",
+              "zh": "一个多月。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "多|duo1",
+                "月|yue4"
+              ],
+              "spoken": "yi2/ge5/duo1/yue4 .",
+              "de": "Über einen Monat."
+            },
+            {
+              "id": "h6-cv05-q2b",
+              "zh": "一个星期。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "星期|xing1 qi1"
+              ],
+              "spoken": "yi2/ge5/xing1 qi1 .",
+              "de": "Eine Woche."
+            },
+            {
+              "id": "h6-cv05-q2c",
+              "zh": "二十多天。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "多|duo1",
+                "天|tian1"
+              ],
+              "spoken": "er4/shi2/duo1/tian1 .",
+              "de": "Über zwanzig Tage."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was stört Lena an „Café Rad“?",
+          "options": [
+            "Die Gäste würden denken, dass man hier Fahrräder repariert.",
+            "Der Name ist zu lang.",
+            "In der Straße gibt es schon ein Café mit dem Namen."
+          ],
+          "answer": 0,
+          "at": "h6-cv05-07",
+          "from": "h6-cv05-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv05-09",
+          "at": "h6-cv05-10",
+          "q": {
+            "id": "h6-cv05-q3",
+            "zh": "为什么不叫“胡同咖啡”？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "叫|jiao4",
+              "胡同|hu2 tong4",
+              "咖啡|ka1 fei1"
+            ],
+            "spoken": "wei4 shen2 me5/bu2/jiao4/hu2 tong4/ka1 fei1 ?",
+            "de": "Warum nennen sie es nicht „Hutong-Café“?"
+          },
+          "options": [
+            {
+              "id": "h6-cv05-q3a",
+              "zh": "叫这个名字的店太多了。",
+              "words": [
+                "叫|jiao4",
+                "这个|zhe4 ge5",
+                "名字|ming2 zi5",
+                "的|de5",
+                "店|dian4",
+                "太|tai4",
+                "多|duo1",
+                "了|le5"
+              ],
+              "spoken": "jiao4/zhe4 ge5/ming2 zi5/de5/dian4/tai4/duo1/le5 .",
+              "de": "Es gibt zu viele Läden mit diesem Namen."
+            },
+            {
+              "id": "h6-cv05-q3b",
+              "zh": "这个名字太难记了。",
+              "words": [
+                "这个|zhe4 ge5",
+                "名字|ming2 zi5",
+                "太|tai4",
+                "难|nan2",
+                "记|ji4",
+                "了|le5"
+              ],
+              "spoken": "zhe4 ge5/ming2 zi5/tai4/nan2/ji4/le5 .",
+              "de": "Den Namen kann man sich schwer merken."
+            },
+            {
+              "id": "h6-cv05-q3c",
+              "zh": "他们的店不在胡同里。",
+              "words": [
+                "他们|ta1 men5",
+                "的|de5",
+                "店|dian4",
+                "不|bu4",
+                "在|zai4",
+                "胡同|hu2 tong4",
+                "里|li3"
+              ],
+              "spoken": "ta1 men5/de5/dian4/bu2/zai4/hu2 tong4/li3 .",
+              "de": "Ihr Café liegt nicht im Hutong."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was würden die Gäste bei „Café Hamburg“ denken?",
+          "options": [
+            "dass es dort Hamburger gibt",
+            "dass Lena das Café gehört",
+            "dass es nur deutschen Kaffee gibt"
+          ],
+          "answer": 0,
+          "at": "h6-cv05-13",
+          "from": "h6-cv05-12"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv05-17",
+          "at": "h6-cv05-20",
+          "q": {
+            "id": "h6-cv05-q4",
+            "zh": "最后，咖啡店叫什么名字？",
+            "words": [
+              "最后|zui4 hou4",
+              "咖啡|ka1 fei1",
+              "店|dian4",
+              "叫|jiao4",
+              "什么|shen2 me5",
+              "名字|ming2 zi5"
+            ],
+            "spoken": "zui4 hou4 , ka1 fei1/dian4/jiao4/shen2 me5/ming2 zi5 ?",
+            "de": "Wie heißt das Café am Ende?"
+          },
+          "options": [
+            {
+              "id": "h6-cv05-q4a",
+              "zh": "猫画咖啡。",
+              "words": [
+                "猫|mao1",
+                "画|hua4",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "mao1/hua4/ka1 fei1 .",
+              "de": "Café Katzenbild."
+            },
+            {
+              "id": "h6-cv05-q4b",
+              "zh": "汉堡咖啡。",
+              "words": [
+                "汉堡|han4 bao3",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "han4 bao3/ka1 fei1 .",
+              "de": "Café Hamburg."
+            },
+            {
+              "id": "h6-cv05-q4c",
+              "zh": "轮子咖啡。",
+              "words": [
+                "轮子|lun2 zi5",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "lun2 zi5/ka1 fei1 .",
+              "de": "Café Rad."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv05-21"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv05-08",
+          "gap": 5,
+          "wrong": [
+            "创办|chuang4 ban4",
+            "排除|pai2 chu2"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv05-02",
+            "h6-cv05-05",
+            "h6-cv05-16",
+            "h6-cv05-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "创意|chuang4 yi4",
+            "困扰|kun4 rao3",
+            "特色|te4 se4",
+            "牌子|pai2 zi5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-cv06",
+      "title": "Märchen oder Alltag?",
+      "scene": "Abends in der Küche erzählt Lena, dass Hamburg Märchen will. Xinyi denkt an ihre Kindheit.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv06-01",
+          "who": "xinyi",
+          "zh": "你回来了！饭马上就好。今天的视频会议怎么样？",
+          "words": [
+            "你|ni3",
+            "回来|hui2 lai2",
+            "了|le5",
+            "饭|fan4",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "的|de5",
+            "视频|shi4 pin2",
+            "会议|hui4 yi4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ni3/hui2 lai5/le5 ! fan4/ma3 shang4/jiu4/hao3 . jin1 tian1/de5/shi4 pin2/hui4 yi4/zen3 me5 yang4 ?",
+          "de": "Da bist du ja! Das Essen ist gleich fertig. Wie war die Videositzung heute?",
+          "lit": "Du bist zurückgekommen! Das Essen ist sofort fertig. Wie war die Videokonferenz heute?"
+        },
+        {
+          "id": "h6-cv06-02",
+          "who": "lena",
+          "zh": "别提了。汉堡的编辑看了目录，说她更想要童话。",
+          "words": [
+            "别|bie2",
+            "提|ti2",
+            "了|le5",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "编辑|bian1 ji2",
+            "看|kan4",
+            "了|le5",
+            "目录|mu4 lu4",
+            "说|shuo1",
+            "她|ta1",
+            "更|geng4",
+            "想|xiang3",
+            "要|yao4",
+            "童话|tong2 hua4"
+          ],
+          "spoken": "bie2/ti2/le5 . han4 bao3/de5/bian1 ji2/kan4/le5/mu4 lu4 , shuo1/ta1/geng4/xiang3/yao4/tong2 hua4 .",
+          "de": "Frag nicht. Die Redakteurin in Hamburg hat sich das Inhaltsverzeichnis angesehen und sagt, sie hätte lieber Märchen.",
+          "lit": "Erwähne es nicht. Die Hamburger Redakteurin hat das Inhaltsverzeichnis angeschaut und sagt, sie will lieber Märchen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "很顺利，编辑说什么都不用改。",
+                "words": [
+                  "很|hen3",
+                  "顺利|shun4 li4",
+                  "编辑|bian1 ji2",
+                  "说|shuo1",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "不用|bu2 yong4",
+                  "改|gai3"
+                ],
+                "spoken": "hen3/shun4 li4 , bian1 ji2/shuo1/shen2 me5/dou1/bu2 yong4/gai3 .",
+                "de": "Lief glatt, die Redakteurin sagt, wir müssen gar nichts ändern.",
+                "why": "Die Redakteurin möchte etwas ganz anderes als Lena."
+              },
+              {
+                "zh": "我今天没去，会议改到下个星期了。",
+                "words": [
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "没|mei2",
+                  "去|qu4",
+                  "会议|hui4 yi4",
+                  "改|gai3",
+                  "到|dao4",
+                  "下|xia4",
+                  "个|ge4",
+                  "星期|xing1 qi1",
+                  "了|le5"
+                ],
+                "spoken": "wo3/jin1 tian1/mei2/qu4 , hui4 yi4/gai3/dao4/xia4/ge5/xing1 qi1/le5 .",
+                "de": "Ich war heute nicht da, die Sitzung ist auf nächste Woche verschoben.",
+                "why": "Die Sitzung hat heute Nachmittag stattgefunden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-03",
+          "who": "xinyi",
+          "zh": "童话？你们的书不是讲北京孩子的生活吗？",
+          "words": [
+            "童话|tong2 hua4",
+            "你们|ni3 men5",
+            "的|de5",
+            "书|shu1",
+            "不|bu4",
+            "是|shi4",
+            "讲|jiang3",
+            "北京|bei3 jing1",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "吗|ma5"
+          ],
+          "spoken": "tong2 hua4 ? ni3 men5/de5/shu1/bu2/shi4/jiang2/bei3 jing1/hai2 zi5/de5/sheng1 huo2/ma5 ?",
+          "de": "Märchen? Euer Buch soll doch vom Leben Pekinger Kinder erzählen?",
+          "lit": "Märchen? Erzählt euer Buch nicht vom Leben der Pekinger Kinder?"
+        },
+        {
+          "id": "h6-cv06-04",
+          "who": "lena",
+          "zh": "是啊。可是她说，德国孩子最喜欢会说话的动物和神奇的故事，这样的书最畅销。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "说|shuo1",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "会|hui4",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "动物|dong4 wu4",
+            "和|he2",
+            "神奇|shen2 qi2",
+            "的|de5",
+            "故事|gu4 shi5",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "书|shu1",
+            "最|zui4",
+            "畅销|chang4 xiao1"
+          ],
+          "spoken": "shi4/a5 . ke3 shi4/ta1/shuo1 , de2 guo2/hai2 zi5/zui4/xi3 huan5/hui4/shuo1 hua4/de5/dong4 wu4/he2/shen2 qi2/de5/gu4 shi5 , zhe4 yang4/de5/shu1/zui4/chang4 xiao1 .",
+          "de": "Eben. Aber sie sagt, deutsche Kinder lieben sprechende Tiere und Zaubergeschichten, solche Bücher verkaufen sich am besten.",
+          "lit": "Ja. Aber sie sagt, deutsche Kinder mögen am liebsten Tiere, die sprechen können, und wundersame Geschichten, solche Bücher verkaufen sich am besten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "是啊，所以她想把我们的书改成一本词典。",
+                "words": [
+                  "是|shi4",
+                  "啊|a5",
+                  "所以|suo3 yi3",
+                  "她|ta1",
+                  "想|xiang3",
+                  "把|ba3",
+                  "我们|wo3 men5",
+                  "的|de5",
+                  "书|shu1",
+                  "改|gai3",
+                  "成|cheng2",
+                  "一|yi1",
+                  "本|ben3",
+                  "词典|ci2 dian3"
+                ],
+                "spoken": "shi4/a5 , suo2 yi3/ta1/xiang2/ba2/wo3 men5/de5/shu1/gai3/cheng2/yi4/ben3/ci2 dian3 .",
+                "de": "Ja, deshalb will sie aus unserem Buch ein Wörterbuch machen.",
+                "why": "Von einem Wörterbuch war nicht die Rede, sie will Märchen."
+              },
+              {
+                "zh": "她说德国孩子都不喜欢看书。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "德国|de2 guo2",
+                  "孩子|hai2 zi5",
+                  "都|dou1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "看|kan4",
+                  "书|shu1"
+                ],
+                "spoken": "ta1/shuo1/de2 guo2/hai2 zi5/dou1/bu4/xi3 huan5/kan4/shu1 .",
+                "de": "Sie sagt, deutsche Kinder lesen alle nicht gern.",
+                "why": "Im Gegenteil: Sie weiß genau, was Kinder gern lesen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-05",
+          "who": "xinyi",
+          "zh": "这我能理解。我小时候也特别爱听童话，晚上不听一个故事就不睡觉。",
+          "words": [
+            "这|zhe4",
+            "我|wo3",
+            "能|neng2",
+            "理解|li3 jie3",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "也|ye3",
+            "特别|te4 bie2",
+            "爱|ai4",
+            "听|ting1",
+            "童话|tong2 hua4",
+            "晚上|wan3 shang5",
+            "不|bu4",
+            "听|ting1",
+            "一|yi1",
+            "个|ge4",
+            "故事|gu4 shi5",
+            "就|jiu4",
+            "不|bu4",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "zhe4/wo3/neng2/li2 jie3 . wo2/xiao3 shi2 hou5/ye3/te4 bie2/ai4/ting1/tong2 hua4 , wan3 shang5/bu4/ting1/yi2/ge5/gu4 shi5/jiu4/bu2/shui4 jiao4 .",
+          "de": "Das verstehe ich. Ich habe als Kind auch unglaublich gern Märchen gehört, ohne Geschichte bin ich abends nicht eingeschlafen.",
+          "lit": "Das kann ich verstehen. Als ich klein war, habe ich auch besonders gern Märchen gehört, abends habe ich ohne eine Geschichte nicht geschlafen."
+        },
+        {
+          "id": "h6-cv06-06",
+          "who": "lena",
+          "zh": "真的吗？你小时候最喜欢哪个童话？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "你|ni3",
+            "小时候|xiao3 shi2 hou5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "哪个|na3 ge5",
+            "童话|tong2 hua4"
+          ],
+          "spoken": "zhen1/de5/ma5 ? ni2/xiao3 shi2 hou5/zui4/xi3 huan5/na3 ge5/tong2 hua4 ?",
+          "de": "Wirklich? Welches Märchen mochtest du als Kind am liebsten?",
+          "lit": "Wirklich? Welches Märchen mochtest du als Kind am liebsten?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "真的吗？你小时候在哪个城市上学？",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "吗|ma5",
+                  "你|ni3",
+                  "小时候|xiao3 shi2 hou5",
+                  "在|zai4",
+                  "哪个|na3 ge5",
+                  "城市|cheng2 shi4",
+                  "上学|shang4 xue2"
+                ],
+                "spoken": "zhen1/de5/ma5 ? ni2/xiao3 shi2 hou5/zai4/na3 ge5/cheng2 shi4/shang4 xue2 ?",
+                "de": "Wirklich? In welcher Stadt bist du als Kind zur Schule gegangen?",
+                "why": "Es geht gerade um Märchen, nicht um Xinyis Schule."
+              },
+              {
+                "zh": "真的吗？我小时候从来没听过童话。",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "吗|ma5",
+                  "我|wo3",
+                  "小时候|xiao3 shi2 hou5",
+                  "从来|cong2 lai2",
+                  "没|mei2",
+                  "听|ting1",
+                  "过|guo5",
+                  "童话|tong2 hua4"
+                ],
+                "spoken": "zhen1/de5/ma5 ? wo2/xiao3 shi2 hou5/cong2 lai2/mei2/ting1/guo5/tong2 hua4 .",
+                "de": "Wirklich? Ich habe als Kind nie Märchen gehört.",
+                "why": "Lenas Mutter hat ihr als Kind jeden Abend Geschichten vorgelesen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-07",
+          "who": "xinyi",
+          "zh": "我最喜欢一个狼的故事。那只狼很笨，总想吃小羊，可是每次都被小羊骗了。",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "一|yi1",
+            "个|ge4",
+            "狼|lang2",
+            "的|de5",
+            "故事|gu4 shi5",
+            "那|na4",
+            "只|zhi1",
+            "狼|lang2",
+            "很|hen3",
+            "笨|ben4",
+            "总|zong3",
+            "想|xiang3",
+            "吃|chi1",
+            "小|xiao3",
+            "羊|yang2",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "被|bei4",
+            "小|xiao3",
+            "羊|yang2",
+            "骗|pian4",
+            "了|le5"
+          ],
+          "spoken": "wo3/zui4/xi3 huan5/yi2/ge5/lang2/de5/gu4 shi5 . na4/zhi1/lang2/hen3/ben4 , zong2/xiang3/chi1/xiao3/yang2 , ke3 shi4/mei3/ci4/dou1/bei4/xiao3/yang2/pian4/le5 .",
+          "de": "Am liebsten eine Geschichte über einen Wolf. Der Wolf war dumm, er wollte immer die Schäfchen fressen, aber jedes Mal haben ihn die Schäfchen hereingelegt.",
+          "lit": "Ich mochte am liebsten eine Geschichte von einem Wolf. Der Wolf war dumm, wollte immer die kleinen Schafe fressen, aber jedes Mal wurde er von den kleinen Schafen betrogen."
+        },
+        {
+          "id": "h6-cv06-08",
+          "who": "lena",
+          "zh": "狼？今天编辑也说到了狼，她想要一只狼和三只小猪。",
+          "words": [
+            "狼|lang2",
+            "今天|jin1 tian1",
+            "编辑|bian1 ji2",
+            "也|ye3",
+            "说|shuo1",
+            "到|dao4",
+            "了|le5",
+            "狼|lang2",
+            "她|ta1",
+            "想|xiang3",
+            "要|yao4",
+            "一|yi1",
+            "只|zhi1",
+            "狼|lang2",
+            "和|he2",
+            "三|san1",
+            "只|zhi1",
+            "小|xiao3",
+            "猪|zhu1"
+          ],
+          "spoken": "lang2 ? jin1 tian1/bian1 ji2/ye3/shuo1/dao4/le5/lang2 , ta1/xiang3/yao4/yi4/zhi1/lang2/he2/san1/zhi1/xiao3/zhu1 .",
+          "de": "Ein Wolf? Heute hat die Redakteurin auch von einem Wolf gesprochen: Sie will einen Wolf und drei kleine Schweinchen.",
+          "lit": "Wolf? Heute hat die Redakteurin auch den Wolf erwähnt, sie will einen Wolf und drei kleine Schweine.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "狼？我从来没听说过这种动物。",
+                "words": [
+                  "狼|lang2",
+                  "我|wo3",
+                  "从来|cong2 lai2",
+                  "没|mei2",
+                  "听说|ting1 shuo1",
+                  "过|guo5",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "动物|dong4 wu4"
+                ],
+                "spoken": "lang2 ? wo3/cong2 lai2/mei2/ting1 shuo1/guo5/zhe4/zhong3/dong4 wu4 .",
+                "de": "Ein Wolf? Von so einem Tier habe ich noch nie gehört.",
+                "why": "Natürlich kennt Lena Wölfe, und heute war sogar in der Sitzung von einem die Rede."
+              },
+              {
+                "zh": "狼？那我们明天去动物园看狼吧。",
+                "words": [
+                  "狼|lang2",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "去|qu4",
+                  "动物园|dong4 wu4 yuan2",
+                  "看|kan4",
+                  "狼|lang2",
+                  "吧|ba5"
+                ],
+                "spoken": "lang2 ? na4/wo3 men5/ming2 tian1/qu4/dong4 wu4 yuan2/kan4/lang2/ba5 .",
+                "de": "Ein Wolf? Dann gehen wir morgen in den Zoo und schauen uns Wölfe an.",
+                "why": "Es geht um Geschichten für das Buch, nicht um einen Zoobesuch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-09",
+          "who": "xinyi",
+          "zh": "三只小猪？那个故事德国孩子早就听过了吧？",
+          "words": [
+            "三|san1",
+            "只|zhi1",
+            "小|xiao3",
+            "猪|zhu1",
+            "那个|na4 ge5",
+            "故事|gu4 shi5",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "早|zao3",
+            "就|jiu4",
+            "听|ting1",
+            "过|guo5",
+            "了|le5",
+            "吧|ba5"
+          ],
+          "spoken": "san1/zhi1/xiao3/zhu1 ? na4 ge5/gu4 shi5/de2 guo2/hai2 zi5/zao3/jiu4/ting1/guo5/le5/ba5 ?",
+          "de": "Drei kleine Schweinchen? Die Geschichte kennen deutsche Kinder doch längst, oder?",
+          "lit": "Drei kleine Schweine? Diese Geschichte haben deutsche Kinder doch längst gehört, oder?"
+        },
+        {
+          "id": "h6-cv06-10",
+          "who": "lena",
+          "zh": "我也是这么说的。我想写北京孩子真实的生活：上学、吃早饭、过春节。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "的|de5",
+            "我|wo3",
+            "想|xiang3",
+            "写|xie3",
+            "北京|bei3 jing1",
+            "孩子|hai2 zi5",
+            "真实|zhen1 shi2",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "上学|shang4 xue2",
+            "吃|chi1",
+            "早饭|zao3 fan4",
+            "过|guo4",
+            "春节|chun1 jie2"
+          ],
+          "spoken": "wo2/ye3/shi4/zhe4 me5/shuo1/de5 . wo2/xiang2/xie2/bei3 jing1/hai2 zi5/zhen1 shi2/de5/sheng1 huo2 : shang4 xue2 , chi1/zao3 fan4 , guo4/chun1 jie2 .",
+          "de": "Genau das habe ich auch gesagt. Ich will das echte Leben Pekinger Kinder beschreiben: Schule, Frühstück, Frühlingsfest.",
+          "lit": "Ich habe es auch so gesagt. Ich will das wirkliche Leben Pekinger Kinder schreiben: zur Schule gehen, frühstücken, das Frühlingsfest feiern.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，所以我们决定写三只小猪了。",
+                "words": [
+                  "对|dui4",
+                  "所以|suo3 yi3",
+                  "我们|wo3 men5",
+                  "决定|jue2 ding4",
+                  "写|xie3",
+                  "三|san1",
+                  "只|zhi1",
+                  "小|xiao3",
+                  "猪|zhu1",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , suo2 yi2/wo3 men5/jue2 ding4/xie3/san1/zhi1/xiao3/zhu1/le5 .",
+                "de": "Stimmt, deshalb haben wir beschlossen, über die drei Schweinchen zu schreiben.",
+                "why": "Lena will gerade keine bekannten Märchen, sondern den Alltag in Peking."
+              },
+              {
+                "zh": "我想写一本讲德国生活的书。",
+                "words": [
+                  "我|wo3",
+                  "想|xiang3",
+                  "写|xie3",
+                  "一|yi1",
+                  "本|ben3",
+                  "讲|jiang3",
+                  "德国|de2 guo2",
+                  "生活|sheng1 huo2",
+                  "的|de5",
+                  "书|shu1"
+                ],
+                "spoken": "wo2/xiang2/xie3/yi4/ben2/jiang3/de2 guo2/sheng1 huo2/de5/shu1 .",
+                "de": "Ich will ein Buch über das Leben in Deutschland schreiben.",
+                "why": "Das Buch soll Kindern in Deutschland das Leben in Peking zeigen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-11",
+          "who": "xinyi",
+          "zh": "可是每天上学、吃早饭，情节够有意思吗？孩子们会不会觉得没意思？",
+          "words": [
+            "可是|ke3 shi4",
+            "每|mei3",
+            "天上|tian1 shang4",
+            "学|xue2",
+            "吃|chi1",
+            "早饭|zao3 fan4",
+            "情节|qing2 jie2",
+            "够|gou4",
+            "有意思|you3 yi4 si5",
+            "吗|ma5",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "觉得|jue2 de5",
+            "没意思|mei2 yi4 si5"
+          ],
+          "spoken": "ke3 shi4/mei3/tian1 shang4/xue2 , chi1/zao3 fan4 , qing2 jie2/gou4/you3 yi4 si5/ma5 ? hai2 zi5/men5/hui4/bu5/hui4/jue2 de5/mei2 yi4 si5 ?",
+          "de": "Aber jeden Tag Schule und Frühstück, ist das spannend genug? Finden Kinder das nicht langweilig?",
+          "lit": "Aber jeden Tag zur Schule gehen, frühstücken, ist die Handlung interessant genug? Werden die Kinder es uninteressant finden?"
+        },
+        {
+          "id": "h6-cv06-12",
+          "who": "lena",
+          "zh": "编辑也是这么问的。我觉得一扇门后面就有很多故事，只是要会看。",
+          "words": [
+            "编辑|bian1 ji2",
+            "也|ye3",
+            "是|shi4",
+            "这么|zhe4 me5",
+            "问|wen4",
+            "的|de5",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "一|yi1",
+            "扇|shan4",
+            "门|men2",
+            "后面|hou4 mian4",
+            "就|jiu4",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "故事|gu4 shi5",
+            "只是|zhi3 shi4",
+            "要|yao4",
+            "会|hui4",
+            "看|kan4"
+          ],
+          "spoken": "bian1 ji2/ye3/shi4/zhe4 me5/wen4/de5 . wo3/jue2 de5/yi2/shan4/men2/hou4 mian5/jiu4/you2/hen3/duo1/gu4 shi5 , zhi3 shi4/yao4/hui4/kan4 .",
+          "de": "Das hat die Redakteurin auch gefragt. Ich finde, hinter einer einzigen Tür stecken schon viele Geschichten, man muss nur hinschauen können.",
+          "lit": "Die Redakteurin hat auch so gefragt. Ich finde, hinter einer Tür gibt es schon viele Geschichten, man muss nur sehen können.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "会的，所以我们不写这本书了。",
+                "words": [
+                  "会|hui4",
+                  "的|de5",
+                  "所以|suo3 yi3",
+                  "我们|wo3 men5",
+                  "不|bu4",
+                  "写|xie3",
+                  "这|zhe4",
+                  "本|ben3",
+                  "书|shu1",
+                  "了|le5"
+                ],
+                "spoken": "hui4/de5 , suo2 yi2/wo3 men5/bu4/xie3/zhe4/ben3/shu1/le5 .",
+                "de": "Ja, deshalb schreiben wir das Buch nicht.",
+                "why": "Lena gibt ihre Idee nicht auf, sie verteidigt sie."
+              },
+              {
+                "zh": "没关系，孩子们不看也没关系。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "不|bu4",
+                  "看|kan4",
+                  "也|ye3",
+                  "没关系|mei2 guan1 xi5"
+                ],
+                "spoken": "mei2 guan1 xi5 , hai2 zi5/men5/bu2/kan4/ye3/mei2 guan1 xi5 .",
+                "de": "Macht nichts, wenn die Kinder es nicht lesen.",
+                "why": "Lena will ja gerade, dass Kinder das Buch gern lesen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-13",
+          "who": "xinyi",
+          "zh": "我想起来了，小时候爷爷每天早上送我上学，路上给我买一个包子。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "起来|qi3 lai2",
+            "了|le5",
+            "小时候|xiao3 shi2 hou5",
+            "爷爷|ye2 ye5",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "送|song4",
+            "我|wo3",
+            "上学|shang4 xue2",
+            "路上|lu4 shang5",
+            "给|gei3",
+            "我|wo3",
+            "买|mai3",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wo2/xiang2/qi3 lai5/le5 , xiao3 shi2 hou5/ye2 ye5/mei3/tian1/zao3 shang5/song4/wo3/shang4 xue2 , lu4 shang5/gei2/wo2/mai3/yi2/ge5/bao1 zi5 .",
+          "de": "Da fällt mir ein: Als ich klein war, hat mich Opa jeden Morgen zur Schule gebracht und mir unterwegs ein Baozi gekauft.",
+          "lit": "Mir ist es eingefallen, als ich klein war, brachte Opa mich jeden Morgen zur Schule und kaufte mir unterwegs ein Baozi."
+        },
+        {
+          "id": "h6-cv06-14",
+          "who": "lena",
+          "zh": "你看，这就是一个故事！一个孩子，一个包子，还有一个爷爷。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "一|yi1",
+            "个|ge4",
+            "故事|gu4 shi5",
+            "一|yi1",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "爷爷|ye2 ye5"
+          ],
+          "spoken": "ni3/kan4 , zhe4/jiu4 shi4/yi2/ge5/gu4 shi5 ! yi2/ge5/hai2 zi5 , yi2/ge5/bao1 zi5 , hai2/you3/yi2/ge5/ye2 ye5 .",
+          "de": "Siehst du, das ist schon eine Geschichte! Ein Kind, ein Baozi und ein Opa.",
+          "lit": "Schau, das ist eben eine Geschichte! Ein Kind, ein Baozi, und noch ein Opa.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你看，所以早上不应该吃包子。",
+                "words": [
+                  "你|ni3",
+                  "看|kan4",
+                  "所以|suo3 yi3",
+                  "早上|zao3 shang5",
+                  "不|bu4",
+                  "应该|ying1 gai1",
+                  "吃|chi1",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "ni3/kan4 , suo2 yi2/zao3 shang5/bu4/ying1 gai1/chi1/bao1 zi5 .",
+                "de": "Siehst du, deshalb sollte man morgens keine Baozi essen.",
+                "why": "Lena sieht in der Erinnerung eine Geschichte, kein Problem mit dem Frühstück."
+              },
+              {
+                "zh": "你爷爷现在还送你上学吗？",
+                "words": [
+                  "你|ni3",
+                  "爷爷|ye2 ye5",
+                  "现在|xian4 zai4",
+                  "还|hai2",
+                  "送|song4",
+                  "你|ni3",
+                  "上学|shang4 xue2",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3/ye2 ye5/xian4 zai4/hai2/song4/ni3/shang4 xue2/ma5 ?",
+                "de": "Bringt dich dein Opa heute noch zur Schule?",
+                "why": "Xinyi ist erwachsen und studiert, die Frage ergibt keinen Sinn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-15",
+          "who": "xinyi",
+          "zh": "可是要是包子店里还有一只会说话的猫，我小时候一定更喜欢。那时候我天天看动漫。",
+          "words": [
+            "可是|ke3 shi4",
+            "要是|yao4 shi5",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "里|li3",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "会|hui4",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "猫|mao1",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "一定|yi2 ding4",
+            "更|geng4",
+            "喜欢|xi3 huan5",
+            "那|na4",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "天|tian1",
+            "天|tian1",
+            "看|kan4",
+            "动漫|dong4 man4"
+          ],
+          "spoken": "ke3 shi4/yao4 shi5/bao1 zi5/dian4/li5/hai2/you3/yi4/zhi1/hui4/shuo1 hua4/de5/mao1 , wo2/xiao3 shi2 hou5/yi2 ding4/geng4/xi3 huan5 . na4/shi2 hou5/wo3/tian1/tian1/kan4/dong4 man4 .",
+          "de": "Aber wenn es im Baozi-Laden auch noch eine sprechende Katze gegeben hätte, hätte es mir als Kind bestimmt noch besser gefallen. Damals habe ich jeden Tag Anime geschaut.",
+          "lit": "Aber wenn es im Baozi-Laden noch eine Katze gäbe, die sprechen kann, hätte ich es als Kind bestimmt lieber gemocht. Damals habe ich jeden Tag Anime geschaut."
+        },
+        {
+          "id": "h6-cv06-16",
+          "who": "lena",
+          "zh": "你也看动漫？编辑问，书里能不能有一点儿漫画的感觉。",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "看|kan4",
+            "动漫|dong4 man4",
+            "编辑|bian1 ji2",
+            "问|wen4",
+            "书|shu1",
+            "里|li3",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "漫画|man4 hua4",
+            "的|de5",
+            "感觉|gan3 jue2"
+          ],
+          "spoken": "ni2/ye3/kan4/dong4 man4 ? bian1 ji2/wen4 , shu1/li5/neng2/bu5/neng2/you3/yi4 dian3 r5/man4 hua4/de5/gan3 jue2 .",
+          "de": "Du hast auch Anime geschaut? Die Redakteurin hat gefragt, ob das Buch ein bisschen wie ein Comic wirken könnte.",
+          "lit": "Du hast auch Anime geschaut? Die Redakteurin hat gefragt, ob es im Buch ein bisschen Comic-Gefühl geben kann.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你也看动漫？那你一定不喜欢看书。",
+                "words": [
+                  "你|ni3",
+                  "也|ye3",
+                  "看|kan4",
+                  "动漫|dong4 man4",
+                  "那|na4",
+                  "你|ni3",
+                  "一定|yi2 ding4",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "看|kan4",
+                  "书|shu1"
+                ],
+                "spoken": "ni2/ye3/kan4/dong4 man4 ? na4/ni3/yi2 ding4/bu4/xi3 huan5/kan4/shu1 .",
+                "de": "Du schaust auch Anime? Dann liest du bestimmt nicht gern.",
+                "why": "Xinyi hat gerade erzählt, dass sie als Kind Geschichten geliebt hat."
+              },
+              {
+                "zh": "编辑说，书里一张画也不要。",
+                "words": [
+                  "编辑|bian1 ji2",
+                  "说|shuo1",
+                  "书|shu1",
+                  "里|li3",
+                  "一|yi1",
+                  "张|zhang1",
+                  "画|hua4",
+                  "也|ye3",
+                  "不要|bu2 yao4"
+                ],
+                "spoken": "bian1 ji2/shuo1 , shu1/li5/yi4/zhang1/hua4/ye3/bu2 yao4 .",
+                "de": "Die Redakteurin sagt, im Buch soll kein einziges Bild sein.",
+                "why": "Die Redakteurin wünscht sich sogar etwas Comic-Stil."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-17",
+          "who": "xinyi",
+          "zh": "有一点儿也好。孩子看书，第一是要觉得好玩。",
+          "words": [
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "好|hao3",
+            "孩子|hai2 zi5",
+            "看|kan4",
+            "书|shu1",
+            "第|di4",
+            "一|yi1",
+            "是|shi4",
+            "要|yao4",
+            "觉得|jue2 de5",
+            "好|hao3",
+            "玩|wan2"
+          ],
+          "spoken": "you3/yi4 dian2 r5/ye2/hao3 . hai2 zi5/kan4/shu1 , di4/yi1/shi4/yao4/jue2 de5/hao3/wan2 .",
+          "de": "Ein bisschen davon ist doch gut. Wenn Kinder lesen, muss es vor allem Spaß machen.",
+          "lit": "Ein bisschen haben ist auch gut. Wenn Kinder Bücher lesen, müssen sie es zuerst lustig finden."
+        },
+        {
+          "id": "h6-cv06-18",
+          "who": "lena",
+          "zh": "江主任也说，卖不出去的书，再好也没有用。可是小常说，畅销的书不一定是好书。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "也|ye3",
+            "说|shuo1",
+            "卖|mai4",
+            "不|bu4",
+            "出去|chu1 qu4",
+            "的|de5",
+            "书|shu1",
+            "再|zai4",
+            "好|hao3",
+            "也|ye3",
+            "没有|mei2 you3",
+            "用|yong4",
+            "可是|ke3 shi4",
+            "小|xiao3",
+            "常|chang2",
+            "说|shuo1",
+            "畅销|chang4 xiao1",
+            "的|de5",
+            "书|shu1",
+            "不|bu4",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "好|hao3",
+            "书|shu1"
+          ],
+          "spoken": "jiang1/zhu3 ren4/ye3/shuo1 , mai4/bu4/chu1 qu5/de5/shu1 , zai4/hao2/ye3/mei2 you3/yong4 . ke3 shi4/xiao3/chang2/shuo1 , chang4 xiao1/de5/shu1/bu4/yi2 ding4/shi4/hao3/shu1 .",
+          "de": "Frau Jiang sagt auch: Ein Buch, das sich nicht verkauft, nützt nichts, egal wie gut es ist. Aber Xiao Chang sagt, ein Bestseller ist nicht unbedingt ein gutes Buch.",
+          "lit": "Leiterin Jiang sagt auch, Bücher, die sich nicht verkaufen, sind noch so gut nutzlos. Aber Xiao Chang sagt, Bücher, die sich gut verkaufen, sind nicht unbedingt gute Bücher.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "江主任说，书卖得好不好都没关系。",
+                "words": [
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "说|shuo1",
+                  "书|shu1",
+                  "卖|mai4",
+                  "得|de5",
+                  "好|hao3",
+                  "不|bu4",
+                  "好|hao3",
+                  "都|dou1",
+                  "没关系|mei2 guan1 xi5"
+                ],
+                "spoken": "jiang1/zhu3 ren4/shuo1 , shu1/mai4/de5/hao3/bu5/hao3/dou1/mei2 guan1 xi5 .",
+                "de": "Frau Jiang sagt, ob sich das Buch verkauft, ist egal.",
+                "why": "Frau Jiang hat das Gegenteil gesagt."
+              },
+              {
+                "zh": "小常说，他只看畅销的书。",
+                "words": [
+                  "小|xiao3",
+                  "常|chang2",
+                  "说|shuo1",
+                  "他|ta1",
+                  "只|zhi3",
+                  "看|kan4",
+                  "畅销|chang4 xiao1",
+                  "的|de5",
+                  "书|shu1"
+                ],
+                "spoken": "xiao3/chang2/shuo1 , ta1/zhi3/kan4/chang4 xiao1/de5/shu1 .",
+                "de": "Xiao Chang sagt, er liest nur Bestseller.",
+                "why": "Xiao Chang hat Bestseller eher kritisch gesehen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-19",
+          "who": "xinyi",
+          "zh": "他们说得都有道理。可是你为什么一定要选一个呢？童话和生活，不能放在一起吗？",
+          "words": [
+            "他们|ta1 men5",
+            "说|shuo1",
+            "得|de5",
+            "都|dou1",
+            "有|you3",
+            "道理|dao4 li3",
+            "可是|ke3 shi4",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "选|xuan3",
+            "一|yi1",
+            "个|ge4",
+            "呢|ne5",
+            "童话|tong2 hua4",
+            "和|he2",
+            "生活|sheng1 huo2",
+            "不|bu4",
+            "能|neng2",
+            "放|fang4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "吗|ma5"
+          ],
+          "spoken": "ta1 men5/shuo1/de5/dou1/you3/dao4 li3 . ke3 shi4/ni3/wei4 shen2 me5/yi2 ding4/yao4/xuan3/yi2/ge5/ne5 ? tong2 hua4/he2/sheng1 huo2 , bu4/neng2/fang4/zai4/yi4 qi3/ma5 ?",
+          "de": "Beide haben recht. Aber warum musst du dich unbedingt für eins entscheiden? Kann man Märchen und Alltag nicht zusammenbringen?",
+          "lit": "Was sie sagen, hat alles seinen Grund. Aber warum musst du unbedingt eins auswählen? Märchen und Leben, kann man sie nicht zusammen hinstellen?"
+        },
+        {
+          "id": "h6-cv06-20",
+          "who": "lena",
+          "zh": "放在一起？在同一本书里吗？怎么放？",
+          "words": [
+            "放|fang4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "在|zai4",
+            "同一|tong2 yi1",
+            "本|ben3",
+            "书|shu1",
+            "里|li3",
+            "吗|ma5",
+            "怎么|zen3 me5",
+            "放|fang4"
+          ],
+          "spoken": "fang4/zai4/yi4 qi3 ? zai4/tong2 yi1/ben3/shu1/li5/ma5 ? zen3 me5/fang4 ?",
+          "de": "Zusammenbringen? In ein und demselben Buch? Wie denn?",
+          "lit": "Zusammen hinstellen? In demselben Buch? Wie stellt man sie hin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不行，江主任说这个系列不能有童话。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "说|shuo1",
+                  "这个|zhe4 ge5",
+                  "系列|xi4 lie4",
+                  "不|bu4",
+                  "能|neng2",
+                  "有|you3",
+                  "童话|tong2 hua4"
+                ],
+                "spoken": "bu4 xing2 , jiang1/zhu3 ren4/shuo1/zhe4 ge5/xi4 lie4/bu4/neng2/you3/tong2 hua4 .",
+                "de": "Geht nicht, Frau Jiang sagt, in der Reihe darf es keine Märchen geben.",
+                "why": "Das hat Frau Jiang nicht gesagt, sie will vor allem, dass sich das Buch verkauft."
+              },
+              {
+                "zh": "放在一起？那我们就出两本书吧。",
+                "words": [
+                  "放|fang4",
+                  "在|zai4",
+                  "一起|yi4 qi3",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "就|jiu4",
+                  "出|chu1",
+                  "两|liang3",
+                  "本|ben3",
+                  "书|shu1",
+                  "吧|ba5"
+                ],
+                "spoken": "fang4/zai4/yi4 qi3 ? na4/wo3 men5/jiu4/chu1/liang2/ben3/shu1/ba5 .",
+                "de": "Zusammen? Dann machen wir eben zwei Bücher.",
+                "why": "Xinyi meint gerade ein einziges Buch, in dem beides vorkommt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-21",
+          "who": "xinyi",
+          "zh": "我也不知道，你是负责第一卷的人，你想办法啊。饭好了，先吃吧。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "是|shi4",
+            "负责|fu4 ze2",
+            "第|di4",
+            "一|yi1",
+            "卷|juan4",
+            "的|de5",
+            "人|ren2",
+            "你|ni3",
+            "想|xiang3",
+            "办法|ban4 fa3",
+            "啊|a5",
+            "饭|fan4",
+            "好|hao3",
+            "了|le5",
+            "先|xian1",
+            "吃|chi1",
+            "吧|ba5"
+          ],
+          "spoken": "wo2/ye3/bu4/zhi1 dao4 , ni3/shi4/fu4 ze2/di4/yi1/juan4/de5/ren2 , ni2/xiang3/ban4 fa3/a5 . fan4/hao3/le5 , xian1/chi1/ba5 .",
+          "de": "Weiß ich auch nicht, du bist doch für Band 1 zuständig, lass dir was einfallen. Das Essen ist fertig, lass uns erst essen.",
+          "lit": "Ich weiß es auch nicht, du bist die Person, die für den ersten Band verantwortlich ist, du denkst dir eine Methode aus. Das Essen ist fertig, zuerst essen."
+        },
+        {
+          "id": "h6-cv06-22",
+          "who": "lena",
+          "zh": "好吧。今天晚上我做一个童话一样的梦，说不定明天就有办法了。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "做|zuo4",
+            "一|yi1",
+            "个|ge4",
+            "童话|tong2 hua4",
+            "一样|yi2 yang4",
+            "的|de5",
+            "梦|meng4",
+            "说不定|shuo1 bu5 ding4",
+            "明天|ming2 tian1",
+            "就|jiu4",
+            "有|you3",
+            "办法|ban4 fa3",
+            "了|le5"
+          ],
+          "spoken": "hao3/ba5 . jin1 tian1/wan3 shang5/wo3/zuo4/yi2/ge5/tong2 hua4/yi2 yang4/de5/meng4 , shuo1 bu5 ding4/ming2 tian1/jiu4/you3/ban4 fa3/le5 .",
+          "de": "Na gut. Heute Nacht träume ich ein Märchen, vielleicht habe ich morgen schon eine Idee.",
+          "lit": "Gut. Heute Abend träume ich einen Traum wie ein Märchen, vielleicht gibt es morgen schon eine Methode.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好吧，那我明天就告诉编辑，我们写三只小猪。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "那|na4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "告诉|gao4 su5",
+                  "编辑|bian1 ji2",
+                  "我们|wo3 men5",
+                  "写|xie3",
+                  "三|san1",
+                  "只|zhi1",
+                  "小|xiao3",
+                  "猪|zhu1"
+                ],
+                "spoken": "hao3/ba5 , na4/wo3/ming2 tian1/jiu4/gao4 su5/bian1 ji2 , wo3 men5/xie3/san1/zhi1/xiao3/zhu1 .",
+                "de": "Na gut, dann sage ich der Redakteurin morgen, dass wir über die drei Schweinchen schreiben.",
+                "why": "Lena hat sich noch nicht entschieden, und die drei Schweinchen will sie gerade nicht."
+              },
+              {
+                "zh": "我不饿，我现在就去出版社。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "饿|e4",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "就|jiu4",
+                  "去|qu4",
+                  "出版社|chu1 ban3 she4"
+                ],
+                "spoken": "wo3/bu2/e4 , wo3/xian4 zai4/jiu4/qu4/chu1 ban3 she4 .",
+                "de": "Ich habe keinen Hunger, ich gehe jetzt gleich in den Verlag.",
+                "why": "Es ist Abend und das Essen steht auf dem Tisch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-23",
+          "who": "xinyi",
+          "zh": "梦里要是遇到那只笨狼，替我问个好！",
+          "words": [
+            "梦|meng4",
+            "里|li3",
+            "要是|yao4 shi5",
+            "遇到|yu4 dao4",
+            "那|na4",
+            "只|zhi1",
+            "笨|ben4",
+            "狼|lang2",
+            "替|ti4",
+            "我|wo3",
+            "问|wen4",
+            "个|ge4",
+            "好|hao3"
+          ],
+          "spoken": "meng4/li3/yao4 shi5/yu4 dao4/na4/zhi1/ben4/lang2 , ti4/wo3/wen4/ge4/hao3 !",
+          "de": "Wenn dir im Traum der dumme Wolf begegnet, grüß ihn von mir!",
+          "lit": "Wenn du im Traum jenem dummen Wolf begegnest, frag ihn für mich, wie es ihm geht!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h6-cv06-02",
+          "q": {
+            "id": "h6-cv06-q1",
+            "zh": "编辑看了目录以后，说她想要什么？",
+            "words": [
+              "编辑|bian1 ji2",
+              "看|kan4",
+              "了|le5",
+              "目录|mu4 lu4",
+              "以后|yi3 hou4",
+              "说|shuo1",
+              "她|ta1",
+              "想|xiang3",
+              "要|yao4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bian1 ji2/kan4/le5/mu4 lu4/yi3 hou4 , shuo1/ta1/xiang3/yao4/shen2 me5 ?",
+            "de": "Was sagt die Redakteurin, nachdem sie das Inhaltsverzeichnis gelesen hat?"
+          },
+          "options": [
+            {
+              "id": "h6-cv06-q1a",
+              "zh": "她更想要童话。",
+              "words": [
+                "她|ta1",
+                "更|geng4",
+                "想|xiang3",
+                "要|yao4",
+                "童话|tong2 hua4"
+              ],
+              "spoken": "ta1/geng4/xiang3/yao4/tong2 hua4 .",
+              "de": "Sie hätte lieber Märchen."
+            },
+            {
+              "id": "h6-cv06-q1b",
+              "zh": "她想要一本词典。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "要|yao4",
+                "一|yi1",
+                "本|ben3",
+                "词典|ci2 dian3"
+              ],
+              "spoken": "ta1/xiang3/yao4/yi4/ben3/ci2 dian3 .",
+              "de": "Sie will ein Wörterbuch."
+            },
+            {
+              "id": "h6-cv06-q1c",
+              "zh": "她什么都不想改。",
+              "words": [
+                "她|ta1",
+                "什么|shen2 me5",
+                "都|dou1",
+                "不|bu4",
+                "想|xiang3",
+                "改|gai3"
+              ],
+              "spoken": "ta1/shen2 me5/dou1/bu4/xiang2/gai3 .",
+              "de": "Sie will nichts ändern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum mögen deutsche Kinder solche Bücher laut der Redakteurin?",
+          "options": [
+            "Sprechende Tiere und Zaubergeschichten verkaufen sich am besten.",
+            "Sie lernen daraus am meisten Chinesisch.",
+            "Ihre Eltern lesen sie ihnen gern vor."
+          ],
+          "answer": 0,
+          "at": "h6-cv06-04"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv06-05",
+          "at": "h6-cv06-07",
+          "q": {
+            "id": "h6-cv06-q2",
+            "zh": "欣怡小时候最喜欢的故事讲的是什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "小时候|xiao3 shi2 hou5",
+              "最|zui4",
+              "喜欢|xi3 huan5",
+              "的|de5",
+              "故事|gu4 shi5",
+              "讲|jiang3",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/xiao3 shi2 hou5/zui4/xi3 huan5/de5/gu4 shi5/jiang3/de5/shi4/shen2 me5 ?",
+            "de": "Wovon handelte Xinyis Lieblingsgeschichte als Kind?"
+          },
+          "options": [
+            {
+              "id": "h6-cv06-q2a",
+              "zh": "一只笨狼总被小羊骗。",
+              "words": [
+                "一|yi1",
+                "只|zhi1",
+                "笨|ben4",
+                "狼|lang2",
+                "总|zong3",
+                "被|bei4",
+                "小|xiao3",
+                "羊|yang2",
+                "骗|pian4"
+              ],
+              "spoken": "yi4/zhi1/ben4/lang2/zong3/bei4/xiao3/yang2/pian4 .",
+              "de": "Ein dummer Wolf wird immer von den Schäfchen hereingelegt."
+            },
+            {
+              "id": "h6-cv06-q2b",
+              "zh": "三只小猪盖房子。",
+              "words": [
+                "三|san1",
+                "只|zhi1",
+                "小|xiao3",
+                "猪|zhu1",
+                "盖|gai4",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "san1/zhi1/xiao3/zhu1/gai4/fang2 zi5 .",
+              "de": "Drei Schweinchen bauen ein Haus."
+            },
+            {
+              "id": "h6-cv06-q2c",
+              "zh": "一只会说话的猫。",
+              "words": [
+                "一|yi1",
+                "只|zhi1",
+                "会|hui4",
+                "说话|shuo1 hua4",
+                "的|de5",
+                "猫|mao1"
+              ],
+              "spoken": "yi4/zhi1/hui4/shuo1 hua4/de5/mao1 .",
+              "de": "Eine sprechende Katze."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv06-11"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv06-12",
+          "gap": 9,
+          "wrong": [
+            "卷|juan4",
+            "本|ben3"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv06-13",
+          "q": {
+            "id": "h6-cv06-q3",
+            "zh": "欣怡想起了小时候的什么事？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "想|xiang3",
+              "起|qi3",
+              "了|le5",
+              "小时候|xiao3 shi2 hou5",
+              "的|de5",
+              "什么|shen2 me5",
+              "事|shi4"
+            ],
+            "spoken": "xin1 yi2/xiang2/qi3/le5/xiao3 shi2 hou5/de5/shen2 me5/shi4 ?",
+            "de": "Woran erinnert sich Xinyi aus ihrer Kindheit?"
+          },
+          "options": [
+            {
+              "id": "h6-cv06-q3a",
+              "zh": "爷爷送她上学，路上给她买包子。",
+              "words": [
+                "爷爷|ye2 ye5",
+                "送|song4",
+                "她|ta1",
+                "上学|shang4 xue2",
+                "路上|lu4 shang5",
+                "给|gei3",
+                "她|ta1",
+                "买|mai3",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ye2 ye5/song4/ta1/shang4 xue2 , lu4 shang5/gei3/ta1/mai3/bao1 zi5 .",
+              "de": "Opa brachte sie zur Schule und kaufte ihr unterwegs ein Baozi."
+            },
+            {
+              "id": "h6-cv06-q3b",
+              "zh": "她自己在包子店工作。",
+              "words": [
+                "她|ta1",
+                "自己|zi4 ji3",
+                "在|zai4",
+                "包子|bao1 zi5",
+                "店|dian4",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "ta1/zi4 ji3/zai4/bao1 zi5/dian4/gong1 zuo4 .",
+              "de": "Sie arbeitete selbst im Baozi-Laden."
+            },
+            {
+              "id": "h6-cv06-q3c",
+              "zh": "爷爷给她讲狼的故事。",
+              "words": [
+                "爷爷|ye2 ye5",
+                "给|gei3",
+                "她|ta1",
+                "讲|jiang3",
+                "狼|lang2",
+                "的|de5",
+                "故事|gu4 shi5"
+              ],
+              "spoken": "ye2 ye5/gei3/ta1/jiang3/lang2/de5/gu4 shi5 .",
+              "de": "Opa erzählte ihr die Geschichte vom Wolf."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer findet, dass ein Bestseller nicht unbedingt ein gutes Buch ist?",
+          "options": [
+            "Xiao Chang",
+            "Frau Jiang",
+            "Xinyi"
+          ],
+          "answer": 0,
+          "at": "h6-cv06-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv06-17",
+          "at": "h6-cv06-20",
+          "q": {
+            "id": "h6-cv06-q4",
+            "zh": "最后欣怡给丽娜出了什么主意？",
+            "words": [
+              "最后|zui4 hou4",
+              "欣怡|xin1 yi2",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "出|chu1",
+              "了|le5",
+              "什么|shen2 me5",
+              "主意|zhu3 yi5"
+            ],
+            "spoken": "zui4 hou4/xin1 yi2/gei3/li4 na4/chu1/le5/shen2 me5/zhu3 yi5 ?",
+            "de": "Welchen Rat gibt Xinyi Lena am Ende?"
+          },
+          "options": [
+            {
+              "id": "h6-cv06-q4a",
+              "zh": "不一定要选一个，童话和生活可以放在一起。",
+              "words": [
+                "不|bu4",
+                "一定|yi2 ding4",
+                "要|yao4",
+                "选|xuan3",
+                "一|yi1",
+                "个|ge4",
+                "童话|tong2 hua4",
+                "和|he2",
+                "生活|sheng1 huo2",
+                "可以|ke3 yi3",
+                "放|fang4",
+                "在|zai4",
+                "一起|yi4 qi3"
+              ],
+              "spoken": "bu4/yi2 ding4/yao4/xuan3/yi2/ge5 , tong2 hua4/he2/sheng1 huo2/ke2 yi3/fang4/zai4/yi4 qi3 .",
+              "de": "Sie muss sich nicht entscheiden, Märchen und Alltag lassen sich verbinden."
+            },
+            {
+              "id": "h6-cv06-q4b",
+              "zh": "还是写三只小猪。",
+              "words": [
+                "还是|hai2 shi5",
+                "写|xie3",
+                "三|san1",
+                "只|zhi1",
+                "小|xiao3",
+                "猪|zhu1"
+              ],
+              "spoken": "hai2 shi5/xie3/san1/zhi1/xiao3/zhu1 .",
+              "de": "Doch lieber die drei Schweinchen."
+            },
+            {
+              "id": "h6-cv06-q4c",
+              "zh": "不要再写这本书了。",
+              "words": [
+                "不要|bu2 yao4",
+                "再|zai4",
+                "写|xie3",
+                "这|zhe4",
+                "本|ben3",
+                "书|shu1",
+                "了|le5"
+              ],
+              "spoken": "bu2 yao4/zai4/xie3/zhe4/ben3/shu1/le5 .",
+              "de": "Das Buch lieber gar nicht mehr schreiben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv06-04",
+            "h6-cv06-12",
+            "h6-cv06-22"
+          ]
+        },
+        {
+          "q": "Was will Lena heute Nacht tun?",
+          "options": [
+            "Ein Märchen träumen und morgen vielleicht eine Idee haben.",
+            "Noch in den Verlag gehen.",
+            "Der Redakteurin eine Mail schreiben."
+          ],
+          "answer": 0,
+          "at": "h6-cv06-22"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "童话|tong2 hua4",
+            "畅销|chang4 xiao1",
+            "动漫|dong4 man4",
+            "情节|qing2 jie2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-cv07",
+      "title": "Der schiefe Baum",
+      "scene": "Auf dem Markt sucht Lena einen Baum für ihren Opa. Der Verkäufer will ihr einen geraden geben.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "shushu": {
+          "name": "卖树的叔叔",
+          "de": "der Baumverkäufer",
+          "voice": "m"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv07-01",
+          "who": "shushu",
+          "zh": "姑娘，想买花还是买树？兰花、海棠，我这儿都有。",
+          "words": [
+            "姑娘|gu1 niang5",
+            "想|xiang3",
+            "买|mai3",
+            "花|hua1",
+            "还是|hai2 shi5",
+            "买|mai3",
+            "树|shu4",
+            "兰花|lan2 hua1",
+            "海棠|hai3 tang2",
+            "我|wo3",
+            "这儿|zhe4 r5",
+            "都|dou1",
+            "有|you3"
+          ],
+          "spoken": "gu1 niang5 , xiang2/mai3/hua1/hai2 shi5/mai3/shu4 ? lan2 hua1 , hai3 tang2 , wo3/zhe4 r5/dou1/you3 .",
+          "de": "Na, junge Frau, Blumen oder Bäume? Orchideen, Haitang, ich habe alles da.",
+          "lit": "Mädchen, willst du Blumen kaufen oder Bäume kaufen? Orchideen, Haitang, bei mir gibt es alles."
+        },
+        {
+          "id": "h6-cv07-02",
+          "who": "lena",
+          "zh": "叔叔好！我想买一棵树，明天植树节去郊外种。",
+          "words": [
+            "叔叔|shu1 shu5",
+            "好|hao3",
+            "我|wo3",
+            "想|xiang3",
+            "买|mai3",
+            "一|yi1",
+            "棵|ke1",
+            "树|shu4",
+            "明天|ming2 tian1",
+            "植树节|zhi2 shu4 jie2",
+            "去|qu4",
+            "郊外|jiao1 wai4",
+            "种|zhong4"
+          ],
+          "spoken": "shu1 shu5/hao3 ! wo2/xiang2/mai3/yi4/ke1/shu4 , ming2 tian1/zhi2 shu4 jie2/qu4/jiao1 wai4/zhong4 .",
+          "de": "Guten Tag! Ich möchte einen Baum kaufen, um ihn morgen am Tag des Baumpflanzens draußen vor der Stadt zu pflanzen.",
+          "lit": "Onkel, guten Tag! Ich möchte einen Baum kaufen, morgen am Tag des Baumpflanzens in den Vorort fahren und pflanzen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "叔叔好！我想买两株兰花送给奶奶。",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "好|hao3",
+                  "我|wo3",
+                  "想|xiang3",
+                  "买|mai3",
+                  "两|liang3",
+                  "株|zhu1",
+                  "兰花|lan2 hua1",
+                  "送|song4",
+                  "给|gei3",
+                  "奶奶|nai3 nai5"
+                ],
+                "spoken": "shu1 shu5/hao3 ! wo2/xiang2/mai2/liang3/zhu1/lan2 hua1/song4/gei2/nai3 nai5 .",
+                "de": "Guten Tag! Ich möchte zwei Orchideen für Oma kaufen.",
+                "why": "Die Orchideen hat Xinyis Oma schon selbst gekauft; Lena sucht einen Baum."
+              },
+              {
+                "zh": "叔叔好！我只是随便看看，不买。",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "好|hao3",
+                  "我|wo3",
+                  "只是|zhi3 shi4",
+                  "随便|sui2 bian4",
+                  "看看|kan4 kan5",
+                  "不|bu4",
+                  "买|mai3"
+                ],
+                "spoken": "shu1 shu5/hao3 ! wo2/zhi3 shi4/sui2 bian4/kan4 kan5 , bu4/mai3 .",
+                "de": "Guten Tag! Ich schaue nur, ich kaufe nichts.",
+                "why": "Lena ist gekommen, um einen Baum zu kaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-03",
+          "who": "shushu",
+          "zh": "去郊外种？那得买生命力强的，北京春天风大，又干旱。",
+          "words": [
+            "去|qu4",
+            "郊外|jiao1 wai4",
+            "种|zhong4",
+            "那|na4",
+            "得|dei3",
+            "买|mai3",
+            "生命力|sheng1 ming4 li4",
+            "强|qiang2",
+            "的|de5",
+            "北京|bei3 jing1",
+            "春天|chun1 tian1",
+            "风|feng1",
+            "大|da4",
+            "又|you4",
+            "干旱|gan1 han4"
+          ],
+          "spoken": "qu4/jiao1 wai4/zhong4 ? na4/dei2/mai3/sheng1 ming4 li4/qiang2/de5 , bei3 jing1/chun1 tian1/feng1/da4 , you4/gan1 han4 .",
+          "de": "Draußen vor der Stadt? Dann brauchst du einen zähen; in Peking ist es im Frühling windig und trocken.",
+          "lit": "Im Vorort pflanzen? Dann musst du einen mit starker Lebenskraft kaufen, in Peking ist der Wind im Frühling groß, und es ist auch trocken."
+        },
+        {
+          "id": "h6-cv07-04",
+          "who": "lena",
+          "zh": "我想要一棵会开花的树，因为这棵树是为我外公种的。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "要|yao4",
+            "一|yi1",
+            "棵|ke1",
+            "会|hui4",
+            "开花|kai1 hua1",
+            "的|de5",
+            "树|shu4",
+            "因为|yin1 wei4",
+            "这|zhe4",
+            "棵|ke1",
+            "树|shu4",
+            "是|shi4",
+            "为|wei4",
+            "我|wo3",
+            "外公|wai4 gong1",
+            "种|zhong4",
+            "的|de5"
+          ],
+          "spoken": "wo2/xiang3/yao4/yi4/ke1/hui4/kai1 hua1/de5/shu4 , yin1 wei4/zhe4/ke1/shu4/shi4/wei4/wo3/wai4 gong1/zhong4/de5 .",
+          "de": "Ich hätte gern einen Baum, der blüht, denn ich pflanze ihn für meinen Opa.",
+          "lit": "Ich möchte einen Baum, der blühen kann, denn dieser Baum wird für meinen Opa gepflanzt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我想要一棵不会开花的树，越简单越好。",
+                "words": [
+                  "我|wo3",
+                  "想|xiang3",
+                  "要|yao4",
+                  "一|yi1",
+                  "棵|ke1",
+                  "不|bu4",
+                  "会|hui4",
+                  "开花|kai1 hua1",
+                  "的|de5",
+                  "树|shu4",
+                  "越|yue4",
+                  "简单|jian3 dan1",
+                  "越|yue4",
+                  "好|hao3"
+                ],
+                "spoken": "wo2/xiang3/yao4/yi4/ke1/bu2/hui4/kai1 hua1/de5/shu4 , yue4/jian3 dan1/yue4/hao3 .",
+                "de": "Ich möchte einen Baum, der nicht blüht, je einfacher, desto besser.",
+                "why": "Lena will einen blühenden Baum wie Opas Apfelbaum."
+              },
+              {
+                "zh": "我想要一棵很大的树，最好有十米高。",
+                "words": [
+                  "我|wo3",
+                  "想|xiang3",
+                  "要|yao4",
+                  "一|yi1",
+                  "棵|ke1",
+                  "很|hen3",
+                  "大|da4",
+                  "的|de5",
+                  "树|shu4",
+                  "最好|zui4 hao3",
+                  "有|you3",
+                  "十|shi2",
+                  "米|mi3",
+                  "高|gao1"
+                ],
+                "spoken": "wo2/xiang3/yao4/yi4/ke1/hen3/da4/de5/shu4 , zui4 hao2/you3/shi2/mi3/gao1 .",
+                "de": "Ich möchte einen großen Baum, am besten zehn Meter hoch.",
+                "why": "So einen Baum könnte Lena nicht selbst pflanzen; sie sucht einen kleinen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-05",
+          "who": "shushu",
+          "zh": "为你外公？他喜欢什么树？",
+          "words": [
+            "为|wei4",
+            "你|ni3",
+            "外公|wai4 gong1",
+            "他|ta1",
+            "喜欢|xi3 huan5",
+            "什么|shen2 me5",
+            "树|shu4"
+          ],
+          "spoken": "wei4/ni3/wai4 gong1 ? ta1/xi3 huan5/shen2 me5/shu4 ?",
+          "de": "Für deinen Opa? Welche Bäume mag er denn?",
+          "lit": "Für deinen Opa? Was für Bäume mag er?"
+        },
+        {
+          "id": "h6-cv07-06",
+          "who": "lena",
+          "zh": "他在汉堡种了一棵苹果树，到现在每年春天还开花。",
+          "words": [
+            "他|ta1",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "种|zhong4",
+            "了|le5",
+            "一|yi1",
+            "棵|ke1",
+            "苹果|ping2 guo3",
+            "树|shu4",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "每|mei3",
+            "年|nian2",
+            "春天|chun1 tian1",
+            "还|hai2",
+            "开花|kai1 hua1"
+          ],
+          "spoken": "ta1/zai4/han4 bao3/zhong4/le5/yi4/ke1/ping2 guo3/shu4 , dao4/xian4 zai4/mei3/nian2/chun1 tian1/hai2/kai1 hua1 .",
+          "de": "Er hat in Hamburg einen Apfelbaum gepflanzt, der bis heute jeden Frühling blüht.",
+          "lit": "Er hat in Hamburg einen Apfelbaum gepflanzt, bis jetzt blüht er jedes Jahr im Frühling noch.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他最喜欢竹子，家里种了很多。",
+                "words": [
+                  "他|ta1",
+                  "最|zui4",
+                  "喜欢|xi3 huan5",
+                  "竹子|zhu2 zi5",
+                  "家|jia1",
+                  "里|li3",
+                  "种|zhong4",
+                  "了|le5",
+                  "很|hen3",
+                  "多|duo1"
+                ],
+                "spoken": "ta1/zui4/xi3 huan5/zhu2 zi5 , jia1/li5/zhong4/le5/hen3/duo1 .",
+                "de": "Er mag Bambus am liebsten und hat viel davon zu Hause.",
+                "why": "Opa hat in Hamburg einen Apfelbaum gepflanzt."
+              },
+              {
+                "zh": "他不喜欢树，只喜欢花。",
+                "words": [
+                  "他|ta1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "树|shu4",
+                  "只|zhi3",
+                  "喜欢|xi3 huan5",
+                  "花|hua1"
+                ],
+                "spoken": "ta1/bu4/xi3 huan5/shu4 , zhi2/xi3 huan5/hua1 .",
+                "de": "Er mag keine Bäume, nur Blumen.",
+                "why": "Opa hat selbst einen Baum gepflanzt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-07",
+          "who": "shushu",
+          "zh": "那你看看这边的海棠吧。海棠跟苹果是亲戚，花也很像，四月开。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "看看|kan4 kan5",
+            "这边|zhe4 bian1",
+            "的|de5",
+            "海棠|hai3 tang2",
+            "吧|ba5",
+            "海棠|hai3 tang2",
+            "跟|gen1",
+            "苹果|ping2 guo3",
+            "是|shi4",
+            "亲戚|qin1 qi5",
+            "花|hua1",
+            "也|ye3",
+            "很|hen3",
+            "像|xiang4",
+            "四|si4",
+            "月|yue4",
+            "开|kai1"
+          ],
+          "spoken": "na4/ni3/kan4 kan5/zhe4 bian1/de5/hai3 tang2/ba5 . hai3 tang2/gen1/ping2 guo3/shi4/qin1 qi5 , hua1/ye2/hen3/xiang4 , si4/yue4/kai1 .",
+          "de": "Dann schau dir die Haitang hier an. Haitang sind mit dem Apfel verwandt, die Blüten sehen ähnlich aus, sie blühen im April.",
+          "lit": "Dann schau dir die Haitang hier an. Haitang und Apfel sind Verwandte, die Blüten sind auch sehr ähnlich, im April blühen sie."
+        },
+        {
+          "id": "h6-cv07-08",
+          "who": "lena",
+          "zh": "叔叔，这棵小海棠我很喜欢，就是长得有点儿弯。",
+          "words": [
+            "叔叔|shu1 shu5",
+            "这|zhe4",
+            "棵|ke1",
+            "小|xiao3",
+            "海棠|hai3 tang2",
+            "我|wo3",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "就是|jiu4 shi4",
+            "长|zhang3",
+            "得|de5",
+            "有点儿|you3 dian3 r5",
+            "弯|wan1"
+          ],
+          "spoken": "shu1 shu5 , zhe4/ke1/xiao2/hai3 tang2/wo2/hen2/xi3 huan5 , jiu4 shi4/zhang3/de5/you2 dian3 r5/wan1 .",
+          "de": "Dieser kleine Haitang gefällt mir sehr, nur ist er ein bisschen krumm gewachsen.",
+          "lit": "Onkel, diesen kleinen Haitang mag ich sehr, nur ist er ein bisschen krumm gewachsen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "叔叔，这棵太直了，我不喜欢直的。",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "这|zhe4",
+                  "棵|ke1",
+                  "太|tai4",
+                  "直|zhi2",
+                  "了|le5",
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "直|zhi2",
+                  "的|de5"
+                ],
+                "spoken": "shu1 shu5 , zhe4/ke1/tai4/zhi2/le5 , wo3/bu4/xi3 huan5/zhi2/de5 .",
+                "de": "Der hier ist zu gerade, gerade mag ich nicht.",
+                "why": "Lena zeigt auf einen krummen Baum, nicht auf einen geraden."
+              },
+              {
+                "zh": "叔叔，这棵海棠怎么一朵花也没有？",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "这|zhe4",
+                  "棵|ke1",
+                  "海棠|hai3 tang2",
+                  "怎么|zen3 me5",
+                  "一|yi1",
+                  "朵|duo3",
+                  "花|hua1",
+                  "也|ye3",
+                  "没有|mei2 you3"
+                ],
+                "spoken": "shu1 shu5 , zhe4/ke1/hai3 tang2/zen3 me5/yi4/duo3/hua1/ye3/mei2 you3 ?",
+                "de": "Warum hat dieser Haitang keine einzige Blüte?",
+                "why": "Der Verkäufer hat gerade gesagt, dass Haitang erst im April blühen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-09",
+          "who": "shushu",
+          "zh": "那棵有缺陷，你别要。我给你挑一棵直的，又高又好看。",
+          "words": [
+            "那|na4",
+            "棵|ke1",
+            "有|you3",
+            "缺陷|que1 xian4",
+            "你|ni3",
+            "别|bie2",
+            "要|yao4",
+            "我|wo3",
+            "给|gei3",
+            "你|ni3",
+            "挑|tiao1",
+            "一|yi1",
+            "棵|ke1",
+            "直|zhi2",
+            "的|de5",
+            "又|you4",
+            "高|gao1",
+            "又|you4",
+            "好看|hao3 kan4"
+          ],
+          "spoken": "na4/ke1/you3/que1 xian4 , ni3/bie2/yao4 . wo2/gei2/ni3/tiao1/yi4/ke1/zhi2/de5 , you4/gao1/you4/hao3 kan4 .",
+          "de": "Der hat einen Fehler, den nimm lieber nicht. Ich suche dir einen geraden aus, groß und schön.",
+          "lit": "Jener hat einen Mangel, nimm ihn nicht. Ich suche dir einen geraden aus, hoch und auch schön."
+        },
+        {
+          "id": "h6-cv07-10",
+          "who": "lena",
+          "zh": "不用换，我就要这棵。",
+          "words": [
+            "不用|bu2 yong4",
+            "换|huan4",
+            "我|wo3",
+            "就|jiu4",
+            "要|yao4",
+            "这|zhe4",
+            "棵|ke1"
+          ],
+          "spoken": "bu2 yong4/huan4 , wo3/jiu4/yao4/zhe4/ke1 .",
+          "de": "Nicht nötig, ich will genau diesen.",
+          "lit": "Ich brauche keinen anderen, ich will genau diesen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好吧，那您给我换一棵直的吧。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "那|na4",
+                  "您|nin2",
+                  "给|gei3",
+                  "我|wo3",
+                  "换|huan4",
+                  "一|yi1",
+                  "棵|ke1",
+                  "直|zhi2",
+                  "的|de5",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3/ba5 , na4/nin2/gei2/wo3/huan4/yi4/ke1/zhi2/de5/ba5 .",
+                "de": "Na gut, dann geben Sie mir einen geraden.",
+                "why": "Lena will gerade den krummen Baum."
+              },
+              {
+                "zh": "那我不买海棠了，买兰花吧。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "不|bu4",
+                  "买|mai3",
+                  "海棠|hai3 tang2",
+                  "了|le5",
+                  "买|mai3",
+                  "兰花|lan2 hua1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3/bu4/mai2/hai3 tang2/le5 , mai3/lan2 hua1/ba5 .",
+                "de": "Dann kaufe ich keinen Haitang, sondern eine Orchidee.",
+                "why": "Lena will einen Baum für Opa, und der Haitang gefällt ihr."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-11",
+          "who": "shushu",
+          "zh": "为什么？直的长得快，以后也更结实。",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "直|zhi2",
+            "的|de5",
+            "长|zhang3",
+            "得|de5",
+            "快|kuai4",
+            "以后|yi3 hou4",
+            "也|ye3",
+            "更|geng4",
+            "结实|jie1 shi5"
+          ],
+          "spoken": "wei4 shen2 me5 ? zhi2/de5/zhang3/de5/kuai4 , yi3 hou4/ye3/geng4/jie1 shi5 .",
+          "de": "Warum denn? Gerade wachsen schneller und werden später auch kräftiger.",
+          "lit": "Warum? Die geraden wachsen schnell und sind später auch robuster."
+        },
+        {
+          "id": "h6-cv07-12",
+          "who": "lena",
+          "zh": "我外公常说，人跟树一样，最重要的是根，不是长得直不直。",
+          "words": [
+            "我|wo3",
+            "外公|wai4 gong1",
+            "常|chang2",
+            "说|shuo1",
+            "人|ren2",
+            "跟|gen1",
+            "树|shu4",
+            "一样|yi2 yang4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "是|shi4",
+            "根|gen1",
+            "不|bu4",
+            "是|shi4",
+            "长|zhang3",
+            "得|de5",
+            "直|zhi2",
+            "不|bu4",
+            "直|zhi2"
+          ],
+          "spoken": "wo3/wai4 gong1/chang2/shuo1 , ren2/gen1/shu4/yi2 yang4 , zui4/zhong4 yao4/de5/shi4/gen1 , bu2/shi4/zhang3/de5/zhi2/bu5/zhi2 .",
+          "de": "Mein Opa hat oft gesagt: Mit Menschen ist es wie mit Bäumen, das Wichtigste sind die Wurzeln, nicht ob man gerade gewachsen ist.",
+          "lit": "Mein Opa sagte oft, Menschen sind wie Bäume, das Wichtigste ist die Wurzel, nicht ob man gerade gewachsen ist oder nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为弯的树比直的贵。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "弯|wan1",
+                  "的|de5",
+                  "树|shu4",
+                  "比|bi3",
+                  "直|zhi2",
+                  "的|de5",
+                  "贵|gui4"
+                ],
+                "spoken": "yin1 wei4/wan1/de5/shu4/bi3/zhi2/de5/gui4 .",
+                "de": "Weil krumme Bäume teurer sind als gerade.",
+                "why": "Krumme Bäume sind nicht teurer; Lena geht es um Opas Satz."
+              },
+              {
+                "zh": "因为直的树太高，我拿不动。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "直|zhi2",
+                  "的|de5",
+                  "树|shu4",
+                  "太|tai4",
+                  "高|gao1",
+                  "我|wo3",
+                  "拿|na2",
+                  "不|bu4",
+                  "动|dong4"
+                ],
+                "spoken": "yin1 wei4/zhi2/de5/shu4/tai4/gao1 , wo3/na2/bu2/dong4 .",
+                "de": "Weil gerade Bäume zu hoch sind und ich sie nicht tragen kann.",
+                "why": "Es geht Lena nicht ums Tragen, sondern um das, was Opa gesagt hat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-13",
+          "who": "xinyi",
+          "zh": "叔叔，她外公一生经历了很多风雨，可是从来不抱怨。",
+          "words": [
+            "叔叔|shu1 shu5",
+            "她|ta1",
+            "外公|wai4 gong1",
+            "一生|yi4 sheng1",
+            "经历|jing1 li4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "风雨|feng1 yu3",
+            "可是|ke3 shi4",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "抱怨|bao4 yuan4"
+          ],
+          "spoken": "shu1 shu5 , ta1/wai4 gong1/yi4 sheng1/jing1 li4/le5/hen3/duo1/feng1 yu3 , ke3 shi4/cong2 lai2/bu2/bao4 yuan4 .",
+          "de": "Ihr Opa hat in seinem Leben viele Stürme erlebt, aber nie geklagt.",
+          "lit": "Onkel, ihr Opa hat im ganzen Leben viel Wind und Regen erlebt, aber nie geklagt."
+        },
+        {
+          "id": "h6-cv07-14",
+          "who": "shushu",
+          "zh": "有道理。其实这棵树小时候被大风吹弯了，可是它没有倒，还是长起来了。",
+          "words": [
+            "有|you3",
+            "道理|dao4 li3",
+            "其实|qi2 shi2",
+            "这|zhe4",
+            "棵|ke1",
+            "树|shu4",
+            "小时候|xiao3 shi2 hou5",
+            "被|bei4",
+            "大|da4",
+            "风|feng1",
+            "吹|chui1",
+            "弯|wan1",
+            "了|le5",
+            "可是|ke3 shi4",
+            "它|ta1",
+            "没有|mei2 you3",
+            "倒|dao3",
+            "还是|hai2 shi5",
+            "长|zhang3",
+            "起来|qi3 lai2",
+            "了|le5"
+          ],
+          "spoken": "you3/dao4 li3 . qi2 shi2/zhe4/ke1/shu4/xiao3 shi2 hou5/bei4/da4/feng1/chui1/wan1/le5 , ke3 shi4/ta1/mei2 you2/dao3 , hai2 shi5/zhang2/qi3 lai5/le5 .",
+          "de": "Da ist was dran. Eigentlich hat ein Sturm diesen Baum gebogen, als er ganz jung war, aber er ist nicht umgefallen und trotzdem gewachsen.",
+          "lit": "Das hat seinen Grund. Eigentlich wurde dieser Baum, als er klein war, vom starken Wind krumm geblasen, aber er ist nicht umgefallen, er ist trotzdem hochgewachsen."
+        },
+        {
+          "id": "h6-cv07-15",
+          "who": "shushu",
+          "zh": "这样的树，生命力往往更强。",
+          "words": [
+            "这样|zhe4 yang4",
+            "的|de5",
+            "树|shu4",
+            "生命力|sheng1 ming4 li4",
+            "往往|wang3 wang3",
+            "更|geng4",
+            "强|qiang2"
+          ],
+          "spoken": "zhe4 yang4/de5/shu4 , sheng1 ming4 li4/wang2 wang3/geng4/qiang2 .",
+          "de": "Solche Bäume haben oft sogar mehr Lebenskraft.",
+          "lit": "Solche Bäume haben oft eine noch stärkere Lebenskraft."
+        },
+        {
+          "id": "h6-cv07-16",
+          "who": "lena",
+          "zh": "您看，我没有挑错吧！",
+          "words": [
+            "您|nin2",
+            "看|kan4",
+            "我|wo3",
+            "没有|mei2 you3",
+            "挑|tiao1",
+            "错|cuo4",
+            "吧|ba5"
+          ],
+          "spoken": "nin2/kan4 , wo3/mei2 you3/tiao1/cuo4/ba5 !",
+          "de": "Sehen Sie, ich habe doch richtig gewählt!",
+          "lit": "Sehen Sie, ich habe nicht falsch ausgesucht, oder?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那它明年会不会倒？",
+                "words": [
+                  "那|na4",
+                  "它|ta1",
+                  "明年|ming2 nian2",
+                  "会|hui4",
+                  "不|bu4",
+                  "会|hui4",
+                  "倒|dao3"
+                ],
+                "spoken": "na4/ta1/ming2 nian2/hui4/bu5/hui4/dao3 ?",
+                "de": "Fällt er dann nächstes Jahr um?",
+                "why": "Der Verkäufer hat gerade gesagt, dass solche Bäume besonders stark sind."
+              },
+              {
+                "zh": "那我还是买一棵直的吧。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "还是|hai2 shi5",
+                  "买|mai3",
+                  "一|yi1",
+                  "棵|ke1",
+                  "直|zhi2",
+                  "的|de5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3/hai2 shi5/mai3/yi4/ke1/zhi2/de5/ba5 .",
+                "de": "Dann kaufe ich doch lieber einen geraden.",
+                "why": "Lena fühlt sich bestätigt und bleibt bei ihrem Baum."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-17",
+          "who": "shushu",
+          "zh": "没错！种的时候，水一定要浇够，以后一个星期浇一次。",
+          "words": [
+            "没|mei2",
+            "错|cuo4",
+            "种|zhong4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "水|shui3",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "浇|jiao1",
+            "够|gou4",
+            "以后|yi3 hou4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "浇|jiao1",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "mei2/cuo4 ! zhong4/de5/shi2 hou5 , shui3/yi2 ding4/yao4/jiao1/gou4 , yi3 hou4/yi2/ge5/xing1 qi1/jiao1/yi2/ci4 .",
+          "de": "Stimmt! Beim Pflanzen gut angießen und danach einmal die Woche gießen.",
+          "lit": "Nicht falsch! Beim Pflanzen muss das Wasser unbedingt genug gegossen werden, danach einmal pro Woche gießen."
+        },
+        {
+          "id": "h6-cv07-18",
+          "who": "lena",
+          "zh": "好，我记住了。这棵多少钱？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "记|ji4",
+            "住|zhu4",
+            "了|le5",
+            "这|zhe4",
+            "棵|ke1",
+            "多少|duo1 shao5",
+            "钱|qian2"
+          ],
+          "spoken": "hao3 , wo3/ji4/zhu4/le5 . zhe4/ke1/duo1 shao5/qian2 ?",
+          "de": "Gut, ich merke es mir. Was kostet er?",
+          "lit": "Gut, ich habe es mir gemerkt. Wie viel Geld kostet dieser?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一个月浇一次就够了吧？",
+                "words": [
+                  "一|yi1",
+                  "个|ge4",
+                  "月|yue4",
+                  "浇|jiao1",
+                  "一|yi1",
+                  "次|ci4",
+                  "就|jiu4",
+                  "够|gou4",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "yi2/ge5/yue4/jiao1/yi2/ci4/jiu4/gou4/le5/ba5 ?",
+                "de": "Einmal im Monat gießen reicht doch, oder?",
+                "why": "Der Verkäufer hat gerade einmal pro Woche gesagt."
+              },
+              {
+                "zh": "浇水太麻烦了，我不想浇。",
+                "words": [
+                  "浇|jiao1",
+                  "水|shui3",
+                  "太|tai4",
+                  "麻烦|ma2 fan5",
+                  "了|le5",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "浇|jiao1"
+                ],
+                "spoken": "jiao1/shui3/tai4/ma2 fan5/le5 , wo3/bu4/xiang3/jiao1 .",
+                "de": "Gießen ist zu mühsam, das will ich nicht.",
+                "why": "Lena will, dass der Baum gut wächst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-19",
+          "who": "shushu",
+          "zh": "本来两百，你给一百五吧。",
+          "words": [
+            "本来|ben3 lai2",
+            "两|liang3",
+            "百|bai3",
+            "你|ni3",
+            "给|gei3",
+            "一|yi1",
+            "百|bai3",
+            "五|wu3",
+            "吧|ba5"
+          ],
+          "spoken": "ben3 lai2/liang2/bai3 , ni2/gei3/yi4/bai2/wu3/ba5 .",
+          "de": "Eigentlich zweihundert, gib mir hundertfünfzig.",
+          "lit": "Ursprünglich zweihundert, du gibst hundertfünfzig."
+        },
+        {
+          "id": "h6-cv07-20",
+          "who": "lena",
+          "zh": "为什么便宜了五十？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "便宜|pian2 yi5",
+            "了|le5",
+            "五|wu3",
+            "十|shi2"
+          ],
+          "spoken": "wei4 shen2 me5/pian2 yi5/le5/wu3/shi2 ?",
+          "de": "Warum fünfzig weniger?",
+          "lit": "Warum ist es um fünfzig billiger geworden?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太贵了，一百块行不行？",
+                "words": [
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5",
+                  "一|yi1",
+                  "百|bai3",
+                  "块|kuai4",
+                  "行|xing2",
+                  "不行|bu4 xing2"
+                ],
+                "spoken": "tai4/gui4/le5 , yi4/bai3/kuai4/xing2/bu4 xing2 ?",
+                "de": "Zu teuer, geht es für hundert?",
+                "why": "Er hat den Preis schon gesenkt; Lena wundert sich, statt weiter zu handeln."
+              },
+              {
+                "zh": "我没带钱，下次再来。",
+                "words": [
+                  "我|wo3",
+                  "没|mei2",
+                  "带|dai4",
+                  "钱|qian2",
+                  "下|xia4",
+                  "次|ci4",
+                  "再|zai4",
+                  "来|lai2"
+                ],
+                "spoken": "wo3/mei2/dai4/qian2 , xia4/ci4/zai4/lai2 .",
+                "de": "Ich habe kein Geld dabei, ich komme ein andermal.",
+                "why": "Lena will den Baum heute mitnehmen, morgen wird gepflanzt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-21",
+          "who": "shushu",
+          "zh": "我说它有缺陷，你说它有根。这五十块，算我送给你外公的。",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "它|ta1",
+            "有|you3",
+            "缺陷|que1 xian4",
+            "你|ni3",
+            "说|shuo1",
+            "它|ta1",
+            "有|you3",
+            "根|gen1",
+            "这|zhe4",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4",
+            "算|suan4",
+            "我|wo3",
+            "送|song4",
+            "给|gei3",
+            "你|ni3",
+            "外公|wai4 gong1",
+            "的|de5"
+          ],
+          "spoken": "wo3/shuo1/ta1/you3/que1 xian4 , ni3/shuo1/ta1/you3/gen1 . zhe4/wu3/shi2/kuai4 , suan4/wo3/song4/gei2/ni3/wai4 gong1/de5 .",
+          "de": "Ich sage, er hat einen Fehler, du sagst, er hat Wurzeln. Die fünfzig sind mein Geschenk an deinen Opa.",
+          "lit": "Ich sage, er hat einen Mangel, du sagst, er hat eine Wurzel. Diese fünfzig zählen als von mir an deinen Opa geschenkt."
+        },
+        {
+          "id": "h6-cv07-22",
+          "who": "lena",
+          "zh": "谢谢叔叔！等它开花了，我拍照片给您看。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "叔叔|shu1 shu5",
+            "等|deng3",
+            "它|ta1",
+            "开花|kai1 hua1",
+            "了|le5",
+            "我|wo3",
+            "拍|pai1",
+            "照片|zhao4 pian4",
+            "给|gei3",
+            "您|nin2",
+            "看|kan4"
+          ],
+          "spoken": "xie4 xie5/shu1 shu5 ! deng3/ta1/kai1 hua1/le5 , wo3/pai1/zhao4 pian4/gei3/nin2/kan4 .",
+          "de": "Danke! Wenn er blüht, zeige ich Ihnen ein Foto.",
+          "lit": "Danke, Onkel! Wenn er geblüht hat, mache ich ein Foto und zeige es Ihnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您再送我一株兰花吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "再|zai4",
+                  "送|song4",
+                  "我|wo3",
+                  "一|yi1",
+                  "株|zhu1",
+                  "兰花|lan2 hua1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/zai4/song4/wo3/yi4/zhu1/lan2 hua1/ba5 .",
+                "de": "Dann schenken Sie mir doch noch eine Orchidee dazu.",
+                "why": "Das wäre nach seinem Geschenk unverschämt."
+              },
+              {
+                "zh": "不用了，我外公已经不在了。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "我|wo3",
+                  "外公|wai4 gong1",
+                  "已经|yi3 jing1",
+                  "不|bu4",
+                  "在|zai4",
+                  "了|le5"
+                ],
+                "spoken": "bu2 yong4/le5 , wo3/wai4 gong1/yi3 jing1/bu2/zai4/le5 .",
+                "de": "Nicht nötig, mein Opa lebt nicht mehr.",
+                "why": "Lena nimmt das Geschenk dankbar an; der Baum ist ja gerade für Opa."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv07-23",
+          "who": "shushu",
+          "zh": "好！四月我在这儿等你的照片。",
+          "words": [
+            "好|hao3",
+            "四|si4",
+            "月|yue4",
+            "我|wo3",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "等|deng3",
+            "你|ni3",
+            "的|de5",
+            "照片|zhao4 pian4"
+          ],
+          "spoken": "hao3 ! si4/yue4/wo3/zai4/zhe4 r5/deng2/ni3/de5/zhao4 pian4 .",
+          "de": "Abgemacht! Im April warte ich hier auf dein Foto.",
+          "lit": "Gut! Im April warte ich hier auf dein Foto."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wozu kauft Lena einen Baum?",
+          "options": [
+            "Sie will ihn morgen für ihren Opa pflanzen.",
+            "Sie will ihn Xinyis Oma schenken.",
+            "Sie will ihn auf den Balkon stellen."
+          ],
+          "answer": 0,
+          "at": "h6-cv07-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv07-05",
+          "at": "h6-cv07-07",
+          "q": {
+            "id": "h6-cv07-q1",
+            "zh": "叔叔为什么让丽娜看海棠？",
+            "words": [
+              "叔叔|shu1 shu5",
+              "为什么|wei4 shen2 me5",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "看|kan4",
+              "海棠|hai3 tang2"
+            ],
+            "spoken": "shu1 shu5/wei4 shen2 me5/rang4/li4 na4/kan4/hai3 tang2 ?",
+            "de": "Warum zeigt der Verkäufer Lena die Haitang?"
+          },
+          "options": [
+            {
+              "id": "h6-cv07-q1a",
+              "zh": "海棠跟苹果是亲戚，花也很像。",
+              "words": [
+                "海棠|hai3 tang2",
+                "跟|gen1",
+                "苹果|ping2 guo3",
+                "是|shi4",
+                "亲戚|qin1 qi5",
+                "花|hua1",
+                "也|ye3",
+                "很|hen3",
+                "像|xiang4"
+              ],
+              "spoken": "hai3 tang2/gen1/ping2 guo3/shi4/qin1 qi5 , hua1/ye2/hen3/xiang4 .",
+              "de": "Haitang sind mit dem Apfel verwandt, die Blüten sehen ähnlich aus."
+            },
+            {
+              "id": "h6-cv07-q1b",
+              "zh": "海棠最便宜。",
+              "words": [
+                "海棠|hai3 tang2",
+                "最|zui4",
+                "便宜|pian2 yi5"
+              ],
+              "spoken": "hai3 tang2/zui4/pian2 yi5 .",
+              "de": "Haitang sind am billigsten."
+            },
+            {
+              "id": "h6-cv07-q1c",
+              "zh": "海棠不用浇水。",
+              "words": [
+                "海棠|hai3 tang2",
+                "不用|bu2 yong4",
+                "浇|jiao1",
+                "水|shui3"
+              ],
+              "spoken": "hai3 tang2/bu2 yong4/jiao1/shui3 .",
+              "de": "Haitang muss man nicht gießen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv07-08",
+          "at": "h6-cv07-09",
+          "q": {
+            "id": "h6-cv07-q2",
+            "zh": "叔叔一开始为什么不想卖那棵小海棠？",
+            "words": [
+              "叔叔|shu1 shu5",
+              "一|yi1",
+              "开始|kai1 shi3",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "想|xiang3",
+              "卖|mai4",
+              "那|na4",
+              "棵|ke1",
+              "小|xiao3",
+              "海棠|hai3 tang2"
+            ],
+            "spoken": "shu1 shu5/yi4/kai1 shi3/wei4 shen2 me5/bu4/xiang3/mai4/na4/ke1/xiao2/hai3 tang2 ?",
+            "de": "Warum will der Verkäufer Lena den kleinen Haitang zuerst nicht geben?"
+          },
+          "options": [
+            {
+              "id": "h6-cv07-q2a",
+              "zh": "因为它长得有点儿弯。",
+              "words": [
+                "因为|yin1 wei4",
+                "它|ta1",
+                "长|zhang3",
+                "得|de5",
+                "有点儿|you3 dian3 r5",
+                "弯|wan1"
+              ],
+              "spoken": "yin1 wei4/ta1/zhang3/de5/you2 dian3 r5/wan1 .",
+              "de": "Weil er etwas krumm gewachsen ist."
+            },
+            {
+              "id": "h6-cv07-q2b",
+              "zh": "因为它已经卖给别人了。",
+              "words": [
+                "因为|yin1 wei4",
+                "它|ta1",
+                "已经|yi3 jing1",
+                "卖|mai4",
+                "给|gei3",
+                "别人|bie2 ren2",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1/yi3 jing1/mai4/gei3/bie2 ren2/le5 .",
+              "de": "Weil er schon verkauft ist."
+            },
+            {
+              "id": "h6-cv07-q2c",
+              "zh": "因为它不会开花。",
+              "words": [
+                "因为|yin1 wei4",
+                "它|ta1",
+                "不|bu4",
+                "会|hui4",
+                "开花|kai1 hua1"
+              ],
+              "spoken": "yin1 wei4/ta1/bu2/hui4/kai1 hua1 .",
+              "de": "Weil er nicht blüht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Lenas Opa oft gesagt?",
+          "options": [
+            "Menschen sind wie Bäume, das Wichtigste sind die Wurzeln.",
+            "Gerade Bäume wachsen am schnellsten.",
+            "Man soll nur Bäume pflanzen, die blühen."
+          ],
+          "answer": 0,
+          "at": "h6-cv07-12"
+        },
+        {
+          "type": "who",
+          "line": "h6-cv07-13"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv07-13",
+          "at": "h6-cv07-14",
+          "q": {
+            "id": "h6-cv07-q3",
+            "zh": "这棵海棠为什么是弯的？",
+            "words": [
+              "这|zhe4",
+              "棵|ke1",
+              "海棠|hai3 tang2",
+              "为什么|wei4 shen2 me5",
+              "是|shi4",
+              "弯|wan1",
+              "的|de5"
+            ],
+            "spoken": "zhe4/ke1/hai3 tang2/wei4 shen2 me5/shi4/wan1/de5 ?",
+            "de": "Warum ist dieser Haitang krumm?"
+          },
+          "options": [
+            {
+              "id": "h6-cv07-q3a",
+              "zh": "它小时候被大风吹弯了。",
+              "words": [
+                "它|ta1",
+                "小时候|xiao3 shi2 hou5",
+                "被|bei4",
+                "大|da4",
+                "风|feng1",
+                "吹|chui1",
+                "弯|wan1",
+                "了|le5"
+              ],
+              "spoken": "ta1/xiao3 shi2 hou5/bei4/da4/feng1/chui1/wan1/le5 .",
+              "de": "Als er jung war, hat ihn ein Sturm gebogen."
+            },
+            {
+              "id": "h6-cv07-q3b",
+              "zh": "叔叔把它种错了。",
+              "words": [
+                "叔叔|shu1 shu5",
+                "把|ba3",
+                "它|ta1",
+                "种|zhong4",
+                "错|cuo4",
+                "了|le5"
+              ],
+              "spoken": "shu1 shu5/ba3/ta1/zhong4/cuo4/le5 .",
+              "de": "Der Verkäufer hat ihn falsch gepflanzt."
+            },
+            {
+              "id": "h6-cv07-q3c",
+              "zh": "它长得太快了。",
+              "words": [
+                "它|ta1",
+                "长|zhang3",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "了|le5"
+              ],
+              "spoken": "ta1/zhang3/de5/tai4/kuai4/le5 .",
+              "de": "Er ist zu schnell gewachsen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv07-15",
+          "gap": 3,
+          "wrong": [
+            "信念|xin4 nian4",
+            "后期|hou4 qi1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv07-16",
+          "at": "h6-cv07-17",
+          "q": {
+            "id": "h6-cv07-q4",
+            "zh": "叔叔说，种海棠的时候要注意什么？",
+            "words": [
+              "叔叔|shu1 shu5",
+              "说|shuo1",
+              "种|zhong4",
+              "海棠|hai3 tang2",
+              "的|de5",
+              "时候|shi2 hou5",
+              "要|yao4",
+              "注意|zhu4 yi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "shu1 shu5/shuo1 , zhong4/hai3 tang2/de5/shi2 hou5/yao4/zhu4 yi4/shen2 me5 ?",
+            "de": "Worauf muss man laut dem Verkäufer beim Pflanzen achten?"
+          },
+          "options": [
+            {
+              "id": "h6-cv07-q4a",
+              "zh": "水一定要浇够，以后一个星期浇一次。",
+              "words": [
+                "水|shui3",
+                "一定|yi2 ding4",
+                "要|yao4",
+                "浇|jiao1",
+                "够|gou4",
+                "以后|yi3 hou4",
+                "一|yi1",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "浇|jiao1",
+                "一|yi1",
+                "次|ci4"
+              ],
+              "spoken": "shui3/yi2 ding4/yao4/jiao1/gou4 , yi3 hou4/yi2/ge5/xing1 qi1/jiao1/yi2/ci4 .",
+              "de": "Gut angießen, danach einmal pro Woche gießen."
+            },
+            {
+              "id": "h6-cv07-q4b",
+              "zh": "只能在四月种。",
+              "words": [
+                "只能|zhi3 neng2",
+                "在|zai4",
+                "四|si4",
+                "月|yue4",
+                "种|zhong4"
+              ],
+              "spoken": "zhi3 neng2/zai4/si4/yue4/zhong4 .",
+              "de": "Man darf nur im April pflanzen."
+            },
+            {
+              "id": "h6-cv07-q4c",
+              "zh": "一个月浇一次就够了。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "月|yue4",
+                "浇|jiao1",
+                "一|yi1",
+                "次|ci4",
+                "就|jiu4",
+                "够|gou4",
+                "了|le5"
+              ],
+              "spoken": "yi2/ge5/yue4/jiao1/yi2/ci4/jiu4/gou4/le5 .",
+              "de": "Einmal im Monat gießen reicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum wird der Baum fünfzig Yuan billiger?",
+          "options": [
+            "Der Verkäufer schenkt sie Lenas Opa.",
+            "Der Baum ist krank.",
+            "Lena hat hart verhandelt."
+          ],
+          "answer": 0,
+          "at": "h6-cv07-21"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv07-04",
+            "h6-cv07-12",
+            "h6-cv07-22"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "缺陷|que1 xian4",
+            "生命力|sheng1 ming4 li4",
+            "风雨|feng1 yu3",
+            "兰花|lan2 hua1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
