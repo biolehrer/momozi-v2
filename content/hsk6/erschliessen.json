@@ -529,6 +529,48 @@
         "点心|dian3 xin5",
         "重点|zhong4 dian3"
       ]
+    },
+    "后退|hou4 tui4": {
+      "wrong": [
+        "后来|hou4 lai2",
+        "退休|tui4 xiu1",
+        "前进|qian2 jin4"
+      ]
+    },
+    "心爱|xin1 ai4": {
+      "wrong": [
+        "爱心|ai4 xin1",
+        "小心|xiao3 xin1",
+        "爱好|ai4 hao4"
+      ]
+    },
+    "热线|re4 xian4": {
+      "wrong": [
+        "热情|re4 qing2",
+        "路线|lu4 xian4",
+        "热闹|re4 nao5"
+      ]
+    },
+    "学员|xue2 yuan2": {
+      "wrong": [
+        "学生|xue2 sheng1",
+        "演员|yan3 yuan2",
+        "学习|xue2 xi2"
+      ]
+    },
+    "草原|cao3 yuan2": {
+      "wrong": [
+        "草地|cao3 di4",
+        "原因|yuan2 yin1",
+        "原来|yuan2 lai2"
+      ]
+    },
+    "定时|ding4 shi2": {
+      "wrong": [
+        "一定|yi2 ding4",
+        "决定|jue2 ding4",
+        "时间|shi2 jian1"
+      ]
     }
   }
 }

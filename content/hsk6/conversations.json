@@ -17267,6 +17267,1211 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv14",
+      "title": "Am Schalter",
+      "scene": "Samstag, kurz vor acht: Haoran ruft Lena an; er steht an einem Schalter, sein Ausweis ist weg.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        },
+        "ayi": {
+          "name": "阿姨",
+          "de": "die Frau am Schalter",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv14-01",
+          "who": "haoran",
+          "zh": "丽娜，你起床了吗？出大事了！",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "起床|qi3 chuang2",
+            "了|le5",
+            "吗|ma5",
+            "出|chu1",
+            "大事|da4 shi4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , ni2/qi3 chuang2/le5/ma5 ? chu1/da4 shi4/le5 !",
+          "de": "Lena, bist du schon wach? Es ist etwas Schlimmes passiert!",
+          "lit": "Lena, bist du aufgestanden? Eine große Sache ist passiert!"
+        },
+        {
+          "id": "h6-cv14-02",
+          "who": "lena",
+          "zh": "刚起来。怎么了？你别急，慢慢说。",
+          "words": [
+            "刚|gang1",
+            "起来|qi3 lai2",
+            "怎么|zen3 me5",
+            "了|le5",
+            "你|ni3",
+            "别|bie2",
+            "急|ji2",
+            "慢|man4",
+            "慢|man4",
+            "说|shuo1"
+          ],
+          "spoken": "gang1/qi3 lai5 . zen3 me5/le5 ? ni3/bie2/ji2 , man4/man4/shuo1 .",
+          "de": "Gerade aufgestanden. Was ist denn? Keine Panik, erzähl langsam.",
+          "lit": "Gerade aufgestanden. Was ist los? Sei nicht aufgeregt, sprich langsam.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我还在睡觉，晚上再说吧。",
+                "words": [
+                  "我|wo3",
+                  "还|hai2",
+                  "在|zai4",
+                  "睡觉|shui4 jiao4",
+                  "晚上|wan3 shang5",
+                  "再说|zai4 shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/hai2/zai4/shui4 jiao4 , wan3 shang5/zai4 shuo1/ba5 .",
+                "de": "Ich schlafe noch, lass uns heute Abend reden.",
+                "why": "Haoran klingt aufgeregt; Lena hört ihm erst einmal zu."
+              },
+              {
+                "zh": "太好了，恭喜你！",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "恭喜|gong1 xi3",
+                  "你|ni3"
+                ],
+                "spoken": "tai4/hao3/le5 , gong1 xi2/ni3 !",
+                "de": "Wie schön, herzlichen Glückwunsch!",
+                "why": "Lena weiß noch gar nicht, was passiert ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv14-03",
+          "who": "haoran",
+          "zh": "我的身份证找不到了！口袋里、包里，我都找了三遍了。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "身份证|shen1 fen4 zheng4",
+            "找|zhao3",
+            "不|bu4",
+            "到|dao4",
+            "了|le5",
+            "口袋|kou3 dai5",
+            "里|li3",
+            "包|bao1",
+            "里|li3",
+            "我|wo3",
+            "都|dou1",
+            "找|zhao3",
+            "了|le5",
+            "三|san1",
+            "遍|bian4",
+            "了|le5"
+          ],
+          "spoken": "wo3/de5/shen1 fen4 zheng4/zhao3/bu2/dao4/le5 ! kou3 dai5/li5 , bao1/li5 , wo3/dou1/zhao3/le5/san1/bian4/le5 .",
+          "de": "Ich finde meinen Ausweis nicht! In den Taschen, im Rucksack, ich habe schon dreimal alles durchsucht.",
+          "lit": "Meinen Ausweis kann ich nicht finden! In den Taschen, in der Tasche, ich habe alles dreimal durchsucht."
+        },
+        {
+          "id": "h6-cv14-04",
+          "who": "lena",
+          "zh": "你现在在哪儿？这么早，要身份证做什么？",
+          "words": [
+            "你|ni3",
+            "现在|xian4 zai4",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "这么|zhe4 me5",
+            "早|zao3",
+            "要|yao4",
+            "身份证|shen1 fen4 zheng4",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ni3/xian4 zai4/zai4/na3 r5 ? zhe4 me5/zao3 , yao4/shen1 fen4 zheng4/zuo4/shen2 me5 ?",
+          "de": "Wo bist du denn jetzt? Wozu brauchst du so früh deinen Ausweis?",
+          "lit": "Wo bist du jetzt? So früh, wozu willst du den Ausweis?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "身份证丢了也没关系，没有也行。",
+                "words": [
+                  "身份证|shen1 fen4 zheng4",
+                  "丢|diu1",
+                  "了|le5",
+                  "也|ye3",
+                  "没关系|mei2 guan1 xi5",
+                  "没有|mei2 you3",
+                  "也|ye3",
+                  "行|xing2"
+                ],
+                "spoken": "shen1 fen4 zheng4/diu1/le5/ye3/mei2 guan1 xi5 , mei2 you2/ye3/xing2 .",
+                "de": "Wenn der Ausweis weg ist, macht nichts, es geht auch ohne.",
+                "why": "Ohne Ausweis geht es offenbar nicht, sonst wäre Haoran nicht so aufgeregt."
+              },
+              {
+                "zh": "你又迟到了吧？",
+                "words": [
+                  "你|ni3",
+                  "又|you4",
+                  "迟到|chi2 dao4",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/you4/chi2 dao4/le5/ba5 ?",
+                "de": "Du kommst schon wieder zu spät, oder?",
+                "why": "Von Zuspätkommen ist keine Rede; Lena weiß noch nicht einmal, wo er ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv14-05",
+          "who": "haoran",
+          "zh": "我……我在一个窗口前面。后面还有很多人在排队。大家都在看我。",
+          "words": [
+            "我|wo3",
+            "我|wo3",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "窗口|chuang1 kou3",
+            "前面|qian2 mian4",
+            "后面|hou4 mian4",
+            "还|hai2",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "在|zai4",
+            "排队|pai2 dui4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "在|zai4",
+            "看|kan4",
+            "我|wo3"
+          ],
+          "spoken": "wo2/wo3/zai4/yi2/ge5/chuang1 kou3/qian2 mian5 . hou4 mian5/hai2/you2/hen3/duo1/ren2/zai4/pai2 dui4 . da4 jia1/dou1/zai4/kan4/wo3 .",
+          "de": "Ich … ich stehe vor einem Schalter. Hinter mir warten noch viele Leute. Alle schauen mich an.",
+          "lit": "Ich … ich bin vor einem Schalter. Hinten stehen noch viele Leute Schlange. Alle schauen mich an."
+        },
+        {
+          "id": "h6-cv14-06",
+          "who": "ayi",
+          "zh": "小伙子，找到了没有？没有身份证，我们不能给你们登记。你们要不明天再来吧？",
+          "words": [
+            "小伙子|xiao3 huo3 zi5",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "没有|mei2 you3",
+            "没有|mei2 you3",
+            "身份证|shen1 fen4 zheng4",
+            "我们|wo3 men5",
+            "不|bu4",
+            "能|neng2",
+            "给|gei3",
+            "你们|ni3 men5",
+            "登记|deng1 ji4",
+            "你们|ni3 men5",
+            "要不|yao4 bu4",
+            "明天|ming2 tian1",
+            "再|zai4",
+            "来|lai2",
+            "吧|ba5"
+          ],
+          "spoken": "xiao2 huo3 zi5 , zhao3/dao4/le5/mei2 you3 ? mei2 you3/shen1 fen4 zheng4 , wo3 men5/bu4/neng2/gei2/ni3 men5/deng1 ji4 . ni3 men5/yao4 bu4/ming2 tian1/zai4/lai2/ba5 ?",
+          "de": "Junger Mann, haben Sie ihn gefunden? Ohne Ausweis können wir Sie beide nicht eintragen. Oder wollen Sie lieber morgen wiederkommen?",
+          "lit": "Junger Mann, gefunden oder nicht? Ohne Ausweis können wir euch nicht registrieren. Wollt ihr vielleicht morgen wiederkommen?"
+        },
+        {
+          "id": "h6-cv14-07",
+          "who": "lena",
+          "zh": "等一下，登记？今天是五月二十号……你们在结婚登记处！",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "登记|deng1 ji4",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "五|wu3",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "号|hao4",
+            "你们|ni3 men5",
+            "在|zai4",
+            "结婚|jie2 hun1",
+            "登记|deng1 ji4",
+            "处|chu4"
+          ],
+          "spoken": "deng3/yi2 xia4 , deng1 ji4 ? jin1 tian1/shi4/wu3/yue4/er4/shi2/hao4/ni3 men5/zai4/jie2 hun1/deng1 ji4/chu4 !",
+          "de": "Moment mal, eintragen? Heute ist der 20. Mai … ihr seid auf dem Standesamt!",
+          "lit": "Warte kurz, registrieren? Heute ist der 20. Mai … ihr seid in der Heiratsregistrierstelle!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "等一下，你在银行办卡吗？",
+                "words": [
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "你|ni3",
+                  "在|zai4",
+                  "银行|yin2 hang2",
+                  "办|ban4",
+                  "卡|ka3",
+                  "吗|ma5"
+                ],
+                "spoken": "deng3/yi2 xia4 , ni3/zai4/yin2 hang2/ban4/ka3/ma5 ?",
+                "de": "Moment, beantragst du gerade eine Bankkarte?",
+                "why": "Die Frau spricht vom Eintragen „von euch beiden“, und heute ist der 20. Mai."
+              },
+              {
+                "zh": "你在火车站买票吗？",
+                "words": [
+                  "你|ni3",
+                  "在|zai4",
+                  "火车|huo3 che1",
+                  "站|zhan4",
+                  "买|mai3",
+                  "票|piao4",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3/zai4/huo3 che1/zhan4/mai3/piao4/ma5 ?",
+                "de": "Kaufst du gerade eine Fahrkarte am Bahnhof?",
+                "why": "Am Bahnhof trägt niemand zwei Leute ein; die Frau spricht vom Registrieren."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv14-08",
+          "who": "haoran",
+          "zh": "小声一点儿！这是秘密，晚上才告诉大家。",
+          "words": [
+            "小|xiao3",
+            "声|sheng1",
+            "一点儿|yi4 dian3 r5",
+            "这|zhe4",
+            "是|shi4",
+            "秘密|mi4 mi4",
+            "晚上|wan3 shang5",
+            "才|cai2",
+            "告诉|gao4 su5",
+            "大家|da4 jia1"
+          ],
+          "spoken": "xiao3/sheng1/yi4 dian3 r5 ! zhe4/shi4/mi4 mi4 , wan3 shang5/cai2/gao4 su5/da4 jia1 .",
+          "de": "Nicht so laut! Das ist ein Geheimnis, wir sagen es allen erst heute Abend.",
+          "lit": "Ein bisschen leiser! Das ist ein Geheimnis, erst abends sagen wir es allen."
+        },
+        {
+          "id": "h6-cv14-09",
+          "who": "lena",
+          "zh": "好，我不说。你最后一次看见你的身份证，是什么时候？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "不|bu4",
+            "说|shuo1",
+            "你|ni3",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "次|ci4",
+            "看见|kan4 jian4",
+            "你|ni3",
+            "的|de5",
+            "身份证|shen1 fen4 zheng4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "时候|shi2 hou5"
+          ],
+          "spoken": "hao3 , wo3/bu4/shuo1 . ni3/zui4 hou4/yi2/ci4/kan4 jian4/ni3/de5/shen1 fen4 zheng4 , shi4/shen2 me5/shi2 hou5 ?",
+          "de": "Gut, ich sage nichts. Wann hast du deinen Ausweis zum letzten Mal gesehen?",
+          "lit": "Gut, ich sage nichts. Das letzte Mal, dass du deinen Ausweis gesehen hast, wann war das?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我马上在群里告诉大家！",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "在|zai4",
+                  "群|qun2",
+                  "里|li3",
+                  "告诉|gao4 su5",
+                  "大家|da4 jia1"
+                ],
+                "spoken": "na4/wo2/ma3 shang4/zai4/qun2/li3/gao4 su5/da4 jia1 !",
+                "de": "Dann sag ich es sofort allen in der Gruppe!",
+                "why": "Haoran hat Lena gerade gebeten, nichts zu verraten."
+              },
+              {
+                "zh": "那你回家去找吧，明天再来。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "回|hui2",
+                  "家|jia1",
+                  "去|qu4",
+                  "找|zhao3",
+                  "吧|ba5",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "来|lai2"
+                ],
+                "spoken": "na4/ni3/hui2/jia1/qu4/zhao3/ba5 , ming2 tian1/zai4/lai2 .",
+                "de": "Dann such zu Hause und komm morgen wieder.",
+                "why": "Heute ist der Tag, den sie sich ausgesucht haben; Lena hilft ihm lieber jetzt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv14-10",
+          "who": "haoran",
+          "zh": "星期一晚上。晓雨说要检查一下两个人的证件，然后……然后我就不知道了。我昨天晚上紧张得没睡好。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "晚上|wan3 shang5",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "要|yao4",
+            "检查|jian3 cha2",
+            "一下|yi2 xia4",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "的|de5",
+            "证件|zheng4 jian4",
+            "然后|ran2 hou4",
+            "然后|ran2 hou4",
+            "我|wo3",
+            "就|jiu4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "我|wo3",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "紧张|jin3 zhang1",
+            "得|de5",
+            "没|mei2",
+            "睡|shui4",
+            "好|hao3"
+          ],
+          "spoken": "xing1 qi1/yi1/wan3 shang5 . xiao2 yu3/shuo1/yao4/jian3 cha2/yi2 xia4/liang3/ge5/ren2/de5/zheng4 jian4 , ran2 hou4/ran2 hou4/wo3/jiu4/bu4/zhi1 dao4/le5 . wo3/zuo2 tian1/wan3 shang5/jin3 zhang1/de5/mei2/shui4/hao3 .",
+          "de": "Am Montagabend. Xiaoyu sagte, sie wolle unsere Papiere noch mal prüfen, und dann … dann weiß ich nicht mehr. Ich war gestern Abend so nervös, dass ich schlecht geschlafen habe.",
+          "lit": "Montagabend. Xiaoyu sagte, sie wolle die Dokumente von uns beiden kurz prüfen, dann … dann weiß ich es nicht. Gestern Abend war ich so nervös, dass ich nicht gut geschlafen habe."
+        },
+        {
+          "id": "h6-cv14-11",
+          "who": "lena",
+          "zh": "那就对了。晓雨那么细心，你的身份证一定在她那儿。她人呢？",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "对|dui4",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "那么|na4 me5",
+            "细心|xi4 xin1",
+            "你|ni3",
+            "的|de5",
+            "身份证|shen1 fen4 zheng4",
+            "一定|yi2 ding4",
+            "在|zai4",
+            "她|ta1",
+            "那儿|na4 r5",
+            "她|ta1",
+            "人|ren2",
+            "呢|ne5"
+          ],
+          "spoken": "na4/jiu4/dui4/le5 . xiao2 yu3/na4 me5/xi4 xin1 , ni3/de5/shen1 fen4 zheng4/yi2 ding4/zai4/ta1/na4 r5 . ta1/ren2/ne5 ?",
+          "de": "Na also. Xiaoyu ist so sorgfältig, dein Ausweis ist bestimmt bei ihr. Wo ist sie denn?",
+          "lit": "Dann stimmt es ja. Xiaoyu ist so sorgfältig, dein Ausweis ist bestimmt bei ihr. Und sie selbst?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那一定是被人偷走了。",
+                "words": [
+                  "那|na4",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "被|bei4",
+                  "人|ren2",
+                  "偷|tou1",
+                  "走|zou3",
+                  "了|le5"
+                ],
+                "spoken": "na4/yi2 ding4/shi4/bei4/ren2/tou1/zou3/le5 .",
+                "de": "Dann hat ihn bestimmt jemand gestohlen.",
+                "why": "Nichts deutet auf einen Diebstahl; zuletzt hatte Xiaoyu die Ausweise."
+              },
+              {
+                "zh": "晓雨一定也忘了放在哪儿了。",
+                "words": [
+                  "晓雨|xiao3 yu3",
+                  "一定|yi2 ding4",
+                  "也|ye3",
+                  "忘|wang4",
+                  "了|le5",
+                  "放|fang4",
+                  "在|zai4",
+                  "哪儿|na3 r5",
+                  "了|le5"
+                ],
+                "spoken": "xiao2 yu3/yi2 ding4/ye3/wang4/le5/fang4/zai4/na3 r5/le5 .",
+                "de": "Xiaoyu hat bestimmt auch vergessen, wo er liegt.",
+                "why": "Xiaoyu ist sehr sorgfältig und hat die Papiere selbst geprüft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv14-12",
+          "who": "haoran",
+          "zh": "她去洗手间了，马上回来。我还没敢告诉她。",
+          "words": [
+            "她|ta1",
+            "去|qu4",
+            "洗手间|xi3 shou3 jian1",
+            "了|le5",
+            "马上|ma3 shang4",
+            "回来|hui2 lai2",
+            "我|wo3",
+            "还|hai2",
+            "没|mei2",
+            "敢|gan3",
+            "告诉|gao4 su5",
+            "她|ta1"
+          ],
+          "spoken": "ta1/qu4/xi2 shou3 jian1/le5 , ma3 shang4/hui2 lai5 . wo3/hai2/mei2/gan3/gao4 su5/ta1 .",
+          "de": "Sie ist auf der Toilette, sie kommt gleich wieder. Ich habe mich noch nicht getraut, es ihr zu sagen.",
+          "lit": "Sie ist zur Toilette gegangen, sofort kommt sie zurück. Ich habe noch nicht gewagt, es ihr zu sagen."
+        },
+        {
+          "id": "h6-cv14-13",
+          "who": "xiaoyu",
+          "zh": "浩然，你怎么出了这么多汗？跟谁打电话呢？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "出|chu1",
+            "了|le5",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "汗|han4",
+            "跟|gen1",
+            "谁|shei2",
+            "打电话|da3 dian4 hua4",
+            "呢|ne5"
+          ],
+          "spoken": "hao4 ran2 , ni2/zen3 me5/chu1/le5/zhe4 me5/duo1/han4 ? gen1/shei2/da3 dian4 hua4/ne5 ?",
+          "de": "Haoran, warum schwitzt du so? Mit wem telefonierst du?",
+          "lit": "Haoran, wieso hast du so viel Schweiß? Mit wem telefonierst du?"
+        },
+        {
+          "id": "h6-cv14-14",
+          "who": "haoran",
+          "zh": "丽娜。晓雨，我的身份证不见了！",
+          "words": [
+            "丽娜|li4 na4",
+            "晓雨|xiao3 yu3",
+            "我|wo3",
+            "的|de5",
+            "身份证|shen1 fen4 zheng4",
+            "不见|bu2 jian4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 . xiao2 yu3 , wo3/de5/shen1 fen4 zheng4/bu2 jian4/le5 !",
+          "de": "Mit Lena. Xiaoyu, mein Ausweis ist weg!",
+          "lit": "Lena. Xiaoyu, mein Ausweis ist verschwunden!"
+        },
+        {
+          "id": "h6-cv14-15",
+          "who": "xiaoyu",
+          "zh": "在我包里呀。两个人的身份证，我星期一就准备好了，一直放在包里。",
+          "words": [
+            "在|zai4",
+            "我|wo3",
+            "包|bao1",
+            "里|li3",
+            "呀|ya1",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "的|de5",
+            "身份证|shen1 fen4 zheng4",
+            "我|wo3",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "就|jiu4",
+            "准备|zhun3 bei4",
+            "好|hao3",
+            "了|le5",
+            "一直|yi4 zhi2",
+            "放|fang4",
+            "在|zai4",
+            "包|bao1",
+            "里|li3"
+          ],
+          "spoken": "zai4/wo3/bao1/li5/ya1 . liang3/ge5/ren2/de5/shen1 fen4 zheng4 , wo3/xing1 qi1/yi1/jiu4/zhun3 bei4/hao3/le5 , yi4 zhi2/fang4/zai4/bao1/li5 .",
+          "de": "Der ist doch in meiner Tasche. Unsere beiden Ausweise habe ich schon am Montag bereitgelegt, sie sind die ganze Zeit in meiner Tasche.",
+          "lit": "In meiner Tasche doch. Die Ausweise von uns beiden habe ich schon am Montag fertig vorbereitet und immer in der Tasche gehabt."
+        },
+        {
+          "id": "h6-cv14-16",
+          "who": "lena",
+          "zh": "你看！浩然，以后你还是把证件都交给晓雨管吧。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "浩然|hao4 ran2",
+            "以后|yi3 hou4",
+            "你|ni3",
+            "还是|hai2 shi5",
+            "把|ba3",
+            "证件|zheng4 jian4",
+            "都|dou1",
+            "交|jiao1",
+            "给|gei3",
+            "晓雨|xiao3 yu3",
+            "管|guan3",
+            "吧|ba5"
+          ],
+          "spoken": "ni3/kan4 ! hao4 ran2 , yi3 hou4/ni3/hai2 shi5/ba3/zheng4 jian4/dou1/jiao1/gei2/xiao2 yu2/guan3/ba5 .",
+          "de": "Siehst du! Haoran, gib die Papiere in Zukunft lieber gleich Xiaoyu.",
+          "lit": "Schau! Haoran, künftig gib die Dokumente doch lieber alle Xiaoyu zum Verwalten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "晓雨，你拿他的身份证做什么？",
+                "words": [
+                  "晓雨|xiao3 yu3",
+                  "你|ni3",
+                  "拿|na2",
+                  "他|ta1",
+                  "的|de5",
+                  "身份证|shen1 fen4 zheng4",
+                  "做|zuo4",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "xiao2 yu3 , ni3/na2/ta1/de5/shen1 fen4 zheng4/zuo4/shen2 me5 ?",
+                "de": "Xiaoyu, was willst du mit seinem Ausweis?",
+                "why": "Xiaoyu hat die Ausweise nur für heute bereitgelegt; ein Vorwurf passt nicht."
+              },
+              {
+                "zh": "那你们今天别登记了。",
+                "words": [
+                  "那|na4",
+                  "你们|ni3 men5",
+                  "今天|jin1 tian1",
+                  "别|bie2",
+                  "登记|deng1 ji4",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3 men5/jin1 tian1/bie2/deng1 ji4/le5 .",
+                "de": "Dann lasst ihr euch heute eben nicht eintragen.",
+                "why": "Jetzt ist alles da, die beiden können sich eintragen lassen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv14-17",
+          "who": "ayi",
+          "zh": "哈哈，每年五月二十号，都有一个新郎在我的窗口前找身份证。去年那个连自己的名字都写错了。",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "每|mei3",
+            "年|nian2",
+            "五|wu3",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "号|hao4",
+            "都|dou1",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "新郎|xin1 lang2",
+            "在|zai4",
+            "我|wo3",
+            "的|de5",
+            "窗口|chuang1 kou3",
+            "前|qian2",
+            "找|zhao3",
+            "身份证|shen1 fen4 zheng4",
+            "去年|qu4 nian2",
+            "那个|na4 ge5",
+            "连|lian2",
+            "自己|zi4 ji3",
+            "的|de5",
+            "名字|ming2 zi5",
+            "都|dou1",
+            "写|xie3",
+            "错|cuo4",
+            "了|le5"
+          ],
+          "spoken": "ha1/ha1 , mei3/nian2/wu3/yue4/er4/shi2/hao4 , dou1/you3/yi2/ge5/xin1 lang2/zai4/wo3/de5/chuang1 kou3/qian2/zhao3/shen1 fen4 zheng4 . qu4 nian2/na4 ge5/lian2/zi4 ji3/de5/ming2 zi5/dou1/xie3/cuo4/le5 .",
+          "de": "Haha, jedes Jahr am 20. Mai sucht ein Bräutigam an meinem Schalter seinen Ausweis. Letztes Jahr hat einer sogar seinen eigenen Namen falsch geschrieben.",
+          "lit": "Haha, jedes Jahr am 20. Mai gibt es einen Bräutigam, der vor meinem Schalter den Ausweis sucht. Der vom letzten Jahr hat sogar seinen eigenen Namen falsch geschrieben."
+        },
+        {
+          "id": "h6-cv14-18",
+          "who": "ayi",
+          "zh": "找到了就好。来，先把这张表填一下，每一栏都要写清楚。",
+          "words": [
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "就|jiu4",
+            "好|hao3",
+            "来|lai2",
+            "先|xian1",
+            "把|ba3",
+            "这|zhe4",
+            "张|zhang1",
+            "表|biao3",
+            "填|tian2",
+            "一下|yi2 xia4",
+            "每|mei3",
+            "一|yi1",
+            "栏|lan2",
+            "都|dou1",
+            "要|yao4",
+            "写|xie3",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "zhao3/dao4/le5/jiu4/hao3 . lai2 , xian1/ba3/zhe4/zhang1/biao3/tian2/yi2 xia4 , mei3/yi4/lan2/dou1/yao4/xie3/qing1 chu5 .",
+          "de": "Hauptsache, er ist da. So, füllen Sie erst dieses Formular aus, jedes Feld bitte deutlich.",
+          "lit": "Gefunden, dann ist gut. Komm, zuerst dieses Formular kurz ausfüllen, jedes Feld muss deutlich geschrieben werden."
+        },
+        {
+          "id": "h6-cv14-19",
+          "who": "lena",
+          "zh": "晓雨，恭喜你们！我先挂了，晚上店里见。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "恭喜|gong1 xi3",
+            "你们|ni3 men5",
+            "我|wo3",
+            "先|xian1",
+            "挂|gua4",
+            "了|le5",
+            "晚上|wan3 shang5",
+            "店|dian4",
+            "里|li3",
+            "见|jian4"
+          ],
+          "spoken": "xiao2 yu3 , gong1 xi2/ni3 men5 ! wo3/xian1/gua4/le5 , wan3 shang5/dian4/li5/jian4 .",
+          "de": "Xiaoyu, herzlichen Glückwunsch euch beiden! Ich lege jetzt auf, bis heute Abend im Laden.",
+          "lit": "Xiaoyu, Glückwunsch euch! Ich lege zuerst auf, abends sehen wir uns im Laden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我现在就去登记处找你们。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "就|jiu4",
+                  "去|qu4",
+                  "登记|deng1 ji4",
+                  "处|chu4",
+                  "找|zhao3",
+                  "你们|ni3 men5"
+                ],
+                "spoken": "na4/wo3/xian4 zai4/jiu4/qu4/deng1 ji4/chu4/zhao2/ni3 men5 .",
+                "de": "Dann komme ich jetzt zum Standesamt.",
+                "why": "Die beiden wollen es heute geheim halten; Lena sieht sie am Abend."
+              },
+              {
+                "zh": "浩然，你还是回家再找找吧。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "还是|hai2 shi5",
+                  "回|hui2",
+                  "家|jia1",
+                  "再|zai4",
+                  "找|zhao3",
+                  "找|zhao3",
+                  "吧|ba5"
+                ],
+                "spoken": "hao4 ran2 , ni3/hai2 shi5/hui2/jia1/zai4/zhao2/zhao3/ba5 .",
+                "de": "Haoran, such lieber noch mal zu Hause.",
+                "why": "Der Ausweis ist gefunden, er war in Xiaoyus Tasche."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv14-20",
+          "who": "xiaoyu",
+          "zh": "谢谢丽娜。先别告诉欣怡哦，她昨天晚上还在群里猜呢。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "丽娜|li4 na4",
+            "先|xian1",
+            "别|bie2",
+            "告诉|gao4 su5",
+            "欣怡|xin1 yi2",
+            "哦|o4",
+            "她|ta1",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "还|hai2",
+            "在|zai4",
+            "群|qun2",
+            "里|li3",
+            "猜|cai1",
+            "呢|ne5"
+          ],
+          "spoken": "xie4 xie5/li4 na4 . xian1/bie2/gao4 su5/xin1 yi2/o4 , ta1/zuo2 tian1/wan3 shang5/hai2/zai4/qun2/li3/cai1/ne5 .",
+          "de": "Danke, Lena. Sag Xinyi bitte noch nichts, sie hat gestern Abend noch in der Gruppe geraten.",
+          "lit": "Danke, Lena. Sag es Xinyi erst mal nicht, ja, sie hat gestern Abend in der Gruppe noch geraten."
+        },
+        {
+          "id": "h6-cv14-21",
+          "who": "lena",
+          "zh": "放心，我一个字也不说。不过，欣怡好像早就猜到了。",
+          "words": [
+            "放心|fang4 xin1",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "不|bu4",
+            "说|shuo1",
+            "不过|bu2 guo4",
+            "欣怡|xin1 yi2",
+            "好像|hao3 xiang4",
+            "早|zao3",
+            "就|jiu4",
+            "猜|cai1",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "fang4 xin1 , wo3/yi2/ge5/zi4/ye3/bu4/shuo1 . bu2 guo4 , xin1 yi2/hao3 xiang4/zao3/jiu4/cai1/dao4/le5 .",
+          "de": "Keine Sorge, ich sage kein Wort. Aber ich glaube, Xinyi hat es längst erraten.",
+          "lit": "Sei beruhigt, ich sage auch nicht ein Wort. Aber Xinyi hat es anscheinend schon längst erraten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我马上去告诉她。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "去|qu4",
+                  "告诉|gao4 su5",
+                  "她|ta1"
+                ],
+                "spoken": "hao3 , wo2/ma3 shang4/qu4/gao4 su5/ta1 .",
+                "de": "Gut, ich sage es ihr sofort.",
+                "why": "Xiaoyu hat Lena gerade gebeten, Xinyi nichts zu sagen."
+              },
+              {
+                "zh": "欣怡？她什么都不知道。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "她|ta1",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "不|bu4",
+                  "知道|zhi1 dao4"
+                ],
+                "spoken": "xin1 yi2 ? ta1/shen2 me5/dou1/bu4/zhi1 dao4 .",
+                "de": "Xinyi? Die weiß von nichts.",
+                "why": "Xinyi hat gestern Abend in der Gruppe Fünf-zwei-null entschlüsselt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv14-22",
+          "who": "haoran",
+          "zh": "什么？我策划了一个星期，她早就知道了？",
+          "words": [
+            "什么|shen2 me5",
+            "我|wo3",
+            "策划|ce4 hua4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "她|ta1",
+            "早|zao3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "了|le5"
+          ],
+          "spoken": "shen2 me5 ? wo3/ce4 hua4/le5/yi2/ge5/xing1 qi1 , ta1/zao3/jiu4/zhi1 dao4/le5 ?",
+          "de": "Was? Ich habe eine ganze Woche geplant, und sie weiß es längst?",
+          "lit": "Was? Ich habe eine Woche geplant, sie hat es längst gewusst?"
+        },
+        {
+          "id": "h6-cv14-23",
+          "who": "xiaoyu",
+          "zh": "没关系。大家都知道今天是什么日子，只有你不知道身份证在哪儿。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "知道|zhi1 dao4",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "什么|shen2 me5",
+            "日子|ri4 zi5",
+            "只有|zhi3 you3",
+            "你|ni3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "身份证|shen1 fen4 zheng4",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "mei2 guan1 xi5 . da4 jia1/dou1/zhi1 dao4/jin1 tian1/shi4/shen2 me5/ri4 zi5 , zhi2 you2/ni3/bu4/zhi1 dao4/shen1 fen4 zheng4/zai4/na3 r5 .",
+          "de": "Macht nichts. Alle wissen, was heute für ein Tag ist; nur du weißt nicht, wo dein Ausweis ist.",
+          "lit": "Macht nichts. Alle wissen, was für ein Tag heute ist, nur du weißt nicht, wo der Ausweis ist."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-cv14-01",
+          "at": "h6-cv14-03",
+          "q": {
+            "id": "h6-cv14-q1",
+            "zh": "浩然为什么给丽娜打电话？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "打电话|da3 dian4 hua4"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/gei3/li4 na4/da3 dian4 hua4 ?",
+            "de": "Warum ruft Haoran Lena an?"
+          },
+          "options": [
+            {
+              "id": "h6-cv14-q1a",
+              "zh": "他找不到自己的身份证了。",
+              "words": [
+                "他|ta1",
+                "找|zhao3",
+                "不|bu4",
+                "到|dao4",
+                "自己|zi4 ji3",
+                "的|de5",
+                "身份证|shen1 fen4 zheng4",
+                "了|le5"
+              ],
+              "spoken": "ta1/zhao3/bu2/dao4/zi4 ji3/de5/shen1 fen4 zheng4/le5 .",
+              "de": "Er findet seinen Ausweis nicht."
+            },
+            {
+              "id": "h6-cv14-q1b",
+              "zh": "他今天又迟到了。",
+              "words": [
+                "他|ta1",
+                "今天|jin1 tian1",
+                "又|you4",
+                "迟到|chi2 dao4",
+                "了|le5"
+              ],
+              "spoken": "ta1/jin1 tian1/you4/chi2 dao4/le5 .",
+              "de": "Er kommt heute wieder zu spät."
+            },
+            {
+              "id": "h6-cv14-q1c",
+              "zh": "他想请丽娜晚上去店里。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "请|qing3",
+                "丽娜|li4 na4",
+                "晚上|wan3 shang5",
+                "去|qu4",
+                "店|dian4",
+                "里|li3"
+              ],
+              "spoken": "ta1/xiang2/qing3/li4 na4/wan3 shang5/qu4/dian4/li5 .",
+              "de": "Er möchte Lena für den Abend in den Laden einladen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Woran merkt Lena, wo Haoran ist?",
+          "options": [
+            "Am Wort „eintragen“ und am Datum.",
+            "An der Musik im Hintergrund.",
+            "Xiaoyu sagt es ihr."
+          ],
+          "answer": 0,
+          "at": "h6-cv14-07",
+          "from": "h6-cv14-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv14-09",
+          "at": "h6-cv14-10",
+          "q": {
+            "id": "h6-cv14-q2",
+            "zh": "浩然最后一次看见身份证是什么时候？",
+            "words": [
+              "浩然|hao4 ran2",
+              "最后|zui4 hou4",
+              "一|yi1",
+              "次|ci4",
+              "看见|kan4 jian4",
+              "身份证|shen1 fen4 zheng4",
+              "是|shi4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5"
+            ],
+            "spoken": "hao4 ran2/zui4 hou4/yi2/ci4/kan4 jian4/shen1 fen4 zheng4/shi4/shen2 me5/shi2 hou5 ?",
+            "de": "Wann hat Haoran seinen Ausweis zuletzt gesehen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv14-q2a",
+              "zh": "星期一晚上。",
+              "words": [
+                "星期|xing1 qi1",
+                "一|yi1",
+                "晚上|wan3 shang5"
+              ],
+              "spoken": "xing1 qi1/yi1/wan3 shang5 .",
+              "de": "Am Montagabend."
+            },
+            {
+              "id": "h6-cv14-q2b",
+              "zh": "今天早上。",
+              "words": [
+                "今天|jin1 tian1",
+                "早上|zao3 shang5"
+              ],
+              "spoken": "jin1 tian1/zao3 shang5 .",
+              "de": "Heute Morgen."
+            },
+            {
+              "id": "h6-cv14-q2c",
+              "zh": "昨天在店里。",
+              "words": [
+                "昨天|zuo2 tian1",
+                "在|zai4",
+                "店|dian4",
+                "里|li3"
+              ],
+              "spoken": "zuo2 tian1/zai4/dian4/li5 .",
+              "de": "Gestern im Laden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv14-13"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv14-13",
+          "at": "h6-cv14-15",
+          "q": {
+            "id": "h6-cv14-q3",
+            "zh": "身份证到底在哪儿？",
+            "words": [
+              "身份证|shen1 fen4 zheng4",
+              "到底|dao4 di3",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "shen1 fen4 zheng4/dao4 di3/zai4/na3 r5 ?",
+            "de": "Wo ist der Ausweis denn nun?"
+          },
+          "options": [
+            {
+              "id": "h6-cv14-q3a",
+              "zh": "在晓雨的包里。",
+              "words": [
+                "在|zai4",
+                "晓雨|xiao3 yu3",
+                "的|de5",
+                "包|bao1",
+                "里|li3"
+              ],
+              "spoken": "zai4/xiao2 yu3/de5/bao1/li5 .",
+              "de": "In Xiaoyus Tasche."
+            },
+            {
+              "id": "h6-cv14-q3b",
+              "zh": "在浩然的口袋里。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "口袋|kou3 dai5",
+                "里|li3"
+              ],
+              "spoken": "zai4/hao4 ran2/de5/kou3 dai5/li5 .",
+              "de": "In Haorans Hosentasche."
+            },
+            {
+              "id": "h6-cv14-q3c",
+              "zh": "在店里的桌子上。",
+              "words": [
+                "在|zai4",
+                "店|dian4",
+                "里|li3",
+                "的|de5",
+                "桌子|zhuo1 zi5",
+                "上|shang4"
+              ],
+              "spoken": "zai4/dian4/li5/de5/zhuo1 zi5/shang5 .",
+              "de": "Auf dem Tisch im Laden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was rät Lena Haoran für die Zukunft?",
+          "options": [
+            "Die Papiere Xiaoyu zu überlassen.",
+            "Immer zwei Ausweise dabeizuhaben.",
+            "Früher aufzustehen."
+          ],
+          "answer": 0,
+          "at": "h6-cv14-16"
+        },
+        {
+          "q": "Was erlebt die Frau am Schalter jedes Jahr am 20. Mai?",
+          "options": [
+            "Ein Bräutigam sucht seinen Ausweis.",
+            "Eine Braut kommt zu spät.",
+            "Ein Paar füllt das Formular falsch aus."
+          ],
+          "answer": 0,
+          "at": "h6-cv14-17"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv14-18",
+          "gap": 15,
+          "wrong": [
+            "窗口|chuang1 kou3",
+            "婚姻|hun1 yin1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv14-19",
+          "at": "h6-cv14-21",
+          "q": {
+            "id": "h6-cv14-q4",
+            "zh": "丽娜答应晓雨什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "答应|da1 ying5",
+              "晓雨|xiao3 yu3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/da1 ying5/xiao2 yu3/shen2 me5 ?",
+            "de": "Was verspricht Lena Xiaoyu?"
+          },
+          "options": [
+            {
+              "id": "h6-cv14-q4a",
+              "zh": "一个字也不说。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "字|zi4",
+                "也|ye3",
+                "不|bu4",
+                "说|shuo1"
+              ],
+              "spoken": "yi2/ge5/zi4/ye3/bu4/shuo1 .",
+              "de": "Kein Wort zu verraten."
+            },
+            {
+              "id": "h6-cv14-q4b",
+              "zh": "马上去登记处。",
+              "words": [
+                "马上|ma3 shang4",
+                "去|qu4",
+                "登记|deng1 ji4",
+                "处|chu4"
+              ],
+              "spoken": "ma3 shang4/qu4/deng1 ji4/chu4 .",
+              "de": "Sofort zum Standesamt zu kommen."
+            },
+            {
+              "id": "h6-cv14-q4c",
+              "zh": "先告诉欣怡。",
+              "words": [
+                "先|xian1",
+                "告诉|gao4 su5",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xian1/gao4 su5/xin1 yi2 .",
+              "de": "Es zuerst Xinyi zu sagen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv14-04",
+            "h6-cv14-11",
+            "h6-cv14-16"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "窗口|chuang1 kou3",
+            "栏|lan2",
+            "策划|ce4 hua4",
+            "登记|deng1 ji4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

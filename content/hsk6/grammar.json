@@ -1391,6 +1391,75 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g269",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: 520 – der Tag der Liebe im Netz",
+      "summary": "Der 20. Mai ist in China ein junger Tag der Liebe. Er kommt aus dem Netz: 520 (wǔ èr líng) klingt ähnlich wie 我爱你 (wǒ ài nǐ) „ich liebe dich“. Viele nennen ihn darum den Valentinstag des Internets, 网络情人节 (wǎngluò qíngrénjié). Man schickt sich Blumen, Geschenke und Nachrichten, und viele Paare lassen sich genau an diesem Tag beim Standesamt eintragen.",
+      "explain": [
+        "Zahlen nach ihrem Klang zu lesen ist im Netz sehr beliebt. 1314 (yī sān yī sì) klingt wie 一生一世 (yìshēng yíshì) „ein ganzes Leben lang“, darum steht in Liebesnachrichten oft 5201314. Auch 88 (bā bā) für „tschüss“, nach dem englischen „bye-bye“, kennt fast jeder.",
+        "Rote Umschläge gehören dazu. Am 20. Mai darf man, wie am 14. Februar und am Qixi-Fest, in der Chat-App WeChat einen einzelnen roten Umschlag bis 520 statt bis 200 Yuan verschicken (Pekinger Tageszeitung, 20. Mai 2026). Ein Umschlag mit 520 oder 1314 Yuan gilt meist als Geschenk: Nach einer Trennung lässt er sich kaum zurückfordern.",
+        "Weil so viele Paare genau an diesem Tag heiraten wollen, öffnen manche Standesämter auch am Wochenende. Am 20. Mai 2023, einem Samstag, taten das viele Städte: 为爱加班 (wèi ài jiābān), „Überstunden für die Liebe“ (Xinhua, 12. Mai 2023). Im Pekinger Bezirk Xicheng lagen für den 20. Mai 2026 über 600 Anmeldungen vor (Xinhua, 20. Mai 2026)."
+      ],
+      "patterns": [
+        {
+          "form": "520 (wǔ èr líng)",
+          "de": "klingt wie 我爱你: ich liebe dich"
+        },
+        {
+          "form": "1314 (yī sān yī sì)",
+          "de": "klingt wie 一生一世 (yìshēng yíshì): ein ganzes Leben lang"
+        },
+        {
+          "form": "网络情人节 (wǎngluò qíngrénjié)",
+          "de": "der Valentinstag des Internets"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g260",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 421",
+      "title": "Kurzerhand, eindeutig, endlich: 干脆, 明明, 总算",
+      "summary": "Drei Adverbien vor dem Verb, die eine Haltung des Sprechers zeigen: 干脆 (gāncuì) „kurzerhand, gleich ganz“, 明明 (míngmíng) „doch eindeutig“ und 总算 (zǒngsuàn) „endlich (zum Glück)“. 我们干脆不拍了。 Dann fotografieren wir eben gar nicht mehr.",
+      "explain": [
+        "干脆 (gāncuì) steht, wenn man nach Hin und Her eine einfache, entschlossene Lösung wählt: 太远了，我们干脆打车吧 „zu weit, nehmen wir doch gleich ein Taxi“. Als Adjektiv heißt es „direkt, ohne Umschweife“: 她说话很干脆 „sie redet nicht lange herum“.",
+        "明明 (míngmíng) betont eine klare Tatsache, und der zweite Teil sagt, was nicht dazu passt, meist mit 却, 可是 oder 还 (hái): 你明明看见了，还说没看见 (nǐ míngmíng kànjiàn le hái shuō méi kànjiàn) „du hast es doch gesehen und sagst, du hättest es nicht gesehen“. Der Satz klingt oft vorwurfsvoll oder verwundert.",
+        "总算 (zǒngsuàn) sagt wie 终于 (zhōngyú) „endlich“, klingt aber erleichtert: Es hat lange gedauert oder war mühsam. 总算 kann außerdem „alles in allem doch ganz“ heißen: 这张总算还可以 (zhè zhāng zǒngsuàn hái kěyǐ) „das hier ist immerhin ganz ordentlich“."
+      ],
+      "patterns": [
+        {
+          "form": "干脆 + Verb",
+          "de": "kurzerhand …, gleich …"
+        },
+        {
+          "form": "明明 …，却 / 可是 / 还 (hái) …",
+          "de": "eindeutig …, und trotzdem …"
+        },
+        {
+          "form": "总算 + Verb",
+          "de": "endlich (zum Glück) …"
+        }
+      ],
+      "examples": [
+        "h6-l67-s28",
+        "h6-l67-s27",
+        "h6-l67-s30"
+      ],
+      "pitfalls": [
+        "明明 (míngmíng) steht nicht allein am Satzende und braucht einen zweiten Teil, der widerspricht: nicht 他明明。 Ohne Widerspruch sagt man einfach 显然 (xiǎnrán) oder 很清楚. 干脆 (gāncuì) ist auch keine Höflichkeitsform für „bitte“: 你干脆走吧 klingt eher genervt, „dann geh doch gleich“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
