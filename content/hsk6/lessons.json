@@ -5716,6 +5716,1405 @@
           "after": "h6-pc04"
         }
       ]
+    },
+    {
+      "id": "h6-u05",
+      "title": "Das Café",
+      "icon": "coffee",
+      "goal": "Du lernst, über eine Geschäftsidee, Einrichtung, Preise und Geschmack zu sprechen und ein Fest zu beschreiben.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h6-l21",
+          "title": "Ein Jahr ohne Lohn",
+          "goal": "Du kannst über eine mutige Entscheidung sprechen, sagen, was dich lange beschäftigt, und Möglichkeiten ausschließen.",
+          "scene": "Haorans Schwester nimmt ein Jahr frei und zeigt Lena den Raum für ihr Café.",
+          "kind": "neu",
+          "words": [
+            "好容易|hao3 rong2 yi4",
+            "困扰|kun4 rao3",
+            "排除|pai2 chu2",
+            "勇于|yong3 yu2",
+            "至关重要|zhi4 guan1 zhong4 yao4",
+            "创办|chuang4 ban4",
+            "创意|chuang4 yi4",
+            "协会|xie2 hui4",
+            "街头|jie1 tou2",
+            "事后|shi4 hou4"
+          ],
+          "grammar": [
+            "h6-g081"
+          ],
+          "sentences": [
+            "h6-l21-s01",
+            "h6-l21-s02",
+            "h6-l21-s03",
+            "h6-l21-s04",
+            "h6-l21-s05",
+            "h6-l21-s06",
+            "h6-l21-s07",
+            "h6-l21-s10",
+            "h6-l21-s11",
+            "h6-l21-s12",
+            "h6-l21-s13",
+            "h6-l21-s14",
+            "h6-l21-s15",
+            "h6-l21-s19",
+            "h6-l21-s20",
+            "h6-l21-s21",
+            "h6-l21-s22",
+            "h6-l21-s23",
+            "h6-l21-s24",
+            "h6-l21-s25",
+            "h6-l21-s28",
+            "h6-l21-s29",
+            "h6-l21-s30",
+            "h6-l21-s31",
+            "h6-l21-s32",
+            "h6-l21-s33",
+            "h6-l21-s37",
+            "h6-l21-s38",
+            "h6-l21-s39",
+            "h6-l21-s40",
+            "h6-l21-s41",
+            "h6-l21-s52",
+            "h6-l21-s44",
+            "h6-l21-s46",
+            "h6-l21-s47",
+            "h6-l21-s48",
+            "h6-l21-s51",
+            "h6-l21-s54",
+            "h6-l21-s55",
+            "h6-l21-s56"
+          ],
+          "practice": [
+            "h6-l21-s08",
+            "h6-l21-s09",
+            "h6-l21-s16",
+            "h6-l21-s17",
+            "h6-l21-s18",
+            "h6-l21-s26",
+            "h6-l21-s27",
+            "h6-l21-s34",
+            "h6-l21-s35",
+            "h6-l21-s36",
+            "h6-l21-s42",
+            "h6-l21-s43",
+            "h6-l21-s49"
+          ],
+          "review": [],
+          "variants": [
+            "h6-l21-v01",
+            "h6-l21-v02"
+          ],
+          "fresh": [
+            "h6-l21-b25",
+            "h6-l21-b24",
+            "h6-l21-b23",
+            "h6-l21-b19"
+          ],
+          "write": [
+            "创意|chuang4 yi4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l21-s13",
+              "gap": 9,
+              "wrong": [
+                "困扰|kun4 rao3",
+                "好容易|hao3 rong2 yi4"
+              ]
+            },
+            {
+              "s": "h6-l21-s25",
+              "gap": 10,
+              "wrong": [
+                "困扰|kun4 rao3",
+                "勇于|yong3 yu2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "好容易|hao3 rong2 yi4"
+              ],
+              "grammar": [
+                "h6-g081"
+              ],
+              "sentences": [
+                "h6-l21-s01",
+                "h6-l21-s02",
+                "h6-l21-s03",
+                "h6-l21-s04",
+                "h6-l21-s05",
+                "h6-l21-s06",
+                "h6-l21-s07"
+              ],
+              "practice": [
+                "h6-l21-s08",
+                "h6-l21-s09"
+              ]
+            },
+            {
+              "words": [
+                "困扰|kun4 rao3",
+                "排除|pai2 chu2"
+              ],
+              "sentences": [
+                "h6-l21-s10",
+                "h6-l21-s11",
+                "h6-l21-s12",
+                "h6-l21-s13",
+                "h6-l21-s14",
+                "h6-l21-s15"
+              ],
+              "practice": [
+                "h6-l21-s16",
+                "h6-l21-s17",
+                "h6-l21-s18"
+              ]
+            },
+            {
+              "words": [
+                "勇于|yong3 yu2",
+                "至关重要|zhi4 guan1 zhong4 yao4"
+              ],
+              "sentences": [
+                "h6-l21-s19",
+                "h6-l21-s20",
+                "h6-l21-s21",
+                "h6-l21-s22",
+                "h6-l21-s23",
+                "h6-l21-s24",
+                "h6-l21-s25"
+              ],
+              "practice": [
+                "h6-l21-s26",
+                "h6-l21-s27"
+              ]
+            },
+            {
+              "words": [
+                "创办|chuang4 ban4",
+                "创意|chuang4 yi4"
+              ],
+              "sentences": [
+                "h6-l21-s28",
+                "h6-l21-s29",
+                "h6-l21-s30",
+                "h6-l21-s31",
+                "h6-l21-s32",
+                "h6-l21-s33"
+              ],
+              "practice": [
+                "h6-l21-s34",
+                "h6-l21-s35",
+                "h6-l21-s36"
+              ]
+            },
+            {
+              "words": [
+                "协会|xie2 hui4",
+                "街头|jie1 tou2"
+              ],
+              "sentences": [
+                "h6-l21-s37",
+                "h6-l21-s38",
+                "h6-l21-s39",
+                "h6-l21-s40",
+                "h6-l21-s41",
+                "h6-l21-s52"
+              ],
+              "practice": [
+                "h6-l21-s42",
+                "h6-l21-s43"
+              ],
+              "fresh": [
+                "h6-l21-b25",
+                "h6-l21-b24",
+                "h6-l21-b23"
+              ]
+            },
+            {
+              "words": [
+                "事后|shi4 hou4"
+              ],
+              "sentences": [
+                "h6-l21-s44",
+                "h6-l21-s46",
+                "h6-l21-s47",
+                "h6-l21-s48",
+                "h6-l21-s51",
+                "h6-l21-s54",
+                "h6-l21-s55",
+                "h6-l21-s56"
+              ],
+              "practice": [
+                "h6-l21-s49"
+              ],
+              "variants": [
+                "h6-l21-v01",
+                "h6-l21-v02"
+              ],
+              "fresh": [
+                "h6-l21-b19"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l22",
+          "title": "Bilder an der Wand",
+          "goal": "Du kannst einen Raum einrichten, sagen, wie etwas aussieht und wirkt, und Wörter mit -化, -式, -型, -性 verstehen.",
+          "scene": "Freunde helfen der Schwester, das Café einzurichten.",
+          "kind": "neu",
+          "words": [
+            "摆|bai3",
+            "摆放|bai3 fang4",
+            "杂|za2",
+            "轮子|lun2 zi5",
+            "美观|mei3 guan1",
+            "氛围|fen1 wei2",
+            "灯笼|deng1 long5",
+            "夹|jia1",
+            "罐|guan4",
+            "储存|chu3 cun2"
+          ],
+          "grammar": [
+            "h6-g080"
+          ],
+          "sentences": [
+            "h6-l22-s01",
+            "h6-l22-s02",
+            "h6-l22-s03",
+            "h6-l22-s04",
+            "h6-l22-s05",
+            "h6-l22-s06",
+            "h6-l22-s09",
+            "h6-l22-s10",
+            "h6-l22-s11",
+            "h6-l22-s12",
+            "h6-l22-s13",
+            "h6-l22-s14",
+            "h6-l22-s17",
+            "h6-l22-s18",
+            "h6-l22-s19",
+            "h6-l22-s20",
+            "h6-l22-s21",
+            "h6-l22-s22",
+            "h6-l22-s23",
+            "h6-l22-s24",
+            "h6-l22-s26",
+            "h6-l22-s27",
+            "h6-l22-s28",
+            "h6-l22-s29",
+            "h6-l22-s30",
+            "h6-l22-s31",
+            "h6-l22-s35",
+            "h6-l22-s36",
+            "h6-l22-s37",
+            "h6-l22-s38",
+            "h6-l22-s39",
+            "h6-l22-s40",
+            "h6-l22-s44",
+            "h6-l22-s45",
+            "h6-l22-s46",
+            "h6-l22-s47",
+            "h6-l22-s48",
+            "h6-l22-s49",
+            "h6-l22-s50",
+            "h6-l22-s51",
+            "h6-l22-s52"
+          ],
+          "practice": [
+            "h6-l22-s07",
+            "h6-l22-s08",
+            "h6-l22-s15",
+            "h6-l22-s16",
+            "h6-l22-s25",
+            "h6-l22-s32",
+            "h6-l22-s33",
+            "h6-l22-s34",
+            "h6-l22-s41",
+            "h6-l22-s42",
+            "h6-l22-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h6-l22-v01",
+            "h6-l22-v02"
+          ],
+          "fresh": [
+            "h6-l22-b02",
+            "h6-l22-b01",
+            "h6-l22-b03",
+            "h6-l22-b05",
+            "h6-l22-b06",
+            "h6-l22-b07",
+            "h6-l22-b29",
+            "h6-l22-b30"
+          ],
+          "write": [
+            "灯笼|deng1 long5"
+          ],
+          "drills": [
+            {
+              "s": "h6-l22-s02",
+              "gap": 5,
+              "wrong": [
+                "挂|gua4",
+                "创办|chuang4 ban4"
+              ]
+            },
+            {
+              "s": "h6-l22-s24",
+              "gap": 4,
+              "wrong": [
+                "轮子|lun2 zi5",
+                "美观|mei3 guan1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "摆|bai3",
+                "摆放|bai3 fang4"
+              ],
+              "sentences": [
+                "h6-l22-s01",
+                "h6-l22-s02",
+                "h6-l22-s03",
+                "h6-l22-s04",
+                "h6-l22-s05",
+                "h6-l22-s06"
+              ],
+              "practice": [
+                "h6-l22-s07",
+                "h6-l22-s08"
+              ],
+              "fresh": [
+                "h6-l22-b02",
+                "h6-l22-b01",
+                "h6-l22-b03"
+              ]
+            },
+            {
+              "words": [
+                "杂|za2",
+                "轮子|lun2 zi5"
+              ],
+              "sentences": [
+                "h6-l22-s09",
+                "h6-l22-s10",
+                "h6-l22-s11",
+                "h6-l22-s12",
+                "h6-l22-s13",
+                "h6-l22-s14"
+              ],
+              "practice": [
+                "h6-l22-s15",
+                "h6-l22-s16"
+              ],
+              "fresh": [
+                "h6-l22-b05",
+                "h6-l22-b06",
+                "h6-l22-b07"
+              ]
+            },
+            {
+              "words": [
+                "美观|mei3 guan1",
+                "氛围|fen1 wei2"
+              ],
+              "grammar": [
+                "h6-g080"
+              ],
+              "sentences": [
+                "h6-l22-s17",
+                "h6-l22-s18",
+                "h6-l22-s19",
+                "h6-l22-s20",
+                "h6-l22-s21",
+                "h6-l22-s22",
+                "h6-l22-s23",
+                "h6-l22-s24"
+              ],
+              "practice": [
+                "h6-l22-s25"
+              ]
+            },
+            {
+              "words": [
+                "灯笼|deng1 long5",
+                "夹|jia1"
+              ],
+              "sentences": [
+                "h6-l22-s26",
+                "h6-l22-s27",
+                "h6-l22-s28",
+                "h6-l22-s29",
+                "h6-l22-s30",
+                "h6-l22-s31"
+              ],
+              "practice": [
+                "h6-l22-s32",
+                "h6-l22-s33",
+                "h6-l22-s34"
+              ]
+            },
+            {
+              "words": [
+                "罐|guan4",
+                "储存|chu3 cun2"
+              ],
+              "sentences": [
+                "h6-l22-s35",
+                "h6-l22-s36",
+                "h6-l22-s37",
+                "h6-l22-s38",
+                "h6-l22-s39",
+                "h6-l22-s40"
+              ],
+              "practice": [
+                "h6-l22-s41",
+                "h6-l22-s42",
+                "h6-l22-s43"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l22-s44",
+                "h6-l22-s45",
+                "h6-l22-s46",
+                "h6-l22-s47",
+                "h6-l22-s48",
+                "h6-l22-s49",
+                "h6-l22-s50",
+                "h6-l22-s51",
+                "h6-l22-s52"
+              ],
+              "variants": [
+                "h6-l22-v01",
+                "h6-l22-v02"
+              ],
+              "fresh": [
+                "h6-l22-b29",
+                "h6-l22-b30"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-cv05",
+          "title": "Ein Name für das Café",
+          "goal": "Du spielst Lena und suchst mit Xinyi, Haorans Schwester und ihrem Mann einen Namen für das Café.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l23",
+          "title": "Was kostet ein Kaffee?",
+          "goal": "Du kannst über Preise und Angebote sprechen, sagen, woher etwas kommt, und Mengen in Millilitern angeben.",
+          "scene": "Xiaoyu rechnet mit der Schwester die Preise und die Karte durch.",
+          "kind": "neu",
+          "words": [
+            "定价|ding4 jia4",
+            "套餐|tao4 can1",
+            "用餐|yong4 can1",
+            "家常|jia1 chang2",
+            "产地|chan3 di4",
+            "地道|di4 dao5",
+            "常温|chang2 wen1",
+            "毫升|hao2 sheng1",
+            "泡|pao4",
+            "面粉|mian4 fen3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l23-s01",
+            "h6-l23-s02",
+            "h6-l23-s03",
+            "h6-l23-s04",
+            "h6-l23-s05",
+            "h6-l23-s06",
+            "h6-l23-s10",
+            "h6-l23-s11",
+            "h6-l23-s12",
+            "h6-l23-s13",
+            "h6-l23-s14",
+            "h6-l23-s15",
+            "h6-l23-s19",
+            "h6-l23-s20",
+            "h6-l23-s21",
+            "h6-l23-s22",
+            "h6-l23-s23",
+            "h6-l23-s24",
+            "h6-l23-s28",
+            "h6-l23-s29",
+            "h6-l23-s30",
+            "h6-l23-s31",
+            "h6-l23-s32",
+            "h6-l23-s33",
+            "h6-l23-s36",
+            "h6-l23-s37",
+            "h6-l23-s38",
+            "h6-l23-s39",
+            "h6-l23-s40",
+            "h6-l23-s41",
+            "h6-l23-s45",
+            "h6-l23-s46",
+            "h6-l23-s47",
+            "h6-l23-s48",
+            "h6-l23-s49",
+            "h6-l23-s50",
+            "h6-l23-s51",
+            "h6-l23-s52",
+            "h6-l23-s53"
+          ],
+          "practice": [
+            "h6-l23-s07",
+            "h6-l23-s08",
+            "h6-l23-s09",
+            "h6-l23-s16",
+            "h6-l23-s17",
+            "h6-l23-s18",
+            "h6-l23-s25",
+            "h6-l23-s26",
+            "h6-l23-s27",
+            "h6-l23-s34",
+            "h6-l23-s35",
+            "h6-l23-s42",
+            "h6-l23-s43",
+            "h6-l23-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h6-l23-v01",
+            "h6-l23-v02"
+          ],
+          "fresh": [
+            "h6-l23-b28",
+            "h6-l23-b30",
+            "h6-l23-b29",
+            "h6-l23-b27",
+            "h6-l23-b21"
+          ],
+          "write": [
+            "面粉|mian4 fen3"
+          ],
+          "drills": [
+            {
+              "s": "h6-l23-s04",
+              "gap": 4,
+              "wrong": [
+                "创办|chuang4 ban4",
+                "储存|chu3 cun2"
+              ]
+            },
+            {
+              "s": "h6-l23-s22",
+              "gap": 6,
+              "wrong": [
+                "美观|mei3 guan1",
+                "杂|za2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "定价|ding4 jia4",
+                "套餐|tao4 can1"
+              ],
+              "sentences": [
+                "h6-l23-s01",
+                "h6-l23-s02",
+                "h6-l23-s03",
+                "h6-l23-s04",
+                "h6-l23-s05",
+                "h6-l23-s06"
+              ],
+              "practice": [
+                "h6-l23-s07",
+                "h6-l23-s08",
+                "h6-l23-s09"
+              ]
+            },
+            {
+              "words": [
+                "用餐|yong4 can1",
+                "家常|jia1 chang2"
+              ],
+              "sentences": [
+                "h6-l23-s10",
+                "h6-l23-s11",
+                "h6-l23-s12",
+                "h6-l23-s13",
+                "h6-l23-s14",
+                "h6-l23-s15"
+              ],
+              "practice": [
+                "h6-l23-s16",
+                "h6-l23-s17",
+                "h6-l23-s18"
+              ]
+            },
+            {
+              "words": [
+                "产地|chan3 di4",
+                "地道|di4 dao5"
+              ],
+              "sentences": [
+                "h6-l23-s19",
+                "h6-l23-s20",
+                "h6-l23-s21",
+                "h6-l23-s22",
+                "h6-l23-s23",
+                "h6-l23-s24"
+              ],
+              "practice": [
+                "h6-l23-s25",
+                "h6-l23-s26",
+                "h6-l23-s27"
+              ]
+            },
+            {
+              "words": [
+                "常温|chang2 wen1",
+                "毫升|hao2 sheng1"
+              ],
+              "sentences": [
+                "h6-l23-s28",
+                "h6-l23-s29",
+                "h6-l23-s30",
+                "h6-l23-s31",
+                "h6-l23-s32",
+                "h6-l23-s33"
+              ],
+              "practice": [
+                "h6-l23-s34",
+                "h6-l23-s35"
+              ],
+              "fresh": [
+                "h6-l23-b28",
+                "h6-l23-b30",
+                "h6-l23-b29"
+              ]
+            },
+            {
+              "words": [
+                "泡|pao4",
+                "面粉|mian4 fen3"
+              ],
+              "sentences": [
+                "h6-l23-s36",
+                "h6-l23-s37",
+                "h6-l23-s38",
+                "h6-l23-s39",
+                "h6-l23-s40",
+                "h6-l23-s41"
+              ],
+              "practice": [
+                "h6-l23-s42",
+                "h6-l23-s43",
+                "h6-l23-s44"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l23-s45",
+                "h6-l23-s46",
+                "h6-l23-s47",
+                "h6-l23-s48",
+                "h6-l23-s49",
+                "h6-l23-s50",
+                "h6-l23-s51",
+                "h6-l23-s52",
+                "h6-l23-s53"
+              ],
+              "variants": [
+                "h6-l23-v01",
+                "h6-l23-v02"
+              ],
+              "fresh": [
+                "h6-l23-b27",
+                "h6-l23-b21"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st41",
+          "title": "Kaffee aus Yunnan",
+          "goal": "Du liest einen Zeitungsbericht über Kaffee aus Yunnan und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-tr05",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ein Jahr ohne Lohn“, „Bilder an der Wand“ und „Was kostet ein Kaffee?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l24",
+          "title": "Probieren",
+          "goal": "Du kannst beschreiben, wie etwas riecht, schmeckt und sich im Mund anfühlt, und sagen, wie du dein Essen magst.",
+          "scene": "Am Montagabend probiert die ganze Familie, was das Café anbieten will.",
+          "kind": "neu",
+          "words": [
+            "品尝|pin3 chang2",
+            "味觉|wei4 jue2",
+            "气味|qi4 wei4",
+            "口感|kou3 gan3",
+            "脆|cui4",
+            "可口|ke3 kou3",
+            "清淡|qing1 dan4",
+            "辣椒|la4 jiao1",
+            "酱|jiang4",
+            "酱油|jiang4 you2",
+            "醋|cu4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l24-s01",
+            "h6-l24-s02",
+            "h6-l24-s03",
+            "h6-l24-s04",
+            "h6-l24-s05",
+            "h6-l24-s06",
+            "h6-l24-s10",
+            "h6-l24-s11",
+            "h6-l24-s12",
+            "h6-l24-s13",
+            "h6-l24-s14",
+            "h6-l24-s15",
+            "h6-l24-s19",
+            "h6-l24-s20",
+            "h6-l24-s21",
+            "h6-l24-s22",
+            "h6-l24-s23",
+            "h6-l24-s27",
+            "h6-l24-s28",
+            "h6-l24-s29",
+            "h6-l24-s30",
+            "h6-l24-s31",
+            "h6-l24-s32",
+            "h6-l24-s36",
+            "h6-l24-s37",
+            "h6-l24-s38",
+            "h6-l24-s39",
+            "h6-l24-s40",
+            "h6-l24-s41",
+            "h6-l24-s45",
+            "h6-l24-s46",
+            "h6-l24-s47",
+            "h6-l24-s48",
+            "h6-l24-s49",
+            "h6-l24-s50",
+            "h6-l24-s51",
+            "h6-l24-s52",
+            "h6-l24-s53"
+          ],
+          "practice": [
+            "h6-l24-s07",
+            "h6-l24-s09",
+            "h6-l24-s54",
+            "h6-l24-s16",
+            "h6-l24-s17",
+            "h6-l24-s18",
+            "h6-l24-s24",
+            "h6-l24-s25",
+            "h6-l24-s26",
+            "h6-l24-s33",
+            "h6-l24-s34",
+            "h6-l24-s35",
+            "h6-l24-s42",
+            "h6-l24-s43",
+            "h6-l24-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h6-l24-v01"
+          ],
+          "fresh": [
+            "h6-l24-b35",
+            "h6-l24-b36",
+            "h6-l24-b09",
+            "h6-l24-b38",
+            "h6-l24-b37",
+            "h6-l24-b22"
+          ],
+          "write": [
+            "辣椒|la4 jiao1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l24-s04",
+              "gap": 9,
+              "wrong": [
+                "氛围|fen1 wei2",
+                "产地|chan3 di4"
+              ]
+            },
+            {
+              "s": "h6-l24-s28",
+              "gap": 6,
+              "wrong": [
+                "套餐|tao4 can1",
+                "储存|chu3 cun2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "品尝|pin3 chang2",
+                "味觉|wei4 jue2"
+              ],
+              "sentences": [
+                "h6-l24-s01",
+                "h6-l24-s02",
+                "h6-l24-s03",
+                "h6-l24-s04",
+                "h6-l24-s05",
+                "h6-l24-s06"
+              ],
+              "practice": [
+                "h6-l24-s07",
+                "h6-l24-s09",
+                "h6-l24-s54"
+              ]
+            },
+            {
+              "words": [
+                "气味|qi4 wei4",
+                "口感|kou3 gan3"
+              ],
+              "sentences": [
+                "h6-l24-s10",
+                "h6-l24-s11",
+                "h6-l24-s12",
+                "h6-l24-s13",
+                "h6-l24-s14",
+                "h6-l24-s15"
+              ],
+              "practice": [
+                "h6-l24-s16",
+                "h6-l24-s17",
+                "h6-l24-s18"
+              ]
+            },
+            {
+              "words": [
+                "脆|cui4",
+                "可口|ke3 kou3"
+              ],
+              "sentences": [
+                "h6-l24-s19",
+                "h6-l24-s20",
+                "h6-l24-s21",
+                "h6-l24-s22",
+                "h6-l24-s23"
+              ],
+              "practice": [
+                "h6-l24-s24",
+                "h6-l24-s25",
+                "h6-l24-s26"
+              ],
+              "fresh": [
+                "h6-l24-b35",
+                "h6-l24-b36",
+                "h6-l24-b09"
+              ]
+            },
+            {
+              "words": [
+                "清淡|qing1 dan4",
+                "辣椒|la4 jiao1"
+              ],
+              "sentences": [
+                "h6-l24-s27",
+                "h6-l24-s28",
+                "h6-l24-s29",
+                "h6-l24-s30",
+                "h6-l24-s31",
+                "h6-l24-s32"
+              ],
+              "practice": [
+                "h6-l24-s33",
+                "h6-l24-s34",
+                "h6-l24-s35"
+              ]
+            },
+            {
+              "words": [
+                "酱|jiang4",
+                "酱油|jiang4 you2",
+                "醋|cu4"
+              ],
+              "sentences": [
+                "h6-l24-s36",
+                "h6-l24-s37",
+                "h6-l24-s38",
+                "h6-l24-s39",
+                "h6-l24-s40",
+                "h6-l24-s41"
+              ],
+              "practice": [
+                "h6-l24-s42",
+                "h6-l24-s43",
+                "h6-l24-s44"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l24-s45",
+                "h6-l24-s46",
+                "h6-l24-s47",
+                "h6-l24-s48",
+                "h6-l24-s49",
+                "h6-l24-s50",
+                "h6-l24-s51",
+                "h6-l24-s52",
+                "h6-l24-s53"
+              ],
+              "variants": [
+                "h6-l24-v01"
+              ],
+              "fresh": [
+                "h6-l24-b38",
+                "h6-l24-b37",
+                "h6-l24-b22"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-pc05",
+          "title": "Mut oder Leichtsinn?",
+          "goal": "Du hörst eine Folge über den Mut, eine sichere Stelle aufs Spiel zu setzen, und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l25",
+          "title": "Laternen in der Gasse",
+          "goal": "Du kannst über das Laternenfest sprechen, eine Eröffnung beschreiben und sagen, wie man Essen auftut und isst.",
+          "scene": "Das Café eröffnet am Laternenfest: Yuanxiao, Laternen und viele Gäste.",
+          "kind": "neu",
+          "words": [
+            "元宵|yuan2 xiao1",
+            "汤圆|tang1 yuan2",
+            "聚集|ju4 ji2",
+            "全程|quan2 cheng2",
+            "盛|cheng2",
+            "盘|pan2",
+            "叉|cha1",
+            "花生|hua1 sheng1",
+            "薯片|shu3 pian4",
+            "吞|tun1"
+          ],
+          "grammar": [
+            "h6-g089"
+          ],
+          "sentences": [
+            "h6-l25-s01",
+            "h6-l25-s02",
+            "h6-l25-s03",
+            "h6-l25-s04",
+            "h6-l25-s05",
+            "h6-l25-s06",
+            "h6-l25-s10",
+            "h6-l25-s11",
+            "h6-l25-s12",
+            "h6-l25-s13",
+            "h6-l25-s14",
+            "h6-l25-s15",
+            "h6-l25-s19",
+            "h6-l25-s20",
+            "h6-l25-s21",
+            "h6-l25-s22",
+            "h6-l25-s23",
+            "h6-l25-s24",
+            "h6-l25-s28",
+            "h6-l25-s29",
+            "h6-l25-s30",
+            "h6-l25-s31",
+            "h6-l25-s32",
+            "h6-l25-s33",
+            "h6-l25-s37",
+            "h6-l25-s38",
+            "h6-l25-s39",
+            "h6-l25-s40",
+            "h6-l25-s41",
+            "h6-l25-s42",
+            "h6-l25-s43",
+            "h6-l25-s44",
+            "h6-l25-s45",
+            "h6-l25-s46",
+            "h6-l25-s47",
+            "h6-l25-s48",
+            "h6-l25-s49",
+            "h6-l25-s50",
+            "h6-l25-s51",
+            "h6-l25-s52",
+            "h6-l25-s53",
+            "h6-l25-s54"
+          ],
+          "practice": [
+            "h6-l25-s07",
+            "h6-l25-s08",
+            "h6-l25-s09",
+            "h6-l25-s16",
+            "h6-l25-s17",
+            "h6-l25-s55",
+            "h6-l25-s25",
+            "h6-l25-s26",
+            "h6-l25-s27",
+            "h6-l25-s34",
+            "h6-l25-s35",
+            "h6-l25-s36"
+          ],
+          "review": [],
+          "variants": [
+            "h6-l25-v01",
+            "h6-l25-v02"
+          ],
+          "fresh": [
+            "h6-l25-b43",
+            "h6-l25-b44",
+            "h6-l25-b42",
+            "h6-l25-b37",
+            "h6-l25-b27",
+            "h6-l25-b25"
+          ],
+          "write": [
+            "元宵|yuan2 xiao1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l25-s15",
+              "gap": 3,
+              "wrong": [
+                "品尝|pin3 chang2",
+                "摆放|bai3 fang4"
+              ]
+            },
+            {
+              "s": "h6-l25-s22",
+              "gap": 4,
+              "wrong": [
+                "摆|bai3",
+                "泡|pao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "元宵|yuan2 xiao1",
+                "汤圆|tang1 yuan2"
+              ],
+              "grammar": [
+                "h6-g089"
+              ],
+              "sentences": [
+                "h6-l25-s01",
+                "h6-l25-s02",
+                "h6-l25-s03",
+                "h6-l25-s04",
+                "h6-l25-s05",
+                "h6-l25-s06"
+              ],
+              "practice": [
+                "h6-l25-s07",
+                "h6-l25-s08",
+                "h6-l25-s09"
+              ]
+            },
+            {
+              "words": [
+                "聚集|ju4 ji2",
+                "全程|quan2 cheng2"
+              ],
+              "sentences": [
+                "h6-l25-s10",
+                "h6-l25-s11",
+                "h6-l25-s12",
+                "h6-l25-s13",
+                "h6-l25-s14",
+                "h6-l25-s15"
+              ],
+              "practice": [
+                "h6-l25-s16",
+                "h6-l25-s17",
+                "h6-l25-s55"
+              ]
+            },
+            {
+              "words": [
+                "盛|cheng2",
+                "盘|pan2",
+                "叉|cha1"
+              ],
+              "sentences": [
+                "h6-l25-s19",
+                "h6-l25-s20",
+                "h6-l25-s21",
+                "h6-l25-s22",
+                "h6-l25-s23",
+                "h6-l25-s24"
+              ],
+              "practice": [
+                "h6-l25-s25",
+                "h6-l25-s26",
+                "h6-l25-s27"
+              ]
+            },
+            {
+              "words": [
+                "花生|hua1 sheng1",
+                "薯片|shu3 pian4",
+                "吞|tun1"
+              ],
+              "sentences": [
+                "h6-l25-s28",
+                "h6-l25-s29",
+                "h6-l25-s30",
+                "h6-l25-s31",
+                "h6-l25-s32",
+                "h6-l25-s33"
+              ],
+              "practice": [
+                "h6-l25-s34",
+                "h6-l25-s35",
+                "h6-l25-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l25-s37",
+                "h6-l25-s38",
+                "h6-l25-s39",
+                "h6-l25-s40",
+                "h6-l25-s41",
+                "h6-l25-s42",
+                "h6-l25-s43",
+                "h6-l25-s44",
+                "h6-l25-s45"
+              ],
+              "fresh": [
+                "h6-l25-b43",
+                "h6-l25-b44",
+                "h6-l25-b42",
+                "h6-l25-b37"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l25-s46",
+                "h6-l25-s47",
+                "h6-l25-s48",
+                "h6-l25-s49",
+                "h6-l25-s50",
+                "h6-l25-s51",
+                "h6-l25-s52",
+                "h6-l25-s53",
+                "h6-l25-s54"
+              ],
+              "variants": [
+                "h6-l25-v01",
+                "h6-l25-v02"
+              ],
+              "fresh": [
+                "h6-l25-b27",
+                "h6-l25-b25"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st05",
+          "title": "Der erste Gast",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-t05",
+          "title": "Test: Das Café",
+          "goal": "Du zeigst, dass du über ein Café, Preise und Geschmack sprechen, ein Fest beschreiben und 好容易 sowie -化, -式, -型, -性 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l21-s07",
+            "h6-l21-s11",
+            "h6-l21-s12",
+            "h6-l21-s21",
+            "h6-l21-s24",
+            "h6-l21-s28",
+            "h6-l21-s31",
+            "h6-l21-s41",
+            "h6-l22-s05",
+            "h6-l22-s10",
+            "h6-l22-s13",
+            "h6-l22-s19",
+            "h6-l22-s24",
+            "h6-l22-s28",
+            "h6-l22-s31",
+            "h6-l22-s37",
+            "h6-l23-s04",
+            "h6-l23-s06",
+            "h6-l23-s13",
+            "h6-l23-s22",
+            "h6-l23-s28",
+            "h6-l23-s31",
+            "h6-l23-s37",
+            "h6-l23-s41",
+            "h6-l24-s06",
+            "h6-l24-s11",
+            "h6-l24-s14",
+            "h6-l24-s21",
+            "h6-l24-s27",
+            "h6-l24-s31",
+            "h6-l24-s39",
+            "h6-l24-s40",
+            "h6-l25-s03",
+            "h6-l25-s11",
+            "h6-l25-s13",
+            "h6-l25-s19",
+            "h6-l25-s21",
+            "h6-l25-s23",
+            "h6-l25-s29",
+            "h6-l25-s31"
+          ],
+          "write": [
+            "创意|chuang4 yi4",
+            "灯笼|deng1 long5",
+            "面粉|mian4 fen3",
+            "辣椒|la4 jiao1",
+            "元宵|yuan2 xiao1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l21-s07",
+                "h6-l21-s11",
+                "h6-l21-s12",
+                "h6-l21-s21",
+                "h6-l21-s24",
+                "h6-l21-s28",
+                "h6-l21-s31",
+                "h6-l21-s41"
+              ]
+            },
+            {
+              "review": [
+                "h6-l22-s05",
+                "h6-l22-s10",
+                "h6-l22-s13",
+                "h6-l22-s19",
+                "h6-l22-s24",
+                "h6-l22-s28",
+                "h6-l22-s31",
+                "h6-l22-s37"
+              ]
+            },
+            {
+              "review": [
+                "h6-l23-s04",
+                "h6-l23-s06",
+                "h6-l23-s13",
+                "h6-l23-s22",
+                "h6-l23-s28",
+                "h6-l23-s31",
+                "h6-l23-s37",
+                "h6-l23-s41"
+              ]
+            },
+            {
+              "review": [
+                "h6-l24-s06",
+                "h6-l24-s11",
+                "h6-l24-s14",
+                "h6-l24-s21",
+                "h6-l24-s27",
+                "h6-l24-s31",
+                "h6-l24-s39",
+                "h6-l24-s40"
+              ]
+            },
+            {
+              "review": [
+                "h6-l25-s03",
+                "h6-l25-s11",
+                "h6-l25-s13",
+                "h6-l25-s19",
+                "h6-l25-s21",
+                "h6-l25-s23",
+                "h6-l25-s29",
+                "h6-l25-s31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv05-zeichen",
+          "after": "h6-cv05"
+        },
+        {
+          "id": "h6-u05-zeichen",
+          "after": "h6-st05"
+        }
+      ]
     }
   ]
 }

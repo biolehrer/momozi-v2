@@ -99,7 +99,8 @@
     {
       "part": "宀",
       "place": "oben",
-      "note": "Ein Dach über dem Zeichen: 家 „Zuhause“, 室 „Raum“."
+      "note": "Ein Dach über dem Zeichen: 家 „Zuhause“, 室 „Raum“.",
+      "alsoIn": ["管"]
     },
     {
       "part": "女",
@@ -120,7 +121,7 @@
     {
       "part": "夕",
       "note": "Alte Erklärung zu 名 „Name“: Am Abend sieht man sich nicht und nennt deshalb mit dem Mund seinen Namen.",
-      "alsoIn": ["然", "路", "疼", "药", "胖", "勺", "的", "肠", "胜", "背"],
+      "alsoIn": ["然", "路", "疼", "药", "胖", "勺", "的", "肠", "胜", "背", "宵"],
       "noMeaning": ["岁", "舞"]
     },
     {
@@ -131,7 +132,7 @@
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的", "肠", "意", "神"],
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的", "肠", "意", "神", "管"],
       "noMeaning": ["得", "踢", "错"]
     },
     {
@@ -273,7 +274,7 @@
       "fullPinyin": "rou4",
       "place": "links",
       "note": "So sieht 肉 (ròu) „Fleisch“ links im Zeichen aus, oft bei Körperteilen: 胖 (pàng) „dick“, 脸 „Gesicht“. Es sieht aus wie 月 „Mond“.",
-      "alsoIn": ["然"]
+      "alsoIn": ["然", "宵"]
     },
     {
       "part": "殳",

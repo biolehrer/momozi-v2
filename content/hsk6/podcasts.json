@@ -5580,6 +5580,1290 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc05",
+      "title": "Mut oder Leichtsinn?",
+      "scene": "Haorans Schwester ist zu Gast: Ist es mutig oder dumm, eine sichere Stelle aufzugeben?",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "jj": {
+          "name": "姐姐",
+          "de": "Haorans Schwester",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc05-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc05-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天的客人是我姐姐，明天她的咖啡店就要开业了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "客人|ke4 ren2",
+            "是|shi4",
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "明天|ming2 tian1",
+            "她|ta1",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "店|dian4",
+            "就|jiu4",
+            "要|yao4",
+            "开业|kai1 ye4",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/de5/ke4 ren2/shi4/wo2/jie3 jie5 , ming2 tian1/ta1/de5/ka1 fei1/dian4/jiu4/yao4/kai1 ye4/le5 .",
+          "de": "Ich bin Haoran. Unser Gast heute ist meine Schwester. Morgen eröffnet ihr Café.",
+          "lit": "Ich bin Haoran. Der Gast heute ist meine ältere Schwester, morgen wird ihr Café eröffnet."
+        },
+        {
+          "id": "h6-pc05-03",
+          "who": "jj",
+          "zh": "大家好！这是我第一次上播客，有点儿紧张。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "上|shang4",
+            "播客|bo1 ke4",
+            "有点儿|you3 dian3 r5",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "da4 jia1/hao3 ! zhe4/shi4/wo3/di4/yi1/ci4/shang4/bo1 ke4 , you2 dian2 r5/jin3 zhang1 .",
+          "de": "Hallo zusammen! Ich bin zum ersten Mal in einem Podcast und ein bisschen nervös.",
+          "lit": "Hallo alle! Das ist das erste Mal, dass ich in einen Podcast gehe, ich bin ein bisschen nervös."
+        },
+        {
+          "id": "h6-pc05-04",
+          "who": "xinyi",
+          "zh": "今天的话题是：放弃一份稳定的工作，去做自己喜欢的事，是勇敢，还是傻？",
+          "words": [
+            "今天|jin1 tian1",
+            "的|de5",
+            "话题|hua4 ti2",
+            "是|shi4",
+            "放弃|fang4 qi4",
+            "一|yi1",
+            "份|fen4",
+            "稳定|wen3 ding4",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "去|qu4",
+            "做|zuo4",
+            "自己|zi4 ji3",
+            "喜欢|xi3 huan5",
+            "的|de5",
+            "事|shi4",
+            "是|shi4",
+            "勇敢|yong3 gan3",
+            "还是|hai2 shi5",
+            "傻|sha3"
+          ],
+          "spoken": "jin1 tian1/de5/hua4 ti2/shi4 : fang4 qi4/yi2/fen4/wen3 ding4/de5/gong1 zuo4 , qu4/zuo4/zi4 ji2/xi3 huan5/de5/shi4 , shi4/yong2 gan3 , hai2 shi5/sha3 ?",
+          "de": "Unser Thema heute: Eine sichere Stelle aufgeben, um zu tun, was man liebt – ist das mutig oder dumm?",
+          "lit": "Das heutige Thema ist: Eine stabile Arbeit aufgeben und gehen, um das zu tun, was man selbst mag, ist das mutig oder dumm?"
+        },
+        {
+          "id": "h6-pc05-05",
+          "who": "jj",
+          "zh": "我得先说清楚：我没有辞职，只是休假一年，这一年没有工资。",
+          "words": [
+            "我|wo3",
+            "得|dei3",
+            "先|xian1",
+            "说|shuo1",
+            "清楚|qing1 chu5",
+            "我|wo3",
+            "没有|mei2 you3",
+            "辞职|ci2 zhi2",
+            "只是|zhi3 shi4",
+            "休假|xiu1 jia4",
+            "一|yi1",
+            "年|nian2",
+            "这|zhe4",
+            "一|yi1",
+            "年|nian2",
+            "没有|mei2 you3",
+            "工资|gong1 zi1"
+          ],
+          "spoken": "wo2/dei3/xian1/shuo1/qing1 chu5 : wo3/mei2 you3/ci2 zhi2 , zhi3 shi4/xiu1 jia4/yi4/nian2 , zhe4/yi4/nian2/mei2 you3/gong1 zi1 .",
+          "de": "Ich muss erst etwas klarstellen: Ich habe nicht gekündigt, ich nehme nur ein Jahr frei, und in diesem Jahr bekomme ich keinen Lohn.",
+          "lit": "Ich muss zuerst deutlich sagen: Ich habe nicht gekündigt, ich mache nur ein Jahr Urlaub, dieses Jahr gibt es keinen Lohn."
+        },
+        {
+          "id": "h6-pc05-06",
+          "who": "haoran",
+          "zh": "我姐姐考了三次才考上公务员，已经干了六年多了。",
+          "words": [
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "考|kao3",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "才|cai2",
+            "考|kao3",
+            "上|shang4",
+            "公务员|gong1 wu4 yuan2",
+            "已经|yi3 jing1",
+            "干|gan4",
+            "了|le5",
+            "六|liu4",
+            "年|nian2",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "wo2/jie3 jie5/kao3/le5/san1/ci4/cai2/kao3/shang4/gong1 wu4 yuan2 , yi3 jing1/gan4/le5/liu4/nian2/duo1/le5 .",
+          "de": "Meine Schwester hat die Beamtenprüfung erst beim dritten Mal geschafft und arbeitet schon über sechs Jahre dort.",
+          "lit": "Meine ältere Schwester hat dreimal geprüft, erst dann hat sie die Beamtenprüfung bestanden, sie hat schon über sechs Jahre gearbeitet."
+        },
+        {
+          "id": "h6-pc05-07",
+          "who": "xinyi",
+          "zh": "那你为什么现在要休假，去开咖啡店呢？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "现在|xian4 zai4",
+            "要|yao4",
+            "休假|xiu1 jia4",
+            "去|qu4",
+            "开|kai1",
+            "咖啡|ka1 fei1",
+            "店|dian4",
+            "呢|ne5"
+          ],
+          "spoken": "na4/ni3/wei4 shen2 me5/xian4 zai4/yao4/xiu1 jia4 , qu4/kai1/ka1 fei1/dian4/ne5 ?",
+          "de": "Und warum nimmst du jetzt frei und machst ein Café auf?",
+          "lit": "Warum willst du dann jetzt Urlaub machen und ein Café eröffnen gehen?"
+        },
+        {
+          "id": "h6-pc05-08",
+          "who": "jj",
+          "zh": "去年冬天，我常常晚上睡不好，一直在想：这是我想要的生活吗？",
+          "words": [
+            "去年|qu4 nian2",
+            "冬天|dong1 tian1",
+            "我|wo3",
+            "常常|chang2 chang2",
+            "晚上|wan3 shang5",
+            "睡|shui4",
+            "不|bu4",
+            "好|hao3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "想|xiang3",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "想|xiang3",
+            "要|yao4",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "吗|ma5"
+          ],
+          "spoken": "qu4 nian2/dong1 tian1 , wo3/chang2 chang2/wan3 shang5/shui4/bu4/hao3 , yi4 zhi2/zai4/xiang3 : zhe4/shi4/wo2/xiang3/yao4/de5/sheng1 huo2/ma5 ?",
+          "de": "Letzten Winter habe ich nachts oft schlecht geschlafen und immer wieder gedacht: Ist das das Leben, das ich will?",
+          "lit": "Letzten Winter habe ich oft nachts nicht gut geschlafen und die ganze Zeit gedacht: Ist das das Leben, das ich haben will?"
+        },
+        {
+          "id": "h6-pc05-09",
+          "who": "jj",
+          "zh": "我今年三十二岁了。如果现在不试一试，事后一定会后悔。",
+          "words": [
+            "我|wo3",
+            "今年|jin1 nian2",
+            "三|san1",
+            "十|shi2",
+            "二|er4",
+            "岁|sui4",
+            "了|le5",
+            "如果|ru2 guo3",
+            "现在|xian4 zai4",
+            "不|bu4",
+            "试|shi4",
+            "一|yi1",
+            "试|shi4",
+            "事后|shi4 hou4",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "后悔|hou4 hui3"
+          ],
+          "spoken": "wo3/jin1 nian2/san1/shi2/er4/sui4/le5 . ru2 guo3/xian4 zai4/bu2/shi4/yi2/shi4 , shi4 hou4/yi2 ding4/hui4/hou4 hui3 .",
+          "de": "Ich bin dieses Jahr zweiunddreißig. Wenn ich es jetzt nicht versuche, bereue ich es hinterher bestimmt.",
+          "lit": "Ich bin dieses Jahr zweiunddreißig. Wenn ich es jetzt nicht ein bisschen versuche, werde ich es hinterher bestimmt bereuen."
+        },
+        {
+          "id": "h6-pc05-10",
+          "who": "haoran",
+          "zh": "我们收到了很多听众的短信。有一位听众说，公务员的工作那么稳定，放弃了太可惜。",
+          "words": [
+            "我们|wo3 men5",
+            "收到|shou1 dao4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "听众|ting1 zhong4",
+            "的|de5",
+            "短信|duan3 xin4",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "说|shuo1",
+            "公务员|gong1 wu4 yuan2",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "那么|na4 me5",
+            "稳定|wen3 ding4",
+            "放弃|fang4 qi4",
+            "了|le5",
+            "太|tai4",
+            "可惜|ke3 xi1"
+          ],
+          "spoken": "wo3 men5/shou1 dao4/le5/hen3/duo1/ting1 zhong4/de5/duan3 xin4 . you3/yi2/wei4/ting1 zhong4/shuo1 , gong1 wu4 yuan2/de5/gong1 zuo4/na4 me5/wen3 ding4 , fang4 qi4/le5/tai4/ke3 xi1 .",
+          "de": "Wir haben viele Nachrichten von Hörern bekommen. Ein Hörer schreibt, eine Beamtenstelle sei so sicher, es wäre zu schade, sie aufzugeben.",
+          "lit": "Wir haben die SMS vieler Hörer erhalten. Ein Hörer sagt, die Arbeit eines Beamten ist so stabil, sie aufzugeben ist zu schade."
+        },
+        {
+          "id": "h6-pc05-11",
+          "who": "xinyi",
+          "zh": "他还说，开店的风险太大了，很多小店开了不到一年就关门了。",
+          "words": [
+            "他|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "开|kai1",
+            "店|dian4",
+            "的|de5",
+            "风险|feng1 xian3",
+            "太|tai4",
+            "大|da4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "小|xiao3",
+            "店|dian4",
+            "开|kai1",
+            "了|le5",
+            "不|bu4",
+            "到|dao4",
+            "一|yi1",
+            "年|nian2",
+            "就|jiu4",
+            "关|guan1",
+            "门|men2",
+            "了|le5"
+          ],
+          "spoken": "ta1/hai2/shuo1 , kai1/dian4/de5/feng1 xian3/tai4/da4/le5 , hen3/duo1/xiao3/dian4/kai1/le5/bu2/dao4/yi4/nian2/jiu4/guan1/men2/le5 .",
+          "de": "Er schreibt auch, ein Geschäft zu eröffnen sei zu riskant; viele kleine Läden machen schon vor Ablauf eines Jahres wieder zu.",
+          "lit": "Er sagt außerdem, das Risiko, einen Laden zu eröffnen, ist zu groß, viele kleine Läden schließen, nachdem sie noch kein Jahr geöffnet waren."
+        },
+        {
+          "id": "h6-pc05-12",
+          "who": "jj",
+          "zh": "我理解他。由于有这个风险，我才只休假一年。一年以后，我还可以回去上班。",
+          "words": [
+            "我|wo3",
+            "理解|li3 jie3",
+            "他|ta1",
+            "由于|you2 yu2",
+            "有|you3",
+            "这个|zhe4 ge5",
+            "风险|feng1 xian3",
+            "我|wo3",
+            "才|cai2",
+            "只|zhi3",
+            "休假|xiu1 jia4",
+            "一|yi1",
+            "年|nian2",
+            "一|yi1",
+            "年|nian2",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "还|hai2",
+            "可以|ke3 yi3",
+            "回去|hui2 qu4",
+            "上班|shang4 ban1"
+          ],
+          "spoken": "wo2/li2 jie3/ta1 . you2 yu2/you3/zhe4 ge5/feng1 xian3 , wo3/cai2/zhi3/xiu1 jia4/yi4/nian2 . yi4/nian2/yi3 hou4 , wo3/hai2/ke2 yi3/hui2 qu5/shang4 ban1 .",
+          "de": "Ich verstehe ihn. Gerade wegen dieses Risikos nehme ich ja nur ein Jahr frei. Danach kann ich wieder zur Arbeit gehen.",
+          "lit": "Ich verstehe ihn. Weil es dieses Risiko gibt, mache ich erst nur ein Jahr Urlaub. Nach einem Jahr kann ich noch zurückgehen und arbeiten."
+        },
+        {
+          "id": "h6-pc05-13",
+          "who": "haoran",
+          "zh": "另一位听众正好相反，她说：人只活一次，喜欢什么就去做！",
+          "words": [
+            "另|ling4",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "正好|zheng4 hao3",
+            "相反|xiang1 fan3",
+            "她|ta1",
+            "说|shuo1",
+            "人|ren2",
+            "只|zhi3",
+            "活|huo2",
+            "一|yi1",
+            "次|ci4",
+            "喜欢|xi3 huan5",
+            "什么|shen2 me5",
+            "就|jiu4",
+            "去|qu4",
+            "做|zuo4"
+          ],
+          "spoken": "ling4/yi2/wei4/ting1 zhong4/zheng4 hao3/xiang1 fan3 , ta1/shuo1 : ren2/zhi3/huo2/yi2/ci4 , xi3 huan5/shen2 me5/jiu4/qu4/zuo4 !",
+          "de": "Eine andere Hörerin sieht es genau umgekehrt. Sie sagt: Man lebt nur einmal, tu, was du liebst!",
+          "lit": "Eine andere Hörerin ist gerade das Gegenteil, sie sagt: Der Mensch lebt nur einmal, was man mag, das soll man tun!"
+        },
+        {
+          "id": "h6-pc05-14",
+          "who": "xinyi",
+          "zh": "可是勇敢不等于不想后果。你们算过钱吗？",
+          "words": [
+            "可是|ke3 shi4",
+            "勇敢|yong3 gan3",
+            "不|bu4",
+            "等于|deng3 yu2",
+            "不|bu4",
+            "想|xiang3",
+            "后果|hou4 guo3",
+            "你们|ni3 men5",
+            "算|suan4",
+            "过|guo5",
+            "钱|qian2",
+            "吗|ma5"
+          ],
+          "spoken": "ke3 shi4/yong2 gan3/bu4/deng3 yu2/bu4/xiang3/hou4 guo3 . ni3 men5/suan4/guo5/qian2/ma5 ?",
+          "de": "Aber mutig sein heißt nicht, nicht an die Folgen zu denken. Habt ihr nachgerechnet?",
+          "lit": "Aber mutig sein ist nicht gleich nicht an die Folgen denken. Habt ihr das Geld berechnet?"
+        },
+        {
+          "id": "h6-pc05-15",
+          "who": "jj",
+          "zh": "算过好几次了。浩然帮我算的，他开包子店有经验。",
+          "words": [
+            "算|suan4",
+            "过|guo5",
+            "好|hao3",
+            "几|ji3",
+            "次|ci4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "帮|bang1",
+            "我|wo3",
+            "算|suan4",
+            "的|de5",
+            "他|ta1",
+            "开|kai1",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "有|you3",
+            "经验|jing1 yan4"
+          ],
+          "spoken": "suan4/guo5/hao2/ji3/ci4/le5 . hao4 ran2/bang1/wo3/suan4/de5 , ta1/kai1/bao1 zi5/dian4/you3/jing1 yan4 .",
+          "de": "Schon mehrmals. Haoran hat mit mir gerechnet, er hat ja Erfahrung mit seinem Baozi-Laden.",
+          "lit": "Wir haben es schon mehrmals berechnet. Haoran hat mir beim Rechnen geholfen, er hat Erfahrung vom Eröffnen des Baozi-Ladens."
+        },
+        {
+          "id": "h6-pc05-16",
+          "who": "haoran",
+          "zh": "尽管房子不大，房租也不便宜。按照规定，公务员不能做生意，所以店是用她爱人的名字开的。",
+          "words": [
+            "尽管|jin3 guan3",
+            "房子|fang2 zi5",
+            "不|bu4",
+            "大|da4",
+            "房租|fang2 zu1",
+            "也|ye3",
+            "不|bu4",
+            "便宜|pian2 yi5",
+            "按照|an4 zhao4",
+            "规定|gui1 ding4",
+            "公务员|gong1 wu4 yuan2",
+            "不|bu4",
+            "能|neng2",
+            "做|zuo4",
+            "生意|sheng1 yi5",
+            "所以|suo3 yi3",
+            "店|dian4",
+            "是|shi4",
+            "用|yong4",
+            "她|ta1",
+            "爱人|ai4 ren5",
+            "的|de5",
+            "名字|ming2 zi5",
+            "开|kai1",
+            "的|de5"
+          ],
+          "spoken": "jin2 guan3/fang2 zi5/bu2/da4 , fang2 zu1/ye3/bu4/pian2 yi5 . an4 zhao4/gui1 ding4 , gong1 wu4 yuan2/bu4/neng2/zuo4/sheng1 yi5 , suo2 yi3/dian4/shi4/yong4/ta1/ai4 ren5/de5/ming2 zi5/kai1/de5 .",
+          "de": "Obwohl der Raum klein ist, ist die Miete nicht billig. Und weil Beamte nach den Vorschriften kein Geschäft führen dürfen, läuft das Café auf den Namen ihres Mannes.",
+          "lit": "Obwohl das Haus nicht groß ist, ist die Miete auch nicht billig. Laut Vorschrift dürfen Beamte keine Geschäfte machen, darum ist der Laden mit dem Namen ihres Mannes eröffnet."
+        },
+        {
+          "id": "h6-pc05-17",
+          "who": "jj",
+          "zh": "对，我只是去帮忙的，也没有工资。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "只是|zhi3 shi4",
+            "去|qu4",
+            "帮忙|bang1 mang2",
+            "的|de5",
+            "也|ye3",
+            "没有|mei2 you3",
+            "工资|gong1 zi1"
+          ],
+          "spoken": "dui4 , wo2/zhi3 shi4/qu4/bang1 mang2/de5 , ye3/mei2 you3/gong1 zi1 .",
+          "de": "Genau, ich helfe dort nur mit, und Lohn bekomme ich auch keinen.",
+          "lit": "Richtig, ich gehe nur zum Helfen hin, auch ohne Lohn."
+        },
+        {
+          "id": "h6-pc05-18",
+          "who": "xinyi",
+          "zh": "家里人支持你吗？",
+          "words": [
+            "家|jia1",
+            "里|li3",
+            "人|ren2",
+            "支持|zhi1 chi2",
+            "你|ni3",
+            "吗|ma5"
+          ],
+          "spoken": "jia1/li5/ren2/zhi1 chi2/ni3/ma5 ?",
+          "de": "Unterstützt dich deine Familie?",
+          "lit": "Unterstützen dich die Leute in der Familie?"
+        },
+        {
+          "id": "h6-pc05-19",
+          "who": "jj",
+          "zh": "一开始大家都很吃惊。爸爸什么也没说，可是第二天早上，他给了我一张纸，上面写着开店要准备的东西。",
+          "words": [
+            "一|yi1",
+            "开始|kai1 shi3",
+            "大家|da4 jia1",
+            "都|dou1",
+            "很|hen3",
+            "吃惊|chi1 jing1",
+            "爸爸|ba4 ba5",
+            "什么|shen2 me5",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1",
+            "可是|ke3 shi4",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "他|ta1",
+            "给|gei3",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "张|zhang1",
+            "纸|zhi3",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "着|zhe5",
+            "开|kai1",
+            "店|dian4",
+            "要|yao4",
+            "准备|zhun3 bei4",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "yi4/kai1 shi3/da4 jia1/dou1/hen3/chi1 jing1 . ba4 ba5/shen2 me5/ye3/mei2/shuo1 , ke3 shi4/di4/er4/tian1/zao3 shang5 , ta1/gei3/le5/wo3/yi4/zhang1/zhi3 , shang4 mian5/xie3/zhe5/kai1/dian4/yao4/zhun3 bei4/de5/dong1 xi5 .",
+          "de": "Am Anfang waren alle sehr überrascht. Papa hat gar nichts gesagt, aber am nächsten Morgen hat er mir einen Zettel gegeben, auf dem stand, was man zum Eröffnen vorbereiten muss.",
+          "lit": "Am Anfang waren alle sehr erstaunt. Papa hat nichts gesagt, aber am nächsten Morgen hat er mir ein Blatt Papier gegeben, darauf stand geschrieben, was man für das Eröffnen eines Ladens vorbereiten muss."
+        },
+        {
+          "id": "h6-pc05-20",
+          "who": "haoran",
+          "zh": "我爸爸不太会表达，可是他用自己的办法支持了姐姐。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "不|bu4",
+            "太|tai4",
+            "会|hui4",
+            "表达|biao3 da2",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "用|yong4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "办法|ban4 fa3",
+            "支持|zhi1 chi2",
+            "了|le5",
+            "姐姐|jie3 jie5"
+          ],
+          "spoken": "wo3/ba4 ba5/bu2/tai4/hui4/biao3 da2 , ke3 shi4/ta1/yong4/zi4 ji3/de5/ban4 fa3/zhi1 chi2/le5/jie3 jie5 .",
+          "de": "Unser Vater ist nicht gut darin, Gefühle zu zeigen, aber er hat meine Schwester auf seine Art unterstützt.",
+          "lit": "Mein Vater kann sich nicht so gut ausdrücken, aber er hat die ältere Schwester mit seiner eigenen Methode unterstützt."
+        },
+        {
+          "id": "h6-pc05-21",
+          "who": "xinyi",
+          "zh": "听说昨天全家人都去店里品尝了？",
+          "words": [
+            "听说|ting1 shuo1",
+            "昨天|zuo2 tian1",
+            "全|quan2",
+            "家人|jia1 ren2",
+            "都|dou1",
+            "去|qu4",
+            "店|dian4",
+            "里|li3",
+            "品尝|pin3 chang2",
+            "了|le5"
+          ],
+          "spoken": "ting1 shuo1/zuo2 tian1/quan2/jia1 ren2/dou1/qu4/dian4/li5/pin3 chang2/le5 ?",
+          "de": "Ich habe gehört, gestern war die ganze Familie zum Probieren im Café?",
+          "lit": "Ich habe gehört, gestern ist die ganze Familie in den Laden gegangen, um zu probieren?"
+        },
+        {
+          "id": "h6-pc05-22",
+          "who": "haoran",
+          "zh": "对！我们家姥爷的味觉最好，他说咖啡有一点儿酸，不苦。",
+          "words": [
+            "对|dui4",
+            "我们|wo3 men5",
+            "家|jia1",
+            "姥爷|lao3 ye5",
+            "的|de5",
+            "味觉|wei4 jue2",
+            "最好|zui4 hao3",
+            "他|ta1",
+            "说|shuo1",
+            "咖啡|ka1 fei1",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "酸|suan1",
+            "不|bu4",
+            "苦|ku3"
+          ],
+          "spoken": "dui4 ! wo3 men5/jia1/lao3 ye5/de5/wei4 jue2/zui4 hao3 , ta1/shuo1/ka1 fei1/you3/yi4 dian3 r5/suan1 , bu4/ku3 .",
+          "de": "Ja! Opa hat in unserer Familie den besten Geschmackssinn. Er fand den Kaffee ein bisschen sauer, aber nicht bitter.",
+          "lit": "Ja! Der Opa unserer Familie hat den besten Geschmackssinn, er sagt, der Kaffee ist ein bisschen sauer, nicht bitter."
+        },
+        {
+          "id": "h6-pc05-23",
+          "who": "jj",
+          "zh": "浩然吃了两碗炸酱面，还把丽娜做的苹果蛋糕吃了最后一块。",
+          "words": [
+            "浩然|hao4 ran2",
+            "吃|chi1",
+            "了|le5",
+            "两|liang3",
+            "碗|wan3",
+            "炸|zha2",
+            "酱|jiang4",
+            "面|mian4",
+            "还|hai2",
+            "把|ba3",
+            "丽娜|li4 na4",
+            "做|zuo4",
+            "的|de5",
+            "苹果|ping2 guo3",
+            "蛋糕|dan4 gao1",
+            "吃|chi1",
+            "了|le5",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "块|kuai4"
+          ],
+          "spoken": "hao4 ran2/chi1/le5/liang2/wan3/zha2/jiang4/mian4 , hai2/ba3/li4 na4/zuo4/de5/ping2 guo3/dan4 gao1/chi1/le5/zui4 hou4/yi2/kuai4 .",
+          "de": "Haoran hat zwei Schalen Zhajiang-Nudeln gegessen und auch noch das letzte Stück von Lenas Apfelkuchen.",
+          "lit": "Haoran hat zwei Schalen Nudeln mit Soße gegessen und außerdem vom Apfelkuchen, den Lena gemacht hat, das letzte Stück gegessen."
+        },
+        {
+          "id": "h6-pc05-24",
+          "who": "haoran",
+          "zh": "那是品尝！不吃，怎么知道口感好不好？",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "品尝|pin3 chang2",
+            "不|bu4",
+            "吃|chi1",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "口感|kou3 gan3",
+            "好|hao3",
+            "不|bu4",
+            "好|hao3"
+          ],
+          "spoken": "na4/shi4/pin3 chang2 ! bu4/chi1 , zen3 me5/zhi1 dao4/kou2 gan2/hao3/bu5/hao3 ?",
+          "de": "Das war doch Probieren! Wie soll ich sonst wissen, ob er sich im Mund gut anfühlt?",
+          "lit": "Das ist Probieren! Wenn man nicht isst, wie weiß man, ob die Konsistenz gut ist oder nicht?"
+        },
+        {
+          "id": "h6-pc05-25",
+          "who": "xinyi",
+          "zh": "又有一位听众问：开咖啡店，最重要的是什么？",
+          "words": [
+            "又|you4",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "问|wen4",
+            "开|kai1",
+            "咖啡|ka1 fei1",
+            "店|dian4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "you4/you3/yi2/wei4/ting1 zhong4/wen4 : kai1/ka1 fei1/dian4 , zui4/zhong4 yao4/de5/shi4/shen2 me5 ?",
+          "de": "Noch eine Hörerin fragt: Was ist das Wichtigste, wenn man ein Café aufmacht?",
+          "lit": "Wieder fragt eine Hörerin: Ein Café eröffnen, was ist das Wichtigste?"
+        },
+        {
+          "id": "h6-pc05-26",
+          "who": "jj",
+          "zh": "咖啡当然要好，可是氛围也至关重要。我希望客人一进门，就像回到了自己家。",
+          "words": [
+            "咖啡|ka1 fei1",
+            "当然|dang1 ran2",
+            "要|yao4",
+            "好|hao3",
+            "可是|ke3 shi4",
+            "氛围|fen1 wei2",
+            "也|ye3",
+            "至关重要|zhi4 guan1 zhong4 yao4",
+            "我|wo3",
+            "希望|xi1 wang4",
+            "客人|ke4 ren2",
+            "一|yi1",
+            "进|jin4",
+            "门|men2",
+            "就|jiu4",
+            "像|xiang4",
+            "回|hui2",
+            "到|dao4",
+            "了|le5",
+            "自己|zi4 ji3",
+            "家|jia1"
+          ],
+          "spoken": "ka1 fei1/dang1 ran2/yao4/hao3 , ke3 shi4/fen1 wei2/ye3/zhi4 guan1 zhong4 yao4 . wo3/xi1 wang4/ke4 ren2/yi2/jin4/men2 , jiu4/xiang4/hui2/dao4/le5/zi4 ji3/jia1 .",
+          "de": "Der Kaffee muss natürlich gut sein, aber die Atmosphäre ist genauso entscheidend. Ich wünsche mir, dass sich die Gäste gleich an der Tür wie zu Hause fühlen.",
+          "lit": "Kaffee muss natürlich gut sein, aber die Atmosphäre ist auch äußerst wichtig. Ich hoffe, sobald die Gäste zur Tür hereinkommen, ist es, als wären sie zu sich nach Hause zurückgekommen."
+        },
+        {
+          "id": "h6-pc05-27",
+          "who": "haoran",
+          "zh": "此外，价格不能太贵。一杯咖啡二十五块，自己带杯子来，还便宜两块。",
+          "words": [
+            "此外|ci3 wai4",
+            "价格|jia4 ge2",
+            "不|bu4",
+            "能|neng2",
+            "太|tai4",
+            "贵|gui4",
+            "一|yi1",
+            "杯|bei1",
+            "咖啡|ka1 fei1",
+            "二|er4",
+            "十|shi2",
+            "五|wu3",
+            "块|kuai4",
+            "自己|zi4 ji3",
+            "带|dai4",
+            "杯子|bei1 zi5",
+            "来|lai2",
+            "还|hai2",
+            "便宜|pian2 yi5",
+            "两|liang3",
+            "块|kuai4"
+          ],
+          "spoken": "ci3 wai4 , jia4 ge2/bu4/neng2/tai4/gui4 . yi4/bei1/ka1 fei1/er4/shi2/wu3/kuai4 , zi4 ji3/dai4/bei1 zi5/lai2 , hai2/pian2 yi5/liang3/kuai4 .",
+          "de": "Außerdem darf es nicht zu teuer sein. Eine Tasse Kaffee kostet fünfundzwanzig Yuan, und wer seinen eigenen Becher mitbringt, zahlt zwei Yuan weniger.",
+          "lit": "Außerdem darf der Preis nicht zu teuer sein. Eine Tasse Kaffee fünfundzwanzig Kuai, wer selbst einen Becher mitbringt, ist noch zwei Kuai billiger."
+        },
+        {
+          "id": "h6-pc05-28",
+          "who": "xinyi",
+          "zh": "最后一个问题：你现在觉得，自己是勇敢，还是傻？",
+          "words": [
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "现在|xian4 zai4",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "是|shi4",
+            "勇敢|yong3 gan3",
+            "还是|hai2 shi5",
+            "傻|sha3"
+          ],
+          "spoken": "zui4 hou4/yi2/ge5/wen4 ti2 : ni3/xian4 zai4/jue2 de5 , zi4 ji3/shi4/yong2 gan3 , hai2 shi5/sha3 ?",
+          "de": "Letzte Frage: Was meinst du jetzt, bist du mutig oder dumm?",
+          "lit": "Letzte Frage: Findest du jetzt, du bist mutig oder dumm?"
+        },
+        {
+          "id": "h6-pc05-29",
+          "who": "jj",
+          "zh": "也许一年以后，我会说自己太傻了。可是今天，我觉得自己很勇敢。",
+          "words": [
+            "也许|ye3 xu3",
+            "一|yi1",
+            "年|nian2",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "会|hui4",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "太|tai4",
+            "傻|sha3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "很|hen3",
+            "勇敢|yong3 gan3"
+          ],
+          "spoken": "ye2 xu3/yi4/nian2/yi3 hou4 , wo3/hui4/shuo1/zi4 ji3/tai4/sha3/le5 . ke3 shi4/jin1 tian1 , wo3/jue2 de5/zi4 ji2/hen2/yong2 gan3 .",
+          "de": "Vielleicht sage ich in einem Jahr, dass ich zu dumm war. Heute jedenfalls finde ich mich sehr mutig.",
+          "lit": "Vielleicht werde ich nach einem Jahr sagen, ich war zu dumm. Aber heute finde ich mich sehr mutig."
+        },
+        {
+          "id": "h6-pc05-30",
+          "who": "haoran",
+          "zh": "好！明天上午十点开业，店在胡同旁边的一条小路上，叫猫画咖啡。欢迎大家来！",
+          "words": [
+            "好|hao3",
+            "明天|ming2 tian1",
+            "上午|shang4 wu3",
+            "十|shi2",
+            "点|dian3",
+            "开业|kai1 ye4",
+            "店|dian4",
+            "在|zai4",
+            "胡同|hu2 tong4",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "一|yi1",
+            "条|tiao2",
+            "小|xiao3",
+            "路上|lu4 shang5",
+            "叫|jiao4",
+            "猫|mao1",
+            "画|hua4",
+            "咖啡|ka1 fei1",
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "来|lai2"
+          ],
+          "spoken": "hao3 ! ming2 tian1/shang4 wu3/shi2/dian3/kai1 ye4 , dian4/zai4/hu2 tong4/pang2 bian1/de5/yi4/tiao2/xiao3/lu4 shang5 , jiao4/mao1/hua4/ka1 fei1 . huan1 ying2/da4 jia1/lai2 !",
+          "de": "Gut! Morgen um zehn Uhr wird eröffnet. Das Café liegt in einer kleinen Gasse neben dem Hutong und heißt „Café Katzenbild“. Kommt alle vorbei!",
+          "lit": "Gut! Morgen Vormittag um zehn Uhr ist Eröffnung, der Laden ist auf einem kleinen Weg neben dem Hutong und heißt Katzenbild-Kaffee. Alle sind willkommen!"
+        },
+        {
+          "id": "h6-pc05-31",
+          "who": "xinyi",
+          "zh": "丽娜让我告诉你：她要做第一个客人，明天一大早就去门口等。",
+          "words": [
+            "丽娜|li4 na4",
+            "让|rang4",
+            "我|wo3",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "她|ta1",
+            "要|yao4",
+            "做|zuo4",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "客人|ke4 ren2",
+            "明天|ming2 tian1",
+            "一|yi1",
+            "大|da4",
+            "早|zao3",
+            "就|jiu4",
+            "去|qu4",
+            "门口|men2 kou3",
+            "等|deng3"
+          ],
+          "spoken": "li4 na4/rang4/wo3/gao4 su5/ni3 : ta1/yao4/zuo4/di4/yi1/ge5/ke4 ren2 , ming2 tian1/yi2/da4/zao3/jiu4/qu4/men2 kou2/deng3 .",
+          "de": "Lena lässt dir ausrichten: Sie will die erste Kundin sein und morgen ganz früh vor der Tür warten.",
+          "lit": "Lena lässt mich dir sagen: Sie will der erste Gast sein, morgen früh am Morgen geht sie gleich an den Eingang warten."
+        },
+        {
+          "id": "h6-pc05-32",
+          "who": "jj",
+          "zh": "十点才开门呢，不用那么早！",
+          "words": [
+            "十|shi2",
+            "点|dian3",
+            "才|cai2",
+            "开|kai1",
+            "门|men2",
+            "呢|ne5",
+            "不用|bu2 yong4",
+            "那么|na4 me5",
+            "早|zao3"
+          ],
+          "spoken": "shi2/dian3/cai2/kai1/men2/ne5 , bu2 yong4/na4 me5/zao3 !",
+          "de": "Wir machen doch erst um zehn auf, so früh muss sie nicht kommen!",
+          "lit": "Erst um zehn Uhr wird die Tür geöffnet, es braucht nicht so früh!"
+        },
+        {
+          "id": "h6-pc05-33",
+          "who": "xinyi",
+          "zh": "好，今天就到这儿。谢谢收听，我们明天店里见！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "谢谢|xie4 xie5",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "明天|ming2 tian1",
+            "店|dian4",
+            "里|li3",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . xie4 xie5/shou1 ting1 , wo3 men5/ming2 tian1/dian4/li5/jian4 !",
+          "de": "Gut, das war es für heute. Danke fürs Zuhören, wir sehen uns morgen im Café!",
+          "lit": "Gut, heute bis hierher. Danke fürs Zuhören, wir sehen uns morgen im Laden!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist die Schwester nervös?",
+          "options": [
+            "Sie ist zum ersten Mal in einem Podcast.",
+            "Ihr Café macht schon heute auf.",
+            "Sie hat ihre Stelle gekündigt."
+          ],
+          "answer": 0,
+          "at": "h6-pc05-03"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc05-05",
+          "q": {
+            "id": "h6-pc05-q1",
+            "zh": "姐姐辞职了吗？",
+            "words": [
+              "姐姐|jie3 jie5",
+              "辞职|ci2 zhi2",
+              "了|le5",
+              "吗|ma5"
+            ],
+            "spoken": "jie3 jie5/ci2 zhi2/le5/ma5 ?",
+            "de": "Hat die Schwester gekündigt?"
+          },
+          "options": [
+            {
+              "id": "h6-pc05-q1a",
+              "zh": "没有，她只是休假一年。",
+              "words": [
+                "没有|mei2 you3",
+                "她|ta1",
+                "只是|zhi3 shi4",
+                "休假|xiu1 jia4",
+                "一|yi1",
+                "年|nian2"
+              ],
+              "spoken": "mei2 you3 , ta1/zhi3 shi4/xiu1 jia4/yi4/nian2 .",
+              "de": "Nein, sie nimmt nur ein Jahr frei."
+            },
+            {
+              "id": "h6-pc05-q1b",
+              "zh": "辞职了，她不想再当公务员了。",
+              "words": [
+                "辞职|ci2 zhi2",
+                "了|le5",
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "再|zai4",
+                "当|dang1",
+                "公务员|gong1 wu4 yuan2",
+                "了|le5"
+              ],
+              "spoken": "ci2 zhi2/le5 , ta1/bu4/xiang3/zai4/dang1/gong1 wu4 yuan2/le5 .",
+              "de": "Ja, sie will keine Beamtin mehr sein."
+            },
+            {
+              "id": "h6-pc05-q1c",
+              "zh": "没有，她每天下班以后去店里。",
+              "words": [
+                "没有|mei2 you3",
+                "她|ta1",
+                "每|mei3",
+                "天|tian1",
+                "下班|xia4 ban1",
+                "以后|yi3 hou4",
+                "去|qu4",
+                "店|dian4",
+                "里|li3"
+              ],
+              "spoken": "mei2 you3 , ta1/mei3/tian1/xia4 ban1/yi3 hou4/qu4/dian4/li5 .",
+              "de": "Nein, sie geht jeden Tag nach der Arbeit ins Café."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat die Schwester letzten Winter oft gemacht?",
+          "options": [
+            "Sie hat nachts schlecht geschlafen und nachgedacht.",
+            "Sie hat Kaffee aus Yunnan getrunken.",
+            "Sie ist jeden Abend ins Café gegangen."
+          ],
+          "answer": 0,
+          "at": "h6-pc05-08"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc05-10",
+          "at": "h6-pc05-11",
+          "q": {
+            "id": "h6-pc05-q2",
+            "zh": "第一位听众为什么觉得放弃工作不好？",
+            "words": [
+              "第|di4",
+              "一|yi1",
+              "位|wei4",
+              "听众|ting1 zhong4",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "放弃|fang4 qi4",
+              "工作|gong1 zuo4",
+              "不|bu4",
+              "好|hao3"
+            ],
+            "spoken": "di4/yi1/wei4/ting1 zhong4/wei4 shen2 me5/jue2 de5/fang4 qi4/gong1 zuo4/bu4/hao3 ?",
+            "de": "Warum findet der erste Hörer es nicht gut, die Stelle aufzugeben?"
+          },
+          "options": [
+            {
+              "id": "h6-pc05-q2a",
+              "zh": "因为公务员的工作很稳定，开店风险太大。",
+              "words": [
+                "因为|yin1 wei4",
+                "公务员|gong1 wu4 yuan2",
+                "的|de5",
+                "工作|gong1 zuo4",
+                "很|hen3",
+                "稳定|wen3 ding4",
+                "开|kai1",
+                "店|dian4",
+                "风险|feng1 xian3",
+                "太|tai4",
+                "大|da4"
+              ],
+              "spoken": "yin1 wei4/gong1 wu4 yuan2/de5/gong1 zuo4/hen2/wen3 ding4 , kai1/dian4/feng1 xian3/tai4/da4 .",
+              "de": "Weil eine Beamtenstelle sicher ist und ein Geschäft zu riskant."
+            },
+            {
+              "id": "h6-pc05-q2b",
+              "zh": "因为咖啡店的房租太便宜了。",
+              "words": [
+                "因为|yin1 wei4",
+                "咖啡|ka1 fei1",
+                "店|dian4",
+                "的|de5",
+                "房租|fang2 zu1",
+                "太|tai4",
+                "便宜|pian2 yi5",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ka1 fei1/dian4/de5/fang2 zu1/tai4/pian2 yi5/le5 .",
+              "de": "Weil die Miete für das Café zu billig ist."
+            },
+            {
+              "id": "h6-pc05-q2c",
+              "zh": "因为人只活一次。",
+              "words": [
+                "因为|yin1 wei4",
+                "人|ren2",
+                "只|zhi3",
+                "活|huo2",
+                "一|yi1",
+                "次|ci4"
+              ],
+              "spoken": "yin1 wei4/ren2/zhi3/huo2/yi2/ci4 .",
+              "de": "Weil man nur einmal lebt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was meint die zweite Hörerin?",
+          "options": [
+            "Man lebt nur einmal, man soll tun, was man liebt.",
+            "Ein Café macht schnell wieder zu.",
+            "Beamte dürfen kein Geschäft führen."
+          ],
+          "answer": 0,
+          "at": "h6-pc05-13"
+        },
+        {
+          "q": "Warum läuft das Café auf den Namen ihres Mannes?",
+          "options": [
+            "Beamte dürfen kein Geschäft führen.",
+            "Ihr Mann hat mehr Geld.",
+            "Haoran wollte es so."
+          ],
+          "answer": 0,
+          "at": "h6-pc05-16"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc05-18",
+          "at": "h6-pc05-20",
+          "q": {
+            "id": "h6-pc05-q3",
+            "zh": "爸爸是怎么支持姐姐的？",
+            "words": [
+              "爸爸|ba4 ba5",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "支持|zhi1 chi2",
+              "姐姐|jie3 jie5",
+              "的|de5"
+            ],
+            "spoken": "ba4 ba5/shi4/zen3 me5/zhi1 chi2/jie3 jie5/de5 ?",
+            "de": "Wie hat der Vater die Schwester unterstützt?"
+          },
+          "options": [
+            {
+              "id": "h6-pc05-q3a",
+              "zh": "他什么也没说，第二天给了她一张纸，上面写着开店要准备的东西。",
+              "words": [
+                "他|ta1",
+                "什么|shen2 me5",
+                "也|ye3",
+                "没|mei2",
+                "说|shuo1",
+                "第|di4",
+                "二|er4",
+                "天|tian1",
+                "给|gei3",
+                "了|le5",
+                "她|ta1",
+                "一|yi1",
+                "张|zhang1",
+                "纸|zhi3",
+                "上面|shang4 mian4",
+                "写|xie3",
+                "着|zhe5",
+                "开|kai1",
+                "店|dian4",
+                "要|yao4",
+                "准备|zhun3 bei4",
+                "的|de5",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "ta1/shen2 me5/ye3/mei2/shuo1 , di4/er4/tian1/gei3/le5/ta1/yi4/zhang1/zhi3 , shang4 mian5/xie3/zhe5/kai1/dian4/yao4/zhun3 bei4/de5/dong1 xi5 .",
+              "de": "Er hat nichts gesagt und ihr am nächsten Tag einen Zettel gegeben, auf dem stand, was sie zum Eröffnen braucht."
+            },
+            {
+              "id": "h6-pc05-q3b",
+              "zh": "他说了很多好听的，还给了她很多钱，让她别担心。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "好听|hao3 ting1",
+                "的|de5",
+                "还|hai2",
+                "给|gei3",
+                "了|le5",
+                "她|ta1",
+                "很|hen3",
+                "多|duo1",
+                "钱|qian2",
+                "让|rang4",
+                "她|ta1",
+                "别|bie2",
+                "担心|dan1 xin1"
+              ],
+              "spoken": "ta1/shuo1/le5/hen3/duo1/hao3 ting1/de5 , hai2/gei3/le5/ta1/hen3/duo1/qian2 , rang4/ta1/bie2/dan1 xin1 .",
+              "de": "Er hat ihr viel Nettes gesagt und ihr dazu viel Geld gegeben, damit sie sich keine Sorgen macht."
+            },
+            {
+              "id": "h6-pc05-q3c",
+              "zh": "他每天开车送她去店里，晚上再接她回家。",
+              "words": [
+                "他|ta1",
+                "每|mei3",
+                "天|tian1",
+                "开车|kai1 che1",
+                "送|song4",
+                "她|ta1",
+                "去|qu4",
+                "店|dian4",
+                "里|li3",
+                "晚上|wan3 shang5",
+                "再|zai4",
+                "接|jie1",
+                "她|ta1",
+                "回|hui2",
+                "家|jia1"
+              ],
+              "spoken": "ta1/mei3/tian1/kai1 che1/song4/ta1/qu4/dian4/li5 , wan3 shang5/zai4/jie1/ta1/hui2/jia1 .",
+              "de": "Er fährt sie jeden Tag ins Café und holt sie abends wieder ab."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-pc05-24"
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc05-26",
+          "gap": 5,
+          "wrong": [
+            "轮子|lun2 zi5",
+            "灯笼|deng1 long5"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc05-27",
+          "q": {
+            "id": "h6-pc05-q4",
+            "zh": "自己带杯子来，一杯咖啡多少钱？",
+            "words": [
+              "自己|zi4 ji3",
+              "带|dai4",
+              "杯子|bei1 zi5",
+              "来|lai2",
+              "一|yi1",
+              "杯|bei1",
+              "咖啡|ka1 fei1",
+              "多少|duo1 shao5",
+              "钱|qian2"
+            ],
+            "spoken": "zi4 ji3/dai4/bei1 zi5/lai2 , yi4/bei1/ka1 fei1/duo1 shao5/qian2 ?",
+            "de": "Was kostet eine Tasse Kaffee, wenn man seinen eigenen Becher mitbringt?"
+          },
+          "options": [
+            {
+              "id": "h6-pc05-q4a",
+              "zh": "二十三块。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "三|san1",
+                "块|kuai4"
+              ],
+              "spoken": "er4/shi2/san1/kuai4 .",
+              "de": "Dreiundzwanzig Yuan."
+            },
+            {
+              "id": "h6-pc05-q4b",
+              "zh": "二十五块。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "五|wu3",
+                "块|kuai4"
+              ],
+              "spoken": "er4/shi2/wu3/kuai4 .",
+              "de": "Fünfundzwanzig Yuan."
+            },
+            {
+              "id": "h6-pc05-q4c",
+              "zh": "二十七块。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "七|qi1",
+                "块|kuai4"
+              ],
+              "spoken": "er4/shi2/qi1/kuai4 .",
+              "de": "Siebenundzwanzig Yuan."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann macht das Café morgen auf?",
+          "options": [
+            "um zehn Uhr",
+            "um sieben Uhr",
+            "am Abend"
+          ],
+          "answer": 0,
+          "at": "h6-pc05-32",
+          "from": "h6-pc05-30"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "稳定|wen3 ding4",
+            "风险|feng1 xian3",
+            "后悔|hou4 hui3",
+            "支持|zhi1 chi2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

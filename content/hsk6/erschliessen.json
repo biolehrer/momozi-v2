@@ -144,6 +144,55 @@
         "农民|nong2 min2",
         "人民|ren2 min2"
       ]
+    },
+    "事后|shi4 hou4": {
+      "wrong": [
+        "事情|shi4 qing5",
+        "后天|hou4 tian1",
+        "最后|zui4 hou4"
+      ]
+    },
+    "用餐|yong4 can1": {
+      "wrong": [
+        "餐厅|can1 ting1",
+        "使用|shi3 yong4",
+        "早餐|zao3 can1"
+      ]
+    },
+    "产地|chan3 di4": {
+      "wrong": [
+        "产品|chan3 pin3",
+        "地点|di4 dian3",
+        "特产|te4 chan3"
+      ]
+    },
+    "常温|chang2 wen1": {
+      "wrong": [
+        "气温|qi4 wen1",
+        "平常|ping2 chang2",
+        "温暖|wen1 nuan3"
+      ]
+    },
+    "口感|kou3 gan3": {
+      "wrong": [
+        "感觉|gan3 jue2",
+        "口袋|kou3 dai5",
+        "感动|gan3 dong4"
+      ]
+    },
+    "汤圆|tang1 yuan2": {
+      "wrong": [
+        "汤|tang1",
+        "圆|yuan2",
+        "饺子|jiao3 zi5"
+      ]
+    },
+    "全程|quan2 cheng2": {
+      "wrong": [
+        "全部|quan2 bu4",
+        "过程|guo4 cheng2",
+        "安全|an1 quan2"
+      ]
     }
   }
 }

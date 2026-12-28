@@ -4098,6 +4098,1064 @@
       }
     },
     {
+      "id": "h6-st05",
+      "title": "Der erste Gast",
+      "scene": "Am Morgen der Eröffnung ist Lena viel zu früh am Café. Doch jemand ist schon vor ihr da.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st05-01",
+          "zh": "元宵节那天早上，丽娜七点就起床了。",
+          "words": [
+            "元宵|yuan2 xiao1",
+            "节|jie2",
+            "那|na4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "丽娜|li4 na4",
+            "七|qi1",
+            "点|dian3",
+            "就|jiu4",
+            "起床|qi3 chuang2",
+            "了|le5"
+          ],
+          "spoken": "yuan2 xiao1/jie2/na4/tian1/zao3 shang5 , li4 na4/qi1/dian3/jiu4/qi3 chuang2/le5 .",
+          "de": "Am Morgen des Laternenfests steht Lena schon um sieben auf.",
+          "lit": "Am Morgen jenes Laternenfests ist Lena schon um sieben Uhr aufgestanden."
+        },
+        {
+          "id": "h6-st05-02",
+          "zh": "她答应过姐姐，要做猫画咖啡的第一个客人。",
+          "words": [
+            "她|ta1",
+            "答应|da1 ying5",
+            "过|guo5",
+            "姐姐|jie3 jie5",
+            "要|yao4",
+            "做|zuo4",
+            "猫|mao1",
+            "画|hua4",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "ta1/da1 ying5/guo5/jie3 jie5 , yao4/zuo4/mao1/hua4/ka1 fei1/de5/di4/yi1/ge5/ke4 ren2 .",
+          "de": "Sie hat der Schwester versprochen, die erste Kundin im Café Katzenbild zu sein.",
+          "lit": "Sie hat der älteren Schwester zugesagt, der erste Gast von Katzenbild-Kaffee zu werden."
+        },
+        {
+          "id": "h6-st05-03",
+          "zh": "店十点才开门，可是她怕别人比她早，七点半就到了门口。",
+          "words": [
+            "店|dian4",
+            "十|shi2",
+            "点|dian3",
+            "才|cai2",
+            "开|kai1",
+            "门|men2",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "怕|pa4",
+            "别人|bie2 ren2",
+            "比|bi3",
+            "她|ta1",
+            "早|zao3",
+            "七|qi1",
+            "点|dian3",
+            "半|ban4",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5",
+            "门口|men2 kou3"
+          ],
+          "spoken": "dian4/shi2/dian3/cai2/kai1/men2 , ke3 shi4/ta1/pa4/bie2 ren2/bi3/ta1/zao3 , qi1/dian3/ban4/jiu4/dao4/le5/men2 kou3 .",
+          "de": "Das Café macht erst um zehn auf, aber aus Angst, jemand könnte früher da sein, steht sie schon um halb acht vor der Tür.",
+          "lit": "Der Laden öffnet erst um zehn Uhr, aber sie fürchtet, andere sind früher als sie, und ist schon um halb acht am Eingang angekommen."
+        },
+        {
+          "id": "h6-st05-04",
+          "zh": "她手里拿着一束花，是送给姐姐的。",
+          "words": [
+            "她|ta1",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "着|zhe5",
+            "一|yi1",
+            "束|shu4",
+            "花|hua1",
+            "是|shi4",
+            "送|song4",
+            "给|gei3",
+            "姐姐|jie3 jie5",
+            "的|de5"
+          ],
+          "spoken": "ta1/shou3/li5/na2/zhe5/yi2/shu4/hua1 , shi4/song4/gei2/jie3 jie5/de5 .",
+          "de": "In der Hand hält sie einen Blumenstrauß für die Schwester.",
+          "lit": "In ihrer Hand hält sie einen Strauß Blumen, der ist zum Schenken an die ältere Schwester."
+        },
+        {
+          "id": "h6-st05-05",
+          "zh": "胡同里还很安静，门锁着，店里黑黑的。",
+          "words": [
+            "胡同|hu2 tong4",
+            "里|li3",
+            "还|hai2",
+            "很|hen3",
+            "安静|an1 jing4",
+            "门|men2",
+            "锁|suo3",
+            "着|zhe5",
+            "店|dian4",
+            "里|li3",
+            "黑|hei1",
+            "黑|hei1",
+            "的|de5"
+          ],
+          "spoken": "hu2 tong4/li3/hai2/hen3/an1 jing4 , men2/suo3/zhe5 , dian4/li5/hei1/hei1/de5 .",
+          "de": "In der Gasse ist es noch still, die Tür ist abgeschlossen, drinnen ist es dunkel.",
+          "lit": "In der Gasse ist es noch sehr ruhig, die Tür ist verschlossen, im Laden ist es ganz dunkel."
+        },
+        {
+          "id": "h6-st05-06",
+          "zh": "天很冷，她一边等，一边又看了一遍浩然昨天半夜发来的消息：他的猫不见了。",
+          "words": [
+            "天|tian1",
+            "很|hen3",
+            "冷|leng3",
+            "她|ta1",
+            "一边|yi4 bian1",
+            "等|deng3",
+            "一边|yi4 bian1",
+            "又|you4",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "浩然|hao4 ran2",
+            "昨天|zuo2 tian1",
+            "半夜|ban4 ye4",
+            "发|fa1",
+            "来|lai2",
+            "的|de5",
+            "消息|xiao1 xi5",
+            "他|ta1",
+            "的|de5",
+            "猫|mao1",
+            "不见|bu2 jian4",
+            "了|le5"
+          ],
+          "spoken": "tian1/hen2/leng3 , ta1/yi4 bian1/deng3 , yi4 bian1/you4/kan4/le5/yi2/bian4/hao4 ran2/zuo2 tian1/ban4 ye4/fa1/lai2/de5/xiao1 xi5 : ta1/de5/mao1/bu2 jian4/le5 .",
+          "de": "Es ist kalt. Während sie wartet, liest sie noch einmal Haorans Nachricht von letzter Nacht: Seine Katze ist verschwunden.",
+          "lit": "Der Tag ist sehr kalt, sie wartet und schaut dabei noch einmal die Nachricht an, die Haoran gestern mitten in der Nacht geschickt hat: Seine Katze ist verschwunden."
+        },
+        {
+          "id": "h6-st05-07",
+          "para": true,
+          "zh": "星期二中午，浩然把猫带到了店里，因为欣怡想给它和它的画拍几张照片，开业的时候放在网上。",
+          "words": [
+            "星期|xing1 qi1",
+            "二|er4",
+            "中午|zhong1 wu3",
+            "浩然|hao4 ran2",
+            "把|ba3",
+            "猫|mao1",
+            "带|dai4",
+            "到|dao4",
+            "了|le5",
+            "店|dian4",
+            "里|li3",
+            "因为|yin1 wei4",
+            "欣怡|xin1 yi2",
+            "想|xiang3",
+            "给|gei3",
+            "它|ta1",
+            "和|he2",
+            "它|ta1",
+            "的|de5",
+            "画|hua4",
+            "拍|pai1",
+            "几|ji3",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "开业|kai1 ye4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "放|fang4",
+            "在|zai4",
+            "网上|wang3 shang5"
+          ],
+          "spoken": "xing1 qi1/er4/zhong1 wu3 , hao4 ran2/ba3/mao1/dai4/dao4/le5/dian4/li5 , yin1 wei4/xin1 yi2/xiang2/gei3/ta1/he2/ta1/de5/hua4/pai1/ji3/zhang1/zhao4 pian4 , kai1 ye4/de5/shi2 hou5/fang4/zai4/wang3 shang5 .",
+          "de": "Am Dienstagmittag hatte Haoran die Katze ins Café gebracht, weil Xinyi sie zusammen mit ihrem Bild fotografieren wollte, für die Eröffnung im Netz.",
+          "lit": "Dienstagmittag hat Haoran die Katze in den Laden gebracht, weil Xinyi ihr und ihrem Bild ein paar Fotos machen wollte, um sie bei der Eröffnung ins Netz zu stellen."
+        },
+        {
+          "id": "h6-st05-08",
+          "zh": "拍完照片，大家都在忙着摆桌子、挂灯笼，谁也没注意猫去了哪儿。",
+          "words": [
+            "拍|pai1",
+            "完|wan2",
+            "照片|zhao4 pian4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "在|zai4",
+            "忙|mang2",
+            "着|zhe5",
+            "摆|bai3",
+            "桌子|zhuo1 zi5",
+            "挂|gua4",
+            "灯笼|deng1 long5",
+            "谁|shei2",
+            "也|ye3",
+            "没|mei2",
+            "注意|zhu4 yi4",
+            "猫|mao1",
+            "去|qu4",
+            "了|le5",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "pai1/wan2/zhao4 pian4 , da4 jia1/dou1/zai4/mang2/zhe5/bai3/zhuo1 zi5 , gua4/deng1 long5 , shei2/ye3/mei2/zhu4 yi4/mao1/qu4/le5/na3 r5 .",
+          "de": "Nach den Fotos waren alle damit beschäftigt, Tische zu stellen und Laternen aufzuhängen, und niemand achtete darauf, wohin die Katze ging.",
+          "lit": "Nachdem die Fotos gemacht waren, waren alle damit beschäftigt, Tische aufzustellen und Laternen aufzuhängen, niemand hat bemerkt, wohin die Katze gegangen ist."
+        },
+        {
+          "id": "h6-st05-09",
+          "zh": "晚上录完播客，浩然来接它，可是把店里和胡同都找了一遍，也没找到。",
+          "words": [
+            "晚上|wan3 shang5",
+            "录|lu4",
+            "完|wan2",
+            "播客|bo1 ke4",
+            "浩然|hao4 ran2",
+            "来|lai2",
+            "接|jie1",
+            "它|ta1",
+            "可是|ke3 shi4",
+            "把|ba3",
+            "店|dian4",
+            "里|li3",
+            "和|he2",
+            "胡同|hu2 tong4",
+            "都|dou1",
+            "找|zhao3",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "也|ye3",
+            "没|mei2",
+            "找|zhao3",
+            "到|dao4"
+          ],
+          "spoken": "wan3 shang5/lu4/wan2/bo1 ke4 , hao4 ran2/lai2/jie1/ta1 , ke3 shi4/ba3/dian4/li5/he2/hu2 tong4/dou1/zhao3/le5/yi2/bian4 , ye3/mei2/zhao3/dao4 .",
+          "de": "Abends nach der Podcastaufnahme wollte Haoran sie abholen, aber er suchte das Café und die Gasse ab und fand sie nicht.",
+          "lit": "Abends, nachdem er den Podcast aufgenommen hatte, kam Haoran, um sie abzuholen, aber er hat den Laden und die Gasse einmal ganz durchsucht und sie nicht gefunden."
+        },
+        {
+          "id": "h6-st05-10",
+          "zh": "他和姐姐一直找到半夜，最后只好回家了。",
+          "words": [
+            "他|ta1",
+            "和|he2",
+            "姐姐|jie3 jie5",
+            "一直|yi4 zhi2",
+            "找|zhao3",
+            "到|dao4",
+            "半夜|ban4 ye4",
+            "最后|zui4 hou4",
+            "只好|zhi3 hao3",
+            "回|hui2",
+            "家|jia1",
+            "了|le5"
+          ],
+          "spoken": "ta1/he2/jie3 jie5/yi4 zhi2/zhao3/dao4/ban4 ye4 , zui4 hou4/zhi2 hao3/hui2/jia1/le5 .",
+          "de": "Er und die Schwester suchten bis Mitternacht und mussten schließlich nach Hause gehen.",
+          "lit": "Er und die ältere Schwester haben bis Mitternacht gesucht, zuletzt blieb ihnen nichts übrig, als nach Hause zu gehen."
+        },
+        {
+          "id": "h6-st05-11",
+          "para": true,
+          "zh": "丽娜想看看店里的灯笼，就把脸贴在了窗户的玻璃上。",
+          "words": [
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "看看|kan4 kan5",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "灯笼|deng1 long5",
+            "就|jiu4",
+            "把|ba3",
+            "脸|lian3",
+            "贴|tie1",
+            "在|zai4",
+            "了|le5",
+            "窗户|chuang1 hu5",
+            "的|de5",
+            "玻璃|bo1 li5",
+            "上|shang4"
+          ],
+          "spoken": "li4 na4/xiang3/kan4 kan5/dian4/li5/de5/deng1 long5 , jiu4/ba2/lian3/tie1/zai4/le5/chuang1 hu5/de5/bo1 li5/shang4 .",
+          "de": "Lena will sich die Laternen drinnen ansehen und drückt das Gesicht an die Fensterscheibe.",
+          "lit": "Lena möchte die Laternen im Laden ansehen und hat das Gesicht an das Glas des Fensters gelegt."
+        },
+        {
+          "id": "h6-st05-12",
+          "zh": "门旁边挂着那幅猫的画，画下面放着一把椅子。",
+          "words": [
+            "门|men2",
+            "旁边|pang2 bian1",
+            "挂|gua4",
+            "着|zhe5",
+            "那|na4",
+            "幅|fu2",
+            "猫|mao1",
+            "的|de5",
+            "画|hua4",
+            "画|hua4",
+            "下面|xia4 mian4",
+            "放|fang4",
+            "着|zhe5",
+            "一|yi1",
+            "把|ba3",
+            "椅子|yi3 zi5"
+          ],
+          "spoken": "men2/pang2 bian1/gua4/zhe5/na4/fu2/mao1/de5/hua4 , hua4/xia4 mian5/fang4/zhe5/yi4/ba2/yi3 zi5 .",
+          "de": "Neben der Tür hängt das Katzenbild, und darunter steht ein Stuhl.",
+          "lit": "Neben der Tür hängt jenes Bild der Katze, unter dem Bild steht ein Stuhl."
+        },
+        {
+          "id": "h6-st05-13",
+          "zh": "椅子上好像有一团东西，她以为是谁忘了拿走的帽子。",
+          "words": [
+            "椅子|yi3 zi5",
+            "上|shang4",
+            "好像|hao3 xiang4",
+            "有|you3",
+            "一|yi1",
+            "团|tuan2",
+            "东西|dong1 xi5",
+            "她|ta1",
+            "以为|yi3 wei2",
+            "是|shi4",
+            "谁|shei2",
+            "忘|wang4",
+            "了|le5",
+            "拿|na2",
+            "走|zou3",
+            "的|de5",
+            "帽子|mao4 zi5"
+          ],
+          "spoken": "yi3 zi5/shang5/hao3 xiang4/you3/yi4/tuan2/dong1 xi5 , ta1/yi3 wei2/shi4/shei2/wang4/le5/na2/zou3/de5/mao4 zi5 .",
+          "de": "Auf dem Stuhl liegt etwas Rundes; sie hält es für eine Mütze, die jemand vergessen hat.",
+          "lit": "Auf dem Stuhl scheint ein Klumpen Etwas zu sein, sie glaubt, es ist eine Mütze, die jemand vergessen hat mitzunehmen."
+        },
+        {
+          "id": "h6-st05-14",
+          "zh": "忽然，那个东西动了一下，抬起头来看着她。",
+          "words": [
+            "忽然|hu1 ran2",
+            "那个|na4 ge5",
+            "东西|dong1 xi5",
+            "动|dong4",
+            "了|le5",
+            "一下|yi2 xia4",
+            "抬|tai2",
+            "起|qi3",
+            "头|tou2",
+            "来|lai2",
+            "看|kan4",
+            "着|zhe5",
+            "她|ta1"
+          ],
+          "spoken": "hu1 ran2 , na4 ge5/dong1 xi5/dong4/le5/yi2 xia4 , tai2/qi3/tou2/lai2/kan4/zhe5/ta1 .",
+          "de": "Plötzlich bewegt es sich, hebt den Kopf und schaut sie an.",
+          "lit": "Plötzlich hat sich jenes Ding ein bisschen bewegt, den Kopf gehoben und sie angesehen."
+        },
+        {
+          "id": "h6-st05-15",
+          "zh": "是浩然的猫！它睡在自己的画下面，样子跟画里的它一样。",
+          "words": [
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "猫|mao1",
+            "它|ta1",
+            "睡|shui4",
+            "在|zai4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "画|hua4",
+            "下面|xia4 mian4",
+            "样子|yang4 zi5",
+            "跟|gen1",
+            "画|hua4",
+            "里|li3",
+            "的|de5",
+            "它|ta1",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "shi4/hao4 ran2/de5/mao1 ! ta1/shui4/zai4/zi4 ji3/de5/hua4/xia4 mian5 , yang4 zi5/gen1/hua4/li3/de5/ta1/yi2 yang4 .",
+          "de": "Es ist Haorans Katze! Sie schläft unter ihrem eigenen Bild, genau wie die Katze auf dem Bild.",
+          "lit": "Es ist Haorans Katze! Sie schläft unter ihrem eigenen Bild, ihr Aussehen ist gleich wie sie im Bild."
+        },
+        {
+          "id": "h6-st05-16",
+          "zh": "她敲了敲玻璃，猫看了她一眼，又把头放下，接着睡了。",
+          "words": [
+            "她|ta1",
+            "敲|qiao1",
+            "了|le5",
+            "敲|qiao1",
+            "玻璃|bo1 li5",
+            "猫|mao1",
+            "看|kan4",
+            "了|le5",
+            "她|ta1",
+            "一|yi1",
+            "眼|yan3",
+            "又|you4",
+            "把|ba3",
+            "头|tou2",
+            "放|fang4",
+            "下|xia4",
+            "接着|jie1 zhe5",
+            "睡|shui4",
+            "了|le5"
+          ],
+          "spoken": "ta1/qiao1/le5/qiao1/bo1 li5 , mao1/kan4/le5/ta1/yi4/yan3 , you4/ba3/tou2/fang4/xia4 , jie1 zhe5/shui4/le5 .",
+          "de": "Sie klopft an die Scheibe; die Katze sieht sie kurz an, legt den Kopf wieder hin und schläft weiter.",
+          "lit": "Sie hat ein paarmal an das Glas geklopft, die Katze hat sie einmal angesehen, den Kopf wieder hingelegt und weitergeschlafen."
+        },
+        {
+          "id": "h6-st05-17",
+          "para": true,
+          "zh": "丽娜马上给浩然打了电话。他四点就到了包子店，一听就高兴得叫了起来。",
+          "words": [
+            "丽娜|li4 na4",
+            "马上|ma3 shang4",
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "打|da3",
+            "了|le5",
+            "电话|dian4 hua4",
+            "他|ta1",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "一|yi1",
+            "听|ting1",
+            "就|jiu4",
+            "高兴|gao1 xing4",
+            "得|de5",
+            "叫|jiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "li4 na4/ma3 shang4/gei3/hao4 ran2/da3/le5/dian4 hua4 . ta1/si4/dian3/jiu4/dao4/le5/bao1 zi5/dian4 , yi4/ting1/jiu4/gao1 xing4/de5/jiao4/le5/qi3 lai5 .",
+          "de": "Lena ruft sofort Haoran an. Er ist schon seit vier im Baozi-Laden, und als er es hört, jubelt er laut.",
+          "lit": "Lena hat sofort Haoran angerufen. Er ist schon um vier im Baozi-Laden angekommen, sobald er es hört, ruft er vor Freude laut auf."
+        },
+        {
+          "id": "h6-st05-18",
+          "zh": "浩然说，他昨天晚上几乎没睡，现在马上给姐姐打电话。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "他|ta1",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "几乎|ji1 hu1",
+            "没|mei2",
+            "睡|shui4",
+            "现在|xian4 zai4",
+            "马上|ma3 shang4",
+            "给|gei3",
+            "姐姐|jie3 jie5",
+            "打电话|da3 dian4 hua4"
+          ],
+          "spoken": "hao4 ran2/shuo1 , ta1/zuo2 tian1/wan3 shang5/ji1 hu1/mei2/shui4 , xian4 zai4/ma3 shang4/gei2/jie3 jie5/da3 dian4 hua4 .",
+          "de": "Haoran sagt, er habe letzte Nacht kaum geschlafen, und er rufe sofort die Schwester an.",
+          "lit": "Haoran sagt, er hat gestern Nacht fast nicht geschlafen, jetzt ruft er sofort die ältere Schwester an."
+        },
+        {
+          "id": "h6-st05-19",
+          "zh": "原来，猫昨天下午躲在那辆旧木头车下面睡着了，晚上姐姐锁门的时候，它就被锁在了店里。",
+          "words": [
+            "原来|yuan2 lai2",
+            "猫|mao1",
+            "昨天|zuo2 tian1",
+            "下午|xia4 wu3",
+            "躲|duo3",
+            "在|zai4",
+            "那|na4",
+            "辆|liang4",
+            "旧|jiu4",
+            "木头|mu4 tou5",
+            "车|che1",
+            "下面|xia4 mian4",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5",
+            "晚上|wan3 shang5",
+            "姐姐|jie3 jie5",
+            "锁|suo3",
+            "门|men2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "它|ta1",
+            "就|jiu4",
+            "被|bei4",
+            "锁|suo3",
+            "在|zai4",
+            "了|le5",
+            "店|dian4",
+            "里|li3"
+          ],
+          "spoken": "yuan2 lai2 , mao1/zuo2 tian1/xia4 wu2/duo3/zai4/na4/liang4/jiu4/mu4 tou5/che1/xia4 mian5/shui4/zhao2/le5 , wan3 shang5/jie3 jie5/suo3/men2/de5/shi2 hou5 , ta1/jiu4/bei4/suo3/zai4/le5/dian4/li5 .",
+          "de": "Wie sich zeigt, hatte sich die Katze gestern Nachmittag unter dem alten Holzkarren versteckt und war eingeschlafen; als die Schwester abends abschloss, wurde sie im Café eingesperrt.",
+          "lit": "Eigentlich hat sich die Katze gestern Nachmittag unter jenem alten Holzwagen versteckt und ist eingeschlafen, als die Schwester abends die Tür abschloss, wurde sie im Laden eingeschlossen."
+        },
+        {
+          "id": "h6-st05-20",
+          "zh": "不到二十分钟，姐姐就拿着钥匙跑来了，眼睛还红红的。",
+          "words": [
+            "不|bu4",
+            "到|dao4",
+            "二|er4",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "姐姐|jie3 jie5",
+            "就|jiu4",
+            "拿|na2",
+            "着|zhe5",
+            "钥匙|yao4 shi5",
+            "跑|pao3",
+            "来|lai2",
+            "了|le5",
+            "眼睛|yan3 jing5",
+            "还|hai2",
+            "红|hong2",
+            "红|hong2",
+            "的|de5"
+          ],
+          "spoken": "bu2/dao4/er4/shi2/fen1 zhong1 , jie3 jie5/jiu4/na2/zhe5/yao4 shi5/pao3/lai2/le5 , yan3 jing5/hai2/hong2/hong2/de5 .",
+          "de": "Keine zwanzig Minuten später kommt die Schwester mit dem Schlüssel angerannt, die Augen noch ganz rot.",
+          "lit": "Nicht einmal zwanzig Minuten, und die Schwester kommt mit dem Schlüssel angerannt, die Augen sind noch ganz rot."
+        },
+        {
+          "id": "h6-st05-21",
+          "para": true,
+          "zh": "门一开，猫慢慢地走到丽娜的脚边，看了她一眼，好像在告诉她，它比她来得早。",
+          "words": [
+            "门|men2",
+            "一|yi1",
+            "开|kai1",
+            "猫|mao1",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "走|zou3",
+            "到|dao4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "脚|jiao3",
+            "边|bian1",
+            "看|kan4",
+            "了|le5",
+            "她|ta1",
+            "一|yi1",
+            "眼|yan3",
+            "好像|hao3 xiang4",
+            "在|zai4",
+            "告诉|gao4 su5",
+            "她|ta1",
+            "它|ta1",
+            "比|bi3",
+            "她|ta1",
+            "来|lai2",
+            "得|de5",
+            "早|zao3"
+          ],
+          "spoken": "men2/yi4/kai1 , mao1/man4/man4/de5/zou3/dao4/li4 na4/de5/jiao3/bian1 , kan4/le5/ta1/yi4/yan3 , hao3 xiang4/zai4/gao4 su5/ta1 , ta1/bi3/ta1/lai2/de5/zao3 .",
+          "de": "Kaum ist die Tür offen, geht die Katze langsam zu Lena, sieht sie kurz an, als wollte sie ihr sagen, dass sie früher da war.",
+          "lit": "Sobald die Tür offen ist, geht die Katze langsam an Lenas Füße, sieht sie einmal an, als würde sie ihr sagen, dass sie früher gekommen ist als sie."
+        },
+        {
+          "id": "h6-st05-22",
+          "zh": "姐姐笑了。她在门口的小黑板上写了两行字：第一位客人，猫；第二位客人，丽娜。",
+          "words": [
+            "姐姐|jie3 jie5",
+            "笑|xiao4",
+            "了|le5",
+            "她|ta1",
+            "在|zai4",
+            "门口|men2 kou3",
+            "的|de5",
+            "小|xiao3",
+            "黑板|hei1 ban3",
+            "上|shang4",
+            "写|xie3",
+            "了|le5",
+            "两|liang3",
+            "行|hang2",
+            "字|zi4",
+            "第|di4",
+            "一|yi1",
+            "位|wei4",
+            "客人|ke4 ren2",
+            "猫|mao1",
+            "第|di4",
+            "二|er4",
+            "位|wei4",
+            "客人|ke4 ren2",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "jie3 jie5/xiao4/le5 . ta1/zai4/men2 kou3/de5/xiao3/hei1 ban3/shang4/xie3/le5/liang3/hang2/zi4 : di4/yi1/wei4/ke4 ren2 , mao1 ; di4/er4/wei4/ke4 ren2 , li4 na4 .",
+          "de": "Die Schwester lacht. Auf die kleine Tafel neben der Tür schreibt sie zwei Zeilen: Erster Gast: die Katze. Zweiter Gast: Lena.",
+          "lit": "Die ältere Schwester hat gelacht. Sie hat auf die kleine Tafel am Eingang zwei Zeilen Zeichen geschrieben: erster Gast, Katze; zweiter Gast, Lena."
+        },
+        {
+          "id": "h6-st05-23",
+          "zh": "路过的邻居看了，都笑了起来。",
+          "words": [
+            "路过|lu4 guo4",
+            "的|de5",
+            "邻居|lin2 ju1",
+            "看|kan4",
+            "了|le5",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "lu4 guo4/de5/lin2 ju1/kan4/le5 , dou1/xiao4/le5/qi3 lai5 .",
+          "de": "Die Nachbarn, die vorbeikommen, lesen es und lachen alle.",
+          "lit": "Die vorbeigehenden Nachbarn haben es gesehen und alle angefangen zu lachen."
+        },
+        {
+          "id": "h6-st05-24",
+          "zh": "那天，聚集在画前的孩子们都抢着跟猫拍照，它成了店里最受欢迎的客人。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "聚集|ju4 ji2",
+            "在|zai4",
+            "画|hua4",
+            "前|qian2",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "都|dou1",
+            "抢|qiang3",
+            "着|zhe5",
+            "跟|gen1",
+            "猫|mao1",
+            "拍照|pai1 zhao4",
+            "它|ta1",
+            "成|cheng2",
+            "了|le5",
+            "店|dian4",
+            "里|li3",
+            "最|zui4",
+            "受|shou4",
+            "欢迎|huan1 ying2",
+            "的|de5",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "na4/tian1 , ju4 ji2/zai4/hua4/qian2/de5/hai2 zi5/men5/dou1/qiang3/zhe5/gen1/mao1/pai1 zhao4 , ta1/cheng2/le5/dian4/li5/zui4/shou4/huan1 ying2/de5/ke4 ren2 .",
+          "de": "An dem Tag drängen sich die Kinder vor dem Bild und wollen alle ein Foto mit der Katze; sie wird der beliebteste Gast im Café.",
+          "lit": "An jenem Tag wollen die Kinder, die sich vor dem Bild versammeln, alle um die Wette mit der Katze Fotos machen, sie ist der beliebteste Gast im Laden geworden."
+        },
+        {
+          "id": "h6-st05-25",
+          "zh": "丽娜一点儿也不生气。第一杯咖啡还是给了她，因为猫不喝咖啡。",
+          "words": [
+            "丽娜|li4 na4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "生气|sheng1 qi4",
+            "第|di4",
+            "一|yi1",
+            "杯|bei1",
+            "咖啡|ka1 fei1",
+            "还是|hai2 shi5",
+            "给|gei3",
+            "了|le5",
+            "她|ta1",
+            "因为|yin1 wei4",
+            "猫|mao1",
+            "不|bu4",
+            "喝|he1",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "li4 na4/yi4 dian2 r5/ye3/bu4/sheng1 qi4 . di4/yi1/bei1/ka1 fei1/hai2 shi5/gei3/le5/ta1 , yin1 wei4/mao1/bu4/he1/ka1 fei1 .",
+          "de": "Lena ist kein bisschen beleidigt. Die erste Tasse Kaffee bekommt trotzdem sie, denn Katzen trinken keinen Kaffee.",
+          "lit": "Lena ärgert sich kein bisschen. Die erste Tasse Kaffee wurde trotzdem ihr gegeben, denn die Katze trinkt keinen Kaffee."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Lena schon um halb acht am Café?",
+          "options": [
+            "Sie hat Angst, dass jemand früher da ist als sie.",
+            "Sie muss vor zehn Uhr wieder weg.",
+            "Die Schwester hat sie um halb acht bestellt."
+          ],
+          "answer": 0,
+          "at": "h6-st05-03"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st05-06",
+          "q": {
+            "id": "h6-st05-q1",
+            "zh": "浩然昨天半夜给丽娜发了什么消息？",
+            "words": [
+              "浩然|hao4 ran2",
+              "昨天|zuo2 tian1",
+              "半夜|ban4 ye4",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "发|fa1",
+              "了|le5",
+              "什么|shen2 me5",
+              "消息|xiao1 xi5"
+            ],
+            "spoken": "hao4 ran2/zuo2 tian1/ban4 ye4/gei3/li4 na4/fa1/le5/shen2 me5/xiao1 xi5 ?",
+            "de": "Welche Nachricht hat Haoran Lena gestern mitten in der Nacht geschickt?"
+          },
+          "options": [
+            {
+              "id": "h6-st05-q1a",
+              "zh": "他的猫不见了。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "猫|mao1",
+                "不见|bu2 jian4",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/mao1/bu2 jian4/le5 .",
+              "de": "Seine Katze ist verschwunden."
+            },
+            {
+              "id": "h6-st05-q1b",
+              "zh": "咖啡店今天不开门了。",
+              "words": [
+                "咖啡|ka1 fei1",
+                "店|dian4",
+                "今天|jin1 tian1",
+                "不|bu4",
+                "开|kai1",
+                "门|men2",
+                "了|le5"
+              ],
+              "spoken": "ka1 fei1/dian4/jin1 tian1/bu4/kai1/men2/le5 .",
+              "de": "Das Café macht heute nicht auf."
+            },
+            {
+              "id": "h6-st05-q1c",
+              "zh": "他明天不能去包子店。",
+              "words": [
+                "他|ta1",
+                "明天|ming2 tian1",
+                "不|bu4",
+                "能|neng2",
+                "去|qu4",
+                "包子|bao1 zi5",
+                "店|dian4"
+              ],
+              "spoken": "ta1/ming2 tian1/bu4/neng2/qu4/bao1 zi5/dian4 .",
+              "de": "Er kann morgen nicht in den Baozi-Laden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hatte Haoran die Katze ins Café gebracht?",
+          "options": [
+            "Xinyi wollte sie mit ihrem Bild fotografieren.",
+            "Die Schwester wollte sie behalten.",
+            "Bei ihm zu Hause war es zu kalt."
+          ],
+          "answer": 0,
+          "at": "h6-st05-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st05-07",
+          "at": "h6-st05-10",
+          "q": {
+            "id": "h6-st05-q2",
+            "zh": "猫为什么没回家？",
+            "words": [
+              "猫|mao1",
+              "为什么|wei4 shen2 me5",
+              "没|mei2",
+              "回|hui2",
+              "家|jia1"
+            ],
+            "spoken": "mao1/wei4 shen2 me5/mei2/hui2/jia1 ?",
+            "de": "Warum ist die Katze nicht nach Hause gekommen?"
+          },
+          "options": [
+            {
+              "id": "h6-st05-q2a",
+              "zh": "大家都在忙，没人注意它，浩然和姐姐找到半夜也没找到。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "在|zai4",
+                "忙|mang2",
+                "没|mei2",
+                "人|ren2",
+                "注意|zhu4 yi4",
+                "它|ta1",
+                "浩然|hao4 ran2",
+                "和|he2",
+                "姐姐|jie3 jie5",
+                "找|zhao3",
+                "到|dao4",
+                "半夜|ban4 ye4",
+                "也|ye3",
+                "没|mei2",
+                "找|zhao3",
+                "到|dao4"
+              ],
+              "spoken": "da4 jia1/dou1/zai4/mang2 , mei2/ren2/zhu4 yi4/ta1 , hao4 ran2/he2/jie3 jie5/zhao3/dao4/ban4 ye4/ye3/mei2/zhao3/dao4 .",
+              "de": "Alle hatten zu tun, keiner achtete auf sie, und Haoran und die Schwester fanden sie bis Mitternacht nicht."
+            },
+            {
+              "id": "h6-st05-q2b",
+              "zh": "它自己跑回了浩然的家，可是浩然不在。",
+              "words": [
+                "它|ta1",
+                "自己|zi4 ji3",
+                "跑|pao3",
+                "回|hui2",
+                "了|le5",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "家|jia1",
+                "可是|ke3 shi4",
+                "浩然|hao4 ran2",
+                "不|bu4",
+                "在|zai4"
+              ],
+              "spoken": "ta1/zi4 ji2/pao3/hui2/le5/hao4 ran2/de5/jia1 , ke3 shi4/hao4 ran2/bu2/zai4 .",
+              "de": "Sie lief allein zu Haoran nach Hause, aber Haoran war nicht da."
+            },
+            {
+              "id": "h6-st05-q2c",
+              "zh": "姐姐想让它留在店里，就没让浩然带它回家。",
+              "words": [
+                "姐姐|jie3 jie5",
+                "想|xiang3",
+                "让|rang4",
+                "它|ta1",
+                "留|liu2",
+                "在|zai4",
+                "店|dian4",
+                "里|li3",
+                "就|jiu4",
+                "没|mei2",
+                "让|rang4",
+                "浩然|hao4 ran2",
+                "带|dai4",
+                "它|ta1",
+                "回|hui2",
+                "家|jia1"
+              ],
+              "spoken": "jie3 jie5/xiang3/rang4/ta1/liu2/zai4/dian4/li5 , jiu4/mei2/rang4/hao4 ran2/dai4/ta1/hui2/jia1 .",
+              "de": "Die Schwester wollte sie im Café behalten und ließ sie Haoran nicht mitnehmen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was glaubt Lena zuerst auf dem Stuhl zu sehen?",
+          "options": [
+            "eine vergessene Mütze",
+            "eine Laterne",
+            "eine Tasse"
+          ],
+          "answer": 0,
+          "at": "h6-st05-13"
+        },
+        {
+          "type": "gap",
+          "line": "h6-st05-14",
+          "gap": 6,
+          "wrong": [
+            "摆|bai3",
+            "夹|jia1"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-st05-19",
+          "q": {
+            "id": "h6-st05-q3",
+            "zh": "猫是怎么被锁在店里的？",
+            "words": [
+              "猫|mao1",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "被|bei4",
+              "锁|suo3",
+              "在|zai4",
+              "店|dian4",
+              "里|li3",
+              "的|de5"
+            ],
+            "spoken": "mao1/shi4/zen3 me5/bei4/suo3/zai4/dian4/li5/de5 ?",
+            "de": "Wie wurde die Katze im Café eingesperrt?"
+          },
+          "options": [
+            {
+              "id": "h6-st05-q3a",
+              "zh": "它躲在旧木头车下面睡着了。",
+              "words": [
+                "它|ta1",
+                "躲|duo3",
+                "在|zai4",
+                "旧|jiu4",
+                "木头|mu4 tou5",
+                "车|che1",
+                "下面|xia4 mian4",
+                "睡|shui4",
+                "着|zhao2",
+                "了|le5"
+              ],
+              "spoken": "ta1/duo3/zai4/jiu4/mu4 tou5/che1/xia4 mian5/shui4/zhao2/le5 .",
+              "de": "Sie hatte sich unter dem alten Holzkarren versteckt und war eingeschlafen."
+            },
+            {
+              "id": "h6-st05-q3b",
+              "zh": "它从窗户跳进了店里。",
+              "words": [
+                "它|ta1",
+                "从|cong2",
+                "窗户|chuang1 hu5",
+                "跳|tiao4",
+                "进|jin4",
+                "了|le5",
+                "店|dian4",
+                "里|li3"
+              ],
+              "spoken": "ta1/cong2/chuang1 hu5/tiao4/jin4/le5/dian4/li5 .",
+              "de": "Sie ist durchs Fenster ins Café gesprungen."
+            },
+            {
+              "id": "h6-st05-q3c",
+              "zh": "欣怡把它锁在了店里。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "把|ba3",
+                "它|ta1",
+                "锁|suo3",
+                "在|zai4",
+                "了|le5",
+                "店|dian4",
+                "里|li3"
+              ],
+              "spoken": "xin1 yi2/ba3/ta1/suo3/zai4/le5/dian4/li5 .",
+              "de": "Xinyi hat sie im Café eingeschlossen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was schreibt die Schwester auf die Tafel?",
+          "options": [
+            "Erster Gast: die Katze. Zweiter Gast: Lena.",
+            "Erster Gast: Lena. Zweiter Gast: die Katze.",
+            "Heute geschlossen."
+          ],
+          "answer": 0,
+          "at": "h6-st05-22"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st05-25",
+          "q": {
+            "id": "h6-st05-q4",
+            "zh": "第一杯咖啡给了谁？",
+            "words": [
+              "第|di4",
+              "一|yi1",
+              "杯|bei1",
+              "咖啡|ka1 fei1",
+              "给|gei3",
+              "了|le5",
+              "谁|shei2"
+            ],
+            "spoken": "di4/yi1/bei1/ka1 fei1/gei3/le5/shei2 ?",
+            "de": "Wer bekommt die erste Tasse Kaffee?"
+          },
+          "options": [
+            {
+              "id": "h6-st05-q4a",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            },
+            {
+              "id": "h6-st05-q4b",
+              "zh": "猫。",
+              "words": [
+                "猫|mao1"
+              ],
+              "spoken": "mao1 .",
+              "de": "Die Katze."
+            },
+            {
+              "id": "h6-st05-q4c",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h6-st05-17",
+            "h6-st05-18",
+            "h6-st05-19"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "聚集|ju4 ji2",
+            "玻璃|bo1 li5",
+            "钥匙|yao4 shi5",
+            "躲|duo3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
       "id": "h6-st37",
       "title": "Was ist eine Jahresfeier wert?",
       "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
@@ -7412,6 +8470,855 @@
             "家家户户|jia1 jia1 hu4 hu4",
             "亲属|qin1 shu3",
             "长辈|zhang3 bei4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-st41",
+      "title": "Kaffee aus Yunnan",
+      "scene": "Der Kaffee im Café soll aus Yunnan kommen. In der Zeitung steht ein Bericht darüber.",
+      "speakers": {},
+      "form": "artikel",
+      "lines": [
+        {
+          "id": "h6-st41-01",
+          "look": "title",
+          "zh": "中国咖啡看云南",
+          "words": [
+            "中国|zhong1 guo2",
+            "咖啡|ka1 fei1",
+            "看|kan4",
+            "云南|yun2 nan2"
+          ],
+          "spoken": "zhong1 guo2/ka1 fei1/kan4/yun2 nan2",
+          "de": "Chinas Kaffee kommt aus Yunnan",
+          "lit": "Chinesischer Kaffee – schau auf Yunnan"
+        },
+        {
+          "id": "h6-st41-02",
+          "zh": "这几年，越来越多的中国人有了喝咖啡的习惯，大城市的街头到处都能看到咖啡店。",
+          "words": [
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "多|duo1",
+            "的|de5",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "有|you3",
+            "了|le5",
+            "喝|he1",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "习惯|xi2 guan4",
+            "大|da4",
+            "城市|cheng2 shi4",
+            "的|de5",
+            "街头|jie1 tou2",
+            "到处|dao4 chu4",
+            "都|dou1",
+            "能|neng2",
+            "看|kan4",
+            "到|dao4",
+            "咖啡|ka1 fei1",
+            "店|dian4"
+          ],
+          "spoken": "zhe4/ji3/nian2 , yue4/lai2/yue4/duo1/de5/zhong1 guo2/ren2/you3/le5/he1/ka1 fei1/de5/xi2 guan4 , da4/cheng2 shi4/de5/jie1 tou2/dao4 chu4/dou1/neng2/kan4/dao4/ka1 fei1/dian4 .",
+          "de": "In den letzten Jahren haben sich immer mehr Chinesen ans Kaffeetrinken gewöhnt; in den Straßen der großen Städte sieht man überall Cafés.",
+          "lit": "In diesen Jahren haben immer mehr Chinesen die Gewohnheit bekommen, Kaffee zu trinken, auf den Straßen der großen Städte kann man überall Cafés sehen."
+        },
+        {
+          "id": "h6-st41-03",
+          "zh": "然而，很多人并不知道，自己杯子里的咖啡很可能就来自中国的云南。",
+          "words": [
+            "然而|ran2 er2",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "并|bing4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "自己|zi4 ji3",
+            "杯子|bei1 zi5",
+            "里|li3",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "很|hen3",
+            "可能|ke3 neng2",
+            "就|jiu4",
+            "来自|lai2 zi4",
+            "中国|zhong1 guo2",
+            "的|de5",
+            "云南|yun2 nan2"
+          ],
+          "spoken": "ran2 er2 , hen3/duo1/ren2/bing4/bu4/zhi1 dao4 , zi4 ji3/bei1 zi5/li5/de5/ka1 fei1/hen2/ke3 neng2/jiu4/lai2 zi4/zhong1 guo2/de5/yun2 nan2 .",
+          "de": "Viele wissen jedoch gar nicht, dass der Kaffee in ihrer Tasse sehr wahrscheinlich aus Yunnan in China stammt.",
+          "lit": "Jedoch wissen viele Menschen gar nicht, dass der Kaffee in ihrer eigenen Tasse sehr wahrscheinlich aus Chinas Yunnan kommt."
+        },
+        {
+          "id": "h6-st41-04",
+          "para": true,
+          "zh": "中国种的咖啡，百分之九十八以上都来自云南。",
+          "words": [
+            "中国|zhong1 guo2",
+            "种|zhong4",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "九|jiu3",
+            "十|shi2",
+            "八|ba1",
+            "以上|yi3 shang4",
+            "都|dou1",
+            "来自|lai2 zi4",
+            "云南|yun2 nan2"
+          ],
+          "spoken": "zhong1 guo2/zhong4/de5/ka1 fei1 , bai3/fen1/zhi1/jiu3/shi2/ba1/yi3 shang4/dou1/lai2 zi4/yun2 nan2 .",
+          "de": "Von dem Kaffee, der in China angebaut wird, kommen über 98 Prozent aus Yunnan.",
+          "lit": "Der Kaffee, den China anbaut, über achtundneunzig Prozent davon kommen alle aus Yunnan."
+        },
+        {
+          "id": "h6-st41-05",
+          "zh": "据云南省农业部门公布的数据，二零二五年云南的咖啡产量将近十四万吨，比前一年增长了百分之十七左右。",
+          "words": [
+            "据|ju4",
+            "云南|yun2 nan2",
+            "省|sheng3",
+            "农业|nong2 ye4",
+            "部门|bu4 men2",
+            "公布|gong1 bu4",
+            "的|de5",
+            "数据|shu4 ju4",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "五|wu3",
+            "年|nian2",
+            "云南|yun2 nan2",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "产量|chan3 liang4",
+            "将近|jiang1 jin4",
+            "十|shi2",
+            "四|si4",
+            "万|wan4",
+            "吨|dun1",
+            "比|bi3",
+            "前|qian2",
+            "一|yi1",
+            "年|nian2",
+            "增长|zeng1 zhang3",
+            "了|le5",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "十|shi2",
+            "七|qi1",
+            "左右|zuo3 you4"
+          ],
+          "spoken": "ju4/yun2 nan2/sheng3/nong2 ye4/bu4 men2/gong1 bu4/de5/shu4 ju4 , er4/ling2/er4/wu3/nian2/yun2 nan2/de5/ka1 fei1/chan3 liang4/jiang1 jin4/shi2/si4/wan4/dun1 , bi3/qian2/yi4/nian2/zeng1 zhang3/le5/bai3/fen1/zhi1/shi2/qi1/zuo3 you4 .",
+          "de": "Nach Angaben des Landwirtschaftsamts der Provinz wurden 2025 in Yunnan fast 140.000 Tonnen Kaffee geerntet, etwa 17 Prozent mehr als im Jahr davor.",
+          "lit": "Laut den Daten, die die Landwirtschaftsabteilung der Provinz Yunnan veröffentlicht hat, betrug 2025 Yunnans Kaffeeproduktion fast vierzehn Zehntausend Tonnen, gegenüber dem Vorjahr ein Wachstum von etwa siebzehn Prozent."
+        },
+        {
+          "id": "h6-st41-06",
+          "zh": "云南种咖啡已经有一百三十多年的历史了，第一棵咖啡树是一八九二年种下的。",
+          "words": [
+            "云南|yun2 nan2",
+            "种|zhong4",
+            "咖啡|ka1 fei1",
+            "已经|yi3 jing1",
+            "有|you3",
+            "一|yi1",
+            "百|bai3",
+            "三|san1",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "的|de5",
+            "历史|li4 shi3",
+            "了|le5",
+            "第|di4",
+            "一|yi1",
+            "棵|ke1",
+            "咖啡|ka1 fei1",
+            "树|shu4",
+            "是|shi4",
+            "一|yi1",
+            "八|ba1",
+            "九|jiu3",
+            "二|er4",
+            "年|nian2",
+            "种|zhong4",
+            "下|xia4",
+            "的|de5"
+          ],
+          "spoken": "yun2 nan2/zhong4/ka1 fei1/yi3 jing1/you3/yi4/bai3/san1/shi2/duo1/nian2/de5/li4 shi3/le5 , di4/yi1/ke1/ka1 fei1/shu4/shi4/yi1/ba1/jiu3/er4/nian2/zhong4/xia4/de5 .",
+          "de": "In Yunnan wird schon seit über 130 Jahren Kaffee angebaut; der erste Kaffeebaum wurde 1892 gepflanzt.",
+          "lit": "Yunnan pflanzt Kaffee schon eine Geschichte von über hundertdreißig Jahren, der erste Kaffeebaum wurde 1892 gepflanzt."
+        },
+        {
+          "id": "h6-st41-07",
+          "para": true,
+          "zh": "由于云南山多，阳光充足，那里很适合种咖啡。",
+          "words": [
+            "由于|you2 yu2",
+            "云南|yun2 nan2",
+            "山|shan1",
+            "多|duo1",
+            "阳光|yang2 guang1",
+            "充足|chong1 zu2",
+            "那里|na4 li3",
+            "很|hen3",
+            "适合|shi4 he2",
+            "种|zhong4",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "you2 yu2/yun2 nan2/shan1/duo1 , yang2 guang1/chong1 zu2 , na4 li5/hen3/shi4 he2/zhong4/ka1 fei1 .",
+          "de": "Weil Yunnan viele Berge und reichlich Sonne hat, eignet es sich gut für den Kaffeeanbau.",
+          "lit": "Weil Yunnan viele Berge hat und der Sonnenschein ausreichend ist, ist es dort sehr geeignet, Kaffee anzubauen."
+        },
+        {
+          "id": "h6-st41-08",
+          "zh": "这几年，云南咖啡的质量也在提高。二零二五年，质量特别好的咖啡已经占了百分之三十以上。",
+          "words": [
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "云南|yun2 nan2",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "质量|zhi4 liang4",
+            "也|ye3",
+            "在|zai4",
+            "提高|ti2 gao1",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "五|wu3",
+            "年|nian2",
+            "质量|zhi4 liang4",
+            "特别|te4 bie2",
+            "好|hao3",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "已经|yi3 jing1",
+            "占|zhan4",
+            "了|le5",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "三|san1",
+            "十|shi2",
+            "以上|yi3 shang4"
+          ],
+          "spoken": "zhe4/ji3/nian2 , yun2 nan2/ka1 fei1/de5/zhi4 liang4/ye3/zai4/ti2 gao1 . er4/ling2/er4/wu3/nian2 , zhi4 liang4/te4 bie2/hao3/de5/ka1 fei1/yi3 jing1/zhan4/le5/bai3/fen1/zhi1/san1/shi2/yi3 shang4 .",
+          "de": "Auch die Qualität des Kaffees aus Yunnan wird von Jahr zu Jahr besser. 2025 war schon über 30 Prozent Spitzenqualität.",
+          "lit": "In diesen Jahren steigt auch die Qualität des Yunnan-Kaffees. 2025 nahm Kaffee mit besonders guter Qualität schon über dreißig Prozent ein."
+        },
+        {
+          "id": "h6-st41-09",
+          "zh": "二零二四年，云南的一所大学还开了中国第一个咖啡专业。",
+          "words": [
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "四|si4",
+            "年|nian2",
+            "云南|yun2 nan2",
+            "的|de5",
+            "一|yi1",
+            "所|suo3",
+            "大学|da4 xue2",
+            "还|hai2",
+            "开|kai1",
+            "了|le5",
+            "中国|zhong1 guo2",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "咖啡|ka1 fei1",
+            "专业|zhuan1 ye4"
+          ],
+          "spoken": "er4/ling2/er4/si4/nian2 , yun2 nan2/de5/yi4/suo3/da4 xue2/hai2/kai1/le5/zhong1 guo2/di4/yi1/ge5/ka1 fei1/zhuan1 ye4 .",
+          "de": "2024 hat eine Hochschule in Yunnan sogar den ersten Studiengang für Kaffee in China eröffnet.",
+          "lit": "2024 hat eine Universität in Yunnan außerdem Chinas erstes Kaffee-Studienfach eröffnet."
+        },
+        {
+          "id": "h6-st41-10",
+          "para": true,
+          "zh": "此外，云南咖啡还走出了中国：二零二五年一月到十一月，它卖到了三十四个国家和地区。",
+          "words": [
+            "此外|ci3 wai4",
+            "云南|yun2 nan2",
+            "咖啡|ka1 fei1",
+            "还|hai2",
+            "走|zou3",
+            "出|chu1",
+            "了|le5",
+            "中国|zhong1 guo2",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "五|wu3",
+            "年|nian2",
+            "一|yi1",
+            "月|yue4",
+            "到|dao4",
+            "十|shi2",
+            "一|yi1",
+            "月|yue4",
+            "它|ta1",
+            "卖|mai4",
+            "到|dao4",
+            "了|le5",
+            "三|san1",
+            "十|shi2",
+            "四|si4",
+            "个|ge4",
+            "国家|guo2 jia1",
+            "和|he2",
+            "地区|di4 qu1"
+          ],
+          "spoken": "ci3 wai4 , yun2 nan2/ka1 fei1/hai2/zou3/chu1/le5/zhong1 guo2 : er4/ling2/er4/wu3/nian2/yi1/yue4/dao4/shi2/yi1/yue4 , ta1/mai4/dao4/le5/san1/shi2/si4/ge5/guo2 jia1/he2/di4 qu1 .",
+          "de": "Außerdem hat Kaffee aus Yunnan den Weg ins Ausland gefunden: Von Januar bis November 2025 wurde er in 34 Länder und Regionen verkauft.",
+          "lit": "Außerdem ist Yunnan-Kaffee aus China hinausgegangen: 2025 von Januar bis November wurde er in vierunddreißig Länder und Regionen verkauft."
+        },
+        {
+          "id": "h6-st41-11",
+          "zh": "在网上，中国各地的人也都能买到云南咖啡。",
+          "words": [
+            "在|zai4",
+            "网上|wang3 shang5",
+            "中国|zhong1 guo2",
+            "各地|ge4 di4",
+            "的|de5",
+            "人|ren2",
+            "也|ye3",
+            "都|dou1",
+            "能|neng2",
+            "买|mai3",
+            "到|dao4",
+            "云南|yun2 nan2",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "zai4/wang3 shang5 , zhong1 guo2/ge4 di4/de5/ren2/ye3/dou1/neng2/mai3/dao4/yun2 nan2/ka1 fei1 .",
+          "de": "Im Netz können ihn auch Menschen überall in China kaufen.",
+          "lit": "Im Internet können Menschen aus allen Gegenden Chinas auch Yunnan-Kaffee kaufen."
+        },
+        {
+          "id": "h6-st41-12",
+          "zh": "在云南的一些咖啡园里，游客还可以自己摘咖啡，看看一杯咖啡是怎么来的。",
+          "words": [
+            "在|zai4",
+            "云南|yun2 nan2",
+            "的|de5",
+            "一些|yi4 xie1",
+            "咖啡|ka1 fei1",
+            "园|yuan2",
+            "里|li3",
+            "游客|you2 ke4",
+            "还|hai2",
+            "可以|ke3 yi3",
+            "自己|zi4 ji3",
+            "摘|zhai1",
+            "咖啡|ka1 fei1",
+            "看看|kan4 kan5",
+            "一|yi1",
+            "杯|bei1",
+            "咖啡|ka1 fei1",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "zai4/yun2 nan2/de5/yi4 xie1/ka1 fei1/yuan2/li5 , you2 ke4/hai2/ke2 yi3/zi4 ji3/zhai1/ka1 fei1 , kan4 kan5/yi4/bei1/ka1 fei1/shi4/zen3 me5/lai2/de5 .",
+          "de": "In manchen Kaffeegärten in Yunnan dürfen Besucher sogar selbst Kaffee pflücken und sehen, wie eine Tasse Kaffee entsteht.",
+          "lit": "In einigen Kaffeegärten Yunnans können Touristen außerdem selbst Kaffee pflücken und sehen, wie eine Tasse Kaffee zustande kommt."
+        },
+        {
+          "id": "h6-st41-13",
+          "para": true,
+          "zh": "对于北京的不少咖啡店来说，用云南咖啡也成了一种特色。",
+          "words": [
+            "对于|dui4 yu2",
+            "北京|bei3 jing1",
+            "的|de5",
+            "不|bu4",
+            "少|shao3",
+            "咖啡|ka1 fei1",
+            "店|dian4",
+            "来|lai2",
+            "说|shuo1",
+            "用|yong4",
+            "云南|yun2 nan2",
+            "咖啡|ka1 fei1",
+            "也|ye3",
+            "成|cheng2",
+            "了|le5",
+            "一|yi1",
+            "种|zhong3",
+            "特色|te4 se4"
+          ],
+          "spoken": "dui4 yu2/bei3 jing1/de5/bu4/shao3/ka1 fei1/dian4/lai2/shuo1 , yong4/yun2 nan2/ka1 fei1/ye3/cheng2/le5/yi4/zhong3/te4 se4 .",
+          "de": "Für nicht wenige Cafés in Peking ist Kaffee aus Yunnan inzwischen etwas Besonderes, mit dem sie werben.",
+          "lit": "Für nicht wenige Cafés in Peking ist das Verwenden von Yunnan-Kaffee auch zu einer Besonderheit geworden."
+        },
+        {
+          "id": "h6-st41-14",
+          "zh": "北京一家小咖啡店的老板说，现在不少客人点咖啡的时候，会先问咖啡的产地。",
+          "words": [
+            "北京|bei3 jing1",
+            "一|yi1",
+            "家|jia1",
+            "小|xiao3",
+            "咖啡|ka1 fei1",
+            "店|dian4",
+            "的|de5",
+            "老板|lao3 ban3",
+            "说|shuo1",
+            "现在|xian4 zai4",
+            "不|bu4",
+            "少|shao3",
+            "客人|ke4 ren2",
+            "点|dian3",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "会|hui4",
+            "先|xian1",
+            "问|wen4",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "产地|chan3 di4"
+          ],
+          "spoken": "bei3 jing1/yi4/jia1/xiao3/ka1 fei1/dian4/de5/lao2 ban3/shuo1 , xian4 zai4/bu4/shao3/ke4 ren2/dian3/ka1 fei1/de5/shi2 hou5 , hui4/xian1/wen4/ka1 fei1/de5/chan3 di4 .",
+          "de": "Die Besitzerin eines kleinen Cafés in Peking erzählt, dass heute viele Gäste beim Bestellen zuerst fragen, woher der Kaffee kommt.",
+          "lit": "Die Chefin eines kleinen Cafés in Peking sagt, jetzt fragen nicht wenige Gäste, wenn sie Kaffee bestellen, zuerst nach dem Herkunftsort des Kaffees."
+        },
+        {
+          "id": "h6-st41-15",
+          "zh": "她觉得，好咖啡不一定要从外国买。云南咖啡价格不贵，味道也不比进口的差。",
+          "words": [
+            "她|ta1",
+            "觉得|jue2 de5",
+            "好|hao3",
+            "咖啡|ka1 fei1",
+            "不|bu4",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "从|cong2",
+            "外国|wai4 guo2",
+            "买|mai3",
+            "云南|yun2 nan2",
+            "咖啡|ka1 fei1",
+            "价格|jia4 ge2",
+            "不|bu4",
+            "贵|gui4",
+            "味道|wei4 dao4",
+            "也|ye3",
+            "不|bu4",
+            "比|bi3",
+            "进口|jin4 kou3",
+            "的|de5",
+            "差|cha4"
+          ],
+          "spoken": "ta1/jue2 de5 , hao3/ka1 fei1/bu4/yi2 ding4/yao4/cong2/wai4 guo2/mai3 . yun2 nan2/ka1 fei1/jia4 ge2/bu2/gui4 , wei4 dao4/ye3/bu4/bi3/jin4 kou3/de5/cha4 .",
+          "de": "Sie findet, dass guter Kaffee nicht unbedingt aus dem Ausland kommen muss. Kaffee aus Yunnan ist nicht teuer und schmeckt nicht schlechter als importierter.",
+          "lit": "Sie findet, guter Kaffee muss nicht unbedingt aus dem Ausland gekauft werden. Yunnan-Kaffee ist im Preis nicht teuer, und der Geschmack ist auch nicht schlechter als der importierte."
+        },
+        {
+          "id": "h6-st41-16",
+          "zh": "看来，在中国人的咖啡杯里，云南的味道会越来越多。",
+          "words": [
+            "看来|kan4 lai2",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "杯|bei1",
+            "里|li3",
+            "云南|yun2 nan2",
+            "的|de5",
+            "味道|wei4 dao4",
+            "会|hui4",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "多|duo1"
+          ],
+          "spoken": "kan4 lai2 , zai4/zhong1 guo2/ren2/de5/ka1 fei1/bei1/li3 , yun2 nan2/de5/wei4 dao4/hui4/yue4/lai2/yue4/duo1 .",
+          "de": "Es sieht ganz so aus, als würde in Chinas Kaffeetassen immer mehr Yunnan stecken.",
+          "lit": "Anscheinend wird es in den Kaffeetassen der Chinesen immer mehr Geschmack von Yunnan geben."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was wissen viele Chinesen laut dem Bericht nicht?",
+          "options": [
+            "dass ihr Kaffee oft aus Yunnan stammt",
+            "wie man Kaffee kocht",
+            "wo das nächste Café ist"
+          ],
+          "answer": 0,
+          "at": "h6-st41-03"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st41-04",
+          "q": {
+            "id": "h6-st41-q1",
+            "zh": "中国种的咖啡，有多少来自云南？",
+            "words": [
+              "中国|zhong1 guo2",
+              "种|zhong4",
+              "的|de5",
+              "咖啡|ka1 fei1",
+              "有|you3",
+              "多少|duo1 shao5",
+              "来自|lai2 zi4",
+              "云南|yun2 nan2"
+            ],
+            "spoken": "zhong1 guo2/zhong4/de5/ka1 fei1 , you3/duo1 shao5/lai2 zi4/yun2 nan2 ?",
+            "de": "Wie viel von dem Kaffee, der in China angebaut wird, kommt aus Yunnan?"
+          },
+          "options": [
+            {
+              "id": "h6-st41-q1a",
+              "zh": "百分之九十八以上。",
+              "words": [
+                "百|bai3",
+                "分|fen1",
+                "之|zhi1",
+                "九|jiu3",
+                "十|shi2",
+                "八|ba1",
+                "以上|yi3 shang4"
+              ],
+              "spoken": "bai3/fen1/zhi1/jiu3/shi2/ba1/yi3 shang4 .",
+              "de": "Über 98 Prozent."
+            },
+            {
+              "id": "h6-st41-q1b",
+              "zh": "百分之三十左右。",
+              "words": [
+                "百|bai3",
+                "分|fen1",
+                "之|zhi1",
+                "三|san1",
+                "十|shi2",
+                "左右|zuo3 you4"
+              ],
+              "spoken": "bai3/fen1/zhi1/san1/shi2/zuo3 you4 .",
+              "de": "Etwa 30 Prozent."
+            },
+            {
+              "id": "h6-st41-q1c",
+              "zh": "一半左右。",
+              "words": [
+                "一半|yi2 ban4",
+                "左右|zuo3 you4"
+              ],
+              "spoken": "yi2 ban4/zuo3 you4 .",
+              "de": "Etwa die Hälfte."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel Kaffee wurde 2025 in Yunnan geerntet?",
+          "options": [
+            "fast 140.000 Tonnen",
+            "etwa 17 Tonnen",
+            "über 1.892 Tonnen"
+          ],
+          "answer": 0,
+          "at": "h6-st41-05"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st41-06",
+          "q": {
+            "id": "h6-st41-q2",
+            "zh": "云南的第一棵咖啡树是什么时候种的？",
+            "words": [
+              "云南|yun2 nan2",
+              "的|de5",
+              "第|di4",
+              "一|yi1",
+              "棵|ke1",
+              "咖啡|ka1 fei1",
+              "树|shu4",
+              "是|shi4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "种|zhong4",
+              "的|de5"
+            ],
+            "spoken": "yun2 nan2/de5/di4/yi1/ke1/ka1 fei1/shu4/shi4/shen2 me5/shi2 hou5/zhong4/de5 ?",
+            "de": "Wann wurde in Yunnan der erste Kaffeebaum gepflanzt?"
+          },
+          "options": [
+            {
+              "id": "h6-st41-q2a",
+              "zh": "一八九二年。",
+              "words": [
+                "一|yi1",
+                "八|ba1",
+                "九|jiu3",
+                "二|er4",
+                "年|nian2"
+              ],
+              "spoken": "yi1/ba1/jiu3/er4/nian2 .",
+              "de": "1892."
+            },
+            {
+              "id": "h6-st41-q2b",
+              "zh": "二零二四年。",
+              "words": [
+                "二|er4",
+                "零|ling2",
+                "二|er4",
+                "四|si4",
+                "年|nian2"
+              ],
+              "spoken": "er4/ling2/er4/si4/nian2 .",
+              "de": "2024."
+            },
+            {
+              "id": "h6-st41-q2c",
+              "zh": "一百三十年前。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "三|san1",
+                "十|shi2",
+                "年|nian2",
+                "前|qian2"
+              ],
+              "spoken": "yi4/bai3/san1/shi2/nian2/qian2 .",
+              "de": "Vor 130 Jahren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum eignet sich Yunnan für den Kaffeeanbau?",
+          "options": [
+            "Es hat viele Berge und viel Sonne.",
+            "Es regnet dort nie.",
+            "Dort ist es das ganze Jahr kalt."
+          ],
+          "answer": 0,
+          "at": "h6-st41-07"
+        },
+        {
+          "type": "gap",
+          "line": "h6-st41-07",
+          "gap": 5,
+          "wrong": [
+            "地道|di4 dao5",
+            "美观|mei3 guan1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-st41-07",
+          "at": "h6-st41-09",
+          "q": {
+            "id": "h6-st41-q3",
+            "zh": "第三段说了云南咖啡的哪些事？",
+            "words": [
+              "第|di4",
+              "三|san1",
+              "段|duan4",
+              "说|shuo1",
+              "了|le5",
+              "云南|yun2 nan2",
+              "咖啡|ka1 fei1",
+              "的|de5",
+              "哪些|na3 xie1",
+              "事|shi4"
+            ],
+            "spoken": "di4/san1/duan4/shuo1/le5/yun2 nan2/ka1 fei1/de5/na3 xie1/shi4 ?",
+            "de": "Was erfährt man im dritten Absatz über Kaffee aus Yunnan?"
+          },
+          "options": [
+            {
+              "id": "h6-st41-q3a",
+              "zh": "那里很适合种咖啡，咖啡的质量在提高，大学里还有了咖啡专业。",
+              "words": [
+                "那里|na4 li3",
+                "很|hen3",
+                "适合|shi4 he2",
+                "种|zhong4",
+                "咖啡|ka1 fei1",
+                "咖啡|ka1 fei1",
+                "的|de5",
+                "质量|zhi4 liang4",
+                "在|zai4",
+                "提高|ti2 gao1",
+                "大学|da4 xue2",
+                "里|li3",
+                "还|hai2",
+                "有|you3",
+                "了|le5",
+                "咖啡|ka1 fei1",
+                "专业|zhuan1 ye4"
+              ],
+              "spoken": "na4 li5/hen3/shi4 he2/zhong4/ka1 fei1 , ka1 fei1/de5/zhi4 liang4/zai4/ti2 gao1 , da4 xue2/li5/hai2/you3/le5/ka1 fei1/zhuan1 ye4 .",
+              "de": "Das Land eignet sich gut für Kaffee, die Qualität steigt, und es gibt sogar einen Studiengang."
+            },
+            {
+              "id": "h6-st41-q3b",
+              "zh": "那里阳光不够，咖啡的质量越来越差，大学里也没有咖啡专业。",
+              "words": [
+                "那里|na4 li3",
+                "阳光|yang2 guang1",
+                "不够|bu2 gou4",
+                "咖啡|ka1 fei1",
+                "的|de5",
+                "质量|zhi4 liang4",
+                "越|yue4",
+                "来|lai2",
+                "越|yue4",
+                "差|cha4",
+                "大学|da4 xue2",
+                "里|li3",
+                "也|ye3",
+                "没有|mei2 you3",
+                "咖啡|ka1 fei1",
+                "专业|zhuan1 ye4"
+              ],
+              "spoken": "na4 li5/yang2 guang1/bu2 gou4 , ka1 fei1/de5/zhi4 liang4/yue4/lai2/yue4/cha4 , da4 xue2/li5/ye3/mei2 you3/ka1 fei1/zhuan1 ye4 .",
+              "de": "Dort gibt es zu wenig Sonne, die Qualität wird immer schlechter, und einen Studiengang gibt es auch nicht."
+            },
+            {
+              "id": "h6-st41-q3c",
+              "zh": "那里山太多，种咖啡很不容易，大学生都去外国学种咖啡。",
+              "words": [
+                "那里|na4 li3",
+                "山|shan1",
+                "太|tai4",
+                "多|duo1",
+                "种|zhong4",
+                "咖啡|ka1 fei1",
+                "很|hen3",
+                "不|bu4",
+                "容易|rong2 yi4",
+                "大学生|da4 xue2 sheng1",
+                "都|dou1",
+                "去|qu4",
+                "外国|wai4 guo2",
+                "学|xue2",
+                "种|zhong4",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "na4 li5/shan1/tai4/duo1 , zhong4/ka1 fei1/hen3/bu4/rong2 yi4 , da4 xue2 sheng1/dou1/qu4/wai4 guo2/xue2/zhong4/ka1 fei1 .",
+              "de": "Es gibt zu viele Berge, Kaffeeanbau ist sehr schwer, und die Studierenden lernen ihn im Ausland."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "In wie viele Länder und Regionen wurde Kaffee aus Yunnan von Januar bis November 2025 verkauft?",
+          "options": [
+            "in 34",
+            "in 11",
+            "in 98"
+          ],
+          "answer": 0,
+          "at": "h6-st41-10"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st41-13",
+          "at": "h6-st41-14",
+          "q": {
+            "id": "h6-st41-q4",
+            "zh": "现在不少客人点咖啡的时候，先问什么？",
+            "words": [
+              "现在|xian4 zai4",
+              "不|bu4",
+              "少|shao3",
+              "客人|ke4 ren2",
+              "点|dian3",
+              "咖啡|ka1 fei1",
+              "的|de5",
+              "时候|shi2 hou5",
+              "先|xian1",
+              "问|wen4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xian4 zai4/bu4/shao3/ke4 ren2/dian3/ka1 fei1/de5/shi2 hou5 , xian1/wen4/shen2 me5 ?",
+            "de": "Wonach fragen heute viele Gäste zuerst, wenn sie Kaffee bestellen?"
+          },
+          "options": [
+            {
+              "id": "h6-st41-q4a",
+              "zh": "问咖啡的产地。",
+              "words": [
+                "问|wen4",
+                "咖啡|ka1 fei1",
+                "的|de5",
+                "产地|chan3 di4"
+              ],
+              "spoken": "wen4/ka1 fei1/de5/chan3 di4 .",
+              "de": "Woher der Kaffee kommt."
+            },
+            {
+              "id": "h6-st41-q4b",
+              "zh": "问咖啡的价格。",
+              "words": [
+                "问|wen4",
+                "咖啡|ka1 fei1",
+                "的|de5",
+                "价格|jia4 ge2"
+              ],
+              "spoken": "wen4/ka1 fei1/de5/jia4 ge2 .",
+              "de": "Was der Kaffee kostet."
+            },
+            {
+              "id": "h6-st41-q4c",
+              "zh": "问老板的名字。",
+              "words": [
+                "问|wen4",
+                "老板|lao3 ban3",
+                "的|de5",
+                "名字|ming2 zi5"
+              ],
+              "spoken": "wen4/lao2 ban3/de5/ming2 zi5 .",
+              "de": "Wie die Besitzerin heißt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h6-st41-13",
+            "h6-st41-14",
+            "h6-st41-15"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "充足|chong1 zu2",
+            "产地|chan3 di4",
+            "进口|jin4 kou3",
+            "质量|zhi4 liang4"
           ]
         }
       ],

@@ -654,6 +654,162 @@
     ],
     "材质|cai2 zhi4": [
       {"zh": "这件衣服的材质很好，穿着很舒服。", "de": "Der Stoff dieses Kleidungsstücks ist gut, es trägt sich sehr angenehm.", "words": ["这|zhe4", "件|jian4", "衣服|yi1 fu5", "的|de5", "材质|cai2 zhi4", "很|hen3", "好|hao3", "穿|chuan1", "着|zhe5", "很|hen3", "舒服|shu1 fu5"]}
+    ],
+    "好容易|hao3 rong2 yi4": [
+      {"zh": "我们好容易才等到一辆出租车。", "de": "Erst nach langem Warten haben wir endlich ein Taxi bekommen.", "words": ["我们|wo3 men5", "好容易|hao3 rong2 yi4", "才|cai2", "等到|deng3 dao4", "一|yi1", "辆|liang4", "出租车|chu1 zu1 che1"]}
+    ],
+    "困扰|kun4 rao3": [
+      {"zh": "这个问题一直困扰着他。", "de": "Diese Frage lässt ihn nicht los.", "words": ["这个|zhe4 ge5", "问题|wen4 ti2", "一直|yi4 zhi2", "困扰|kun4 rao3", "着|zhe5", "他|ta1"]}
+    ],
+    "排除|pai2 chu2": [
+      {"zh": "先把不可能的答案排除掉。", "de": "Streich zuerst die Antworten, die nicht sein können.", "words": ["先|xian1", "把|ba3", "不|bu4", "可能|ke3 neng2", "的|de5", "答案|da2 an4", "排除|pai2 chu2", "掉|diao4"]}
+    ],
+    "勇于|yong3 yu2": [
+      {"zh": "他勇于承担责任。", "de": "Er hat den Mut, Verantwortung zu übernehmen.", "words": ["他|ta1", "勇于|yong3 yu2", "承担|cheng2 dan1", "责任|ze2 ren4"]}
+    ],
+    "至关重要|zhi4 guan1 zhong4 yao4": [
+      {"zh": "这次考试对他至关重要。", "de": "Diese Prüfung ist für ihn äußerst wichtig.", "words": ["这|zhe4", "次|ci4", "考试|kao3 shi4", "对|dui4", "他|ta1", "至关重要|zhi4 guan1 zhong4 yao4"]}
+    ],
+    "创办|chuang4 ban4": [
+      {"zh": "这家报纸是他爷爷创办的。", "de": "Diese Zeitung hat sein Großvater gegründet.", "words": ["这|zhe4", "家|jia1", "报纸|bao4 zhi3", "是|shi4", "他|ta1", "爷爷|ye2 ye5", "创办|chuang4 ban4", "的|de5"]}
+    ],
+    "创意|chuang4 yi4": [
+      {"zh": "他的设计很有创意。", "de": "Sein Entwurf ist sehr kreativ.", "words": ["他|ta1", "的|de5", "设计|she4 ji4", "很|hen3", "有|you3", "创意|chuang4 yi4"]}
+    ],
+    "协会|xie2 hui4": [
+      {"zh": "他们成立了一个汉语协会。", "de": "Sie haben einen Chinesisch-Verein gegründet.", "words": ["他们|ta1 men5", "成立|cheng2 li4", "了|le5", "一|yi1", "个|ge4", "汉语|han4 yu3", "协会|xie2 hui4"]}
+    ],
+    "街头|jie1 tou2": [
+      {"zh": "他在街头卖花。", "de": "Er verkauft Blumen auf der Straße.", "words": ["他|ta1", "在|zai4", "街头|jie1 tou2", "卖|mai4", "花|hua1"]}
+    ],
+    "事后|shi4 hou4": [
+      {"zh": "事后他给我打电话说对不起。", "de": "Hinterher hat er mich angerufen und sich entschuldigt.", "words": ["事后|shi4 hou4", "他|ta1", "给|gei3", "我|wo3", "打电话|da3 dian4 hua4", "说|shuo1", "对不起|dui4 bu5 qi3"]}
+    ],
+    "摆|bai3": [
+      {"zh": "客厅里摆着一盆花。", "de": "Im Wohnzimmer steht ein Blumentopf.", "words": ["客厅|ke4 ting1", "里|li3", "摆|bai3", "着|zhe5", "一|yi1", "盆|pen2", "花|hua1"]},
+      {"sense": "schwingen", "zh": "他向我摆了摆手，意思是不要。", "de": "Er winkte mit der Hand ab, das hieß: nein danke.", "words": ["他|ta1", "向|xiang4", "我|wo3", "摆|bai3", "了|le5", "摆|bai3", "手|shou3", "意思|yi4 si5", "是|shi4", "不要|bu2 yao4"]}
+    ],
+    "摆放|bai3 fang4": [
+      {"zh": "酒店房间里的东西摆放得很整齐。", "de": "Im Hotelzimmer steht alles schön ordentlich.", "words": ["酒店|jiu3 dian4", "房间|fang2 jian1", "里|li3", "的|de5", "东西|dong1 xi5", "摆放|bai3 fang4", "得|de5", "很|hen3", "整齐|zheng3 qi2"]}
+    ],
+    "杂|za2": [
+      {"zh": "我的工作很杂，什么事都要做。", "de": "Meine Arbeit ist bunt gemischt, ich muss alles Mögliche erledigen.", "words": ["我|wo3", "的|de5", "工作|gong1 zuo4", "很|hen3", "杂|za2", "什么|shen2 me5", "事|shi4", "都|dou1", "要|yao4", "做|zuo4"]}
+    ],
+    "轮子|lun2 zi5": [
+      {"zh": "火车的轮子比汽车的轮子大得多。", "de": "Die Räder eines Zuges sind viel größer als die eines Autos.", "words": ["火车|huo3 che1", "的|de5", "轮子|lun2 zi5", "比|bi3", "汽车|qi4 che1", "的|de5", "轮子|lun2 zi5", "大|da4", "得|de5", "多|duo1"]}
+    ],
+    "美观|mei3 guan1": [
+      {"zh": "新车站设计得很美观。", "de": "Der neue Bahnhof ist sehr ansprechend gestaltet.", "words": ["新|xin1", "车站|che1 zhan4", "设计|she4 ji4", "得|de5", "很|hen3", "美观|mei3 guan1"]}
+    ],
+    "氛围|fen1 wei2": [
+      {"zh": "这个城市有一种很轻松的氛围。", "de": "Diese Stadt hat eine sehr entspannte Atmosphäre.", "words": ["这个|zhe4 ge5", "城市|cheng2 shi4", "有|you3", "一|yi1", "种|zhong3", "很|hen3", "轻松|qing1 song1", "的|de5", "氛围|fen1 wei2"]}
+    ],
+    "灯笼|deng1 long5": [
+      {"zh": "孩子们提着灯笼在院子里跑来跑去。", "de": "Die Kinder laufen mit Laternen im Hof hin und her.", "words": ["孩子|hai2 zi5", "们|men5", "提|ti2", "着|zhe5", "灯笼|deng1 long5", "在|zai4", "院子|yuan4 zi5", "里|li3", "跑|pao3", "来|lai2", "跑|pao3", "去|qu4"]}
+    ],
+    "夹|jia1": [
+      {"zh": "奶奶给我夹了很多菜。", "de": "Oma hat mir mit den Stäbchen viel zu essen auf den Teller gelegt.", "words": ["奶奶|nai3 nai5", "给|gei3", "我|wo3", "夹|jia1", "了|le5", "很|hen3", "多|duo1", "菜|cai4"]}
+    ],
+    "罐|guan4": [
+      {"zh": "冰箱里还有两罐啤酒。", "de": "Im Kühlschrank sind noch zwei Dosen Bier.", "words": ["冰箱|bing1 xiang1", "里|li3", "还|hai2", "有|you3", "两|liang3", "罐|guan4", "啤酒|pi2 jiu3"]}
+    ],
+    "储存|chu3 cun2": [
+      {"zh": "冬天以前，很多动物都要储存食物。", "de": "Vor dem Winter legen viele Tiere Vorräte an.", "words": ["冬天|dong1 tian1", "以前|yi3 qian2", "很|hen3", "多|duo1", "动物|dong4 wu4", "都|dou1", "要|yao4", "储存|chu3 cun2", "食物|shi2 wu4"]}
+    ],
+    "定价|ding4 jia4": [
+      {"zh": "这家书店的书都比定价便宜一点儿。", "de": "In dieser Buchhandlung sind alle Bücher etwas billiger als der Listenpreis.", "words": ["这|zhe4", "家|jia1", "书店|shu1 dian4", "的|de5", "书|shu1", "都|dou1", "比|bi3", "定价|ding4 jia4", "便宜|pian2 yi5", "一点儿|yi4 dian3 r5"]}
+    ],
+    "套餐|tao4 can1": [
+      {"zh": "我们点两个套餐吧。", "de": "Lass uns zwei Menüs bestellen.", "words": ["我们|wo3 men5", "点|dian3", "两|liang3", "个|ge4", "套餐|tao4 can1", "吧|ba5"]}
+    ],
+    "用餐|yong4 can1": [
+      {"zh": "餐厅的用餐时间是十一点到两点。", "de": "Im Speisesaal wird von elf bis zwei Uhr gegessen.", "words": ["餐厅|can1 ting1", "的|de5", "用餐|yong4 can1", "时间|shi2 jian1", "是|shi4", "十|shi2", "一|yi1", "点|dian3", "到|dao4", "两|liang3", "点|dian3"]}
+    ],
+    "家常|jia1 chang2": [
+      {"zh": "这家小饭馆的家常菜很受欢迎。", "de": "Die Hausmannskost in diesem kleinen Restaurant ist sehr beliebt.", "words": ["这|zhe4", "家|jia1", "小|xiao3", "饭馆|fan4 guan3", "的|de5", "家常|jia1 chang2", "菜|cai4", "很|hen3", "受|shou4", "欢迎|huan1 ying2"]}
+    ],
+    "产地|chan3 di4": [
+      {"zh": "这种茶的产地离这儿不远。", "de": "Dieser Tee wird nicht weit von hier angebaut.", "words": ["这|zhe4", "种|zhong3", "茶|cha2", "的|de5", "产地|chan3 di4", "离|li2", "这儿|zhe4 r5", "不|bu4", "远|yuan3"]}
+    ],
+    "地道|di4 dao5": [
+      {"zh": "这个外国人做的中国菜比中国人还地道。", "de": "Dieser Ausländer kocht chinesisches Essen echter als ein Chinese.", "words": ["这个|zhe4 ge5", "外国|wai4 guo2", "人|ren2", "做|zuo4", "的|de5", "中国|zhong1 guo2", "菜|cai4", "比|bi3", "中国|zhong1 guo2", "人|ren2", "还|hai2", "地道|di4 dao5"]}
+    ],
+    "常温|chang2 wen1": [
+      {"zh": "这种水果放在常温下就可以。", "de": "Dieses Obst kann man einfach bei Raumtemperatur lagern.", "words": ["这|zhe4", "种|zhong3", "水果|shui3 guo3", "放|fang4", "在|zai4", "常温|chang2 wen1", "下|xia4", "就|jiu4", "可以|ke3 yi3"]}
+    ],
+    "毫升|hao2 sheng1": [
+      {"zh": "这个杯子能装三百毫升。", "de": "In diesen Becher passen dreihundert Milliliter.", "words": ["这个|zhe4 ge5", "杯子|bei1 zi5", "能|neng2", "装|zhuang1", "三|san1", "百|bai3", "毫升|hao2 sheng1"]}
+    ],
+    "泡|pao4": [
+      {"zh": "妈妈把衣服泡在水里。", "de": "Mama weicht die Kleider im Wasser ein.", "words": ["妈妈|ma1 ma5", "把|ba3", "衣服|yi1 fu5", "泡|pao4", "在|zai4", "水|shui3", "里|li3"]},
+      {"sense": "aufbrühen", "zh": "他每天早上都泡一杯绿茶。", "de": "Er brüht sich jeden Morgen eine Tasse grünen Tee auf.", "words": ["他|ta1", "每|mei3", "天|tian1", "早上|zao3 shang5", "都|dou1", "泡|pao4", "一|yi1", "杯|bei1", "绿茶|lv4 cha2"]}
+    ],
+    "面粉|mian4 fen3": [
+      {"zh": "用面粉可以做包子，也可以做饺子。", "de": "Aus Mehl kann man Baozi machen und auch Jiaozi.", "words": ["用|yong4", "面粉|mian4 fen3", "可以|ke3 yi3", "做|zuo4", "包子|bao1 zi5", "也|ye3", "可以|ke3 yi3", "做|zuo4", "饺子|jiao3 zi5"]}
+    ],
+    "品尝|pin3 chang2": [
+      {"zh": "这次旅行，我们品尝了很多有名的小吃。", "de": "Auf dieser Reise haben wir viele bekannte Snacks probiert.", "words": ["这|zhe4", "次|ci4", "旅行|lv3 xing2", "我们|wo3 men5", "品尝|pin3 chang2", "了|le5", "很|hen3", "多|duo1", "有名|you3 ming2", "的|de5", "小吃|xiao3 chi1"]}
+    ],
+    "味觉|wei4 jue2": [
+      {"zh": "吃得太咸，味觉会变差。", "de": "Wer zu salzig isst, schmeckt mit der Zeit schlechter.", "words": ["吃|chi1", "得|de5", "太|tai4", "咸|xian2", "味觉|wei4 jue2", "会|hui4", "变|bian4", "差|cha4"]}
+    ],
+    "气味|qi4 wei4": [
+      {"zh": "这种花的气味很好闻。", "de": "Diese Blumen duften sehr gut.", "words": ["这|zhe4", "种|zhong3", "花|hua1", "的|de5", "气味|qi4 wei4", "很|hen3", "好|hao3", "闻|wen2"]}
+    ],
+    "口感|kou3 gan3": [
+      {"zh": "这种饼干口感很好，不太甜。", "de": "Diese Kekse fühlen sich gut im Mund an und sind nicht zu süß.", "words": ["这|zhe4", "种|zhong3", "饼干|bing3 gan1", "口感|kou3 gan3", "很|hen3", "好|hao3", "不|bu4", "太|tai4", "甜|tian2"]}
+    ],
+    "脆|cui4": [
+      {"zh": "这个梨很脆，水也多。", "de": "Diese Birne ist knackig und saftig.", "words": ["这个|zhe4 ge5", "梨|li2", "很|hen3", "脆|cui4", "水|shui3", "也|ye3", "多|duo1"]}
+    ],
+    "可口|ke3 kou3": [
+      {"zh": "饭菜很可口，大家都吃了很多。", "de": "Das Essen war sehr schmackhaft, alle haben viel gegessen.", "words": ["饭|fan4", "菜|cai4", "很|hen3", "可口|ke3 kou3", "大家|da4 jia1", "都|dou1", "吃|chi1", "了|le5", "很|hen3", "多|duo1"]}
+    ],
+    "清淡|qing1 dan4": [
+      {"zh": "病人的饭菜要清淡。", "de": "Das Essen für Kranke sollte leicht sein.", "words": ["病人|bing4 ren2", "的|de5", "饭|fan4", "菜|cai4", "要|yao4", "清淡|qing1 dan4"]}
+    ],
+    "辣椒|la4 jiao1": [
+      {"zh": "这个菜别放辣椒。", "de": "Bitte keinen Chili in dieses Gericht.", "words": ["这个|zhe4 ge5", "菜|cai4", "别|bie2", "放|fang4", "辣椒|la4 jiao1"]}
+    ],
+    "酱|jiang4": [
+      {"zh": "北京的炸酱面很有名。", "de": "Die Pekinger Nudeln mit Zhajiang-Soße sind sehr bekannt.", "words": ["北京|bei3 jing1", "的|de5", "炸|zha2", "酱|jiang4", "面|mian4", "很|hen3", "有名|you3 ming2"]}
+    ],
+    "酱油|jiang4 you2": [
+      {"zh": "汤里再放一点儿酱油。", "de": "Gib noch etwas Sojasoße in die Suppe.", "words": ["汤|tang1", "里|li3", "再|zai4", "放|fang4", "一点儿|yi4 dian3 r5", "酱油|jiang4 you2"]}
+    ],
+    "醋|cu4": [
+      {"zh": "这个菜有点儿酸，因为放了醋。", "de": "Dieses Gericht ist etwas sauer, weil Essig drin ist.", "words": ["这个|zhe4 ge5", "菜|cai4", "有点儿|you3 dian3 r5", "酸|suan1", "因为|yin1 wei4", "放|fang4", "了|le5", "醋|cu4"]},
+      {"sense": "eifersüchtig sein", "zh": "你别吃醋，她只是我的同学。", "de": "Sei nicht eifersüchtig, sie ist nur eine Studienkollegin.", "words": ["你|ni3", "别|bie2", "吃|chi1", "醋|cu4", "她|ta1", "只是|zhi3 shi4", "我|wo3", "的|de5", "同学|tong2 xue2"]}
+    ],
+    "元宵|yuan2 xiao1": [
+      {"zh": "超市里卖的元宵有很多种。", "de": "Im Supermarkt gibt es viele Sorten Yuanxiao.", "words": ["超市|chao1 shi4", "里|li3", "卖|mai4", "的|de5", "元宵|yuan2 xiao1", "有|you3", "很|hen3", "多|duo1", "种|zhong3"]}
+    ],
+    "汤圆|tang1 yuan2": [
+      {"zh": "奶奶每年都自己包汤圆。", "de": "Oma macht jedes Jahr selbst Tangyuan.", "words": ["奶奶|nai3 nai5", "每|mei3", "年|nian2", "都|dou1", "自己|zi4 ji3", "包|bao1", "汤圆|tang1 yuan2"]}
+    ],
+    "聚集|ju4 ji2": [
+      {"zh": "很多鸟聚集在湖边。", "de": "Viele Vögel sammeln sich am Seeufer.", "words": ["很|hen3", "多|duo1", "鸟|niao3", "聚集|ju4 ji2", "在|zai4", "湖|hu2", "边|bian1"]}
+    ],
+    "全程|quan2 cheng2": [
+      {"zh": "这次比赛他全程都没有休息。", "de": "Er hat während des ganzen Wettkampfs keine Pause gemacht.", "words": ["这|zhe4", "次|ci4", "比赛|bi3 sai4", "他|ta1", "全程|quan2 cheng2", "都|dou1", "没有|mei2 you3", "休息|xiu1 xi5"]}
+    ],
+    "盛|cheng2": [
+      {"zh": "妈妈给我盛了一碗汤。", "de": "Mama hat mir eine Schale Suppe aufgefüllt.", "words": ["妈妈|ma1 ma5", "给|gei3", "我|wo3", "盛|cheng2", "了|le5", "一|yi1", "碗|wan3", "汤|tang1"]}
+    ],
+    "盘|pan2": [
+      {"zh": "我们点了三盘菜，太多了。", "de": "Wir haben drei Teller bestellt, das war zu viel.", "words": ["我们|wo3 men5", "点|dian3", "了|le5", "三|san1", "盘|pan2", "菜|cai4", "太|tai4", "多|duo1", "了|le5"]}
+    ],
+    "叉|cha1": [
+      {"zh": "盘子旁边放着一把叉。", "de": "Neben dem Teller liegt eine Gabel.", "words": ["盘子|pan2 zi5", "旁边|pang2 bian1", "放|fang4", "着|zhe5", "一|yi1", "把|ba3", "叉|cha1"]}
+    ],
+    "花生|hua1 sheng1": [
+      {"zh": "这种饼干里有花生。", "de": "In diesen Keksen sind Erdnüsse.", "words": ["这|zhe4", "种|zhong3", "饼干|bing3 gan1", "里|li3", "有|you3", "花生|hua1 sheng1"]}
+    ],
+    "薯片|shu3 pian4": [
+      {"zh": "我买了一大包薯片。", "de": "Ich habe eine große Tüte Chips gekauft.", "words": ["我|wo3", "买|mai3", "了|le5", "一|yi1", "大|da4", "包|bao1", "薯片|shu3 pian4"]}
+    ],
+    "吞|tun1": [
+      {"zh": "他太饿了，把包子一口吞了下去。", "de": "Er war so hungrig, dass er das Baozi auf einmal hinunterschlang.", "words": ["他|ta1", "太|tai4", "饿|e4", "了|le5", "把|ba3", "包子|bao1 zi5", "一|yi1", "口|kou3", "吞|tun1", "了|le5", "下去|xia4 qu4"]}
     ]
   }
 }

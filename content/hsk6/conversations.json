@@ -2759,7 +2759,7 @@
             "id": "h6-cv02-q4",
             "zh": "还书的时候，丽娜要做什么？",
             "words": [
-              "还|hai2",
+              "还|huan2",
               "书|shu1",
               "的|de5",
               "时候|shi2 hou5",
@@ -2768,7 +2768,7 @@
               "做|zuo4",
               "什么|shen2 me5"
             ],
-            "spoken": "hai2/shu1/de5/shi2 hou5 , li4 na4/yao4/zuo4/shen2 me5 ?",
+            "spoken": "huan2/shu1/de5/shi2 hou5 , li4 na4/yao4/zuo4/shen2 me5 ?",
             "de": "Was soll Lena tun, wenn sie das Buch zurückbringt?"
           },
           "options": [
@@ -5346,6 +5346,1222 @@
             "外甥|wai4 sheng5",
             "祝愿|zhu4 yuan4",
             "浮|fu2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-cv05",
+      "title": "Ein Name für das Café",
+      "scene": "Abends sitzen alle müde im fast fertigen Café. Nur ein Name fehlt noch.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "jj": {
+          "name": "姐姐",
+          "de": "Haorans Schwester",
+          "voice": "f"
+        },
+        "hj": {
+          "name": "画家",
+          "de": "der Maler",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv05-01",
+          "who": "jj",
+          "zh": "好容易才把画挂好了！浩然已经回家睡觉了，明天他四点就得起床。",
+          "words": [
+            "好容易|hao3 rong2 yi4",
+            "才|cai2",
+            "把|ba3",
+            "画|hua4",
+            "挂|gua4",
+            "好|hao3",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "已经|yi3 jing1",
+            "回|hui2",
+            "家|jia1",
+            "睡觉|shui4 jiao4",
+            "了|le5",
+            "明天|ming2 tian1",
+            "他|ta1",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "得|dei3",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "hao3 rong2 yi4/cai2/ba3/hua4/gua4/hao3/le5 ! hao4 ran2/yi3 jing1/hui2/jia1/shui4 jiao4/le5 , ming2 tian1/ta1/si4/dian3/jiu4/dei2/qi3 chuang2 .",
+          "de": "Endlich hängt das Bild! Haoran ist schon nach Hause schlafen gegangen, morgen muss er um vier aufstehen.",
+          "lit": "Erst mit Mühe haben wir das Bild fertig aufgehängt! Haoran ist schon nach Hause gegangen und schläft, morgen muss er schon um vier Uhr aufstehen."
+        },
+        {
+          "id": "h6-cv05-02",
+          "who": "hj",
+          "zh": "桌子摆好了，灯笼也挂上了。现在只差一件事：店还没有名字。",
+          "words": [
+            "桌子|zhuo1 zi5",
+            "摆|bai3",
+            "好|hao3",
+            "了|le5",
+            "灯笼|deng1 long5",
+            "也|ye3",
+            "挂|gua4",
+            "上|shang4",
+            "了|le5",
+            "现在|xian4 zai4",
+            "只|zhi3",
+            "差|cha4",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "店|dian4",
+            "还|hai2",
+            "没有|mei2 you3",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "zhuo1 zi5/bai2/hao3/le5 , deng1 long5/ye3/gua4/shang4/le5 . xian4 zai4/zhi3/cha4/yi2/jian4/shi4 : dian4/hai2/mei2 you3/ming2 zi5 .",
+          "de": "Die Tische stehen, die Laternen hängen auch. Jetzt fehlt nur noch eins: Das Café hat noch keinen Namen.",
+          "lit": "Die Tische sind aufgestellt, die Laternen sind auch aufgehängt. Jetzt fehlt nur eine Sache: Der Laden hat noch keinen Namen."
+        },
+        {
+          "id": "h6-cv05-03",
+          "who": "lena",
+          "zh": "什么？星期三就开业了，还没有名字？",
+          "words": [
+            "什么|shen2 me5",
+            "星期|xing1 qi1",
+            "三|san1",
+            "就|jiu4",
+            "开业|kai1 ye4",
+            "了|le5",
+            "还|hai2",
+            "没有|mei2 you3",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "shen2 me5 ? xing1 qi1/san1/jiu4/kai1 ye4/le5 , hai2/mei2 you3/ming2 zi5 ?",
+          "de": "Was? Am Mittwoch macht ihr schon auf und habt noch keinen Namen?",
+          "lit": "Was? Am Mittwoch wird schon eröffnet, und es gibt noch keinen Namen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "什么？下个月才开业，不着急。",
+                "words": [
+                  "什么|shen2 me5",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "才|cai2",
+                  "开业|kai1 ye4",
+                  "不|bu4",
+                  "着急|zhao2 ji2"
+                ],
+                "spoken": "shen2 me5 ? xia4/ge5/yue4/cai2/kai1 ye4 , bu4/zhao2 ji2 .",
+                "de": "Was? Ihr macht doch erst nächsten Monat auf, keine Eile.",
+                "why": "Das Café eröffnet schon am Mittwoch, am Laternenfest."
+              },
+              {
+                "zh": "名字不重要，我们回家睡觉吧。",
+                "words": [
+                  "名字|ming2 zi5",
+                  "不|bu4",
+                  "重要|zhong4 yao4",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "睡觉|shui4 jiao4",
+                  "吧|ba5"
+                ],
+                "spoken": "ming2 zi5/bu2/zhong4 yao4 , wo3 men5/hui2/jia1/shui4 jiao4/ba5 .",
+                "de": "Der Name ist nicht wichtig, lasst uns nach Hause schlafen gehen.",
+                "why": "Ohne Namen gibt es kein Schild, und Lena will helfen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-04",
+          "who": "jj",
+          "zh": "名字的事困扰了我们一个多月。我们想了二十多个，可是没有一个让人满意。",
+          "words": [
+            "名字|ming2 zi5",
+            "的|de5",
+            "事|shi4",
+            "困扰|kun4 rao3",
+            "了|le5",
+            "我们|wo3 men5",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "月|yue4",
+            "我们|wo3 men5",
+            "想|xiang3",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "个|ge4",
+            "可是|ke3 shi4",
+            "没有|mei2 you3",
+            "一|yi1",
+            "个|ge4",
+            "让|rang4",
+            "人|ren2",
+            "满意|man3 yi4"
+          ],
+          "spoken": "ming2 zi5/de5/shi4/kun4 rao3/le5/wo3 men5/yi2/ge5/duo1/yue4 . wo3 men5/xiang3/le5/er4/shi2/duo1/ge5 , ke3 shi4/mei2 you3/yi2/ge5/rang4/ren2/man3 yi4 .",
+          "de": "Die Namensfrage plagt uns seit über einem Monat. Wir haben uns über zwanzig ausgedacht, aber keiner hat uns gefallen.",
+          "lit": "Die Sache mit dem Namen hat uns über einen Monat zu schaffen gemacht. Wir haben über zwanzig ausgedacht, aber keiner hat einen zufrieden gemacht."
+        },
+        {
+          "id": "h6-cv05-05",
+          "who": "xinyi",
+          "zh": "星期一做牌子的人就要来了，今天晚上一定得想出一个来。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "做|zuo4",
+            "牌子|pai2 zi5",
+            "的|de5",
+            "人|ren2",
+            "就|jiu4",
+            "要|yao4",
+            "来|lai2",
+            "了|le5",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "一定|yi2 ding4",
+            "得|dei3",
+            "想|xiang3",
+            "出|chu1",
+            "一|yi1",
+            "个|ge4",
+            "来|lai2"
+          ],
+          "spoken": "xing1 qi1/yi1/zuo4/pai2 zi5/de5/ren2/jiu4/yao4/lai2/le5 , jin1 tian1/wan3 shang5/yi2 ding4/dei2/xiang3/chu1/yi2/ge5/lai2 .",
+          "de": "Am Montag kommt schon der Mann, der das Schild macht. Heute Abend müssen wir uns unbedingt einen ausdenken.",
+          "lit": "Am Montag kommt der Mensch, der das Schild macht, heute Abend müssen wir unbedingt einen ausdenken."
+        },
+        {
+          "id": "h6-cv05-06",
+          "who": "hj",
+          "zh": "我先说一个。这儿以前是修自行车的，叫“轮子咖啡”怎么样？",
+          "words": [
+            "我|wo3",
+            "先|xian1",
+            "说|shuo1",
+            "一|yi1",
+            "个|ge4",
+            "这儿|zhe4 r5",
+            "以前|yi3 qian2",
+            "是|shi4",
+            "修|xiu1",
+            "自行车|zi4 xing2 che1",
+            "的|de5",
+            "叫|jiao4",
+            "轮子|lun2 zi5",
+            "咖啡|ka1 fei1",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "wo3/xian1/shuo1/yi2/ge5 . zhe4 r5/yi3 qian2/shi4/xiu1/zi4 xing2 che1/de5 , jiao4/lun2 zi5/ka1 fei1/zen3 me5 yang4 ?",
+          "de": "Ich fange an. Hier war früher eine Fahrradwerkstatt. Wie wäre „Café Rad“?",
+          "lit": "Ich sage zuerst einen. Hier hat man früher Fahrräder repariert, wie wäre es mit „Rad-Kaffee“?"
+        },
+        {
+          "id": "h6-cv05-07",
+          "who": "lena",
+          "zh": "有创意！可是客人一听这个名字，会以为这儿还修自行车。",
+          "words": [
+            "有|you3",
+            "创意|chuang4 yi4",
+            "可是|ke3 shi4",
+            "客人|ke4 ren2",
+            "一|yi1",
+            "听|ting1",
+            "这个|zhe4 ge5",
+            "名字|ming2 zi5",
+            "会|hui4",
+            "以为|yi3 wei2",
+            "这儿|zhe4 r5",
+            "还|hai2",
+            "修|xiu1",
+            "自行车|zi4 xing2 che1"
+          ],
+          "spoken": "you3/chuang4 yi4 ! ke3 shi4/ke4 ren2/yi4/ting1/zhe4 ge5/ming2 zi5 , hui4/yi3 wei2/zhe4 r5/hai2/xiu1/zi4 xing2 che1 .",
+          "de": "Originell! Aber bei dem Namen denken die Gäste doch, dass man hier immer noch Fahrräder repariert.",
+          "lit": "Kreativ! Aber sobald die Gäste diesen Namen hören, werden sie glauben, dass man hier noch Fahrräder repariert.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了，就叫这个吧！",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "就|jiu4",
+                  "叫|jiao4",
+                  "这个|zhe4 ge5",
+                  "吧|ba5"
+                ],
+                "spoken": "tai4/hao3/le5 , jiu4/jiao4/zhe4 ge5/ba5 !",
+                "de": "Super, nehmen wir den!",
+                "why": "Dann wäre die Suche schon vorbei, aber Lena findet, dass der Name nach einer Werkstatt klingt."
+              },
+              {
+                "zh": "这儿以前是卖菜的吗？",
+                "words": [
+                  "这儿|zhe4 r5",
+                  "以前|yi3 qian2",
+                  "是|shi4",
+                  "卖|mai4",
+                  "菜|cai4",
+                  "的|de5",
+                  "吗|ma5"
+                ],
+                "spoken": "zhe4 r5/yi3 qian2/shi4/mai4/cai4/de5/ma5 ?",
+                "de": "War hier früher ein Gemüseladen?",
+                "why": "Der Maler hat gerade gesagt, dass hier eine Fahrradwerkstatt war."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-08",
+          "who": "jj",
+          "zh": "丽娜说得对。名字至关重要，要有个性，还要让人一看就知道是喝咖啡的地方。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "名字|ming2 zi5",
+            "至关重要|zhi4 guan1 zhong4 yao4",
+            "要|yao4",
+            "有|you3",
+            "个性|ge4 xing4",
+            "还|hai2",
+            "要|yao4",
+            "让|rang4",
+            "人|ren2",
+            "一|yi1",
+            "看|kan4",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "是|shi4",
+            "喝|he1",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "地方|di4 fang5"
+          ],
+          "spoken": "li4 na4/shuo1/de5/dui4 . ming2 zi5/zhi4 guan1 zhong4 yao4 , yao4/you3/ge4 xing4 , hai2/yao4/rang4/ren2/yi2/kan4/jiu4/zhi1 dao4/shi4/he1/ka1 fei1/de5/di4 fang5 .",
+          "de": "Lena hat recht. Der Name ist entscheidend: Er braucht Persönlichkeit, und man muss auf einen Blick sehen, dass man hier Kaffee trinkt.",
+          "lit": "Lena hat richtig gesprochen. Der Name ist äußerst wichtig, er muss Individualität haben und muss die Leute auf einen Blick wissen lassen, dass es ein Ort zum Kaffeetrinken ist."
+        },
+        {
+          "id": "h6-cv05-09",
+          "who": "xinyi",
+          "zh": "那就简单一点儿，叫“胡同咖啡”。",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "简单|jian3 dan1",
+            "一点儿|yi4 dian3 r5",
+            "叫|jiao4",
+            "胡同|hu2 tong4",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "na4/jiu4/jian3 dan1/yi4 dian3 r5 , jiao4/hu2 tong4/ka1 fei1 .",
+          "de": "Dann eben etwas einfacher: „Hutong-Café“.",
+          "lit": "Dann eben ein bisschen einfacher, „Hutong-Kaffee“ nennen."
+        },
+        {
+          "id": "h6-cv05-10",
+          "who": "lena",
+          "zh": "这个名字很简单，可是叫“胡同咖啡”的店太多了，这条街上就有两家。",
+          "words": [
+            "这个|zhe4 ge5",
+            "名字|ming2 zi5",
+            "很|hen3",
+            "简单|jian3 dan1",
+            "可是|ke3 shi4",
+            "叫|jiao4",
+            "胡同|hu2 tong4",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "店|dian4",
+            "太|tai4",
+            "多|duo1",
+            "了|le5",
+            "这|zhe4",
+            "条|tiao2",
+            "街|jie1",
+            "上|shang4",
+            "就|jiu4",
+            "有|you3",
+            "两|liang3",
+            "家|jia1"
+          ],
+          "spoken": "zhe4 ge5/ming2 zi5/hen2/jian3 dan1 , ke3 shi4/jiao4/hu2 tong4/ka1 fei1/de5/dian4/tai4/duo1/le5 , zhe4/tiao2/jie1/shang5/jiu4/you2/liang3/jia1 .",
+          "de": "Der Name ist schön einfach, aber es gibt zu viele „Hutong-Cafés“. Allein in dieser Straße sind es zwei.",
+          "lit": "Dieser Name ist sehr einfach, aber Läden, die „Hutong-Kaffee“ heißen, gibt es zu viele, in dieser Straße gibt es gleich zwei.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这个名字太长了，客人记不住。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "名字|ming2 zi5",
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "客人|ke4 ren2",
+                  "记|ji4",
+                  "不|bu4",
+                  "住|zhu4"
+                ],
+                "spoken": "zhe4 ge5/ming2 zi5/tai4/chang2/le5 , ke4 ren2/ji4/bu2/zhu4 .",
+                "de": "Der Name ist zu lang, den können sich die Gäste nicht merken.",
+                "why": "„Hutong-Café“ ist kurz; Lena stört, dass es schon so viele davon gibt."
+              },
+              {
+                "zh": "胡同？我们的店不是在大街上吗？",
+                "words": [
+                  "胡同|hu2 tong4",
+                  "我们|wo3 men5",
+                  "的|de5",
+                  "店|dian4",
+                  "不|bu4",
+                  "是|shi4",
+                  "在|zai4",
+                  "大|da4",
+                  "街|jie1",
+                  "上|shang4",
+                  "吗|ma5"
+                ],
+                "spoken": "hu2 tong4 ? wo3 men5/de5/dian4/bu2/shi4/zai4/da4/jie1/shang5/ma5 ?",
+                "de": "Hutong? Unser Café liegt doch an einer großen Straße, oder?",
+                "why": "Das Café liegt in einer kleinen Gasse im Hutong."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-11",
+          "who": "hj",
+          "zh": "那加一点儿外国的感觉呢？丽娜，你是汉堡人，你说叫什么好？",
+          "words": [
+            "那|na4",
+            "加|jia1",
+            "一点儿|yi4 dian3 r5",
+            "外国|wai4 guo2",
+            "的|de5",
+            "感觉|gan3 jue2",
+            "呢|ne5",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "是|shi4",
+            "汉堡|han4 bao3",
+            "人|ren2",
+            "你|ni3",
+            "说|shuo1",
+            "叫|jiao4",
+            "什么|shen2 me5",
+            "好|hao3"
+          ],
+          "spoken": "na4/jia1/yi4 dian3 r5/wai4 guo2/de5/gan3 jue2/ne5 ? li4 na4 , ni3/shi4/han4 bao3/ren2 , ni3/shuo1/jiao4/shen2 me5/hao3 ?",
+          "de": "Und wenn wir etwas Ausländisches hineinbringen? Lena, du bist aus Hamburg, was schlägst du vor?",
+          "lit": "Und wenn wir ein bisschen ausländisches Gefühl dazutun? Lena, du bist Hamburgerin, sag du, wie wir es gut nennen?"
+        },
+        {
+          "id": "h6-cv05-12",
+          "who": "lena",
+          "zh": "就叫“汉堡咖啡”吧！我想家的时候，就来这儿喝一杯。",
+          "words": [
+            "就|jiu4",
+            "叫|jiao4",
+            "汉堡|han4 bao3",
+            "咖啡|ka1 fei1",
+            "吧|ba5",
+            "我|wo3",
+            "想|xiang3",
+            "家|jia1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "就|jiu4",
+            "来|lai2",
+            "这儿|zhe4 r5",
+            "喝|he1",
+            "一|yi1",
+            "杯|bei1"
+          ],
+          "spoken": "jiu4/jiao4/han4 bao3/ka1 fei1/ba5 ! wo2/xiang3/jia1/de5/shi2 hou5 , jiu4/lai2/zhe4 r5/he1/yi4/bei1 .",
+          "de": "Nennt es doch „Café Hamburg“! Wenn ich Heimweh habe, komme ich hierher und trinke eine Tasse.",
+          "lit": "Nennt es einfach „Hamburg-Kaffee“! Wenn ich an zu Hause denke, komme ich hierher und trinke eine Tasse.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "在德国，大家只喝茶，不喝咖啡。",
+                "words": [
+                  "在|zai4",
+                  "德国|de2 guo2",
+                  "大家|da4 jia1",
+                  "只|zhi3",
+                  "喝|he1",
+                  "茶|cha2",
+                  "不|bu4",
+                  "喝|he1",
+                  "咖啡|ka1 fei1"
+                ],
+                "spoken": "zai4/de2 guo2 , da4 jia1/zhi3/he1/cha2 , bu4/he1/ka1 fei1 .",
+                "de": "In Deutschland trinkt man nur Tee und keinen Kaffee.",
+                "why": "Das stimmt nicht: In Deutschland trinkt man viel Kaffee."
+              },
+              {
+                "zh": "我不知道，我又不是汉堡人。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "又|you4",
+                  "不|bu4",
+                  "是|shi4",
+                  "汉堡|han4 bao3",
+                  "人|ren2"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 , wo3/you4/bu2/shi4/han4 bao3/ren2 .",
+                "de": "Keine Ahnung, ich bin ja nicht aus Hamburg.",
+                "why": "Lena kommt aus Hamburg."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-13",
+          "who": "xinyi",
+          "zh": "“汉堡咖啡”？客人一看，还以为我们卖汉堡呢！",
+          "words": [
+            "汉堡|han4 bao3",
+            "咖啡|ka1 fei1",
+            "客人|ke4 ren2",
+            "一|yi1",
+            "看|kan4",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "我们|wo3 men5",
+            "卖|mai4",
+            "汉堡|han4 bao3",
+            "呢|ne5"
+          ],
+          "spoken": "han4 bao3/ka1 fei1 ? ke4 ren2/yi2/kan4 , hai2/yi3 wei2/wo3 men5/mai4/han4 bao3/ne5 !",
+          "de": "„Café Hamburg“? Die Gäste denken doch, wir verkaufen Hamburger!",
+          "lit": "„Hamburg-Kaffee“? Wenn die Gäste es sehen, glauben sie noch, wir verkaufen Hamburger!",
+          "note": "汉堡 ist Hamburg, aber auch das Wort für Hamburger."
+        },
+        {
+          "id": "h6-cv05-14",
+          "who": "jj",
+          "zh": "不行不行。我们好容易才找到这个地方，名字不能这么随便。",
+          "words": [
+            "不行|bu4 xing2",
+            "不行|bu4 xing2",
+            "我们|wo3 men5",
+            "好容易|hao3 rong2 yi4",
+            "才|cai2",
+            "找|zhao3",
+            "到|dao4",
+            "这个|zhe4 ge5",
+            "地方|di4 fang5",
+            "名字|ming2 zi5",
+            "不|bu4",
+            "能|neng2",
+            "这么|zhe4 me5",
+            "随便|sui2 bian4"
+          ],
+          "spoken": "bu4 xing2/bu4 xing2 . wo3 men5/hao3 rong2 yi4/cai2/zhao3/dao4/zhe4 ge5/di4 fang5 , ming2 zi5/bu4/neng2/zhe4 me5/sui2 bian4 .",
+          "de": "Nein, nein. Wir haben so lange nach diesem Raum gesucht, da darf der Name nicht so beliebig sein.",
+          "lit": "Geht nicht, geht nicht. Wir haben erst mit Mühe diesen Ort gefunden, der Name darf nicht so beliebig sein."
+        },
+        {
+          "id": "h6-cv05-15",
+          "who": "lena",
+          "zh": "那我们先排除这三个，再想想别的。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "先|xian1",
+            "排除|pai2 chu2",
+            "这|zhe4",
+            "三|san1",
+            "个|ge4",
+            "再|zai4",
+            "想想|xiang3 xiang5",
+            "别的|bie2 de5"
+          ],
+          "spoken": "na4/wo3 men5/xian1/pai2 chu2/zhe4/san1/ge5 , zai4/xiang3 xiang5/bie2 de5 .",
+          "de": "Dann streichen wir erst mal diese drei und überlegen weiter.",
+          "lit": "Dann schließen wir zuerst diese drei aus und denken noch an andere.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们就用这三个名字吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "就|jiu4",
+                  "用|yong4",
+                  "这|zhe4",
+                  "三|san1",
+                  "个|ge4",
+                  "名字|ming2 zi5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/jiu4/yong4/zhe4/san1/ge5/ming2 zi5/ba5 .",
+                "de": "Dann nehmen wir eben alle drei Namen.",
+                "why": "Ein Café braucht einen Namen, und keiner der drei hat gepasst."
+              },
+              {
+                "zh": "那我们明年再想吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "明年|ming2 nian2",
+                  "再|zai4",
+                  "想|xiang3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/ming2 nian2/zai4/xiang3/ba5 .",
+                "de": "Dann überlegen wir nächstes Jahr weiter.",
+                "why": "Am Montag kommt schon der Mann für das Schild."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-16",
+          "who": "hj",
+          "zh": "我累得一点儿创意都没有了。",
+          "words": [
+            "我|wo3",
+            "累|lei4",
+            "得|de5",
+            "一点儿|yi4 dian3 r5",
+            "创意|chuang4 yi4",
+            "都|dou1",
+            "没有|mei2 you3",
+            "了|le5"
+          ],
+          "spoken": "wo3/lei4/de5/yi4 dian3 r5/chuang4 yi4/dou1/mei2 you3/le5 .",
+          "de": "Ich bin so müde, mir fällt gar nichts Originelles mehr ein.",
+          "lit": "Ich bin so müde, dass ich überhaupt keine kreative Idee mehr habe."
+        },
+        {
+          "id": "h6-cv05-17",
+          "who": "lena",
+          "zh": "等一下，你们看门口那幅画。大家都在想名字，只有它在睡觉。",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "你们|ni3 men5",
+            "看|kan4",
+            "门口|men2 kou3",
+            "那|na4",
+            "幅|fu2",
+            "画|hua4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "在|zai4",
+            "想|xiang3",
+            "名字|ming2 zi5",
+            "只有|zhi3 you3",
+            "它|ta1",
+            "在|zai4",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "deng3/yi2 xia4 , ni3 men5/kan4/men2 kou3/na4/fu2/hua4 . da4 jia1/dou1/zai4/xiang3/ming2 zi5 , zhi2 you3/ta1/zai4/shui4 jiao4 .",
+          "de": "Moment, schaut mal das Bild neben der Tür an. Wir zerbrechen uns alle den Kopf, nur sie schläft.",
+          "lit": "Wartet mal, seht ihr das Bild am Eingang an. Alle denken über einen Namen nach, nur sie schläft.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "等一下，我们叫“丽娜咖啡”吧。",
+                "words": [
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "我们|wo3 men5",
+                  "叫|jiao4",
+                  "丽娜|li4 na4",
+                  "咖啡|ka1 fei1",
+                  "吧|ba5"
+                ],
+                "spoken": "deng3/yi2 xia4 , wo3 men5/jiao4/li4 na4/ka1 fei1/ba5 .",
+                "de": "Moment, nennen wir es doch „Café Lena“.",
+                "why": "Das Café gehört der Schwester und ihrem Mann, nicht Lena."
+              },
+              {
+                "zh": "等一下，门口那幅画不美观，拿下来吧。",
+                "words": [
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "门口|men2 kou3",
+                  "那|na4",
+                  "幅|fu2",
+                  "画|hua4",
+                  "不|bu4",
+                  "美观|mei3 guan1",
+                  "拿|na2",
+                  "下来|xia4 lai2",
+                  "吧|ba5"
+                ],
+                "spoken": "deng3/yi2 xia4 , men2 kou3/na4/fu2/hua4/bu4/mei3 guan1 , na2/xia4 lai5/ba5 .",
+                "de": "Moment, das Bild neben der Tür sieht nicht gut aus, nehmen wir es ab.",
+                "why": "Es ist das beste Bild des Malers, und die Schwester hat es gerade erst aufgehängt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-18",
+          "who": "xinyi",
+          "zh": "是浩然的猫！它在画里睡得真香。",
+          "words": [
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "猫|mao1",
+            "它|ta1",
+            "在|zai4",
+            "画|hua4",
+            "里|li3",
+            "睡|shui4",
+            "得|de5",
+            "真|zhen1",
+            "香|xiang1"
+          ],
+          "spoken": "shi4/hao4 ran2/de5/mao1 ! ta1/zai4/hua4/li3/shui4/de5/zhen1/xiang1 .",
+          "de": "Das ist Haorans Katze! Auf dem Bild schläft sie ganz tief.",
+          "lit": "Es ist Haorans Katze! Sie schläft im Bild wirklich süß."
+        },
+        {
+          "id": "h6-cv05-19",
+          "who": "lena",
+          "zh": "叫“猫画咖啡”怎么样？有猫，有画，还有咖啡。",
+          "words": [
+            "叫|jiao4",
+            "猫|mao1",
+            "画|hua4",
+            "咖啡|ka1 fei1",
+            "怎么样|zen3 me5 yang4",
+            "有|you3",
+            "猫|mao1",
+            "有|you3",
+            "画|hua4",
+            "还|hai2",
+            "有|you3",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "jiao4/mao1/hua4/ka1 fei1/zen3 me5 yang4 ? you3/mao1 , you3/hua4 , hai2/you3/ka1 fei1 .",
+          "de": "Wie wäre „Café Katzenbild“? Es gibt eine Katze, Bilder und Kaffee.",
+          "lit": "Wie wäre es, „Katzenbild-Kaffee“ zu nennen? Es gibt eine Katze, es gibt Bilder, und es gibt auch Kaffee.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "叫“小狗咖啡”怎么样？",
+                "words": [
+                  "叫|jiao4",
+                  "小|xiao3",
+                  "狗|gou3",
+                  "咖啡|ka1 fei1",
+                  "怎么样|zen3 me5 yang4"
+                ],
+                "spoken": "jiao4/xiao2/gou3/ka1 fei1/zen3 me5 yang4 ?",
+                "de": "Wie wäre „Café Hündchen“?",
+                "why": "Auf dem Bild ist eine Katze, kein Hund."
+              },
+              {
+                "zh": "叫“猫画咖啡”？不行，客人都不喜欢猫。",
+                "words": [
+                  "叫|jiao4",
+                  "猫|mao1",
+                  "画|hua4",
+                  "咖啡|ka1 fei1",
+                  "不行|bu4 xing2",
+                  "客人|ke4 ren2",
+                  "都|dou1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "猫|mao1"
+                ],
+                "spoken": "jiao4/mao1/hua4/ka1 fei1 ? bu4 xing2 , ke4 ren2/dou1/bu4/xi3 huan5/mao1 .",
+                "de": "„Café Katzenbild“? Geht nicht, die Gäste mögen alle keine Katzen.",
+                "why": "Lena hat die Idee gerade selbst gehabt und findet sie gut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-20",
+          "who": "jj",
+          "zh": "猫画咖啡……简单，好听，又有我们自己的特色。我喜欢！",
+          "words": [
+            "猫|mao1",
+            "画|hua4",
+            "咖啡|ka1 fei1",
+            "简单|jian3 dan1",
+            "好听|hao3 ting1",
+            "又|you4",
+            "有|you3",
+            "我们|wo3 men5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "特色|te4 se4",
+            "我|wo3",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "mao1/hua4/ka1 fei1/jian3 dan1 , hao3 ting1 , you4/you2/wo3 men5/zi4 ji3/de5/te4 se4 . wo2/xi3 huan5 !",
+          "de": "Café Katzenbild … einfach, klingt schön und ist ganz unser eigenes. Gefällt mir!",
+          "lit": "Katzenbild-Kaffee … einfach, klingt gut und hat auch unsere eigene Besonderheit. Ich mag es!"
+        },
+        {
+          "id": "h6-cv05-21",
+          "who": "hj",
+          "zh": "我画了十几年画，最受欢迎的竟然是一只猫。",
+          "words": [
+            "我|wo3",
+            "画|hua4",
+            "了|le5",
+            "十|shi2",
+            "几|ji3",
+            "年|nian2",
+            "画|hua4",
+            "最|zui4",
+            "受|shou4",
+            "欢迎|huan1 ying2",
+            "的|de5",
+            "竟然|jing4 ran2",
+            "是|shi4",
+            "一|yi1",
+            "只|zhi1",
+            "猫|mao1"
+          ],
+          "spoken": "wo3/hua4/le5/shi2/ji3/nian2/hua4 , zui4/shou4/huan1 ying2/de5/jing4 ran2/shi4/yi4/zhi1/mao1 .",
+          "de": "Ich male seit über zehn Jahren, und am beliebtesten ist ausgerechnet eine Katze.",
+          "lit": "Ich habe über zehn Jahre gemalt, das Beliebteste ist unerwartet eine Katze."
+        },
+        {
+          "id": "h6-cv05-22",
+          "who": "lena",
+          "zh": "这说明你画猫画得最好！明天我就告诉浩然。",
+          "words": [
+            "这|zhe4",
+            "说明|shuo1 ming2",
+            "你|ni3",
+            "画|hua4",
+            "猫|mao1",
+            "画|hua4",
+            "得|de5",
+            "最好|zui4 hao3",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "就|jiu4",
+            "告诉|gao4 su5",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "zhe4/shuo1 ming2/ni3/hua4/mao1/hua4/de5/zui4 hao3 ! ming2 tian1/wo3/jiu4/gao4 su5/hao4 ran2 .",
+          "de": "Das zeigt doch, dass du Katzen am besten malst! Morgen sage ich es Haoran.",
+          "lit": "Das erklärt, dass du Katzen malend am besten malst! Morgen sage ich es gleich Haoran.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这说明你应该换一个工作。",
+                "words": [
+                  "这|zhe4",
+                  "说明|shuo1 ming2",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "换|huan4",
+                  "一|yi1",
+                  "个|ge4",
+                  "工作|gong1 zuo4"
+                ],
+                "spoken": "zhe4/shuo1 ming2/ni3/ying1 gai1/huan4/yi2/ge5/gong1 zuo4 .",
+                "de": "Das zeigt, dass du dir eine andere Arbeit suchen solltest.",
+                "why": "Das wäre gemein; Lena mag seine Bilder."
+              },
+              {
+                "zh": "这说明猫不喜欢你。",
+                "words": [
+                  "这|zhe4",
+                  "说明|shuo1 ming2",
+                  "猫|mao1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "你|ni3"
+                ],
+                "spoken": "zhe4/shuo1 ming2/mao1/bu4/xi3 huan5/ni3 .",
+                "de": "Das zeigt, dass die Katze dich nicht mag.",
+                "why": "Die Katze schlief bei seinem ersten Besuch die ganze Zeit neben ihm, und Lena will ihn loben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv05-23",
+          "who": "xinyi",
+          "zh": "浩然知道了一定会说：我的猫给你们找了个好名字，我喝咖啡得免费！",
+          "words": [
+            "浩然|hao4 ran2",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "说|shuo1",
+            "我|wo3",
+            "的|de5",
+            "猫|mao1",
+            "给|gei3",
+            "你们|ni3 men5",
+            "找|zhao3",
+            "了|le5",
+            "个|ge4",
+            "好|hao3",
+            "名字|ming2 zi5",
+            "我|wo3",
+            "喝|he1",
+            "咖啡|ka1 fei1",
+            "得|dei3",
+            "免费|mian3 fei4"
+          ],
+          "spoken": "hao4 ran2/zhi1 dao4/le5/yi2 ding4/hui4/shuo1 : wo3/de5/mao1/gei2/ni3 men5/zhao3/le5/ge4/hao3/ming2 zi5 , wo3/he1/ka1 fei1/dei2/mian3 fei4 !",
+          "de": "Wenn Haoran das erfährt, sagt er bestimmt: Meine Katze hat euch einen guten Namen besorgt, also trinke ich umsonst!",
+          "lit": "Wenn Haoran es erfährt, wird er bestimmt sagen: Meine Katze hat euch einen guten Namen gefunden, wenn ich Kaffee trinke, muss es kostenlos sein!"
+        },
+        {
+          "id": "h6-cv05-24",
+          "who": "jj",
+          "zh": "免费？那他每天都要来了！",
+          "words": [
+            "免费|mian3 fei4",
+            "那|na4",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "要|yao4",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "mian3 fei4 ? na4/ta1/mei3/tian1/dou1/yao4/lai2/le5 !",
+          "de": "Umsonst? Dann kommt er ja jeden Tag!",
+          "lit": "Kostenlos? Dann wird er jeden Tag kommen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Haoran nicht mehr dabei?",
+          "options": [
+            "Er muss morgen um vier aufstehen.",
+            "Er ist beleidigt wegen des Bildes.",
+            "Er arbeitet heute Abend noch im Laden."
+          ],
+          "answer": 0,
+          "at": "h6-cv05-01"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv05-03",
+          "q": {
+            "id": "h6-cv05-q1",
+            "zh": "咖啡店星期几开业？",
+            "words": [
+              "咖啡|ka1 fei1",
+              "店|dian4",
+              "星期|xing1 qi1",
+              "几|ji3",
+              "开业|kai1 ye4"
+            ],
+            "spoken": "ka1 fei1/dian4/xing1 qi1/ji3/kai1 ye4 ?",
+            "de": "An welchem Tag macht das Café auf?"
+          },
+          "options": [
+            {
+              "id": "h6-cv05-q1a",
+              "zh": "星期三。",
+              "words": [
+                "星期|xing1 qi1",
+                "三|san1"
+              ],
+              "spoken": "xing1 qi1/san1 .",
+              "de": "Am Mittwoch."
+            },
+            {
+              "id": "h6-cv05-q1b",
+              "zh": "星期一。",
+              "words": [
+                "星期|xing1 qi1",
+                "一|yi1"
+              ],
+              "spoken": "xing1 qi1/yi1 .",
+              "de": "Am Montag."
+            },
+            {
+              "id": "h6-cv05-q1c",
+              "zh": "星期天。",
+              "words": [
+                "星期天|xing1 qi1 tian1"
+              ],
+              "spoken": "xing1 qi1 tian1 .",
+              "de": "Am Sonntag."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv05-04",
+          "q": {
+            "id": "h6-cv05-q2",
+            "zh": "名字的事困扰了他们多长时间？",
+            "words": [
+              "名字|ming2 zi5",
+              "的|de5",
+              "事|shi4",
+              "困扰|kun4 rao3",
+              "了|le5",
+              "他们|ta1 men5",
+              "多|duo1",
+              "长|chang2",
+              "时间|shi2 jian1"
+            ],
+            "spoken": "ming2 zi5/de5/shi4/kun4 rao3/le5/ta1 men5/duo1/chang2/shi2 jian1 ?",
+            "de": "Wie lange plagt sie die Namensfrage schon?"
+          },
+          "options": [
+            {
+              "id": "h6-cv05-q2a",
+              "zh": "一个多月。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "多|duo1",
+                "月|yue4"
+              ],
+              "spoken": "yi2/ge5/duo1/yue4 .",
+              "de": "Über einen Monat."
+            },
+            {
+              "id": "h6-cv05-q2b",
+              "zh": "一个星期。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "星期|xing1 qi1"
+              ],
+              "spoken": "yi2/ge5/xing1 qi1 .",
+              "de": "Eine Woche."
+            },
+            {
+              "id": "h6-cv05-q2c",
+              "zh": "二十多天。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "多|duo1",
+                "天|tian1"
+              ],
+              "spoken": "er4/shi2/duo1/tian1 .",
+              "de": "Über zwanzig Tage."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was stört Lena an „Café Rad“?",
+          "options": [
+            "Die Gäste würden denken, dass man hier Fahrräder repariert.",
+            "Der Name ist zu lang.",
+            "In der Straße gibt es schon ein Café mit dem Namen."
+          ],
+          "answer": 0,
+          "at": "h6-cv05-07",
+          "from": "h6-cv05-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv05-09",
+          "at": "h6-cv05-10",
+          "q": {
+            "id": "h6-cv05-q3",
+            "zh": "为什么不叫“胡同咖啡”？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "叫|jiao4",
+              "胡同|hu2 tong4",
+              "咖啡|ka1 fei1"
+            ],
+            "spoken": "wei4 shen2 me5/bu2/jiao4/hu2 tong4/ka1 fei1 ?",
+            "de": "Warum nennen sie es nicht „Hutong-Café“?"
+          },
+          "options": [
+            {
+              "id": "h6-cv05-q3a",
+              "zh": "叫这个名字的店太多了。",
+              "words": [
+                "叫|jiao4",
+                "这个|zhe4 ge5",
+                "名字|ming2 zi5",
+                "的|de5",
+                "店|dian4",
+                "太|tai4",
+                "多|duo1",
+                "了|le5"
+              ],
+              "spoken": "jiao4/zhe4 ge5/ming2 zi5/de5/dian4/tai4/duo1/le5 .",
+              "de": "Es gibt zu viele Läden mit diesem Namen."
+            },
+            {
+              "id": "h6-cv05-q3b",
+              "zh": "这个名字太难记了。",
+              "words": [
+                "这个|zhe4 ge5",
+                "名字|ming2 zi5",
+                "太|tai4",
+                "难|nan2",
+                "记|ji4",
+                "了|le5"
+              ],
+              "spoken": "zhe4 ge5/ming2 zi5/tai4/nan2/ji4/le5 .",
+              "de": "Den Namen kann man sich schwer merken."
+            },
+            {
+              "id": "h6-cv05-q3c",
+              "zh": "他们的店不在胡同里。",
+              "words": [
+                "他们|ta1 men5",
+                "的|de5",
+                "店|dian4",
+                "不|bu4",
+                "在|zai4",
+                "胡同|hu2 tong4",
+                "里|li3"
+              ],
+              "spoken": "ta1 men5/de5/dian4/bu2/zai4/hu2 tong4/li3 .",
+              "de": "Ihr Café liegt nicht im Hutong."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was würden die Gäste bei „Café Hamburg“ denken?",
+          "options": [
+            "dass es dort Hamburger gibt",
+            "dass Lena das Café gehört",
+            "dass es nur deutschen Kaffee gibt"
+          ],
+          "answer": 0,
+          "at": "h6-cv05-13",
+          "from": "h6-cv05-12"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv05-17",
+          "at": "h6-cv05-20",
+          "q": {
+            "id": "h6-cv05-q4",
+            "zh": "最后，咖啡店叫什么名字？",
+            "words": [
+              "最后|zui4 hou4",
+              "咖啡|ka1 fei1",
+              "店|dian4",
+              "叫|jiao4",
+              "什么|shen2 me5",
+              "名字|ming2 zi5"
+            ],
+            "spoken": "zui4 hou4 , ka1 fei1/dian4/jiao4/shen2 me5/ming2 zi5 ?",
+            "de": "Wie heißt das Café am Ende?"
+          },
+          "options": [
+            {
+              "id": "h6-cv05-q4a",
+              "zh": "猫画咖啡。",
+              "words": [
+                "猫|mao1",
+                "画|hua4",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "mao1/hua4/ka1 fei1 .",
+              "de": "Café Katzenbild."
+            },
+            {
+              "id": "h6-cv05-q4b",
+              "zh": "汉堡咖啡。",
+              "words": [
+                "汉堡|han4 bao3",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "han4 bao3/ka1 fei1 .",
+              "de": "Café Hamburg."
+            },
+            {
+              "id": "h6-cv05-q4c",
+              "zh": "轮子咖啡。",
+              "words": [
+                "轮子|lun2 zi5",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "lun2 zi5/ka1 fei1 .",
+              "de": "Café Rad."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv05-21"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv05-08",
+          "gap": 5,
+          "wrong": [
+            "创办|chuang4 ban4",
+            "排除|pai2 chu2"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv05-02",
+            "h6-cv05-05",
+            "h6-cv05-16",
+            "h6-cv05-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "创意|chuang4 yi4",
+            "困扰|kun4 rao3",
+            "特色|te4 se4",
+            "牌子|pai2 zi5"
           ]
         }
       ],
