@@ -2076,6 +2076,175 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g400",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 456",
+      "title": "Nur wenn: 除非 …，才 …",
+      "summary": "除非 (chúfēi) nennt die einzige Bedingung, unter der etwas geschieht: „nur wenn …“. Im zweiten Teil steht 才 (cái). 除非水进了院子，我才走。 Nur wenn das Wasser in den Hof kommt, gehe ich.",
+      "explain": [
+        "除非 … 才 … sagt dasselbe wie 只有 … 才 … (Lektion {lektion:h3-g97}), klingt aber stärker: Es gibt keinen anderen Weg. Oft klingt Trotz oder Nachdruck mit, wie bei 二爷爷, der sein Haus nicht verlassen will.",
+        "Was nach 才 folgt, geschieht nur unter dieser Bedingung, sonst nicht. Darum steht dort oft 会 (huì) oder 能 (néng): 你除非看见水，才会相信。 Du glaubst es erst, wenn du das Wasser siehst."
+      ],
+      "patterns": [
+        {
+          "form": "除非 + Bedingung，(Subjekt) 才 …",
+          "de": "nur wenn …, (dann) …"
+        }
+      ],
+      "examples": [
+        "h6-l100-s03",
+        "h6-l100-s04"
+      ],
+      "pitfalls": [
+        "Im zweiten Teil steht 才, nicht 就 (jiù): Nicht 除非水进了院子，我就走。 Mit 就 sagt man 只要 … 就 … „sobald, wenn nur …“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g401",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 457",
+      "title": "Es sei denn: 除非 …，否则 …",
+      "summary": "除非 … 否则 … (chúfēi … fǒuzé …) nennt eine Bedingung und sagt, was geschieht, wenn sie fehlt: „es sei denn …, sonst …“. 除非先烧开，否则井里的水不能喝。 Das Brunnenwasser darf man nur abgekocht trinken.",
+      "explain": [
+        "Statt 否则 (fǒuzé) sagt man im Gespräch oft 不然 (bùrán). Im zweiten Teil steht meist eine Verneinung: Ohne die Bedingung geht es nicht. 除非把水管修好 (chúfēi bǎ shuǐguǎn xiūhǎo)，不然村里没有饮用水。 Solange die Leitung nicht repariert ist, gibt es im Dorf kein Trinkwasser.",
+        "Der Teil mit 除非 kann auch hinten stehen, dann ohne 否则: 他不会离开灾区，除非村里的人都安全了。 Er verlässt das Katastrophengebiet nicht, es sei denn, alle im Dorf sind in Sicherheit. Mit 要 … 除非 … sagt man, was man dafür unbedingt tun muss: 要想按时到，除非现在就出发。 Wer pünktlich sein will, muss sofort los."
+      ],
+      "patterns": [
+        {
+          "form": "除非 + Bedingung，否则 / 不然 + (meist verneint) …",
+          "de": "es sei denn …, sonst …"
+        },
+        {
+          "form": "…，除非 + Bedingung",
+          "de": "…, es sei denn …"
+        }
+      ],
+      "examples": [
+        "h6-l101-s19",
+        "h6-l101-s20",
+        "h6-l101-s21"
+      ],
+      "pitfalls": [
+        "除非 … 否则 … und 除非 … 才 … (Lektion {lektion:h6-g400}) sagen dasselbe von zwei Seiten: 除非先烧开，才能喝 „nur abgekocht kann man es trinken“ und 除非先烧开，否则不能喝 „ohne Abkochen kann man es nicht trinken“. Nach 否则 also nicht noch einmal 才."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g405",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 456, 457",
+      "title": "Gegenüberstellung: 除非, 只有, 只要",
+      "summary": "Alle drei nennen eine Bedingung. 只要 … 就 sagt „das genügt schon“, 只有 … 才 „nur so, sonst nicht“. 除非 sagt dasselbe wie 只有, aber nachdrücklicher, und nur 除非 kann auch gleich nennen, was sonst geschieht: 除非 …，否则 ….",
+      "explain": [
+        "只有 … 才 und 只要 … 就 (Lektion {lektion:h3-g99}) kennst du schon: Reicht die Bedingung aus, nimmt man 只要 … 就; gibt es keinen anderen Weg, nimmt man 只有 … 才.",
+        "除非 … 才 (Lektion {lektion:h6-g400}) heißt wie 只有 … 才 „nur wenn“, klingt aber strenger, oft bei einer Bedingung, die kaum eintritt. Nur 除非 verbindet sich auch mit 否则 oder 不然 (Lektion {lektion:h6-g401}), und nur 除非 kann hinten stehen: 我哪儿也不去 (wǒ nǎr yě bù qù)，除非房子倒了 (chúfēi fángzi dǎo le)。 Ich gehe nirgendwohin, es sei denn, das Haus stürzt ein."
+      ],
+      "patterns": [
+        {
+          "form": "只要 A，就 B",
+          "de": "wenn nur A, dann B (A genügt schon)"
+        },
+        {
+          "form": "只有 A，才 B",
+          "de": "nur wenn A, dann B (ohne A nicht)"
+        },
+        {
+          "form": "除非 A，才 B / 除非 A，否则 B",
+          "de": "nur wenn A …; es sei denn A, sonst … (nachdrücklich)"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Die Paare nicht mischen: Zu 只要 gehört 就, zu 只有 und 除非 gehört 才. 否则 geht nur mit 除非, nicht mit 只有 oder 只要."
+      ],
+      "contrast": {
+        "sides": [
+          {
+            "label": "只要 … 就",
+            "text": "Das genügt schon: Mehr braucht es nicht.",
+            "sentence": "h6-l102-s37"
+          },
+          {
+            "label": "只有 … 才",
+            "text": "Nur so, sonst nicht: Es gibt keinen anderen Weg.",
+            "sentence": "h6-l102-s38"
+          },
+          {
+            "label": "除非 … 否则",
+            "text": "Die einzige Ausnahme, nachdrücklich; dazu, was sonst gilt.",
+            "sentence": "h6-l102-s40"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Xinyi macht ihren Kommilitonen Mut: Schon ein kleiner Betrag von jedem hilft dem Katastrophengebiet sehr.",
+            "answer": "h6-l102-s37",
+            "wrong": [
+              "h6-l102-s38"
+            ],
+            "why": "Das genügt schon: 只要 … 就. 只有 … 才 würde sagen, dass es keinen anderen Weg gibt."
+          },
+          {
+            "situation": "Die Nachrichten erklären: Solange die Straße kaputt ist, kommen die großen Wagen auf keinen Fall in die Berge.",
+            "answer": "h6-l102-s38",
+            "wrong": [
+              "h6-l102-s37"
+            ],
+            "why": "Kein anderer Weg: 只有 … 才. Mit 只要 … 就 hieße es, die Straße allein genüge schon."
+          },
+          {
+            "situation": "Der Großonkel sagt sehr bestimmt, dass er nirgendwohin zieht, höchstens im allerschlimmsten Fall.",
+            "answer": "h6-l102-s40",
+            "wrong": [
+              "h6-l102-s42"
+            ],
+            "why": "除非 … 否则 nennt die einzige Ausnahme und gleich dazu, was sonst gilt. Der Satz mit 只要 … 就 sagt dagegen, was schon genügt."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g409",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Der große Yu bändigt die Flut (治水)",
+      "summary": "Die bekannteste Flutsage Chinas heißt 大禹治水 (Dà Yǔ zhì shuǐ) „der große Yu bändigt das Wasser“. Der Überlieferung nach versuchte zuerst Yus Vater Gun, 鲧 (Gǔn), neun Jahre lang vergeblich, die Flut aufzuhalten. Sein Sohn Yu, 禹 (Yǔ), arbeitete dann dreizehn Jahre fern von zu Hause, bis das Wasser wieder in seinen Bahnen floss.",
+      "explain": [
+        "So erzählen es die „Aufzeichnungen des Historikers“, 史记 (Shǐjì), die Sima Qian, 司马迁 (Sīmǎ Qiān), um 100 v. Chr. schrieb: Yu blieb dreizehn Jahre draußen, 居外十三年 (jū wài shísān nián), und kam er an seinem eigenen Tor vorbei, wagte er nicht hineinzugehen, 过家门不敢入 (guò jiāmén bù gǎn rù). Daher kennt man die Redewendung 三过家门而不入 (sān guò jiāmén ér bù rù) „dreimal am eigenen Haus vorbei und nicht hinein“ für jemanden, der seine Aufgabe über das eigene Leben stellt.",
+        "Nach der bekannten Erzählung wollte Gun das Wasser mit Dämmen aus Erde versperren, Yu dagegen grub Kanäle und leitete es zum Meer ab. Darum sagt man bis heute, auch über ganz andere Probleme: 堵不如疏 (dǔ bùrú shū) „Ableiten ist besser als Versperren“. Der Überlieferung nach wurde Yu danach Herrscher und gründete die erste Dynastie, Xia, 夏 (Xià)."
+      ],
+      "patterns": [
+        {
+          "form": "大禹治水 (Dà Yǔ zhì shuǐ)",
+          "de": "der große Yu bändigt die Flut"
+        },
+        {
+          "form": "三过家门而不入 (sān guò jiāmén ér bù rù)",
+          "de": "dreimal am eigenen Haus vorbei, ohne hineinzugehen"
+        },
+        {
+          "form": "堵不如疏 (dǔ bùrú shū)",
+          "de": "Ableiten ist besser als Versperren"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

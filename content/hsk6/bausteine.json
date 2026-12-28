@@ -2,7 +2,7 @@
   "level": 6,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "bausteine": [
     {
@@ -270,6 +270,19 @@
       "unit": "h6-u20",
       "chars": [
         "雷"
+      ]
+    },
+    {
+      "part": "力",
+      "de": "Kraft",
+      "unit": "h6-u21",
+      "chars": [
+        "劣"
+      ],
+      "known": [
+        "男",
+        "努",
+        "办"
       ]
     }
   ]

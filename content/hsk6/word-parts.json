@@ -2,7 +2,7 @@
   "level": 6,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "words": {
     "职位|zhi2 wei4": [
@@ -8463,6 +8463,470 @@
       [
         "到",
         "(Ergebnis)"
+      ]
+    ],
+    "毫米|hao2 mi3": [
+      [
+        "毫",
+        "Tausendstel"
+      ],
+      [
+        "米",
+        "Meter"
+      ]
+    ],
+    "水流|shui3 liu2": [
+      [
+        "水",
+        "Wasser"
+      ],
+      [
+        "流",
+        "fließen"
+      ]
+    ],
+    "地形|di4 xing2": [
+      [
+        "地",
+        "Erde, Boden"
+      ],
+      [
+        "形",
+        "Form"
+      ]
+    ],
+    "恶劣|e4 lie4": [
+      [
+        "恶",
+        "böse, übel"
+      ],
+      [
+        "劣",
+        "minderwertig"
+      ]
+    ],
+    "洪水|hong2 shui3": [
+      [
+        "洪",
+        "gewaltig, Flut"
+      ],
+      [
+        "水",
+        "Wasser"
+      ]
+    ],
+    "水库|shui3 ku4": [
+      [
+        "水",
+        "Wasser"
+      ],
+      [
+        "库",
+        "Speicher, Lager"
+      ]
+    ],
+    "灾害|zai1 hai4": [
+      [
+        "灾",
+        "Unglück"
+      ],
+      [
+        "害",
+        "Schaden"
+      ]
+    ],
+    "旱灾|han4 zai1": [
+      [
+        "旱",
+        "Trockenheit"
+      ],
+      [
+        "灾",
+        "Unglück"
+      ]
+    ],
+    "温和|wen1 he2": [
+      [
+        "温",
+        "warm, mild"
+      ],
+      [
+        "和",
+        "sanft, friedlich"
+      ]
+    ],
+    "淹没|yan1 mo4": [
+      [
+        "淹",
+        "überfluten"
+      ],
+      [
+        "没",
+        "versinken"
+      ]
+    ],
+    "求救|qiu2 jiu4": [
+      [
+        "求",
+        "bitten"
+      ],
+      [
+        "救",
+        "retten"
+      ]
+    ],
+    "救命|jiu4 ming4": [
+      [
+        "救",
+        "retten"
+      ],
+      [
+        "命",
+        "Leben"
+      ]
+    ],
+    "救援|jiu4 yuan2": [
+      [
+        "救",
+        "retten"
+      ],
+      [
+        "援",
+        "helfen"
+      ]
+    ],
+    "遭遇|zao1 yu4": [
+      [
+        "遭",
+        "erleiden"
+      ],
+      [
+        "遇",
+        "begegnen"
+      ]
+    ],
+    "转移|zhuan3 yi2": [
+      [
+        "转",
+        "wenden"
+      ],
+      [
+        "移",
+        "verschieben"
+      ]
+    ],
+    "伤亡|shang1 wang2": [
+      [
+        "伤",
+        "verletzt"
+      ],
+      [
+        "亡",
+        "sterben"
+      ]
+    ],
+    "伤员|shang1 yuan2": [
+      [
+        "伤",
+        "verletzt"
+      ],
+      [
+        "员",
+        "Person"
+      ]
+    ],
+    "受灾|shou4 zai1": [
+      [
+        "受",
+        "erleiden"
+      ],
+      [
+        "灾",
+        "Unglück"
+      ]
+    ],
+    "除非|chu2 fei1": [
+      [
+        "除",
+        "außer"
+      ],
+      [
+        "非",
+        "nicht"
+      ]
+    ],
+    "灾区|zai1 qu1": [
+      [
+        "灾",
+        "Unglück"
+      ],
+      [
+        "区",
+        "Gebiet"
+      ]
+    ],
+    "灾难|zai1 nan4": [
+      [
+        "灾",
+        "Unglück"
+      ],
+      [
+        "难",
+        "Not"
+      ]
+    ],
+    "遭受|zao1 shou4": [
+      [
+        "遭",
+        "erleiden"
+      ],
+      [
+        "受",
+        "ertragen"
+      ]
+    ],
+    "路况|lu4 kuang4": [
+      [
+        "路",
+        "Straße"
+      ],
+      [
+        "况",
+        "Lage"
+      ]
+    ],
+    "路面|lu4 mian4": [
+      [
+        "路",
+        "Straße"
+      ],
+      [
+        "面",
+        "Oberfläche"
+      ]
+    ],
+    "短缺|duan3 que1": [
+      [
+        "短",
+        "zu kurz, fehlen"
+      ],
+      [
+        "缺",
+        "fehlen"
+      ]
+    ],
+    "饮用水|yin3 yong4 shui3": [
+      [
+        "饮",
+        "trinken"
+      ],
+      [
+        "用",
+        "benutzen"
+      ],
+      [
+        "水",
+        "Wasser"
+      ]
+    ],
+    "供给|gong1 ji3": [
+      [
+        "供",
+        "versorgen"
+      ],
+      [
+        "给",
+        "geben"
+      ]
+    ],
+    "发放|fa1 fang4": [
+      [
+        "发",
+        "ausgeben"
+      ],
+      [
+        "放",
+        "freigeben"
+      ]
+    ],
+    "捐款|juan1 kuan3": [
+      [
+        "捐",
+        "spenden"
+      ],
+      [
+        "款",
+        "Geldbetrag"
+      ]
+    ],
+    "捐赠|juan1 zeng4": [
+      [
+        "捐",
+        "spenden"
+      ],
+      [
+        "赠",
+        "schenken"
+      ]
+    ],
+    "公益|gong1 yi4": [
+      [
+        "公",
+        "öffentlich"
+      ],
+      [
+        "益",
+        "Nutzen"
+      ]
+    ],
+    "团体|tuan2 ti3": [
+      [
+        "团",
+        "Gruppe"
+      ],
+      [
+        "体",
+        "Körper"
+      ]
+    ],
+    "号召|hao4 zhao4": [
+      [
+        "号",
+        "rufen"
+      ],
+      [
+        "召",
+        "herbeirufen"
+      ]
+    ],
+    "团结|tuan2 jie2": [
+      [
+        "团",
+        "Gruppe"
+      ],
+      [
+        "结",
+        "binden"
+      ]
+    ],
+    "搜集|sou1 ji2": [
+      [
+        "搜",
+        "suchen"
+      ],
+      [
+        "集",
+        "sammeln"
+      ]
+    ],
+    "救灾|jiu4 zai1": [
+      [
+        "救",
+        "retten"
+      ],
+      [
+        "灾",
+        "Unglück"
+      ]
+    ],
+    "救助|jiu4 zhu4": [
+      [
+        "救",
+        "retten"
+      ],
+      [
+        "助",
+        "helfen"
+      ]
+    ],
+    "贫困|pin2 kun4": [
+      [
+        "贫",
+        "arm"
+      ],
+      [
+        "困",
+        "Not"
+      ]
+    ],
+    "出力|chu1 li4": [
+      [
+        "出",
+        "hergeben"
+      ],
+      [
+        "力",
+        "Kraft"
+      ]
+    ],
+    "家园|jia1 yuan2": [
+      [
+        "家",
+        "Haus, Familie"
+      ],
+      [
+        "园",
+        "Garten"
+      ]
+    ],
+    "重建|chong2 jian4": [
+      [
+        "重",
+        "erneut"
+      ],
+      [
+        "建",
+        "bauen"
+      ]
+    ],
+    "严厉|yan2 li4": [
+      [
+        "严",
+        "streng"
+      ],
+      [
+        "厉",
+        "scharf, hart"
+      ]
+    ],
+    "协助|xie2 zhu4": [
+      [
+        "协",
+        "gemeinsam"
+      ],
+      [
+        "助",
+        "helfen"
+      ]
+    ],
+    "互助|hu4 zhu4": [
+      [
+        "互",
+        "gegenseitig"
+      ],
+      [
+        "助",
+        "helfen"
+      ]
+    ],
+    "货车|huo4 che1": [
+      [
+        "货",
+        "Ware"
+      ],
+      [
+        "车",
+        "Wagen"
+      ]
+    ],
+    "专用|zhuan1 yong4": [
+      [
+        "专",
+        "eigens"
+      ],
+      [
+        "用",
+        "benutzen"
       ]
     ]
   }

@@ -507,6 +507,31 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "grammar": "h6-g400",
+      "sentences": [
+        "h6-l100-s09",
+        "h6-l100-s40",
+        "h6-l102-s41",
+        "h6-l103-s40"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g401",
+      "sentences": [
+        "h6-l101-s40",
+        "h6-l102-s40",
+        "h6-l103-s51"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

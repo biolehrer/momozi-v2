@@ -2,7 +2,7 @@
   "level": 6,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "words": {
     "求职|qiu2 zhi2": {
@@ -745,6 +745,27 @@
         "电脑|dian4 nao3",
         "来源|lai2 yuan2",
         "电梯|dian4 ti1"
+      ]
+    },
+    "路面|lu4 mian4": {
+      "wrong": [
+        "路口|lu4 kou3",
+        "面包|mian4 bao1",
+        "见面|jian4 mian4"
+      ]
+    },
+    "伤员|shang1 yuan2": {
+      "wrong": [
+        "受伤|shou4 shang1",
+        "员工|yuan2 gong1",
+        "演员|yan3 yuan2"
+      ]
+    },
+    "互助|hu4 zhu4": {
+      "wrong": [
+        "互相|hu4 xiang1",
+        "帮助|bang1 zhu4",
+        "互联网|hu4 lian2 wang3"
       ]
     }
   }

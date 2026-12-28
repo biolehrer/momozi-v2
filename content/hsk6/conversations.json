@@ -27010,6 +27010,1334 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv21",
+      "title": "Ein Anruf in der Nacht",
+      "scene": "Kurz vor Mitternacht ruft Xinyi den Großonkel an: Die Häuser am Fluss sollen geräumt werden.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "eryeye": {
+          "name": "二爷爷",
+          "de": "Xinyis Großonkel",
+          "voice": "m"
+        },
+        "ernainai": {
+          "name": "二奶奶",
+          "de": "Xinyis Großtante",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv21-01",
+          "who": "xinyi",
+          "zh": "喂，二爷爷！是我，欣怡。爷爷说村里通知你们转移，你们走了吗？",
+          "words": [
+            "喂|wei4",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "是|shi4",
+            "我|wo3",
+            "欣怡|xin1 yi2",
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "村|cun1",
+            "里|li3",
+            "通知|tong1 zhi1",
+            "你们|ni3 men5",
+            "转移|zhuan3 yi2",
+            "你们|ni3 men5",
+            "走|zou3",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "wei4 , er4/ye2 ye5 ! shi4/wo3 , xin1 yi2 . ye2 ye5/shuo1/cun1/li5/tong1 zhi1/ni3 men5/zhuan3 yi2 , ni3 men5/zou3/le5/ma5 ?",
+          "de": "Hallo, Großonkel! Ich bin’s, Xinyi. Opa sagt, das Dorf hat euch aufgefordert zu gehen. Seid ihr schon weg?",
+          "lit": "Hallo, Großonkel! Ich bin es, Xinyi. Opa sagt, das Dorf hat euch mitgeteilt, euch in Sicherheit zu bringen, seid ihr gegangen?"
+        },
+        {
+          "id": "h6-cv21-02",
+          "who": "eryeye",
+          "zh": "没走。雨是大，可是河里的水还没上来呢。这条河我看了几十年，它的脾气我最了解。",
+          "words": [
+            "没|mei2",
+            "走|zou3",
+            "雨|yu3",
+            "是|shi4",
+            "大|da4",
+            "可是|ke3 shi4",
+            "河|he2",
+            "里|li3",
+            "的|de5",
+            "水|shui3",
+            "还|hai2",
+            "没|mei2",
+            "上来|shang4 lai2",
+            "呢|ne5",
+            "这|zhe4",
+            "条|tiao2",
+            "河|he2",
+            "我|wo3",
+            "看|kan4",
+            "了|le5",
+            "几|ji3",
+            "十|shi2",
+            "年|nian2",
+            "它|ta1",
+            "的|de5",
+            "脾气|pi2 qi5",
+            "我|wo3",
+            "最|zui4",
+            "了解|liao3 jie3"
+          ],
+          "spoken": "mei2/zou3 . yu3/shi4/da4 , ke3 shi4/he2/li5/de5/shui3/hai2/mei2/shang4 lai5/ne5 . zhe4/tiao2/he2/wo3/kan4/le5/ji3/shi2/nian2 , ta1/de5/pi2 qi5/wo3/zui4/liao2 jie3 .",
+          "de": "Nein. Der Regen ist zwar stark, aber der Fluss ist noch nicht gestiegen. Diesen Fluss kenne ich seit Jahrzehnten, ich weiß, wie er sich verhält.",
+          "lit": "Nicht gegangen. Der Regen ist schon stark, aber das Wasser im Fluss ist noch nicht heraufgekommen. Diesen Fluss habe ich jahrzehntelang angeschaut, sein Temperament verstehe ich am besten."
+        },
+        {
+          "id": "h6-cv21-03",
+          "who": "lena",
+          "zh": "二爷爷，我是丽娜。广播说山里一夜会下两百多毫米，水库也要放水，您还是先走吧。",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "广播|guang3 bo1",
+            "说|shuo1",
+            "山|shan1",
+            "里|li3",
+            "一|yi1",
+            "夜|ye4",
+            "会|hui4",
+            "下|xia4",
+            "两|liang3",
+            "百|bai3",
+            "多|duo1",
+            "毫米|hao2 mi3",
+            "水库|shui3 ku4",
+            "也|ye3",
+            "要|yao4",
+            "放|fang4",
+            "水|shui3",
+            "您|nin2",
+            "还是|hai2 shi5",
+            "先|xian1",
+            "走|zou3",
+            "吧|ba5"
+          ],
+          "spoken": "er4/ye2 ye5 , wo3/shi4/li4 na4 . guang3 bo1/shuo1/shan1/li5/yi2/ye4/hui4/xia4/liang2/bai3/duo1/hao2 mi3 , shui3 ku4/ye3/yao4/fang4/shui3 , nin2/hai2 shi5/xian1/zou3/ba5 .",
+          "de": "Großonkel, hier ist Lena. Im Radio hieß es, in den Bergen fallen in einer Nacht über zweihundert Millimeter, und der Stausee muss Wasser ablassen. Gehen Sie lieber jetzt.",
+          "lit": "Großonkel, ich bin Lena. Das Radio sagt, in den Bergen fallen in einer Nacht über zweihundert Millimeter, der Stausee muss auch Wasser ablassen, gehen Sie doch lieber zuerst.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "二爷爷，雨这么大，您明天再走吧。",
+                "words": [
+                  "二|er4",
+                  "爷爷|ye2 ye5",
+                  "雨|yu3",
+                  "这么|zhe4 me5",
+                  "大|da4",
+                  "您|nin2",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "走|zou3",
+                  "吧|ba5"
+                ],
+                "spoken": "er4/ye2 ye5 , yu3/zhe4 me5/da4 , nin2/ming2 tian1/zai4/zou3/ba5 .",
+                "de": "Großonkel, bei so starkem Regen gehen Sie lieber morgen.",
+                "why": "Das Dorf will, dass die Häuser am Fluss noch heute Nacht geräumt werden; morgen kann es zu spät sein."
+              },
+              {
+                "zh": "二爷爷，我们明天去看您。",
+                "words": [
+                  "二|er4",
+                  "爷爷|ye2 ye5",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "去|qu4",
+                  "看|kan4",
+                  "您|nin2"
+                ],
+                "spoken": "er4/ye2 ye5 , wo3 men5/ming2 tian1/qu4/kan4/nin2 .",
+                "de": "Großonkel, wir besuchen Sie morgen.",
+                "why": "Bei diesem Wetter fährt niemand in die Berge; Lena will, dass er jetzt in Sicherheit geht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv21-04",
+          "who": "eryeye",
+          "zh": "丽娜啊，你不知道，我们这儿的地形，河水一向……喂？喂？",
+          "words": [
+            "丽娜|li4 na4",
+            "啊|a5",
+            "你|ni3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "我们|wo3 men5",
+            "这儿|zhe4 r5",
+            "的|de5",
+            "地形|di4 xing2",
+            "河|he2",
+            "水|shui3",
+            "一向|yi2 xiang4",
+            "喂|wei4",
+            "喂|wei4"
+          ],
+          "spoken": "li4 na4/a5 , ni3/bu4/zhi1 dao4 , wo3 men5/zhe4 r5/de5/di4 xing2 , he2/shui3/yi2 xiang4/wei4 ? wei4 ?",
+          "de": "Ach, Lena, du weißt nicht, wie das Gelände hier ist, der Fluss hat noch nie … Hallo? Hallo?",
+          "lit": "Lena, du weißt nicht, das Gelände hier bei uns, das Flusswasser immer … Hallo? Hallo?"
+        },
+        {
+          "id": "h6-cv21-05",
+          "who": "xinyi",
+          "zh": "又断了！山里的信号太差了，我再打一次。",
+          "words": [
+            "又|you4",
+            "断|duan4",
+            "了|le5",
+            "山|shan1",
+            "里|li3",
+            "的|de5",
+            "信号|xin4 hao4",
+            "太|tai4",
+            "差|cha4",
+            "了|le5",
+            "我|wo3",
+            "再|zai4",
+            "打|da3",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "you4/duan4/le5 ! shan1/li5/de5/xin4 hao4/tai4/cha4/le5 , wo3/zai4/da3/yi2/ci4 .",
+          "de": "Schon wieder weg! Der Empfang in den Bergen ist furchtbar, ich rufe noch mal an.",
+          "lit": "Wieder abgebrochen! Das Signal in den Bergen ist zu schlecht, ich rufe noch einmal an."
+        },
+        {
+          "id": "h6-cv21-06",
+          "who": "lena",
+          "zh": "别着急。等打通了，你先说最重要的：今天晚上一定要走。",
+          "words": [
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "等|deng3",
+            "打|da3",
+            "通|tong1",
+            "了|le5",
+            "你|ni3",
+            "先|xian1",
+            "说|shuo1",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "走|zou3"
+          ],
+          "spoken": "bie2/zhao2 ji2 . deng2/da3/tong1/le5 , ni3/xian1/shuo1/zui4/zhong4 yao4/de5 : jin1 tian1/wan3 shang5/yi2 ding4/yao4/zou3 .",
+          "de": "Keine Panik. Wenn du durchkommst, sag zuerst das Wichtigste: Heute Nacht müssen sie unbedingt gehen.",
+          "lit": "Nicht eilig sein. Wenn du durchkommst, sag zuerst das Wichtigste: Heute Abend muss man unbedingt gehen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "算了，别打了，他不会听的。",
+                "words": [
+                  "算了|suan4 le5",
+                  "别|bie2",
+                  "打|da3",
+                  "了|le5",
+                  "他|ta1",
+                  "不|bu4",
+                  "会|hui4",
+                  "听|ting1",
+                  "的|de5"
+                ],
+                "spoken": "suan4 le5 , bie2/da3/le5 , ta1/bu2/hui4/ting1/de5 .",
+                "de": "Lass es, ruf nicht mehr an, er hört ja doch nicht.",
+                "why": "Es geht um die Sicherheit der beiden; Lena gibt nicht so schnell auf."
+              },
+              {
+                "zh": "别打了，让他们自己决定吧。",
+                "words": [
+                  "别|bie2",
+                  "打|da3",
+                  "了|le5",
+                  "让|rang4",
+                  "他们|ta1 men5",
+                  "自己|zi4 ji3",
+                  "决定|jue2 ding4",
+                  "吧|ba5"
+                ],
+                "spoken": "bie2/da3/le5 , rang4/ta1 men5/zi4 ji3/jue2 ding4/ba5 .",
+                "de": "Ruf nicht mehr an, sollen sie selbst entscheiden.",
+                "why": "Die beiden wissen nicht, wie viel Regen kommt; Lena will, dass Xinyi es ihnen sagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv21-07",
+          "who": "xinyi",
+          "zh": "二爷爷，您听我说，今天晚上一定要走！",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "听|ting1",
+            "我|wo3",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "走|zou3"
+          ],
+          "spoken": "er4/ye2 ye5 , nin2/ting1/wo3/shuo1 , jin1 tian1/wan3 shang5/yi2 ding4/yao4/zou3 !",
+          "de": "Großonkel, hör mir zu: Heute Nacht müsst ihr unbedingt gehen!",
+          "lit": "Großonkel, hören Sie mir zu, heute Abend muss man unbedingt gehen!"
+        },
+        {
+          "id": "h6-cv21-08",
+          "who": "eryeye",
+          "zh": "我走了，那匹老马怎么办？马可不能跟人去学校。除非水进了院子，我才走。",
+          "words": [
+            "我|wo3",
+            "走|zou3",
+            "了|le5",
+            "那|na4",
+            "匹|pi3",
+            "老|lao3",
+            "马|ma3",
+            "怎么办|zen3 me5 ban4",
+            "马|ma3",
+            "可|ke3",
+            "不|bu4",
+            "能|neng2",
+            "跟|gen1",
+            "人|ren2",
+            "去|qu4",
+            "学校|xue2 xiao4",
+            "除非|chu2 fei1",
+            "水|shui3",
+            "进|jin4",
+            "了|le5",
+            "院子|yuan4 zi5",
+            "我|wo3",
+            "才|cai2",
+            "走|zou3"
+          ],
+          "spoken": "wo2/zou3/le5 , na4/pi2/lao2/ma2/zen3 me5 ban4 ? ma2/ke3/bu4/neng2/gen1/ren2/qu4/xue2 xiao4 . chu2 fei1/shui3/jin4/le5/yuan4 zi5 , wo3/cai2/zou3 .",
+          "de": "Und wenn ich gehe, was wird aus dem alten Pferd? Ein Pferd kann ja nicht mit in die Schule. Erst wenn das Wasser im Hof steht, gehe ich.",
+          "lit": "Wenn ich gehe, was macht dann das alte Pferd? Ein Pferd kann doch nicht mit den Menschen in die Schule gehen. Erst wenn das Wasser in den Hof gekommen ist, gehe ich."
+        },
+        {
+          "id": "h6-cv21-09",
+          "who": "lena",
+          "zh": "马跑得比人快。您把它放了，它自己会往山上跑。",
+          "words": [
+            "马|ma3",
+            "跑|pao3",
+            "得|de5",
+            "比|bi3",
+            "人|ren2",
+            "快|kuai4",
+            "您|nin2",
+            "把|ba3",
+            "它|ta1",
+            "放|fang4",
+            "了|le5",
+            "它|ta1",
+            "自己|zi4 ji3",
+            "会|hui4",
+            "往|wang3",
+            "山|shan1",
+            "上|shang4",
+            "跑|pao3"
+          ],
+          "spoken": "ma2/pao3/de5/bi3/ren2/kuai4 . nin2/ba3/ta1/fang4/le5 , ta1/zi4 ji3/hui4/wang3/shan1/shang5/pao3 .",
+          "de": "Ein Pferd läuft schneller als ein Mensch. Wenn Sie es losbinden, läuft es von selbst den Berg hinauf.",
+          "lit": "Ein Pferd läuft schneller als ein Mensch. Lassen Sie es frei, es wird selbst den Berg hinauflaufen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "马就别管了，房子也别管了。",
+                "words": [
+                  "马|ma3",
+                  "就|jiu4",
+                  "别|bie2",
+                  "管|guan3",
+                  "了|le5",
+                  "房子|fang2 zi5",
+                  "也|ye3",
+                  "别|bie2",
+                  "管|guan3",
+                  "了|le5"
+                ],
+                "spoken": "ma3/jiu4/bie2/guan3/le5 , fang2 zi5/ye3/bie2/guan3/le5 .",
+                "de": "Vergessen Sie das Pferd, und das Haus auch.",
+                "why": "Das alte Pferd ist dem Großonkel wichtig; Lena nimmt das ernst und schlägt eine Lösung vor."
+              },
+              {
+                "zh": "那您带着马一起去学校吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "带|dai4",
+                  "着|zhe5",
+                  "马|ma3",
+                  "一起|yi4 qi3",
+                  "去|qu4",
+                  "学校|xue2 xiao4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/dai4/zhe5/ma3/yi4 qi3/qu4/xue2 xiao4/ba5 .",
+                "de": "Dann nehmen Sie das Pferd eben mit in die Schule.",
+                "why": "Ein Pferd kann nicht mit in die Schule, das hat er gerade selbst gesagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv21-10",
+          "who": "eryeye",
+          "zh": "放了？它老了，跑不动了。还有这房子，是我爸爸盖的，我不能不管。",
+          "words": [
+            "放|fang4",
+            "了|le5",
+            "它|ta1",
+            "老|lao3",
+            "了|le5",
+            "跑|pao3",
+            "不|bu4",
+            "动|dong4",
+            "了|le5",
+            "还|hai2",
+            "有|you3",
+            "这|zhe4",
+            "房子|fang2 zi5",
+            "是|shi4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "盖|gai4",
+            "的|de5",
+            "我|wo3",
+            "不|bu4",
+            "能|neng2",
+            "不|bu4",
+            "管|guan3"
+          ],
+          "spoken": "fang4/le5 ? ta1/lao3/le5 , pao3/bu2/dong4/le5 . hai2/you3/zhe4/fang2 zi5 , shi4/wo3/ba4 ba5/gai4/de5 , wo3/bu4/neng2/bu4/guan3 .",
+          "de": "Losbinden? Es ist alt, es kann nicht mehr rennen. Und dann das Haus: Mein Vater hat es gebaut, ich kann es nicht einfach im Stich lassen.",
+          "lit": "Freilassen? Es ist alt, es kann nicht mehr laufen. Außerdem dieses Haus, mein Vater hat es gebaut, ich kann mich nicht nicht darum kümmern."
+        },
+        {
+          "id": "h6-cv21-11",
+          "who": "lena",
+          "zh": "房子不会跑。可是人要是出了事，就什么都没有了。",
+          "words": [
+            "房子|fang2 zi5",
+            "不|bu4",
+            "会|hui4",
+            "跑|pao3",
+            "可是|ke3 shi4",
+            "人|ren2",
+            "要是|yao4 shi5",
+            "出|chu1",
+            "了|le5",
+            "事|shi4",
+            "就|jiu4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "没有|mei2 you3",
+            "了|le5"
+          ],
+          "spoken": "fang2 zi5/bu2/hui4/pao3 . ke3 shi4/ren2/yao4 shi5/chu1/le5/shi4 , jiu4/shen2 me5/dou1/mei2 you3/le5 .",
+          "de": "Das Haus läuft nicht weg. Aber wenn Ihnen etwas passiert, ist alles verloren.",
+          "lit": "Das Haus wird nicht weglaufen. Aber wenn den Menschen etwas zustößt, dann hat man gar nichts mehr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "房子太老了，淹了也没关系。",
+                "words": [
+                  "房子|fang2 zi5",
+                  "太|tai4",
+                  "老|lao3",
+                  "了|le5",
+                  "淹|yan1",
+                  "了|le5",
+                  "也|ye3",
+                  "没关系|mei2 guan1 xi5"
+                ],
+                "spoken": "fang2 zi5/tai4/lao3/le5 , yan1/le5/ye3/mei2 guan1 xi5 .",
+                "de": "Das Haus ist so alt, macht nichts, wenn es überflutet wird.",
+                "why": "Das Haus bedeutet ihm sehr viel; Lena redet es nicht klein."
+              },
+              {
+                "zh": "您别担心，水一定不会来的。",
+                "words": [
+                  "您|nin2",
+                  "别|bie2",
+                  "担心|dan1 xin1",
+                  "水|shui3",
+                  "一定|yi2 ding4",
+                  "不|bu4",
+                  "会|hui4",
+                  "来|lai2",
+                  "的|de5"
+                ],
+                "spoken": "nin2/bie2/dan1 xin1 , shui3/yi2 ding4/bu2/hui4/lai2/de5 .",
+                "de": "Keine Sorge, das Wasser kommt bestimmt nicht.",
+                "why": "Das kann niemand versprechen; der Stausee muss Wasser ablassen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv21-12",
+          "who": "eryeye",
+          "zh": "你们这些孩子，就是不明白……",
+          "words": [
+            "你们|ni3 men5",
+            "这些|zhe4 xie1",
+            "孩子|hai2 zi5",
+            "就是|jiu4 shi4",
+            "不|bu4",
+            "明白|ming2 bai5"
+          ],
+          "spoken": "ni3 men5/zhe4 xie1/hai2 zi5 , jiu4 shi4/bu4/ming2 bai5",
+          "de": "Ihr jungen Leute versteht das einfach nicht …",
+          "lit": "Ihr Kinder versteht es eben nicht …"
+        },
+        {
+          "id": "h6-cv21-13",
+          "who": "ernainai",
+          "zh": "欣怡，是我。手机我拿过来了。他不听你们的，可是他得听我的。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "是|shi4",
+            "我|wo3",
+            "手机|shou3 ji1",
+            "我|wo3",
+            "拿|na2",
+            "过来|guo4 lai2",
+            "了|le5",
+            "他|ta1",
+            "不|bu4",
+            "听|ting1",
+            "你们|ni3 men5",
+            "的|de5",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "得|dei3",
+            "听|ting1",
+            "我|wo3",
+            "的|de5"
+          ],
+          "spoken": "xin1 yi2 , shi4/wo3 . shou3 ji1/wo3/na2/guo4 lai5/le5 . ta1/bu4/ting1/ni3 men5/de5 , ke3 shi4/ta1/dei3/ting1/wo3/de5 .",
+          "de": "Xinyi, ich bin’s. Ich hab ihm das Handy weggenommen. Auf euch hört er nicht, aber auf mich muss er hören.",
+          "lit": "Xinyi, ich bin es. Das Handy habe ich herübergenommen. Er hört nicht auf euch, aber er muss auf mich hören."
+        },
+        {
+          "id": "h6-cv21-14",
+          "who": "xinyi",
+          "zh": "二奶奶！那你们现在就走吧？",
+          "words": [
+            "二|er4",
+            "奶奶|nai3 nai5",
+            "那|na4",
+            "你们|ni3 men5",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "走|zou3",
+            "吧|ba5"
+          ],
+          "spoken": "er4/nai3 nai5 ! na4/ni3 men5/xian4 zai4/jiu4/zou3/ba5 ?",
+          "de": "Großtante! Geht ihr dann jetzt gleich?",
+          "lit": "Großtante! Dann geht ihr jetzt gleich?"
+        },
+        {
+          "id": "h6-cv21-15",
+          "who": "ernainai",
+          "zh": "他这个人，除非自己看见水，否则不会走的。我跟他说好了：水一进院子，我们马上走。",
+          "words": [
+            "他|ta1",
+            "这个|zhe4 ge5",
+            "人|ren2",
+            "除非|chu2 fei1",
+            "自己|zi4 ji3",
+            "看见|kan4 jian4",
+            "水|shui3",
+            "否则|fou3 ze2",
+            "不|bu4",
+            "会|hui4",
+            "走|zou3",
+            "的|de5",
+            "我|wo3",
+            "跟|gen1",
+            "他|ta1",
+            "说|shuo1",
+            "好|hao3",
+            "了|le5",
+            "水|shui3",
+            "一|yi1",
+            "进|jin4",
+            "院子|yuan4 zi5",
+            "我们|wo3 men5",
+            "马上|ma3 shang4",
+            "走|zou3"
+          ],
+          "spoken": "ta1/zhe4 ge5/ren2 , chu2 fei1/zi4 ji3/kan4 jian4/shui3 , fou3 ze2/bu2/hui4/zou3/de5 . wo3/gen1/ta1/shuo1/hao3/le5 : shui3/yi2/jin4/yuan4 zi5 , wo3 men5/ma3 shang4/zou3 .",
+          "de": "So ist er eben: Bevor er das Wasser nicht mit eigenen Augen sieht, geht er nicht. Ich habe mit ihm abgemacht: Sobald Wasser in den Hof kommt, gehen wir sofort.",
+          "lit": "Dieser Mensch, es sei denn, er sieht selbst das Wasser, sonst geht er nicht. Ich habe mit ihm vereinbart: Sobald das Wasser in den Hof kommt, gehen wir sofort."
+        },
+        {
+          "id": "h6-cv21-16",
+          "who": "lena",
+          "zh": "那今天晚上你们千万别睡觉，手机一直开着，好吗？",
+          "words": [
+            "那|na4",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "你们|ni3 men5",
+            "千万|qian1 wan4",
+            "别|bie2",
+            "睡觉|shui4 jiao4",
+            "手机|shou3 ji1",
+            "一直|yi4 zhi2",
+            "开|kai1",
+            "着|zhe5",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "na4/jin1 tian1/wan3 shang5/ni3 men5/qian1 wan4/bie2/shui4 jiao4 , shou3 ji1/yi4 zhi2/kai1/zhe5 , hao3/ma5 ?",
+          "de": "Dann schlaft heute Nacht auf keinen Fall und lasst das Handy die ganze Zeit an, ja?",
+          "lit": "Dann schlaft heute Abend auf keinen Fall, das Handy bleibt die ganze Zeit an, gut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你们早一点儿睡吧，明天再说。",
+                "words": [
+                  "那|na4",
+                  "你们|ni3 men5",
+                  "早|zao3",
+                  "一点儿|yi4 dian3 r5",
+                  "睡|shui4",
+                  "吧|ba5",
+                  "明天|ming2 tian1",
+                  "再说|zai4 shuo1"
+                ],
+                "spoken": "na4/ni3 men5/zao3/yi4 dian3 r5/shui4/ba5 , ming2 tian1/zai4 shuo1 .",
+                "de": "Dann geht früh schlafen, morgen sehen wir weiter.",
+                "why": "Wer jetzt schläft, merkt das Wasser vielleicht zu spät."
+              },
+              {
+                "zh": "那我们现在开车去接你们。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "现在|xian4 zai4",
+                  "开车|kai1 che1",
+                  "去|qu4",
+                  "接|jie1",
+                  "你们|ni3 men5"
+                ],
+                "spoken": "na4/wo3 men5/xian4 zai4/kai1 che1/qu4/jie1/ni3 men5 .",
+                "de": "Dann fahren wir jetzt los und holen euch.",
+                "why": "Bei Starkregen sind die Straßen in die Berge gesperrt; nachts kommt niemand hin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv21-17",
+          "who": "ernainai",
+          "zh": "好，好。厨房的屋顶是平的，真不行，我们就上屋顶。上面已经放了一些水和饼干。",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "厨房|chu2 fang2",
+            "的|de5",
+            "屋顶|wu1 ding3",
+            "是|shi4",
+            "平|ping2",
+            "的|de5",
+            "真|zhen1",
+            "不行|bu4 xing2",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "上|shang4",
+            "屋顶|wu1 ding3",
+            "上面|shang4 mian4",
+            "已经|yi3 jing1",
+            "放|fang4",
+            "了|le5",
+            "一些|yi4 xie1",
+            "水|shui3",
+            "和|he2",
+            "饼干|bing3 gan1"
+          ],
+          "spoken": "hao3 , hao3 . chu2 fang2/de5/wu1 ding3/shi4/ping2/de5 , zhen1/bu4 xing2 , wo3 men5/jiu4/shang4/wu1 ding3 . shang4 mian5/yi3 jing1/fang4/le5/yi4 xie1/shui3/he2/bing3 gan1 .",
+          "de": "Ja, ja. Das Küchendach ist flach. Wenn es gar nicht anders geht, steigen wir aufs Dach. Oben haben wir schon etwas Wasser und Kekse hingestellt.",
+          "lit": "Gut, gut. Das Dach der Küche ist flach, wenn es wirklich nicht geht, steigen wir aufs Dach. Oben sind schon etwas Wasser und Kekse hingestellt."
+        },
+        {
+          "id": "h6-cv21-18",
+          "who": "lena",
+          "zh": "对，屋顶上高。可是最好别等到那个时候。",
+          "words": [
+            "对|dui4",
+            "屋顶|wu1 ding3",
+            "上|shang4",
+            "高|gao1",
+            "可是|ke3 shi4",
+            "最好|zui4 hao3",
+            "别|bie2",
+            "等到|deng3 dao4",
+            "那个|na4 ge5",
+            "时候|shi2 hou5"
+          ],
+          "spoken": "dui4 , wu1 ding3/shang4/gao1 . ke3 shi4/zui4 hao3/bie2/deng3 dao4/na4 ge5/shi2 hou5 .",
+          "de": "Richtig, auf dem Dach ist es höher. Aber besser, es kommt gar nicht so weit.",
+          "lit": "Ja, auf dem Dach ist es hoch. Aber am besten nicht bis zu diesem Zeitpunkt warten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "屋顶上太危险了，千万别上去。",
+                "words": [
+                  "屋顶|wu1 ding3",
+                  "上|shang4",
+                  "太|tai4",
+                  "危险|wei1 xian3",
+                  "了|le5",
+                  "千万|qian1 wan4",
+                  "别|bie2",
+                  "上去|shang4 qu4"
+                ],
+                "spoken": "wu1 ding3/shang4/tai4/wei1 xian3/le5 , qian1 wan4/bie2/shang4 qu5 .",
+                "de": "Auf dem Dach ist es zu gefährlich, auf keinen Fall hinaufsteigen.",
+                "why": "Wenn das Wasser schnell kommt, ist das flache Dach ein guter Ort; Lena verbietet es nicht."
+              },
+              {
+                "zh": "你们家有屋顶吗？",
+                "words": [
+                  "你们|ni3 men5",
+                  "家|jia1",
+                  "有|you3",
+                  "屋顶|wu1 ding3",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3 men5/jia1/you3/wu1 ding3/ma5 ?",
+                "de": "Hat euer Haus denn ein Dach?",
+                "why": "Jedes Haus hat ein Dach; die Großtante hat gerade gesagt, das Küchendach sei flach."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv21-19",
+          "who": "xinyi",
+          "zh": "二奶奶，有什么事，马上给我们打电话，也给爷爷打。",
+          "words": [
+            "二|er4",
+            "奶奶|nai3 nai5",
+            "有|you3",
+            "什么|shen2 me5",
+            "事|shi4",
+            "马上|ma3 shang4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "打电话|da3 dian4 hua4",
+            "也|ye3",
+            "给|gei3",
+            "爷爷|ye2 ye5",
+            "打|da3"
+          ],
+          "spoken": "er4/nai3 nai5 , you3/shen2 me5/shi4 , ma3 shang4/gei2/wo3 men5/da3 dian4 hua4 , ye2/gei3/ye2 ye5/da3 .",
+          "de": "Großtante, wenn irgendetwas ist, ruf uns sofort an, und Opa auch.",
+          "lit": "Großtante, wenn es irgendeine Sache gibt, ruf uns sofort an, ruf auch Opa an."
+        },
+        {
+          "id": "h6-cv21-20",
+          "who": "ernainai",
+          "zh": "知道了。他已经去放马了。信号又不好了，先挂了啊。",
+          "words": [
+            "知道|zhi1 dao4",
+            "了|le5",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "去|qu4",
+            "放|fang4",
+            "马|ma3",
+            "了|le5",
+            "信号|xin4 hao4",
+            "又|you4",
+            "不|bu4",
+            "好|hao3",
+            "了|le5",
+            "先|xian1",
+            "挂|gua4",
+            "了|le5",
+            "啊|a5"
+          ],
+          "spoken": "zhi1 dao4/le5 . ta1/yi3 jing1/qu4/fang4/ma3/le5 . xin4 hao4/you4/bu4/hao3/le5 , xian1/gua4/le5/a5 .",
+          "de": "Mach ich. Er ist schon raus, das Pferd losbinden. Der Empfang wird wieder schlecht, ich lege auf.",
+          "lit": "Verstanden. Er ist schon gegangen, das Pferd freizulassen. Das Signal ist wieder nicht gut, ich lege zuerst auf."
+        },
+        {
+          "id": "h6-cv21-21",
+          "who": "xinyi",
+          "zh": "她说“真不行就上屋顶”……我怎么越听越害怕。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "真|zhen1",
+            "不行|bu4 xing2",
+            "就|jiu4",
+            "上|shang4",
+            "屋顶|wu1 ding3",
+            "我|wo3",
+            "怎么|zen3 me5",
+            "越|yue4",
+            "听|ting1",
+            "越|yue4",
+            "害怕|hai4 pa4"
+          ],
+          "spoken": "ta1/shuo1/zhen1/bu4 xing2/jiu4/shang4/wu1 ding2/wo2/zen3 me5/yue4/ting1/yue4/hai4 pa4 .",
+          "de": "Sie sagt „wenn es gar nicht anders geht, aufs Dach“ … Je länger ich zuhöre, desto mehr Angst bekomme ich.",
+          "lit": "Sie sagt „wenn es wirklich nicht geht, dann aufs Dach“ … Wieso bekomme ich, je mehr ich höre, desto mehr Angst."
+        },
+        {
+          "id": "h6-cv21-22",
+          "who": "lena",
+          "zh": "别怕，有二奶奶在，二爷爷会听的。她比我们更了解二爷爷。我们给爷爷打个电话吧。",
+          "words": [
+            "别|bie2",
+            "怕|pa4",
+            "有|you3",
+            "二|er4",
+            "奶奶|nai3 nai5",
+            "在|zai4",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "会|hui4",
+            "听|ting1",
+            "的|de5",
+            "她|ta1",
+            "比|bi3",
+            "我们|wo3 men5",
+            "更|geng4",
+            "了解|liao3 jie3",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "我们|wo3 men5",
+            "给|gei3",
+            "爷爷|ye2 ye5",
+            "打|da3",
+            "个|ge4",
+            "电话|dian4 hua4",
+            "吧|ba5"
+          ],
+          "spoken": "bie2/pa4 , you3/er4/nai3 nai5/zai4 , er4/ye2 ye5/hui4/ting1/de5 . ta1/bi2/wo3 men5/geng4/liao2 jie3/er4/ye2 ye5 . wo3 men5/gei3/ye2 ye5/da3/ge4/dian4 hua4/ba5 .",
+          "de": "Keine Angst, die Großtante ist ja bei ihm, auf sie hört er. Sie kennt ihn besser als wir. Lass uns Opa anrufen.",
+          "lit": "Hab keine Angst, wenn die Großtante da ist, wird der Großonkel hören. Sie versteht den Großonkel besser als wir. Lass uns Opa einmal anrufen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没事，洪水来不了，咱们睡吧。",
+                "words": [
+                  "没事|mei2 shi4",
+                  "洪水|hong2 shui3",
+                  "来|lai2",
+                  "不|bu4",
+                  "了|liao3",
+                  "咱们|zan2 men5",
+                  "睡|shui4",
+                  "吧|ba5"
+                ],
+                "spoken": "mei2 shi4 , hong2 shui3/lai2/bu4/liao3 , zan2 men5/shui4/ba5 .",
+                "de": "Alles gut, das Hochwasser kommt nicht, lass uns schlafen.",
+                "why": "Der Stausee muss Wasser ablassen; Lena nimmt die Lage ernst."
+              },
+              {
+                "zh": "那我们明天早上再打吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "早上|zao3 shang5",
+                  "再|zai4",
+                  "打|da3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/ming2 tian1/zao3 shang5/zai4/da3/ba5 .",
+                "de": "Dann rufen wir morgen früh an.",
+                "why": "Opa wartet auf Nachricht; Lena will ihn gleich anrufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv21-23",
+          "who": "xinyi",
+          "zh": "好。爷爷肯定也没睡。",
+          "words": [
+            "好|hao3",
+            "爷爷|ye2 ye5",
+            "肯定|ken3 ding4",
+            "也|ye3",
+            "没|mei2",
+            "睡|shui4"
+          ],
+          "spoken": "hao3 . ye2 ye5/ken3 ding4/ye3/mei2/shui4 .",
+          "de": "Gut. Opa schläft bestimmt auch noch nicht.",
+          "lit": "Gut. Opa hat bestimmt auch nicht geschlafen."
+        },
+        {
+          "id": "h6-cv21-24",
+          "who": "lena",
+          "zh": "你先打，我去烧一点儿水。今天晚上，我们俩也别睡了。",
+          "words": [
+            "你|ni3",
+            "先|xian1",
+            "打|da3",
+            "我|wo3",
+            "去|qu4",
+            "烧|shao1",
+            "一点儿|yi4 dian3 r5",
+            "水|shui3",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "我们|wo3 men5",
+            "俩|lia3",
+            "也|ye3",
+            "别|bie2",
+            "睡|shui4",
+            "了|le5"
+          ],
+          "spoken": "ni3/xian1/da3 , wo3/qu4/shao1/yi4 dian2 r5/shui3 . jin1 tian1/wan3 shang5 , wo3 men5/lia2/ye3/bie2/shui4/le5 .",
+          "de": "Ruf du schon an, ich koche etwas Wasser. Heute Nacht schlafen wir beide auch nicht.",
+          "lit": "Ruf du zuerst an, ich gehe ein bisschen Wasser kochen. Heute Nacht schlafen wir zwei auch nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你先打吧，我困了，先去睡了。",
+                "words": [
+                  "你|ni3",
+                  "先|xian1",
+                  "打|da3",
+                  "吧|ba5",
+                  "我|wo3",
+                  "困|kun4",
+                  "了|le5",
+                  "先|xian1",
+                  "去|qu4",
+                  "睡|shui4",
+                  "了|le5"
+                ],
+                "spoken": "ni3/xian1/da3/ba5 , wo3/kun4/le5 , xian1/qu4/shui4/le5 .",
+                "de": "Ruf du an, ich bin müde und gehe schon ins Bett.",
+                "why": "Lena macht sich Sorgen um die beiden im Dorf; sie will wach bleiben."
+              },
+              {
+                "zh": "你别打了，爷爷肯定已经睡了。",
+                "words": [
+                  "你|ni3",
+                  "别|bie2",
+                  "打|da3",
+                  "了|le5",
+                  "爷爷|ye2 ye5",
+                  "肯定|ken3 ding4",
+                  "已经|yi3 jing1",
+                  "睡|shui4",
+                  "了|le5"
+                ],
+                "spoken": "ni3/bie2/da3/le5 , ye2 ye5/ken3 ding4/yi3 jing1/shui4/le5 .",
+                "de": "Ruf lieber nicht an, Opa schläft bestimmt schon.",
+                "why": "Xinyi hat gerade gesagt, dass Opa bestimmt noch wach ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv21-25",
+          "who": "xinyi",
+          "zh": "嗯。从现在起，我每半个小时给二奶奶打一次。",
+          "words": [
+            "嗯|ng4",
+            "从|cong2",
+            "现在|xian4 zai4",
+            "起|qi3",
+            "我|wo3",
+            "每|mei3",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "给|gei3",
+            "二|er4",
+            "奶奶|nai3 nai5",
+            "打|da3",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "ng4 . cong2/xian4 zai4/qi3 , wo2/mei3/ban4/ge5/xiao3 shi2/gei3/er4/nai3 nai5/da3/yi2/ci4 .",
+          "de": "Ja. Ab jetzt rufe ich die Großtante jede halbe Stunde an.",
+          "lit": "Hm. Von jetzt an rufe ich die Großtante jede halbe Stunde einmal an."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Sind der Großonkel und die Großtante schon gegangen, als Xinyi anruft?",
+          "options": [
+            "Nein, sie sind noch zu Hause.",
+            "Ja, sie sind schon in der Schule.",
+            "Ja, sie sind bei ihrem Sohn."
+          ],
+          "answer": 0,
+          "at": "h6-cv21-02"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv21-03",
+          "q": {
+            "id": "h6-cv21-q1",
+            "zh": "丽娜为什么劝二爷爷先走？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "劝|quan4",
+              "二|er4",
+              "爷爷|ye2 ye5",
+              "先|xian1",
+              "走|zou3"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/quan4/er4/ye2 ye5/xian1/zou3 ?",
+            "de": "Warum rät Lena dem Großonkel, sofort zu gehen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv21-q1a",
+              "zh": "山里一夜会下两百多毫米的雨，水库也要放水。",
+              "words": [
+                "山|shan1",
+                "里|li3",
+                "一|yi1",
+                "夜|ye4",
+                "会|hui4",
+                "下|xia4",
+                "两|liang3",
+                "百|bai3",
+                "多|duo1",
+                "毫米|hao2 mi3",
+                "的|de5",
+                "雨|yu3",
+                "水库|shui3 ku4",
+                "也|ye3",
+                "要|yao4",
+                "放|fang4",
+                "水|shui3"
+              ],
+              "spoken": "shan1/li5/yi2/ye4/hui4/xia4/liang2/bai3/duo1/hao2 mi3/de5/yu3 , shui3 ku4/ye3/yao4/fang4/shui3 .",
+              "de": "In den Bergen fallen in einer Nacht über zweihundert Millimeter Regen, und der Stausee lässt Wasser ab."
+            },
+            {
+              "id": "h6-cv21-q1b",
+              "zh": "明天的路不好走。",
+              "words": [
+                "明天|ming2 tian1",
+                "的|de5",
+                "路|lu4",
+                "不|bu4",
+                "好|hao3",
+                "走|zou3"
+              ],
+              "spoken": "ming2 tian1/de5/lu4/bu4/hao2/zou3 .",
+              "de": "Morgen sind die Straßen schlecht."
+            },
+            {
+              "id": "h6-cv21-q1c",
+              "zh": "村里的学校明天要上课。",
+              "words": [
+                "村|cun1",
+                "里|li3",
+                "的|de5",
+                "学校|xue2 xiao4",
+                "明天|ming2 tian1",
+                "要|yao4",
+                "上课|shang4 ke4"
+              ],
+              "spoken": "cun1/li5/de5/xue2 xiao4/ming2 tian1/yao4/shang4 ke4 .",
+              "de": "Die Dorfschule hat morgen Unterricht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv21-04",
+          "gap": 8,
+          "wrong": [
+            "毫米|hao2 mi3",
+            "灾害|zai1 hai4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv21-09",
+          "q": {
+            "id": "h6-cv21-q2",
+            "zh": "丽娜给马想了什么办法？",
+            "words": [
+              "丽娜|li4 na4",
+              "给|gei3",
+              "马|ma3",
+              "想|xiang3",
+              "了|le5",
+              "什么|shen2 me5",
+              "办法|ban4 fa3"
+            ],
+            "spoken": "li4 na4/gei2/ma2/xiang3/le5/shen2 me5/ban4 fa3 ?",
+            "de": "Was schlägt Lena für das Pferd vor?"
+          },
+          "options": [
+            {
+              "id": "h6-cv21-q2a",
+              "zh": "把马放了，让它自己往山上跑。",
+              "words": [
+                "把|ba3",
+                "马|ma3",
+                "放|fang4",
+                "了|le5",
+                "让|rang4",
+                "它|ta1",
+                "自己|zi4 ji3",
+                "往|wang3",
+                "山|shan1",
+                "上|shang4",
+                "跑|pao3"
+              ],
+              "spoken": "ba2/ma3/fang4/le5 , rang4/ta1/zi4 ji2/wang3/shan1/shang5/pao3 .",
+              "de": "Das Pferd losbinden, damit es von selbst den Berg hinaufläuft."
+            },
+            {
+              "id": "h6-cv21-q2b",
+              "zh": "带马一起去学校。",
+              "words": [
+                "带|dai4",
+                "马|ma3",
+                "一起|yi4 qi3",
+                "去|qu4",
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "dai4/ma3/yi4 qi3/qu4/xue2 xiao4 .",
+              "de": "Das Pferd mit in die Schule nehmen."
+            },
+            {
+              "id": "h6-cv21-q2c",
+              "zh": "把马送到镇上去。",
+              "words": [
+                "把|ba3",
+                "马|ma3",
+                "送|song4",
+                "到|dao4",
+                "镇|zhen4",
+                "上去|shang4 qu4"
+              ],
+              "spoken": "ba2/ma3/song4/dao4/zhen4/shang4 qu5 .",
+              "de": "Das Pferd in den Marktflecken bringen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bereitet dem Großonkel die meisten Sorgen?",
+          "options": [
+            "Das alte Pferd und das Haus.",
+            "Die Felder am Fluss.",
+            "Sein Handy."
+          ],
+          "answer": 0,
+          "at": "h6-cv21-10",
+          "from": "h6-cv21-08"
+        },
+        {
+          "type": "who",
+          "line": "h6-cv21-13"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv21-13",
+          "at": "h6-cv21-15",
+          "q": {
+            "id": "h6-cv21-q3",
+            "zh": "二奶奶跟二爷爷说好了什么？",
+            "words": [
+              "二|er4",
+              "奶奶|nai3 nai5",
+              "跟|gen1",
+              "二|er4",
+              "爷爷|ye2 ye5",
+              "说|shuo1",
+              "好|hao3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "er4/nai3 nai5/gen1/er4/ye2 ye5/shuo1/hao3/le5/shen2 me5 ?",
+            "de": "Was hat die Großtante mit dem Großonkel abgemacht?"
+          },
+          "options": [
+            {
+              "id": "h6-cv21-q3a",
+              "zh": "水一进院子，他们马上就走。",
+              "words": [
+                "水|shui3",
+                "一|yi1",
+                "进|jin4",
+                "院子|yuan4 zi5",
+                "他们|ta1 men5",
+                "马上|ma3 shang4",
+                "就|jiu4",
+                "走|zou3"
+              ],
+              "spoken": "shui3/yi2/jin4/yuan4 zi5 , ta1 men5/ma3 shang4/jiu4/zou3 .",
+              "de": "Sobald Wasser in den Hof kommt, gehen sie sofort."
+            },
+            {
+              "id": "h6-cv21-q3b",
+              "zh": "明天早上再走。",
+              "words": [
+                "明天|ming2 tian1",
+                "早上|zao3 shang5",
+                "再|zai4",
+                "走|zou3"
+              ],
+              "spoken": "ming2 tian1/zao3 shang5/zai4/zou3 .",
+              "de": "Sie gehen morgen früh."
+            },
+            {
+              "id": "h6-cv21-q3c",
+              "zh": "他们哪儿也不去。",
+              "words": [
+                "他们|ta1 men5",
+                "哪儿|na3 r5",
+                "也|ye3",
+                "不|bu4",
+                "去|qu4"
+              ],
+              "spoken": "ta1 men5/na2 r5/ye3/bu2/qu4 .",
+              "de": "Sie gehen nirgendwohin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv21-11",
+            "h6-cv21-16",
+            "h6-cv21-18"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv21-17",
+          "q": {
+            "id": "h6-cv21-q4",
+            "zh": "二奶奶说，真不行他们去哪儿？",
+            "words": [
+              "二|er4",
+              "奶奶|nai3 nai5",
+              "说|shuo1",
+              "真|zhen1",
+              "不行|bu4 xing2",
+              "他们|ta1 men5",
+              "去|qu4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "er4/nai3 nai5/shuo1 , zhen1/bu4 xing2/ta1 men5/qu4/na3 r5 ?",
+            "de": "Wohin wollen sie laut Großtante, wenn es gar nicht anders geht?"
+          },
+          "options": [
+            {
+              "id": "h6-cv21-q4a",
+              "zh": "上厨房的屋顶。",
+              "words": [
+                "上|shang4",
+                "厨房|chu2 fang2",
+                "的|de5",
+                "屋顶|wu1 ding3"
+              ],
+              "spoken": "shang4/chu2 fang2/de5/wu1 ding3 .",
+              "de": "Auf das Küchendach."
+            },
+            {
+              "id": "h6-cv21-q4b",
+              "zh": "去山上的井边。",
+              "words": [
+                "去|qu4",
+                "山|shan1",
+                "上|shang4",
+                "的|de5",
+                "井|jing3",
+                "边|bian1"
+              ],
+              "spoken": "qu4/shan1/shang5/de5/jing3/bian1 .",
+              "de": "Zum Brunnen am Berg."
+            },
+            {
+              "id": "h6-cv21-q4c",
+              "zh": "去邻居家。",
+              "words": [
+                "去|qu4",
+                "邻居|lin2 ju1",
+                "家|jia1"
+              ],
+              "spoken": "qu4/lin2 ju1/jia1 .",
+              "de": "Zu den Nachbarn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tun Lena und Xinyi am Ende?",
+          "options": [
+            "Sie rufen Opa an.",
+            "Sie gehen schlafen.",
+            "Sie fahren in die Berge."
+          ],
+          "answer": 0,
+          "at": "h6-cv21-23"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "除非|chu2 fei1",
+            "毫米|hao2 mi3",
+            "地形|di4 xing2",
+            "水库|shui3 ku4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
