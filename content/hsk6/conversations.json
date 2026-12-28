@@ -9301,6 +9301,1478 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv08",
+      "title": "Was ist ein Fenster wert?",
+      "scene": "Lena besucht abends Haoran und Xiaoyu. Auf dem Tisch liegen Dafus Vertrag und Xiaoyus Rechnungen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv08-01",
+          "who": "haoran",
+          "zh": "丽娜，你来得正好！晓雨昨天算了一个晚上，今天一下班就又开始算了。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "来|lai2",
+            "得|de5",
+            "正好|zheng4 hao3",
+            "晓雨|xiao3 yu3",
+            "昨天|zuo2 tian1",
+            "算|suan4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "今天|jin1 tian1",
+            "一下|yi2 xia4",
+            "班|ban1",
+            "就|jiu4",
+            "又|you4",
+            "开始|kai1 shi3",
+            "算|suan4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , ni3/lai2/de5/zheng4 hao3 ! xiao2 yu3/zuo2 tian1/suan4/le5/yi2/ge5/wan3 shang5 , jin1 tian1/yi2 xia4/ban1/jiu4/you4/kai1 shi3/suan4/le5 .",
+          "de": "Lena, du kommst genau richtig! Xiaoyu hat gestern den ganzen Abend gerechnet, und heute hat sie gleich nach Feierabend wieder angefangen.",
+          "lit": "Lena, du bist genau richtig gekommen! Xiaoyu hat gestern einen ganzen Abend gerechnet, heute, sobald sie Feierabend hatte, hat sie wieder angefangen zu rechnen."
+        },
+        {
+          "id": "h6-cv08-02",
+          "who": "lena",
+          "zh": "浩然在电话里说，大福要花两百万买你们的商标。是真的吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "说|shuo1",
+            "大|da4",
+            "福|fu2",
+            "要|yao4",
+            "花|hua1",
+            "两|liang3",
+            "百|bai3",
+            "万|wan4",
+            "买|mai3",
+            "你们|ni3 men5",
+            "的|de5",
+            "商标|shang1 biao1",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2/zai4/dian4 hua4/li3/shuo1 , da4/fu2/yao4/hua1/liang2/bai3/wan4/mai2/ni3 men5/de5/shang1 biao1 . shi4/zhen1/de5/ma5 ?",
+          "de": "Haoran hat am Telefon gesagt, Dafu will zwei Millionen für eure Marke zahlen. Stimmt das?",
+          "lit": "Haoran hat am Telefon gesagt, Dafu will zwei Millionen ausgeben, um eure Marke zu kaufen. Ist das wahr?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然在电话里说，大福要关门了。是真的吗？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "在|zai4",
+                  "电话|dian4 hua4",
+                  "里|li3",
+                  "说|shuo1",
+                  "大|da4",
+                  "福|fu2",
+                  "要|yao4",
+                  "关|guan1",
+                  "门|men2",
+                  "了|le5",
+                  "是|shi4",
+                  "真|zhen1",
+                  "的|de5",
+                  "吗|ma5"
+                ],
+                "spoken": "hao4 ran2/zai4/dian4 hua4/li3/shuo1 , da4/fu2/yao4/guan1/men2/le5 . shi4/zhen1/de5/ma5 ?",
+                "de": "Haoran hat am Telefon gesagt, Dafu macht zu. Stimmt das?",
+                "why": "Dafu macht nicht zu, es will Haorans Marke kaufen."
+              },
+              {
+                "zh": "浩然在电话里说，你们要买对面的大福。是真的吗？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "在|zai4",
+                  "电话|dian4 hua4",
+                  "里|li3",
+                  "说|shuo1",
+                  "你们|ni3 men5",
+                  "要|yao4",
+                  "买|mai3",
+                  "对面|dui4 mian4",
+                  "的|de5",
+                  "大|da4",
+                  "福|fu2",
+                  "是|shi4",
+                  "真|zhen1",
+                  "的|de5",
+                  "吗|ma5"
+                ],
+                "spoken": "hao4 ran2/zai4/dian4 hua4/li3/shuo1 , ni3 men5/yao4/mai3/dui4 mian4/de5/da4/fu2 . shi4/zhen1/de5/ma5 ?",
+                "de": "Haoran hat am Telefon gesagt, ihr wollt Dafu gegenüber kaufen. Stimmt das?",
+                "why": "Umgekehrt: Dafu will die Marke von Haorans Laden kaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-03",
+          "who": "xiaoyu",
+          "zh": "是真的，合同就在这儿。不过我越算越觉得，这个价钱不能只看数字。",
+          "words": [
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "合同|he2 tong2",
+            "就|jiu4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "不过|bu2 guo4",
+            "我|wo3",
+            "越|yue4",
+            "算|suan4",
+            "越|yue4",
+            "觉得|jue2 de5",
+            "这个|zhe4 ge5",
+            "价钱|jia4 qian2",
+            "不|bu4",
+            "能|neng2",
+            "只|zhi3",
+            "看|kan4",
+            "数字|shu4 zi4"
+          ],
+          "spoken": "shi4/zhen1/de5 , he2 tong2/jiu4/zai4/zhe4 r5 . bu2 guo4/wo3/yue4/suan4/yue4/jue2 de5 , zhe4 ge5/jia4 qian2/bu4/neng2/zhi3/kan4/shu4 zi4 .",
+          "de": "Stimmt, der Vertrag liegt hier. Aber je länger ich rechne, desto mehr finde ich: Bei diesem Preis darf man nicht nur auf die Zahl schauen.",
+          "lit": "Es ist wahr, der Vertrag ist gleich hier. Aber je mehr ich rechne, desto mehr finde ich, bei diesem Preis kann man nicht nur die Zahl ansehen."
+        },
+        {
+          "id": "h6-cv08-04",
+          "who": "haoran",
+          "zh": "我只想知道一件事：两百万，到底多不多？",
+          "words": [
+            "我|wo3",
+            "只|zhi3",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "两|liang3",
+            "百|bai3",
+            "万|wan4",
+            "到底|dao4 di3",
+            "多|duo1",
+            "不|bu4",
+            "多|duo1"
+          ],
+          "spoken": "wo2/zhi2/xiang3/zhi1 dao4/yi2/jian4/shi4 : liang2/bai3/wan4 , dao4 di3/duo1/bu5/duo1 ?",
+          "de": "Ich will nur eins wissen: Sind zwei Millionen nun viel oder nicht?",
+          "lit": "Ich will nur eine Sache wissen: Zwei Millionen, sind das eigentlich viel oder nicht?"
+        },
+        {
+          "id": "h6-cv08-05",
+          "who": "lena",
+          "zh": "那要看怎么算了。你们的店一年能赚多少钱？",
+          "words": [
+            "那|na4",
+            "要|yao4",
+            "看|kan4",
+            "怎么|zen3 me5",
+            "算|suan4",
+            "了|le5",
+            "你们|ni3 men5",
+            "的|de5",
+            "店|dian4",
+            "一|yi1",
+            "年|nian2",
+            "能|neng2",
+            "赚|zhuan4",
+            "多少|duo1 shao5",
+            "钱|qian2"
+          ],
+          "spoken": "na4/yao4/kan4/zen3 me5/suan4/le5 . ni3 men5/de5/dian4/yi4/nian2/neng2/zhuan4/duo1 shao5/qian2 ?",
+          "de": "Das kommt darauf an, wie man rechnet. Wie viel verdient euer Laden im Jahr?",
+          "lit": "Das hängt davon ab, wie man rechnet. Wie viel Geld kann euer Laden in einem Jahr verdienen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "两百万太少了，你一定要三百万。",
+                "words": [
+                  "两|liang3",
+                  "百|bai3",
+                  "万|wan4",
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5",
+                  "你|ni3",
+                  "一定|yi2 ding4",
+                  "要|yao4",
+                  "三|san1",
+                  "百|bai3",
+                  "万|wan4"
+                ],
+                "spoken": "liang2/bai3/wan4/tai4/shao3/le5 , ni3/yi2 ding4/yao4/san1/bai3/wan4 .",
+                "de": "Zwei Millionen sind zu wenig, verlang unbedingt drei.",
+                "why": "Lena weiß noch gar nicht, was der Laden einbringt."
+              },
+              {
+                "zh": "那你们明天就签合同吧。",
+                "words": [
+                  "那|na4",
+                  "你们|ni3 men5",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "签|qian1",
+                  "合同|he2 tong2",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3 men5/ming2 tian1/jiu4/qian1/he2 tong2/ba5 .",
+                "de": "Dann unterschreibt den Vertrag doch gleich morgen.",
+                "why": "Lena will erst verstehen, ob das Angebot gut ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-06",
+          "who": "xiaoyu",
+          "zh": "去年的利润是九万多。也就是说，两百万差不多是二十多年的利润。",
+          "words": [
+            "去年|qu4 nian2",
+            "的|de5",
+            "利润|li4 run4",
+            "是|shi4",
+            "九|jiu3",
+            "万|wan4",
+            "多|duo1",
+            "也|ye3",
+            "就是|jiu4 shi4",
+            "说|shuo1",
+            "两|liang3",
+            "百|bai3",
+            "万|wan4",
+            "差不多|cha4 bu5 duo1",
+            "是|shi4",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "的|de5",
+            "利润|li4 run4"
+          ],
+          "spoken": "qu4 nian2/de5/li4 run4/shi4/jiu3/wan4/duo1 . ye3/jiu4 shi4/shuo1 , liang2/bai3/wan4/cha4 bu5 duo1/shi4/er4/shi2/duo1/nian2/de5/li4 run4 .",
+          "de": "Letztes Jahr lag der Gewinn bei gut neunzigtausend. Das heißt, zwei Millionen sind ungefähr der Gewinn von über zwanzig Jahren.",
+          "lit": "Der Gewinn vom letzten Jahr war über neunzigtausend. Das heißt, zwei Millionen sind ungefähr der Gewinn von über zwanzig Jahren."
+        },
+        {
+          "id": "h6-cv08-07",
+          "who": "haoran",
+          "zh": "二十多年？那我现在就能退休了！",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "那|na4",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "能|neng2",
+            "退休|tui4 xiu1",
+            "了|le5"
+          ],
+          "spoken": "er4/shi2/duo1/nian2 ? na4/wo3/xian4 zai4/jiu4/neng2/tui4 xiu1/le5 !",
+          "de": "Über zwanzig Jahre? Dann könnte ich ja sofort in Rente gehen!",
+          "lit": "Über zwanzig Jahre? Dann kann ich jetzt schon in Rente gehen!"
+        },
+        {
+          "id": "h6-cv08-08",
+          "who": "lena",
+          "zh": "不过卖了以后，每年的收益就都是大福的了。这个也要算进去。",
+          "words": [
+            "不过|bu2 guo4",
+            "卖|mai4",
+            "了|le5",
+            "以后|yi3 hou4",
+            "每|mei3",
+            "年|nian2",
+            "的|de5",
+            "收益|shou1 yi4",
+            "就|jiu4",
+            "都|dou1",
+            "是|shi4",
+            "大|da4",
+            "福|fu2",
+            "的|de5",
+            "了|le5",
+            "这个|zhe4 ge5",
+            "也|ye3",
+            "要|yao4",
+            "算|suan4",
+            "进去|jin4 qu4"
+          ],
+          "spoken": "bu2 guo4/mai4/le5/yi3 hou4 , mei3/nian2/de5/shou1 yi4/jiu4/dou1/shi4/da4/fu2/de5/le5 . zhe4 ge5/ye3/yao4/suan4/jin4 qu5 .",
+          "de": "Aber wenn du verkaufst, gehören alle Einnahmen der kommenden Jahre Dafu. Das muss man auch mitrechnen.",
+          "lit": "Aber nachdem du verkauft hast, sind die Einnahmen jedes Jahres alle Dafus. Das muss man auch hineinrechnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，卖了以后，大福每年还会给你九万。",
+                "words": [
+                  "对|dui4",
+                  "卖|mai4",
+                  "了|le5",
+                  "以后|yi3 hou4",
+                  "大|da4",
+                  "福|fu2",
+                  "每|mei3",
+                  "年|nian2",
+                  "还|hai2",
+                  "会|hui4",
+                  "给|gei3",
+                  "你|ni3",
+                  "九|jiu3",
+                  "万|wan4"
+                ],
+                "spoken": "dui4 , mai4/le5/yi3 hou4 , da4/fu2/mei3/nian2/hai2/hui4/gei2/ni2/jiu3/wan4 .",
+                "de": "Genau, nach dem Verkauf gibt dir Dafu jedes Jahr noch neunzigtausend.",
+                "why": "Nach dem Verkauf gehen die Einnahmen an Dafu, nicht an Haoran."
+              },
+              {
+                "zh": "那你就别开店了，去银行上班吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "别|bie2",
+                  "开|kai1",
+                  "店|dian4",
+                  "了|le5",
+                  "去|qu4",
+                  "银行|yin2 hang2",
+                  "上班|shang4 ban1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/jiu4/bie2/kai1/dian4/le5 , qu4/yin2 hang2/shang4 ban1/ba5 .",
+                "de": "Dann mach doch keinen Laden mehr und arbeite bei der Bank.",
+                "why": "Darum geht es nicht; Lena überlegt, was ein Verkauf bedeutet."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-09",
+          "who": "xiaoyu",
+          "zh": "没错。而且店的销量一年比一年高，网上的占比从去年夏天的百分之二十五升到了百分之四十。",
+          "words": [
+            "没|mei2",
+            "错|cuo4",
+            "而且|er2 qie3",
+            "店|dian4",
+            "的|de5",
+            "销量|xiao1 liang4",
+            "一|yi1",
+            "年|nian2",
+            "比|bi3",
+            "一|yi1",
+            "年|nian2",
+            "高|gao1",
+            "网上|wang3 shang5",
+            "的|de5",
+            "占比|zhan4 bi3",
+            "从|cong2",
+            "去年|qu4 nian2",
+            "夏天|xia4 tian1",
+            "的|de5",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "二|er4",
+            "十|shi2",
+            "五|wu3",
+            "升|sheng1",
+            "到|dao4",
+            "了|le5",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "四|si4",
+            "十|shi2"
+          ],
+          "spoken": "mei2/cuo4 . er2 qie3/dian4/de5/xiao1 liang4/yi4/nian2/bi3/yi4/nian2/gao1 , wang3 shang5/de5/zhan4 bi3/cong2/qu4 nian2/xia4 tian1/de5/bai3/fen1/zhi1/er4/shi2/wu3/sheng1/dao4/le5/bai3/fen1/zhi1/si4/shi2 .",
+          "de": "Genau. Außerdem verkauft der Laden jedes Jahr mehr, und der Anteil im Netz ist von fünfundzwanzig Prozent im letzten Sommer auf vierzig Prozent gestiegen.",
+          "lit": "Richtig. Außerdem sind die Verkaufszahlen des Ladens jedes Jahr höher, der Anteil im Netz ist von den fünfundzwanzig Prozent des letzten Sommers auf vierzig Prozent gestiegen."
+        },
+        {
+          "id": "h6-cv08-10",
+          "who": "haoran",
+          "zh": "所以大福看好我们。他们一百二十家店里，有三十家在亏损。",
+          "words": [
+            "所以|suo3 yi3",
+            "大|da4",
+            "福|fu2",
+            "看好|kan4 hao3",
+            "我们|wo3 men5",
+            "他们|ta1 men5",
+            "一|yi1",
+            "百|bai3",
+            "二|er4",
+            "十|shi2",
+            "家|jia1",
+            "店|dian4",
+            "里|li3",
+            "有|you3",
+            "三|san1",
+            "十|shi2",
+            "家|jia1",
+            "在|zai4",
+            "亏损|kui1 sun3"
+          ],
+          "spoken": "suo2 yi3/da4/fu2/kan4 hao2/wo3 men5 . ta1 men5/yi4/bai3/er4/shi2/jia1/dian4/li5 , you3/san1/shi2/jia1/zai4/kui1 sun3 .",
+          "de": "Darum setzt Dafu auf uns. Von ihren hundertzwanzig Läden machen dreißig Verlust.",
+          "lit": "Darum schätzt Dafu uns positiv ein. In ihren hundertzwanzig Läden gibt es dreißig, die Verlust machen."
+        },
+        {
+          "id": "h6-cv08-11",
+          "who": "lena",
+          "zh": "等一下，大福那么大，为什么还要买一个小店的商标？",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "大|da4",
+            "福|fu2",
+            "那么|na4 me5",
+            "大|da4",
+            "为什么|wei4 shen2 me5",
+            "还|hai2",
+            "要|yao4",
+            "买|mai3",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "店|dian4",
+            "的|de5",
+            "商标|shang1 biao1"
+          ],
+          "spoken": "deng3/yi2 xia4 , da4/fu2/na4 me5/da4 , wei4 shen2 me5/hai2/yao4/mai3/yi2/ge5/xiao3/dian4/de5/shang1 biao1 ?",
+          "de": "Moment mal: Dafu ist so groß – warum wollen sie dann noch die Marke eines kleinen Ladens kaufen?",
+          "lit": "Warte kurz, Dafu ist so groß, warum will es noch die Marke eines kleinen Ladens kaufen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "大福那么大，肯定不会亏损的。",
+                "words": [
+                  "大|da4",
+                  "福|fu2",
+                  "那么|na4 me5",
+                  "大|da4",
+                  "肯定|ken3 ding4",
+                  "不|bu4",
+                  "会|hui4",
+                  "亏损|kui1 sun3",
+                  "的|de5"
+                ],
+                "spoken": "da4/fu2/na4 me5/da4 , ken3 ding4/bu2/hui4/kui1 sun3/de5 .",
+                "de": "Dafu ist so groß, es macht bestimmt keinen Verlust.",
+                "why": "Haoran hat gerade gesagt, dass dreißig Läden Verlust machen."
+              },
+              {
+                "zh": "那浩然也应该开一百二十家店。",
+                "words": [
+                  "那|na4",
+                  "浩然|hao4 ran2",
+                  "也|ye3",
+                  "应该|ying1 gai1",
+                  "开|kai1",
+                  "一|yi1",
+                  "百|bai3",
+                  "二|er4",
+                  "十|shi2",
+                  "家|jia1",
+                  "店|dian4"
+                ],
+                "spoken": "na4/hao4 ran2/ye3/ying1 gai1/kai1/yi4/bai3/er4/shi2/jia1/dian4 .",
+                "de": "Dann sollte Haoran auch hundertzwanzig Läden eröffnen.",
+                "why": "Lena will verstehen, warum Dafu die Marke haben will."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-12",
+          "who": "xiaoyu",
+          "zh": "因为他们的店开得太快了，包子却没有什么特点。你的店有故事，有播客，还有马师傅。",
+          "words": [
+            "因为|yin1 wei4",
+            "他们|ta1 men5",
+            "的|de5",
+            "店|dian4",
+            "开|kai1",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5",
+            "包子|bao1 zi5",
+            "却|que4",
+            "没有|mei2 you3",
+            "什么|shen2 me5",
+            "特点|te4 dian3",
+            "你|ni3",
+            "的|de5",
+            "店|dian4",
+            "有|you3",
+            "故事|gu4 shi5",
+            "有|you3",
+            "播客|bo1 ke4",
+            "还|hai2",
+            "有|you3",
+            "马|ma3",
+            "师傅|shi1 fu5"
+          ],
+          "spoken": "yin1 wei4/ta1 men5/de5/dian4/kai1/de5/tai4/kuai4/le5 , bao1 zi5/que4/mei2 you3/shen2 me5/te4 dian3 . ni3/de5/dian4/you3/gu4 shi5 , you3/bo1 ke4 , hai2/you2/ma3/shi1 fu5 .",
+          "de": "Weil sie viel zu schnell Läden eröffnet haben und ihre Baozi nichts Besonderes sind. Dein Laden hat eine Geschichte, einen Podcast und Meister Ma.",
+          "lit": "Weil ihre Läden zu schnell eröffnet wurden, die Baozi aber keine Besonderheit haben. Dein Laden hat eine Geschichte, hat einen Podcast und außerdem Meister Ma."
+        },
+        {
+          "id": "h6-cv08-13",
+          "who": "lena",
+          "zh": "对了，马师傅怎么办？他也要去大福吗？",
+          "words": [
+            "对|dui4",
+            "了|le5",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "怎么办|zen3 me5 ban4",
+            "他|ta1",
+            "也|ye3",
+            "要|yao4",
+            "去|qu4",
+            "大|da4",
+            "福|fu2",
+            "吗|ma5"
+          ],
+          "spoken": "dui4/le5 , ma3/shi1 fu5/zen3 me5 ban4 ? ta1/ye3/yao4/qu4/da4/fu2/ma5 ?",
+          "de": "Ach ja, was wird aus Meister Ma? Soll er auch zu Dafu?",
+          "lit": "Richtig, was macht man mit Meister Ma? Muss er auch zu Dafu gehen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对了，马师傅的包子是不是太贵了？",
+                "words": [
+                  "对|dui4",
+                  "了|le5",
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "的|de5",
+                  "包子|bao1 zi5",
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5"
+                ],
+                "spoken": "dui4/le5 , ma3/shi1 fu5/de5/bao1 zi5/shi4/bu5/shi4/tai4/gui4/le5 ?",
+                "de": "Ach ja, sind Meister Mas Baozi nicht zu teuer?",
+                "why": "Die Baozi kosten seit Langem drei Yuan; darum geht es nicht."
+              },
+              {
+                "zh": "对了，马师傅是不是要当大福的老板了？",
+                "words": [
+                  "对|dui4",
+                  "了|le5",
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "要|yao4",
+                  "当|dang1",
+                  "大|da4",
+                  "福|fu2",
+                  "的|de5",
+                  "老板|lao3 ban3",
+                  "了|le5"
+                ],
+                "spoken": "dui4/le5 , ma3/shi1 fu5/shi4/bu5/shi4/yao4/dang1/da4/fu2/de5/lao2 ban3/le5 ?",
+                "de": "Ach ja, wird Meister Ma etwa Chef von Dafu?",
+                "why": "Davon ist keine Rede; Meister Ma soll in die Fabrik."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-14",
+          "who": "haoran",
+          "zh": "合同上写着，马师傅要去他们的工厂，教工人做包子。",
+          "words": [
+            "合同|he2 tong2",
+            "上|shang4",
+            "写|xie3",
+            "着|zhe5",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "要|yao4",
+            "去|qu4",
+            "他们|ta1 men5",
+            "的|de5",
+            "工厂|gong1 chang3",
+            "教|jiao1",
+            "工人|gong1 ren2",
+            "做|zuo4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "he2 tong2/shang4/xie3/zhe5 , ma3/shi1 fu5/yao4/qu4/ta1 men5/de5/gong1 chang3 , jiao1/gong1 ren2/zuo4/bao1 zi5 .",
+          "de": "Im Vertrag steht, Meister Ma soll in ihre Fabrik und den Arbeitern beibringen, wie man Baozi macht.",
+          "lit": "Auf dem Vertrag steht geschrieben, Meister Ma muss in ihre Fabrik gehen und Arbeitern beibringen, Baozi zu machen."
+        },
+        {
+          "id": "h6-cv08-15",
+          "who": "lena",
+          "zh": "可是工厂里都是机器啊。马师傅每天四点就到店里，他最喜欢的是用手包包子。",
+          "words": [
+            "可是|ke3 shi4",
+            "工厂|gong1 chang3",
+            "里|li3",
+            "都|dou1",
+            "是|shi4",
+            "机器|ji1 qi4",
+            "啊|a5",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "每|mei3",
+            "天|tian1",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "到|dao4",
+            "店|dian4",
+            "里|li3",
+            "他|ta1",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "的|de5",
+            "是|shi4",
+            "用|yong4",
+            "手|shou3",
+            "包|bao1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ke3 shi4/gong1 chang2/li3/dou1/shi4/ji1 qi4/a5 . ma3/shi1 fu5/mei3/tian1/si4/dian3/jiu4/dao4/dian4/li5 , ta1/zui4/xi3 huan5/de5/shi4/yong4/shou3/bao1/bao1 zi5 .",
+          "de": "Aber in der Fabrik machen doch Maschinen alles. Meister Ma ist jeden Tag schon um vier im Laden, und am liebsten faltet er die Baozi mit der Hand.",
+          "lit": "Aber in der Fabrik sind doch alles Maschinen. Meister Ma kommt jeden Tag schon um vier in den Laden, was er am liebsten mag, ist, mit der Hand Baozi zu falten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "工厂多好啊，马师傅以后就不用那么早起床了。",
+                "words": [
+                  "工厂|gong1 chang3",
+                  "多|duo1",
+                  "好|hao3",
+                  "啊|a5",
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "以后|yi3 hou4",
+                  "就|jiu4",
+                  "不用|bu2 yong4",
+                  "那么|na4 me5",
+                  "早|zao3",
+                  "起床|qi3 chuang2",
+                  "了|le5"
+                ],
+                "spoken": "gong1 chang3/duo1/hao3/a5 , ma3/shi1 fu5/yi3 hou4/jiu4/bu2 yong4/na4 me5/zao2/qi3 chuang2/le5 .",
+                "de": "Die Fabrik ist doch toll, dann muss Meister Ma nicht mehr so früh aufstehen.",
+                "why": "Lena weiß, dass Meister Ma am liebsten im Laden von Hand arbeitet."
+              },
+              {
+                "zh": "马师傅年纪大了，早就应该换工作了。",
+                "words": [
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "年纪|nian2 ji4",
+                  "大|da4",
+                  "了|le5",
+                  "早|zao3",
+                  "就|jiu4",
+                  "应该|ying1 gai1",
+                  "换|huan4",
+                  "工作|gong1 zuo4",
+                  "了|le5"
+                ],
+                "spoken": "ma3/shi1 fu5/nian2 ji4/da4/le5 , zao3/jiu4/ying1 gai1/huan4/gong1 zuo4/le5 .",
+                "de": "Meister Ma ist alt, er hätte längst die Stelle wechseln sollen.",
+                "why": "Das wäre respektlos, und Meister Ma liebt seine Arbeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-16",
+          "who": "xiaoyu",
+          "zh": "所以我说，不能只看数字。要么卖了，拿着钱走；要么不卖，先维持现状，以后再慢慢做大。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "说|shuo1",
+            "不|bu4",
+            "能|neng2",
+            "只|zhi3",
+            "看|kan4",
+            "数字|shu4 zi4",
+            "要么|yao4 me5",
+            "卖|mai4",
+            "了|le5",
+            "拿|na2",
+            "着|zhe5",
+            "钱|qian2",
+            "走|zou3",
+            "要么|yao4 me5",
+            "不|bu4",
+            "卖|mai4",
+            "先|xian1",
+            "维持|wei2 chi2",
+            "现状|xian4 zhuang4",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "慢|man4",
+            "慢|man4",
+            "做|zuo4",
+            "大|da4"
+          ],
+          "spoken": "suo2 yi2/wo3/shuo1 , bu4/neng2/zhi3/kan4/shu4 zi4 . yao4 me5/mai4/le5 , na2/zhe5/qian2/zou3 ; yao4 me5/bu2/mai4 , xian1/wei2 chi2/xian4 zhuang4 , yi3 hou4/zai4/man4/man4/zuo4/da4 .",
+          "de": "Deshalb sage ich ja, man darf nicht nur auf die Zahl schauen. Entweder du verkaufst und gehst mit dem Geld, oder du verkaufst nicht, lässt erst einmal alles, wie es ist, und baust den Laden später langsam aus.",
+          "lit": "Darum sage ich, man kann nicht nur die Zahl ansehen. Entweder verkauft man, nimmt das Geld und geht; oder man verkauft nicht, hält zuerst den jetzigen Zustand und macht ihn später langsam groß."
+        },
+        {
+          "id": "h6-cv08-17",
+          "who": "haoran",
+          "zh": "小周说，两百万能买六十多万个包子。我一天吃三个，够我吃六百多年！",
+          "words": [
+            "小|xiao3",
+            "周|zhou1",
+            "说|shuo1",
+            "两|liang3",
+            "百|bai3",
+            "万|wan4",
+            "能|neng2",
+            "买|mai3",
+            "六|liu4",
+            "十|shi2",
+            "多|duo1",
+            "万|wan4",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "我|wo3",
+            "一|yi1",
+            "天|tian1",
+            "吃|chi1",
+            "三|san1",
+            "个|ge4",
+            "够|gou4",
+            "我|wo3",
+            "吃|chi1",
+            "六|liu4",
+            "百|bai3",
+            "多|duo1",
+            "年|nian2"
+          ],
+          "spoken": "xiao3/zhou1/shuo1 , liang2/bai3/wan4/neng2/mai3/liu4/shi2/duo1/wan4/ge5/bao1 zi5 . wo3/yi4/tian1/chi1/san1/ge5 , gou4/wo3/chi1/liu4/bai3/duo1/nian2 !",
+          "de": "Xiao Zhou sagt, für zwei Millionen bekommt man über sechshunderttausend Baozi. Ich esse drei am Tag, das reicht mir für über sechshundert Jahre!",
+          "lit": "Xiao Zhou sagt, zwei Millionen können über sechshunderttausend Baozi kaufen. Ich esse an einem Tag drei, es reicht mir, über sechshundert Jahre zu essen!"
+        },
+        {
+          "id": "h6-cv08-18",
+          "who": "lena",
+          "zh": "可是你要是卖了，以后的窗台包子就都是大福的工厂做的了。",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "要是|yao4 shi5",
+            "卖|mai4",
+            "了|le5",
+            "以后|yi3 hou4",
+            "的|de5",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "就|jiu4",
+            "都|dou1",
+            "是|shi4",
+            "大|da4",
+            "福|fu2",
+            "的|de5",
+            "工厂|gong1 chang3",
+            "做|zuo4",
+            "的|de5",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/ni3/yao4 shi5/mai4/le5 , yi3 hou4/de5/chuang1 tai2/bao1 zi5/jiu4/dou1/shi4/da4/fu2/de5/gong1 chang3/zuo4/de5/le5 .",
+          "de": "Aber wenn du verkaufst, werden die „Fensterbank-Baozi“ künftig in Dafus Fabrik gemacht.",
+          "lit": "Aber wenn du verkaufst, sind die Fensterbank-Baozi von später die, die Dafus Fabrik gemacht hat.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你每天都能去大福吃免费的包子了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "能|neng2",
+                  "去|qu4",
+                  "大|da4",
+                  "福|fu2",
+                  "吃|chi1",
+                  "免费|mian3 fei4",
+                  "的|de5",
+                  "包子|bao1 zi5",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni2/mei3/tian1/dou1/neng2/qu4/da4/fu2/chi1/mian3 fei4/de5/bao1 zi5/le5 .",
+                "de": "Dann kannst du jeden Tag bei Dafu umsonst Baozi essen.",
+                "why": "Davon steht nichts im Vertrag."
+              },
+              {
+                "zh": "六百多年太短了，你应该多要一点儿钱。",
+                "words": [
+                  "六|liu4",
+                  "百|bai3",
+                  "多|duo1",
+                  "年|nian2",
+                  "太|tai4",
+                  "短|duan3",
+                  "了|le5",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "多|duo1",
+                  "要|yao4",
+                  "一点儿|yi4 dian3 r5",
+                  "钱|qian2"
+                ],
+                "spoken": "liu4/bai3/duo1/nian2/tai4/duan3/le5 , ni3/ying1 gai1/duo1/yao4/yi4 dian3 r5/qian2 .",
+                "de": "Sechshundert Jahre sind zu kurz, du solltest mehr Geld verlangen.",
+                "why": "Das ergibt keinen Sinn; Lena denkt an die Baozi selbst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-19",
+          "who": "haoran",
+          "zh": "工厂做的窗台包子？那不行。",
+          "words": [
+            "工厂|gong1 chang3",
+            "做|zuo4",
+            "的|de5",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "那|na4",
+            "不行|bu4 xing2"
+          ],
+          "spoken": "gong1 chang3/zuo4/de5/chuang1 tai2/bao1 zi5 ? na4/bu4 xing2 .",
+          "de": "Fensterbank-Baozi aus der Fabrik? Das geht nicht.",
+          "lit": "Von der Fabrik gemachte Fensterbank-Baozi? Das geht nicht."
+        },
+        {
+          "id": "h6-cv08-20",
+          "who": "xiaoyu",
+          "zh": "你看，钱多钱少是一个问题，你愿意不愿意是另一个问题。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "钱|qian2",
+            "多|duo1",
+            "钱|qian2",
+            "少|shao3",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "愿意|yuan4 yi4",
+            "不|bu4",
+            "愿意|yuan4 yi4",
+            "是|shi4",
+            "另|ling4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "ni3/kan4 , qian2/duo1/qian2/shao3/shi4/yi2/ge5/wen4 ti2 , ni3/yuan4 yi4/bu5/yuan4 yi4/shi4/ling4/yi2/ge5/wen4 ti2 .",
+          "de": "Siehst du: Wie viel Geld es ist, ist die eine Frage. Ob du es überhaupt willst, ist eine andere.",
+          "lit": "Schau, ob viel oder wenig Geld, ist eine Frage, ob du bereit bist oder nicht, ist eine andere Frage."
+        },
+        {
+          "id": "h6-cv08-21",
+          "who": "lena",
+          "zh": "浩然，至于钱，晓雨已经算清楚了。现在的问题是：十年以后，你想站在哪个窗台后面？",
+          "words": [
+            "浩然|hao4 ran2",
+            "至于|zhi4 yu2",
+            "钱|qian2",
+            "晓雨|xiao3 yu3",
+            "已经|yi3 jing1",
+            "算|suan4",
+            "清楚|qing1 chu5",
+            "了|le5",
+            "现在|xian4 zai4",
+            "的|de5",
+            "问题|wen4 ti2",
+            "是|shi4",
+            "十|shi2",
+            "年|nian2",
+            "以后|yi3 hou4",
+            "你|ni3",
+            "想|xiang3",
+            "站|zhan4",
+            "在|zai4",
+            "哪个|na3 ge5",
+            "窗台|chuang1 tai2",
+            "后面|hou4 mian4"
+          ],
+          "spoken": "hao4 ran2 , zhi4 yu2/qian2 , xiao2 yu2/yi3 jing1/suan4/qing1 chu5/le5 . xian4 zai4/de5/wen4 ti2/shi4 : shi2/nian2/yi3 hou4 , ni2/xiang3/zhan4/zai4/na3 ge5/chuang1 tai2/hou4 mian5 ?",
+          "de": "Haoran, was das Geld angeht, hat Xiaoyu schon alles ausgerechnet. Die Frage ist jetzt: Hinter welcher Fensterbank willst du in zehn Jahren stehen?",
+          "lit": "Haoran, was das Geld angeht, hat Xiaoyu es schon klar ausgerechnet. Die Frage jetzt ist: Nach zehn Jahren, hinter welcher Fensterbank willst du stehen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，钱已经算好了，你明天就签字吧。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "钱|qian2",
+                  "已经|yi3 jing1",
+                  "算|suan4",
+                  "好|hao3",
+                  "了|le5",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "签字|qian1 zi4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao4 ran2 , qian2/yi3 jing1/suan4/hao3/le5 , ni3/ming2 tian1/jiu4/qian1 zi4/ba5 .",
+                "de": "Haoran, das Geld ist ausgerechnet, unterschreib doch morgen.",
+                "why": "Lena drängt nicht; Haoran soll selbst entscheiden."
+              },
+              {
+                "zh": "浩然，你应该把店送给大福。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "把|ba3",
+                  "店|dian4",
+                  "送|song4",
+                  "给|gei3",
+                  "大|da4",
+                  "福|fu2"
+                ],
+                "spoken": "hao4 ran2 , ni3/ying1 gai1/ba3/dian4/song4/gei3/da4/fu2 .",
+                "de": "Haoran, du solltest Dafu den Laden schenken.",
+                "why": "Niemand schlägt vor, den Laden zu verschenken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-22",
+          "who": "haoran",
+          "zh": "当然是我自己的窗台。不过两百万真的不少，我还得再想一想。",
+          "words": [
+            "当然|dang1 ran2",
+            "是|shi4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "窗台|chuang1 tai2",
+            "不过|bu2 guo4",
+            "两|liang3",
+            "百|bai3",
+            "万|wan4",
+            "真|zhen1",
+            "的|de5",
+            "不|bu4",
+            "少|shao3",
+            "我|wo3",
+            "还|hai2",
+            "得|dei3",
+            "再|zai4",
+            "想|xiang3",
+            "一|yi1",
+            "想|xiang3"
+          ],
+          "spoken": "dang1 ran2/shi4/wo3/zi4 ji3/de5/chuang1 tai2 . bu2 guo4/liang2/bai3/wan4/zhen1/de5/bu4/shao3 , wo3/hai2/dei3/zai4/xiang3/yi4/xiang3 .",
+          "de": "Natürlich hinter meiner eigenen. Aber zwei Millionen sind wirklich viel Geld, darüber muss ich noch nachdenken.",
+          "lit": "Natürlich meine eigene Fensterbank. Aber zwei Millionen sind wirklich nicht wenig, ich muss noch einmal nachdenken."
+        },
+        {
+          "id": "h6-cv08-23",
+          "who": "xiaoyu",
+          "zh": "好，你慢慢想。下个星期四去总部谈，要么想好了再去，要么就别去。",
+          "words": [
+            "好|hao3",
+            "你|ni3",
+            "慢|man4",
+            "慢|man4",
+            "想|xiang3",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "四|si4",
+            "去|qu4",
+            "总部|zong3 bu4",
+            "谈|tan2",
+            "要么|yao4 me5",
+            "想|xiang3",
+            "好|hao3",
+            "了|le5",
+            "再|zai4",
+            "去|qu4",
+            "要么|yao4 me5",
+            "就|jiu4",
+            "别|bie2",
+            "去|qu4"
+          ],
+          "spoken": "hao3 , ni3/man4/man4/xiang3 . xia4/ge5/xing1 qi1/si4/qu4/zong3 bu4/tan2 , yao4 me5/xiang2/hao3/le5/zai4/qu4 , yao4 me5/jiu4/bie2/qu4 .",
+          "de": "Gut, denk in Ruhe nach. Nächsten Donnerstag ist die Verhandlung in der Zentrale: Entweder du gehst hin, wenn du dich entschieden hast, oder du gehst gar nicht.",
+          "lit": "Gut, denk langsam nach. Nächsten Donnerstag gehst du zur Zentrale verhandeln, entweder du hast es dir überlegt und gehst dann, oder geh gar nicht."
+        },
+        {
+          "id": "h6-cv08-24",
+          "who": "lena",
+          "zh": "我看他已经想好了，只是还不想说。浩然，我说得对吗？",
+          "words": [
+            "我|wo3",
+            "看|kan4",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "想|xiang3",
+            "好|hao3",
+            "了|le5",
+            "只是|zhi3 shi4",
+            "还|hai2",
+            "不|bu4",
+            "想|xiang3",
+            "说|shuo1",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/kan4/ta1/yi3 jing1/xiang2/hao3/le5 , zhi3 shi4/hai2/bu4/xiang3/shuo1 . hao4 ran2 , wo3/shuo1/de5/dui4/ma5 ?",
+          "de": "Ich glaube, er hat sich schon entschieden und will es nur noch nicht sagen. Haoran, habe ich recht?",
+          "lit": "Ich finde, er hat es sich schon überlegt, er will es nur noch nicht sagen. Haoran, habe ich richtig gesprochen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我看他明天就会把商标卖了。",
+                "words": [
+                  "我|wo3",
+                  "看|kan4",
+                  "他|ta1",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "会|hui4",
+                  "把|ba3",
+                  "商标|shang1 biao1",
+                  "卖|mai4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/kan4/ta1/ming2 tian1/jiu4/hui4/ba3/shang1 biao1/mai4/le5 .",
+                "de": "Ich glaube, er verkauft die Marke gleich morgen.",
+                "why": "Haoran will lieber hinter seiner eigenen Fensterbank stehen."
+              },
+              {
+                "zh": "我看他根本不在乎这个店。",
+                "words": [
+                  "我|wo3",
+                  "看|kan4",
+                  "他|ta1",
+                  "根本|gen1 ben3",
+                  "不|bu4",
+                  "在乎|zai4 hu5",
+                  "这个|zhe4 ge5",
+                  "店|dian4"
+                ],
+                "spoken": "wo3/kan4/ta1/gen1 ben3/bu2/zai4 hu5/zhe4 ge5/dian4 .",
+                "de": "Ich glaube, der Laden ist ihm völlig egal.",
+                "why": "Das Gegenteil stimmt: Haoran hängt an seinem Laden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv08-25",
+          "who": "haoran",
+          "zh": "我想好的只有一件事：今天晚上吃包子，吃窗台的。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "好|hao3",
+            "的|de5",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "吃|chi1",
+            "窗台|chuang1 tai2",
+            "的|de5"
+          ],
+          "spoken": "wo2/xiang2/hao3/de5/zhi2 you3/yi2/jian4/shi4 : jin1 tian1/wan3 shang5/chi1/bao1 zi5 , chi1/chuang1 tai2/de5 .",
+          "de": "Entschieden habe ich nur eins: Heute Abend gibt es Baozi – die von der Fensterbank.",
+          "lit": "Was ich mir überlegt habe, ist nur eine Sache: Heute Abend Baozi essen, die von der Fensterbank essen."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-cv08-01",
+          "at": "h6-cv08-03",
+          "q": {
+            "id": "h6-cv08-q1",
+            "zh": "大福想买什么？",
+            "words": [
+              "大|da4",
+              "福|fu2",
+              "想|xiang3",
+              "买|mai3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "da4/fu2/xiang2/mai3/shen2 me5 ?",
+            "de": "Was will Dafu kaufen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv08-q1a",
+              "zh": "窗台包子的商标。",
+              "words": [
+                "窗台|chuang1 tai2",
+                "包子|bao1 zi5",
+                "的|de5",
+                "商标|shang1 biao1"
+              ],
+              "spoken": "chuang1 tai2/bao1 zi5/de5/shang1 biao1 .",
+              "de": "Die Marke „Fensterbank-Baozi“."
+            },
+            {
+              "id": "h6-cv08-q1b",
+              "zh": "对面的房子。",
+              "words": [
+                "对面|dui4 mian4",
+                "的|de5",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "dui4 mian4/de5/fang2 zi5 .",
+              "de": "Das Haus gegenüber."
+            },
+            {
+              "id": "h6-cv08-q1c",
+              "zh": "马师傅的工厂。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "的|de5",
+                "工厂|gong1 chang3"
+              ],
+              "spoken": "ma3/shi1 fu5/de5/gong1 chang3 .",
+              "de": "Meister Mas Fabrik."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Jahresgewinne sind zwei Millionen ungefähr?",
+          "options": [
+            "Über zwanzig.",
+            "Etwa zehn.",
+            "Über sechshundert."
+          ],
+          "answer": 0,
+          "at": "h6-cv08-06"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv08-09",
+          "gap": 14,
+          "wrong": [
+            "倍增|bei4 zeng1",
+            "人均|ren2 jun1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv08-10",
+          "at": "h6-cv08-12",
+          "q": {
+            "id": "h6-cv08-q2",
+            "zh": "大福为什么想买一个小店的商标？",
+            "words": [
+              "大|da4",
+              "福|fu2",
+              "为什么|wei4 shen2 me5",
+              "想|xiang3",
+              "买|mai3",
+              "一|yi1",
+              "个|ge4",
+              "小|xiao3",
+              "店|dian4",
+              "的|de5",
+              "商标|shang1 biao1"
+            ],
+            "spoken": "da4/fu2/wei4 shen2 me5/xiang2/mai3/yi2/ge5/xiao3/dian4/de5/shang1 biao1 ?",
+            "de": "Warum will Dafu die Marke eines kleinen Ladens kaufen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv08-q2a",
+              "zh": "因为他们的包子没有什么特点。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "的|de5",
+                "包子|bao1 zi5",
+                "没有|mei2 you3",
+                "什么|shen2 me5",
+                "特点|te4 dian3"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/de5/bao1 zi5/mei2 you3/shen2 me5/te4 dian3 .",
+              "de": "Weil ihre Baozi nichts Besonderes sind."
+            },
+            {
+              "id": "h6-cv08-q2b",
+              "zh": "因为他们的店太少了。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "的|de5",
+                "店|dian4",
+                "太|tai4",
+                "少|shao3",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/de5/dian4/tai4/shao3/le5 .",
+              "de": "Weil sie zu wenige Läden haben."
+            },
+            {
+              "id": "h6-cv08-q2c",
+              "zh": "因为浩然欠他们钱。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "欠|qian4",
+                "他们|ta1 men5",
+                "钱|qian2"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/qian4/ta1 men5/qian2 .",
+              "de": "Weil Haoran ihnen Geld schuldet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll Meister Ma laut Vertrag tun?",
+          "options": [
+            "In der Fabrik den Arbeitern das Baozi-Machen beibringen.",
+            "Den Laden allein weiterführen.",
+            "In Rente gehen."
+          ],
+          "answer": 0,
+          "at": "h6-cv08-14"
+        },
+        {
+          "type": "who",
+          "line": "h6-cv08-16"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv08-17",
+          "q": {
+            "id": "h6-cv08-q3",
+            "zh": "浩然算了一下，两百万的包子够他吃多少年？",
+            "words": [
+              "浩然|hao4 ran2",
+              "算|suan4",
+              "了|le5",
+              "一下|yi2 xia4",
+              "两|liang3",
+              "百|bai3",
+              "万|wan4",
+              "的|de5",
+              "包子|bao1 zi5",
+              "够|gou4",
+              "他|ta1",
+              "吃|chi1",
+              "多少|duo1 shao5",
+              "年|nian2"
+            ],
+            "spoken": "hao4 ran2/suan4/le5/yi2 xia4 , liang2/bai3/wan4/de5/bao1 zi5/gou4/ta1/chi1/duo1 shao5/nian2 ?",
+            "de": "Wie viele Jahre könnte Haoran nach seiner Rechnung von zwei Millionen Baozi essen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv08-q3a",
+              "zh": "六百多年。",
+              "words": [
+                "六|liu4",
+                "百|bai3",
+                "多|duo1",
+                "年|nian2"
+              ],
+              "spoken": "liu4/bai3/duo1/nian2 .",
+              "de": "Über sechshundert Jahre."
+            },
+            {
+              "id": "h6-cv08-q3b",
+              "zh": "二十多年。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "多|duo1",
+                "年|nian2"
+              ],
+              "spoken": "er4/shi2/duo1/nian2 .",
+              "de": "Über zwanzig Jahre."
+            },
+            {
+              "id": "h6-cv08-q3c",
+              "zh": "六十多年。",
+              "words": [
+                "六|liu4",
+                "十|shi2",
+                "多|duo1",
+                "年|nian2"
+              ],
+              "spoken": "liu4/shi2/duo1/nian2 .",
+              "de": "Über sechzig Jahre."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist Haoran plötzlich gegen den Verkauf?",
+          "options": [
+            "Dann würden die „Fensterbank-Baozi“ in Dafus Fabrik gemacht.",
+            "Weil Dafu zu wenig zahlt.",
+            "Weil Xiaoyu es verboten hat."
+          ],
+          "answer": 0,
+          "at": "h6-cv08-19"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv08-22",
+          "at": "h6-cv08-25",
+          "q": {
+            "id": "h6-cv08-q4",
+            "zh": "最后浩然说他想好了什么？",
+            "words": [
+              "最后|zui4 hou4",
+              "浩然|hao4 ran2",
+              "说|shuo1",
+              "他|ta1",
+              "想|xiang3",
+              "好|hao3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zui4 hou4/hao4 ran2/shuo1/ta1/xiang2/hao3/le5/shen2 me5 ?",
+            "de": "Worin hat sich Haoran am Ende entschieden?"
+          },
+          "options": [
+            {
+              "id": "h6-cv08-q4a",
+              "zh": "今天晚上吃窗台的包子。",
+              "words": [
+                "今天|jin1 tian1",
+                "晚上|wan3 shang5",
+                "吃|chi1",
+                "窗台|chuang1 tai2",
+                "的|de5",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "jin1 tian1/wan3 shang5/chi1/chuang1 tai2/de5/bao1 zi5 .",
+              "de": "Dass es heute Abend Baozi von der Fensterbank gibt."
+            },
+            {
+              "id": "h6-cv08-q4b",
+              "zh": "下个星期四签合同。",
+              "words": [
+                "下|xia4",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "四|si4",
+                "签|qian1",
+                "合同|he2 tong2"
+              ],
+              "spoken": "xia4/ge5/xing1 qi1/si4/qian1/he2 tong2 .",
+              "de": "Dass er nächsten Donnerstag den Vertrag unterschreibt."
+            },
+            {
+              "id": "h6-cv08-q4c",
+              "zh": "把店卖给大福。",
+              "words": [
+                "把|ba3",
+                "店|dian4",
+                "卖|mai4",
+                "给|gei3",
+                "大|da4",
+                "福|fu2"
+              ],
+              "spoken": "ba3/dian4/mai4/gei3/da4/fu2 .",
+              "de": "Dass er den Laden an Dafu verkauft."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv08-04",
+            "h6-cv08-10",
+            "h6-cv08-20"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "商标|shang1 biao1",
+            "亏损|kui1 sun3",
+            "占比|zhan4 bi3",
+            "看好|kan4 hao3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

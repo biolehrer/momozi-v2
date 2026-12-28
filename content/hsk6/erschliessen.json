@@ -277,6 +277,41 @@
         "阳光|yang2 guang1",
         "能力|neng2 li4"
       ]
+    },
+    "股市|gu3 shi4": {
+      "wrong": [
+        "股票|gu3 piao4",
+        "市场|shi4 chang3",
+        "超市|chao1 shi4"
+      ]
+    },
+    "人均|ren2 jun1": {
+      "wrong": [
+        "人口|ren2 kou3",
+        "个人|ge4 ren2",
+        "平等|ping2 deng3"
+      ]
+    },
+    "破产|po4 chan3": {
+      "wrong": [
+        "破坏|po4 huai4",
+        "生产|sheng1 chan3",
+        "打破|da3 po4"
+      ]
+    },
+    "订单|ding4 dan1": {
+      "wrong": [
+        "菜单|cai4 dan1",
+        "名单|ming2 dan1",
+        "预订|yu4 ding4"
+      ]
+    },
+    "厂家|chang3 jia1": {
+      "wrong": [
+        "工厂|gong1 chang3",
+        "专家|zhuan1 jia1",
+        "国家|guo2 jia1"
+      ]
     }
   }
 }
