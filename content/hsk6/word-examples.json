@@ -3618,6 +3618,941 @@
     ],
     "漫长|man4 chang2": [
       {"zh": "一个人在外国的第一个冬天，她觉得特别漫长。", "de": "Ihren ersten Winter allein im Ausland fand sie besonders lang.", "words": ["一|yi1", "个人|ge4 ren2", "在|zai4", "外国|wai4 guo2", "的|de5", "第|di4", "一|yi1", "个|ge4", "冬天|dong1 tian1", "她|ta1", "觉得|jue2 de5", "特别|te4 bie2", "漫长|man4 chang2"]}
+    ],
+    "骨头|gu3 tou5": [
+      {"zh": "医生说，他的骨头没有问题。", "de": "Der Arzt sagt, mit seinen Knochen ist alles in Ordnung.", "words": ["医生|yi1 sheng1", "说|shuo1", "他|ta1", "的|de5", "骨头|gu3 tou5", "没有|mei2 you3", "问题|wen4 ti2"]}
+    ],
+    "尖|jian1": [
+      {"zh": "这支铅笔很尖，写出来的字很清楚。", "de": "Der Bleistift ist sehr spitz, die Schrift wird ganz deutlich.", "words": ["这|zhe4", "支|zhi1", "铅笔|qian1 bi3", "很|hen3", "尖|jian1", "写|xie3", "出来|chu1 lai2", "的|de5", "字|zi4", "很|hen3", "清楚|qing1 chu5"]}
+    ],
+    "化石|hua4 shi2": [
+      {"zh": "这块化石里有一片很完整的叶子。", "de": "In diesem Fossil steckt ein ganz vollständiges Blatt.", "words": ["这|zhe4", "块|kuai4", "化石|hua4 shi2", "里|li3", "有|you3", "一|yi1", "片|pian4", "很|hen3", "完整|wan2 zheng3", "的|de5", "叶子|ye4 zi5"]}
+    ],
+    "恐龙|kong3 long2": [
+      {"zh": "我儿子特别喜欢恐龙。", "de": "Mein Sohn mag Dinosaurier ganz besonders.", "words": ["我|wo3", "儿子|er2 zi5", "特别|te4 bie2", "喜欢|xi3 huan5", "恐龙|kong3 long2"]}
+    ],
+    "坚硬|jian1 ying4": [
+      {"zh": "山上的石头很坚硬，很难打破。", "de": "Die Steine am Berg sind sehr hart und kaum zu zerschlagen.", "words": ["山|shan1", "上|shang4", "的|de5", "石头|shi2 tou5", "很|hen3", "坚硬|jian1 ying4", "很|hen3", "难|nan2", "打破|da3 po4"]}
+    ],
+    "构造|gou4 zao4": [
+      {"zh": "这座老房子的构造很简单。", "de": "Das alte Haus ist sehr einfach gebaut.", "words": ["这|zhe4", "座|zuo4", "老|lao3", "房子|fang2 zi5", "的|de5", "构造|gou4 zao4", "很|hen3", "简单|jian3 dan1"]}
+    ],
+    "形态|xing2 tai4": [
+      {"zh": "天上的云一直在变，形态都不一样。", "de": "Die Wolken am Himmel verändern sich ständig, jede hat eine andere Gestalt.", "words": ["天上|tian1 shang4", "的|de5", "云|yun2", "一直|yi4 zhi2", "在|zai4", "变|bian4", "形态|xing2 tai4", "都|dou1", "不|bu4", "一样|yi2 yang4"]}
+    ],
+    "进化|jin4 hua4": [
+      {"zh": "人是怎么进化来的，这个问题很有意思。", "de": "Wie sich der Mensch entwickelt hat, ist eine spannende Frage.", "words": ["人|ren2", "是|shi4", "怎么|zen3 me5", "进化|jin4 hua4", "来|lai2", "的|de5", "这个|zhe4 ge5", "问题|wen4 ti2", "很|hen3", "有意思|you3 yi4 si5"]}
+    ],
+    "遗传|yi2 chuan2": [
+      {"zh": "他个子高，是遗传他妈妈的。", "de": "Er ist groß, das hat er von seiner Mutter geerbt.", "words": ["他|ta1", "个子|ge4 zi5", "高|gao1", "是|shi4", "遗传|yi2 chuan2", "他|ta1", "妈妈|ma1 ma5", "的|de5"]}
+    ],
+    "野生|ye3 sheng1": [
+      {"zh": "这种野生的花只在高山上有。", "de": "Diese wilde Blume gibt es nur hoch in den Bergen.", "words": ["这|zhe4", "种|zhong3", "野生|ye3 sheng1", "的|de5", "花|hua1", "只|zhi3", "在|zai4", "高|gao1", "山|shan1", "上|shang4", "有|you3"]}
+    ],
+    "乌龟|wu1 gui1": [
+      {"zh": "我小时候养过一只乌龟。", "de": "Als Kind hatte ich eine Schildkröte.", "words": ["我|wo3", "小时候|xiao3 shi2 hou5", "养|yang3", "过|guo4", "一|yi1", "只|zhi1", "乌龟|wu1 gui1"]}
+    ],
+    "细胞|xi4 bao1": [
+      {"zh": "细胞很小，用眼睛看不见。", "de": "Zellen sind sehr klein, mit bloßem Auge sieht man sie nicht.", "words": ["细胞|xi4 bao1", "很|hen3", "小|xiao3", "用|yong4", "眼睛|yan3 jing5", "看|kan4", "不见|bu2 jian4"]}
+    ],
+    "细菌|xi4 jun1": [
+      {"zh": "饭前要洗手，手上有很多细菌。", "de": "Vor dem Essen wäscht man sich die Hände, an den Händen sind viele Bakterien.", "words": ["饭|fan4", "前|qian2", "要|yao4", "洗|xi3", "手|shou3", "手|shou3", "上|shang4", "有|you3", "很|hen3", "多|duo1", "细菌|xi4 jun1"]}
+    ],
+    "显微镜|xian3 wei1 jing4": [
+      {"zh": "用显微镜可以看到很小的东西。", "de": "Mit dem Mikroskop kann man winzige Dinge sehen.", "words": ["用|yong4", "显微镜|xian3 wei1 jing4", "可以|ke3 yi3", "看|kan4", "到|dao4", "很|hen3", "小|xiao3", "的|de5", "东西|dong1 xi5"]}
+    ],
+    "基因|ji1 yin1": [
+      {"zh": "有的病跟基因有关系。", "de": "Manche Krankheiten haben mit den Genen zu tun.", "words": ["有的|you3 de5", "病|bing4", "跟|gen1", "基因|ji1 yin1", "有|you3", "关系|guan1 xi4"]}
+    ],
+    "特性|te4 xing4": [
+      {"zh": "这种鱼有一个特性：晚上才出来找吃的。", "de": "Dieser Fisch hat eine Eigenart: Er kommt erst nachts heraus und sucht Futter.", "words": ["这|zhe4", "种|zhong3", "鱼|yu2", "有|you3", "一|yi1", "个|ge4", "特性|te4 xing4", "晚上|wan3 shang5", "才|cai2", "出来|chu1 lai2", "找|zhao3", "吃|chi1", "的|de5"]}
+    ],
+    "合成|he2 cheng2": [
+      {"zh": "这首歌里的声音是用电脑合成的。", "de": "Die Stimme in diesem Lied ist am Computer zusammengesetzt.", "words": ["这|zhe4", "首|shou3", "歌|ge1", "里|li3", "的|de5", "声音|sheng1 yin1", "是|shi4", "用|yong4", "电脑|dian4 nao3", "合成|he2 cheng2", "的|de5"]}
+    ],
+    "蚂蚁|ma3 yi3": [
+      {"zh": "地上有一只蚂蚁在搬米。", "de": "Auf dem Boden schleppt eine Ameise ein Reiskorn.", "words": ["地|di4", "上|shang4", "有|you3", "一|yi1", "只|zhi1", "蚂蚁|ma3 yi3", "在|zai4", "搬|ban1", "米|mi3"]}
+    ],
+    "蜜蜂|mi4 feng1": [
+      {"zh": "春天花开了，蜜蜂也来了。", "de": "Im Frühling blühen die Blumen, und die Bienen kommen auch.", "words": ["春天|chun1 tian1", "花|hua1", "开|kai1", "了|le5", "蜜蜂|mi4 feng1", "也|ye3", "来|lai2", "了|le5"]}
+    ],
+    "繁殖|fan2 zhi2": [
+      {"zh": "老鼠繁殖得很快。", "de": "Mäuse vermehren sich sehr schnell.", "words": ["老鼠|lao3 shu3", "繁殖|fan2 zhi2", "得|de5", "很|hen3", "快|kuai4"]}
+    ],
+    "氧气|yang3 qi4": [
+      {"zh": "鱼在水里也需要氧气。", "de": "Auch Fische im Wasser brauchen Sauerstoff.", "words": ["鱼|yu2", "在|zai4", "水|shui3", "里|li3", "也|ye3", "需要|xu1 yao4", "氧气|yang3 qi4"]}
+    ],
+    "地质|di4 zhi4": [
+      {"zh": "她大学学的是地质，常常去山里工作。", "de": "Sie hat Geologie studiert und arbeitet oft in den Bergen.", "words": ["她|ta1", "大学|da4 xue2", "学|xue2", "的|de5", "是|shi4", "地质|di4 zhi4", "常常|chang2 chang2", "去|qu4", "山|shan1", "里|li3", "工作|gong1 zuo4"]}
+    ],
+    "高原|gao1 yuan2": [
+      {"zh": "他第一次去高原，头有点儿疼。", "de": "Er ist zum ersten Mal im Hochland und hat ein bisschen Kopfweh.", "words": ["他|ta1", "第|di4", "一|yi1", "次|ci4", "去|qu4", "高原|gao1 yuan2", "头|tou2", "有点儿|you3 dian3 r5", "疼|teng2"]}
+    ],
+    "海拔|hai3 ba2": [
+      {"zh": "这座山海拔两千多米。", "de": "Dieser Berg ist über zweitausend Meter hoch.", "words": ["这|zhe4", "座|zuo4", "山|shan1", "海拔|hai3 ba2", "两|liang3", "千|qian1", "多|duo1", "米|mi3"]}
+    ],
+    "北极|bei3 ji2": [
+      {"zh": "北极的冬天很长。", "de": "Der Winter in der Arktis ist sehr lang.", "words": ["北极|bei3 ji2", "的|de5", "冬天|dong1 tian1", "很|hen3", "长|chang2"]}
+    ],
+    "南极洲|nan2 ji2 zhou1": [
+      {"zh": "南极洲上几乎都是冰。", "de": "Die Antarktis ist fast ganz mit Eis bedeckt.", "words": ["南极洲|nan2 ji2 zhou1", "上|shang4", "几乎|ji1 hu1", "都|dou1", "是|shi4", "冰|bing1"]}
+    ],
+    "两极|liang3 ji2": [
+      {"zh": "地球的两极都很冷。", "de": "An beiden Polen der Erde ist es sehr kalt.", "words": ["地球|di4 qiu2", "的|de5", "两极|liang3 ji2", "都|dou1", "很|hen3", "冷|leng3"]}
+    ],
+    "测量|ce4 liang2": [
+      {"zh": "护士给他测量了一下血压。", "de": "Die Pflegerin hat ihm den Blutdruck gemessen.", "words": ["护士|hu4 shi5", "给|gei3", "他|ta1", "测量|ce4 liang2", "了|le5", "一下|yi2 xia4", "血压|xue4 ya1"]}
+    ],
+    "垂直|chui2 zhi2": [
+      {"zh": "电梯是垂直上下的。", "de": "Ein Aufzug fährt senkrecht nach oben und unten.", "words": ["电梯|dian4 ti1", "是|shi4", "垂直|chui2 zhi2", "上下|shang4 xia4", "的|de5"]}
+    ],
+    "珠穆朗玛峰|zhu1 mu4 lang3 ma3 feng1": [
+      {"zh": "珠穆朗玛峰是世界上最高的山。", "de": "Der Qomolangma ist der höchste Berg der Welt.", "words": ["珠穆朗玛峰|zhu1 mu4 lang3 ma3 feng1", "是|shi4", "世界|shi4 jie4", "上|shang4", "最|zui4", "高|gao1", "的|de5", "山|shan1"]}
+    ],
+    "尼泊尔|ni2 bo2 er3": [
+      {"zh": "尼泊尔在中国的南边。", "de": "Nepal liegt südlich von China.", "words": ["尼泊尔|ni2 bo2 er3", "在|zai4", "中国|zhong1 guo2", "的|de5", "南|nan2", "边|bian1"]}
+    ],
+    "密度|mi4 du4": [
+      {"zh": "空气的密度比水小得多。", "de": "Luft hat eine viel geringere Dichte als Wasser.", "words": ["空气|kong1 qi4", "的|de5", "密度|mi4 du4", "比|bi3", "水|shui3", "小|xiao3", "得|de5", "多|duo1"]}
+    ],
+    "体积|ti3 ji1": [
+      {"zh": "这台新电脑体积很小，可以放进包里。", "de": "Der neue Computer ist so klein, dass er in die Tasche passt.", "words": ["这|zhe4", "台|tai2", "新|xin1", "电脑|dian4 nao3", "体积|ti3 ji1", "很|hen3", "小|xiao3", "可以|ke3 yi3", "放|fang4", "进|jin4", "包|bao1", "里|li3"]}
+    ],
+    "天文|tian1 wen2": [
+      {"zh": "古代的中国人很早就开始研究天文了。", "de": "Die Chinesen haben schon sehr früh begonnen, die Sterne zu erforschen.", "words": ["古代|gu3 dai4", "的|de5", "中国|zhong1 guo2", "人|ren2", "很|hen3", "早|zao3", "就|jiu4", "开始|kai1 shi3", "研究|yan2 jiu1", "天文|tian1 wen2", "了|le5"]}
+    ],
+    "太空|tai4 kong1": [
+      {"zh": "从太空看，地球是蓝的。", "de": "Vom All aus gesehen ist die Erde blau.", "words": ["从|cong2", "太空|tai4 kong1", "看|kan4", "地球|di4 qiu2", "是|shi4", "蓝|lan2", "的|de5"]}
+    ],
+    "探索|tan4 suo3": [
+      {"zh": "人一直在探索海里的秘密。", "de": "Die Menschen erforschen seit jeher die Geheimnisse des Meeres.", "words": ["人|ren2", "一直|yi4 zhi2", "在|zai4", "探索|tan4 suo3", "海|hai3", "里|li3", "的|de5", "秘密|mi4 mi4"]}
+    ],
+    "天文馆|tian1 wen2 guan3": [
+      {"zh": "周末我们带孩子去天文馆吧。", "de": "Lass uns am Wochenende mit den Kindern ins Planetarium gehen.", "words": ["周末|zhou1 mo4", "我们|wo3 men5", "带|dai4", "孩子|hai2 zi5", "去|qu4", "天文馆|tian1 wen2 guan3", "吧|ba5"]}
+    ],
+    "月球|yue4 qiu2": [
+      {"zh": "月球上没有空气。", "de": "Auf dem Mond gibt es keine Luft.", "words": ["月球|yue4 qiu2", "上|shang4", "没有|mei2 you3", "空气|kong1 qi4"]}
+    ],
+    "基地|ji1 di4": [
+      {"zh": "这里是一个种茶的基地。", "de": "Das hier ist ein Anbaugebiet für Tee.", "words": ["这里|zhe4 li3", "是|shi4", "一|yi1", "个|ge4", "种|zhong4", "茶|cha2", "的|de5", "基地|ji1 di4"]}
+    ],
+    "模型|mo2 xing2": [
+      {"zh": "哥哥用木头做了一个船的模型。", "de": "Mein Bruder hat aus Holz ein Schiffsmodell gebaut.", "words": ["哥哥|ge1 ge5", "用|yong4", "木头|mu4 tou5", "做|zuo4", "了|le5", "一|yi1", "个|ge4", "船|chuan2", "的|de5", "模型|mo2 xing2"]}
+    ],
+    "物体|wu4 ti3": [
+      {"zh": "光照在物体上，就有了影子。", "de": "Wenn Licht auf einen Gegenstand fällt, entsteht ein Schatten.", "words": ["光|guang1", "照|zhao4", "在|zai4", "物体|wu4 ti3", "上|shang4", "就|jiu4", "有|you3", "了|le5", "影子|ying3 zi5"]}
+    ],
+    "固体|gu4 ti3": [
+      {"zh": "水到零度就会变成固体。", "de": "Bei null Grad wird Wasser fest.", "words": ["水|shui3", "到|dao4", "零|ling2", "度|du4", "就|jiu4", "会|hui4", "变成|bian4 cheng2", "固体|gu4 ti3"]}
+    ],
+    "液体|ye4 ti3": [
+      {"zh": "油也是一种液体。", "de": "Öl ist auch eine Flüssigkeit.", "words": ["油|you2", "也|ye3", "是|shi4", "一|yi1", "种|zhong3", "液体|ye4 ti3"]}
+    ],
+    "空间站|kong1 jian1 zhan4": [
+      {"zh": "他的梦想是有一天去空间站工作。", "de": "Sein Traum ist es, eines Tages auf der Raumstation zu arbeiten.", "words": ["他|ta1", "的|de5", "梦想|meng4 xiang3", "是|shi4", "有|you3", "一|yi1", "天|tian1", "去|qu4", "空间站|kong1 jian1 zhan4", "工作|gong1 zuo4"]}
+    ],
+    "元素|yuan2 su4": [
+      {"zh": "这幅画里有很多中国元素。", "de": "In diesem Bild stecken viele chinesische Elemente.", "words": ["这|zhe4", "幅|fu2", "画|hua4", "里|li3", "有|you3", "很|hen3", "多|duo1", "中国|zhong1 guo2", "元素|yuan2 su4"]}
+    ],
+    "金属|jin1 shu3": [
+      {"zh": "这把椅子是金属做的，很重。", "de": "Dieser Stuhl ist aus Metall und sehr schwer.", "words": ["这|zhe4", "把|ba3", "椅子|yi3 zi5", "是|shi4", "金属|jin1 shu3", "做|zuo4", "的|de5", "很|hen3", "重|zhong4"]}
+    ],
+    "样|yang4": [
+      {"zh": "桌子上摆着五样水果。", "de": "Auf dem Tisch liegen fünf Sorten Obst.", "words": ["桌子|zhuo1 zi5", "上|shang4", "摆|bai3", "着|zhe5", "五|wu3", "样|yang4", "水果|shui3 guo3"]}
+    ],
+    "夏令营|xia4 ling4 ying2": [
+      {"zh": "今年暑假，我想去参加一个英语夏令营。", "de": "In diesen Sommerferien möchte ich in ein Englisch-Sommerlager.", "words": ["今年|jin1 nian2", "暑假|shu3 jia4", "我|wo3", "想|xiang3", "去|qu4", "参加|can1 jia1", "一|yi1", "个|ge4", "英语|ying1 yu3", "夏令营|xia4 ling4 ying2"]}
+    ],
+    "入选|ru4 xuan3": [
+      {"zh": "她入选了国家队。", "de": "Sie wurde in die Nationalmannschaft aufgenommen.", "words": ["她|ta1", "入选|ru4 xuan3", "了|le5", "国家|guo2 jia1", "队|dui4"]}
+    ],
+    "内蒙古|nei4 meng3 gu3": [
+      {"zh": "内蒙古的冬天非常冷。", "de": "Der Winter in der Inneren Mongolei ist sehr kalt.", "words": ["内蒙古|nei4 meng3 gu3", "的|de5", "冬天|dong1 tian1", "非常|fei1 chang2", "冷|leng3"]}
+    ],
+    "天才|tian1 cai2": [
+      {"zh": "他不是天才，他的成功全靠努力。", "de": "Er ist kein Genie, seinen Erfolg verdankt er ganz seinem Fleiß.", "words": ["他|ta1", "不|bu4", "是|shi4", "天才|tian1 cai2", "他|ta1", "的|de5", "成功|cheng2 gong1", "全|quan2", "靠|kao4", "努力|nu3 li4"]}
+    ],
+    "下功夫|xia4 gong1 fu5": [
+      {"zh": "想学好外语，就得下功夫。", "de": "Wer eine Fremdsprache gut lernen will, muss sich Mühe geben.", "words": ["想|xiang3", "学|xue2", "好|hao3", "外语|wai4 yu3", "就|jiu4", "得|dei3", "下功夫|xia4 gong1 fu5"]}
+    ],
+    "障碍|zhang4 ai4": [
+      {"zh": "我们一起想办法，把这些障碍都解决了。", "de": "Wir haben gemeinsam nach Lösungen gesucht und alle diese Hindernisse aus dem Weg geräumt.", "words": ["我们|wo3 men5", "一起|yi4 qi3", "想|xiang3", "办法|ban4 fa3", "把|ba3", "这些|zhe4 xie1", "障碍|zhang4 ai4", "都|dou1", "解决|jie3 jue2", "了|le5"]}
+    ],
+    "银河|yin2 he2": [
+      {"zh": "在城市里很难看到银河。", "de": "In der Stadt sieht man die Milchstraße kaum.", "words": ["在|zai4", "城市|cheng2 shi4", "里|li3", "很|hen3", "难看|nan2 kan4", "到|dao4", "银河|yin2 he2"]}
+    ],
+    "科幻|ke1 huan4": [
+      {"zh": "我最喜欢看科幻电影。", "de": "Am liebsten schaue ich Science-Fiction-Filme.", "words": ["我|wo3", "最|zui4", "喜欢|xi3 huan5", "看|kan4", "科幻|ke1 huan4", "电影|dian4 ying3"]}
+    ],
+    "科普|ke1 pu3": [
+      {"zh": "他写了一本关于动物的科普书。", "de": "Er hat ein Sachbuch über Tiere geschrieben.", "words": ["他|ta1", "写|xie3", "了|le5", "一|yi1", "本|ben3", "关于|guan1 yu2", "动物|dong4 wu4", "的|de5", "科普|ke1 pu3", "书|shu1"]}
+    ],
+    "谈论|tan2 lun4": [
+      {"zh": "他们正在谈论明天的考试。", "de": "Sie reden gerade über die Prüfung morgen.", "words": ["他们|ta1 men5", "正在|zheng4 zai4", "谈论|tan2 lun4", "明天|ming2 tian1", "的|de5", "考试|kao3 shi4"]}
+    ],
+    "千家万户|qian1 jia1 wan4 hu4": [
+      {"zh": "八十年代，电视走进了千家万户。", "de": "In den Achtzigerjahren kam das Fernsehen in fast jeden Haushalt.", "words": ["八|ba1", "十|shi2", "年代|nian2 dai4", "电视|dian4 shi4", "走|zou3", "进|jin4", "了|le5", "千家万户|qian1 jia1 wan4 hu4"]}
+    ],
+    "望远镜|wang4 yuan3 jing4": [
+      {"zh": "用望远镜能看到月亮上的山。", "de": "Mit dem Fernrohr kann man die Berge auf dem Mond sehen.", "words": ["用|yong4", "望远镜|wang4 yuan3 jing4", "能|neng2", "看|kan4", "到|dao4", "月亮|yue4 liang5", "上|shang4", "的|de5", "山|shan1"]}
+    ],
+    "喜事|xi3 shi4": [
+      {"zh": "听说你家有喜事，恭喜恭喜！", "de": "Ich habe gehört, bei euch gibt es etwas zu feiern, herzlichen Glückwunsch!", "words": ["听说|ting1 shuo1", "你|ni3", "家|jia1", "有|you3", "喜事|xi3 shi4", "恭喜|gong1 xi3", "恭喜|gong1 xi3"]}
+    ],
+    "筹备|chou2 bei4": [
+      {"zh": "这次会议他们筹备了三个月。", "de": "Diese Konferenz haben sie drei Monate lang vorbereitet.", "words": ["这|zhe4", "次|ci4", "会议|hui4 yi4", "他们|ta1 men5", "筹备|chou2 bei4", "了|le5", "三|san1", "个|ge4", "月|yue4"]}
+    ],
+    "前期|qian2 qi1": [
+      {"zh": "这个项目还在前期，很多事还没定。", "de": "Das Projekt ist noch in der Vorlaufphase, vieles steht noch nicht fest.", "words": ["这个|zhe4 ge5", "项目|xiang4 mu4", "还|hai2", "在|zai4", "前期|qian2 qi1", "很|hen3", "多|duo1", "事|shi4", "还|hai2", "没|mei2", "定|ding4"]}
+    ],
+    "双喜|shuang1 xi3": [
+      {"zh": "结婚的时候，很多人家的门上都有红双喜。", "de": "Bei Hochzeiten hängt bei vielen Familien ein rotes Doppelglückszeichen an der Tür.", "words": ["结婚|jie2 hun1", "的|de5", "时候|shi2 hou5", "很|hen3", "多|duo1", "人家|ren2 jia5", "的|de5", "门|men2", "上|shang4", "都|dou1", "有|you3", "红|hong2", "双喜|shuang1 xi3"]}
+    ],
+    "布置|bu4 zhi4": [
+      {"zh": "我们一起把教室布置成了一个小舞台。", "de": "Gemeinsam haben wir das Klassenzimmer zu einer kleinen Bühne umgestaltet.", "words": ["我们|wo3 men5", "一起|yi4 qi3", "把|ba3", "教室|jiao4 shi4", "布置|bu4 zhi4", "成|cheng2", "了|le5", "一|yi1", "个|ge4", "小|xiao3", "舞台|wu3 tai2"]}
+    ],
+    "布|bu4": [
+      {"zh": "妈妈去市场买了两米蓝布。", "de": "Mama hat auf dem Markt zwei Meter blauen Stoff gekauft.", "words": ["妈妈|ma1 ma5", "去|qu4", "市场|shi4 chang3", "买|mai3", "了|le5", "两|liang3", "米|mi3", "蓝|lan2", "布|bu4"]}
+    ],
+    "图案|tu2 an4": [
+      {"zh": "他的衬衫上有很多小鱼的图案。", "de": "Auf seinem Hemd ist ein Muster aus lauter kleinen Fischen.", "words": ["他|ta1", "的|de5", "衬衫|chen4 shan1", "上|shang4", "有|you3", "很|hen3", "多|duo1", "小|xiao3", "鱼|yu2", "的|de5", "图案|tu2 an4"]}
+    ],
+    "鲜艳|xian1 yan4": [
+      {"zh": "春天到了，公园里的花颜色很鲜艳。", "de": "Der Frühling ist da, die Blumen im Park leuchten in kräftigen Farben.", "words": ["春天|chun1 tian1", "到|dao4", "了|le5", "公园|gong1 yuan2", "里|li3", "的|de5", "花|hua1", "颜色|yan2 se4", "很|hen3", "鲜艳|xian1 yan4"]}
+    ],
+    "特定|te4 ding4": [
+      {"zh": "这个门只在特定的日子开。", "de": "Dieses Tor ist nur an bestimmten Tagen offen.", "words": ["这个|zhe4 ge5", "门|men2", "只|zhi3", "在|zai4", "特定|te4 ding4", "的|de5", "日子|ri4 zi5", "开|kai1"]}
+    ],
+    "要素|yao4 su4": [
+      {"zh": "对一篇新闻来说，时间和地点是最基本的要素。", "de": "Für eine Nachricht sind Zeit und Ort die grundlegendsten Bestandteile.", "words": ["对|dui4", "一|yi1", "篇|pian1", "新闻|xin1 wen2", "来|lai2", "说|shuo1", "时间|shi2 jian1", "和|he2", "地点|di4 dian3", "是|shi4", "最|zui4", "基本|ji1 ben3", "的|de5", "要素|yao4 su4"]}
+    ],
+    "进展|jin4 zhan3": [
+      {"zh": "你们的工作有什么进展吗？", "de": "Kommt ihr mit eurer Arbeit voran?", "words": ["你们|ni3 men5", "的|de5", "工作|gong1 zuo4", "有|you3", "什么|shen2 me5", "进展|jin4 zhan3", "吗|ma5"]}
+    ],
+    "灰心|hui1 xin1": [
+      {"zh": "比赛还没结束，大家先别灰心。", "de": "Das Spiel ist noch nicht vorbei, verliert noch nicht den Mut.", "words": ["比赛|bi3 sai4", "还|hai2", "没|mei2", "结束|jie2 shu4", "大家|da4 jia1", "先|xian1", "别|bie2", "灰心|hui1 xin1"]}
+    ],
+    "定制|ding4 zhi4": [
+      {"zh": "这套西装是定制的，穿着特别舒服。", "de": "Dieser Anzug ist maßgeschneidert und sitzt besonders bequem.", "words": ["这|zhe4", "套|tao4", "西装|xi1 zhuang1", "是|shi4", "定制|ding4 zhi4", "的|de5", "穿|chuan1", "着|zhe5", "特别|te4 bie2", "舒服|shu1 fu5"]}
+    ],
+    "款式|kuan3 shi4": [
+      {"zh": "这家店的鞋款式很多，我挑了半天。", "de": "Der Laden hat so viele Schuhmodelle, dass ich ewig gesucht habe.", "words": ["这|zhe4", "家|jia1", "店|dian4", "的|de5", "鞋|xie2", "款式|kuan3 shi4", "很|hen3", "多|duo1", "我|wo3", "挑|tiao1", "了|le5", "半天|ban4 tian1"]}
+    ],
+    "造型|zao4 xing2": [
+      {"zh": "这个灯的造型像一朵花。", "de": "Die Lampe hat die Form einer Blume.", "words": ["这个|zhe4 ge5", "灯|deng1", "的|de5", "造型|zao4 xing2", "像|xiang4", "一|yi1", "朵|duo3", "花|hua1"]}
+    ],
+    "精致|jing1 zhi4": [
+      {"zh": "这张小桌子做得很精致，每个角都很漂亮。", "de": "Der kleine Tisch ist fein gearbeitet, jede Ecke ist schön.", "words": ["这|zhe4", "张|zhang1", "小|xiao3", "桌子|zhuo1 zi5", "做|zuo4", "得|de5", "很|hen3", "精致|jing1 zhi4", "每|mei3", "个|ge4", "角|jiao3", "都|dou1", "很|hen3", "漂亮|piao4 liang5"]}
+    ],
+    "精美|jing1 mei3": [
+      {"zh": "商店里摆着很多精美的盘子。", "de": "Im Laden stehen viele wunderschöne Teller.", "words": ["商店|shang1 dian4", "里|li3", "摆|bai3", "着|zhe5", "很|hen3", "多|duo1", "精美|jing1 mei3", "的|de5", "盘子|pan2 zi5"]}
+    ],
+    "朴素|pu3 su4": [
+      {"zh": "她的家很朴素，没有什么贵的东西。", "de": "Ihre Wohnung ist schlicht, es gibt dort nichts Teures.", "words": ["她|ta1", "的|de5", "家|jia1", "很|hen3", "朴素|pu3 su4", "没有|mei2 you3", "什么|shen2 me5", "贵|gui4", "的|de5", "东西|dong1 xi5"]}
+    ],
+    "披|pi1": [
+      {"zh": "他从水里出来，披上了一条大毛巾。", "de": "Er kommt aus dem Wasser und legt sich ein großes Handtuch um.", "words": ["他|ta1", "从|cong2", "水|shui3", "里|li3", "出来|chu1 lai2", "披|pi1", "上|shang4", "了|le5", "一|yi1", "条|tiao2", "大|da4", "毛巾|mao2 jin1"]}
+    ],
+    "粉|fen3": [
+      {"zh": "她在脸上擦了一点儿粉。", "de": "Sie hat sich etwas Puder ins Gesicht getupft.", "words": ["她|ta1", "在|zai4", "脸|lian3", "上|shang4", "擦|ca1", "了|le5", "一点儿|yi4 dian3 r5", "粉|fen3"]},
+      {"sense": "rosa", "zh": "这种花有白的，也有粉的。", "de": "Diese Blumen gibt es weiß und auch rosa.", "words": ["这|zhe4", "种|zhong3", "花|hua1", "有|you3", "白|bai2", "的|de5", "也|ye3", "有|you3", "粉|fen3", "的|de5"]}
+    ],
+    "昂贵|ang2 gui4": [
+      {"zh": "这辆车非常昂贵，我买不起。", "de": "Dieses Auto ist sehr teuer, das kann ich mir nicht leisten.", "words": ["这|zhe4", "辆|liang4", "车|che1", "非常|fei1 chang2", "昂贵|ang2 gui4", "我|wo3", "买|mai3", "不|bu4", "起|qi3"]}
+    ],
+    "搭配|da1 pei4": [
+      {"zh": "蓝的跟白的搭配在一起，看着很干净。", "de": "Blau und Weiß zusammen wirken sehr frisch.", "words": ["蓝|lan2", "的|de5", "跟|gen1", "白|bai2", "的|de5", "搭配|da1 pei4", "在|zai4", "一起|yi4 qi3", "看|kan4", "着|zhe5", "很|hen3", "干净|gan1 jing4"]}
+    ],
+    "化妆|hua4 zhuang1": [
+      {"zh": "她出门以前要化妆半个小时。", "de": "Bevor sie aus dem Haus geht, schminkt sie sich eine halbe Stunde lang.", "words": ["她|ta1", "出门|chu1 men2", "以前|yi3 qian2", "要|yao4", "化妆|hua4 zhuang1", "半|ban4", "个|ge4", "小时|xiao3 shi2"]}
+    ],
+    "眉毛|mei2 mao5": [
+      {"zh": "他的眉毛很黑，头发却已经白了。", "de": "Seine Augenbrauen sind ganz schwarz, die Haare aber schon weiß.", "words": ["他|ta1", "的|de5", "眉毛|mei2 mao5", "很|hen3", "黑|hei1", "头发|tou2 fa5", "却|que4", "已经|yi3 jing1", "白|bai2", "了|le5"]}
+    ],
+    "面部|mian4 bu4": [
+      {"zh": "这张照片上他的面部很不清楚。", "de": "Auf diesem Foto ist sein Gesicht ganz undeutlich.", "words": ["这|zhe4", "张|zhang1", "照片|zhao4 pian4", "上|shang4", "他|ta1", "的|de5", "面部|mian4 bu4", "很|hen3", "不|bu4", "清楚|qing1 chu5"]}
+    ],
+    "染|ran3": [
+      {"zh": "这件衣服是用茶染的，颜色很自然。", "de": "Dieses Kleidungsstück wurde mit Tee gefärbt, die Farbe ist ganz natürlich.", "words": ["这|zhe4", "件|jian4", "衣服|yi1 fu5", "是|shi4", "用|yong4", "茶|cha2", "染|ran3", "的|de5", "颜色|yan2 se4", "很|hen3", "自然|zi4 ran2"]}
+    ],
+    "香水|xiang1 shui3": [
+      {"zh": "她一进来，房间里就都是香水的味道。", "de": "Kaum ist sie hereingekommen, riecht das ganze Zimmer nach Parfüm.", "words": ["她|ta1", "一|yi1", "进来|jin4 lai2", "房间|fang2 jian1", "里|li3", "就|jiu4", "都|dou1", "是|shi4", "香水|xiang1 shui3", "的|de5", "味道|wei4 dao4"]}
+    ],
+    "金子|jin1 zi5": [
+      {"zh": "这块金子很小，可是很重。", "de": "Das Stück Gold ist klein, aber schwer.", "words": ["这|zhe4", "块|kuai4", "金子|jin1 zi5", "很|hen3", "小|xiao3", "可是|ke3 shi4", "很|hen3", "重|zhong4"]}
+    ],
+    "耳环|er3 huan2": [
+      {"zh": "这对耳环是奶奶留给她的。", "de": "Diese Ohrringe hat ihr ihre Oma hinterlassen.", "words": ["这|zhe4", "对|dui4", "耳环|er3 huan2", "是|shi4", "奶奶|nai3 nai5", "留|liu2", "给|gei3", "她|ta1", "的|de5"]}
+    ],
+    "项链|xiang4 lian4": [
+      {"zh": "妈妈生日的时候，爸爸送了她一条项链。", "de": "Zu Mamas Geburtstag hat Papa ihr eine Halskette geschenkt.", "words": ["妈妈|ma1 ma5", "生日|sheng1 ri4", "的|de5", "时候|shi2 hou5", "爸爸|ba4 ba5", "送|song4", "了|le5", "她|ta1", "一|yi1", "条|tiao2", "项链|xiang4 lian4"]}
+    ],
+    "珍珠|zhen1 zhu1": [
+      {"zh": "这些珍珠是从海里来的。", "de": "Diese Perlen stammen aus dem Meer.", "words": ["这些|zhe4 xie1", "珍珠|zhen1 zhu1", "是|shi4", "从|cong2", "海|hai3", "里|li3", "来|lai2", "的|de5"]}
+    ],
+    "珠宝|zhu1 bao3": [
+      {"zh": "这家商场的珠宝和手表都很贵。", "de": "In diesem Kaufhaus sind Schmuck und Uhren sehr teuer.", "words": ["这|zhe4", "家|jia1", "商场|shang1 chang3", "的|de5", "珠宝|zhu1 bao3", "和|he2", "手表|shou3 biao3", "都|dou1", "很|hen3", "贵|gui4"]}
+    ],
+    "贵重|gui4 zhong4": [
+      {"zh": "这次搬家，贵重的东西我都自己拿。", "de": "Bei diesem Umzug trage ich alle Wertsachen selbst.", "words": ["这|zhe4", "次|ci4", "搬家|ban1 jia1", "贵重|gui4 zhong4", "的|de5", "东西|dong1 xi5", "我|wo3", "都|dou1", "自己|zi4 ji3", "拿|na2"]}
+    ],
+    "招|zhao1": [
+      {"zh": "他向我招了招手，让我过去。", "de": "Er winkt mich zu sich herüber.", "words": ["他|ta1", "向|xiang4", "我|wo3", "招|zhao1", "了|le5", "招|zhao1", "手|shou3", "让|rang4", "我|wo3", "过去|guo4 qu4"]}
+    ],
+    "气氛|qi4 fen1": [
+      {"zh": "两个人吵完架，家里的气氛很冷。", "de": "Nach dem Streit der beiden ist die Stimmung zu Hause eisig.", "words": ["两|liang3", "个人|ge4 ren2", "吵|chao3", "完|wan2", "架|jia4", "家|jia1", "里|li3", "的|de5", "气氛|qi4 fen1", "很|hen3", "冷|leng3"]}
+    ],
+    "场面|chang3 mian4": [
+      {"zh": "几千人一起唱歌，场面非常感人。", "de": "Tausende singen zusammen, ein sehr bewegender Anblick.", "words": ["几|ji3", "千|qian1", "人|ren2", "一起|yi4 qi3", "唱|chang4", "歌|ge1", "场面|chang3 mian4", "非常|fei1 chang2", "感人|gan3 ren2"]}
+    ],
+    "伴娘|ban4 niang2": [
+      {"zh": "我姐姐结婚的时候，我当了她的伴娘。", "de": "Als meine Schwester geheiratet hat, war ich ihre Brautjungfer.", "words": ["我|wo3", "姐姐|jie3 jie5", "结婚|jie2 hun1", "的|de5", "时候|shi2 hou5", "我|wo3", "当|dang1", "了|le5", "她|ta1", "的|de5", "伴娘|ban4 niang2"]}
+    ],
+    "看似|kan4 si4": [
+      {"zh": "这条路看似很近，其实要走一个小时。", "de": "Der Weg scheint kurz, doch in Wahrheit läuft man eine Stunde.", "words": ["这|zhe4", "条|tiao2", "路|lu4", "看似|kan4 si4", "很|hen3", "近|jin4", "其实|qi2 shi2", "要|yao4", "走|zou3", "一|yi1", "个|ge4", "小时|xiao3 shi2"]}
+    ],
+    "弱点|ruo4 dian3": [
+      {"zh": "我的弱点是起不来床。", "de": "Meine Schwäche ist, dass ich morgens nicht aus dem Bett komme.", "words": ["我|wo3", "的|de5", "弱点|ruo4 dian3", "是|shi4", "起|qi3", "不|bu4", "来|lai2", "床|chuang2"]}
+    ],
+    "理|li3": [
+      {"zh": "你别理他，他一会儿就不生气了。", "de": "Beachte ihn einfach nicht, gleich ist er nicht mehr böse.", "words": ["你|ni3", "别|bie2", "理|li3", "他|ta1", "他|ta1", "一会儿|yi2 hui4 r5", "就|jiu4", "不|bu4", "生气|sheng1 qi4", "了|le5"]}
+    ],
+    "撒|sa3": [
+      {"zh": "婚礼上，孩子们在路上撒了很多花。", "de": "Bei der Hochzeit streuen die Kinder viele Blüten auf den Weg.", "words": ["婚礼|hun1 li3", "上|shang4", "孩子|hai2 zi5", "们|men5", "在|zai4", "路上|lu4 shang5", "撒|sa3", "了|le5", "很|hen3", "多|duo1", "花|hua1"]}
+    ],
+    "明亮|ming2 liang4": [
+      {"zh": "这间房间有两个大窗户，非常明亮。", "de": "Das Zimmer hat zwei große Fenster und ist sehr hell.", "words": ["这|zhe4", "间|jian1", "房间|fang2 jian1", "有|you3", "两|liang3", "个|ge4", "大|da4", "窗户|chuang1 hu5", "非常|fei1 chang2", "明亮|ming2 liang4"]}
+    ],
+    "公主|gong1 zhu3": [
+      {"zh": "故事里的公主住在一座很高的楼里。", "de": "Die Prinzessin in der Geschichte wohnt in einem sehr hohen Turm.", "words": ["故事|gu4 shi5", "里|li3", "的|de5", "公主|gong1 zhu3", "住|zhu4", "在|zai4", "一|yi1", "座|zuo4", "很|hen3", "高|gao1", "的|de5", "楼|lou2", "里|li3"]}
+    ],
+    "仪式|yi2 shi4": [
+      {"zh": "毕业仪式九点开始。", "de": "Die Abschlussfeier beginnt um neun.", "words": ["毕业|bi4 ye4", "仪式|yi2 shi4", "九|jiu3", "点|dian3", "开始|kai1 shi3"]}
+    ],
+    "跪|gui4": [
+      {"zh": "他跪下来，帮孩子穿好了鞋。", "de": "Er kniet sich hin und zieht dem Kind die Schuhe an.", "words": ["他|ta1", "跪|gui4", "下来|xia4 lai2", "帮|bang1", "孩子|hai2 zi5", "穿|chuan1", "好|hao3", "了|le5", "鞋|xie2"]}
+    ],
+    "捧|peng3": [
+      {"zh": "他捧着一本很厚的书走进来。", "de": "Er kommt herein, ein dickes Buch in beiden Händen.", "words": ["他|ta1", "捧|peng3", "着|zhe5", "一|yi1", "本|ben3", "很|hen3", "厚|hou4", "的|de5", "书|shu1", "走|zou3", "进来|jin4 lai2"]}
+    ],
+    "改口|gai3 kou3": [
+      {"zh": "结婚以后，她就改口叫他的父母爸爸妈妈了。", "de": "Nach der Hochzeit nennt sie seine Eltern nun „Papa“ und „Mama“.", "words": ["结婚|jie2 hun1", "以后|yi3 hou4", "她|ta1", "就|jiu4", "改口|gai3 kou3", "叫|jiao4", "他|ta1", "的|de5", "父母|fu4 mu3", "爸爸|ba4 ba5", "妈妈|ma1 ma5", "了|le5"]}
+    ],
+    "祝福|zhu4 fu2": [
+      {"zh": "新年快到了，我给老师发了一条祝福。", "de": "Kurz vor Neujahr habe ich meiner Lehrerin einen Glückwunsch geschickt.", "words": ["新年|xin1 nian2", "快|kuai4", "到|dao4", "了|le5", "我|wo3", "给|gei3", "老师|lao3 shi1", "发|fa1", "了|le5", "一|yi1", "条|tiao2", "祝福|zhu4 fu2"]}
+    ],
+    "自豪|zi4 hao2": [
+      {"zh": "我们队得了第一，大家都很自豪。", "de": "Unsere Mannschaft hat den ersten Platz geholt, alle sind stolz.", "words": ["我们|wo3 men5", "队|dui4", "得|de2", "了|le5", "第|di4", "一|yi1", "大家|da4 jia1", "都|dou1", "很|hen3", "自豪|zi4 hao2"]}
+    ],
+    "宴会|yan4 hui4": [
+      {"zh": "晚上的宴会有一百多个客人。", "de": "Zum Festessen am Abend kommen über hundert Gäste.", "words": ["晚上|wan3 shang5", "的|de5", "宴会|yan4 hui4", "有|you3", "一|yi1", "百|bai3", "多|duo1", "个|ge4", "客人|ke4 ren2"]}
+    ],
+    "酒水|jiu3 shui3": [
+      {"zh": "这次晚会，吃的和酒水一共花了两千块。", "de": "Essen und Getränke für die Feier haben zusammen zweitausend Yuan gekostet.", "words": ["这|zhe4", "次|ci4", "晚会|wan3 hui4", "吃|chi1", "的|de5", "和|he2", "酒水|jiu3 shui3", "一共|yi2 gong4", "花|hua1", "了|le5", "两|liang3", "千|qian1", "块|kuai4"]}
+    ],
+    "招待|zhao1 dai4": [
+      {"zh": "朋友来了，我们要好好招待他们。", "de": "Wenn Freunde kommen, wollen wir sie gut bewirten.", "words": ["朋友|peng2 you5", "来|lai2", "了|le5", "我们|wo3 men5", "要|yao4", "好好|hao3 hao3", "招待|zhao1 dai4", "他们|ta1 men5"]}
+    ],
+    "间隔|jian4 ge2": [
+      {"zh": "这种花种的时候，间隔要大一点儿。", "de": "Beim Pflanzen dieser Blumen sollte man etwas mehr Abstand lassen.", "words": ["这|zhe4", "种|zhong3", "花|hua1", "种|zhong4", "的|de5", "时候|shi2 hou5", "间隔|jian4 ge2", "要|yao4", "大|da4", "一点儿|yi4 dian3 r5"]}
+    ],
+    "老太太|lao3 tai4 tai5": [
+      {"zh": "那位老太太每天早上去公园散步。", "de": "Die alte Dame geht jeden Morgen im Park spazieren.", "words": ["那|na4", "位|wei4", "老太太|lao3 tai4 tai5", "每|mei3", "天|tian1", "早上|zao3 shang5", "去|qu4", "公园|gong1 yuan2", "散步|san4 bu4"]}
+    ],
+    "岁数|sui4 shu5": [
+      {"zh": "您多大岁数了？", "de": "Wie alt sind Sie?", "words": ["您|nin2", "多|duo1", "大|da4", "岁数|sui4 shu5", "了|le5"]}
+    ],
+    "一身|yi4 shen1": [
+      {"zh": "他从工厂回来，一身都是土。", "de": "Er kommt aus der Fabrik und ist von Kopf bis Fuß voller Staub.", "words": ["他|ta1", "从|cong2", "工厂|gong1 chang3", "回来|hui2 lai2", "一身|yi4 shen1", "都|dou1", "是|shi4", "土|tu3"]}
+    ],
+    "陪同|pei2 tong2": [
+      {"zh": "护士陪同病人去做检查。", "de": "Die Krankenschwester begleitet den Patienten zur Untersuchung.", "words": ["护士|hu4 shi5", "陪同|pei2 tong2", "病人|bing4 ren2", "去|qu4", "做|zuo4", "检查|jian3 cha2"]}
+    ],
+    "起初|qi3 chu1": [
+      {"zh": "起初我不喜欢他，后来我们成了好朋友。", "de": "Anfangs mochte ich ihn nicht, später wurden wir gute Freunde.", "words": ["起初|qi3 chu1", "我|wo3", "不|bu4", "喜欢|xi3 huan5", "他|ta1", "后来|hou4 lai2", "我们|wo3 men5", "成|cheng2", "了|le5", "好|hao3", "朋友|peng2 you5"]}
+    ],
+    "先前|xian1 qian2": [
+      {"zh": "他比先前瘦多了。", "de": "Er ist viel dünner als früher.", "words": ["他|ta1", "比|bi3", "先前|xian1 qian2", "瘦|shou4", "多|duo1", "了|le5"]}
+    ],
+    "感想|gan3 xiang3": [
+      {"zh": "请你说一下读完这本书的感想。", "de": "Erzähl doch mal, welchen Eindruck das Buch auf dich gemacht hat.", "words": ["请|qing3", "你|ni3", "说|shuo1", "一下|yi2 xia4", "读|du2", "完|wan2", "这|zhe4", "本|ben3", "书|shu1", "的|de5", "感想|gan3 xiang3"]}
+    ],
+    "显|xian3": [
+      {"zh": "穿上这件衣服，你显年轻了。", "de": "In diesem Kleid wirkst du jünger.", "words": ["穿|chuan1", "上|shang4", "这|zhe4", "件|jian4", "衣服|yi1 fu5", "你|ni3", "显|xian3", "年轻|nian2 qing1", "了|le5"]}
+    ],
+    "衰老|shuai1 lao3": [
+      {"zh": "多运动能让人衰老得慢一些。", "de": "Viel Bewegung lässt Menschen langsamer altern.", "words": ["多|duo1", "运动|yun4 dong4", "能|neng2", "让|rang4", "人|ren2", "衰老|shuai1 lao3", "得|de5", "慢|man4", "一些|yi4 xie1"]}
+    ],
+    "长寿|chang2 shou4": [
+      {"zh": "这个村里有很多长寿的老人。", "de": "In diesem Dorf gibt es viele sehr alte Menschen.", "words": ["这个|zhe4 ge5", "村|cun1", "里|li3", "有|you3", "很|hen3", "多|duo1", "长寿|chang2 shou4", "的|de5", "老人|lao3 ren2"]}
+    ],
+    "菊花|ju2 hua1": [
+      {"zh": "秋天是看菊花的季节。", "de": "Der Herbst ist die Zeit der Chrysanthemen.", "words": ["秋天|qiu1 tian1", "是|shi4", "看|kan4", "菊花|ju2 hua1", "的|de5", "季节|ji4 jie2"]}
+    ],
+    "往年|wang3 nian2": [
+      {"zh": "今年的雨比往年少。", "de": "Dieses Jahr hat es weniger geregnet als in früheren Jahren.", "words": ["今年|jin1 nian2", "的|de5", "雨|yu3", "比|bi3", "往年|wang3 nian2", "少|shao3"]}
+    ],
+    "原先|yuan2 xian1": [
+      {"zh": "他原先是老师，现在开了一家饭馆。", "de": "Früher war er Lehrer, jetzt hat er ein Restaurant eröffnet.", "words": ["他|ta1", "原先|yuan2 xian1", "是|shi4", "老师|lao3 shi1", "现在|xian4 zai4", "开|kai1", "了|le5", "一|yi1", "家|jia1", "饭馆|fan4 guan3"]}
+    ],
+    "关爱|guan1 ai4": [
+      {"zh": "谢谢你们这么多年的关爱。", "de": "Danke für eure Fürsorge in all den Jahren.", "words": ["谢谢|xie4 xie5", "你们|ni3 men5", "这么|zhe4 me5", "多|duo1", "年|nian2", "的|de5", "关爱|guan1 ai4"]}
+    ],
+    "关怀|guan1 huai2": [
+      {"zh": "在大家的关怀下，她很快就好了。", "de": "Dank der Anteilnahme aller wurde sie schnell wieder gesund.", "words": ["在|zai4", "大家|da4 jia1", "的|de5", "关怀|guan1 huai2", "下|xia4", "她|ta1", "很|hen3", "快|kuai4", "就|jiu4", "好|hao3", "了|le5"]}
+    ],
+    "看重|kan4 zhong4": [
+      {"zh": "这家公司很看重经验。", "de": "Diese Firma legt großen Wert auf Erfahrung.", "words": ["这|zhe4", "家|jia1", "公司|gong1 si1", "很|hen3", "看重|kan4 zhong4", "经验|jing1 yan4"]}
+    ],
+    "当初|dang1 chu1": [
+      {"zh": "当初你为什么来中国？", "de": "Warum bist du damals nach China gekommen?", "words": ["当初|dang1 chu1", "你|ni3", "为什么|wei4 shen2 me5", "来|lai2", "中国|zhong1 guo2"]}
+    ],
+    "怀念|huai2 nian4": [
+      {"zh": "我很怀念小时候的日子。", "de": "Ich denke gern an meine Kindheit zurück.", "words": ["我|wo3", "很|hen3", "怀念|huai2 nian4", "小时候|xiao3 shi2 hou5", "的|de5", "日子|ri4 zi5"]}
+    ],
+    "青春|qing1 chun1": [
+      {"zh": "他把青春都给了这个工厂。", "de": "Er hat dieser Fabrik seine ganze Jugend gegeben.", "words": ["他|ta1", "把|ba3", "青春|qing1 chun1", "都|dou1", "给|gei3", "了|le5", "这个|zhe4 ge5", "工厂|gong1 chang3"]}
+    ],
+    "口腔|kou3 qiang1": [
+      {"zh": "吃完东西要刷牙，保护口腔健康。", "de": "Nach dem Essen putzt man die Zähne, das hält den Mund gesund.", "words": ["吃|chi1", "完|wan2", "东西|dong1 xi5", "要|yao4", "刷|shua1", "牙|ya2", "保护|bao3 hu4", "口腔|kou3 qiang1", "健康|jian4 kang1"]}
+    ],
+    "自愿|zi4 yuan4": [
+      {"zh": "他是自愿来帮忙的，没有人叫他。", "de": "Er ist freiwillig zum Helfen gekommen, niemand hat ihn gerufen.", "words": ["他|ta1", "是|shi4", "自愿|zi4 yuan4", "来|lai2", "帮忙|bang1 mang2", "的|de5", "没有|mei2 you3", "人|ren2", "叫|jiao4", "他|ta1"]}
+    ],
+    "特长|te4 chang2": [
+      {"zh": "你有什么特长？", "de": "Was sind deine besonderen Stärken?", "words": ["你|ni3", "有|you3", "什么|shen2 me5", "特长|te4 chang2"]}
+    ],
+    "地书|di4 shu1": [
+      {"zh": "公园里有老人在写地书。", "de": "Im Park schreiben alte Leute mit Wasser auf den Boden.", "words": ["公园|gong1 yuan2", "里|li3", "有|you3", "老人|lao3 ren2", "在|zai4", "写|xie3", "地书|di4 shu1"]}
+    ],
+    "力度|li4 du4": [
+      {"zh": "这次打球的力度太大了。", "de": "Diesmal hast du den Ball zu fest geschlagen.", "words": ["这|zhe4", "次|ci4", "打|da3", "球|qiu2", "的|de5", "力度|li4 du4", "太|tai4", "大|da4", "了|le5"]}
+    ],
+    "混|hun4": [
+      {"zh": "他把糖和盐混在一起了，菜很难吃。", "de": "Er hat Zucker und Salz vermischt, das Essen schmeckt furchtbar.", "words": ["他|ta1", "把|ba3", "糖|tang2", "和|he2", "盐|yan2", "混|hun4", "在|zai4", "一起|yi4 qi3", "了|le5", "菜|cai4", "很|hen3", "难|nan2", "吃|chi1"]}
+    ],
+    "散|san4": [
+      {"zh": "电影散了，大家都走了出来。", "de": "Der Film ist aus, alle kommen heraus.", "words": ["电影|dian4 ying3", "散|san4", "了|le5", "大家|da4 jia1", "都|dou1", "走|zou3", "了|le5", "出来|chu1 lai2"]}
+    ],
+    "放大|fang4 da4": [
+      {"zh": "这张照片可以放大吗？", "de": "Kann man dieses Foto vergrößern?", "words": ["这|zhe4", "张|zhang1", "照片|zhao4 pian4", "可以|ke3 yi3", "放大|fang4 da4", "吗|ma5"]}
+    ],
+    "折|zhe2": [
+      {"zh": "她把纸折成了一朵花。", "de": "Sie faltet das Papier zu einer Blume.", "words": ["她|ta1", "把|ba3", "纸|zhi3", "折|zhe2", "成|cheng2", "了|le5", "一|yi1", "朵|duo3", "花|hua1"]}
+    ],
+    "命名|ming4 ming2": [
+      {"zh": "他们用女儿的名字给小船命名。", "de": "Sie benennen das kleine Boot nach ihrer Tochter.", "words": ["他们|ta1 men5", "用|yong4", "女儿|nv3 er2", "的|de5", "名字|ming2 zi5", "给|gei3", "小|xiao3", "船|chuan2", "命名|ming4 ming2"]}
+    ],
+    "惊人|jing1 ren2": [
+      {"zh": "他记东西的速度很惊人。", "de": "Er merkt sich Dinge erstaunlich schnell.", "words": ["他|ta1", "记|ji4", "东西|dong1 xi5", "的|de5", "速度|su4 du4", "很|hen3", "惊人|jing1 ren2"]}
+    ],
+    "业|ye4": [
+      {"zh": "他在旅游业工作了十年。", "de": "Er hat zehn Jahre in der Tourismusbranche gearbeitet.", "words": ["他|ta1", "在|zai4", "旅游|lv3 you2", "业|ye4", "工作|gong1 zuo4", "了|le5", "十|shi2", "年|nian2"]}
+    ],
+    "回顾|hui2 gu4": [
+      {"zh": "年底，我们一起回顾了这一年。", "de": "Zum Jahresende haben wir gemeinsam auf das Jahr zurückgeblickt.", "words": ["年底|nian2 di3", "我们|wo3 men5", "一起|yi4 qi3", "回顾|hui2 gu4", "了|le5", "这|zhe4", "一|yi1", "年|nian2"]}
+    ],
+    "历经|li4 jing1": [
+      {"zh": "这座老桥历经几百年，现在也很结实。", "de": "Diese alte Brücke hat Jahrhunderte überstanden und ist bis heute stabil.", "words": ["这|zhe4", "座|zuo4", "老|lao3", "桥|qiao2", "历经|li4 jing1", "几|ji3", "百|bai3", "年|nian2", "现在|xian4 zai4", "也|ye3", "很|hen3", "结实|jie1 shi5"]}
+    ],
+    "岁月|sui4 yue4": [
+      {"zh": "那些岁月虽然苦，可是很难忘。", "de": "Diese Jahre waren hart, aber unvergesslich.", "words": ["那些|na4 xie1", "岁月|sui4 yue4", "虽然|sui1 ran2", "苦|ku3", "可是|ke3 shi4", "很|hen3", "难忘|nan2 wang4"]}
+    ],
+    "时光|shi2 guang1": [
+      {"zh": "我常常想起大学的时光。", "de": "Ich denke oft an meine Unizeit.", "words": ["我|wo3", "常常|chang2 chang2", "想|xiang3", "起|qi3", "大学|da4 xue2", "的|de5", "时光|shi2 guang1"]}
+    ],
+    "一辈子|yi2 bei4 zi5": [
+      {"zh": "他一辈子都住在这个小城里。", "de": "Er hat sein ganzes Leben in dieser kleinen Stadt gewohnt.", "words": ["他|ta1", "一辈子|yi2 bei4 zi5", "都|dou1", "住|zhu4", "在|zai4", "这个|zhe4 ge5", "小|xiao3", "城|cheng2", "里|li3"]}
+    ],
+    "过后|guo4 hou4": [
+      {"zh": "这件事过后，他变了很多。", "de": "Nach dieser Sache hat er sich sehr verändert.", "words": ["这|zhe4", "件|jian4", "事|shi4", "过后|guo4 hou4", "他|ta1", "变|bian4", "了|le5", "很|hen3", "多|duo1"]}
+    ],
+    "当下|dang1 xia4": [
+      {"zh": "他听了这个消息，当下就决定回家。", "de": "Als er die Nachricht hörte, beschloss er sofort, heimzufahren.", "words": ["他|ta1", "听|ting1", "了|le5", "这个|zhe4 ge5", "消息|xiao1 xi5", "当下|dang1 xia4", "就|jiu4", "决定|jue2 ding4", "回|hui2", "家|jia1"]}
+    ],
+    "对立|dui4 li4": [
+      {"zh": "我们的想法不一样，可是并不对立。", "de": "Unsere Ansichten sind verschieden, aber sie widersprechen sich nicht.", "words": ["我们|wo3 men5", "的|de5", "想法|xiang3 fa3", "不|bu4", "一样|yi2 yang4", "可是|ke3 shi4", "并|bing4", "不|bu4", "对立|dui4 li4"]}
+    ],
+    "间接|jian4 jie1": [
+      {"zh": "这个消息我是间接听到的。", "de": "Diese Nachricht habe ich nur indirekt erfahren.", "words": ["这个|zhe4 ge5", "消息|xiao1 xi5", "我|wo3", "是|shi4", "间接|jian4 jie1", "听|ting1", "到|dao4", "的|de5"]}
+    ],
+    "强化|qiang2 hua4": [
+      {"zh": "考试前，老师给我们强化练习。", "de": "Vor der Prüfung lässt uns der Lehrer intensiv üben.", "words": ["考试|kao3 shi4", "前|qian2", "老师|lao3 shi1", "给|gei3", "我们|wo3 men5", "强化|qiang2 hua4", "练习|lian4 xi2"]}
+    ],
+    "以往|yi3 wang3": [
+      {"zh": "这次考试比以往难多了。", "de": "Diese Prüfung war viel schwerer als die früheren.", "words": ["这|zhe4", "次|ci4", "考试|kao3 shi4", "比|bi3", "以往|yi3 wang3", "难|nan2", "多|duo1", "了|le5"]}
+    ],
+    "拖延|tuo1 yan2": [
+      {"zh": "这件事不能再拖延了。", "de": "Das lässt sich nicht länger aufschieben.", "words": ["这|zhe4", "件|jian4", "事|shi4", "不|bu4", "能|neng2", "再|zai4", "拖延|tuo1 yan2", "了|le5"]}
+    ],
+    "匆忙|cong1 mang2": [
+      {"zh": "早上太匆忙，他忘了吃早饭。", "de": "Morgens war er so in Eile, dass er das Frühstück vergessen hat.", "words": ["早上|zao3 shang5", "太|tai4", "匆忙|cong1 mang2", "他|ta1", "忘|wang4", "了|le5", "吃|chi1", "早饭|zao3 fan4"]}
+    ],
+    "匆匆|cong1 cong1": [
+      {"zh": "他匆匆吃了几口，就去上班了。", "de": "Er aß hastig ein paar Bissen und ging zur Arbeit.", "words": ["他|ta1", "匆匆|cong1 cong1", "吃|chi1", "了|le5", "几|ji3", "口|kou3", "就|jiu4", "去|qu4", "上班|shang4 ban1", "了|le5"]}
+    ],
+    "一口气|yi4 kou3 qi4": [
+      {"zh": "她一口气跑到了五楼。", "de": "Sie rannte in einem Zug bis in den fünften Stock.", "words": ["她|ta1", "一口气|yi4 kou3 qi4", "跑|pao3", "到|dao4", "了|le5", "五|wu3", "楼|lou2"]}
+    ],
+    "细致|xi4 zhi4": [
+      {"zh": "她做事很细致，一点儿也不马虎。", "de": "Sie arbeitet sehr sorgfältig und ist nie schlampig.", "words": ["她|ta1", "做|zuo4", "事|shi4", "很|hen3", "细致|xi4 zhi4", "一点儿|yi4 dian3 r5", "也|ye3", "不|bu4", "马虎|ma3 hu5"]}
+    ],
+    "类别|lei4 bie2": [
+      {"zh": "这些书是按类别放的。", "de": "Die Bücher sind nach Kategorien geordnet.", "words": ["这些|zhe4 xie1", "书|shu1", "是|shi4", "按|an4", "类别|lei4 bie2", "放|fang4", "的|de5"]}
+    ],
+    "落|la4": [
+      {"zh": "我的手机落在出租车上了。", "de": "Ich habe mein Handy im Taxi liegen lassen.", "words": ["我|wo3", "的|de5", "手机|shou3 ji1", "落|la4", "在|zai4", "出租车|chu1 zu1 che1", "上|shang4", "了|le5"]}
+    ],
+    "端|duan1": [
+      {"zh": "他端着一碗汤走了过来。", "de": "Er kommt mit einer Schüssel Suppe in beiden Händen herüber.", "words": ["他|ta1", "端|duan1", "着|zhe5", "一|yi1", "碗|wan3", "汤|tang1", "走|zou3", "了|le5", "过来|guo4 lai2"]}
+    ],
+    "不宜|bu4 yi2": [
+      {"zh": "晚上不宜喝太多咖啡。", "de": "Abends sollte man nicht zu viel Kaffee trinken.", "words": ["晚上|wan3 shang5", "不宜|bu4 yi2", "喝|he1", "太|tai4", "多|duo1", "咖啡|ka1 fei1"]}
+    ],
+    "保障|bao3 zhang4": [
+      {"zh": "这份保险能保障我们的生活。", "de": "Diese Versicherung sichert unseren Lebensunterhalt ab.", "words": ["这|zhe4", "份|fen4", "保险|bao3 xian3", "能|neng2", "保障|bao3 zhang4", "我们|wo3 men5", "的|de5", "生活|sheng1 huo2"]}
+    ],
+    "常规|chang2 gui1": [
+      {"zh": "这只是常规检查，不用担心。", "de": "Das ist nur eine Routineuntersuchung, keine Sorge.", "words": ["这|zhe4", "只|zhi3", "是|shi4", "常规|chang2 gui1", "检查|jian3 cha2", "不用|bu2 yong4", "担心|dan1 xin1"]}
+    ],
+    "伴随|ban4 sui2": [
+      {"zh": "这首歌伴随了我整个大学生活。", "de": "Dieses Lied hat mich durch mein ganzes Studium begleitet.", "words": ["这|zhe4", "首|shou3", "歌|ge1", "伴随|ban4 sui2", "了|le5", "我|wo3", "整个|zheng3 ge4", "大学|da4 xue2", "生活|sheng1 huo2"]}
+    ],
+    "此刻|ci3 ke4": [
+      {"zh": "此刻我最想见的人是你。", "de": "In diesem Moment möchte ich niemanden lieber sehen als dich.", "words": ["此刻|ci3 ke4", "我|wo3", "最|zui4", "想|xiang3", "见|jian4", "的|de5", "人|ren2", "是|shi4", "你|ni3"]}
+    ],
+    "进而|jin4 er2": [
+      {"zh": "先了解问题，进而找到办法。", "de": "Erst versteht man das Problem, und dann findet man eine Lösung.", "words": ["先|xian1", "了解|liao3 jie3", "问题|wen4 ti2", "进而|jin4 er2", "找|zhao3", "到|dao4", "办法|ban4 fa3"]}
+    ],
+    "入门|ru4 men2": [
+      {"zh": "这是一本很好的入门书。", "de": "Das ist ein gutes Buch für den Einstieg.", "words": ["这|zhe4", "是|shi4", "一|yi1", "本|ben3", "很|hen3", "好|hao3", "的|de5", "入门|ru4 men2", "书|shu1"]}
+    ],
+    "不曾|bu4 ceng2": [
+      {"zh": "我不曾去过那里。", "de": "Ich bin noch nie dort gewesen.", "words": ["我|wo3", "不曾|bu4 ceng2", "去|qu4", "过|guo5", "那里|na4 li3"]}
+    ],
+    "从未|cong2 wei4": [
+      {"zh": "他从未迟到过一次。", "de": "Er ist noch kein einziges Mal zu spät gekommen.", "words": ["他|ta1", "从未|cong2 wei4", "迟到|chi2 dao4", "过|guo5", "一|yi1", "次|ci4"]}
+    ],
+    "往后|wang3 hou4": [
+      {"zh": "往后的事，我们一起面对。", "de": "Was künftig kommt, stehen wir gemeinsam durch.", "words": ["往后|wang3 hou4", "的|de5", "事|shi4", "我们|wo3 men5", "一起|yi4 qi3", "面对|mian4 dui4"]}
+    ],
+    "日后|ri4 hou4": [
+      {"zh": "这些照片留着，日后看一定很有意思。", "de": "Behalte die Fotos, später wird es bestimmt schön sein, sie anzuschauen.", "words": ["这些|zhe4 xie1", "照片|zhao4 pian4", "留|liu2", "着|zhe5", "日后|ri4 hou4", "看|kan4", "一定|yi2 ding4", "很|hen3", "有意思|you3 yi4 si5"]}
+    ],
+    "自律|zi4 lv4": [
+      {"zh": "他很自律，每天六点起床跑步。", "de": "Er ist sehr diszipliniert und steht jeden Tag um sechs zum Laufen auf.", "words": ["他|ta1", "很|hen3", "自律|zi4 lv4", "每|mei3", "天|tian1", "六|liu4", "点|dian3", "起床|qi3 chuang2", "跑步|pao3 bu4"]}
+    ],
+    "踏实|ta1 shi5": [
+      {"zh": "他工作很踏实，老板很放心。", "de": "Er arbeitet gewissenhaft, der Chef verlässt sich auf ihn.", "words": ["他|ta1", "工作|gong1 zuo4", "很|hen3", "踏实|ta1 shi5", "老板|lao3 ban3", "很|hen3", "放心|fang4 xin1"]}
+    ],
+    "悲伤|bei1 shang1": [
+      {"zh": "听到这个消息，大家都很悲伤。", "de": "Als sie die Nachricht hören, sind alle sehr traurig.", "words": ["听|ting1", "到|dao4", "这个|zhe4 ge5", "消息|xiao1 xi5", "大家|da4 jia1", "都|dou1", "很|hen3", "悲伤|bei1 shang1"]}
+    ],
+    "不安|bu4 an1": [
+      {"zh": "孩子这么晚还没回来，妈妈很不安。", "de": "Das Kind ist so spät noch nicht zurück, die Mutter ist sehr unruhig.", "words": ["孩子|hai2 zi5", "这么|zhe4 me5", "晚|wan3", "还|hai2", "没|mei2", "回来|hui2 lai2", "妈妈|ma1 ma5", "很|hen3", "不安|bu4 an1"]}
+    ],
+    "尴尬|gan1 ga4": [
+      {"zh": "他忘了她的名字，大家都很尴尬。", "de": "Er hat ihren Namen vergessen, und allen ist es peinlich.", "words": ["他|ta1", "忘|wang4", "了|le5", "她|ta1", "的|de5", "名字|ming2 zi5", "大家|da4 jia1", "都|dou1", "很|hen3", "尴尬|gan1 ga4"]}
+    ],
+    "勉强|mian3 qiang3": [
+      {"zh": "他想了很久，才勉强答应。", "de": "Er hat lange überlegt und dann widerwillig zugesagt.", "words": ["他|ta1", "想|xiang3", "了|le5", "很|hen3", "久|jiu3", "才|cai2", "勉强|mian3 qiang3", "答应|da1 ying5"]}
+    ],
+    "妨碍|fang2 ai4": [
+      {"zh": "车停在这里，会妨碍别人走路。", "de": "Wenn das Auto hier steht, behindert es andere beim Gehen.", "words": ["车|che1", "停|ting2", "在|zai4", "这里|zhe4 li3", "会|hui4", "妨碍|fang2 ai4", "别人|bie2 ren2", "走路|zou3 lu4"]}
+    ],
+    "看得起|kan4 de5 qi3": [
+      {"zh": "你要是看得起我，就让我帮你。", "de": "Wenn du etwas auf mich hältst, lass mich dir helfen.", "words": ["你|ni3", "要是|yao4 shi5", "看得起|kan4 de5 qi3", "我|wo3", "就|jiu4", "让|rang4", "我|wo3", "帮|bang1", "你|ni3"]}
+    ],
+    "心底|xin1 di3": [
+      {"zh": "她心底一直很爱他。", "de": "Im Innersten hat sie ihn immer geliebt.", "words": ["她|ta1", "心底|xin1 di3", "一直|yi4 zhi2", "很|hen3", "爱|ai4", "他|ta1"]}
+    ],
+    "恰恰|qia4 qia4": [
+      {"zh": "我现在最需要的，恰恰是时间。", "de": "Was ich jetzt am meisten brauche, ist ausgerechnet Zeit.", "words": ["我|wo3", "现在|xian4 zai4", "最|zui4", "需要|xu1 yao4", "的|de5", "恰恰|qia4 qia4", "是|shi4", "时间|shi2 jian1"]}
+    ],
+    "长短|chang2 duan3": [
+      {"zh": "这条裙子长短正合适。", "de": "Der Rock hat genau die richtige Länge.", "words": ["这|zhe4", "条|tiao2", "裙子|qun2 zi5", "长短|chang2 duan3", "正|zheng4", "合适|he2 shi4"]}
+    ],
+    "黄|huang2": [
+      {"zh": "秋天到了，叶子都黄了。", "de": "Der Herbst ist da, die Blätter sind alle gelb geworden.", "words": ["秋天|qiu1 tian1", "到|dao4", "了|le5", "叶子|ye4 zi5", "都|dou1", "黄|huang2", "了|le5"]},
+      {"sense": "scheitern (umg.)", "zh": "这笔生意黄了。", "de": "Aus dem Geschäft ist nichts geworden.", "words": ["这|zhe4", "笔|bi3", "生意|sheng1 yi5", "黄|huang2", "了|le5"]}
+    ],
+    "坚决|jian1 jue2": [
+      {"zh": "她态度很坚决，谁也劝不动她。", "de": "Sie bleibt fest, niemand kann sie umstimmen.", "words": ["她|ta1", "态度|tai4 du4", "很|hen3", "坚决|jian1 jue2", "谁|shei2", "也|ye3", "劝|quan4", "不|bu4", "动|dong4", "她|ta1"]}
+    ],
+    "得了|de2 le5": [
+      {"zh": "得了，别再说了。", "de": "Schon gut, hör auf damit.", "words": ["得了|de2 le5", "别|bie2", "再说|zai4 shuo1", "了|le5"]}
+    ],
+    "诗词|shi1 ci2": [
+      {"zh": "爷爷很喜欢读古代的诗词。", "de": "Opa liest gern klassische Gedichte.", "words": ["爷爷|ye2 ye5", "很|hen3", "喜欢|xi3 huan5", "读|du2", "古代|gu3 dai4", "的|de5", "诗词|shi1 ci2"]}
+    ],
+    "诗歌|shi1 ge1": [
+      {"zh": "她从小就喜欢写诗歌。", "de": "Sie schreibt seit ihrer Kindheit gern Gedichte.", "words": ["她|ta1", "从小|cong2 xiao3", "就|jiu4", "喜欢|xi3 huan5", "写|xie3", "诗歌|shi1 ge1"]}
+    ],
+    "古人|gu3 ren2": [
+      {"zh": "古人写信，要等很久才能收到。", "de": "Wenn man früher Briefe schrieb, dauerte es lange, bis sie ankamen.", "words": ["古人|gu3 ren2", "写|xie3", "信|xin4", "要|yao4", "等|deng3", "很|hen3", "久|jiu3", "才|cai2", "能|neng2", "收到|shou1 dao4"]}
+    ],
+    "比方|bi3 fang5": [
+      {"zh": "我打个比方，你就明白了。", "de": "Ich mache dir einen Vergleich, dann verstehst du es.", "words": ["我|wo3", "打|da3", "个|ge4", "比方|bi3 fang5", "你|ni3", "就|jiu4", "明白|ming2 bai5", "了|le5"]}
+    ],
+    "冲击|chong1 ji1": [
+      {"zh": "这次大雨对农民的冲击很大。", "de": "Der Starkregen hat die Bauern hart getroffen.", "words": ["这|zhe4", "次|ci4", "大|da4", "雨|yu3", "对|dui4", "农民|nong2 min2", "的|de5", "冲击|chong1 ji1", "很|hen3", "大|da4"]}
+    ],
+    "带领|dai4 ling3": [
+      {"zh": "他带领大家走出了困难。", "de": "Er hat alle aus der schwierigen Lage herausgeführt.", "words": ["他|ta1", "带领|dai4 ling3", "大家|da4 jia1", "走|zou3", "出|chu1", "了|le5", "困难|kun4 nan5"]}
+    ],
+    "转交|zhuan3 jiao1": [
+      {"zh": "这份礼物请你转交给他。", "de": "Bitte gib dieses Geschenk an ihn weiter.", "words": ["这|zhe4", "份|fen4", "礼物|li3 wu4", "请|qing3", "你|ni3", "转交|zhuan3 jiao1", "给|gei3", "他|ta1"]}
+    ],
+    "过渡|guo4 du4": [
+      {"zh": "刚毕业的时候，需要一段时间过渡。", "de": "Nach dem Abschluss braucht man eine Zeit des Übergangs.", "words": ["刚|gang1", "毕业|bi4 ye4", "的|de5", "时候|shi2 hou5", "需要|xu1 yao4", "一|yi1", "段|duan4", "时间|shi2 jian1", "过渡|guo4 du4"]}
+    ],
+    "当天|dang4 tian1": [
+      {"zh": "他当天晚上就回北京了。", "de": "Noch am selben Abend fuhr er zurück nach Peking.", "words": ["他|ta1", "当天|dang4 tian1", "晚上|wan3 shang5", "就|jiu4", "回|hui2", "北京|bei3 jing1", "了|le5"]}
+    ],
+    "眼看|yan3 kan4": [
+      {"zh": "眼看就要下雨了，快走吧。", "de": "Gleich regnet es, lass uns schnell gehen.", "words": ["眼看|yan3 kan4", "就|jiu4", "要|yao4", "下雨|xia4 yu3", "了|le5", "快|kuai4", "走|zou3", "吧|ba5"]}
+    ],
+    "片刻|pian4 ke4": [
+      {"zh": "他想了片刻，才回答。", "de": "Er überlegte einen Augenblick, bevor er antwortete.", "words": ["他|ta1", "想|xiang3", "了|le5", "片刻|pian4 ke4", "才|cai2", "回答|hui2 da2"]}
+    ],
+    "瞬间|shun4 jian1": [
+      {"zh": "看到他的那一瞬间，她笑了。", "de": "In dem Augenblick, als sie ihn sieht, lacht sie.", "words": ["看|kan4", "到|dao4", "他|ta1", "的|de5", "那|na4", "一|yi1", "瞬间|shun4 jian1", "她|ta1", "笑|xiao4", "了|le5"]}
+    ],
+    "回头|hui2 tou2": [
+      {"zh": "他回头看了看，后面没有人。", "de": "Er dreht sich um und schaut, aber hinter ihm ist niemand.", "words": ["他|ta1", "回头|hui2 tou2", "看|kan4", "了|le5", "看|kan4", "后面|hou4 mian4", "没有|mei2 you3", "人|ren2"]},
+      {"sense": "später", "zh": "这件事回头再说吧。", "de": "Darüber reden wir später.", "words": ["这|zhe4", "件|jian4", "事|shi4", "回头|hui2 tou2", "再说|zai4 shuo1", "吧|ba5"]}
+    ],
+    "转身|zhuan3 shen1": [
+      {"zh": "他转身关上了门。", "de": "Er dreht sich um und schließt die Tür.", "words": ["他|ta1", "转身|zhuan3 shen1", "关|guan1", "上|shang4", "了|le5", "门|men2"]}
+    ],
+    "招手|zhao1 shou3": [
+      {"zh": "他在车站向我招手。", "de": "Er winkt mir am Bahnhof zu.", "words": ["他|ta1", "在|zai4", "车站|che1 zhan4", "向|xiang4", "我|wo3", "招手|zhao1 shou3"]}
+    ],
+    "仰|yang3": [
+      {"zh": "孩子们仰着脸听老师讲故事。", "de": "Die Kinder heben den Kopf und hören der Lehrerin beim Erzählen zu.", "words": ["孩子|hai2 zi5", "们|men5", "仰|yang3", "着|zhe5", "脸|lian3", "听|ting1", "老师|lao3 shi1", "讲|jiang3", "故事|gu4 shi5"]}
+    ],
+    "白白|bai2 bai2": [
+      {"zh": "这么多钱白白花了。", "de": "So viel Geld, einfach umsonst ausgegeben.", "words": ["这么|zhe4 me5", "多|duo1", "钱|qian2", "白白|bai2 bai2", "花|hua1", "了|le5"]}
+    ],
+    "博览会|bo2 lan3 hui4": [
+      {"zh": "明年这里要办一个汽车博览会。", "de": "Nächstes Jahr findet hier eine Automesse statt.", "words": ["明年|ming2 nian2", "这里|zhe4 li3", "要|yao4", "办|ban4", "一|yi1", "个|ge4", "汽车|qi4 che1", "博览会|bo2 lan3 hui4"]}
+    ],
+    "参展|can1 zhan3": [
+      {"zh": "今年有三百家公司参展。", "de": "Dieses Jahr stellen dreihundert Firmen aus.", "words": ["今年|jin1 nian2", "有|you3", "三|san1", "百|bai3", "家|jia1", "公司|gong1 si1", "参展|can1 zhan3"]}
+    ],
+    "欧元|ou1 yuan2": [
+      {"zh": "这本书在德国卖十五欧元。", "de": "Dieses Buch kostet in Deutschland fünfzehn Euro.", "words": ["这|zhe4", "本|ben3", "书|shu1", "在|zai4", "德国|de2 guo2", "卖|mai4", "十|shi2", "五|wu3", "欧元|ou1 yuan2"]}
+    ],
+    "主办|zhu3 ban4": [
+      {"zh": "这次音乐节是一家电视台主办的。", "de": "Das Musikfest veranstaltet ein Fernsehsender.", "words": ["这|zhe4", "次|ci4", "音乐|yin1 yue4", "节|jie2", "是|shi4", "一|yi1", "家|jia1", "电视台|dian4 shi4 tai2", "主办|zhu3 ban4", "的|de5"]}
+    ],
+    "承办|cheng2 ban4": [
+      {"zh": "明年的比赛由我们城市承办。", "de": "Der Wettbewerb nächstes Jahr wird von unserer Stadt ausgerichtet.", "words": ["明年|ming2 nian2", "的|de5", "比赛|bi3 sai4", "由|you2", "我们|wo3 men5", "城市|cheng2 shi4", "承办|cheng2 ban4"]}
+    ],
+    "海内外|hai3 nei4 wai4": [
+      {"zh": "海内外的朋友都来参加了他们的婚礼。", "de": "Freunde aus dem In- und Ausland kamen zu ihrer Hochzeit.", "words": ["海内外|hai3 nei4 wai4", "的|de5", "朋友|peng2 you5", "都|dou1", "来|lai2", "参加|can1 jia1", "了|le5", "他们|ta1 men5", "的|de5", "婚礼|hun1 li3"]}
+    ],
+    "展台|zhan3 tai2": [
+      {"zh": "我们的展台前面来了很多人。", "de": "Vor unserem Stand stehen viele Leute.", "words": ["我们|wo3 men5", "的|de5", "展台|zhan3 tai2", "前面|qian2 mian4", "来|lai2", "了|le5", "很|hen3", "多|duo1", "人|ren2"]}
+    ],
+    "一系列|yi2 xi4 lie4": [
+      {"zh": "博物馆下个月有一系列的活动。", "de": "Das Museum hat nächsten Monat eine ganze Reihe von Veranstaltungen.", "words": ["博物馆|bo2 wu4 guan3", "下|xia4", "个|ge4", "月|yue4", "有|you3", "一系列|yi2 xi4 lie4", "的|de5", "活动|huo2 dong4"]}
+    ],
+    "涌现|yong3 xian4": [
+      {"zh": "这次比赛涌现出了很多好选手。", "de": "Bei diesem Wettbewerb sind viele gute Spieler hervorgetreten.", "words": ["这|zhe4", "次|ci4", "比赛|bi3 sai4", "涌现|yong3 xian4", "出|chu1", "了|le5", "很|hen3", "多|duo1", "好|hao3", "选手|xuan3 shou3"]}
+    ],
+    "本土|ben3 tu3": [
+      {"zh": "这是一家本土公司。", "de": "Das ist ein einheimisches Unternehmen.", "words": ["这|zhe4", "是|shi4", "一|yi1", "家|jia1", "本土|ben3 tu3", "公司|gong1 si1"]}
+    ],
+    "地域|di4 yu4": [
+      {"zh": "中国地域很大，各地的菜都不一样。", "de": "China ist riesig, jede Gegend kocht anders.", "words": ["中国|zhong1 guo2", "地域|di4 yu4", "很|hen3", "大|da4", "各地|ge4 di4", "的|de5", "菜|cai4", "都|dou1", "不|bu4", "一样|yi2 yang4"]}
+    ],
+    "常年|chang2 nian2": [
+      {"zh": "这里常年都很暖和。", "de": "Hier ist es das ganze Jahr über warm.", "words": ["这里|zhe4 li3", "常年|chang2 nian2", "都|dou1", "很|hen3", "暖和|nuan3 huo5"]}
+    ],
+    "搭|da1": [
+      {"zh": "工人们两天就搭好了一座桥。", "de": "Die Arbeiter haben in zwei Tagen eine Brücke aufgebaut.", "words": ["工人|gong1 ren2", "们|men5", "两|liang3", "天|tian1", "就|jiu4", "搭|da1", "好|hao3", "了|le5", "一|yi1", "座|zuo4", "桥|qiao2"]}
+    ],
+    "立|li4": [
+      {"zh": "桌子上立着一张照片。", "de": "Auf dem Tisch steht ein Foto.", "words": ["桌子|zhuo1 zi5", "上|shang4", "立|li4", "着|zhe5", "一|yi1", "张|zhang1", "照片|zhao4 pian4"]}
+    ],
+    "添|tian1": [
+      {"zh": "汤太淡了，再添一点儿盐。", "de": "Die Suppe ist zu fade, gib noch etwas Salz dazu.", "words": ["汤|tang1", "太|tai4", "淡|dan4", "了|le5", "再|zai4", "添|tian1", "一点儿|yi4 dian3 r5", "盐|yan2"]}
+    ],
+    "备用|bei4 yong4": [
+      {"zh": "我们家有一台备用的电脑。", "de": "Wir haben zu Hause einen Ersatzcomputer.", "words": ["我们|wo3 men5", "家|jia1", "有|you3", "一|yi1", "台|tai2", "备用|bei4 yong4", "的|de5", "电脑|dian4 nao3"]}
+    ],
+    "简介|jian3 jie4": [
+      {"zh": "网站上有这家公司的简介。", "de": "Auf der Website steht eine Kurzvorstellung der Firma.", "words": ["网站|wang3 zhan4", "上|shang4", "有|you3", "这|zhe4", "家|jia1", "公司|gong1 si1", "的|de5", "简介|jian3 jie4"]}
+    ],
+    "愁|chou2": [
+      {"zh": "妈妈愁孩子不爱吃饭。", "de": "Die Mutter sorgt sich, weil das Kind nicht gern isst.", "words": ["妈妈|ma1 ma5", "愁|chou2", "孩子|hai2 zi5", "不|bu4", "爱|ai4", "吃|chi1", "饭|fan4"]}
+    ],
+    "推销|tui1 xiao1": [
+      {"zh": "他在商场里推销一种新手机。", "de": "Im Kaufhaus preist er ein neues Handy an.", "words": ["他|ta1", "在|zai4", "商场|shang1 chang3", "里|li3", "推销|tui1 xiao1", "一|yi1", "种|zhong3", "新|xin1", "手机|shou3 ji1"]}
+    ],
+    "新颖|xin1 ying3": [
+      {"zh": "这部电影的故事很新颖。", "de": "Die Geschichte des Films ist sehr originell.", "words": ["这|zhe4", "部|bu4", "电影|dian4 ying3", "的|de5", "故事|gu4 shi5", "很|hen3", "新颖|xin1 ying3"]}
+    ],
+    "闭|bi4": [
+      {"zh": "睡不着的时候，我就闭上眼睛数羊。", "de": "Wenn ich nicht einschlafen kann, schließe ich die Augen und zähle Schafe.", "words": ["睡|shui4", "不|bu4", "着|zhao2", "的|de5", "时候|shi2 hou5", "我|wo3", "就|jiu4", "闭|bi4", "上|shang4", "眼睛|yan3 jing5", "数|shu3", "羊|yang2"]}
+    ],
+    "一道|yi2 dao4": [
+      {"zh": "他们一道工作了二十年。", "de": "Sie haben zwanzig Jahre zusammen gearbeitet.", "words": ["他们|ta1 men5", "一道|yi2 dao4", "工作|gong1 zuo4", "了|le5", "二|er4", "十|shi2", "年|nian2"]}
+    ],
+    "代理|dai4 li3": [
+      {"zh": "她生病的时候，由王老师代理她的工作。", "de": "Als sie krank war, vertrat Herr Wang sie bei der Arbeit.", "words": ["她|ta1", "生病|sheng1 bing4", "的|de5", "时候|shi2 hou5", "由|you2", "王|wang2", "老师|lao3 shi1", "代理|dai4 li3", "她|ta1", "的|de5", "工作|gong1 zuo4"]}
+    ],
+    "贸易|mao4 yi4": [
+      {"zh": "他在一家贸易公司上班。", "de": "Er arbeitet bei einer Handelsfirma.", "words": ["他|ta1", "在|zai4", "一|yi1", "家|jia1", "贸易|mao4 yi4", "公司|gong1 si1", "上班|shang4 ban1"]}
+    ],
+    "对接|dui4 jie1": [
+      {"zh": "两家公司正在对接合作的事。", "de": "Die beiden Firmen stimmen sich gerade über die Zusammenarbeit ab.", "words": ["两|liang3", "家|jia1", "公司|gong1 si1", "正在|zheng4 zai4", "对接|dui4 jie1", "合作|he2 zuo4", "的|de5", "事|shi4"]}
+    ],
+    "版权|ban3 quan2": [
+      {"zh": "这本书的版权已经卖给了一家外国出版社。", "de": "Die Rechte an diesem Buch sind schon an einen ausländischen Verlag verkauft.", "words": ["这|zhe4", "本|ben3", "书|shu1", "的|de5", "版权|ban3 quan2", "已经|yi3 jing1", "卖|mai4", "给|gei3", "了|le5", "一|yi1", "家|jia1", "外国|wai4 guo2", "出版社|chu1 ban3 she4"]}
+    ],
+    "对应|dui4 ying4": [
+      {"zh": "地图上的颜色对应不同的高度。", "de": "Die Farben auf der Karte entsprechen verschiedenen Höhen.", "words": ["地图|di4 tu2", "上|shang4", "的|de5", "颜色|yan2 se4", "对应|dui4 ying4", "不同|bu4 tong2", "的|de5", "高度|gao1 du4"]}
+    ],
+    "名气|ming2 qi5": [
+      {"zh": "这位作家在年轻人中名气很大。", "de": "Der Autor ist bei jungen Leuten sehr bekannt.", "words": ["这|zhe4", "位|wei4", "作家|zuo4 jia1", "在|zai4", "年轻|nian2 qing1", "人|ren2", "中|zhong1", "名气|ming2 qi5", "很|hen3", "大|da4"]}
+    ],
+    "主流|zhu3 liu2": [
+      {"zh": "他喜欢的音乐不是主流的。", "de": "Die Musik, die er mag, ist nicht Mainstream.", "words": ["他|ta1", "喜欢|xi3 huan5", "的|de5", "音乐|yin1 yue4", "不|bu4", "是|shi4", "主流|zhu3 liu2", "的|de5"]}
+    ],
+    "会见|hui4 jian4": [
+      {"zh": "总统明天要会见外国记者。", "de": "Der Präsident empfängt morgen ausländische Journalisten.", "words": ["总统|zong3 tong3", "明天|ming2 tian1", "要|yao4", "会见|hui4 jian4", "外国|wai4 guo2", "记者|ji4 zhe3"]}
+    ],
+    "人士|ren2 shi4": [
+      {"zh": "他是一位有名的文化人士。", "de": "Er ist eine bekannte Persönlichkeit aus der Kultur.", "words": ["他|ta1", "是|shi4", "一|yi1", "位|wei4", "有名|you3 ming2", "的|de5", "文化|wen2 hua4", "人士|ren2 shi4"]}
+    ],
+    "大使|da4 shi3": [
+      {"zh": "大使在机场接了我们。", "de": "Der Botschafter hat uns am Flughafen abgeholt.", "words": ["大使|da4 shi3", "在|zai4", "机场|ji1 chang3", "接|jie1", "了|le5", "我们|wo3 men5"]}
+    ],
+    "杰出|jie2 chu1": [
+      {"zh": "他是一位杰出的运动员。", "de": "Er ist ein herausragender Sportler.", "words": ["他|ta1", "是|shi4", "一|yi1", "位|wei4", "杰出|jie2 chu1", "的|de5", "运动员|yun4 dong4 yuan2"]}
+    ],
+    "一流|yi1 liu2": [
+      {"zh": "她的英语是一流的。", "de": "Ihr Englisch ist erstklassig.", "words": ["她|ta1", "的|de5", "英语|ying1 yu3", "是|shi4", "一流|yi1 liu2", "的|de5"]}
+    ],
+    "除|chu2": [
+      {"zh": "他每天在院子里除草。", "de": "Er jätet jeden Tag im Hof Unkraut.", "words": ["他|ta1", "每|mei3", "天|tian1", "在|zai4", "院子|yuan4 zi5", "里|li3", "除|chu2", "草|cao3"]},
+      {"sense": "außer", "zh": "除他外，大家都去了。", "de": "Außer ihm sind alle hingegangen.", "words": ["除|chu2", "他|ta1", "外|wai4", "大家|da4 jia1", "都|dou1", "去|qu4", "了|le5"]}
+    ],
+    "不止|bu4 zhi3": [
+      {"zh": "这件事不止他一个人知道。", "de": "Nicht nur er weiß davon.", "words": ["这|zhe4", "件|jian4", "事|shi4", "不止|bu4 zhi3", "他|ta1", "一|yi1", "个人|ge4 ren2", "知道|zhi1 dao4"]}
+    ],
+    "考察|kao3 cha2": [
+      {"zh": "专家们去农村考察了一个星期。", "de": "Die Fachleute waren eine Woche auf dem Land, um sich ein Bild zu machen.", "words": ["专家|zhuan1 jia1", "们|men5", "去|qu4", "农村|nong2 cun1", "考察|kao3 cha2", "了|le5", "一|yi1", "个|ge4", "星期|xing1 qi1"]}
+    ],
+    "乐于|le4 yu2": [
+      {"zh": "他乐于接受新的想法。", "de": "Er nimmt neue Ideen gern an.", "words": ["他|ta1", "乐于|le4 yu2", "接受|jie1 shou4", "新|xin1", "的|de5", "想法|xiang3 fa3"]}
+    ],
+    "新兴|xin1 xing1": [
+      {"zh": "这座新兴的城市里年轻人特别多。", "de": "In dieser aufstrebenden Stadt gibt es besonders viele junge Leute.", "words": ["这|zhe4", "座|zuo4", "新兴|xin1 xing1", "的|de5", "城市|cheng2 shi4", "里|li3", "年轻|nian2 qing1", "人|ren2", "特别|te4 bie2", "多|duo1"]}
+    ],
+    "显著|xian3 zhu4": [
+      {"zh": "吃了药以后，效果很显著。", "de": "Die Medizin hat deutlich gewirkt.", "words": ["吃|chi1", "了|le5", "药|yao4", "以后|yi3 hou4", "效果|xiao4 guo3", "很|hen3", "显著|xian3 zhu4"]}
+    ],
+    "单纯|dan1 chun2": [
+      {"zh": "这个孩子的笑很单纯。", "de": "Das Kind lacht ganz unbefangen.", "words": ["这个|zhe4 ge5", "孩子|hai2 zi5", "的|de5", "笑|xiao4", "很|hen3", "单纯|dan1 chun2"]}
+    ],
+    "干扰|gan1 rao3": [
+      {"zh": "下雨的时候，电视信号常常受到干扰。", "de": "Wenn es regnet, ist das Fernsehsignal oft gestört.", "words": ["下雨|xia4 yu3", "的|de5", "时候|shi2 hou5", "电视|dian4 shi4", "信号|xin4 hao4", "常常|chang2 chang2", "受到|shou4 dao4", "干扰|gan1 rao3"]}
+    ],
+    "强迫|qiang3 po4": [
+      {"zh": "不要强迫自己吃不喜欢的东西。", "de": "Zwing dich nicht, etwas zu essen, das du nicht magst.", "words": ["不要|bu2 yao4", "强迫|qiang3 po4", "自己|zi4 ji3", "吃|chi1", "不|bu4", "喜欢|xi3 huan5", "的|de5", "东西|dong1 xi5"]}
+    ],
+    "害|hai4": [
+      {"zh": "喝太多酒，只会害了自己。", "de": "Wer zu viel trinkt, schadet nur sich selbst.", "words": ["喝|he1", "太|tai4", "多|duo1", "酒|jiu3", "只|zhi3", "会|hui4", "害|hai4", "了|le5", "自己|zi4 ji3"]}
+    ],
+    "不成|bu4 cheng2": [
+      {"zh": "这件事难道是我的错不成？", "de": "Ist das etwa meine Schuld?", "words": ["这|zhe4", "件|jian4", "事|shi4", "难道|nan2 dao4", "是|shi4", "我|wo3", "的|de5", "错|cuo4", "不成|bu4 cheng2"]}
+    ],
+    "自助|zi4 zhu4": [
+      {"zh": "图书馆里可以自助借书。", "de": "In der Bibliothek kann man Bücher selbst ausleihen.", "words": ["图书馆|tu2 shu1 guan3", "里|li3", "可以|ke3 yi3", "自助|zi4 zhu4", "借|jie4", "书|shu1"]}
+    ],
+    "混合|hun4 he2": [
+      {"zh": "这种颜色是红和黄混合出来的。", "de": "Diese Farbe entsteht, wenn man Rot und Gelb mischt.", "words": ["这|zhe4", "种|zhong3", "颜色|yan2 se4", "是|shi4", "红|hong2", "和|he2", "黄|huang2", "混合|hun4 he2", "出来|chu1 lai2", "的|de5"]}
+    ],
+    "惊讶|jing1 ya4": [
+      {"zh": "他惊讶地问：你怎么来了？", "de": "Er fragt erstaunt: Wie kommst du denn hierher?", "words": ["他|ta1", "惊讶|jing1 ya4", "地|de5", "问|wen4", "你|ni3", "怎么|zen3 me5", "来|lai2", "了|le5"]}
+    ],
+    "模特儿|mo2 te4 r5": [
+      {"zh": "她的女儿是一位模特儿。", "de": "Ihre Tochter ist Model.", "words": ["她|ta1", "的|de5", "女儿|nv3 er2", "是|shi4", "一|yi1", "位|wei4", "模特儿|mo2 te4 r5"]}
+    ],
+    "肥|fei2": [
+      {"zh": "农村的猪养得很肥。", "de": "Auf dem Land werden die Schweine schön fett.", "words": ["农村|nong2 cun1", "的|de5", "猪|zhu1", "养|yang3", "得|de5", "很|hen3", "肥|fei2"]}
+    ],
+    "肩膀|jian1 bang3": [
+      {"zh": "游泳以后，我的肩膀很累。", "de": "Nach dem Schwimmen sind meine Schultern müde.", "words": ["游泳|you2 yong3", "以后|yi3 hou4", "我|wo3", "的|de5", "肩膀|jian1 bang3", "很|hen3", "累|lei4"]}
+    ],
+    "中|zhong4": [
+      {"zh": "你猜中了，我就是上海人。", "de": "Richtig geraten, ich komme tatsächlich aus Shanghai.", "words": ["你|ni3", "猜|cai1", "中|zhong4", "了|le5", "我|wo3", "就是|jiu4 shi4", "上海|shang4 hai3", "人|ren2"]},
+      {"sense": "gewinnen (Los, Preis)", "zh": "这次抽奖，我们班有两个人中了。", "de": "Bei der Verlosung haben zwei aus unserer Klasse gewonnen.", "words": ["这|zhe4", "次|ci4", "抽奖|chou1 jiang3", "我们|wo3 men5", "班|ban1", "有|you3", "两|liang3", "个人|ge4 ren2", "中|zhong4", "了|le5"]}
+    ],
+    "散发|san4 fa1": [
+      {"zh": "志愿者在地铁站散发免费的报纸。", "de": "Freiwillige verteilen an der U-Bahn-Station Gratiszeitungen.", "words": ["志愿者|zhi4 yuan4 zhe3", "在|zai4", "地铁|di4 tie3", "站|zhan4", "散发|san4 fa1", "免费|mian3 fei4", "的|de5", "报纸|bao4 zhi3"]}
+    ],
+    "扩展|kuo4 zhan3": [
+      {"zh": "这家公司想把生意扩展到南方。", "de": "Die Firma will ihr Geschäft bis in den Süden ausbauen.", "words": ["这|zhe4", "家|jia1", "公司|gong1 si1", "想|xiang3", "把|ba3", "生意|sheng1 yi5", "扩展|kuo4 zhan3", "到|dao4", "南方|nan2 fang1"]}
+    ],
+    "开设|kai1 she4": [
+      {"zh": "学校今年开设了一门新课。", "de": "Die Schule bietet dieses Jahr einen neuen Kurs an.", "words": ["学校|xue2 xiao4", "今年|jin1 nian2", "开设|kai1 she4", "了|le5", "一|yi1", "门|men2", "新|xin1", "课|ke4"]}
+    ],
+    "店铺|dian4 pu4": [
+      {"zh": "这条街上有很多小店铺。", "de": "In dieser Straße gibt es viele kleine Läden.", "words": ["这|zhe4", "条|tiao2", "街|jie1", "上|shang4", "有|you3", "很|hen3", "多|duo1", "小|xiao3", "店铺|dian4 pu4"]}
+    ],
+    "分店|fen1 dian4": [
+      {"zh": "这家饭馆已经开了三家分店。", "de": "Dieses Restaurant hat schon drei Filialen eröffnet.", "words": ["这|zhe4", "家|jia1", "饭馆|fan4 guan3", "已经|yi3 jing1", "开|kai1", "了|le5", "三|san1", "家|jia1", "分店|fen1 dian4"]}
+    ],
+    "规划|gui1 hua4": [
+      {"zh": "这个城市规划得很好。", "de": "Diese Stadt ist gut geplant.", "words": ["这个|zhe4 ge5", "城市|cheng2 shi4", "规划|gui1 hua4", "得|de5", "很|hen3", "好|hao3"]}
+    ],
+    "周边|zhou1 bian1": [
+      {"zh": "学校周边有很多饭馆。", "de": "Rund um die Schule gibt es viele Restaurants.", "words": ["学校|xue2 xiao4", "周边|zhou1 bian1", "有|you3", "很|hen3", "多|duo1", "饭馆|fan4 guan3"]}
+    ],
+    "预期|yu4 qi1": [
+      {"zh": "结果比我们预期的好。", "de": "Das Ergebnis ist besser, als wir erwartet hatten.", "words": ["结果|jie2 guo3", "比|bi3", "我们|wo3 men5", "预期|yu4 qi1", "的|de5", "好|hao3"]}
+    ],
+    "经商|jing1 shang1": [
+      {"zh": "他父亲一直在外地经商。", "de": "Sein Vater treibt schon immer in einer anderen Stadt Handel.", "words": ["他|ta1", "父亲|fu4 qin1", "一直|yi4 zhi2", "在|zai4", "外地|wai4 di4", "经商|jing1 shang1"]}
+    ],
+    "一贯|yi2 guan4": [
+      {"zh": "他做事一贯很认真。", "de": "Er arbeitet stets sehr gewissenhaft.", "words": ["他|ta1", "做|zuo4", "事|shi4", "一贯|yi2 guan4", "很|hen3", "认真|ren4 zhen1"]}
+    ],
+    "打造|da3 zao4": [
+      {"zh": "他们想打造一个中国品牌。", "de": "Sie wollen eine chinesische Marke aufbauen.", "words": ["他们|ta1 men5", "想|xiang3", "打造|da3 zao4", "一|yi1", "个|ge4", "中国|zhong1 guo2", "品牌|pin3 pai2"]}
+    ],
+    "高端|gao1 duan1": [
+      {"zh": "这家店只卖高端手机。", "de": "Dieser Laden verkauft nur High-End-Handys.", "words": ["这|zhe4", "家|jia1", "店|dian4", "只|zhi3", "卖|mai4", "高端|gao1 duan1", "手机|shou3 ji1"]}
+    ],
+    "实惠|shi2 hui4": [
+      {"zh": "这家饭馆的菜又好吃又实惠。", "de": "Das Essen in diesem Restaurant ist gut und preiswert.", "words": ["这|zhe4", "家|jia1", "饭馆|fan4 guan3", "的|de5", "菜|cai4", "又|you4", "好吃|hao3 chi1", "又|you4", "实惠|shi2 hui4"]}
+    ],
+    "财务|cai2 wu4": [
+      {"zh": "她在公司管财务。", "de": "Sie ist in der Firma für die Finanzen zuständig.", "words": ["她|ta1", "在|zai4", "公司|gong1 si1", "管|guan3", "财务|cai2 wu4"]}
+    ],
+    "会计|kuai4 ji4": [
+      {"zh": "我姐姐是一名会计。", "de": "Meine ältere Schwester ist Buchhalterin.", "words": ["我|wo3", "姐姐|jie3 jie5", "是|shi4", "一|yi1", "名|ming2", "会计|kuai4 ji4"]}
+    ],
+    "支出|zhi1 chu1": [
+      {"zh": "这个月的支出太多了。", "de": "Diesen Monat waren die Ausgaben zu hoch.", "words": ["这个|zhe4 ge5", "月|yue4", "的|de5", "支出|zhi1 chu1", "太|tai4", "多|duo1", "了|le5"]}
+    ],
+    "总计|zong3 ji4": [
+      {"zh": "这次旅行总计花了八千块。", "de": "Die Reise hat insgesamt achttausend Yuan gekostet.", "words": ["这|zhe4", "次|ci4", "旅行|lv3 xing2", "总计|zong3 ji4", "花|hua1", "了|le5", "八|ba1", "千|qian1", "块|kuai4"]}
+    ],
+    "收取|shou1 qu3": [
+      {"zh": "这个公园不收取门票。", "de": "Dieser Park verlangt keinen Eintritt.", "words": ["这个|zhe4 ge5", "公园|gong1 yuan2", "不|bu4", "收取|shou1 qu3", "门票|men2 piao4"]}
+    ],
+    "发票|fa1 piao4": [
+      {"zh": "请给我开一张发票。", "de": "Stellen Sie mir bitte eine Rechnung aus.", "words": ["请|qing3", "给|gei3", "我|wo3", "开|kai1", "一|yi1", "张|zhang1", "发票|fa1 piao4"]}
+    ],
+    "精确|jing1 que4": [
+      {"zh": "这个数字不够精确。", "de": "Diese Zahl ist nicht genau genug.", "words": ["这个|zhe4 ge5", "数字|shu4 zi4", "不够|bu2 gou4", "精确|jing1 que4"]}
+    ],
+    "艰难|jian1 nan2": [
+      {"zh": "那几年的生活很艰难。", "de": "Das Leben in jenen Jahren war hart.", "words": ["那|na4", "几|ji3", "年|nian2", "的|de5", "生活|sheng1 huo2", "很|hen3", "艰难|jian1 nan2"]}
+    ],
+    "为止|wei2 zhi3": [
+      {"zh": "到今天为止，我已经读了十本书。", "de": "Bis heute habe ich schon zehn Bücher gelesen.", "words": ["到|dao4", "今天|jin1 tian1", "为止|wei2 zhi3", "我|wo3", "已经|yi3 jing1", "读|du2", "了|le5", "十|shi2", "本|ben3", "书|shu1"]}
+    ],
+    "险|xian3": [
+      {"zh": "好险！车差点儿撞到他。", "de": "Das war knapp! Das Auto hätte ihn beinahe angefahren.", "words": ["好|hao3", "险|xian3", "车|che1", "差点儿|cha4 dian3 r5", "撞|zhuang4", "到|dao4", "他|ta1"]}
+    ],
+    "师父|shi1 fu5": [
+      {"zh": "他跟师父学了三年功夫。", "de": "Er hat drei Jahre bei seinem Lehrmeister Kung-Fu gelernt.", "words": ["他|ta1", "跟|gen1", "师父|shi1 fu5", "学|xue2", "了|le5", "三|san1", "年|nian2", "功夫|gong1 fu5"]}
+    ],
+    "徒弟|tu2 di4": [
+      {"zh": "这位老师傅有两个徒弟。", "de": "Dieser alte Meister hat zwei Lehrlinge.", "words": ["这|zhe4", "位|wei4", "老|lao3", "师傅|shi1 fu5", "有|you3", "两|liang3", "个|ge4", "徒弟|tu2 di4"]}
+    ],
+    "用人|yong4 ren2": [
+      {"zh": "这家公司用人很严格。", "de": "Diese Firma ist bei der Auswahl ihrer Leute sehr streng.", "words": ["这|zhe4", "家|jia1", "公司|gong1 si1", "用人|yong4 ren2", "很|hen3", "严格|yan2 ge2"]}
+    ],
+    "招收|zhao1 shou1": [
+      {"zh": "学校今年招收了五百名学生。", "de": "Die Schule hat dieses Jahr fünfhundert Schüler aufgenommen.", "words": ["学校|xue2 xiao4", "今年|jin1 nian2", "招收|zhao1 shou1", "了|le5", "五|wu3", "百|bai3", "名|ming2", "学生|xue2 sheng1"]}
+    ],
+    "劳动力|lao2 dong4 li4": [
+      {"zh": "农村的年轻劳动力都去城市了。", "de": "Die jungen Arbeitskräfte vom Land sind alle in die Städte gegangen.", "words": ["农村|nong2 cun1", "的|de5", "年轻|nian2 qing1", "劳动力|lao2 dong4 li4", "都|dou1", "去|qu4", "城市|cheng2 shi4", "了|le5"]}
+    ],
+    "从业|cong2 ye4": [
+      {"zh": "他从业二十年了，经验很丰富。", "de": "Er ist seit zwanzig Jahren in der Branche und hat viel Erfahrung.", "words": ["他|ta1", "从业|cong2 ye4", "二|er4", "十|shi2", "年|nian2", "了|le5", "经验|jing1 yan4", "很|hen3", "丰富|feng1 fu4"]}
+    ],
+    "模样|mu2 yang4": [
+      {"zh": "十年没见，他的模样一点儿也没变。", "de": "Zehn Jahre nicht gesehen, und er sieht noch genauso aus.", "words": ["十|shi2", "年|nian2", "没|mei2", "见|jian4", "他|ta1", "的|de5", "模样|mu2 yang4", "一点儿|yi4 dian3 r5", "也|ye3", "没|mei2", "变|bian4"]}
+    ],
+    "考验|kao3 yan4": [
+      {"zh": "这次比赛是对他的考验。", "de": "Dieser Wettkampf ist eine Bewährungsprobe für ihn.", "words": ["这|zhe4", "次|ci4", "比赛|bi3 sai4", "是|shi4", "对|dui4", "他|ta1", "的|de5", "考验|kao3 yan4"]}
+    ],
+    "丧失|sang4 shi1": [
+      {"zh": "失败了也不要丧失信心。", "de": "Auch wenn es schiefgeht, verlier nicht den Mut.", "words": ["失败|shi1 bai4", "了|le5", "也|ye3", "不要|bu2 yao4", "丧失|sang4 shi1", "信心|xin4 xin1"]}
+    ],
+    "例外|li4 wai4": [
+      {"zh": "大家都来了，他也不例外。", "de": "Alle sind gekommen, auch er war keine Ausnahme.", "words": ["大家|da4 jia1", "都|dou1", "来|lai2", "了|le5", "他|ta1", "也|ye3", "不|bu4", "例外|li4 wai4"]}
+    ],
+    "采购|cai3 gou4": [
+      {"zh": "公司每个月采购一次纸。", "de": "Die Firma kauft einmal im Monat Papier ein.", "words": ["公司|gong1 si1", "每|mei3", "个|ge4", "月|yue4", "采购|cai3 gou4", "一|yi1", "次|ci4", "纸|zhi3"]}
+    ],
+    "原材料|yuan2 cai2 liao4": [
+      {"zh": "原材料涨价了，东西也贵了。", "de": "Die Rohstoffe sind teurer geworden, darum auch die Waren.", "words": ["原材料|yuan2 cai2 liao4", "涨价|zhang3 jia4", "了|le5", "东西|dong1 xi5", "也|ye3", "贵|gui4", "了|le5"]}
+    ],
+    "原料|yuan2 liao4": [
+      {"zh": "面粉是做包子的原料。", "de": "Mehl ist der Grundstoff für Baozi.", "words": ["面粉|mian4 fen3", "是|shi4", "做|zuo4", "包子|bao1 zi5", "的|de5", "原料|yuan2 liao4"]}
+    ],
+    "仓库|cang1 ku4": [
+      {"zh": "这些箱子都放在仓库里。", "de": "Diese Kisten kommen alle ins Lager.", "words": ["这些|zhe4 xie1", "箱子|xiang1 zi5", "都|dou1", "放|fang4", "在|zai4", "仓库|cang1 ku4", "里|li3"]}
+    ],
+    "现货|xian4 huo4": [
+      {"zh": "这种手机有现货，今天就能拿。", "de": "Dieses Handy ist vorrätig, du kannst es heute mitnehmen.", "words": ["这|zhe4", "种|zhong3", "手机|shou3 ji1", "有|you3", "现货|xian4 huo4", "今天|jin1 tian1", "就|jiu4", "能|neng2", "拿|na2"]}
+    ],
+    "下单|xia4 dan1": [
+      {"zh": "我昨天在网上下单了。", "de": "Ich habe gestern im Netz bestellt.", "words": ["我|wo3", "昨天|zuo2 tian1", "在|zai4", "网上|wang3 shang5", "下单|xia4 dan1", "了|le5"]}
+    ],
+    "齐全|qi2 quan2": [
+      {"zh": "这家超市的东西很齐全。", "de": "In diesem Supermarkt bekommt man alles.", "words": ["这|zhe4", "家|jia1", "超市|chao1 shi4", "的|de5", "东西|dong1 xi5", "很|hen3", "齐全|qi2 quan2"]}
+    ],
+    "配备|pei4 bei4": [
+      {"zh": "每个教室都配备了电脑。", "de": "Jedes Klassenzimmer ist mit Computern ausgestattet.", "words": ["每|mei3", "个|ge4", "教室|jiao4 shi4", "都|dou1", "配备|pei4 bei4", "了|le5", "电脑|dian4 nao3"]}
+    ],
+    "工序|gong1 xu4": [
+      {"zh": "做这道菜有很多工序。", "de": "Für dieses Gericht braucht man viele Arbeitsschritte.", "words": ["做|zuo4", "这|zhe4", "道|dao4", "菜|cai4", "有|you3", "很|hen3", "多|duo1", "工序|gong1 xu4"]}
+    ],
+    "添加|tian1 jia1": [
+      {"zh": "这种面包没有添加糖。", "de": "Diesem Brot ist kein Zucker zugesetzt.", "words": ["这|zhe4", "种|zhong3", "面包|mian4 bao1", "没有|mei2 you3", "添加|tian1 jia1", "糖|tang2"]}
+    ],
+    "老面|lao3 mian4": [
+      {"zh": "用老面做的包子特别香。", "de": "Baozi aus Sauerteig duften besonders gut.", "words": ["用|yong4", "老面|lao3 mian4", "做|zuo4", "的|de5", "包子|bao1 zi5", "特别|te4 bie2", "香|xiang1"]}
+    ],
+    "创建|chuang4 jian4": [
+      {"zh": "我在手机上创建了一个新群。", "de": "Ich habe auf dem Handy eine neue Gruppe erstellt.", "words": ["我|wo3", "在|zai4", "手机|shou3 ji1", "上|shang4", "创建|chuang4 jian4", "了|le5", "一|yi1", "个|ge4", "新|xin1", "群|qun2"]}
+    ],
+    "创立|chuang4 li4": [
+      {"zh": "这家公司是他爷爷创立的。", "de": "Diese Firma hat sein Großvater gegründet.", "words": ["这|zhe4", "家|jia1", "公司|gong1 si1", "是|shi4", "他|ta1", "爷爷|ye2 ye5", "创立|chuang4 li4", "的|de5"]}
+    ],
+    "运营|yun4 ying2": [
+      {"zh": "这个网站已经运营了十年。", "de": "Diese Website ist schon seit zehn Jahren in Betrieb.", "words": ["这个|zhe4 ge5", "网站|wang3 zhan4", "已经|yi3 jing1", "运营|yun4 ying2", "了|le5", "十|shi2", "年|nian2"]}
+    ],
+    "推行|tui1 xing2": [
+      {"zh": "学校推行了新的考试办法。", "de": "Die Schule hat ein neues Prüfungsverfahren eingeführt.", "words": ["学校|xue2 xiao4", "推行|tui1 xing2", "了|le5", "新|xin1", "的|de5", "考试|kao3 shi4", "办法|ban4 fa3"]}
+    ],
+    "混乱|hun4 luan4": [
+      {"zh": "下大雪那天，交通很混乱。", "de": "An dem Tag mit dem starken Schnee war der Verkehr chaotisch.", "words": ["下|xia4", "大|da4", "雪|xue3", "那|na4", "天|tian1", "交通|jiao1 tong1", "很|hen3", "混乱|hun4 luan4"]}
+    ],
+    "投诉|tou2 su4": [
+      {"zh": "他打电话投诉了那家饭馆。", "de": "Er hat sich telefonisch über das Restaurant beschwert.", "words": ["他|ta1", "打电话|da3 dian4 hua4", "投诉|tou2 su4", "了|le5", "那|na4", "家|jia1", "饭馆|fan4 guan3"]}
+    ],
+    "桥梁|qiao2 liang2": [
+      {"zh": "这座桥梁已经有一百年了。", "de": "Diese Brücke ist schon hundert Jahre alt.", "words": ["这|zhe4", "座|zuo4", "桥梁|qiao2 liang2", "已经|yi3 jing1", "有|you3", "一|yi1", "百|bai3", "年|nian2", "了|le5"]}
+    ],
+    "转|zhuan4": [
+      {"zh": "他在公园里转了一圈。", "de": "Er ist eine Runde durch den Park gegangen.", "words": ["他|ta1", "在|zai4", "公园|gong1 yuan2", "里|li3", "转|zhuan4", "了|le5", "一|yi1", "圈|quan1"]}
+    ],
+    "棕色|zong1 se4": [
+      {"zh": "她穿着一件棕色的大衣。", "de": "Sie trägt einen braunen Mantel.", "words": ["她|ta1", "穿|chuan1", "着|zhe5", "一|yi1", "件|jian4", "棕色|zong1 se4", "的|de5", "大衣|da4 yi1"]}
+    ],
+    "豆腐脑|dou4 fu5 nao3": [
+      {"zh": "我早饭常常吃一碗豆腐脑。", "de": "Zum Frühstück esse ich oft eine Schale Tofupudding.", "words": ["我|wo3", "早饭|zao3 fan4", "常常|chang2 chang2", "吃|chi1", "一|yi1", "碗|wan3", "豆腐脑|dou4 fu5 nao3"]}
     ]
   }
 }
