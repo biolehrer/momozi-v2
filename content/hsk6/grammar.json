@@ -2625,6 +2625,105 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g521",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 445",
+      "title": "Ist eben so: 走了就走了",
+      "summary": "Mit der Form „V 了就 V 了“ nimmt man etwas hin, das geschehen ist oder geschehen wird: „… ist eben …, da ist nichts zu machen.“ Danach folgt fast immer, warum es nicht schlimm ist, oder was man jetzt tut. 丢了就丢了，再买一个吧。 Weg ist weg, kauf eben einen neuen.",
+      "explain": [
+        "Dasselbe Verb steht zweimal, beide Male mit 了: 坏了就坏了 (huài le jiù huài le) „kaputt ist kaputt“, 说错了就说错了 (shuō cuò le jiù shuō cuò le) „versprochen ist versprochen“. Der Satz klingt gelassen und tröstet oft: Man soll sich nicht länger ärgern oder sorgen.",
+        "Der zweite Satzteil sagt, wie es weitergeht: 迟到了就迟到了，节目还是要录 … „zu spät ist zu spät, wir nehmen trotzdem auf“, 走了就走了，一年很快 (zǒu le jiù zǒu le, yì nián hěn kuài) „wer geht, der geht, ein Jahr ist schnell vorbei“. Ohne zweiten Teil kann es abweisend klingen: „Na und?“"
+      ],
+      "patterns": [
+        {
+          "form": "V 了就 V 了，(was nun)",
+          "de": "… ist eben …, (darum / jetzt …)"
+        }
+      ],
+      "examples": [
+        "h6-l129-s29",
+        "h6-l129-s30",
+        "h6-l129-s31",
+        "h6-l129-s33"
+      ],
+      "pitfalls": [
+        "Nicht mit 也好 (Lektion {lektion:h6-g360}) verwechseln: 不去也好 sieht die gute Seite einer Lage, 走了就走了 sagt nur, dass sie nicht zu ändern ist.",
+        "Beide Verben brauchen 了. 走就走 ohne 了 heißt etwas anderes, etwa „wenn du gehen willst, dann geh eben“ (走就走吧)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g520",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 435",
+      "title": "Schon gut: 得了",
+      "summary": "得了 (déle) steht im Gespräch meist am Anfang und beendet etwas: „Schon gut, hör auf!“ oder „Na gut, so machen wir es.“ 得了，别讲了，你的笑话大家都听了三遍了。 Schon gut, hör auf, deine Witze haben alle schon dreimal gehört.",
+      "explain": [
+        "Allein oder als 得了吧 (déle ba) bremst es den anderen: Er soll aufhören zu reden, zu weinen oder zu übertreiben. 得了吧 klingt dabei oft spöttisch: „Ach komm!“ Mit freundlicher Stimme beruhigt es auch: 得了，今天不说难过的事 „gut jetzt, heute reden wir nicht über Trauriges“.",
+        "Am Satzende sagt V/Satz + 就得了 „… und gut ist es, mehr braucht es nicht“: 我吃鸭子就得了 „ich esse einfach meine Ente, und gut ist“. So schlägt man die einfachste Lösung vor: 你给他发个消息就得了 „schick ihm eine Nachricht, das reicht“."
+      ],
+      "patterns": [
+        {
+          "form": "得了，…",
+          "de": "schon gut, hör auf / na gut, …"
+        },
+        {
+          "form": "得了吧",
+          "de": "ach komm (spöttisch)"
+        },
+        {
+          "form": "… 就得了",
+          "de": "…, und gut ist / das reicht"
+        }
+      ],
+      "examples": [
+        "h6-l130-s30",
+        "h6-l130-s31",
+        "h6-l130-s33"
+      ],
+      "pitfalls": [
+        "Hier liest man 得 (dé), nicht de wie in 跑得快 (pǎo de kuài) und nicht děi wie in 得去 (děi qù). In 吃得了 (chīdeliǎo) „schafft man zu essen“ ist es etwas ganz anderes.",
+        "Gegenüber Älteren oder Fremden klingt 得了 schnell grob; es gehört unter Freunde und in die Familie."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g529",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Abschied in alten Gedichten (送别诗)",
+      "summary": "In alten Gedichten nehmen Freunde oft Abschied: Einer zieht in ein fernes Amt, der andere begleitet ihn ein Stück, trinkt noch einen Becher mit ihm und schreibt ein Gedicht. Solche Abschiedsgedichte (送别诗, sòngbié shī) aus der Tang-Zeit lernen Kinder in China in der Schule, und manche Zeilen sagt man bis heute, wenn jemand weggeht.",
+      "explain": [
+        "王维 (Wáng Wéi) bittet seinen Freund: 劝君更尽一杯酒，西出阳关无故人 (quàn jūn gèng jìn yì bēi jiǔ xī chū Yángguān wú gùrén) „Trink noch einen Becher, mein Freund: Westlich vom Yang-Pass kennst du niemanden mehr.“ Im selben Gedicht stehen grüne Weiden. Die Weide, 柳 (liǔ), klingt ähnlich wie 留 (liú) „bleiben“; darum brach man zum Abschied einen Weidenzweig: 折柳 (zhé liǔ).",
+        "王勃 (Wáng Bó) tröstet: 海内存知己，天涯若比邻 (hǎinèi cún zhījǐ tiānyá ruò bǐlín) „Hat man auf der Welt einen wahren Freund, ist selbst das Ende des Himmels wie nebenan.“ 李白 schaut am Turm des Gelben Kranichs, 黄鹤楼 (Huánghè Lóu), dem Segel seines Freundes nach, bis nur noch der große Fluss bleibt: 孤帆远影碧空尽，唯见长江天际流 (gū fān yuǎn yǐng bì kōng jìn wéi jiàn Cháng Jiāng tiānjì liú)."
+      ],
+      "patterns": [
+        {
+          "form": "劝君更尽一杯酒 (quàn jūn gèng jìn yì bēi jiǔ)",
+          "de": "trink noch einen Becher (Wang Wei)"
+        },
+        {
+          "form": "海内存知己，天涯若比邻 (hǎinèi cún zhījǐ tiānyá ruò bǐlín)",
+          "de": "ein wahrer Freund macht die Ferne nah (Wang Bo)"
+        },
+        {
+          "form": "折柳 (zhé liǔ)",
+          "de": "Weidenzweig zum Abschied: 柳 (liǔ) klingt ähnlich wie 留 (liú)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
