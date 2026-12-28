@@ -6569,6 +6569,1450 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv06",
+      "title": "Märchen oder Alltag?",
+      "scene": "Abends in der Küche erzählt Lena, dass Hamburg Märchen will. Xinyi denkt an ihre Kindheit.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv06-01",
+          "who": "xinyi",
+          "zh": "你回来了！饭马上就好。今天的视频会议怎么样？",
+          "words": [
+            "你|ni3",
+            "回来|hui2 lai2",
+            "了|le5",
+            "饭|fan4",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "的|de5",
+            "视频|shi4 pin2",
+            "会议|hui4 yi4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ni3/hui2 lai5/le5 ! fan4/ma3 shang4/jiu4/hao3 . jin1 tian1/de5/shi4 pin2/hui4 yi4/zen3 me5 yang4 ?",
+          "de": "Da bist du ja! Das Essen ist gleich fertig. Wie war die Videositzung heute?",
+          "lit": "Du bist zurückgekommen! Das Essen ist sofort fertig. Wie war die Videokonferenz heute?"
+        },
+        {
+          "id": "h6-cv06-02",
+          "who": "lena",
+          "zh": "别提了。汉堡的编辑看了目录，说她更想要童话。",
+          "words": [
+            "别|bie2",
+            "提|ti2",
+            "了|le5",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "编辑|bian1 ji2",
+            "看|kan4",
+            "了|le5",
+            "目录|mu4 lu4",
+            "说|shuo1",
+            "她|ta1",
+            "更|geng4",
+            "想|xiang3",
+            "要|yao4",
+            "童话|tong2 hua4"
+          ],
+          "spoken": "bie2/ti2/le5 . han4 bao3/de5/bian1 ji2/kan4/le5/mu4 lu4 , shuo1/ta1/geng4/xiang3/yao4/tong2 hua4 .",
+          "de": "Frag nicht. Die Redakteurin in Hamburg hat sich das Inhaltsverzeichnis angesehen und sagt, sie hätte lieber Märchen.",
+          "lit": "Erwähne es nicht. Die Hamburger Redakteurin hat das Inhaltsverzeichnis angeschaut und sagt, sie will lieber Märchen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "很顺利，编辑说什么都不用改。",
+                "words": [
+                  "很|hen3",
+                  "顺利|shun4 li4",
+                  "编辑|bian1 ji2",
+                  "说|shuo1",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "不用|bu2 yong4",
+                  "改|gai3"
+                ],
+                "spoken": "hen3/shun4 li4 , bian1 ji2/shuo1/shen2 me5/dou1/bu2 yong4/gai3 .",
+                "de": "Lief glatt, die Redakteurin sagt, wir müssen gar nichts ändern.",
+                "why": "Die Redakteurin möchte etwas ganz anderes als Lena."
+              },
+              {
+                "zh": "我今天没去，会议改到下个星期了。",
+                "words": [
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "没|mei2",
+                  "去|qu4",
+                  "会议|hui4 yi4",
+                  "改|gai3",
+                  "到|dao4",
+                  "下|xia4",
+                  "个|ge4",
+                  "星期|xing1 qi1",
+                  "了|le5"
+                ],
+                "spoken": "wo3/jin1 tian1/mei2/qu4 , hui4 yi4/gai3/dao4/xia4/ge5/xing1 qi1/le5 .",
+                "de": "Ich war heute nicht da, die Sitzung ist auf nächste Woche verschoben.",
+                "why": "Die Sitzung hat heute Nachmittag stattgefunden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-03",
+          "who": "xinyi",
+          "zh": "童话？你们的书不是讲北京孩子的生活吗？",
+          "words": [
+            "童话|tong2 hua4",
+            "你们|ni3 men5",
+            "的|de5",
+            "书|shu1",
+            "不|bu4",
+            "是|shi4",
+            "讲|jiang3",
+            "北京|bei3 jing1",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "吗|ma5"
+          ],
+          "spoken": "tong2 hua4 ? ni3 men5/de5/shu1/bu2/shi4/jiang2/bei3 jing1/hai2 zi5/de5/sheng1 huo2/ma5 ?",
+          "de": "Märchen? Euer Buch soll doch vom Leben Pekinger Kinder erzählen?",
+          "lit": "Märchen? Erzählt euer Buch nicht vom Leben der Pekinger Kinder?"
+        },
+        {
+          "id": "h6-cv06-04",
+          "who": "lena",
+          "zh": "是啊。可是她说，德国孩子最喜欢会说话的动物和神奇的故事，这样的书最畅销。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "说|shuo1",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "会|hui4",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "动物|dong4 wu4",
+            "和|he2",
+            "神奇|shen2 qi2",
+            "的|de5",
+            "故事|gu4 shi5",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "书|shu1",
+            "最|zui4",
+            "畅销|chang4 xiao1"
+          ],
+          "spoken": "shi4/a5 . ke3 shi4/ta1/shuo1 , de2 guo2/hai2 zi5/zui4/xi3 huan5/hui4/shuo1 hua4/de5/dong4 wu4/he2/shen2 qi2/de5/gu4 shi5 , zhe4 yang4/de5/shu1/zui4/chang4 xiao1 .",
+          "de": "Eben. Aber sie sagt, deutsche Kinder lieben sprechende Tiere und Zaubergeschichten, solche Bücher verkaufen sich am besten.",
+          "lit": "Ja. Aber sie sagt, deutsche Kinder mögen am liebsten Tiere, die sprechen können, und wundersame Geschichten, solche Bücher verkaufen sich am besten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "是啊，所以她想把我们的书改成一本词典。",
+                "words": [
+                  "是|shi4",
+                  "啊|a5",
+                  "所以|suo3 yi3",
+                  "她|ta1",
+                  "想|xiang3",
+                  "把|ba3",
+                  "我们|wo3 men5",
+                  "的|de5",
+                  "书|shu1",
+                  "改|gai3",
+                  "成|cheng2",
+                  "一|yi1",
+                  "本|ben3",
+                  "词典|ci2 dian3"
+                ],
+                "spoken": "shi4/a5 , suo2 yi3/ta1/xiang2/ba2/wo3 men5/de5/shu1/gai3/cheng2/yi4/ben3/ci2 dian3 .",
+                "de": "Ja, deshalb will sie aus unserem Buch ein Wörterbuch machen.",
+                "why": "Von einem Wörterbuch war nicht die Rede, sie will Märchen."
+              },
+              {
+                "zh": "她说德国孩子都不喜欢看书。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "德国|de2 guo2",
+                  "孩子|hai2 zi5",
+                  "都|dou1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "看|kan4",
+                  "书|shu1"
+                ],
+                "spoken": "ta1/shuo1/de2 guo2/hai2 zi5/dou1/bu4/xi3 huan5/kan4/shu1 .",
+                "de": "Sie sagt, deutsche Kinder lesen alle nicht gern.",
+                "why": "Im Gegenteil: Sie weiß genau, was Kinder gern lesen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-05",
+          "who": "xinyi",
+          "zh": "这我能理解。我小时候也特别爱听童话，晚上不听一个故事就不睡觉。",
+          "words": [
+            "这|zhe4",
+            "我|wo3",
+            "能|neng2",
+            "理解|li3 jie3",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "也|ye3",
+            "特别|te4 bie2",
+            "爱|ai4",
+            "听|ting1",
+            "童话|tong2 hua4",
+            "晚上|wan3 shang5",
+            "不|bu4",
+            "听|ting1",
+            "一|yi1",
+            "个|ge4",
+            "故事|gu4 shi5",
+            "就|jiu4",
+            "不|bu4",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "zhe4/wo3/neng2/li2 jie3 . wo2/xiao3 shi2 hou5/ye3/te4 bie2/ai4/ting1/tong2 hua4 , wan3 shang5/bu4/ting1/yi2/ge5/gu4 shi5/jiu4/bu2/shui4 jiao4 .",
+          "de": "Das verstehe ich. Ich habe als Kind auch unglaublich gern Märchen gehört, ohne Geschichte bin ich abends nicht eingeschlafen.",
+          "lit": "Das kann ich verstehen. Als ich klein war, habe ich auch besonders gern Märchen gehört, abends habe ich ohne eine Geschichte nicht geschlafen."
+        },
+        {
+          "id": "h6-cv06-06",
+          "who": "lena",
+          "zh": "真的吗？你小时候最喜欢哪个童话？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "你|ni3",
+            "小时候|xiao3 shi2 hou5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "哪个|na3 ge5",
+            "童话|tong2 hua4"
+          ],
+          "spoken": "zhen1/de5/ma5 ? ni2/xiao3 shi2 hou5/zui4/xi3 huan5/na3 ge5/tong2 hua4 ?",
+          "de": "Wirklich? Welches Märchen mochtest du als Kind am liebsten?",
+          "lit": "Wirklich? Welches Märchen mochtest du als Kind am liebsten?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "真的吗？你小时候在哪个城市上学？",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "吗|ma5",
+                  "你|ni3",
+                  "小时候|xiao3 shi2 hou5",
+                  "在|zai4",
+                  "哪个|na3 ge5",
+                  "城市|cheng2 shi4",
+                  "上学|shang4 xue2"
+                ],
+                "spoken": "zhen1/de5/ma5 ? ni2/xiao3 shi2 hou5/zai4/na3 ge5/cheng2 shi4/shang4 xue2 ?",
+                "de": "Wirklich? In welcher Stadt bist du als Kind zur Schule gegangen?",
+                "why": "Es geht gerade um Märchen, nicht um Xinyis Schule."
+              },
+              {
+                "zh": "真的吗？我小时候从来没听过童话。",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "吗|ma5",
+                  "我|wo3",
+                  "小时候|xiao3 shi2 hou5",
+                  "从来|cong2 lai2",
+                  "没|mei2",
+                  "听|ting1",
+                  "过|guo5",
+                  "童话|tong2 hua4"
+                ],
+                "spoken": "zhen1/de5/ma5 ? wo2/xiao3 shi2 hou5/cong2 lai2/mei2/ting1/guo5/tong2 hua4 .",
+                "de": "Wirklich? Ich habe als Kind nie Märchen gehört.",
+                "why": "Lenas Mutter hat ihr als Kind jeden Abend Geschichten vorgelesen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-07",
+          "who": "xinyi",
+          "zh": "我最喜欢一个狼的故事。那只狼很笨，总想吃小羊，可是每次都被小羊骗了。",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "一|yi1",
+            "个|ge4",
+            "狼|lang2",
+            "的|de5",
+            "故事|gu4 shi5",
+            "那|na4",
+            "只|zhi1",
+            "狼|lang2",
+            "很|hen3",
+            "笨|ben4",
+            "总|zong3",
+            "想|xiang3",
+            "吃|chi1",
+            "小|xiao3",
+            "羊|yang2",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "被|bei4",
+            "小|xiao3",
+            "羊|yang2",
+            "骗|pian4",
+            "了|le5"
+          ],
+          "spoken": "wo3/zui4/xi3 huan5/yi2/ge5/lang2/de5/gu4 shi5 . na4/zhi1/lang2/hen3/ben4 , zong2/xiang3/chi1/xiao3/yang2 , ke3 shi4/mei3/ci4/dou1/bei4/xiao3/yang2/pian4/le5 .",
+          "de": "Am liebsten eine Geschichte über einen Wolf. Der Wolf war dumm, er wollte immer die Schäfchen fressen, aber jedes Mal haben ihn die Schäfchen hereingelegt.",
+          "lit": "Ich mochte am liebsten eine Geschichte von einem Wolf. Der Wolf war dumm, wollte immer die kleinen Schafe fressen, aber jedes Mal wurde er von den kleinen Schafen betrogen."
+        },
+        {
+          "id": "h6-cv06-08",
+          "who": "lena",
+          "zh": "狼？今天编辑也说到了狼，她想要一只狼和三只小猪。",
+          "words": [
+            "狼|lang2",
+            "今天|jin1 tian1",
+            "编辑|bian1 ji2",
+            "也|ye3",
+            "说|shuo1",
+            "到|dao4",
+            "了|le5",
+            "狼|lang2",
+            "她|ta1",
+            "想|xiang3",
+            "要|yao4",
+            "一|yi1",
+            "只|zhi1",
+            "狼|lang2",
+            "和|he2",
+            "三|san1",
+            "只|zhi1",
+            "小|xiao3",
+            "猪|zhu1"
+          ],
+          "spoken": "lang2 ? jin1 tian1/bian1 ji2/ye3/shuo1/dao4/le5/lang2 , ta1/xiang3/yao4/yi4/zhi1/lang2/he2/san1/zhi1/xiao3/zhu1 .",
+          "de": "Ein Wolf? Heute hat die Redakteurin auch von einem Wolf gesprochen: Sie will einen Wolf und drei kleine Schweinchen.",
+          "lit": "Wolf? Heute hat die Redakteurin auch den Wolf erwähnt, sie will einen Wolf und drei kleine Schweine.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "狼？我从来没听说过这种动物。",
+                "words": [
+                  "狼|lang2",
+                  "我|wo3",
+                  "从来|cong2 lai2",
+                  "没|mei2",
+                  "听说|ting1 shuo1",
+                  "过|guo5",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "动物|dong4 wu4"
+                ],
+                "spoken": "lang2 ? wo3/cong2 lai2/mei2/ting1 shuo1/guo5/zhe4/zhong3/dong4 wu4 .",
+                "de": "Ein Wolf? Von so einem Tier habe ich noch nie gehört.",
+                "why": "Natürlich kennt Lena Wölfe, und heute war sogar in der Sitzung von einem die Rede."
+              },
+              {
+                "zh": "狼？那我们明天去动物园看狼吧。",
+                "words": [
+                  "狼|lang2",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "去|qu4",
+                  "动物园|dong4 wu4 yuan2",
+                  "看|kan4",
+                  "狼|lang2",
+                  "吧|ba5"
+                ],
+                "spoken": "lang2 ? na4/wo3 men5/ming2 tian1/qu4/dong4 wu4 yuan2/kan4/lang2/ba5 .",
+                "de": "Ein Wolf? Dann gehen wir morgen in den Zoo und schauen uns Wölfe an.",
+                "why": "Es geht um Geschichten für das Buch, nicht um einen Zoobesuch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-09",
+          "who": "xinyi",
+          "zh": "三只小猪？那个故事德国孩子早就听过了吧？",
+          "words": [
+            "三|san1",
+            "只|zhi1",
+            "小|xiao3",
+            "猪|zhu1",
+            "那个|na4 ge5",
+            "故事|gu4 shi5",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "早|zao3",
+            "就|jiu4",
+            "听|ting1",
+            "过|guo5",
+            "了|le5",
+            "吧|ba5"
+          ],
+          "spoken": "san1/zhi1/xiao3/zhu1 ? na4 ge5/gu4 shi5/de2 guo2/hai2 zi5/zao3/jiu4/ting1/guo5/le5/ba5 ?",
+          "de": "Drei kleine Schweinchen? Die Geschichte kennen deutsche Kinder doch längst, oder?",
+          "lit": "Drei kleine Schweine? Diese Geschichte haben deutsche Kinder doch längst gehört, oder?"
+        },
+        {
+          "id": "h6-cv06-10",
+          "who": "lena",
+          "zh": "我也是这么说的。我想写北京孩子真实的生活：上学、吃早饭、过春节。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "的|de5",
+            "我|wo3",
+            "想|xiang3",
+            "写|xie3",
+            "北京|bei3 jing1",
+            "孩子|hai2 zi5",
+            "真实|zhen1 shi2",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "上学|shang4 xue2",
+            "吃|chi1",
+            "早饭|zao3 fan4",
+            "过|guo4",
+            "春节|chun1 jie2"
+          ],
+          "spoken": "wo2/ye3/shi4/zhe4 me5/shuo1/de5 . wo2/xiang2/xie2/bei3 jing1/hai2 zi5/zhen1 shi2/de5/sheng1 huo2 : shang4 xue2 , chi1/zao3 fan4 , guo4/chun1 jie2 .",
+          "de": "Genau das habe ich auch gesagt. Ich will das echte Leben Pekinger Kinder beschreiben: Schule, Frühstück, Frühlingsfest.",
+          "lit": "Ich habe es auch so gesagt. Ich will das wirkliche Leben Pekinger Kinder schreiben: zur Schule gehen, frühstücken, das Frühlingsfest feiern.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，所以我们决定写三只小猪了。",
+                "words": [
+                  "对|dui4",
+                  "所以|suo3 yi3",
+                  "我们|wo3 men5",
+                  "决定|jue2 ding4",
+                  "写|xie3",
+                  "三|san1",
+                  "只|zhi1",
+                  "小|xiao3",
+                  "猪|zhu1",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , suo2 yi2/wo3 men5/jue2 ding4/xie3/san1/zhi1/xiao3/zhu1/le5 .",
+                "de": "Stimmt, deshalb haben wir beschlossen, über die drei Schweinchen zu schreiben.",
+                "why": "Lena will gerade keine bekannten Märchen, sondern den Alltag in Peking."
+              },
+              {
+                "zh": "我想写一本讲德国生活的书。",
+                "words": [
+                  "我|wo3",
+                  "想|xiang3",
+                  "写|xie3",
+                  "一|yi1",
+                  "本|ben3",
+                  "讲|jiang3",
+                  "德国|de2 guo2",
+                  "生活|sheng1 huo2",
+                  "的|de5",
+                  "书|shu1"
+                ],
+                "spoken": "wo2/xiang2/xie3/yi4/ben2/jiang3/de2 guo2/sheng1 huo2/de5/shu1 .",
+                "de": "Ich will ein Buch über das Leben in Deutschland schreiben.",
+                "why": "Das Buch soll Kindern in Deutschland das Leben in Peking zeigen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-11",
+          "who": "xinyi",
+          "zh": "可是每天上学、吃早饭，情节够有意思吗？孩子们会不会觉得没意思？",
+          "words": [
+            "可是|ke3 shi4",
+            "每|mei3",
+            "天上|tian1 shang4",
+            "学|xue2",
+            "吃|chi1",
+            "早饭|zao3 fan4",
+            "情节|qing2 jie2",
+            "够|gou4",
+            "有意思|you3 yi4 si5",
+            "吗|ma5",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "觉得|jue2 de5",
+            "没意思|mei2 yi4 si5"
+          ],
+          "spoken": "ke3 shi4/mei3/tian1 shang4/xue2 , chi1/zao3 fan4 , qing2 jie2/gou4/you3 yi4 si5/ma5 ? hai2 zi5/men5/hui4/bu5/hui4/jue2 de5/mei2 yi4 si5 ?",
+          "de": "Aber jeden Tag Schule und Frühstück, ist das spannend genug? Finden Kinder das nicht langweilig?",
+          "lit": "Aber jeden Tag zur Schule gehen, frühstücken, ist die Handlung interessant genug? Werden die Kinder es uninteressant finden?"
+        },
+        {
+          "id": "h6-cv06-12",
+          "who": "lena",
+          "zh": "编辑也是这么问的。我觉得一扇门后面就有很多故事，只是要会看。",
+          "words": [
+            "编辑|bian1 ji2",
+            "也|ye3",
+            "是|shi4",
+            "这么|zhe4 me5",
+            "问|wen4",
+            "的|de5",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "一|yi1",
+            "扇|shan4",
+            "门|men2",
+            "后面|hou4 mian4",
+            "就|jiu4",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "故事|gu4 shi5",
+            "只是|zhi3 shi4",
+            "要|yao4",
+            "会|hui4",
+            "看|kan4"
+          ],
+          "spoken": "bian1 ji2/ye3/shi4/zhe4 me5/wen4/de5 . wo3/jue2 de5/yi2/shan4/men2/hou4 mian5/jiu4/you2/hen3/duo1/gu4 shi5 , zhi3 shi4/yao4/hui4/kan4 .",
+          "de": "Das hat die Redakteurin auch gefragt. Ich finde, hinter einer einzigen Tür stecken schon viele Geschichten, man muss nur hinschauen können.",
+          "lit": "Die Redakteurin hat auch so gefragt. Ich finde, hinter einer Tür gibt es schon viele Geschichten, man muss nur sehen können.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "会的，所以我们不写这本书了。",
+                "words": [
+                  "会|hui4",
+                  "的|de5",
+                  "所以|suo3 yi3",
+                  "我们|wo3 men5",
+                  "不|bu4",
+                  "写|xie3",
+                  "这|zhe4",
+                  "本|ben3",
+                  "书|shu1",
+                  "了|le5"
+                ],
+                "spoken": "hui4/de5 , suo2 yi2/wo3 men5/bu4/xie3/zhe4/ben3/shu1/le5 .",
+                "de": "Ja, deshalb schreiben wir das Buch nicht.",
+                "why": "Lena gibt ihre Idee nicht auf, sie verteidigt sie."
+              },
+              {
+                "zh": "没关系，孩子们不看也没关系。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "不|bu4",
+                  "看|kan4",
+                  "也|ye3",
+                  "没关系|mei2 guan1 xi5"
+                ],
+                "spoken": "mei2 guan1 xi5 , hai2 zi5/men5/bu2/kan4/ye3/mei2 guan1 xi5 .",
+                "de": "Macht nichts, wenn die Kinder es nicht lesen.",
+                "why": "Lena will ja gerade, dass Kinder das Buch gern lesen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-13",
+          "who": "xinyi",
+          "zh": "我想起来了，小时候爷爷每天早上送我上学，路上给我买一个包子。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "起来|qi3 lai2",
+            "了|le5",
+            "小时候|xiao3 shi2 hou5",
+            "爷爷|ye2 ye5",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "送|song4",
+            "我|wo3",
+            "上学|shang4 xue2",
+            "路上|lu4 shang5",
+            "给|gei3",
+            "我|wo3",
+            "买|mai3",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wo2/xiang2/qi3 lai5/le5 , xiao3 shi2 hou5/ye2 ye5/mei3/tian1/zao3 shang5/song4/wo3/shang4 xue2 , lu4 shang5/gei2/wo2/mai3/yi2/ge5/bao1 zi5 .",
+          "de": "Da fällt mir ein: Als ich klein war, hat mich Opa jeden Morgen zur Schule gebracht und mir unterwegs ein Baozi gekauft.",
+          "lit": "Mir ist es eingefallen, als ich klein war, brachte Opa mich jeden Morgen zur Schule und kaufte mir unterwegs ein Baozi."
+        },
+        {
+          "id": "h6-cv06-14",
+          "who": "lena",
+          "zh": "你看，这就是一个故事！一个孩子，一个包子，还有一个爷爷。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "一|yi1",
+            "个|ge4",
+            "故事|gu4 shi5",
+            "一|yi1",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "爷爷|ye2 ye5"
+          ],
+          "spoken": "ni3/kan4 , zhe4/jiu4 shi4/yi2/ge5/gu4 shi5 ! yi2/ge5/hai2 zi5 , yi2/ge5/bao1 zi5 , hai2/you3/yi2/ge5/ye2 ye5 .",
+          "de": "Siehst du, das ist schon eine Geschichte! Ein Kind, ein Baozi und ein Opa.",
+          "lit": "Schau, das ist eben eine Geschichte! Ein Kind, ein Baozi, und noch ein Opa.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你看，所以早上不应该吃包子。",
+                "words": [
+                  "你|ni3",
+                  "看|kan4",
+                  "所以|suo3 yi3",
+                  "早上|zao3 shang5",
+                  "不|bu4",
+                  "应该|ying1 gai1",
+                  "吃|chi1",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "ni3/kan4 , suo2 yi2/zao3 shang5/bu4/ying1 gai1/chi1/bao1 zi5 .",
+                "de": "Siehst du, deshalb sollte man morgens keine Baozi essen.",
+                "why": "Lena sieht in der Erinnerung eine Geschichte, kein Problem mit dem Frühstück."
+              },
+              {
+                "zh": "你爷爷现在还送你上学吗？",
+                "words": [
+                  "你|ni3",
+                  "爷爷|ye2 ye5",
+                  "现在|xian4 zai4",
+                  "还|hai2",
+                  "送|song4",
+                  "你|ni3",
+                  "上学|shang4 xue2",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3/ye2 ye5/xian4 zai4/hai2/song4/ni3/shang4 xue2/ma5 ?",
+                "de": "Bringt dich dein Opa heute noch zur Schule?",
+                "why": "Xinyi ist erwachsen und studiert, die Frage ergibt keinen Sinn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-15",
+          "who": "xinyi",
+          "zh": "可是要是包子店里还有一只会说话的猫，我小时候一定更喜欢。那时候我天天看动漫。",
+          "words": [
+            "可是|ke3 shi4",
+            "要是|yao4 shi5",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "里|li3",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "会|hui4",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "猫|mao1",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "一定|yi2 ding4",
+            "更|geng4",
+            "喜欢|xi3 huan5",
+            "那|na4",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "天|tian1",
+            "天|tian1",
+            "看|kan4",
+            "动漫|dong4 man4"
+          ],
+          "spoken": "ke3 shi4/yao4 shi5/bao1 zi5/dian4/li5/hai2/you3/yi4/zhi1/hui4/shuo1 hua4/de5/mao1 , wo2/xiao3 shi2 hou5/yi2 ding4/geng4/xi3 huan5 . na4/shi2 hou5/wo3/tian1/tian1/kan4/dong4 man4 .",
+          "de": "Aber wenn es im Baozi-Laden auch noch eine sprechende Katze gegeben hätte, hätte es mir als Kind bestimmt noch besser gefallen. Damals habe ich jeden Tag Anime geschaut.",
+          "lit": "Aber wenn es im Baozi-Laden noch eine Katze gäbe, die sprechen kann, hätte ich es als Kind bestimmt lieber gemocht. Damals habe ich jeden Tag Anime geschaut."
+        },
+        {
+          "id": "h6-cv06-16",
+          "who": "lena",
+          "zh": "你也看动漫？编辑问，书里能不能有一点儿漫画的感觉。",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "看|kan4",
+            "动漫|dong4 man4",
+            "编辑|bian1 ji2",
+            "问|wen4",
+            "书|shu1",
+            "里|li3",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "漫画|man4 hua4",
+            "的|de5",
+            "感觉|gan3 jue2"
+          ],
+          "spoken": "ni2/ye3/kan4/dong4 man4 ? bian1 ji2/wen4 , shu1/li5/neng2/bu5/neng2/you3/yi4 dian3 r5/man4 hua4/de5/gan3 jue2 .",
+          "de": "Du hast auch Anime geschaut? Die Redakteurin hat gefragt, ob das Buch ein bisschen wie ein Comic wirken könnte.",
+          "lit": "Du hast auch Anime geschaut? Die Redakteurin hat gefragt, ob es im Buch ein bisschen Comic-Gefühl geben kann.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你也看动漫？那你一定不喜欢看书。",
+                "words": [
+                  "你|ni3",
+                  "也|ye3",
+                  "看|kan4",
+                  "动漫|dong4 man4",
+                  "那|na4",
+                  "你|ni3",
+                  "一定|yi2 ding4",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "看|kan4",
+                  "书|shu1"
+                ],
+                "spoken": "ni2/ye3/kan4/dong4 man4 ? na4/ni3/yi2 ding4/bu4/xi3 huan5/kan4/shu1 .",
+                "de": "Du schaust auch Anime? Dann liest du bestimmt nicht gern.",
+                "why": "Xinyi hat gerade erzählt, dass sie als Kind Geschichten geliebt hat."
+              },
+              {
+                "zh": "编辑说，书里一张画也不要。",
+                "words": [
+                  "编辑|bian1 ji2",
+                  "说|shuo1",
+                  "书|shu1",
+                  "里|li3",
+                  "一|yi1",
+                  "张|zhang1",
+                  "画|hua4",
+                  "也|ye3",
+                  "不要|bu2 yao4"
+                ],
+                "spoken": "bian1 ji2/shuo1 , shu1/li5/yi4/zhang1/hua4/ye3/bu2 yao4 .",
+                "de": "Die Redakteurin sagt, im Buch soll kein einziges Bild sein.",
+                "why": "Die Redakteurin wünscht sich sogar etwas Comic-Stil."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-17",
+          "who": "xinyi",
+          "zh": "有一点儿也好。孩子看书，第一是要觉得好玩。",
+          "words": [
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "好|hao3",
+            "孩子|hai2 zi5",
+            "看|kan4",
+            "书|shu1",
+            "第|di4",
+            "一|yi1",
+            "是|shi4",
+            "要|yao4",
+            "觉得|jue2 de5",
+            "好|hao3",
+            "玩|wan2"
+          ],
+          "spoken": "you3/yi4 dian2 r5/ye2/hao3 . hai2 zi5/kan4/shu1 , di4/yi1/shi4/yao4/jue2 de5/hao3/wan2 .",
+          "de": "Ein bisschen davon ist doch gut. Wenn Kinder lesen, muss es vor allem Spaß machen.",
+          "lit": "Ein bisschen haben ist auch gut. Wenn Kinder Bücher lesen, müssen sie es zuerst lustig finden."
+        },
+        {
+          "id": "h6-cv06-18",
+          "who": "lena",
+          "zh": "江主任也说，卖不出去的书，再好也没有用。可是小常说，畅销的书不一定是好书。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "也|ye3",
+            "说|shuo1",
+            "卖|mai4",
+            "不|bu4",
+            "出去|chu1 qu4",
+            "的|de5",
+            "书|shu1",
+            "再|zai4",
+            "好|hao3",
+            "也|ye3",
+            "没有|mei2 you3",
+            "用|yong4",
+            "可是|ke3 shi4",
+            "小|xiao3",
+            "常|chang2",
+            "说|shuo1",
+            "畅销|chang4 xiao1",
+            "的|de5",
+            "书|shu1",
+            "不|bu4",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "好|hao3",
+            "书|shu1"
+          ],
+          "spoken": "jiang1/zhu3 ren4/ye3/shuo1 , mai4/bu4/chu1 qu5/de5/shu1 , zai4/hao2/ye3/mei2 you3/yong4 . ke3 shi4/xiao3/chang2/shuo1 , chang4 xiao1/de5/shu1/bu4/yi2 ding4/shi4/hao3/shu1 .",
+          "de": "Frau Jiang sagt auch: Ein Buch, das sich nicht verkauft, nützt nichts, egal wie gut es ist. Aber Xiao Chang sagt, ein Bestseller ist nicht unbedingt ein gutes Buch.",
+          "lit": "Leiterin Jiang sagt auch, Bücher, die sich nicht verkaufen, sind noch so gut nutzlos. Aber Xiao Chang sagt, Bücher, die sich gut verkaufen, sind nicht unbedingt gute Bücher.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "江主任说，书卖得好不好都没关系。",
+                "words": [
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "说|shuo1",
+                  "书|shu1",
+                  "卖|mai4",
+                  "得|de5",
+                  "好|hao3",
+                  "不|bu4",
+                  "好|hao3",
+                  "都|dou1",
+                  "没关系|mei2 guan1 xi5"
+                ],
+                "spoken": "jiang1/zhu3 ren4/shuo1 , shu1/mai4/de5/hao3/bu5/hao3/dou1/mei2 guan1 xi5 .",
+                "de": "Frau Jiang sagt, ob sich das Buch verkauft, ist egal.",
+                "why": "Frau Jiang hat das Gegenteil gesagt."
+              },
+              {
+                "zh": "小常说，他只看畅销的书。",
+                "words": [
+                  "小|xiao3",
+                  "常|chang2",
+                  "说|shuo1",
+                  "他|ta1",
+                  "只|zhi3",
+                  "看|kan4",
+                  "畅销|chang4 xiao1",
+                  "的|de5",
+                  "书|shu1"
+                ],
+                "spoken": "xiao3/chang2/shuo1 , ta1/zhi3/kan4/chang4 xiao1/de5/shu1 .",
+                "de": "Xiao Chang sagt, er liest nur Bestseller.",
+                "why": "Xiao Chang hat Bestseller eher kritisch gesehen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-19",
+          "who": "xinyi",
+          "zh": "他们说得都有道理。可是你为什么一定要选一个呢？童话和生活，不能放在一起吗？",
+          "words": [
+            "他们|ta1 men5",
+            "说|shuo1",
+            "得|de5",
+            "都|dou1",
+            "有|you3",
+            "道理|dao4 li3",
+            "可是|ke3 shi4",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "选|xuan3",
+            "一|yi1",
+            "个|ge4",
+            "呢|ne5",
+            "童话|tong2 hua4",
+            "和|he2",
+            "生活|sheng1 huo2",
+            "不|bu4",
+            "能|neng2",
+            "放|fang4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "吗|ma5"
+          ],
+          "spoken": "ta1 men5/shuo1/de5/dou1/you3/dao4 li3 . ke3 shi4/ni3/wei4 shen2 me5/yi2 ding4/yao4/xuan3/yi2/ge5/ne5 ? tong2 hua4/he2/sheng1 huo2 , bu4/neng2/fang4/zai4/yi4 qi3/ma5 ?",
+          "de": "Beide haben recht. Aber warum musst du dich unbedingt für eins entscheiden? Kann man Märchen und Alltag nicht zusammenbringen?",
+          "lit": "Was sie sagen, hat alles seinen Grund. Aber warum musst du unbedingt eins auswählen? Märchen und Leben, kann man sie nicht zusammen hinstellen?"
+        },
+        {
+          "id": "h6-cv06-20",
+          "who": "lena",
+          "zh": "放在一起？在同一本书里吗？怎么放？",
+          "words": [
+            "放|fang4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "在|zai4",
+            "同一|tong2 yi1",
+            "本|ben3",
+            "书|shu1",
+            "里|li3",
+            "吗|ma5",
+            "怎么|zen3 me5",
+            "放|fang4"
+          ],
+          "spoken": "fang4/zai4/yi4 qi3 ? zai4/tong2 yi1/ben3/shu1/li5/ma5 ? zen3 me5/fang4 ?",
+          "de": "Zusammenbringen? In ein und demselben Buch? Wie denn?",
+          "lit": "Zusammen hinstellen? In demselben Buch? Wie stellt man sie hin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不行，江主任说这个系列不能有童话。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "说|shuo1",
+                  "这个|zhe4 ge5",
+                  "系列|xi4 lie4",
+                  "不|bu4",
+                  "能|neng2",
+                  "有|you3",
+                  "童话|tong2 hua4"
+                ],
+                "spoken": "bu4 xing2 , jiang1/zhu3 ren4/shuo1/zhe4 ge5/xi4 lie4/bu4/neng2/you3/tong2 hua4 .",
+                "de": "Geht nicht, Frau Jiang sagt, in der Reihe darf es keine Märchen geben.",
+                "why": "Das hat Frau Jiang nicht gesagt, sie will vor allem, dass sich das Buch verkauft."
+              },
+              {
+                "zh": "放在一起？那我们就出两本书吧。",
+                "words": [
+                  "放|fang4",
+                  "在|zai4",
+                  "一起|yi4 qi3",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "就|jiu4",
+                  "出|chu1",
+                  "两|liang3",
+                  "本|ben3",
+                  "书|shu1",
+                  "吧|ba5"
+                ],
+                "spoken": "fang4/zai4/yi4 qi3 ? na4/wo3 men5/jiu4/chu1/liang2/ben3/shu1/ba5 .",
+                "de": "Zusammen? Dann machen wir eben zwei Bücher.",
+                "why": "Xinyi meint gerade ein einziges Buch, in dem beides vorkommt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-21",
+          "who": "xinyi",
+          "zh": "我也不知道，你是负责第一卷的人，你想办法啊。饭好了，先吃吧。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "是|shi4",
+            "负责|fu4 ze2",
+            "第|di4",
+            "一|yi1",
+            "卷|juan4",
+            "的|de5",
+            "人|ren2",
+            "你|ni3",
+            "想|xiang3",
+            "办法|ban4 fa3",
+            "啊|a5",
+            "饭|fan4",
+            "好|hao3",
+            "了|le5",
+            "先|xian1",
+            "吃|chi1",
+            "吧|ba5"
+          ],
+          "spoken": "wo2/ye3/bu4/zhi1 dao4 , ni3/shi4/fu4 ze2/di4/yi1/juan4/de5/ren2 , ni2/xiang3/ban4 fa3/a5 . fan4/hao3/le5 , xian1/chi1/ba5 .",
+          "de": "Weiß ich auch nicht, du bist doch für Band 1 zuständig, lass dir was einfallen. Das Essen ist fertig, lass uns erst essen.",
+          "lit": "Ich weiß es auch nicht, du bist die Person, die für den ersten Band verantwortlich ist, du denkst dir eine Methode aus. Das Essen ist fertig, zuerst essen."
+        },
+        {
+          "id": "h6-cv06-22",
+          "who": "lena",
+          "zh": "好吧。今天晚上我做一个童话一样的梦，说不定明天就有办法了。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "做|zuo4",
+            "一|yi1",
+            "个|ge4",
+            "童话|tong2 hua4",
+            "一样|yi2 yang4",
+            "的|de5",
+            "梦|meng4",
+            "说不定|shuo1 bu5 ding4",
+            "明天|ming2 tian1",
+            "就|jiu4",
+            "有|you3",
+            "办法|ban4 fa3",
+            "了|le5"
+          ],
+          "spoken": "hao3/ba5 . jin1 tian1/wan3 shang5/wo3/zuo4/yi2/ge5/tong2 hua4/yi2 yang4/de5/meng4 , shuo1 bu5 ding4/ming2 tian1/jiu4/you3/ban4 fa3/le5 .",
+          "de": "Na gut. Heute Nacht träume ich ein Märchen, vielleicht habe ich morgen schon eine Idee.",
+          "lit": "Gut. Heute Abend träume ich einen Traum wie ein Märchen, vielleicht gibt es morgen schon eine Methode.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好吧，那我明天就告诉编辑，我们写三只小猪。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "那|na4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "告诉|gao4 su5",
+                  "编辑|bian1 ji2",
+                  "我们|wo3 men5",
+                  "写|xie3",
+                  "三|san1",
+                  "只|zhi1",
+                  "小|xiao3",
+                  "猪|zhu1"
+                ],
+                "spoken": "hao3/ba5 , na4/wo3/ming2 tian1/jiu4/gao4 su5/bian1 ji2 , wo3 men5/xie3/san1/zhi1/xiao3/zhu1 .",
+                "de": "Na gut, dann sage ich der Redakteurin morgen, dass wir über die drei Schweinchen schreiben.",
+                "why": "Lena hat sich noch nicht entschieden, und die drei Schweinchen will sie gerade nicht."
+              },
+              {
+                "zh": "我不饿，我现在就去出版社。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "饿|e4",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "就|jiu4",
+                  "去|qu4",
+                  "出版社|chu1 ban3 she4"
+                ],
+                "spoken": "wo3/bu2/e4 , wo3/xian4 zai4/jiu4/qu4/chu1 ban3 she4 .",
+                "de": "Ich habe keinen Hunger, ich gehe jetzt gleich in den Verlag.",
+                "why": "Es ist Abend und das Essen steht auf dem Tisch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv06-23",
+          "who": "xinyi",
+          "zh": "梦里要是遇到那只笨狼，替我问个好！",
+          "words": [
+            "梦|meng4",
+            "里|li3",
+            "要是|yao4 shi5",
+            "遇到|yu4 dao4",
+            "那|na4",
+            "只|zhi1",
+            "笨|ben4",
+            "狼|lang2",
+            "替|ti4",
+            "我|wo3",
+            "问|wen4",
+            "个|ge4",
+            "好|hao3"
+          ],
+          "spoken": "meng4/li3/yao4 shi5/yu4 dao4/na4/zhi1/ben4/lang2 , ti4/wo3/wen4/ge4/hao3 !",
+          "de": "Wenn dir im Traum der dumme Wolf begegnet, grüß ihn von mir!",
+          "lit": "Wenn du im Traum jenem dummen Wolf begegnest, frag ihn für mich, wie es ihm geht!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h6-cv06-02",
+          "q": {
+            "id": "h6-cv06-q1",
+            "zh": "编辑看了目录以后，说她想要什么？",
+            "words": [
+              "编辑|bian1 ji2",
+              "看|kan4",
+              "了|le5",
+              "目录|mu4 lu4",
+              "以后|yi3 hou4",
+              "说|shuo1",
+              "她|ta1",
+              "想|xiang3",
+              "要|yao4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bian1 ji2/kan4/le5/mu4 lu4/yi3 hou4 , shuo1/ta1/xiang3/yao4/shen2 me5 ?",
+            "de": "Was sagt die Redakteurin, nachdem sie das Inhaltsverzeichnis gelesen hat?"
+          },
+          "options": [
+            {
+              "id": "h6-cv06-q1a",
+              "zh": "她更想要童话。",
+              "words": [
+                "她|ta1",
+                "更|geng4",
+                "想|xiang3",
+                "要|yao4",
+                "童话|tong2 hua4"
+              ],
+              "spoken": "ta1/geng4/xiang3/yao4/tong2 hua4 .",
+              "de": "Sie hätte lieber Märchen."
+            },
+            {
+              "id": "h6-cv06-q1b",
+              "zh": "她想要一本词典。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "要|yao4",
+                "一|yi1",
+                "本|ben3",
+                "词典|ci2 dian3"
+              ],
+              "spoken": "ta1/xiang3/yao4/yi4/ben3/ci2 dian3 .",
+              "de": "Sie will ein Wörterbuch."
+            },
+            {
+              "id": "h6-cv06-q1c",
+              "zh": "她什么都不想改。",
+              "words": [
+                "她|ta1",
+                "什么|shen2 me5",
+                "都|dou1",
+                "不|bu4",
+                "想|xiang3",
+                "改|gai3"
+              ],
+              "spoken": "ta1/shen2 me5/dou1/bu4/xiang2/gai3 .",
+              "de": "Sie will nichts ändern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum mögen deutsche Kinder solche Bücher laut der Redakteurin?",
+          "options": [
+            "Sprechende Tiere und Zaubergeschichten verkaufen sich am besten.",
+            "Sie lernen daraus am meisten Chinesisch.",
+            "Ihre Eltern lesen sie ihnen gern vor."
+          ],
+          "answer": 0,
+          "at": "h6-cv06-04"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv06-05",
+          "at": "h6-cv06-07",
+          "q": {
+            "id": "h6-cv06-q2",
+            "zh": "欣怡小时候最喜欢的故事讲的是什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "小时候|xiao3 shi2 hou5",
+              "最|zui4",
+              "喜欢|xi3 huan5",
+              "的|de5",
+              "故事|gu4 shi5",
+              "讲|jiang3",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/xiao3 shi2 hou5/zui4/xi3 huan5/de5/gu4 shi5/jiang3/de5/shi4/shen2 me5 ?",
+            "de": "Wovon handelte Xinyis Lieblingsgeschichte als Kind?"
+          },
+          "options": [
+            {
+              "id": "h6-cv06-q2a",
+              "zh": "一只笨狼总被小羊骗。",
+              "words": [
+                "一|yi1",
+                "只|zhi1",
+                "笨|ben4",
+                "狼|lang2",
+                "总|zong3",
+                "被|bei4",
+                "小|xiao3",
+                "羊|yang2",
+                "骗|pian4"
+              ],
+              "spoken": "yi4/zhi1/ben4/lang2/zong3/bei4/xiao3/yang2/pian4 .",
+              "de": "Ein dummer Wolf wird immer von den Schäfchen hereingelegt."
+            },
+            {
+              "id": "h6-cv06-q2b",
+              "zh": "三只小猪盖房子。",
+              "words": [
+                "三|san1",
+                "只|zhi1",
+                "小|xiao3",
+                "猪|zhu1",
+                "盖|gai4",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "san1/zhi1/xiao3/zhu1/gai4/fang2 zi5 .",
+              "de": "Drei Schweinchen bauen ein Haus."
+            },
+            {
+              "id": "h6-cv06-q2c",
+              "zh": "一只会说话的猫。",
+              "words": [
+                "一|yi1",
+                "只|zhi1",
+                "会|hui4",
+                "说话|shuo1 hua4",
+                "的|de5",
+                "猫|mao1"
+              ],
+              "spoken": "yi4/zhi1/hui4/shuo1 hua4/de5/mao1 .",
+              "de": "Eine sprechende Katze."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv06-11"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv06-12",
+          "gap": 9,
+          "wrong": [
+            "卷|juan4",
+            "本|ben3"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv06-13",
+          "q": {
+            "id": "h6-cv06-q3",
+            "zh": "欣怡想起了小时候的什么事？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "想|xiang3",
+              "起|qi3",
+              "了|le5",
+              "小时候|xiao3 shi2 hou5",
+              "的|de5",
+              "什么|shen2 me5",
+              "事|shi4"
+            ],
+            "spoken": "xin1 yi2/xiang2/qi3/le5/xiao3 shi2 hou5/de5/shen2 me5/shi4 ?",
+            "de": "Woran erinnert sich Xinyi aus ihrer Kindheit?"
+          },
+          "options": [
+            {
+              "id": "h6-cv06-q3a",
+              "zh": "爷爷送她上学，路上给她买包子。",
+              "words": [
+                "爷爷|ye2 ye5",
+                "送|song4",
+                "她|ta1",
+                "上学|shang4 xue2",
+                "路上|lu4 shang5",
+                "给|gei3",
+                "她|ta1",
+                "买|mai3",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ye2 ye5/song4/ta1/shang4 xue2 , lu4 shang5/gei3/ta1/mai3/bao1 zi5 .",
+              "de": "Opa brachte sie zur Schule und kaufte ihr unterwegs ein Baozi."
+            },
+            {
+              "id": "h6-cv06-q3b",
+              "zh": "她自己在包子店工作。",
+              "words": [
+                "她|ta1",
+                "自己|zi4 ji3",
+                "在|zai4",
+                "包子|bao1 zi5",
+                "店|dian4",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "ta1/zi4 ji3/zai4/bao1 zi5/dian4/gong1 zuo4 .",
+              "de": "Sie arbeitete selbst im Baozi-Laden."
+            },
+            {
+              "id": "h6-cv06-q3c",
+              "zh": "爷爷给她讲狼的故事。",
+              "words": [
+                "爷爷|ye2 ye5",
+                "给|gei3",
+                "她|ta1",
+                "讲|jiang3",
+                "狼|lang2",
+                "的|de5",
+                "故事|gu4 shi5"
+              ],
+              "spoken": "ye2 ye5/gei3/ta1/jiang3/lang2/de5/gu4 shi5 .",
+              "de": "Opa erzählte ihr die Geschichte vom Wolf."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer findet, dass ein Bestseller nicht unbedingt ein gutes Buch ist?",
+          "options": [
+            "Xiao Chang",
+            "Frau Jiang",
+            "Xinyi"
+          ],
+          "answer": 0,
+          "at": "h6-cv06-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv06-17",
+          "at": "h6-cv06-20",
+          "q": {
+            "id": "h6-cv06-q4",
+            "zh": "最后欣怡给丽娜出了什么主意？",
+            "words": [
+              "最后|zui4 hou4",
+              "欣怡|xin1 yi2",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "出|chu1",
+              "了|le5",
+              "什么|shen2 me5",
+              "主意|zhu3 yi5"
+            ],
+            "spoken": "zui4 hou4/xin1 yi2/gei3/li4 na4/chu1/le5/shen2 me5/zhu3 yi5 ?",
+            "de": "Welchen Rat gibt Xinyi Lena am Ende?"
+          },
+          "options": [
+            {
+              "id": "h6-cv06-q4a",
+              "zh": "不一定要选一个，童话和生活可以放在一起。",
+              "words": [
+                "不|bu4",
+                "一定|yi2 ding4",
+                "要|yao4",
+                "选|xuan3",
+                "一|yi1",
+                "个|ge4",
+                "童话|tong2 hua4",
+                "和|he2",
+                "生活|sheng1 huo2",
+                "可以|ke3 yi3",
+                "放|fang4",
+                "在|zai4",
+                "一起|yi4 qi3"
+              ],
+              "spoken": "bu4/yi2 ding4/yao4/xuan3/yi2/ge5 , tong2 hua4/he2/sheng1 huo2/ke2 yi3/fang4/zai4/yi4 qi3 .",
+              "de": "Sie muss sich nicht entscheiden, Märchen und Alltag lassen sich verbinden."
+            },
+            {
+              "id": "h6-cv06-q4b",
+              "zh": "还是写三只小猪。",
+              "words": [
+                "还是|hai2 shi5",
+                "写|xie3",
+                "三|san1",
+                "只|zhi1",
+                "小|xiao3",
+                "猪|zhu1"
+              ],
+              "spoken": "hai2 shi5/xie3/san1/zhi1/xiao3/zhu1 .",
+              "de": "Doch lieber die drei Schweinchen."
+            },
+            {
+              "id": "h6-cv06-q4c",
+              "zh": "不要再写这本书了。",
+              "words": [
+                "不要|bu2 yao4",
+                "再|zai4",
+                "写|xie3",
+                "这|zhe4",
+                "本|ben3",
+                "书|shu1",
+                "了|le5"
+              ],
+              "spoken": "bu2 yao4/zai4/xie3/zhe4/ben3/shu1/le5 .",
+              "de": "Das Buch lieber gar nicht mehr schreiben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv06-04",
+            "h6-cv06-12",
+            "h6-cv06-22"
+          ]
+        },
+        {
+          "q": "Was will Lena heute Nacht tun?",
+          "options": [
+            "Ein Märchen träumen und morgen vielleicht eine Idee haben.",
+            "Noch in den Verlag gehen.",
+            "Der Redakteurin eine Mail schreiben."
+          ],
+          "answer": 0,
+          "at": "h6-cv06-22"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "童话|tong2 hua4",
+            "畅销|chang4 xiao1",
+            "动漫|dong4 man4",
+            "情节|qing2 jie2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

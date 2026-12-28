@@ -5156,6 +5156,1063 @@
       }
     },
     {
+      "id": "h6-st06",
+      "title": "Die blasse Katze",
+      "scene": "Pauls Tochter soll bei Herrn Bai zwischen zwei Katzenbildern wählen.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st06-01",
+          "zh": "星期三放学以后，丽娜带着保罗的女儿去了白老师家。",
+          "words": [
+            "星期|xing1 qi1",
+            "三|san1",
+            "放学|fang4 xue2",
+            "以后|yi3 hou4",
+            "丽娜|li4 na4",
+            "带|dai4",
+            "着|zhe5",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "女儿|nv3 er2",
+            "去|qu4",
+            "了|le5",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "家|jia1"
+          ],
+          "spoken": "xing1 qi1/san1/fang4 xue2/yi3 hou4 , li4 na4/dai4/zhe5/bao3 luo2/de5/nv3 er2/qu4/le5/bai2/lao3 shi1/jia1 .",
+          "de": "Am Mittwoch nach der Schule geht Lena mit Pauls Tochter zu Herrn Bai.",
+          "lit": "Mittwoch nach Schulschluss ist Lena mit Pauls Tochter zu Lehrer Bai nach Hause gegangen."
+        },
+        {
+          "id": "h6-st06-02",
+          "zh": "去年就是她提出书里要有一只猫，所以白老师想听听这位小读者的意见。",
+          "words": [
+            "去年|qu4 nian2",
+            "就是|jiu4 shi4",
+            "她|ta1",
+            "提出|ti2 chu1",
+            "书|shu1",
+            "里|li3",
+            "要|yao4",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "猫|mao1",
+            "所以|suo3 yi3",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "想|xiang3",
+            "听听|ting1 ting5",
+            "这|zhe4",
+            "位|wei4",
+            "小|xiao3",
+            "读者|du2 zhe3",
+            "的|de5",
+            "意见|yi4 jian4"
+          ],
+          "spoken": "qu4 nian2/jiu4 shi4/ta1/ti2 chu1/shu1/li5/yao4/you3/yi4/zhi1/mao1 , suo2 yi3/bai2/lao3 shi1/xiang3/ting1 ting5/zhe4/wei4/xiao3/du2 zhe3/de5/yi4 jian4 .",
+          "de": "Sie war es, die sich schon letztes Jahr eine Katze im Buch gewünscht hat; deshalb möchte Herr Bai hören, was diese junge Leserin meint.",
+          "lit": "Letztes Jahr war gerade sie es, die vorbrachte, im Buch müsse es eine Katze geben, deshalb will Lehrer Bai die Meinung dieser kleinen Leserin hören."
+        },
+        {
+          "id": "h6-st06-03",
+          "zh": "走到门口，她先摸了摸那两只石头狮子，才跟着丽娜进了门。",
+          "words": [
+            "走|zou3",
+            "到|dao4",
+            "门口|men2 kou3",
+            "她|ta1",
+            "先|xian1",
+            "摸|mo1",
+            "了|le5",
+            "摸|mo1",
+            "那|na4",
+            "两|liang3",
+            "只|zhi1",
+            "石头|shi2 tou5",
+            "狮子|shi1 zi5",
+            "才|cai2",
+            "跟|gen1",
+            "着|zhe5",
+            "丽娜|li4 na4",
+            "进|jin4",
+            "了|le5",
+            "门|men2"
+          ],
+          "spoken": "zou3/dao4/men2 kou3 , ta1/xian1/mo1/le5/mo1/na4/liang3/zhi1/shi2 tou5/shi1 zi5 , cai2/gen1/zhe5/li4 na4/jin4/le5/men2 .",
+          "de": "Am Tor streicht sie erst über die beiden Steinlöwen, dann folgt sie Lena hinein.",
+          "lit": "Als sie am Tor ankommt, streichelt sie zuerst die zwei Steinlöwen, erst dann geht sie hinter Lena durchs Tor."
+        },
+        {
+          "id": "h6-st06-04",
+          "para": true,
+          "zh": "书房的桌子上放着两张画，画的是同一只猫，坐在同一扇窗户前面。",
+          "words": [
+            "书房|shu1 fang2",
+            "的|de5",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "放|fang4",
+            "着|zhe5",
+            "两|liang3",
+            "张|zhang1",
+            "画|hua4",
+            "画|hua4",
+            "的|de5",
+            "是|shi4",
+            "同一|tong2 yi1",
+            "只|zhi1",
+            "猫|mao1",
+            "坐|zuo4",
+            "在|zai4",
+            "同一|tong2 yi1",
+            "扇|shan4",
+            "窗户|chuang1 hu5",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "shu1 fang2/de5/zhuo1 zi5/shang5/fang4/zhe5/liang3/zhang1/hua4 , hua4/de5/shi4/tong2 yi1/zhi1/mao1 , zuo4/zai4/tong2 yi1/shan4/chuang1 hu5/qian2 mian5 .",
+          "de": "Auf dem Tisch im Arbeitszimmer liegen zwei Bilder von derselben Katze, die vor demselben Fenster sitzt.",
+          "lit": "Auf dem Tisch des Arbeitszimmers liegen zwei Bilder, gemalt ist dieselbe Katze, die vor demselben Fenster sitzt."
+        },
+        {
+          "id": "h6-st06-05",
+          "zh": "左边那张是昨天晚上的新画，颜色很亮，猫的眼睛是黄色的，非常有精神。",
+          "words": [
+            "左边|zuo3 bian5",
+            "那|na4",
+            "张|zhang1",
+            "是|shi4",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "的|de5",
+            "新|xin1",
+            "画|hua4",
+            "颜色|yan2 se4",
+            "很|hen3",
+            "亮|liang4",
+            "猫|mao1",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "是|shi4",
+            "黄色|huang2 se4",
+            "的|de5",
+            "非常|fei1 chang2",
+            "有|you3",
+            "精神|jing1 shen5"
+          ],
+          "spoken": "zuo3 bian5/na4/zhang1/shi4/zuo2 tian1/wan3 shang5/de5/xin1/hua4 , yan2 se4/hen3/liang4 , mao1/de5/yan3 jing5/shi4/huang2 se4/de5 , fei1 chang2/you3/jing1 shen5 .",
+          "de": "Links liegt das neue Bild von gestern Abend: leuchtende Farben, gelbe Katzenaugen, eine sehr muntere Katze.",
+          "lit": "Das linke ist das neue Bild von gestern Abend, die Farben sind sehr hell, die Augen der Katze sind gelb, sehr lebendig."
+        },
+        {
+          "id": "h6-st06-06",
+          "zh": "右边那张是原来的，颜色很淡，猫看着窗外，好像在想什么事情。",
+          "words": [
+            "右边|you4 bian5",
+            "那|na4",
+            "张|zhang1",
+            "是|shi4",
+            "原来|yuan2 lai2",
+            "的|de5",
+            "颜色|yan2 se4",
+            "很|hen3",
+            "淡|dan4",
+            "猫|mao1",
+            "看|kan4",
+            "着|zhe5",
+            "窗|chuang1",
+            "外|wai4",
+            "好像|hao3 xiang4",
+            "在|zai4",
+            "想|xiang3",
+            "什么|shen2 me5",
+            "事情|shi4 qing5"
+          ],
+          "spoken": "you4 bian5/na4/zhang1/shi4/yuan2 lai2/de5 , yan2 se4/hen3/dan4 , mao1/kan4/zhe5/chuang1/wai4 , hao3 xiang4/zai4/xiang3/shen2 me5/shi4 qing5 .",
+          "de": "Rechts liegt die erste Fassung in zarten Farben: Die Katze schaut aus dem Fenster, als denke sie über etwas nach.",
+          "lit": "Das rechte ist das ursprüngliche, die Farben sind sehr blass, die Katze schaut aus dem Fenster, als ob sie über irgendeine Sache nachdenkt."
+        },
+        {
+          "id": "h6-st06-07",
+          "zh": "白老师请她选一张，放在第一章的开头。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "请|qing3",
+            "她|ta1",
+            "选|xuan3",
+            "一|yi1",
+            "张|zhang1",
+            "放|fang4",
+            "在|zai4",
+            "第|di4",
+            "一|yi1",
+            "章|zhang1",
+            "的|de5",
+            "开头|kai1 tou2"
+          ],
+          "spoken": "bai2/lao3 shi1/qing3/ta1/xuan3/yi4/zhang1 , fang4/zai4/di4/yi1/zhang1/de5/kai1 tou2 .",
+          "de": "Herr Bai bittet sie, eines davon für den Anfang des ersten Kapitels auszuwählen.",
+          "lit": "Lehrer Bai bittet sie, eines auszuwählen, um es an den Anfang des ersten Kapitels zu setzen."
+        },
+        {
+          "id": "h6-st06-08",
+          "zh": "大家都以为她会选颜色亮的那张，因为汉堡的编辑说过，德国孩子喜欢颜色亮的书。",
+          "words": [
+            "大家|da4 jia1",
+            "都|dou1",
+            "以为|yi3 wei2",
+            "她|ta1",
+            "会|hui4",
+            "选|xuan3",
+            "颜色|yan2 se4",
+            "亮|liang4",
+            "的|de5",
+            "那|na4",
+            "张|zhang1",
+            "因为|yin1 wei4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "编辑|bian1 ji2",
+            "说|shuo1",
+            "过|guo5",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "喜欢|xi3 huan5",
+            "颜色|yan2 se4",
+            "亮|liang4",
+            "的|de5",
+            "书|shu1"
+          ],
+          "spoken": "da4 jia1/dou1/yi3 wei2/ta1/hui4/xuan3/yan2 se4/liang4/de5/na4/zhang1 , yin1 wei4/han4 bao3/de5/bian1 ji2/shuo1/guo5 , de2 guo2/hai2 zi5/xi3 huan5/yan2 se4/liang4/de5/shu1 .",
+          "de": "Alle erwarten, dass sie das leuchtende Bild nimmt, denn die Redakteurin in Hamburg hat ja gesagt, deutsche Kinder mögen leuchtende Bücher.",
+          "lit": "Alle glauben, sie wird das mit den hellen Farben wählen, weil die Hamburger Redakteurin gesagt hat, dass deutsche Kinder Bücher mit hellen Farben mögen."
+        },
+        {
+          "id": "h6-st06-09",
+          "para": true,
+          "zh": "可是她看了很久，最后指了指右边那张淡的。",
+          "words": [
+            "可是|ke3 shi4",
+            "她|ta1",
+            "看|kan4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "最后|zui4 hou4",
+            "指|zhi3",
+            "了|le5",
+            "指|zhi3",
+            "右边|you4 bian5",
+            "那|na4",
+            "张|zhang1",
+            "淡|dan4",
+            "的|de5"
+          ],
+          "spoken": "ke3 shi4/ta1/kan4/le5/hen2/jiu3 , zui4 hou4/zhi3/le5/zhi3/you4 bian5/na4/zhang1/dan4/de5 .",
+          "de": "Doch sie schaut lange hin und zeigt am Ende auf das blasse Bild rechts.",
+          "lit": "Aber sie hat sehr lange geschaut und zuletzt auf das blasse rechts gezeigt."
+        },
+        {
+          "id": "h6-st06-10",
+          "zh": "白老师有点儿吃惊，问她为什么。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "有点儿|you3 dian3 r5",
+            "吃惊|chi1 jing1",
+            "问|wen4",
+            "她|ta1",
+            "为什么|wei4 shen2 me5"
+          ],
+          "spoken": "bai2/lao3 shi1/you2 dian3 r5/chi1 jing1 , wen4/ta1/wei4 shen2 me5 .",
+          "de": "Herr Bai ist ein wenig überrascht und fragt sie nach dem Grund.",
+          "lit": "Lehrer Bai ist ein bisschen erstaunt und fragt sie, warum."
+        },
+        {
+          "id": "h6-st06-11",
+          "zh": "她说，亮的那只猫很可爱，可是跟动漫里的猫差不多；淡的那只猫好像已经很老了，什么都懂，像一个爷爷。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "亮|liang4",
+            "的|de5",
+            "那|na4",
+            "只|zhi1",
+            "猫|mao1",
+            "很|hen3",
+            "可爱|ke3 ai4",
+            "可是|ke3 shi4",
+            "跟|gen1",
+            "动漫|dong4 man4",
+            "里|li3",
+            "的|de5",
+            "猫|mao1",
+            "差不多|cha4 bu5 duo1",
+            "淡|dan4",
+            "的|de5",
+            "那|na4",
+            "只|zhi1",
+            "猫|mao1",
+            "好像|hao3 xiang4",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "老|lao3",
+            "了|le5",
+            "什么|shen2 me5",
+            "都|dou1",
+            "懂|dong3",
+            "像|xiang4",
+            "一|yi1",
+            "个|ge4",
+            "爷爷|ye2 ye5"
+          ],
+          "spoken": "ta1/shuo1 , liang4/de5/na4/zhi1/mao1/hen2/ke3 ai4 , ke3 shi4/gen1/dong4 man4/li3/de5/mao1/cha4 bu5 duo1 ; dan4/de5/na4/zhi1/mao1/hao3 xiang4/yi3 jing1/hen2/lao3/le5 , shen2 me5/dou1/dong3 , xiang4/yi2/ge5/ye2 ye5 .",
+          "de": "Sie sagt, die leuchtende Katze sei süß, sehe aber aus wie jede Katze aus einem Anime; die blasse wirke schon sehr alt, als wisse sie alles, wie ein Großvater.",
+          "lit": "Sie sagt, die helle Katze sei sehr niedlich, aber ungefähr wie die Katzen im Anime; die blasse Katze scheine schon sehr alt zu sein, verstehe alles, wie ein Opa."
+        },
+        {
+          "id": "h6-st06-12",
+          "zh": "白老师听了，很久没有说话。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "听|ting1",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "没有|mei2 you3",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "bai2/lao3 shi1/ting1/le5 , hen2/jiu3/mei2 you3/shuo1 hua4 .",
+          "de": "Herr Bai hört zu und sagt lange nichts.",
+          "lit": "Lehrer Bai hat zugehört und lange nicht gesprochen."
+        },
+        {
+          "id": "h6-st06-13",
+          "zh": "后来他从书架上拿下来一张旧照片。照片上是一只灰色的老猫，坐在同一扇窗户前面。",
+          "words": [
+            "后来|hou4 lai2",
+            "他|ta1",
+            "从|cong2",
+            "书架|shu1 jia4",
+            "上|shang4",
+            "拿|na2",
+            "下来|xia4 lai2",
+            "一|yi1",
+            "张|zhang1",
+            "旧|jiu4",
+            "照片|zhao4 pian4",
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "是|shi4",
+            "一|yi1",
+            "只|zhi1",
+            "灰色|hui1 se4",
+            "的|de5",
+            "老|lao3",
+            "猫|mao1",
+            "坐|zuo4",
+            "在|zai4",
+            "同一|tong2 yi1",
+            "扇|shan4",
+            "窗户|chuang1 hu5",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "hou4 lai2/ta1/cong2/shu1 jia4/shang4/na2/xia4 lai5/yi4/zhang1/jiu4/zhao4 pian4 . zhao4 pian4/shang5/shi4/yi4/zhi1/hui1 se4/de5/lao3/mao1 , zuo4/zai4/tong2 yi1/shan4/chuang1 hu5/qian2 mian5 .",
+          "de": "Dann holt er ein altes Foto aus dem Regal. Darauf sitzt eine graue alte Katze vor demselben Fenster.",
+          "lit": "Danach hat er vom Bücherregal ein altes Foto heruntergenommen. Auf dem Foto ist eine graue alte Katze, die vor demselben Fenster sitzt."
+        },
+        {
+          "id": "h6-st06-14",
+          "zh": "这只猫跟他一起生活了二十年，去年冬天死了。那张淡的画，画的就是它。",
+          "words": [
+            "这|zhe4",
+            "只|zhi1",
+            "猫|mao1",
+            "跟|gen1",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "生活|sheng1 huo2",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "年|nian2",
+            "去年|qu4 nian2",
+            "冬天|dong1 tian1",
+            "死|si3",
+            "了|le5",
+            "那|na4",
+            "张|zhang1",
+            "淡|dan4",
+            "的|de5",
+            "画|hua4",
+            "画|hua4",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "它|ta1"
+          ],
+          "spoken": "zhe4/zhi1/mao1/gen1/ta1/yi4 qi3/sheng1 huo2/le5/er4/shi2/nian2 , qu4 nian2/dong1 tian1/si3/le5 . na4/zhang1/dan4/de5/hua4 , hua4/de5/jiu4 shi4/ta1 .",
+          "de": "Diese Katze hat zwanzig Jahre mit ihm gelebt und ist letzten Winter gestorben. Das blasse Bild zeigt genau sie.",
+          "lit": "Diese Katze hat zwanzig Jahre mit ihm zusammen gelebt, letzten Winter ist sie gestorben. Das blasse Bild, was es malt, ist genau sie."
+        },
+        {
+          "id": "h6-st06-15",
+          "para": true,
+          "zh": "女孩子想了想，出了一个主意：书里可以有两只猫。",
+          "words": [
+            "女|nv3",
+            "孩子|hai2 zi5",
+            "想|xiang3",
+            "了|le5",
+            "想|xiang3",
+            "出|chu1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "主意|zhu3 yi5",
+            "书|shu1",
+            "里|li3",
+            "可以|ke3 yi3",
+            "有|you3",
+            "两|liang3",
+            "只|zhi1",
+            "猫|mao1"
+          ],
+          "spoken": "nv3/hai2 zi5/xiang3/le5/xiang3 , chu1/le5/yi2/ge5/zhu3 yi5 : shu1/li5/ke2 yi2/you2/liang3/zhi1/mao1 .",
+          "de": "Das Mädchen überlegt kurz und hat eine Idee: Im Buch könnte es zwei Katzen geben.",
+          "lit": "Das Mädchen hat ein wenig nachgedacht und einen Vorschlag gemacht: Im Buch kann es zwei Katzen geben."
+        },
+        {
+          "id": "h6-st06-16",
+          "zh": "一只是年轻的猫，颜色亮，每天陪着女孩子上学、吃早饭，出现在生活的场景里。",
+          "words": [
+            "一|yi1",
+            "只|zhi1",
+            "是|shi4",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "猫|mao1",
+            "颜色|yan2 se4",
+            "亮|liang4",
+            "每|mei3",
+            "天|tian1",
+            "陪|pei2",
+            "着|zhe5",
+            "女|nv3",
+            "孩子|hai2 zi5",
+            "上学|shang4 xue2",
+            "吃|chi1",
+            "早饭|zao3 fan4",
+            "出现|chu1 xian4",
+            "在|zai4",
+            "生活|sheng1 huo2",
+            "的|de5",
+            "场景|chang3 jing3",
+            "里|li3"
+          ],
+          "spoken": "yi4/zhi1/shi4/nian2 qing1/de5/mao1 , yan2 se4/liang4 , mei3/tian1/pei2/zhe5/nv3/hai2 zi5/shang4 xue2 , chi1/zao3 fan4 , chu1 xian4/zai4/sheng1 huo2/de5/chang2 jing2/li3 .",
+          "de": "Die eine ist eine junge Katze in leuchtenden Farben, die das Mädchen jeden Tag zur Schule und zum Frühstück begleitet und in den Alltagsszenen vorkommt.",
+          "lit": "Eine ist eine junge Katze, die Farben hell, die jeden Tag das Mädchen in die Schule und zum Frühstück begleitet und in den Szenen des Lebens auftaucht."
+        },
+        {
+          "id": "h6-st06-17",
+          "zh": "另一只是老猫，颜色淡，每一章的结尾由它来叙述一个成语故事，就像老人给孩子讲故事一样。",
+          "words": [
+            "另|ling4",
+            "一|yi1",
+            "只|zhi1",
+            "是|shi4",
+            "老|lao3",
+            "猫|mao1",
+            "颜色|yan2 se4",
+            "淡|dan4",
+            "每|mei3",
+            "一|yi1",
+            "章|zhang1",
+            "的|de5",
+            "结尾|jie2 wei3",
+            "由|you2",
+            "它|ta1",
+            "来|lai2",
+            "叙述|xu4 shu4",
+            "一|yi1",
+            "个|ge4",
+            "成语|cheng2 yu3",
+            "故事|gu4 shi5",
+            "就|jiu4",
+            "像|xiang4",
+            "老人|lao3 ren2",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "讲|jiang3",
+            "故事|gu4 shi5",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "ling4/yi4/zhi1/shi4/lao3/mao1 , yan2 se4/dan4 , mei3/yi4/zhang1/de5/jie2 wei3/you2/ta1/lai2/xu4 shu4/yi2/ge5/cheng2 yu3/gu4 shi5 , jiu4/xiang4/lao3 ren2/gei3/hai2 zi5/jiang3/gu4 shi5/yi2 yang4 .",
+          "de": "Die andere ist die alte Katze in zarten Farben; am Ende jedes Kapitels erzählt sie eine Chengyu-Geschichte, so wie alte Leute Kindern Geschichten erzählen.",
+          "lit": "Die andere ist die alte Katze, die Farben blass, am Ende jedes Kapitels erzählt sie eine Chengyu-Geschichte, genauso wie alte Menschen Kindern Geschichten erzählen."
+        },
+        {
+          "id": "h6-st06-18",
+          "zh": "丽娜觉得这个主意太妙了：成语故事的画本来就要淡一点儿，像连环画一样，现在连原因都有了。",
+          "words": [
+            "丽娜|li4 na4",
+            "觉得|jue2 de5",
+            "这个|zhe4 ge5",
+            "主意|zhu3 yi5",
+            "太|tai4",
+            "妙|miao4",
+            "了|le5",
+            "成语|cheng2 yu3",
+            "故事|gu4 shi5",
+            "的|de5",
+            "画|hua4",
+            "本来|ben3 lai2",
+            "就|jiu4",
+            "要|yao4",
+            "淡|dan4",
+            "一点儿|yi4 dian3 r5",
+            "像|xiang4",
+            "连环画|lian2 huan2 hua4",
+            "一样|yi2 yang4",
+            "现在|xian4 zai4",
+            "连|lian2",
+            "原因|yuan2 yin1",
+            "都|dou1",
+            "有|you3",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/jue2 de5/zhe4 ge5/zhu3 yi5/tai4/miao4/le5 : cheng2 yu3/gu4 shi5/de5/hua4/ben3 lai2/jiu4/yao4/dan4/yi4 dian3 r5 , xiang4/lian2 huan2 hua4/yi2 yang4 , xian4 zai4/lian2/yuan2 yin1/dou1/you3/le5 .",
+          "de": "Lena findet die Idee genial: Die Bilder zu den Chengyu sollten ja ohnehin blasser sein, wie in den alten Bildbändchen, und jetzt gibt es sogar einen Grund dafür.",
+          "lit": "Lena findet diese Idee zu großartig: Die Bilder der Chengyu-Geschichten sollten ursprünglich schon ein bisschen blasser sein, wie Bildbändchen, jetzt gibt es sogar einen Grund."
+        },
+        {
+          "id": "h6-st06-19",
+          "zh": "白老师笑了，说他的老猫这下又有事情做了。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "笑|xiao4",
+            "了|le5",
+            "说|shuo1",
+            "他|ta1",
+            "的|de5",
+            "老|lao3",
+            "猫|mao1",
+            "这|zhe4",
+            "下|xia4",
+            "又|you4",
+            "有|you3",
+            "事情|shi4 qing5",
+            "做|zuo4",
+            "了|le5"
+          ],
+          "spoken": "bai2/lao3 shi1/xiao4/le5 , shuo1/ta1/de5/lao3/mao1/zhe4/xia4/you4/you3/shi4 qing5/zuo4/le5 .",
+          "de": "Herr Bai lacht und sagt, jetzt habe seine alte Katze wieder etwas zu tun.",
+          "lit": "Lehrer Bai hat gelacht und gesagt, seine alte Katze habe nun wieder Dinge zu tun."
+        },
+        {
+          "id": "h6-st06-20",
+          "para": true,
+          "zh": "走的时候，白老师把那张淡的画送给了女孩子。",
+          "words": [
+            "走|zou3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "把|ba3",
+            "那|na4",
+            "张|zhang1",
+            "淡|dan4",
+            "的|de5",
+            "画|hua4",
+            "送|song4",
+            "给|gei3",
+            "了|le5",
+            "女|nv3",
+            "孩子|hai2 zi5"
+          ],
+          "spoken": "zou3/de5/shi2 hou5 , bai2/lao3 shi1/ba3/na4/zhang1/dan4/de5/hua4/song4/gei3/le5/nv3/hai2 zi5 .",
+          "de": "Beim Abschied schenkt Herr Bai dem Mädchen das blasse Bild.",
+          "lit": "Beim Gehen hat Lehrer Bai das blasse Bild dem Mädchen geschenkt."
+        },
+        {
+          "id": "h6-st06-21",
+          "zh": "她高兴极了，请白老师在画上给她写几个字。",
+          "words": [
+            "她|ta1",
+            "高兴|gao1 xing4",
+            "极|ji2",
+            "了|le5",
+            "请|qing3",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "在|zai4",
+            "画|hua4",
+            "上|shang4",
+            "给|gei3",
+            "她|ta1",
+            "写|xie3",
+            "几|ji3",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "ta1/gao1 xing4/ji2/le5 , qing3/bai2/lao3 shi1/zai4/hua4/shang4/gei3/ta1/xie2/ji3/ge5/zi4 .",
+          "de": "Sie freut sich riesig und bittet Herrn Bai, ihr ein paar Worte auf das Bild zu schreiben.",
+          "lit": "Sie ist äußerst froh und bittet Lehrer Bai, ihr auf dem Bild ein paar Zeichen zu schreiben."
+        },
+        {
+          "id": "h6-st06-22",
+          "zh": "白老师拿起毛笔，在画的左边书写了三个字：猫老师。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "拿|na2",
+            "起|qi3",
+            "毛笔|mao2 bi3",
+            "在|zai4",
+            "画|hua4",
+            "的|de5",
+            "左边|zuo3 bian5",
+            "书写|shu1 xie3",
+            "了|le5",
+            "三|san1",
+            "个|ge4",
+            "字|zi4",
+            "猫|mao1",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "bai2/lao3 shi1/na2/qi3/mao2 bi3 , zai4/hua4/de5/zuo3 bian5/shu1 xie3/le5/san1/ge5/zi4 : mao1/lao3 shi1 .",
+          "de": "Herr Bai nimmt den Pinsel und schreibt links auf das Bild drei Zeichen: 猫老师, „Katzenlehrer“.",
+          "lit": "Lehrer Bai hat den Pinsel genommen und links auf das Bild drei Zeichen geschrieben: Katzenlehrer."
+        },
+        {
+          "id": "h6-st06-23",
+          "zh": "丽娜的脸马上红了。出版社里的人都在背后这样叫他，原来他早就知道。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "脸|lian3",
+            "马上|ma3 shang4",
+            "红|hong2",
+            "了|le5",
+            "出版社|chu1 ban3 she4",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "在|zai4",
+            "背后|bei4 hou4",
+            "这样|zhe4 yang4",
+            "叫|jiao4",
+            "他|ta1",
+            "原来|yuan2 lai2",
+            "他|ta1",
+            "早|zao3",
+            "就|jiu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "li4 na4/de5/lian2/ma3 shang4/hong2/le5 . chu1 ban3 she4/li3/de5/ren2/dou1/zai4/bei4 hou4/zhe4 yang4/jiao4/ta1 , yuan2 lai2/ta1/zao3/jiu4/zhi1 dao4 .",
+          "de": "Lena wird sofort rot. Im Verlag nennen ihn alle hinter seinem Rücken so, und offenbar weiß er das längst.",
+          "lit": "Lenas Gesicht ist sofort rot geworden. Die Leute im Verlag nennen ihn alle hinter seinem Rücken so, es stellt sich heraus, dass er es längst weiß."
+        },
+        {
+          "id": "h6-st06-24",
+          "zh": "女孩子不知道丽娜为什么脸红，只觉得这个名字好玩极了。",
+          "words": [
+            "女|nv3",
+            "孩子|hai2 zi5",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "丽娜|li4 na4",
+            "为什么|wei4 shen2 me5",
+            "脸|lian3",
+            "红|hong2",
+            "只|zhi3",
+            "觉得|jue2 de5",
+            "这个|zhe4 ge5",
+            "名字|ming2 zi5",
+            "好|hao3",
+            "玩|wan2",
+            "极|ji2",
+            "了|le5"
+          ],
+          "spoken": "nv3/hai2 zi5/bu4/zhi1 dao4/li4 na4/wei4 shen2 me5/lian3/hong2 , zhi3/jue2 de5/zhe4 ge5/ming2 zi5/hao3/wan2/ji2/le5 .",
+          "de": "Das Mädchen weiß nicht, warum Lena rot wird; sie findet den Namen einfach wunderbar lustig.",
+          "lit": "Das Mädchen weiß nicht, warum Lena rot im Gesicht ist, sie findet nur diesen Namen äußerst lustig."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum soll Pauls Tochter mitkommen?",
+          "options": [
+            "Herr Bai möchte hören, was sie als junge Leserin meint.",
+            "Sie soll bei Herrn Bai malen lernen.",
+            "Paul hat am Mittwoch keine Zeit."
+          ],
+          "answer": 0,
+          "at": "h6-st06-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st06-04",
+          "at": "h6-st06-08",
+          "q": {
+            "id": "h6-st06-q1",
+            "zh": "桌子上的两张画有什么不一样？",
+            "words": [
+              "桌子|zhuo1 zi5",
+              "上|shang4",
+              "的|de5",
+              "两|liang3",
+              "张|zhang1",
+              "画|hua4",
+              "有|you3",
+              "什么|shen2 me5",
+              "不|bu4",
+              "一样|yi2 yang4"
+            ],
+            "spoken": "zhuo1 zi5/shang5/de5/liang3/zhang1/hua4/you3/shen2 me5/bu4/yi2 yang4 ?",
+            "de": "Worin unterscheiden sich die beiden Bilder auf dem Tisch?"
+          },
+          "options": [
+            {
+              "id": "h6-st06-q1a",
+              "zh": "一张颜色亮，一张颜色淡。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "颜色|yan2 se4",
+                "亮|liang4",
+                "一|yi1",
+                "张|zhang1",
+                "颜色|yan2 se4",
+                "淡|dan4"
+              ],
+              "spoken": "yi4/zhang1/yan2 se4/liang4 , yi4/zhang1/yan2 se4/dan4 .",
+              "de": "Eines hat leuchtende, eines blasse Farben."
+            },
+            {
+              "id": "h6-st06-q1b",
+              "zh": "一张画的是猫，一张画的是狮子。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "画|hua4",
+                "的|de5",
+                "是|shi4",
+                "猫|mao1",
+                "一|yi1",
+                "张|zhang1",
+                "画|hua4",
+                "的|de5",
+                "是|shi4",
+                "狮子|shi1 zi5"
+              ],
+              "spoken": "yi4/zhang1/hua4/de5/shi4/mao1 , yi4/zhang1/hua4/de5/shi4/shi1 zi5 .",
+              "de": "Eines zeigt eine Katze, eines einen Löwen."
+            },
+            {
+              "id": "h6-st06-q1c",
+              "zh": "一张是白老师画的，一张是女孩子画的。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "是|shi4",
+                "白|bai2",
+                "老师|lao3 shi1",
+                "画|hua4",
+                "的|de5",
+                "一|yi1",
+                "张|zhang1",
+                "是|shi4",
+                "女|nv3",
+                "孩子|hai2 zi5",
+                "画|hua4",
+                "的|de5"
+              ],
+              "spoken": "yi4/zhang1/shi4/bai2/lao3 shi1/hua4/de5 , yi4/zhang1/shi4/nv3/hai2 zi5/hua4/de5 .",
+              "de": "Eines hat Herr Bai gemalt, eines das Mädchen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum erwarten alle, dass sie das leuchtende Bild wählt?",
+          "options": [
+            "Die Redakteurin hat gesagt, deutsche Kinder mögen leuchtende Bücher.",
+            "Das leuchtende Bild ist größer.",
+            "Herr Bai findet es selbst schöner."
+          ],
+          "answer": 0,
+          "at": "h6-st06-08"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st06-09",
+          "at": "h6-st06-11",
+          "q": {
+            "id": "h6-st06-q2",
+            "zh": "她为什么选了颜色淡的那张？",
+            "words": [
+              "她|ta1",
+              "为什么|wei4 shen2 me5",
+              "选|xuan3",
+              "了|le5",
+              "颜色|yan2 se4",
+              "淡|dan4",
+              "的|de5",
+              "那|na4",
+              "张|zhang1"
+            ],
+            "spoken": "ta1/wei4 shen2 me5/xuan3/le5/yan2 se4/dan4/de5/na4/zhang1 ?",
+            "de": "Warum wählt sie das blasse Bild?"
+          },
+          "options": [
+            {
+              "id": "h6-st06-q2a",
+              "zh": "那只猫好像很老了，什么都懂，像一个爷爷。",
+              "words": [
+                "那|na4",
+                "只|zhi1",
+                "猫|mao1",
+                "好像|hao3 xiang4",
+                "很|hen3",
+                "老|lao3",
+                "了|le5",
+                "什么|shen2 me5",
+                "都|dou1",
+                "懂|dong3",
+                "像|xiang4",
+                "一|yi1",
+                "个|ge4",
+                "爷爷|ye2 ye5"
+              ],
+              "spoken": "na4/zhi1/mao1/hao3 xiang4/hen2/lao3/le5 , shen2 me5/dou1/dong3 , xiang4/yi2/ge5/ye2 ye5 .",
+              "de": "Die Katze wirkt alt und weise wie ein Großvater."
+            },
+            {
+              "id": "h6-st06-q2b",
+              "zh": "颜色淡的画比较大。",
+              "words": [
+                "颜色|yan2 se4",
+                "淡|dan4",
+                "的|de5",
+                "画|hua4",
+                "比较|bi3 jiao4",
+                "大|da4"
+              ],
+              "spoken": "yan2 se4/dan4/de5/hua4/bi3 jiao4/da4 .",
+              "de": "Das blasse Bild ist größer."
+            },
+            {
+              "id": "h6-st06-q2c",
+              "zh": "她不喜欢黄色的眼睛。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "黄色|huang2 se4",
+                "的|de5",
+                "眼睛|yan3 jing5"
+              ],
+              "spoken": "ta1/bu4/xi3 huan5/huang2 se4/de5/yan3 jing5 .",
+              "de": "Sie mag keine gelben Augen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-st06-12",
+          "at": "h6-st06-14",
+          "q": {
+            "id": "h6-st06-q3",
+            "zh": "淡的那张画画的是哪只猫？",
+            "words": [
+              "淡|dan4",
+              "的|de5",
+              "那|na4",
+              "张|zhang1",
+              "画|hua4",
+              "画|hua4",
+              "的|de5",
+              "是|shi4",
+              "哪|na3",
+              "只|zhi1",
+              "猫|mao1"
+            ],
+            "spoken": "dan4/de5/na4/zhang1/hua4/hua4/de5/shi4/na3/zhi1/mao1 ?",
+            "de": "Welche Katze zeigt das blasse Bild?"
+          },
+          "options": [
+            {
+              "id": "h6-st06-q3a",
+              "zh": "白老师自己养了二十年的老猫。",
+              "words": [
+                "白|bai2",
+                "老师|lao3 shi1",
+                "自己|zi4 ji3",
+                "养|yang3",
+                "了|le5",
+                "二|er4",
+                "十|shi2",
+                "年|nian2",
+                "的|de5",
+                "老|lao3",
+                "猫|mao1"
+              ],
+              "spoken": "bai2/lao3 shi1/zi4 ji2/yang3/le5/er4/shi2/nian2/de5/lao3/mao1 .",
+              "de": "Herrn Bais eigene alte Katze, die er zwanzig Jahre hatte."
+            },
+            {
+              "id": "h6-st06-q3b",
+              "zh": "保罗家的猫。",
+              "words": [
+                "保罗|bao3 luo2",
+                "家|jia1",
+                "的|de5",
+                "猫|mao1"
+              ],
+              "spoken": "bao3 luo2/jia1/de5/mao1 .",
+              "de": "Die Katze von Pauls Familie."
+            },
+            {
+              "id": "h6-st06-q3c",
+              "zh": "一本连环画里的猫。",
+              "words": [
+                "一|yi1",
+                "本|ben3",
+                "连环画|lian2 huan2 hua4",
+                "里|li3",
+                "的|de5",
+                "猫|mao1"
+              ],
+              "spoken": "yi4/ben3/lian2 huan2 hua4/li3/de5/mao1 .",
+              "de": "Eine Katze aus einem Bildbändchen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st06-17",
+          "gap": 12,
+          "wrong": [
+            "目录|mu4 lu4",
+            "版本|ban3 ben3"
+          ]
+        },
+        {
+          "q": "Was schlägt das Mädchen vor?",
+          "options": [
+            "zwei Katzen: eine junge im Alltag und eine alte, die die Chengyu-Geschichten erzählt",
+            "nur die leuchtende Katze zu nehmen",
+            "statt einer Katze einen Löwen zu malen"
+          ],
+          "answer": 0,
+          "at": "h6-st06-17"
+        },
+        {
+          "q": "Warum findet Lena die Idee genial?",
+          "options": [
+            "Die Chengyu-Bilder sollten ohnehin blass sein, jetzt gibt es einen Grund dafür.",
+            "Herr Bai muss dann weniger malen.",
+            "Die Redakteurin wollte schon immer zwei Katzen."
+          ],
+          "answer": 0,
+          "at": "h6-st06-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st06-20",
+          "at": "h6-st06-22",
+          "q": {
+            "id": "h6-st06-q4",
+            "zh": "白老师在画上写了什么？",
+            "words": [
+              "白|bai2",
+              "老师|lao3 shi1",
+              "在|zai4",
+              "画|hua4",
+              "上|shang4",
+              "写|xie3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bai2/lao3 shi1/zai4/hua4/shang4/xie3/le5/shen2 me5 ?",
+            "de": "Was schreibt Herr Bai auf das Bild?"
+          },
+          "options": [
+            {
+              "id": "h6-st06-q4a",
+              "zh": "猫老师。",
+              "words": [
+                "猫|mao1",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "mao1/lao3 shi1 .",
+              "de": "„Katzenlehrer“."
+            },
+            {
+              "id": "h6-st06-q4b",
+              "zh": "女孩子的名字。",
+              "words": [
+                "女|nv3",
+                "孩子|hai2 zi5",
+                "的|de5",
+                "名字|ming2 zi5"
+              ],
+              "spoken": "nv3/hai2 zi5/de5/ming2 zi5 .",
+              "de": "Den Namen des Mädchens."
+            },
+            {
+              "id": "h6-st06-q4c",
+              "zh": "他的老猫的名字。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "老|lao3",
+                "猫|mao1",
+                "的|de5",
+                "名字|ming2 zi5"
+              ],
+              "spoken": "ta1/de5/lao3/mao1/de5/ming2 zi5 .",
+              "de": "Den Namen seiner alten Katze."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum wird Lena rot?",
+          "options": [
+            "Herr Bai kennt seinen Spitznamen aus dem Verlag offenbar längst.",
+            "Sie hat das Bild fallen lassen.",
+            "Das Mädchen hat ihren Namen falsch geschrieben."
+          ],
+          "answer": 0,
+          "at": "h6-st06-23"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "叙述|xu4 shu4",
+            "结尾|jie2 wei3",
+            "书写|shu1 xie3",
+            "场景|chang3 jing3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
       "id": "h6-st37",
       "title": "Was ist eine Jahresfeier wert?",
       "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
@@ -9319,6 +10376,883 @@
             "产地|chan3 di4",
             "进口|jin4 kou3",
             "质量|zhi4 liang4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-st42",
+      "title": "Eine Mail aus Hamburg",
+      "scene": "Die Redakteurin aus Hamburg antwortet auf die Chengyu-Geschichten und Herrn Bais erste Bilder.",
+      "speakers": {},
+      "form": "nachricht",
+      "sender": {
+        "name": "汉堡的编辑",
+        "de": "die Redakteurin in Hamburg"
+      },
+      "lines": [
+        {
+          "id": "h6-st42-01",
+          "zh": "丽娜，你好！",
+          "words": [
+            "丽娜|li4 na4",
+            "你好|ni3 hao3"
+          ],
+          "spoken": "li4 na4 , ni2 hao3 !",
+          "de": "Hallo Lena,",
+          "lit": "Lena, hallo!"
+        },
+        {
+          "id": "h6-st42-02",
+          "zh": "谢谢你今天上午发来的三张画。白老师画得真好，我一打开就拿给同事们看了。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "上午|shang4 wu3",
+            "发|fa1",
+            "来|lai2",
+            "的|de5",
+            "三|san1",
+            "张|zhang1",
+            "画|hua4",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "画|hua4",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3",
+            "我|wo3",
+            "一|yi1",
+            "打开|da3 kai1",
+            "就|jiu4",
+            "拿|na2",
+            "给|gei3",
+            "同事|tong2 shi4",
+            "们|men5",
+            "看|kan4",
+            "了|le5"
+          ],
+          "spoken": "xie4 xie5/ni3/jin1 tian1/shang4 wu3/fa1/lai2/de5/san1/zhang1/hua4 . bai2/lao3 shi1/hua4/de5/zhen1/hao3 , wo3/yi4/da3 kai1/jiu4/na2/gei3/tong2 shi4/men5/kan4/le5 .",
+          "de": "danke für die drei Bilder, die du mir heute Vormittag geschickt hast. Herr Bai malt wirklich schön; ich habe sie gleich nach dem Öffnen meinen Kolleginnen und Kollegen gezeigt.",
+          "lit": "Danke für die drei Bilder, die du heute Vormittag geschickt hast. Lehrer Bai malt wirklich gut, sobald ich sie geöffnet hatte, habe ich sie den Kollegen zum Anschauen gebracht."
+        },
+        {
+          "id": "h6-st42-03",
+          "para": true,
+          "zh": "先说成语故事。今天早上开会的时候，我给同事们朗读了你们改编的两个故事。",
+          "words": [
+            "先|xian1",
+            "说|shuo1",
+            "成语|cheng2 yu3",
+            "故事|gu4 shi5",
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "开会|kai1 hui4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "给|gei3",
+            "同事|tong2 shi4",
+            "们|men5",
+            "朗读|lang3 du2",
+            "了|le5",
+            "你们|ni3 men5",
+            "改编|gai3 bian1",
+            "的|de5",
+            "两|liang3",
+            "个|ge4",
+            "故事|gu4 shi5"
+          ],
+          "spoken": "xian1/shuo1/cheng2 yu3/gu4 shi5 . jin1 tian1/zao3 shang5/kai1 hui4/de5/shi2 hou5 , wo2/gei3/tong2 shi4/men5/lang3 du2/le5/ni3 men5/gai3 bian1/de5/liang3/ge5/gu4 shi5 .",
+          "de": "Zuerst zu den Chengyu-Geschichten. Heute Morgen in der Sitzung habe ich den Kollegen eure beiden umgeschriebenen Geschichten vorgelesen.",
+          "lit": "Zuerst über die Chengyu-Geschichten. Heute Morgen, als wir eine Sitzung hatten, habe ich den Kollegen die zwei Geschichten vorgelesen, die ihr bearbeitet habt."
+        },
+        {
+          "id": "h6-st42-04",
+          "zh": "画蛇添足的开头先让孩子猜：蛇有没有脚？大家一听就笑了，都说太妙了。",
+          "words": [
+            "画蛇添足|hua4 she2 tian1 zu2",
+            "的|de5",
+            "开头|kai1 tou2",
+            "先|xian1",
+            "让|rang4",
+            "孩子|hai2 zi5",
+            "猜|cai1",
+            "蛇|she2",
+            "有|you3",
+            "没有|mei2 you3",
+            "脚|jiao3",
+            "大家|da4 jia1",
+            "一|yi1",
+            "听|ting1",
+            "就|jiu4",
+            "笑|xiao4",
+            "了|le5",
+            "都|dou1",
+            "说|shuo1",
+            "太|tai4",
+            "妙|miao4",
+            "了|le5"
+          ],
+          "spoken": "hua4 she2 tian1 zu2/de5/kai1 tou2/xian1/rang4/hai2 zi5/cai1 : she2/you3/mei2 you2/jiao3 ? da4 jia1/yi4/ting1/jiu4/xiao4/le5 , dou1/shuo1/tai4/miao4/le5 .",
+          "de": "Bei 画蛇添足 sollen die Kinder am Anfang erst raten: Hat eine Schlange Füße? Alle haben sofort gelacht und gesagt, das sei genial.",
+          "lit": "Der Anfang von „der Schlange Füße malen“ lässt die Kinder zuerst raten: Hat die Schlange Füße oder nicht? Alle haben gelacht, sobald sie es hörten, und alle sagten, das sei zu großartig."
+        },
+        {
+          "id": "h6-st42-05",
+          "zh": "守株待兔的结尾也很好：孩子读完故事，还要想一想，如果自己是那个农民，会怎么做。",
+          "words": [
+            "守株待兔|shou3 zhu1 dai4 tu4",
+            "的|de5",
+            "结尾|jie2 wei3",
+            "也|ye3",
+            "很|hen3",
+            "好|hao3",
+            "孩子|hai2 zi5",
+            "读|du2",
+            "完|wan2",
+            "故事|gu4 shi5",
+            "还|hai2",
+            "要|yao4",
+            "想|xiang3",
+            "一|yi1",
+            "想|xiang3",
+            "如果|ru2 guo3",
+            "自己|zi4 ji3",
+            "是|shi4",
+            "那个|na4 ge5",
+            "农民|nong2 min2",
+            "会|hui4",
+            "怎么|zen3 me5",
+            "做|zuo4"
+          ],
+          "spoken": "shou3 zhu1 dai4 tu4/de5/jie2 wei2/ye2/hen2/hao3 : hai2 zi5/du2/wan2/gu4 shi5 , hai2/yao4/xiang3/yi4/xiang3 , ru2 guo3/zi4 ji3/shi4/na4 ge5/nong2 min2 , hui4/zen3 me5/zuo4 .",
+          "de": "Auch das Ende von 守株待兔 ist sehr gut: Nach der Geschichte sollen die Kinder überlegen, was sie an Stelle des Bauern tun würden.",
+          "lit": "Das Ende von „am Baumstumpf auf Hasen warten“ ist auch sehr gut: Wenn die Kinder die Geschichte zu Ende gelesen haben, sollen sie noch nachdenken, was sie tun würden, wenn sie selbst dieser Bauer wären."
+        },
+        {
+          "id": "h6-st42-06",
+          "zh": "成语的含义用不着讲得太清楚。让孩子自己去想，他们会记得更久。",
+          "words": [
+            "成语|cheng2 yu3",
+            "的|de5",
+            "含义|han2 yi4",
+            "用|yong4",
+            "不|bu4",
+            "着|zhao2",
+            "讲|jiang3",
+            "得|de5",
+            "太|tai4",
+            "清楚|qing1 chu5",
+            "让|rang4",
+            "孩子|hai2 zi5",
+            "自己|zi4 ji3",
+            "去|qu4",
+            "想|xiang3",
+            "他们|ta1 men5",
+            "会|hui4",
+            "记得|ji4 de5",
+            "更|geng4",
+            "久|jiu3"
+          ],
+          "spoken": "cheng2 yu3/de5/han2 yi4/yong4/bu4/zhao2/jiang3/de5/tai4/qing1 chu5 . rang4/hai2 zi5/zi4 ji3/qu4/xiang3 , ta1 men5/hui4/ji4 de5/geng4/jiu3 .",
+          "de": "Die Bedeutung der Chengyu muss man gar nicht so genau erklären. Wenn die Kinder selbst nachdenken, behalten sie sie länger.",
+          "lit": "Die Bedeutung der Chengyu braucht man nicht allzu klar zu erklären. Lass die Kinder selbst nachdenken, dann werden sie sie länger behalten."
+        },
+        {
+          "id": "h6-st42-07",
+          "para": true,
+          "zh": "再说白老师的画。第一张画的是冬天的早上：女孩子在窗台前买包子，她的猫在旁边看着。",
+          "words": [
+            "再说|zai4 shuo1",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "的|de5",
+            "画|hua4",
+            "第|di4",
+            "一|yi1",
+            "张|zhang1",
+            "画|hua4",
+            "的|de5",
+            "是|shi4",
+            "冬天|dong1 tian1",
+            "的|de5",
+            "早上|zao3 shang5",
+            "女|nv3",
+            "孩子|hai2 zi5",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "前|qian2",
+            "买|mai3",
+            "包子|bao1 zi5",
+            "她|ta1",
+            "的|de5",
+            "猫|mao1",
+            "在|zai4",
+            "旁边|pang2 bian1",
+            "看|kan4",
+            "着|zhe5"
+          ],
+          "spoken": "zai4 shuo1/bai2/lao3 shi1/de5/hua4 . di4/yi1/zhang1/hua4/de5/shi4/dong1 tian1/de5/zao3 shang5 : nv3/hai2 zi5/zai4/chuang1 tai2/qian2/mai3/bao1 zi5 , ta1/de5/mao1/zai4/pang2 bian1/kan4/zhe5 .",
+          "de": "Jetzt zu Herrn Bais Bildern. Das erste zeigt einen Wintermorgen: Das Mädchen kauft an einer Fensterbank Baozi, und seine Katze schaut zu.",
+          "lit": "Jetzt über Lehrer Bais Bilder. Was das erste malt, ist ein Wintermorgen: Das Mädchen kauft vor einer Fensterbank Baozi, ihre Katze schaut daneben zu."
+        },
+        {
+          "id": "h6-st42-08",
+          "zh": "这个女孩子画得非常好，又可爱又生动。我相信德国孩子一定会喜欢她。",
+          "words": [
+            "这个|zhe4 ge5",
+            "女|nv3",
+            "孩子|hai2 zi5",
+            "画|hua4",
+            "得|de5",
+            "非常|fei1 chang2",
+            "好|hao3",
+            "又|you4",
+            "可爱|ke3 ai4",
+            "又|you4",
+            "生动|sheng1 dong4",
+            "我|wo3",
+            "相信|xiang1 xin4",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "喜欢|xi3 huan5",
+            "她|ta1"
+          ],
+          "spoken": "zhe4 ge5/nv3/hai2 zi5/hua4/de5/fei1 chang2/hao3 , you4/ke3 ai4/you4/sheng1 dong4 . wo3/xiang1 xin4/de2 guo2/hai2 zi5/yi2 ding4/hui4/xi3 huan5/ta1 .",
+          "de": "Das Mädchen ist sehr gut gemalt, niedlich und lebendig. Ich bin sicher, deutsche Kinder werden es mögen.",
+          "lit": "Dieses Mädchen ist sehr gut gemalt, sowohl niedlich als auch lebendig. Ich glaube, deutsche Kinder werden sie bestimmt mögen."
+        },
+        {
+          "id": "h6-st42-09",
+          "zh": "那只猫也很可爱，可是有点儿没精神，好像还没睡醒。",
+          "words": [
+            "那|na4",
+            "只|zhi1",
+            "猫|mao1",
+            "也|ye3",
+            "很|hen3",
+            "可爱|ke3 ai4",
+            "可是|ke3 shi4",
+            "有点儿|you3 dian3 r5",
+            "没|mei2",
+            "精神|jing1 shen5",
+            "好像|hao3 xiang4",
+            "还|hai2",
+            "没|mei2",
+            "睡|shui4",
+            "醒|xing3"
+          ],
+          "spoken": "na4/zhi1/mao1/ye2/hen2/ke3 ai4 , ke3 shi4/you2 dian3 r5/mei2/jing1 shen5 , hao3 xiang4/hai2/mei2/shui4/xing3 .",
+          "de": "Die Katze ist auch süß, aber ein bisschen matt, als wäre sie noch nicht richtig wach.",
+          "lit": "Diese Katze ist auch sehr niedlich, aber sie ist ein bisschen ohne Energie, als ob sie noch nicht ausgeschlafen wäre."
+        },
+        {
+          "id": "h6-st42-10",
+          "para": true,
+          "zh": "我的问题只有一个：颜色太淡了。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "问题|wen4 ti2",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "个|ge4",
+            "颜色|yan2 se4",
+            "太|tai4",
+            "淡|dan4",
+            "了|le5"
+          ],
+          "spoken": "wo3/de5/wen4 ti2/zhi2 you3/yi2/ge5 : yan2 se4/tai4/dan4/le5 .",
+          "de": "Ich habe nur einen Einwand: Die Farben sind zu blass.",
+          "lit": "Mein Problem gibt es nur eines: Die Farben sind zu blass."
+        },
+        {
+          "id": "h6-st42-11",
+          "zh": "我在大学学过中文，也看过不少中国画。我知道，中国画的颜色本来就比较淡，这也是一种美。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "大学|da4 xue2",
+            "学|xue2",
+            "过|guo5",
+            "中文|zhong1 wen2",
+            "也|ye3",
+            "看|kan4",
+            "过|guo5",
+            "不|bu4",
+            "少|shao3",
+            "中国|zhong1 guo2",
+            "画|hua4",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "中国|zhong1 guo2",
+            "画|hua4",
+            "的|de5",
+            "颜色|yan2 se4",
+            "本来|ben3 lai2",
+            "就|jiu4",
+            "比较|bi3 jiao4",
+            "淡|dan4",
+            "这|zhe4",
+            "也|ye3",
+            "是|shi4",
+            "一|yi1",
+            "种|zhong3",
+            "美|mei3"
+          ],
+          "spoken": "wo3/zai4/da4 xue2/xue2/guo5/zhong1 wen2 , ye3/kan4/guo5/bu4/shao3/zhong1 guo2/hua4 . wo3/zhi1 dao4 , zhong1 guo2/hua4/de5/yan2 se4/ben3 lai2/jiu4/bi3 jiao4/dan4 , zhe4/ye3/shi4/yi4/zhong2/mei3 .",
+          "de": "Ich habe an der Uni Chinesisch studiert und viele chinesische Bilder gesehen. Ich weiß, dass die Farben in der chinesischen Malerei von Natur aus eher zart sind, und auch das hat seine Schönheit.",
+          "lit": "Ich habe an der Universität Chinesisch gelernt und auch nicht wenige chinesische Bilder gesehen. Ich weiß, die Farben chinesischer Bilder sind ursprünglich ziemlich blass, das ist auch eine Art Schönheit."
+        },
+        {
+          "id": "h6-st42-12",
+          "zh": "可是在德国的书店里，少儿书籍的颜色一般都又深又亮，颜色淡的书放在书架上，很难被人看到。",
+          "words": [
+            "可是|ke3 shi4",
+            "在|zai4",
+            "德国|de2 guo2",
+            "的|de5",
+            "书店|shu1 dian4",
+            "里|li3",
+            "少儿|shao4 er2",
+            "书籍|shu1 ji2",
+            "的|de5",
+            "颜色|yan2 se4",
+            "一般|yi4 ban1",
+            "都|dou1",
+            "又|you4",
+            "深|shen1",
+            "又|you4",
+            "亮|liang4",
+            "颜色|yan2 se4",
+            "淡|dan4",
+            "的|de5",
+            "书|shu1",
+            "放|fang4",
+            "在|zai4",
+            "书架|shu1 jia4",
+            "上|shang4",
+            "很|hen3",
+            "难|nan2",
+            "被|bei4",
+            "人|ren2",
+            "看|kan4",
+            "到|dao4"
+          ],
+          "spoken": "ke3 shi4/zai4/de2 guo2/de5/shu1 dian4/li5 , shao4 er2/shu1 ji2/de5/yan2 se4/yi4 ban1/dou1/you4/shen1/you4/liang4 , yan2 se4/dan4/de5/shu1/fang4/zai4/shu1 jia4/shang4 , hen3/nan2/bei4/ren2/kan4/dao4 .",
+          "de": "Aber in deutschen Buchläden haben Kinderbücher meist kräftige, leuchtende Farben; ein blasses Buch fällt im Regal kaum auf.",
+          "lit": "Aber in deutschen Buchläden sind die Farben der Kinderbücher meist sowohl dunkel als auch hell, Bücher mit blassen Farben, die im Regal stehen, werden schwer von Leuten gesehen."
+        },
+        {
+          "id": "h6-st42-13",
+          "zh": "家长给孩子买书，常常先看封面。封面不够吸引人，里面的故事再妙，孩子也看不到。",
+          "words": [
+            "家长|jia1 zhang3",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "买|mai3",
+            "书|shu1",
+            "常常|chang2 chang2",
+            "先|xian1",
+            "看|kan4",
+            "封面|feng1 mian4",
+            "封面|feng1 mian4",
+            "不够|bu2 gou4",
+            "吸引|xi1 yin3",
+            "人|ren2",
+            "里面|li3 mian4",
+            "的|de5",
+            "故事|gu4 shi5",
+            "再|zai4",
+            "妙|miao4",
+            "孩子|hai2 zi5",
+            "也|ye3",
+            "看|kan4",
+            "不|bu4",
+            "到|dao4"
+          ],
+          "spoken": "jia1 zhang2/gei3/hai2 zi5/mai3/shu1 , chang2 chang2/xian1/kan4/feng1 mian4 . feng1 mian4/bu2 gou4/xi1 yin3/ren2 , li3 mian5/de5/gu4 shi5/zai4/miao4 , hai2 zi5/ye3/kan4/bu2/dao4 .",
+          "de": "Eltern schauen beim Bücherkauf oft zuerst auf den Umschlag. Ist er nicht ansprechend genug, bekommen die Kinder die Geschichten nie zu sehen, so genial sie auch sind.",
+          "lit": "Wenn Eltern Kindern Bücher kaufen, sehen sie oft zuerst den Umschlag an. Ist der Umschlag nicht anziehend genug, so sehen die Kinder die Geschichten darin nicht, wie großartig sie auch sind."
+        },
+        {
+          "id": "h6-st42-14",
+          "para": true,
+          "zh": "所以我想请白老师试一试：能不能把女孩子和猫画得深一点儿？",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "想|xiang3",
+            "请|qing3",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "试|shi4",
+            "一|yi1",
+            "试|shi4",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "把|ba3",
+            "女|nv3",
+            "孩子|hai2 zi5",
+            "和|he2",
+            "猫|mao1",
+            "画|hua4",
+            "得|de5",
+            "深|shen1",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "suo2 yi2/wo2/xiang2/qing3/bai2/lao3 shi1/shi4/yi2/shi4 : neng2/bu5/neng2/ba2/nv3/hai2 zi5/he2/mao1/hua4/de5/shen1/yi4 dian3 r5 ?",
+          "de": "Deshalb möchte ich Herrn Bai bitten, etwas auszuprobieren: Könnte er das Mädchen und die Katze in kräftigeren Farben malen?",
+          "lit": "Deshalb möchte ich Lehrer Bai bitten, es zu versuchen: Kann er das Mädchen und die Katze ein bisschen dunkler malen?"
+        },
+        {
+          "id": "h6-st42-15",
+          "zh": "不是要改成动漫或者漫画，只要颜色更亮一些就行。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "要|yao4",
+            "改|gai3",
+            "成|cheng2",
+            "动漫|dong4 man4",
+            "或者|huo4 zhe3",
+            "漫画|man4 hua4",
+            "只要|zhi3 yao4",
+            "颜色|yan2 se4",
+            "更|geng4",
+            "亮|liang4",
+            "一些|yi4 xie1",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "bu2/shi4/yao4/gai3/cheng2/dong4 man4/huo4 zhe3/man4 hua4 , zhi3 yao4/yan2 se4/geng4/liang4/yi4 xie1/jiu4/xing2 .",
+          "de": "Es soll kein Anime und kein Comic daraus werden; es reicht, wenn die Farben etwas leuchtender sind.",
+          "lit": "Es geht nicht darum, es in Anime oder Comic zu ändern; es genügt, wenn die Farben etwas heller sind."
+        },
+        {
+          "id": "h6-st42-16",
+          "zh": "当然，画是白老师的，最后怎么改，还是要听他的意见。",
+          "words": [
+            "当然|dang1 ran2",
+            "画|hua4",
+            "是|shi4",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "的|de5",
+            "最后|zui4 hou4",
+            "怎么|zen3 me5",
+            "改|gai3",
+            "还是|hai2 shi5",
+            "要|yao4",
+            "听|ting1",
+            "他|ta1",
+            "的|de5",
+            "意见|yi4 jian4"
+          ],
+          "spoken": "dang1 ran2 , hua4/shi4/bai2/lao3 shi1/de5 , zui4 hou4/zen3 me5/gai3 , hai2 shi5/yao4/ting1/ta1/de5/yi4 jian4 .",
+          "de": "Natürlich sind es Herrn Bais Bilder; wie sie am Ende geändert werden, entscheidet er.",
+          "lit": "Natürlich gehören die Bilder Lehrer Bai, wie man am Ende ändert, muss man doch auf seine Meinung hören."
+        },
+        {
+          "id": "h6-st42-17",
+          "zh": "我知道这个要求不太容易，请你替我好好跟他说说，也替我谢谢他。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "这个|zhe4 ge5",
+            "要求|yao1 qiu2",
+            "不|bu4",
+            "太|tai4",
+            "容易|rong2 yi4",
+            "请|qing3",
+            "你|ni3",
+            "替|ti4",
+            "我|wo3",
+            "好好|hao3 hao3",
+            "跟|gen1",
+            "他|ta1",
+            "说说|shuo1 shuo5",
+            "也|ye3",
+            "替|ti4",
+            "我|wo3",
+            "谢谢|xie4 xie5",
+            "他|ta1"
+          ],
+          "spoken": "wo3/zhi1 dao4/zhe4 ge5/yao1 qiu2/bu2/tai4/rong2 yi4 , qing2/ni3/ti4/wo2/hao2 hao3/gen1/ta1/shuo1 shuo5 , ye3/ti4/wo3/xie4 xie5/ta1 .",
+          "de": "Ich weiß, dass das keine leichte Bitte ist. Sprich bitte in Ruhe für mich mit ihm und richte ihm meinen Dank aus.",
+          "lit": "Ich weiß, diese Bitte ist nicht sehr leicht, bitte sprich für mich gut mit ihm und danke ihm auch für mich."
+        },
+        {
+          "id": "h6-st42-18",
+          "zh": "等你们的好消息！",
+          "words": [
+            "等|deng3",
+            "你们|ni3 men5",
+            "的|de5",
+            "好|hao3",
+            "消息|xiao1 xi5"
+          ],
+          "spoken": "deng2/ni3 men5/de5/hao3/xiao1 xi5 !",
+          "de": "Ich freue mich auf gute Nachrichten von euch!",
+          "lit": "Ich warte auf eure gute Nachricht!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Lena der Redakteurin heute Vormittag geschickt?",
+          "options": [
+            "drei Bilder von Herrn Bai",
+            "das ganze erste Kapitel",
+            "das Inhaltsverzeichnis von Band 1"
+          ],
+          "answer": 0,
+          "at": "h6-st42-02"
+        },
+        {
+          "q": "Was hat die Redakteurin in der Sitzung mit den beiden Geschichten gemacht?",
+          "options": [
+            "Sie hat sie den Kollegen vorgelesen.",
+            "Sie hat sie ins Deutsche übersetzt.",
+            "Sie hat sie an eine Zeitung geschickt."
+          ],
+          "answer": 0,
+          "at": "h6-st42-03"
+        },
+        {
+          "type": "gap",
+          "line": "h6-st42-04",
+          "gap": 2,
+          "wrong": [
+            "结尾|jie2 wei3",
+            "版本|ban3 ben3"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-st42-04",
+          "q": {
+            "id": "h6-st42-q1",
+            "zh": "同事们听了画蛇添足的开头，觉得怎么样？",
+            "words": [
+              "同事|tong2 shi4",
+              "们|men5",
+              "听|ting1",
+              "了|le5",
+              "画蛇添足|hua4 she2 tian1 zu2",
+              "的|de5",
+              "开头|kai1 tou2",
+              "觉得|jue2 de5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "tong2 shi4/men5/ting1/le5/hua4 she2 tian1 zu2/de5/kai1 tou2 , jue2 de5/zen3 me5 yang4 ?",
+            "de": "Wie fanden die Kollegen den Anfang von 画蛇添足?"
+          },
+          "options": [
+            {
+              "id": "h6-st42-q1a",
+              "zh": "大家都笑了，说这个开头很妙。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "笑|xiao4",
+                "了|le5",
+                "说|shuo1",
+                "这个|zhe4 ge5",
+                "开头|kai1 tou2",
+                "很|hen3",
+                "妙|miao4"
+              ],
+              "spoken": "da4 jia1/dou1/xiao4/le5 , shuo1/zhe4 ge5/kai1 tou2/hen3/miao4 .",
+              "de": "Alle haben gelacht und den Anfang genial gefunden."
+            },
+            {
+              "id": "h6-st42-q1b",
+              "zh": "大家都觉得故事太难了。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "觉得|jue2 de5",
+                "故事|gu4 shi5",
+                "太|tai4",
+                "难|nan2",
+                "了|le5"
+              ],
+              "spoken": "da4 jia1/dou1/jue2 de5/gu4 shi5/tai4/nan2/le5 .",
+              "de": "Alle fanden die Geschichte zu schwer."
+            },
+            {
+              "id": "h6-st42-q1c",
+              "zh": "大家都说蛇应该有脚。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "说|shuo1",
+                "蛇|she2",
+                "应该|ying1 gai1",
+                "有|you3",
+                "脚|jiao3"
+              ],
+              "spoken": "da4 jia1/dou1/shuo1/she2/ying1 gai1/you2/jiao3 .",
+              "de": "Alle sagten, eine Schlange müsse Füße haben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-st42-07",
+          "at": "h6-st42-09",
+          "q": {
+            "id": "h6-st42-q2",
+            "zh": "编辑觉得白老师画的女孩子和猫怎么样？",
+            "words": [
+              "编辑|bian1 ji2",
+              "觉得|jue2 de5",
+              "白|bai2",
+              "老师|lao3 shi1",
+              "画|hua4",
+              "的|de5",
+              "女|nv3",
+              "孩子|hai2 zi5",
+              "和|he2",
+              "猫|mao1",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "bian1 ji2/jue2 de5/bai2/lao3 shi1/hua4/de5/nv3/hai2 zi5/he2/mao1/zen3 me5 yang4 ?",
+            "de": "Wie findet die Redakteurin das Mädchen und die Katze auf Herrn Bais Bild?"
+          },
+          "options": [
+            {
+              "id": "h6-st42-q2a",
+              "zh": "女孩子很生动，猫有点儿没精神。",
+              "words": [
+                "女|nv3",
+                "孩子|hai2 zi5",
+                "很|hen3",
+                "生动|sheng1 dong4",
+                "猫|mao1",
+                "有点儿|you3 dian3 r5",
+                "没|mei2",
+                "精神|jing1 shen5"
+              ],
+              "spoken": "nv3/hai2 zi5/hen3/sheng1 dong4 , mao1/you2 dian3 r5/mei2/jing1 shen5 .",
+              "de": "Das Mädchen ist lebendig, die Katze etwas matt."
+            },
+            {
+              "id": "h6-st42-q2b",
+              "zh": "女孩子太小，猫太大。",
+              "words": [
+                "女|nv3",
+                "孩子|hai2 zi5",
+                "太|tai4",
+                "小|xiao3",
+                "猫|mao1",
+                "太|tai4",
+                "大|da4"
+              ],
+              "spoken": "nv3/hai2 zi5/tai4/xiao3 , mao1/tai4/da4 .",
+              "de": "Das Mädchen ist zu klein, die Katze zu groß."
+            },
+            {
+              "id": "h6-st42-q2c",
+              "zh": "女孩子和猫都像漫画里的人物。",
+              "words": [
+                "女|nv3",
+                "孩子|hai2 zi5",
+                "和|he2",
+                "猫|mao1",
+                "都|dou1",
+                "像|xiang4",
+                "漫画|man4 hua4",
+                "里|li3",
+                "的|de5",
+                "人物|ren2 wu4"
+              ],
+              "spoken": "nv3/hai2 zi5/he2/mao1/dou1/xiang4/man4 hua4/li3/de5/ren2 wu4 .",
+              "de": "Mädchen und Katze sehen aus wie Comicfiguren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welchen einzigen Einwand hat die Redakteurin?",
+          "options": [
+            "Die Farben sind zu blass.",
+            "Es gibt zu wenige Bilder.",
+            "Die Geschichten sind zu lang."
+          ],
+          "answer": 0,
+          "at": "h6-st42-10"
+        },
+        {
+          "q": "Warum ist das in Deutschland ein Problem?",
+          "options": [
+            "Blasse Bücher fallen im Buchladen kaum auf.",
+            "Deutsche Kinder mögen keine Katzen.",
+            "Deutsche Druckereien können keine zarten Farben drucken."
+          ],
+          "answer": 0,
+          "at": "h6-st42-12"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st42-11",
+          "at": "h6-st42-13",
+          "q": {
+            "id": "h6-st42-q3",
+            "zh": "家长给孩子买书的时候，常常先看什么？",
+            "words": [
+              "家长|jia1 zhang3",
+              "给|gei3",
+              "孩子|hai2 zi5",
+              "买|mai3",
+              "书|shu1",
+              "的|de5",
+              "时候|shi2 hou5",
+              "常常|chang2 chang2",
+              "先|xian1",
+              "看|kan4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "jia1 zhang2/gei3/hai2 zi5/mai3/shu1/de5/shi2 hou5 , chang2 chang2/xian1/kan4/shen2 me5 ?",
+            "de": "Worauf schauen Eltern beim Bücherkauf oft zuerst?"
+          },
+          "options": [
+            {
+              "id": "h6-st42-q3a",
+              "zh": "先看封面。",
+              "words": [
+                "先|xian1",
+                "看|kan4",
+                "封面|feng1 mian4"
+              ],
+              "spoken": "xian1/kan4/feng1 mian4 .",
+              "de": "Zuerst auf den Umschlag."
+            },
+            {
+              "id": "h6-st42-q3b",
+              "zh": "先看目录。",
+              "words": [
+                "先|xian1",
+                "看|kan4",
+                "目录|mu4 lu4"
+              ],
+              "spoken": "xian1/kan4/mu4 lu4 .",
+              "de": "Zuerst ins Inhaltsverzeichnis."
+            },
+            {
+              "id": "h6-st42-q3c",
+              "zh": "先看价格。",
+              "words": [
+                "先|xian1",
+                "看|kan4",
+                "价格|jia4 ge2"
+              ],
+              "spoken": "xian1/kan4/jia4 ge2 .",
+              "de": "Zuerst auf den Preis."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Sollen Herrn Bais Bilder wie ein Anime oder ein Comic aussehen?",
+          "options": [
+            "Nein, nur die Farben sollen etwas leuchtender werden.",
+            "Ja, wie ein Anime.",
+            "Ja, und die Katze soll sprechen können."
+          ],
+          "answer": 0,
+          "at": "h6-st42-15"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st42-14",
+          "at": "h6-st42-17",
+          "q": {
+            "id": "h6-st42-q4",
+            "zh": "编辑请丽娜做什么？",
+            "words": [
+              "编辑|bian1 ji2",
+              "请|qing3",
+              "丽娜|li4 na4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bian1 ji2/qing3/li4 na4/zuo4/shen2 me5 ?",
+            "de": "Worum bittet die Redakteurin Lena?"
+          },
+          "options": [
+            {
+              "id": "h6-st42-q4a",
+              "zh": "替她跟白老师好好说说，也替她谢谢白老师。",
+              "words": [
+                "替|ti4",
+                "她|ta1",
+                "跟|gen1",
+                "白|bai2",
+                "老师|lao3 shi1",
+                "好好|hao3 hao3",
+                "说说|shuo1 shuo5",
+                "也|ye3",
+                "替|ti4",
+                "她|ta1",
+                "谢谢|xie4 xie5",
+                "白|bai2",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "ti4/ta1/gen1/bai2/lao3 shi1/hao2 hao3/shuo1 shuo5 , ye3/ti4/ta1/xie4 xie5/bai2/lao3 shi1 .",
+              "de": "Für sie in Ruhe mit Herrn Bai zu sprechen und ihm zu danken."
+            },
+            {
+              "id": "h6-st42-q4b",
+              "zh": "把成语故事都改成童话。",
+              "words": [
+                "把|ba3",
+                "成语|cheng2 yu3",
+                "故事|gu4 shi5",
+                "都|dou1",
+                "改|gai3",
+                "成|cheng2",
+                "童话|tong2 hua4"
+              ],
+              "spoken": "ba3/cheng2 yu3/gu4 shi5/dou1/gai3/cheng2/tong2 hua4 .",
+              "de": "Alle Chengyu-Geschichten in Märchen umzuschreiben."
+            },
+            {
+              "id": "h6-st42-q4c",
+              "zh": "马上把三张画都改好。",
+              "words": [
+                "马上|ma3 shang4",
+                "把|ba3",
+                "三|san1",
+                "张|zhang1",
+                "画|hua4",
+                "都|dou1",
+                "改|gai3",
+                "好|hao3"
+              ],
+              "spoken": "ma3 shang4/ba3/san1/zhang1/hua4/dou1/gai2/hao3 .",
+              "de": "Die drei Bilder sofort selbst zu ändern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "朗读|lang3 du2",
+            "开头|kai1 tou2",
+            "结尾|jie2 wei3",
+            "含义|han2 yi4"
           ]
         }
       ],

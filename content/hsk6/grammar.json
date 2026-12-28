@@ -480,6 +480,69 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g100",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 413",
+      "title": "Zählwörter: 扇 (shàn), 卷 (juàn)",
+      "summary": "Zwei Zählwörter für bestimmte Dinge. 扇 (shàn) zählt Türen, Tore und Fenster, also Dinge, die man auf- und zumacht. 卷 (juàn) zählt die Bände eines Werks oder einer Reihe. 一扇窗 (yí shàn chuāng) „ein Fenster“.",
+      "explain": [
+        "Für Türen und Fenster sagt man im Gespräch auch 个 (gè): 一个窗户. 扇 (shàn) klingt genauer und steht gern in Beschreibungen: 两扇大窗户 (liǎng shàn dà chuānghu) „zwei große Fenster“, 一扇红门 (yí shàn hóng mén) „ein rotes Tor“. Bei einem Tor mit zwei Flügeln zählt 扇 (shàn) die Flügel: 两扇门 (liǎng shàn mén).",
+        "卷 (juàn) zählt Bände: 这套书一共四卷 (zhè tào shū yígòng sì juàn) „die Reihe hat vier Bände“, 第一卷 (dì yī juàn) „Band 1“. Ein einzelnes Buch zählt man weiter mit 本 (běn); 卷 (juàn) sagt, welcher Teil eines größeren Werks gemeint ist. Für etwas Aufgerolltes, etwa 一卷纸 (yì juǎn zhǐ) „eine Rolle Papier“, liest man das Zeichen im dritten Ton: 卷 (juǎn)."
+      ],
+      "patterns": [
+        {
+          "form": "一扇 (yí shàn) + 门 / 窗 / 窗户",
+          "de": "eine Tür, ein Fenster"
+        },
+        {
+          "form": "第 + Zahl + 卷 (juàn)",
+          "de": "Band Nummer …"
+        },
+        {
+          "form": "一共 + Zahl + 卷 (juàn)",
+          "de": "insgesamt … Bände"
+        }
+      ],
+      "examples": [
+        "h6-l27-s29",
+        "h6-l27-s30",
+        "h6-l27-s31"
+      ],
+      "pitfalls": [
+        "卷 (juàn) heißt nicht „Buch“: nicht 我买了一卷书 (wǒ mǎi le yí juàn shū), sondern 我买了一本书 (wǒ mǎi le yì běn shū). 卷 (juàn) steht nur bei Bänden eines Werks, mit Zahl oder 第."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g109",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Chengyu-Geschichten für Kinder (成语故事)",
+      "summary": "Ein 成语 (chéngyǔ) ist eine feste Wendung, meist aus vier Zeichen. Viele stammen aus alten Texten und fassen eine ganze Geschichte in vier Silben. Chinesische Kinder lernen sie früh und oft zuerst als Geschichte: im Bilderbuch, im Zeichentrickfilm oder von den Eltern vor dem Schlafen.",
+      "explain": [
+        "守株待兔 (shǒuzhūdàitù) „am Baumstumpf auf Hasen warten“ stammt aus dem Buch 韩非子 (Hánfēizǐ): Ein Bauer sieht, wie ein Hase gegen einen Baumstumpf rennt und stirbt. Danach wartet er jeden Tag dort, statt sein Feld zu bestellen. Man sagt es über jemanden, der auf Glück wartet, statt etwas zu tun.",
+        "画蛇添足 (huàshétiānzú) „der Schlange Füße malen“ stammt aus dem 战国策 (Zhànguó cè): Wer zuerst eine Schlange malt, bekommt den Wein. Der Schnellste malt noch Füße dazu und verliert, denn eine Schlange hat keine. Man sagt es, wenn jemand etwas durch Unnötiges verdirbt. Früher lasen Kinder solche Geschichten oft als 连环画 (liánhuánhuà): kleine Bildbändchen mit einem Bild und ein paar Zeilen auf jeder Seite."
+      ],
+      "patterns": [
+        {
+          "form": "讲成语故事 (jiǎng chéngyǔ gùshi)",
+          "de": "eine Chengyu-Geschichte erzählen"
+        },
+        {
+          "form": "这个成语出自 … (chūzì)",
+          "de": "dieses Chengyu stammt aus …"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

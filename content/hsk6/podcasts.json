@@ -6864,6 +6864,1338 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc06",
+      "title": "Was wir als Kinder gelesen haben",
+      "scene": "Lena ist zu Gast und spricht mit Xinyi und Haoran über Bücher aus ihrer Kindheit.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc06-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc06-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天的客人大家都认识：丽娜。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "客人|ke4 ren2",
+            "大家|da4 jia1",
+            "都|dou1",
+            "认识|ren4 shi5",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/de5/ke4 ren2/da4 jia1/dou1/ren4 shi5 : li4 na4 .",
+          "de": "Ich bin Haoran. Unseren heutigen Gast kennt ihr alle: Lena.",
+          "lit": "Ich bin Haoran. Den heutigen Gast kennen alle: Lena."
+        },
+        {
+          "id": "h6-pc06-03",
+          "who": "lena",
+          "zh": "大家好！今天我是来做广告的：我们出版社在做一套给德国孩子的中文书。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "是|shi4",
+            "来|lai2",
+            "做|zuo4",
+            "广告|guang3 gao4",
+            "的|de5",
+            "我们|wo3 men5",
+            "出版社|chu1 ban3 she4",
+            "在|zai4",
+            "做|zuo4",
+            "一|yi1",
+            "套|tao4",
+            "给|gei3",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "中文|zhong1 wen2",
+            "书|shu1"
+          ],
+          "spoken": "da4 jia1/hao3 ! jin1 tian1/wo3/shi4/lai2/zuo4/guang3 gao4/de5 : wo3 men5/chu1 ban3 she4/zai4/zuo4/yi2/tao4/gei3/de2 guo2/hai2 zi5/de5/zhong1 wen2/shu1 .",
+          "de": "Hallo zusammen! Heute bin ich zum Werben hier: Unser Verlag macht eine Chinesisch-Buchreihe für Kinder in Deutschland.",
+          "lit": "Hallo alle! Heute bin ich gekommen, um Werbung zu machen: Unser Verlag macht eine Reihe Chinesischbücher für deutsche Kinder."
+        },
+        {
+          "id": "h6-pc06-04",
+          "who": "xinyi",
+          "zh": "这两个星期，她每天晚上都在说这套书。第一卷到底什么时候出来？",
+          "words": [
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "她|ta1",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "在|zai4",
+            "说|shuo1",
+            "这|zhe4",
+            "套|tao4",
+            "书|shu1",
+            "第|di4",
+            "一|yi1",
+            "卷|juan4",
+            "到底|dao4 di3",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "zhe4/liang3/ge5/xing1 qi1 , ta1/mei3/tian1/wan3 shang5/dou1/zai4/shuo1/zhe4/tao4/shu1 . di4/yi1/juan4/dao4 di3/shen2 me5/shi2 hou5/chu1 lai5 ?",
+          "de": "Seit zwei Wochen redet sie jeden Abend von dieser Reihe. Wann kommt Band 1 denn nun heraus?",
+          "lit": "Diese zwei Wochen hat sie jeden Abend von dieser Reihe geredet. Wann kommt der erste Band eigentlich heraus?"
+        },
+        {
+          "id": "h6-pc06-05",
+          "who": "lena",
+          "zh": "昨天刚定下来：第一卷十月在法兰克福的图书展览上发行。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "刚|gang1",
+            "定|ding4",
+            "下来|xia4 lai2",
+            "第|di4",
+            "一|yi1",
+            "卷|juan4",
+            "十|shi2",
+            "月|yue4",
+            "在|zai4",
+            "法兰克福|fa3 lan2 ke4 fu2",
+            "的|de5",
+            "图书|tu2 shu1",
+            "展览|zhan3 lan3",
+            "上|shang4",
+            "发行|fa1 xing2"
+          ],
+          "spoken": "zuo2 tian1/gang1/ding4/xia4 lai5 : di4/yi1/juan4/shi2/yue4/zai4/fa3 lan2 ke4 fu2/de5/tu2 shu1/zhan2 lan3/shang4/fa1 xing2 .",
+          "de": "Seit gestern steht es fest: Band 1 erscheint im Oktober auf der Buchmesse in Frankfurt.",
+          "lit": "Gestern wurde es gerade festgelegt: Der erste Band wird im Oktober auf der Buchausstellung in Frankfurt herausgegeben."
+        },
+        {
+          "id": "h6-pc06-06",
+          "who": "haoran",
+          "zh": "太好了！那我们今天就聊一聊：我们小时候都看过什么书？我先说，我小时候最爱看连环画。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "那|na4",
+            "我们|wo3 men5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "聊|liao2",
+            "一|yi1",
+            "聊|liao2",
+            "我们|wo3 men5",
+            "小时候|xiao3 shi2 hou5",
+            "都|dou1",
+            "看|kan4",
+            "过|guo5",
+            "什么|shen2 me5",
+            "书|shu1",
+            "我|wo3",
+            "先|xian1",
+            "说|shuo1",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "最|zui4",
+            "爱|ai4",
+            "看|kan4",
+            "连环画|lian2 huan2 hua4"
+          ],
+          "spoken": "tai4/hao3/le5 ! na4/wo3 men5/jin1 tian1/jiu4/liao2/yi4/liao2 : wo3 men5/xiao3 shi2 hou5/dou1/kan4/guo5/shen2 me5/shu1 ? wo3/xian1/shuo1 , wo2/xiao3 shi2 hou5/zui4/ai4/kan4/lian2 huan2 hua4 .",
+          "de": "Super! Dann reden wir heute darüber, was wir als Kinder gelesen haben. Ich fange an: Als Kind habe ich am liebsten Bildbändchen gelesen.",
+          "lit": "Zu gut! Dann plaudern wir heute ein bisschen: Was für Bücher haben wir als Kinder gelesen? Ich sage zuerst, als Kind habe ich am liebsten Bildbändchen gelesen."
+        },
+        {
+          "id": "h6-pc06-07",
+          "who": "haoran",
+          "zh": "我爸爸小时候买了很多连环画，装满了一个大箱子，一直放在家里的床底下，后来都给了我。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "小时候|xiao3 shi2 hou5",
+            "买|mai3",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "连环画|lian2 huan2 hua4",
+            "装|zhuang1",
+            "满|man3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "箱子|xiang1 zi5",
+            "一直|yi4 zhi2",
+            "放|fang4",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "床|chuang2",
+            "底下|di3 xia5",
+            "后来|hou4 lai2",
+            "都|dou1",
+            "给|gei3",
+            "了|le5",
+            "我|wo3"
+          ],
+          "spoken": "wo3/ba4 ba5/xiao3 shi2 hou5/mai3/le5/hen3/duo1/lian2 huan2 hua4 , zhuang1/man3/le5/yi2/ge5/da4/xiang1 zi5 , yi4 zhi2/fang4/zai4/jia1/li5/de5/chuang2/di3 xia5 , hou4 lai2/dou1/gei3/le5/wo3 .",
+          "de": "Mein Vater hat als Kind so viele Bildbändchen gekauft, dass sie eine große Kiste füllten; die stand immer zu Hause unter dem Bett, und später bekam ich sie alle.",
+          "lit": "Mein Papa hat als Kind viele Bildbändchen gekauft, sie füllten eine große Kiste, die die ganze Zeit zu Hause unter dem Bett stand, später hat er sie alle mir gegeben."
+        },
+        {
+          "id": "h6-pc06-08",
+          "who": "lena",
+          "zh": "连环画我这个星期才第一次见到，在白老师家。",
+          "words": [
+            "连环画|lian2 huan2 hua4",
+            "我|wo3",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "才|cai2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "见|jian4",
+            "到|dao4",
+            "在|zai4",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "家|jia1"
+          ],
+          "spoken": "lian2 huan2 hua4/wo3/zhe4 ge5/xing1 qi1/cai2/di4/yi1/ci4/jian4/dao4 , zai4/bai2/lao3 shi1/jia1 .",
+          "de": "Bildbändchen habe ich diese Woche zum ersten Mal gesehen, bei Herrn Bai.",
+          "lit": "Bildbändchen habe ich erst diese Woche zum ersten Mal gesehen, bei Lehrer Bai zu Hause."
+        },
+        {
+          "id": "h6-pc06-09",
+          "who": "haoran",
+          "zh": "就是很小的书，每一页一幅画，下面有几行字，有点儿像现在的漫画。",
+          "words": [
+            "就是|jiu4 shi4",
+            "很|hen3",
+            "小|xiao3",
+            "的|de5",
+            "书|shu1",
+            "每|mei3",
+            "一|yi1",
+            "页|ye4",
+            "一|yi1",
+            "幅|fu2",
+            "画|hua4",
+            "下面|xia4 mian4",
+            "有|you3",
+            "几|ji3",
+            "行|hang2",
+            "字|zi4",
+            "有点儿|you3 dian3 r5",
+            "像|xiang4",
+            "现在|xian4 zai4",
+            "的|de5",
+            "漫画|man4 hua4"
+          ],
+          "spoken": "jiu4 shi4/hen2/xiao3/de5/shu1 , mei3/yi2/ye4/yi4/fu2/hua4 , xia4 mian5/you2/ji3/hang2/zi4 , you2 dian3 r5/xiang4/xian4 zai4/de5/man4 hua4 .",
+          "de": "Das sind ganz kleine Bücher: auf jeder Seite ein Bild und darunter ein paar Zeilen Text, ein bisschen wie die heutigen Comics.",
+          "lit": "Es sind sehr kleine Bücher, jede Seite ein Bild, darunter gibt es ein paar Zeilen Schrift, ein bisschen wie die heutigen Comics."
+        },
+        {
+          "id": "h6-pc06-10",
+          "who": "xinyi",
+          "zh": "不过连环画大多是黑白的，故事也常常来自历史和成语。",
+          "words": [
+            "不过|bu2 guo4",
+            "连环画|lian2 huan2 hua4",
+            "大多|da4 duo1",
+            "是|shi4",
+            "黑|hei1",
+            "白|bai2",
+            "的|de5",
+            "故事|gu4 shi5",
+            "也|ye3",
+            "常常|chang2 chang2",
+            "来自|lai2 zi4",
+            "历史|li4 shi3",
+            "和|he2",
+            "成语|cheng2 yu3"
+          ],
+          "spoken": "bu2 guo4/lian2 huan2 hua4/da4 duo1/shi4/hei1/bai2/de5 , gu4 shi5/ye3/chang2 chang2/lai2 zi4/li4 shi3/he2/cheng2 yu3 .",
+          "de": "Allerdings sind Bildbändchen meistens schwarz-weiß, und die Geschichten stammen oft aus der Geschichte oder aus Chengyu.",
+          "lit": "Aber Bildbändchen sind meistens schwarz-weiß, die Geschichten kommen auch oft aus der Geschichte und aus Chengyu."
+        },
+        {
+          "id": "h6-pc06-11",
+          "who": "lena",
+          "zh": "白老师说，他也是看连环画长大的。所以我们书里的成语故事，就画成连环画的样子。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "他|ta1",
+            "也|ye3",
+            "是|shi4",
+            "看|kan4",
+            "连环画|lian2 huan2 hua4",
+            "长|zhang3",
+            "大|da4",
+            "的|de5",
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "书|shu1",
+            "里|li3",
+            "的|de5",
+            "成语|cheng2 yu3",
+            "故事|gu4 shi5",
+            "就|jiu4",
+            "画|hua4",
+            "成|cheng2",
+            "连环画|lian2 huan2 hua4",
+            "的|de5",
+            "样子|yang4 zi5"
+          ],
+          "spoken": "bai2/lao3 shi1/shuo1 , ta1/ye3/shi4/kan4/lian2 huan2 hua4/zhang3/da4/de5 . suo2 yi2/wo3 men5/shu1/li5/de5/cheng2 yu3/gu4 shi5 , jiu4/hua4/cheng2/lian2 huan2 hua4/de5/yang4 zi5 .",
+          "de": "Herr Bai sagt, er sei auch mit Bildbändchen aufgewachsen. Deshalb malen wir die Chengyu-Geschichten in unserem Buch wie Bildbändchen.",
+          "lit": "Lehrer Bai sagt, er sei auch mit dem Lesen von Bildbändchen groß geworden. Deshalb malen wir die Chengyu-Geschichten in unserem Buch so wie Bildbändchen."
+        },
+        {
+          "id": "h6-pc06-12",
+          "who": "haoran",
+          "zh": "好主意！那个箱子里有一套讲古代故事的，一共六十册，我从第一册看到最后一册，看了三遍。",
+          "words": [
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "那个|na4 ge5",
+            "箱子|xiang1 zi5",
+            "里|li3",
+            "有|you3",
+            "一|yi1",
+            "套|tao4",
+            "讲|jiang3",
+            "古代|gu3 dai4",
+            "故事|gu4 shi5",
+            "的|de5",
+            "一共|yi2 gong4",
+            "六|liu4",
+            "十|shi2",
+            "册|ce4",
+            "我|wo3",
+            "从|cong2",
+            "第|di4",
+            "一|yi1",
+            "册|ce4",
+            "看|kan4",
+            "到|dao4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "册|ce4",
+            "看|kan4",
+            "了|le5",
+            "三|san1",
+            "遍|bian4"
+          ],
+          "spoken": "hao2/zhu3 yi5 ! na4 ge5/xiang1 zi5/li2/you3/yi2/tao4/jiang2/gu3 dai4/gu4 shi5/de5 , yi2 gong4/liu4/shi2/ce4 , wo3/cong2/di4/yi1/ce4/kan4/dao4/zui4 hou4/yi2/ce4 , kan4/le5/san1/bian4 .",
+          "de": "Gute Idee! In der Kiste war eine Reihe mit Geschichten aus alter Zeit, sechzig Bände insgesamt; ich habe sie dreimal vom ersten bis zum letzten Band gelesen.",
+          "lit": "Gute Idee! In dieser Kiste gab es eine Reihe, die alte Geschichten erzählt, insgesamt sechzig Bände, ich habe vom ersten Band bis zum letzten Band gelesen, dreimal."
+        },
+        {
+          "id": "h6-pc06-13",
+          "who": "xinyi",
+          "zh": "我跟浩然不一样，我小时候最爱听童话，晚上不听故事就不睡觉。",
+          "words": [
+            "我|wo3",
+            "跟|gen1",
+            "浩然|hao4 ran2",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "最|zui4",
+            "爱|ai4",
+            "听|ting1",
+            "童话|tong2 hua4",
+            "晚上|wan3 shang5",
+            "不|bu4",
+            "听|ting1",
+            "故事|gu4 shi5",
+            "就|jiu4",
+            "不|bu4",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "wo3/gen1/hao4 ran2/bu4/yi2 yang4 , wo2/xiao3 shi2 hou5/zui4/ai4/ting1/tong2 hua4 , wan3 shang5/bu4/ting1/gu4 shi5/jiu4/bu2/shui4 jiao4 .",
+          "de": "Bei mir war es anders als bei Haoran: Ich habe als Kind am liebsten Märchen gehört, und ohne Geschichte bin ich abends nicht eingeschlafen.",
+          "lit": "Ich bin anders als Haoran, als Kind habe ich am liebsten Märchen gehört, abends ohne eine Geschichte zu hören habe ich nicht geschlafen."
+        },
+        {
+          "id": "h6-pc06-14",
+          "who": "xinyi",
+          "zh": "我奶奶会讲很多故事，可是每个故事的结尾都一样：坏人被抓住了，好人过上了幸福的生活。",
+          "words": [
+            "我|wo3",
+            "奶奶|nai3 nai5",
+            "会|hui4",
+            "讲|jiang3",
+            "很|hen3",
+            "多|duo1",
+            "故事|gu4 shi5",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "个|ge4",
+            "故事|gu4 shi5",
+            "的|de5",
+            "结尾|jie2 wei3",
+            "都|dou1",
+            "一样|yi2 yang4",
+            "坏|huai4",
+            "人|ren2",
+            "被|bei4",
+            "抓|zhua1",
+            "住|zhu4",
+            "了|le5",
+            "好|hao3",
+            "人|ren2",
+            "过|guo4",
+            "上|shang4",
+            "了|le5",
+            "幸福|xing4 fu2",
+            "的|de5",
+            "生活|sheng1 huo2"
+          ],
+          "spoken": "wo2/nai3 nai5/hui4/jiang2/hen3/duo1/gu4 shi5 , ke3 shi4/mei3/ge5/gu4 shi5/de5/jie2 wei3/dou1/yi2 yang4 : huai4/ren2/bei4/zhua1/zhu4/le5 , hao3/ren2/guo4/shang4/le5/xing4 fu2/de5/sheng1 huo2 .",
+          "de": "Meine Oma kannte viele Geschichten, aber alle endeten gleich: Der Böse wird gefasst, und die Guten leben glücklich.",
+          "lit": "Meine Oma konnte viele Geschichten erzählen, aber das Ende jeder Geschichte war gleich: Der böse Mensch wurde gefasst, die guten Menschen bekamen ein glückliches Leben."
+        },
+        {
+          "id": "h6-pc06-15",
+          "who": "lena",
+          "zh": "德国童话的结尾也差不多：他们幸福地生活了下去。",
+          "words": [
+            "德国|de2 guo2",
+            "童话|tong2 hua4",
+            "的|de5",
+            "结尾|jie2 wei3",
+            "也|ye3",
+            "差不多|cha4 bu5 duo1",
+            "他们|ta1 men5",
+            "幸福|xing4 fu2",
+            "地|de5",
+            "生活|sheng1 huo2",
+            "了|le5",
+            "下去|xia4 qu4"
+          ],
+          "spoken": "de2 guo2/tong2 hua4/de5/jie2 wei2/ye3/cha4 bu5 duo1 : ta1 men5/xing4 fu2/de5/sheng1 huo2/le5/xia4 qu5 .",
+          "de": "Deutsche Märchen enden ganz ähnlich: Und sie lebten glücklich weiter.",
+          "lit": "Das Ende deutscher Märchen ist auch ungefähr so: Sie lebten glücklich weiter."
+        },
+        {
+          "id": "h6-pc06-16",
+          "who": "haoran",
+          "zh": "丽娜，你小时候看什么书？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "小时候|xiao3 shi2 hou5",
+            "看|kan4",
+            "什么|shen2 me5",
+            "书|shu1"
+          ],
+          "spoken": "li4 na4 , ni2/xiao3 shi2 hou5/kan4/shen2 me5/shu1 ?",
+          "de": "Lena, was hast du als Kind gelesen?",
+          "lit": "Lena, was für Bücher hast du als Kind gelesen?"
+        },
+        {
+          "id": "h6-pc06-17",
+          "who": "lena",
+          "zh": "我爸爸妈妈都是老师，家里的书比玩具还多。我妈妈每天晚上给我念一个故事。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "都|dou1",
+            "是|shi4",
+            "老师|lao3 shi1",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "书|shu1",
+            "比|bi3",
+            "玩具|wan2 ju4",
+            "还|hai2",
+            "多|duo1",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "给|gei3",
+            "我|wo3",
+            "念|nian4",
+            "一|yi1",
+            "个|ge4",
+            "故事|gu4 shi5"
+          ],
+          "spoken": "wo3/ba4 ba5/ma1 ma5/dou1/shi4/lao3 shi1 , jia1/li5/de5/shu1/bi3/wan2 ju4/hai2/duo1 . wo3/ma1 ma5/mei3/tian1/wan3 shang5/gei2/wo3/nian4/yi2/ge5/gu4 shi5 .",
+          "de": "Meine Eltern sind beide Lehrer; bei uns gab es noch mehr Bücher als Spielzeug. Meine Mutter hat mir jeden Abend eine Geschichte vorgelesen.",
+          "lit": "Meine Eltern sind beide Lehrer, die Bücher zu Hause waren noch mehr als die Spielsachen. Meine Mama hat mir jeden Abend eine Geschichte vorgelesen."
+        },
+        {
+          "id": "h6-pc06-18",
+          "who": "lena",
+          "zh": "我最喜欢一本讲会说话的猫的书。那时候我一直幻想自己也有一只这样的猫。",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "一|yi1",
+            "本|ben3",
+            "讲|jiang3",
+            "会|hui4",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "猫|mao1",
+            "的|de5",
+            "书|shu1",
+            "那|na4",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "一直|yi4 zhi2",
+            "幻想|huan4 xiang3",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "猫|mao1"
+          ],
+          "spoken": "wo3/zui4/xi3 huan5/yi4/ben2/jiang3/hui4/shuo1 hua4/de5/mao1/de5/shu1 . na4/shi2 hou5/wo3/yi4 zhi2/huan4 xiang3/zi4 ji2/ye2/you3/yi4/zhi1/zhe4 yang4/de5/mao1 .",
+          "de": "Am liebsten mochte ich ein Buch über eine sprechende Katze. Damals habe ich immer davon geträumt, selbst so eine Katze zu haben.",
+          "lit": "Am liebsten mochte ich ein Buch, das von einer Katze erzählt, die sprechen kann. Damals habe ich die ganze Zeit fantasiert, selbst auch so eine Katze zu haben."
+        },
+        {
+          "id": "h6-pc06-19",
+          "who": "haoran",
+          "zh": "所以你们的书里也有一只猫？",
+          "words": [
+            "所以|suo3 yi3",
+            "你们|ni3 men5",
+            "的|de5",
+            "书|shu1",
+            "里|li3",
+            "也|ye3",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "猫|mao1"
+          ],
+          "spoken": "suo2 yi2/ni3 men5/de5/shu1/li5/ye2/you3/yi4/zhi1/mao1 ?",
+          "de": "Und deshalb gibt es in eurem Buch auch eine Katze?",
+          "lit": "Deshalb gibt es in eurem Buch auch eine Katze?"
+        },
+        {
+          "id": "h6-pc06-20",
+          "who": "lena",
+          "zh": "不是一只，是两只：一只年轻的，一只老的。这是保罗的女儿想出来的。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "一|yi1",
+            "只|zhi1",
+            "是|shi4",
+            "两|liang3",
+            "只|zhi1",
+            "一|yi1",
+            "只|zhi1",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "一|yi1",
+            "只|zhi1",
+            "老|lao3",
+            "的|de5",
+            "这|zhe4",
+            "是|shi4",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "女儿|nv3 er2",
+            "想|xiang3",
+            "出来|chu1 lai2",
+            "的|de5"
+          ],
+          "spoken": "bu2/shi4/yi4/zhi1 , shi4/liang3/zhi1 : yi4/zhi1/nian2 qing1/de5 , yi4/zhi1/lao3/de5 . zhe4/shi4/bao3 luo2/de5/nv3 er2/xiang3/chu1 lai5/de5 .",
+          "de": "Nicht eine, sondern zwei: eine junge und eine alte. Das hat sich Pauls Tochter ausgedacht.",
+          "lit": "Nicht eine, sondern zwei: eine junge, eine alte. Das hat Pauls Tochter sich ausgedacht."
+        },
+        {
+          "id": "h6-pc06-21",
+          "who": "xinyi",
+          "zh": "说到孩子，现在的孩子还看书吗？我弟弟每天只看手机。",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "孩子|hai2 zi5",
+            "现在|xian4 zai4",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "还|hai2",
+            "看|kan4",
+            "书|shu1",
+            "吗|ma5",
+            "我|wo3",
+            "弟弟|di4 di5",
+            "每|mei3",
+            "天|tian1",
+            "只|zhi3",
+            "看|kan4",
+            "手机|shou3 ji1"
+          ],
+          "spoken": "shuo1/dao4/hai2 zi5 , xian4 zai4/de5/hai2 zi5/hai2/kan4/shu1/ma5 ? wo3/di4 di5/mei3/tian1/zhi3/kan4/shou3 ji1 .",
+          "de": "Apropos Kinder: Lesen Kinder heute überhaupt noch? Mein Bruder schaut den ganzen Tag nur aufs Handy.",
+          "lit": "Wenn wir von Kindern reden, lesen die Kinder heute noch Bücher? Mein kleiner Bruder schaut jeden Tag nur aufs Handy."
+        },
+        {
+          "id": "h6-pc06-22",
+          "who": "haoran",
+          "zh": "对于这个问题，我觉得不能只怪孩子。大人自己不也天天看手机吗？",
+          "words": [
+            "对于|dui4 yu2",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "不|bu4",
+            "能|neng2",
+            "只|zhi3",
+            "怪|guai4",
+            "孩子|hai2 zi5",
+            "大人|da4 ren5",
+            "自己|zi4 ji3",
+            "不|bu4",
+            "也|ye3",
+            "天|tian1",
+            "天|tian1",
+            "看|kan4",
+            "手机|shou3 ji1",
+            "吗|ma5"
+          ],
+          "spoken": "dui4 yu2/zhe4 ge5/wen4 ti2 , wo3/jue2 de5/bu4/neng2/zhi3/guai4/hai2 zi5 . da4 ren5/zi4 ji3/bu4/ye3/tian1/tian1/kan4/shou3 ji1/ma5 ?",
+          "de": "Was das angeht, kann man meiner Meinung nach nicht nur den Kindern die Schuld geben. Schauen die Erwachsenen nicht selbst jeden Tag aufs Handy?",
+          "lit": "Zu dieser Frage finde ich, man kann nicht nur den Kindern die Schuld geben. Schauen die Erwachsenen nicht auch selbst jeden Tag aufs Handy?"
+        },
+        {
+          "id": "h6-pc06-23",
+          "who": "lena",
+          "zh": "我同意。由于手机上的东西太多，孩子很难专心看一本书。",
+          "words": [
+            "我|wo3",
+            "同意|tong2 yi4",
+            "由于|you2 yu2",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "太|tai4",
+            "多|duo1",
+            "孩子|hai2 zi5",
+            "很|hen3",
+            "难|nan2",
+            "专心|zhuan1 xin1",
+            "看|kan4",
+            "一|yi1",
+            "本|ben3",
+            "书|shu1"
+          ],
+          "spoken": "wo3/tong2 yi4 . you2 yu2/shou3 ji1/shang5/de5/dong1 xi5/tai4/duo1 , hai2 zi5/hen3/nan2/zhuan1 xin1/kan4/yi4/ben3/shu1 .",
+          "de": "Da stimme ich zu. Weil es auf dem Handy so viel gibt, fällt es Kindern schwer, sich auf ein Buch zu konzentrieren.",
+          "lit": "Ich stimme zu. Weil die Dinge auf dem Handy zu viele sind, ist es für Kinder schwer, konzentriert ein Buch zu lesen."
+        },
+        {
+          "id": "h6-pc06-24",
+          "who": "lena",
+          "zh": "因此，我们的书也做了电子版，每篇课文都可以点开听。",
+          "words": [
+            "因此|yin1 ci3",
+            "我们|wo3 men5",
+            "的|de5",
+            "书|shu1",
+            "也|ye3",
+            "做|zuo4",
+            "了|le5",
+            "电子版|dian4 zi3 ban3",
+            "每|mei3",
+            "篇|pian1",
+            "课文|ke4 wen2",
+            "都|dou1",
+            "可以|ke3 yi3",
+            "点|dian3",
+            "开|kai1",
+            "听|ting1"
+          ],
+          "spoken": "yin1 ci3 , wo3 men5/de5/shu1/ye3/zuo4/le5/dian4 zi2 ban3 , mei3/pian1/ke4 wen2/dou1/ke2 yi2/dian3/kai1/ting1 .",
+          "de": "Darum gibt es unser Buch auch als E-Book, in dem man sich jeden Text anhören kann.",
+          "lit": "Deshalb haben wir für unser Buch auch eine elektronische Ausgabe gemacht, jeden Lesetext kann man anklicken und anhören."
+        },
+        {
+          "id": "h6-pc06-25",
+          "who": "xinyi",
+          "zh": "这个好。我小时候要是有这样的书，我奶奶就可以休息了。",
+          "words": [
+            "这个|zhe4 ge5",
+            "好|hao3",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "要是|yao4 shi5",
+            "有|you3",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "书|shu1",
+            "我|wo3",
+            "奶奶|nai3 nai5",
+            "就|jiu4",
+            "可以|ke3 yi3",
+            "休息|xiu1 xi5",
+            "了|le5"
+          ],
+          "spoken": "zhe4 ge5/hao3 . wo2/xiao3 shi2 hou5/yao4 shi5/you3/zhe4 yang4/de5/shu1 , wo2/nai3 nai5/jiu4/ke2 yi3/xiu1 xi5/le5 .",
+          "de": "Das ist gut. Hätte es so ein Buch gegeben, als ich klein war, hätte meine Oma sich ausruhen können.",
+          "lit": "Das ist gut. Wenn es in meiner Kindheit so ein Buch gegeben hätte, hätte meine Oma sich ausruhen können."
+        },
+        {
+          "id": "h6-pc06-26",
+          "who": "haoran",
+          "zh": "丽娜，最后给我们讲一个成语吧。",
+          "words": [
+            "丽娜|li4 na4",
+            "最后|zui4 hou4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "讲|jiang3",
+            "一|yi1",
+            "个|ge4",
+            "成语|cheng2 yu3",
+            "吧|ba5"
+          ],
+          "spoken": "li4 na4 , zui4 hou4/gei2/wo3 men5/jiang3/yi2/ge5/cheng2 yu3/ba5 .",
+          "de": "Lena, erzähl uns zum Schluss noch ein Chengyu.",
+          "lit": "Lena, erzähl uns zuletzt ein Chengyu."
+        },
+        {
+          "id": "h6-pc06-27",
+          "who": "lena",
+          "zh": "好，我送浩然一个成语：画蛇添足。蛇本来没有脚，有人画完了蛇，又给它画了几只脚。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "送|song4",
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "个|ge4",
+            "成语|cheng2 yu3",
+            "画蛇添足|hua4 she2 tian1 zu2",
+            "蛇|she2",
+            "本来|ben3 lai2",
+            "没有|mei2 you3",
+            "脚|jiao3",
+            "有|you3",
+            "人|ren2",
+            "画|hua4",
+            "完|wan2",
+            "了|le5",
+            "蛇|she2",
+            "又|you4",
+            "给|gei3",
+            "它|ta1",
+            "画|hua4",
+            "了|le5",
+            "几|ji3",
+            "只|zhi1",
+            "脚|jiao3"
+          ],
+          "spoken": "hao3 , wo3/song4/hao4 ran2/yi2/ge5/cheng2 yu3 : hua4 she2 tian1 zu2 . she2/ben3 lai2/mei2 you2/jiao3 , you3/ren2/hua4/wan2/le5/she2 , you4/gei3/ta1/hua4/le5/ji3/zhi1/jiao3 .",
+          "de": "Gut, ich schenke Haoran ein Chengyu: 画蛇添足. Eine Schlange hat keine Füße, aber einer malte ihr, als sie schon fertig war, noch ein paar Füße dazu.",
+          "lit": "Gut, ich schenke Haoran ein Chengyu: der Schlange Füße malen. Die Schlange hat ursprünglich keine Füße, jemand hat die Schlange fertig gemalt und ihr dann noch ein paar Füße gemalt."
+        },
+        {
+          "id": "h6-pc06-28",
+          "who": "haoran",
+          "zh": "为什么送给我？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "送|song4",
+            "给|gei3",
+            "我|wo3"
+          ],
+          "spoken": "wei4 shen2 me5/song4/gei2/wo3 ?",
+          "de": "Warum ausgerechnet mir?",
+          "lit": "Warum schenkst du es mir?"
+        },
+        {
+          "id": "h6-pc06-29",
+          "who": "lena",
+          "zh": "你店里的包子本来就很好吃，可是上个星期你又在里面放了巧克力。",
+          "words": [
+            "你|ni3",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "本来|ben3 lai2",
+            "就|jiu4",
+            "很|hen3",
+            "好吃|hao3 chi1",
+            "可是|ke3 shi4",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "你|ni3",
+            "又|you4",
+            "在|zai4",
+            "里面|li3 mian4",
+            "放|fang4",
+            "了|le5",
+            "巧克力|qiao3 ke4 li4"
+          ],
+          "spoken": "ni3/dian4/li5/de5/bao1 zi5/ben3 lai2/jiu4/hen2/hao3 chi1 , ke3 shi4/shang4/ge5/xing1 qi1/ni3/you4/zai4/li3 mian5/fang4/le5/qiao3 ke4 li4 .",
+          "de": "Die Baozi in deinem Laden sind schon sehr gut, aber letzte Woche hast du auch noch Schokolade hineingesteckt.",
+          "lit": "Die Baozi in deinem Laden sind ursprünglich schon sehr lecker, aber letzte Woche hast du noch Schokolade hineingetan."
+        },
+        {
+          "id": "h6-pc06-30",
+          "who": "haoran",
+          "zh": "巧克力包子是新产品！小周说，孩子们都很喜欢。",
+          "words": [
+            "巧克力|qiao3 ke4 li4",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "新|xin1",
+            "产品|chan3 pin3",
+            "小|xiao3",
+            "周|zhou1",
+            "说|shuo1",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "都|dou1",
+            "很|hen3",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "qiao3 ke4 li4/bao1 zi5/shi4/xin1/chan2 pin3 ! xiao3/zhou1/shuo1 , hai2 zi5/men5/dou1/hen2/xi3 huan5 .",
+          "de": "Schoko-Baozi sind ein neues Produkt! Xiao Zhou sagt, die Kinder lieben sie.",
+          "lit": "Schokoladen-Baozi sind ein neues Produkt! Xiao Zhou sagt, die Kinder mögen sie alle sehr."
+        },
+        {
+          "id": "h6-pc06-31",
+          "who": "xinyi",
+          "zh": "可是你自己吃了一个，就再也不做了。这不就是画蛇添足吗？",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "就|jiu4",
+            "再|zai4",
+            "也|ye3",
+            "不|bu4",
+            "做|zuo4",
+            "了|le5",
+            "这|zhe4",
+            "不|bu4",
+            "就是|jiu4 shi4",
+            "画蛇添足|hua4 she2 tian1 zu2",
+            "吗|ma5"
+          ],
+          "spoken": "ke3 shi4/ni3/zi4 ji3/chi1/le5/yi2/ge5 , jiu4/zai4/ye3/bu2/zuo4/le5 . zhe4/bu2/jiu4 shi4/hua4 she2 tian1 zu2/ma5 ?",
+          "de": "Aber nachdem du selbst einen gegessen hattest, hast du nie wieder welche gemacht. Ist das nicht genau 画蛇添足?",
+          "lit": "Aber du hast selbst einen gegessen und sie dann nie wieder gemacht. Ist das nicht genau der Schlange Füße malen?"
+        },
+        {
+          "id": "h6-pc06-32",
+          "who": "haoran",
+          "zh": "好吧好吧。下次请丽娜来的时候，我要先准备一个好一点儿的成语。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "好|hao3",
+            "吧|ba5",
+            "下|xia4",
+            "次|ci4",
+            "请|qing3",
+            "丽娜|li4 na4",
+            "来|lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "要|yao4",
+            "先|xian1",
+            "准备|zhun3 bei4",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "一点儿|yi4 dian3 r5",
+            "的|de5",
+            "成语|cheng2 yu3"
+          ],
+          "spoken": "hao3/ba5/hao3/ba5 . xia4/ci4/qing3/li4 na4/lai2/de5/shi2 hou5 , wo3/yao4/xian1/zhun3 bei4/yi2/ge5/hao3/yi4 dian3 r5/de5/cheng2 yu3 .",
+          "de": "Schon gut, schon gut. Wenn wir Lena das nächste Mal einladen, lege ich mir vorher ein besseres Chengyu zurecht.",
+          "lit": "Na gut, na gut. Wenn wir Lena das nächste Mal einladen, bereite ich vorher ein etwas besseres Chengyu vor."
+        },
+        {
+          "id": "h6-pc06-33",
+          "who": "xinyi",
+          "zh": "好，今天就聊到这儿。谢谢丽娜！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "聊|liao2",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "谢谢|xie4 xie5",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/liao2/dao4/zhe4 r5 . xie4 xie5/li4 na4 !",
+          "de": "Gut, für heute ist Schluss. Danke, Lena!",
+          "lit": "Gut, heute plaudern wir bis hierher. Danke Lena!"
+        },
+        {
+          "id": "h6-pc06-34",
+          "who": "lena",
+          "zh": "谢谢你们！希望十月大家能在书店里看到我们的书。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你们|ni3 men5",
+            "希望|xi1 wang4",
+            "十|shi2",
+            "月|yue4",
+            "大家|da4 jia1",
+            "能|neng2",
+            "在|zai4",
+            "书店|shu1 dian4",
+            "里|li3",
+            "看|kan4",
+            "到|dao4",
+            "我们|wo3 men5",
+            "的|de5",
+            "书|shu1"
+          ],
+          "spoken": "xie4 xie5/ni3 men5 ! xi1 wang4/shi2/yue4/da4 jia1/neng2/zai4/shu1 dian4/li5/kan4/dao4/wo3 men5/de5/shu1 .",
+          "de": "Danke euch! Ich hoffe, im Oktober findet ihr unser Buch alle in der Buchhandlung.",
+          "lit": "Danke euch! Ich hoffe, im Oktober können alle unser Buch in der Buchhandlung sehen."
+        },
+        {
+          "id": "h6-pc06-35",
+          "who": "haoran",
+          "zh": "大家再见！",
+          "words": [
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "da4 jia1/zai4 jian4 !",
+          "de": "Tschüss zusammen!",
+          "lit": "Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-pc06-04",
+          "at": "h6-pc06-05",
+          "q": {
+            "id": "h6-pc06-q1",
+            "zh": "第一卷什么时候发行？",
+            "words": [
+              "第|di4",
+              "一|yi1",
+              "卷|juan4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "发行|fa1 xing2"
+            ],
+            "spoken": "di4/yi1/juan4/shen2 me5/shi2 hou5/fa1 xing2 ?",
+            "de": "Wann erscheint Band 1?"
+          },
+          "options": [
+            {
+              "id": "h6-pc06-q1a",
+              "zh": "十月，在法兰克福的图书展览上。",
+              "words": [
+                "十|shi2",
+                "月|yue4",
+                "在|zai4",
+                "法兰克福|fa3 lan2 ke4 fu2",
+                "的|de5",
+                "图书|tu2 shu1",
+                "展览|zhan3 lan3",
+                "上|shang4"
+              ],
+              "spoken": "shi2/yue4 , zai4/fa3 lan2 ke4 fu2/de5/tu2 shu1/zhan2 lan3/shang4 .",
+              "de": "Im Oktober auf der Buchmesse in Frankfurt."
+            },
+            {
+              "id": "h6-pc06-q1b",
+              "zh": "明年春天，在北京。",
+              "words": [
+                "明年|ming2 nian2",
+                "春天|chun1 tian1",
+                "在|zai4",
+                "北京|bei3 jing1"
+              ],
+              "spoken": "ming2 nian2/chun1 tian1 , zai4/bei3 jing1 .",
+              "de": "Nächstes Frühjahr in Peking."
+            },
+            {
+              "id": "h6-pc06-q1c",
+              "zh": "下个星期，在汉堡。",
+              "words": [
+                "下|xia4",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "在|zai4",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "xia4/ge5/xing1 qi1 , zai4/han4 bao3 .",
+              "de": "Nächste Woche in Hamburg."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo lagen die Bildbändchen von Haorans Vater?",
+          "options": [
+            "zu Hause unter dem Bett",
+            "im Verlag",
+            "in Haorans Laden"
+          ],
+          "answer": 0,
+          "at": "h6-pc06-07"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc06-11"
+        },
+        {
+          "q": "Wie viele Bände hatte die Reihe, die Haoran dreimal gelesen hat?",
+          "options": [
+            "sechzig",
+            "sechs",
+            "drei"
+          ],
+          "answer": 0,
+          "at": "h6-pc06-12"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc06-13",
+          "at": "h6-pc06-15",
+          "q": {
+            "id": "h6-pc06-q2",
+            "zh": "欣怡奶奶讲的故事，最后都是怎么结束的？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "奶奶|nai3 nai5",
+              "讲|jiang3",
+              "的|de5",
+              "故事|gu4 shi5",
+              "最后|zui4 hou4",
+              "都|dou1",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "结束|jie2 shu4",
+              "的|de5"
+            ],
+            "spoken": "xin1 yi2/nai3 nai5/jiang3/de5/gu4 shi5 , zui4 hou4/dou1/shi4/zen3 me5/jie2 shu4/de5 ?",
+            "de": "Wie enden die Geschichten von Xinyis Oma?"
+          },
+          "options": [
+            {
+              "id": "h6-pc06-q2a",
+              "zh": "坏人被抓住了，好人过上了幸福的生活。",
+              "words": [
+                "坏|huai4",
+                "人|ren2",
+                "被|bei4",
+                "抓|zhua1",
+                "住|zhu4",
+                "了|le5",
+                "好|hao3",
+                "人|ren2",
+                "过|guo4",
+                "上|shang4",
+                "了|le5",
+                "幸福|xing4 fu2",
+                "的|de5",
+                "生活|sheng1 huo2"
+              ],
+              "spoken": "huai4/ren2/bei4/zhua1/zhu4/le5 , hao3/ren2/guo4/shang4/le5/xing4 fu2/de5/sheng1 huo2 .",
+              "de": "Der Böse wird gefasst, die Guten leben glücklich."
+            },
+            {
+              "id": "h6-pc06-q2b",
+              "zh": "故事最后总有一个问题。",
+              "words": [
+                "故事|gu4 shi5",
+                "最后|zui4 hou4",
+                "总|zong3",
+                "有|you3",
+                "一|yi1",
+                "个|ge4",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "gu4 shi5/zui4 hou4/zong2/you3/yi2/ge5/wen4 ti2 .",
+              "de": "Am Ende steht immer eine Frage."
+            },
+            {
+              "id": "h6-pc06-q2c",
+              "zh": "每个故事都没有结尾。",
+              "words": [
+                "每|mei3",
+                "个|ge4",
+                "故事|gu4 shi5",
+                "都|dou1",
+                "没有|mei2 you3",
+                "结尾|jie2 wei3"
+              ],
+              "spoken": "mei3/ge5/gu4 shi5/dou1/mei2 you3/jie2 wei3 .",
+              "de": "Keine Geschichte hat ein Ende."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc06-18",
+          "gap": 16,
+          "wrong": [
+            "改编|gai3 bian1",
+            "朗读|lang3 du2"
+          ]
+        },
+        {
+          "q": "Wer hatte die Idee mit den zwei Katzen?",
+          "options": [
+            "Pauls Tochter",
+            "Herr Bai",
+            "die Redakteurin in Hamburg"
+          ],
+          "answer": 0,
+          "at": "h6-pc06-20"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc06-21",
+          "at": "h6-pc06-23",
+          "q": {
+            "id": "h6-pc06-q3",
+            "zh": "丽娜觉得，孩子为什么很难专心看书？",
+            "words": [
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "孩子|hai2 zi5",
+              "为什么|wei4 shen2 me5",
+              "很|hen3",
+              "难|nan2",
+              "专心|zhuan1 xin1",
+              "看|kan4",
+              "书|shu1"
+            ],
+            "spoken": "li4 na4/jue2 de5 , hai2 zi5/wei4 shen2 me5/hen3/nan2/zhuan1 xin1/kan4/shu1 ?",
+            "de": "Warum fällt es Kindern laut Lena schwer, sich auf ein Buch zu konzentrieren?"
+          },
+          "options": [
+            {
+              "id": "h6-pc06-q3a",
+              "zh": "手机上的东西太多。",
+              "words": [
+                "手机|shou3 ji1",
+                "上|shang4",
+                "的|de5",
+                "东西|dong1 xi5",
+                "太|tai4",
+                "多|duo1"
+              ],
+              "spoken": "shou3 ji1/shang5/de5/dong1 xi5/tai4/duo1 .",
+              "de": "Auf dem Handy gibt es zu viel."
+            },
+            {
+              "id": "h6-pc06-q3b",
+              "zh": "书太贵了。",
+              "words": [
+                "书|shu1",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "shu1/tai4/gui4/le5 .",
+              "de": "Bücher sind zu teuer."
+            },
+            {
+              "id": "h6-pc06-q3c",
+              "zh": "书里的字太难。",
+              "words": [
+                "书|shu1",
+                "里|li3",
+                "的|de5",
+                "字|zi4",
+                "太|tai4",
+                "难|nan2"
+              ],
+              "spoken": "shu1/li5/de5/zi4/tai4/nan2 .",
+              "de": "Die Zeichen in den Büchern sind zu schwer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kann man im E-Book der Reihe machen?",
+          "options": [
+            "sich jeden Text anhören",
+            "die Bilder selbst ausmalen",
+            "der Redakteurin schreiben"
+          ],
+          "answer": 0,
+          "at": "h6-pc06-24"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc06-27",
+          "at": "h6-pc06-29",
+          "q": {
+            "id": "h6-pc06-q4",
+            "zh": "丽娜为什么送给浩然画蛇添足这个成语？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "送|song4",
+              "给|gei3",
+              "浩然|hao4 ran2",
+              "画蛇添足|hua4 she2 tian1 zu2",
+              "这个|zhe4 ge5",
+              "成语|cheng2 yu3"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/song4/gei3/hao4 ran2/hua4 she2 tian1 zu2/zhe4 ge5/cheng2 yu3 ?",
+            "de": "Warum schenkt Lena Haoran ausgerechnet 画蛇添足?"
+          },
+          "options": [
+            {
+              "id": "h6-pc06-q4a",
+              "zh": "他在很好吃的包子里又放了巧克力。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "很|hen3",
+                "好吃|hao3 chi1",
+                "的|de5",
+                "包子|bao1 zi5",
+                "里|li3",
+                "又|you4",
+                "放|fang4",
+                "了|le5",
+                "巧克力|qiao3 ke4 li4"
+              ],
+              "spoken": "ta1/zai4/hen2/hao3 chi1/de5/bao1 zi5/li5/you4/fang4/le5/qiao3 ke4 li4 .",
+              "de": "Er hat in die guten Baozi noch Schokolade gesteckt."
+            },
+            {
+              "id": "h6-pc06-q4b",
+              "zh": "他画蛇画得很快。",
+              "words": [
+                "他|ta1",
+                "画|hua4",
+                "蛇|she2",
+                "画|hua4",
+                "得|de5",
+                "很|hen3",
+                "快|kuai4"
+              ],
+              "spoken": "ta1/hua4/she2/hua4/de5/hen3/kuai4 .",
+              "de": "Er malt Schlangen sehr schnell."
+            },
+            {
+              "id": "h6-pc06-q4c",
+              "zh": "他小时候不爱看书。",
+              "words": [
+                "他|ta1",
+                "小时候|xiao3 shi2 hou5",
+                "不|bu4",
+                "爱|ai4",
+                "看|kan4",
+                "书|shu1"
+              ],
+              "spoken": "ta1/xiao3 shi2 hou5/bu2/ai4/kan4/shu1 .",
+              "de": "Er hat als Kind nicht gern gelesen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc06-05",
+            "h6-pc06-14",
+            "h6-pc06-22",
+            "h6-pc06-32"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "童话|tong2 hua4",
+            "幻想|huan4 xiang3",
+            "结尾|jie2 wei3",
+            "发行|fa1 xing2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
