@@ -23224,6 +23224,1402 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc18",
+      "title": "Besuch aus Berlin",
+      "scene": "Xiao Wang aus Berlin ist zu Gast: Museen in zwei Städten und eine Schale vom Markt.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xiaowang": {
+          "name": "小王",
+          "de": "Xiao Wang",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc18-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc18-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天的客人是从柏林来的，不过她是西安人。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "客人|ke4 ren2",
+            "是|shi4",
+            "从|cong2",
+            "柏林|bo2 lin2",
+            "来|lai2",
+            "的|de5",
+            "不过|bu2 guo4",
+            "她|ta1",
+            "是|shi4",
+            "西安|xi1 an1",
+            "人|ren2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/de5/ke4 ren2/shi4/cong2/bo2 lin2/lai2/de5 , bu2 guo4/ta1/shi4/xi1 an1/ren2 .",
+          "de": "Ich bin Haoran. Unser Gast heute kommt aus Berlin, stammt aber aus Xi’an.",
+          "lit": "Ich bin Haoran. Der Gast heute ist aus Berlin gekommen, aber sie ist aus Xi’an."
+        },
+        {
+          "id": "h6-pc18-03",
+          "who": "xiaowang",
+          "zh": "大家好，我姓王，叫我小王就行。我在柏林已经住了六年了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "姓|xing4",
+            "王|wang2",
+            "叫|jiao4",
+            "我|wo3",
+            "小|xiao3",
+            "王|wang2",
+            "就|jiu4",
+            "行|xing2",
+            "我|wo3",
+            "在|zai4",
+            "柏林|bo2 lin2",
+            "已经|yi3 jing1",
+            "住|zhu4",
+            "了|le5",
+            "六|liu4",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/xing4/wang2 , jiao4/wo2/xiao3/wang2/jiu4/xing2 . wo3/zai4/bo2 lin2/yi3 jing1/zhu4/le5/liu4/nian2/le5 .",
+          "de": "Hallo zusammen, ich heiße Wang mit Nachnamen, nennt mich einfach Xiao Wang. Ich lebe schon seit sechs Jahren in Berlin.",
+          "lit": "Hallo alle, mein Familienname ist Wang, mich Xiao Wang zu nennen reicht. Ich habe in Berlin schon sechs Jahre gewohnt."
+        },
+        {
+          "id": "h6-pc18-04",
+          "who": "xinyi",
+          "zh": "小王是丽娜哥哥的女朋友。这个星期，丽娜的妈妈、哥哥和小王来北京参加丽娜的毕业典礼。",
+          "words": [
+            "小|xiao3",
+            "王|wang2",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "哥哥|ge1 ge5",
+            "的|de5",
+            "女朋友|nv3 peng2 you5",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "丽娜|li4 na4",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "哥哥|ge1 ge5",
+            "和|he2",
+            "小|xiao3",
+            "王|wang2",
+            "来|lai2",
+            "北京|bei3 jing1",
+            "参加|can1 jia1",
+            "丽娜|li4 na4",
+            "的|de5",
+            "毕业|bi4 ye4",
+            "典礼|dian3 li3"
+          ],
+          "spoken": "xiao3/wang2/shi4/li4 na4/ge1 ge5/de5/nv3 peng2 you5 . zhe4 ge5/xing1 qi1 , li4 na4/de5/ma1 ma5 , ge1 ge5/he2/xiao3/wang2/lai2/bei3 jing1/can1 jia1/li4 na4/de5/bi4 ye4/dian2 li3 .",
+          "de": "Xiao Wang ist die Freundin von Lenas Bruder. Diese Woche sind Lenas Mutter, ihr Bruder und Xiao Wang zu Lenas Abschlussfeier nach Peking gekommen.",
+          "lit": "Xiao Wang ist die Freundin von Lenas großem Bruder. Diese Woche sind Lenas Mama, der Bruder und Xiao Wang nach Peking gekommen, um an Lenas Abschlussfeier teilzunehmen."
+        },
+        {
+          "id": "h6-pc18-05",
+          "who": "haoran",
+          "zh": "丽娜今天怎么没来？",
+          "words": [
+            "丽娜|li4 na4",
+            "今天|jin1 tian1",
+            "怎么|zen3 me5",
+            "没|mei2",
+            "来|lai2"
+          ],
+          "spoken": "li4 na4/jin1 tian1/zen3 me5/mei2/lai2 ?",
+          "de": "Warum ist Lena heute nicht da?",
+          "lit": "Wie kommt es, dass Lena heute nicht gekommen ist?"
+        },
+        {
+          "id": "h6-pc18-06",
+          "who": "xinyi",
+          "zh": "她陪妈妈回酒店休息了。阿姨今天走了两万多步。",
+          "words": [
+            "她|ta1",
+            "陪|pei2",
+            "妈妈|ma1 ma5",
+            "回|hui2",
+            "酒店|jiu3 dian4",
+            "休息|xiu1 xi5",
+            "了|le5",
+            "阿姨|a1 yi2",
+            "今天|jin1 tian1",
+            "走|zou3",
+            "了|le5",
+            "两|liang3",
+            "万|wan4",
+            "多|duo1",
+            "步|bu4"
+          ],
+          "spoken": "ta1/pei2/ma1 ma5/hui2/jiu3 dian4/xiu1 xi5/le5 . a1 yi2/jin1 tian1/zou3/le5/liang3/wan4/duo1/bu4 .",
+          "de": "Sie ist mit ihrer Mutter zum Ausruhen ins Hotel. Ihre Mutter ist heute über zwanzigtausend Schritte gelaufen.",
+          "lit": "Sie hat Mama ins Hotel begleitet, um sich auszuruhen. Die Tante ist heute über zwanzigtausend Schritte gegangen."
+        },
+        {
+          "id": "h6-pc18-07",
+          "who": "haoran",
+          "zh": "今天你们去了故宫，对吧？听说小王讲得比导游还好。",
+          "words": [
+            "今天|jin1 tian1",
+            "你们|ni3 men5",
+            "去|qu4",
+            "了|le5",
+            "故宫|gu4 gong1",
+            "对|dui4",
+            "吧|ba5",
+            "听说|ting1 shuo1",
+            "小|xiao3",
+            "王|wang2",
+            "讲|jiang3",
+            "得|de5",
+            "比|bi3",
+            "导游|dao3 you2",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "jin1 tian1/ni3 men5/qu4/le5/gu4 gong1 , dui4/ba5 ? ting1 shuo1/xiao3/wang2/jiang3/de5/bi2/dao3 you2/hai2/hao3 .",
+          "de": "Ihr wart heute im Kaiserpalast, oder? Ich habe gehört, Xiao Wang erklärt besser als eine Reiseführerin.",
+          "lit": "Heute seid ihr in den Kaiserpalast gegangen, richtig? Ich habe gehört, Xiao Wang erklärt noch besser als ein Reiseführer."
+        },
+        {
+          "id": "h6-pc18-08",
+          "who": "xiaowang",
+          "zh": "没有没有，其实我也是第一次去。由于我大学学的是历史，前一天晚上又查了很多资料，所以能讲一点儿。",
+          "words": [
+            "没有|mei2 you3",
+            "没有|mei2 you3",
+            "其实|qi2 shi2",
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "去|qu4",
+            "由于|you2 yu2",
+            "我|wo3",
+            "大学|da4 xue2",
+            "学|xue2",
+            "的|de5",
+            "是|shi4",
+            "历史|li4 shi3",
+            "前|qian2",
+            "一|yi1",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "又|you4",
+            "查|cha2",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "资料|zi1 liao4",
+            "所以|suo3 yi3",
+            "能|neng2",
+            "讲|jiang3",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "mei2 you3/mei2 you3 , qi2 shi2/wo2/ye3/shi4/di4/yi1/ci4/qu4 . you2 yu2/wo3/da4 xue2/xue2/de5/shi4/li4 shi3 , qian2/yi4/tian1/wan3 shang5/you4/cha2/le5/hen3/duo1/zi1 liao4 , suo2 yi3/neng2/jiang3/yi4 dian3 r5 .",
+          "de": "Ach was, eigentlich war ich auch zum ersten Mal dort. Weil ich Geschichte studiert und am Abend davor noch viel nachgelesen habe, konnte ich ein bisschen erzählen.",
+          "lit": "Nein, nein, eigentlich bin ich auch zum ersten Mal hingegangen. Da ich an der Uni Geschichte studiert habe und am Abend davor wieder viel Material nachgeschlagen habe, konnte ich ein bisschen erklären."
+        },
+        {
+          "id": "h6-pc18-09",
+          "who": "xinyi",
+          "zh": "我们的听众很多都去过故宫，可是去过柏林博物馆的人不多。柏林的博物馆跟北京的有什么不一样？",
+          "words": [
+            "我们|wo3 men5",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "很|hen3",
+            "多|duo1",
+            "都|dou1",
+            "去|qu4",
+            "过|guo5",
+            "故宫|gu4 gong1",
+            "可是|ke3 shi4",
+            "去|qu4",
+            "过|guo5",
+            "柏林|bo2 lin2",
+            "博物馆|bo2 wu4 guan3",
+            "的|de5",
+            "人|ren2",
+            "不|bu4",
+            "多|duo1",
+            "柏林|bo2 lin2",
+            "的|de5",
+            "博物馆|bo2 wu4 guan3",
+            "跟|gen1",
+            "北京|bei3 jing1",
+            "的|de5",
+            "有|you3",
+            "什么|shen2 me5",
+            "不|bu4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "wo3 men5/de5/ting1 zhong4/hen3/duo1/dou1/qu4/guo5/gu4 gong1 , ke3 shi4/qu4/guo5/bo2 lin2/bo2 wu4 guan3/de5/ren2/bu4/duo1 . bo2 lin2/de5/bo2 wu4 guan3/gen1/bei3 jing1/de5/you3/shen2 me5/bu4/yi2 yang4 ?",
+          "de": "Viele unserer Hörer waren schon im Kaiserpalast, aber in Berliner Museen nur wenige. Was ist an den Museen in Berlin anders als in Peking?",
+          "lit": "Unter unseren Zuhörern sind viele schon im Kaiserpalast gewesen, aber Leute, die in Berliner Museen gewesen sind, sind nicht viele. Was ist an Berlins Museen anders als an Pekings?"
+        },
+        {
+          "id": "h6-pc18-10",
+          "who": "xiaowang",
+          "zh": "柏林有一个地方，五个大博物馆都在一起，走几分钟就到下一个。",
+          "words": [
+            "柏林|bo2 lin2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "地方|di4 fang5",
+            "五|wu3",
+            "个|ge4",
+            "大|da4",
+            "博物馆|bo2 wu4 guan3",
+            "都|dou1",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "走|zou3",
+            "几|ji3",
+            "分钟|fen1 zhong1",
+            "就|jiu4",
+            "到|dao4",
+            "下|xia4",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "bo2 lin2/you3/yi2/ge5/di4 fang5 , wu3/ge5/da4/bo2 wu4 guan3/dou1/zai4/yi4 qi3 , zou2/ji3/fen1 zhong1/jiu4/dao4/xia4/yi2/ge5 .",
+          "de": "In Berlin gibt es einen Ort, an dem fünf große Museen beieinander liegen; in ein paar Minuten ist man beim nächsten.",
+          "lit": "Berlin hat einen Ort, fünf große Museen sind alle zusammen, man geht ein paar Minuten und ist beim nächsten."
+        },
+        {
+          "id": "h6-pc18-11",
+          "who": "xiaowang",
+          "zh": "北京的博物馆很大，人也特别多。去故宫要提前在网上买票，还要带身份证。",
+          "words": [
+            "北京|bei3 jing1",
+            "的|de5",
+            "博物馆|bo2 wu4 guan3",
+            "很|hen3",
+            "大|da4",
+            "人|ren2",
+            "也|ye3",
+            "特别|te4 bie2",
+            "多|duo1",
+            "去|qu4",
+            "故宫|gu4 gong1",
+            "要|yao4",
+            "提前|ti2 qian2",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "票|piao4",
+            "还|hai2",
+            "要|yao4",
+            "带|dai4",
+            "身份证|shen1 fen4 zheng4"
+          ],
+          "spoken": "bei3 jing1/de5/bo2 wu4 guan2/hen3/da4 , ren2/ye3/te4 bie2/duo1 . qu4/gu4 gong1/yao4/ti2 qian2/zai4/wang3 shang5/mai3/piao4 , hai2/yao4/dai4/shen1 fen4 zheng4 .",
+          "de": "Die Museen in Peking sind sehr groß, und es sind besonders viele Leute da. Für den Kaiserpalast muss man vorher im Netz eine Karte kaufen und den Ausweis mitbringen.",
+          "lit": "Pekings Museen sind sehr groß, Menschen gibt es auch besonders viele. Um in den Kaiserpalast zu gehen, muss man im Voraus im Netz eine Karte kaufen und außerdem den Ausweis mitnehmen."
+        },
+        {
+          "id": "h6-pc18-12",
+          "who": "haoran",
+          "zh": "对，节假日的票特别难买。我是北京人，可是故宫我只去过三次。",
+          "words": [
+            "对|dui4",
+            "节假日|jie2 jia4 ri4",
+            "的|de5",
+            "票|piao4",
+            "特别|te4 bie2",
+            "难|nan2",
+            "买|mai3",
+            "我|wo3",
+            "是|shi4",
+            "北京|bei3 jing1",
+            "人|ren2",
+            "可是|ke3 shi4",
+            "故宫|gu4 gong1",
+            "我|wo3",
+            "只|zhi3",
+            "去|qu4",
+            "过|guo5",
+            "三|san1",
+            "次|ci4"
+          ],
+          "spoken": "dui4 , jie2 jia4 ri4/de5/piao4/te4 bie2/nan2/mai3 . wo3/shi4/bei3 jing1/ren2 , ke3 shi4/gu4 gong1/wo2/zhi3/qu4/guo5/san1/ci4 .",
+          "de": "Stimmt, an Feiertagen bekommt man kaum Karten. Ich bin Pekinger und war erst dreimal im Kaiserpalast.",
+          "lit": "Richtig, Karten für Feiertage sind besonders schwer zu kaufen. Ich bin Pekinger, aber im Kaiserpalast war ich nur dreimal."
+        },
+        {
+          "id": "h6-pc18-13",
+          "who": "xiaowang",
+          "zh": "此外，柏林的博物馆也收藏了不少中国瓷器，有的跟故宫里的很像。",
+          "words": [
+            "此外|ci3 wai4",
+            "柏林|bo2 lin2",
+            "的|de5",
+            "博物馆|bo2 wu4 guan3",
+            "也|ye3",
+            "收藏|shou1 cang2",
+            "了|le5",
+            "不|bu4",
+            "少|shao3",
+            "中国|zhong1 guo2",
+            "瓷器|ci2 qi4",
+            "有的|you3 de5",
+            "跟|gen1",
+            "故宫|gu4 gong1",
+            "里|li3",
+            "的|de5",
+            "很|hen3",
+            "像|xiang4"
+          ],
+          "spoken": "ci3 wai4 , bo2 lin2/de5/bo2 wu4 guan2/ye3/shou1 cang2/le5/bu4/shao3/zhong1 guo2/ci2 qi4 , you3 de5/gen1/gu4 gong1/li3/de5/hen3/xiang4 .",
+          "de": "Außerdem besitzen die Berliner Museen auch eine Menge chinesisches Porzellan, manches sieht dem im Kaiserpalast sehr ähnlich.",
+          "lit": "Außerdem haben die Berliner Museen auch nicht wenig chinesisches Porzellan gesammelt, manches ist dem im Kaiserpalast sehr ähnlich."
+        },
+        {
+          "id": "h6-pc18-14",
+          "who": "xinyi",
+          "zh": "那么多中国瓷器，是怎么到德国去的？",
+          "words": [
+            "那么|na4 me5",
+            "多|duo1",
+            "中国|zhong1 guo2",
+            "瓷器|ci2 qi4",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "到|dao4",
+            "德国|de2 guo2",
+            "去|qu4",
+            "的|de5"
+          ],
+          "spoken": "na4 me5/duo1/zhong1 guo2/ci2 qi4 , shi4/zen3 me5/dao4/de2 guo2/qu4/de5 ?",
+          "de": "Wie ist denn so viel chinesisches Porzellan nach Deutschland gekommen?",
+          "lit": "So viel chinesisches Porzellan, wie ist es nach Deutschland gekommen?"
+        },
+        {
+          "id": "h6-pc18-15",
+          "who": "xiaowang",
+          "zh": "有的是几百年前买的，有的是怎么去的，现在还不太清楚，专家们还在研究。",
+          "words": [
+            "有的|you3 de5",
+            "是|shi4",
+            "几|ji3",
+            "百|bai3",
+            "年|nian2",
+            "前|qian2",
+            "买|mai3",
+            "的|de5",
+            "有的|you3 de5",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "去|qu4",
+            "的|de5",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "不|bu4",
+            "太|tai4",
+            "清楚|qing1 chu5",
+            "专家|zhuan1 jia1",
+            "们|men5",
+            "还|hai2",
+            "在|zai4",
+            "研究|yan2 jiu1"
+          ],
+          "spoken": "you3 de5/shi4/ji2/bai3/nian2/qian2/mai3/de5 , you3 de5/shi4/zen3 me5/qu4/de5 , xian4 zai4/hai2/bu2/tai4/qing1 chu5 , zhuan1 jia1/men5/hai2/zai4/yan2 jiu1 .",
+          "de": "Manches wurde vor ein paar hundert Jahren gekauft; wie anderes dorthin kam, weiß man noch nicht genau, die Fachleute forschen noch.",
+          "lit": "Manches wurde vor einigen hundert Jahren gekauft, bei manchem ist jetzt noch nicht sehr klar, wie es hingekommen ist, die Experten forschen noch."
+        },
+        {
+          "id": "h6-pc18-16",
+          "who": "haoran",
+          "zh": "说到瓷器，我听说今天下午有一个大新闻？",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "瓷器|ci2 qi4",
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "今天|jin1 tian1",
+            "下午|xia4 wu3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "新闻|xin1 wen2"
+          ],
+          "spoken": "shuo1/dao4/ci2 qi4 , wo3/ting1 shuo1/jin1 tian1/xia4 wu2/you3/yi2/ge5/da4/xin1 wen2 ?",
+          "de": "Apropos Porzellan, ich habe gehört, heute Nachmittag gab es eine große Neuigkeit?",
+          "lit": "Wenn wir von Porzellan sprechen, ich habe gehört, heute Nachmittag gab es eine große Nachricht?"
+        },
+        {
+          "id": "h6-pc18-17",
+          "who": "xinyi",
+          "zh": "你说的是阿姨的碗吧！",
+          "words": [
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "阿姨|a1 yi2",
+            "的|de5",
+            "碗|wan3",
+            "吧|ba5"
+          ],
+          "spoken": "ni3/shuo1/de5/shi4/a1 yi2/de5/wan3/ba5 !",
+          "de": "Du meinst die Schale der Mutter, oder?",
+          "lit": "Was du meinst, ist die Schale der Tante, oder!"
+        },
+        {
+          "id": "h6-pc18-18",
+          "who": "xiaowang",
+          "zh": "对。阿姨星期四在一个卖旧东西的市场，花三百块买了一个蓝白的碗。卖碗的人说，它有一百多年了。",
+          "words": [
+            "对|dui4",
+            "阿姨|a1 yi2",
+            "星期|xing1 qi1",
+            "四|si4",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "卖|mai4",
+            "旧|jiu4",
+            "东西|dong1 xi5",
+            "的|de5",
+            "市场|shi4 chang3",
+            "花|hua1",
+            "三|san1",
+            "百|bai3",
+            "块|kuai4",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "蓝|lan2",
+            "白|bai2",
+            "的|de5",
+            "碗|wan3",
+            "卖|mai4",
+            "碗|wan3",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "它|ta1",
+            "有|you3",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "dui4 . a1 yi2/xing1 qi1/si4/zai4/yi2/ge5/mai4/jiu4/dong1 xi5/de5/shi4 chang3 , hua1/san1/bai3/kuai4/mai3/le5/yi2/ge5/lan2/bai2/de5/wan3 . mai4/wan3/de5/ren2/shuo1 , ta1/you3/yi4/bai3/duo1/nian2/le5 .",
+          "de": "Genau. Lenas Mutter hat am Donnerstag auf einem Markt für alte Sachen für dreihundert Yuan eine blau-weiße Schale gekauft. Der Händler sagte, sie sei über hundert Jahre alt.",
+          "lit": "Richtig. Die Tante hat am Donnerstag auf einem Markt, der alte Dinge verkauft, dreihundert Kuai ausgegeben und eine blau-weiße Schale gekauft. Der Mann, der die Schale verkaufte, sagte, sie hat über hundert Jahre."
+        },
+        {
+          "id": "h6-pc18-19",
+          "who": "haoran",
+          "zh": "一百多年？才三百块？这么便宜？",
+          "words": [
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "年|nian2",
+            "才|cai2",
+            "三|san1",
+            "百|bai3",
+            "块|kuai4",
+            "这么|zhe4 me5",
+            "便宜|pian2 yi5"
+          ],
+          "spoken": "yi4/bai3/duo1/nian2 ? cai2/san1/bai3/kuai4 ? zhe4 me5/pian2 yi5 ?",
+          "de": "Über hundert Jahre? Für nur dreihundert? So billig?",
+          "lit": "Über hundert Jahre? Nur dreihundert Kuai? So billig?"
+        },
+        {
+          "id": "h6-pc18-20",
+          "who": "xiaowang",
+          "zh": "下午在故宫看了瓷器展览以后，阿姨让我给她鉴定一下。我拿在手里看了很久。",
+          "words": [
+            "下午|xia4 wu3",
+            "在|zai4",
+            "故宫|gu4 gong1",
+            "看|kan4",
+            "了|le5",
+            "瓷器|ci2 qi4",
+            "展览|zhan3 lan3",
+            "以后|yi3 hou4",
+            "阿姨|a1 yi2",
+            "让|rang4",
+            "我|wo3",
+            "给|gei3",
+            "她|ta1",
+            "鉴定|jian4 ding4",
+            "一下|yi2 xia4",
+            "我|wo3",
+            "拿|na2",
+            "在|zai4",
+            "手|shou3",
+            "里|li3",
+            "看|kan4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3"
+          ],
+          "spoken": "xia4 wu3/zai4/gu4 gong1/kan4/le5/ci2 qi4/zhan2 lan2/yi3 hou4 , a1 yi2/rang4/wo2/gei3/ta1/jian4 ding4/yi2 xia4 . wo3/na2/zai4/shou3/li5/kan4/le5/hen2/jiu3 .",
+          "de": "Nachdem wir am Nachmittag im Kaiserpalast die Porzellanausstellung gesehen hatten, bat sie mich, die Schale zu begutachten. Ich hielt sie lange in der Hand.",
+          "lit": "Nachdem wir nachmittags im Kaiserpalast die Porzellanausstellung angesehen hatten, ließ die Tante mich sie für sie begutachten. Ich nahm sie in die Hand und sah sie lange an."
+        },
+        {
+          "id": "h6-pc18-21",
+          "who": "xinyi",
+          "zh": "结果呢？",
+          "words": [
+            "结果|jie2 guo3",
+            "呢|ne5"
+          ],
+          "spoken": "jie2 guo3/ne5 ?",
+          "de": "Und das Ergebnis?",
+          "lit": "Und das Ergebnis?"
+        },
+        {
+          "id": "h6-pc18-22",
+          "who": "xiaowang",
+          "zh": "最多两年。",
+          "words": [
+            "最|zui4",
+            "多|duo1",
+            "两|liang3",
+            "年|nian2"
+          ],
+          "spoken": "zui4/duo1/liang3/nian2 .",
+          "de": "Höchstens zwei Jahre.",
+          "lit": "Höchstens zwei Jahre."
+        },
+        {
+          "id": "h6-pc18-23",
+          "who": "haoran",
+          "zh": "我就知道！三百块买一个国宝，哪有这样的好事？",
+          "words": [
+            "我|wo3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "三|san1",
+            "百|bai3",
+            "块|kuai4",
+            "买|mai3",
+            "一|yi1",
+            "个|ge4",
+            "国宝|guo2 bao3",
+            "哪|na3",
+            "有|you3",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "好|hao3",
+            "事|shi4"
+          ],
+          "spoken": "wo3/jiu4/zhi1 dao4 ! san1/bai3/kuai4/mai3/yi2/ge5/guo2 bao3 , na2/you3/zhe4 yang4/de5/hao3/shi4 ?",
+          "de": "Wusste ich’s doch! Einen Nationalschatz für dreihundert Yuan, so ein Glück gibt es nicht.",
+          "lit": "Ich wusste es! Für dreihundert Kuai einen Nationalschatz kaufen, wo gibt es so eine gute Sache?"
+        },
+        {
+          "id": "h6-pc18-24",
+          "who": "xiaowang",
+          "zh": "然而阿姨一点儿也不生气。她说，这个碗的价值不在它有多老，而在她的记忆里。",
+          "words": [
+            "然而|ran2 er2",
+            "阿姨|a1 yi2",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "生气|sheng1 qi4",
+            "她|ta1",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "碗|wan3",
+            "的|de5",
+            "价值|jia4 zhi2",
+            "不|bu4",
+            "在|zai4",
+            "它|ta1",
+            "有|you3",
+            "多|duo1",
+            "老|lao3",
+            "而|er2",
+            "在|zai4",
+            "她|ta1",
+            "的|de5",
+            "记忆|ji4 yi4",
+            "里|li3"
+          ],
+          "spoken": "ran2 er2/a1 yi2/yi4 dian2 r5/ye3/bu4/sheng1 qi4 . ta1/shuo1 , zhe4 ge5/wan3/de5/jia4 zhi2/bu2/zai4/ta1/you3/duo1/lao3 , er2/zai4/ta1/de5/ji4 yi4/li3 .",
+          "de": "Lenas Mutter hat sich aber kein bisschen geärgert. Sie sagt, der Wert der Schale liege nicht darin, wie alt sie ist, sondern in ihrer Erinnerung.",
+          "lit": "Jedoch hat sich die Tante überhaupt nicht geärgert. Sie sagt, der Wert dieser Schale liegt nicht darin, wie alt sie ist, sondern in ihrer Erinnerung."
+        },
+        {
+          "id": "h6-pc18-25",
+          "who": "xinyi",
+          "zh": "说得真好。这几天在北京，还有什么让阿姨觉得意外？",
+          "words": [
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3",
+            "这|zhe4",
+            "几|ji3",
+            "天|tian1",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "还|hai2",
+            "有|you3",
+            "什么|shen2 me5",
+            "让|rang4",
+            "阿姨|a1 yi2",
+            "觉得|jue2 de5",
+            "意外|yi4 wai4"
+          ],
+          "spoken": "shuo1/de5/zhen1/hao3 . zhe4/ji3/tian1/zai4/bei3 jing1 , hai2/you3/shen2 me5/rang4/a1 yi2/jue2 de5/yi4 wai4 ?",
+          "de": "Schön gesagt. Was hat sie in diesen Tagen in Peking noch überrascht?",
+          "lit": "Sehr gut gesagt. In diesen Tagen in Peking, was hat die Tante noch unerwartet gefunden?"
+        },
+        {
+          "id": "h6-pc18-26",
+          "who": "xiaowang",
+          "zh": "第一是手机。在北京，买什么都用手机付钱，连那个卖碗的老人也有二维码。那三百块，是丽娜用手机付的。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "是|shi4",
+            "手机|shou3 ji1",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "买|mai3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "付|fu4",
+            "钱|qian2",
+            "连|lian2",
+            "那个|na4 ge5",
+            "卖|mai4",
+            "碗|wan3",
+            "的|de5",
+            "老人|lao3 ren2",
+            "也|ye3",
+            "有|you3",
+            "二维码|er4 wei2 ma3",
+            "那|na4",
+            "三|san1",
+            "百|bai3",
+            "块|kuai4",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "付|fu4",
+            "的|de5"
+          ],
+          "spoken": "di4/yi1/shi4/shou3 ji1 . zai4/bei3 jing1 , mai3/shen2 me5/dou1/yong4/shou3 ji1/fu4/qian2 , lian2/na4 ge5/mai4/wan3/de5/lao3 ren2/ye2/you3/er4 wei2 ma3 . na4/san1/bai3/kuai4 , shi4/li4 na4/yong4/shou3 ji1/fu4/de5 .",
+          "de": "Erstens die Handys. In Peking bezahlt man alles mit dem Handy, sogar der alte Mann mit den Schalen hatte einen QR-Code. Die dreihundert Yuan hat Lena mit dem Handy bezahlt.",
+          "lit": "Das Erste sind die Handys. In Peking bezahlt man, was man auch kauft, mit dem Handy, sogar jener alte Mann, der Schalen verkauft, hat einen QR-Code. Jene dreihundert Kuai hat Lena mit dem Handy bezahlt."
+        },
+        {
+          "id": "h6-pc18-27",
+          "who": "xiaowang",
+          "zh": "第二是浩然的包子。星期三中午，阿姨在店里一次吃了六个。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "包子|bao1 zi5",
+            "星期|xing1 qi1",
+            "三|san1",
+            "中午|zhong1 wu3",
+            "阿姨|a1 yi2",
+            "在|zai4",
+            "店|dian4",
+            "里|li3",
+            "一|yi1",
+            "次|ci4",
+            "吃|chi1",
+            "了|le5",
+            "六|liu4",
+            "个|ge4"
+          ],
+          "spoken": "di4/er4/shi4/hao4 ran2/de5/bao1 zi5 . xing1 qi1/san1/zhong1 wu3 , a1 yi2/zai4/dian4/li5/yi2/ci4/chi1/le5/liu4/ge5 .",
+          "de": "Zweitens Haorans Baozi. Am Mittwochmittag hat sie im Laden auf einmal sechs gegessen.",
+          "lit": "Das Zweite sind Haorans Baozi. Am Mittwochmittag hat die Tante im Laden auf einmal sechs gegessen."
+        },
+        {
+          "id": "h6-pc18-28",
+          "who": "haoran",
+          "zh": "六个！因此我决定，以后店里六个包子的套餐，就叫阿姨套餐。",
+          "words": [
+            "六|liu4",
+            "个|ge4",
+            "因此|yin1 ci3",
+            "我|wo3",
+            "决定|jue2 ding4",
+            "以后|yi3 hou4",
+            "店|dian4",
+            "里|li3",
+            "六|liu4",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "的|de5",
+            "套餐|tao4 can1",
+            "就|jiu4",
+            "叫|jiao4",
+            "阿姨|a1 yi2",
+            "套餐|tao4 can1"
+          ],
+          "spoken": "liu4/ge5 ! yin1 ci2/wo3/jue2 ding4 , yi3 hou4/dian4/li5/liu4/ge5/bao1 zi5/de5/tao4 can1 , jiu4/jiao4/a1 yi2/tao4 can1 .",
+          "de": "Sechs! Deshalb habe ich beschlossen: Das Menü mit sechs Baozi heißt bei uns ab jetzt „Tantenmenü“.",
+          "lit": "Sechs! Deshalb habe ich beschlossen, das Menü mit sechs Baozi im Laden heißt künftig Tanten-Menü."
+        },
+        {
+          "id": "h6-pc18-29",
+          "who": "xinyi",
+          "zh": "你又来了。小王，明天你们去哪儿？",
+          "words": [
+            "你|ni3",
+            "又|you4",
+            "来|lai2",
+            "了|le5",
+            "小|xiao3",
+            "王|wang2",
+            "明天|ming2 tian1",
+            "你们|ni3 men5",
+            "去|qu4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "ni3/you4/lai2/le5 . xiao3/wang2 , ming2 tian1/ni3 men5/qu4/na3 r5 ?",
+          "de": "Jetzt fängst du wieder an. Xiao Wang, wohin geht ihr morgen?",
+          "lit": "Du kommst schon wieder damit. Xiao Wang, wohin geht ihr morgen?"
+        },
+        {
+          "id": "h6-pc18-30",
+          "who": "xiaowang",
+          "zh": "去皇帝夏天住的地方。今天晚上我又得查资料了。",
+          "words": [
+            "去|qu4",
+            "皇帝|huang2 di4",
+            "夏天|xia4 tian1",
+            "住|zhu4",
+            "的|de5",
+            "地方|di4 fang5",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "又|you4",
+            "得|dei3",
+            "查|cha2",
+            "资料|zi1 liao4",
+            "了|le5"
+          ],
+          "spoken": "qu4/huang2 di4/xia4 tian1/zhu4/de5/di4 fang5 . jin1 tian1/wan3 shang5/wo3/you4/dei3/cha2/zi1 liao4/le5 .",
+          "de": "Dorthin, wo die Kaiser im Sommer wohnten. Heute Abend muss ich also wieder nachlesen.",
+          "lit": "Zum Ort, wo der Kaiser im Sommer wohnte. Heute Abend muss ich wieder Material nachschlagen."
+        },
+        {
+          "id": "h6-pc18-31",
+          "who": "haoran",
+          "zh": "尽管今天走了两万步，你晚上还要查？",
+          "words": [
+            "尽管|jin3 guan3",
+            "今天|jin1 tian1",
+            "走|zou3",
+            "了|le5",
+            "两|liang3",
+            "万|wan4",
+            "步|bu4",
+            "你|ni3",
+            "晚上|wan3 shang5",
+            "还|hai2",
+            "要|yao4",
+            "查|cha2"
+          ],
+          "spoken": "jin2 guan3/jin1 tian1/zou3/le5/liang3/wan4/bu4 , ni2/wan3 shang5/hai2/yao4/cha2 ?",
+          "de": "Obwohl ihr heute zwanzigtausend Schritte gelaufen seid, willst du abends noch nachlesen?",
+          "lit": "Obwohl ihr heute zwanzigtausend Schritte gegangen seid, willst du abends noch nachschlagen?"
+        },
+        {
+          "id": "h6-pc18-32",
+          "who": "xiaowang",
+          "zh": "没办法。今天阿姨问了我一个问题，我到现在还回答不了。",
+          "words": [
+            "没|mei2",
+            "办法|ban4 fa3",
+            "今天|jin1 tian1",
+            "阿姨|a1 yi2",
+            "问|wen4",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "回答|hui2 da2",
+            "不|bu4",
+            "了|liao3"
+          ],
+          "spoken": "mei2/ban4 fa3 . jin1 tian1/a1 yi2/wen4/le5/wo3/yi2/ge5/wen4 ti2 , wo3/dao4/xian4 zai4/hai2/hui2 da2/bu4/liao3 .",
+          "de": "Es geht nicht anders. Heute hat sie mir eine Frage gestellt, die ich bis jetzt nicht beantworten kann.",
+          "lit": "Keine Möglichkeit. Heute hat die Tante mir eine Frage gestellt, ich kann sie bis jetzt noch nicht beantworten."
+        },
+        {
+          "id": "h6-pc18-33",
+          "who": "xinyi",
+          "zh": "什么问题？",
+          "words": [
+            "什么|shen2 me5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "shen2 me5/wen4 ti2 ?",
+          "de": "Was für eine Frage?",
+          "lit": "Was für eine Frage?"
+        },
+        {
+          "id": "h6-pc18-34",
+          "who": "xiaowang",
+          "zh": "她问：皇帝的厕所在哪儿？",
+          "words": [
+            "她|ta1",
+            "问|wen4",
+            "皇帝|huang2 di4",
+            "的|de5",
+            "厕所|ce4 suo3",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "ta1/wen4 : huang2 di4/de5/ce4 suo3/zai4/na3 r5 ?",
+          "de": "Sie hat gefragt: Wo war die Toilette des Kaisers?",
+          "lit": "Sie fragt: Wo ist die Toilette des Kaisers?"
+        },
+        {
+          "id": "h6-pc18-35",
+          "who": "haoran",
+          "zh": "这个问题好！我也想知道。",
+          "words": [
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "好|hao3",
+            "我|wo3",
+            "也|ye3",
+            "想|xiang3",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "zhe4 ge5/wen4 ti2/hao3 ! wo2/ye2/xiang3/zhi1 dao4 .",
+          "de": "Gute Frage! Das will ich auch wissen.",
+          "lit": "Diese Frage ist gut! Ich will es auch wissen."
+        },
+        {
+          "id": "h6-pc18-36",
+          "who": "xiaowang",
+          "zh": "我刚才在路上查了一下：以前的故宫里，根本没有厕所。",
+          "words": [
+            "我|wo3",
+            "刚才|gang1 cai2",
+            "在|zai4",
+            "路上|lu4 shang5",
+            "查|cha2",
+            "了|le5",
+            "一下|yi2 xia4",
+            "以前|yi3 qian2",
+            "的|de5",
+            "故宫|gu4 gong1",
+            "里|li3",
+            "根本|gen1 ben3",
+            "没有|mei2 you3",
+            "厕所|ce4 suo3"
+          ],
+          "spoken": "wo3/gang1 cai2/zai4/lu4 shang5/cha2/le5/yi2 xia4 : yi3 qian2/de5/gu4 gong1/li3 , gen1 ben3/mei2 you3/ce4 suo3 .",
+          "de": "Ich habe eben unterwegs nachgeschaut: Im alten Kaiserpalast gab es überhaupt keine Toiletten.",
+          "lit": "Ich habe gerade unterwegs kurz nachgeschlagen: Im früheren Kaiserpalast gab es überhaupt keine Toiletten."
+        },
+        {
+          "id": "h6-pc18-37",
+          "who": "haoran",
+          "zh": "没有厕所？那皇帝怎么办？",
+          "words": [
+            "没有|mei2 you3",
+            "厕所|ce4 suo3",
+            "那|na4",
+            "皇帝|huang2 di4",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "mei2 you3/ce4 suo3 ? na4/huang2 di4/zen3 me5 ban4 ?",
+          "de": "Keine Toiletten? Was hat der Kaiser dann gemacht?",
+          "lit": "Keine Toiletten? Wie hat der Kaiser es dann gemacht?"
+        },
+        {
+          "id": "h6-pc18-38",
+          "who": "xiaowang",
+          "zh": "这个嘛，明天我先告诉阿姨，下次再来告诉你们。",
+          "words": [
+            "这个|zhe4 ge5",
+            "嘛|ma5",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "先|xian1",
+            "告诉|gao4 su5",
+            "阿姨|a1 yi2",
+            "下|xia4",
+            "次|ci4",
+            "再|zai4",
+            "来|lai2",
+            "告诉|gao4 su5",
+            "你们|ni3 men5"
+          ],
+          "spoken": "zhe4 ge5/ma5 , ming2 tian1/wo3/xian1/gao4 su5/a1 yi2 , xia4/ci4/zai4/lai2/gao4 su5/ni3 men5 .",
+          "de": "Tja, das erzähle ich morgen zuerst Lenas Mutter, und euch beim nächsten Mal.",
+          "lit": "Das hier, morgen sage ich es zuerst der Tante, nächstes Mal komme ich wieder und sage es euch."
+        },
+        {
+          "id": "h6-pc18-39",
+          "who": "xinyi",
+          "zh": "好，那我们就等下一期了。谢谢小王，大家下个星期见！",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "等|deng3",
+            "下|xia4",
+            "一|yi1",
+            "期|qi1",
+            "了|le5",
+            "谢谢|xie4 xie5",
+            "小|xiao3",
+            "王|wang2",
+            "大家|da4 jia1",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , na4/wo3 men5/jiu4/deng3/xia4/yi4/qi1/le5 . xie4 xie5/xiao3/wang2 , da4 jia1/xia4/ge5/xing1 qi1/jian4 !",
+          "de": "Gut, dann warten wir auf die nächste Folge. Danke, Xiao Wang, und bis nächste Woche!",
+          "lit": "Gut, dann warten wir auf die nächste Ausgabe. Danke, Xiao Wang, alle bis nächste Woche!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Lena heute nicht in der Sendung?",
+          "options": [
+            "Sie ist mit ihrer Mutter zum Ausruhen ins Hotel gegangen.",
+            "Sie arbeitet im Verlag.",
+            "Sie ist mit dem Bruder im Museum."
+          ],
+          "answer": 0,
+          "at": "h6-pc18-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc18-07",
+          "at": "h6-pc18-08",
+          "q": {
+            "id": "h6-pc18-q1",
+            "zh": "小王为什么能讲故宫的历史？",
+            "words": [
+              "小|xiao3",
+              "王|wang2",
+              "为什么|wei4 shen2 me5",
+              "能|neng2",
+              "讲|jiang3",
+              "故宫|gu4 gong1",
+              "的|de5",
+              "历史|li4 shi3"
+            ],
+            "spoken": "xiao3/wang2/wei4 shen2 me5/neng2/jiang3/gu4 gong1/de5/li4 shi3 ?",
+            "de": "Warum kann Xiao Wang über die Geschichte des Kaiserpalasts erzählen?"
+          },
+          "options": [
+            {
+              "id": "h6-pc18-q1a",
+              "zh": "她大学学的是历史，前一天晚上又查了资料。",
+              "words": [
+                "她|ta1",
+                "大学|da4 xue2",
+                "学|xue2",
+                "的|de5",
+                "是|shi4",
+                "历史|li4 shi3",
+                "前|qian2",
+                "一|yi1",
+                "天|tian1",
+                "晚上|wan3 shang5",
+                "又|you4",
+                "查|cha2",
+                "了|le5",
+                "资料|zi1 liao4"
+              ],
+              "spoken": "ta1/da4 xue2/xue2/de5/shi4/li4 shi3 , qian2/yi4/tian1/wan3 shang5/you4/cha2/le5/zi1 liao4 .",
+              "de": "Sie hat Geschichte studiert und am Abend davor nachgelesen."
+            },
+            {
+              "id": "h6-pc18-q1b",
+              "zh": "她以前在故宫当过导游。",
+              "words": [
+                "她|ta1",
+                "以前|yi3 qian2",
+                "在|zai4",
+                "故宫|gu4 gong1",
+                "当|dang1",
+                "过|guo5",
+                "导游|dao3 you2"
+              ],
+              "spoken": "ta1/yi3 qian2/zai4/gu4 gong1/dang1/guo5/dao3 you2 .",
+              "de": "Sie war früher Reiseführerin im Kaiserpalast."
+            },
+            {
+              "id": "h6-pc18-q1c",
+              "zh": "她来过故宫很多次。",
+              "words": [
+                "她|ta1",
+                "来|lai2",
+                "过|guo5",
+                "故宫|gu4 gong1",
+                "很|hen3",
+                "多|duo1",
+                "次|ci4"
+              ],
+              "spoken": "ta1/lai2/guo5/gu4 gong1/hen3/duo1/ci4 .",
+              "de": "Sie war schon oft im Kaiserpalast."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist in Berlin besonders?",
+          "options": [
+            "Fünf große Museen liegen nah beieinander.",
+            "Alle Museen sind kostenlos.",
+            "Es gibt dort kein chinesisches Porzellan."
+          ],
+          "answer": 0,
+          "at": "h6-pc18-10"
+        },
+        {
+          "q": "Was braucht man für den Kaiserpalast?",
+          "options": [
+            "Eine vorher im Netz gekaufte Karte und den Ausweis.",
+            "Nur Bargeld.",
+            "Eine Einladung."
+          ],
+          "answer": 0,
+          "at": "h6-pc18-11"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc18-12"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc18-16",
+          "at": "h6-pc18-18",
+          "q": {
+            "id": "h6-pc18-q2",
+            "zh": "关于阿姨的碗，卖碗的人是怎么说的？",
+            "words": [
+              "关于|guan1 yu2",
+              "阿姨|a1 yi2",
+              "的|de5",
+              "碗|wan3",
+              "卖|mai4",
+              "碗|wan3",
+              "的|de5",
+              "人|ren2",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "说|shuo1",
+              "的|de5"
+            ],
+            "spoken": "guan1 yu2/a1 yi2/de5/wan3 , mai4/wan3/de5/ren2/shi4/zen3 me5/shuo1/de5 ?",
+            "de": "Was hat der Händler über die Schale gesagt?"
+          },
+          "options": [
+            {
+              "id": "h6-pc18-q2a",
+              "zh": "这个碗有一百多年了。",
+              "words": [
+                "这个|zhe4 ge5",
+                "碗|wan3",
+                "有|you3",
+                "一|yi1",
+                "百|bai3",
+                "多|duo1",
+                "年|nian2",
+                "了|le5"
+              ],
+              "spoken": "zhe4 ge5/wan2/you3/yi4/bai3/duo1/nian2/le5 .",
+              "de": "Die Schale ist über hundert Jahre alt."
+            },
+            {
+              "id": "h6-pc18-q2b",
+              "zh": "这个碗是去年做的。",
+              "words": [
+                "这个|zhe4 ge5",
+                "碗|wan3",
+                "是|shi4",
+                "去年|qu4 nian2",
+                "做|zuo4",
+                "的|de5"
+              ],
+              "spoken": "zhe4 ge5/wan3/shi4/qu4 nian2/zuo4/de5 .",
+              "de": "Die Schale wurde letztes Jahr gemacht."
+            },
+            {
+              "id": "h6-pc18-q2c",
+              "zh": "这个碗是国宝。",
+              "words": [
+                "这个|zhe4 ge5",
+                "碗|wan3",
+                "是|shi4",
+                "国宝|guo2 bao3"
+              ],
+              "spoken": "zhe4 ge5/wan3/shi4/guo2 bao3 .",
+              "de": "Die Schale ist ein Nationalschatz."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc18-20",
+          "gap": 13,
+          "wrong": [
+            "收藏|shou1 cang2",
+            "考古|kao3 gu3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc18-21",
+          "at": "h6-pc18-24",
+          "q": {
+            "id": "h6-pc18-q3",
+            "zh": "阿姨知道碗是新的以后，有什么反应？",
+            "words": [
+              "阿姨|a1 yi2",
+              "知道|zhi1 dao4",
+              "碗|wan3",
+              "是|shi4",
+              "新|xin1",
+              "的|de5",
+              "以后|yi3 hou4",
+              "有|you3",
+              "什么|shen2 me5",
+              "反应|fan3 ying4"
+            ],
+            "spoken": "a1 yi2/zhi1 dao4/wan3/shi4/xin1/de5/yi3 hou4 , you3/shen2 me5/fan3 ying4 ?",
+            "de": "Wie hat die Mutter reagiert, als sie erfuhr, dass die Schale neu ist?"
+          },
+          "options": [
+            {
+              "id": "h6-pc18-q3a",
+              "zh": "她不生气，说碗的价值在她的记忆里。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "生气|sheng1 qi4",
+                "说|shuo1",
+                "碗|wan3",
+                "的|de5",
+                "价值|jia4 zhi2",
+                "在|zai4",
+                "她|ta1",
+                "的|de5",
+                "记忆|ji4 yi4",
+                "里|li3"
+              ],
+              "spoken": "ta1/bu4/sheng1 qi4 , shuo1/wan3/de5/jia4 zhi2/zai4/ta1/de5/ji4 yi4/li3 .",
+              "de": "Sie ärgerte sich nicht und sagte, der Wert liege in ihrer Erinnerung."
+            },
+            {
+              "id": "h6-pc18-q3b",
+              "zh": "她很生气，想回市场去。",
+              "words": [
+                "她|ta1",
+                "很|hen3",
+                "生气|sheng1 qi4",
+                "想|xiang3",
+                "回|hui2",
+                "市场|shi4 chang3",
+                "去|qu4"
+              ],
+              "spoken": "ta1/hen3/sheng1 qi4 , xiang3/hui2/shi4 chang3/qu4 .",
+              "de": "Sie war wütend und wollte zurück auf den Markt."
+            },
+            {
+              "id": "h6-pc18-q3c",
+              "zh": "她马上把碗送给了小王。",
+              "words": [
+                "她|ta1",
+                "马上|ma3 shang4",
+                "把|ba3",
+                "碗|wan3",
+                "送|song4",
+                "给|gei3",
+                "了|le5",
+                "小|xiao3",
+                "王|wang2"
+              ],
+              "spoken": "ta1/ma3 shang4/ba2/wan3/song4/gei3/le5/xiao3/wang2 .",
+              "de": "Sie schenkte die Schale sofort Xiao Wang."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc18-19",
+            "h6-pc18-23",
+            "h6-pc18-28"
+          ]
+        },
+        {
+          "q": "Was hat die Mutter in Peking überrascht?",
+          "options": [
+            "Dass alle mit dem Handy bezahlen, sogar auf dem Markt.",
+            "Dass es keine Taxis gibt.",
+            "Dass niemand Baozi isst."
+          ],
+          "answer": 0,
+          "at": "h6-pc18-26"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc18-29",
+          "at": "h6-pc18-33",
+          "q": {
+            "id": "h6-pc18-q4",
+            "zh": "小王为什么晚上还要查资料？",
+            "words": [
+              "小|xiao3",
+              "王|wang2",
+              "为什么|wei4 shen2 me5",
+              "晚上|wan3 shang5",
+              "还|hai2",
+              "要|yao4",
+              "查|cha2",
+              "资料|zi1 liao4"
+            ],
+            "spoken": "xiao3/wang2/wei4 shen2 me5/wan3 shang5/hai2/yao4/cha2/zi1 liao4 ?",
+            "de": "Warum will Xiao Wang abends noch nachlesen?"
+          },
+          "options": [
+            {
+              "id": "h6-pc18-q4a",
+              "zh": "阿姨问了一个问题，她回答不了。",
+              "words": [
+                "阿姨|a1 yi2",
+                "问|wen4",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "问题|wen4 ti2",
+                "她|ta1",
+                "回答|hui2 da2",
+                "不|bu4",
+                "了|liao3"
+              ],
+              "spoken": "a1 yi2/wen4/le5/yi2/ge5/wen4 ti2 , ta1/hui2 da2/bu4/liao3 .",
+              "de": "Die Mutter hat eine Frage gestellt, die sie nicht beantworten kann."
+            },
+            {
+              "id": "h6-pc18-q4b",
+              "zh": "她明天要考试。",
+              "words": [
+                "她|ta1",
+                "明天|ming2 tian1",
+                "要|yao4",
+                "考试|kao3 shi4"
+              ],
+              "spoken": "ta1/ming2 tian1/yao4/kao3 shi4 .",
+              "de": "Sie hat morgen eine Prüfung."
+            },
+            {
+              "id": "h6-pc18-q4c",
+              "zh": "浩然请她写一篇文章。",
+              "words": [
+                "浩然|hao4 ran2",
+                "请|qing3",
+                "她|ta1",
+                "写|xie3",
+                "一|yi1",
+                "篇|pian1",
+                "文章|wen2 zhang1"
+              ],
+              "spoken": "hao4 ran2/qing3/ta1/xie3/yi4/pian1/wen2 zhang1 .",
+              "de": "Haoran hat sie gebeten, einen Artikel zu schreiben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "瓷器|ci2 qi4",
+            "收藏|shou1 cang2",
+            "国宝|guo2 bao3",
+            "鉴定|jian4 ding4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

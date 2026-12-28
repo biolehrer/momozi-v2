@@ -22709,6 +22709,1483 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv18",
+      "title": "Wer kennt sich aus?",
+      "scene": "Im Kaiserpalast erklärt Xiao Wang alles, und Lena übersetzt für ihre Mutter.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiaowang": {
+          "name": "小王",
+          "de": "Xiao Wang",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv18-01",
+          "who": "xiaowang",
+          "zh": "我们现在站在故宫的中央。你们往北看，这条路一直通到最后面。",
+          "words": [
+            "我们|wo3 men5",
+            "现在|xian4 zai4",
+            "站|zhan4",
+            "在|zai4",
+            "故宫|gu4 gong1",
+            "的|de5",
+            "中央|zhong1 yang1",
+            "你们|ni3 men5",
+            "往|wang3",
+            "北|bei3",
+            "看|kan4",
+            "这|zhe4",
+            "条|tiao2",
+            "路|lu4",
+            "一直|yi4 zhi2",
+            "通|tong1",
+            "到|dao4",
+            "最后|zui4 hou4",
+            "面|mian4"
+          ],
+          "spoken": "wo3 men5/xian4 zai4/zhan4/zai4/gu4 gong1/de5/zhong1 yang1 . ni3 men5/wang2/bei3/kan4 , zhe4/tiao2/lu4/yi4 zhi2/tong1/dao4/zui4 hou4/mian4 .",
+          "de": "Wir stehen jetzt mitten im Kaiserpalast. Schaut nach Norden, dieser Weg führt bis ganz nach hinten.",
+          "lit": "Wir stehen jetzt in der Mitte des Kaiserpalasts. Schaut nach Norden, dieser Weg geht durch bis ganz hinten."
+        },
+        {
+          "id": "h6-cv18-02",
+          "who": "lena",
+          "zh": "我妈妈问：为什么这里的房子看起来都差不多？",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "问|wen4",
+            "为什么|wei4 shen2 me5",
+            "这里|zhe4 li3",
+            "的|de5",
+            "房子|fang2 zi5",
+            "看|kan4",
+            "起来|qi3 lai2",
+            "都|dou1",
+            "差不多|cha4 bu5 duo1"
+          ],
+          "spoken": "wo3/ma1 ma5/wen4 : wei4 shen2 me5/zhe4 li5/de5/fang2 zi5/kan4/qi3 lai5/dou1/cha4 bu5 duo1 ?",
+          "de": "Meine Mutter fragt: Warum sehen die Gebäude hier alle so ähnlich aus?",
+          "lit": "Meine Mama fragt: Warum sehen die Häuser hier alle ungefähr gleich aus?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我妈妈问：故宫里能买包子吗？",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "问|wen4",
+                  "故宫|gu4 gong1",
+                  "里|li3",
+                  "能|neng2",
+                  "买|mai3",
+                  "包子|bao1 zi5",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/ma1 ma5/wen4 : gu4 gong1/li3/neng2/mai3/bao1 zi5/ma5 ?",
+                "de": "Meine Mutter fragt: Kann man im Kaiserpalast Baozi kaufen?",
+                "why": "Die Mutter wundert sich über die Gebäude, nicht über das Essen."
+              },
+              {
+                "zh": "我妈妈说，这里的房子都不好看。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "说|shuo1",
+                  "这里|zhe4 li3",
+                  "的|de5",
+                  "房子|fang2 zi5",
+                  "都|dou1",
+                  "不|bu4",
+                  "好看|hao3 kan4"
+                ],
+                "spoken": "wo3/ma1 ma5/shuo1 , zhe4 li5/de5/fang2 zi5/dou1/bu4/hao3 kan4 .",
+                "de": "Meine Mutter sagt, die Gebäude hier seien alle hässlich.",
+                "why": "Die Mutter ist begeistert; Lena würde so etwas auch nicht übersetzen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-03",
+          "who": "xiaowang",
+          "zh": "因为故宫特别讲究对称。最重要的建筑物都在中间，左右两边一模一样。",
+          "words": [
+            "因为|yin1 wei4",
+            "故宫|gu4 gong1",
+            "特别|te4 bie2",
+            "讲究|jiang3 jiu5",
+            "对称|dui4 chen4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "建筑物|jian4 zhu4 wu4",
+            "都|dou1",
+            "在|zai4",
+            "中间|zhong1 jian1",
+            "左右|zuo3 you4",
+            "两|liang3",
+            "边|bian1",
+            "一模一样|yi4 mu2 yi2 yang4"
+          ],
+          "spoken": "yin1 wei4/gu4 gong1/te4 bie2/jiang3 jiu5/dui4 chen4 . zui4/zhong4 yao4/de5/jian4 zhu4 wu4/dou1/zai4/zhong1 jian1 , zuo3 you4/liang3/bian1/yi4 mu2 yi2 yang4 .",
+          "de": "Weil der Kaiserpalast ganz besonders auf Symmetrie achtet. Die wichtigsten Gebäude stehen in der Mitte, links und rechts ist alles genau gleich.",
+          "lit": "Weil der Kaiserpalast besonders Wert auf Symmetrie legt. Die wichtigsten Bauwerke sind alle in der Mitte, die beiden Seiten links und rechts sind genau gleich."
+        },
+        {
+          "id": "h6-cv18-04",
+          "who": "xiaowang",
+          "zh": "东边有什么，西边就有什么。以前皇帝走中间的路，别人只能走两边。",
+          "words": [
+            "东|dong1",
+            "边|bian1",
+            "有|you3",
+            "什么|shen2 me5",
+            "西|xi1",
+            "边|bian1",
+            "就|jiu4",
+            "有|you3",
+            "什么|shen2 me5",
+            "以前|yi3 qian2",
+            "皇帝|huang2 di4",
+            "走|zou3",
+            "中间|zhong1 jian1",
+            "的|de5",
+            "路|lu4",
+            "别人|bie2 ren2",
+            "只能|zhi3 neng2",
+            "走|zou3",
+            "两|liang3",
+            "边|bian1"
+          ],
+          "spoken": "dong1/bian1/you3/shen2 me5 , xi1/bian1/jiu4/you3/shen2 me5 . yi3 qian2/huang2 di4/zou3/zhong1 jian1/de5/lu4 , bie2 ren2/zhi3 neng2/zou2/liang3/bian1 .",
+          "de": "Was im Osten steht, steht auch im Westen. Früher ging der Kaiser den Weg in der Mitte, alle anderen nur an den Seiten.",
+          "lit": "Was es im Osten gibt, gibt es auch im Westen. Früher ging der Kaiser den Weg in der Mitte, andere konnten nur an den beiden Seiten gehen."
+        },
+        {
+          "id": "h6-cv18-05",
+          "who": "lena",
+          "zh": "那我们现在走在中间，是不是也成了皇帝？",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "现在|xian4 zai4",
+            "走|zou3",
+            "在|zai4",
+            "中间|zhong1 jian1",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "也|ye3",
+            "成|cheng2",
+            "了|le5",
+            "皇帝|huang2 di4"
+          ],
+          "spoken": "na4/wo3 men5/xian4 zai4/zou3/zai4/zhong1 jian1 , shi4/bu5/shi4/ye3/cheng2/le5/huang2 di4 ?",
+          "de": "Und jetzt, wo wir in der Mitte gehen, sind wir dann auch Kaiser?",
+          "lit": "Dann gehen wir jetzt in der Mitte, sind wir dann auch zum Kaiser geworden?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们快走到两边去吧，我怕。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "快|kuai4",
+                  "走|zou3",
+                  "到|dao4",
+                  "两|liang3",
+                  "边|bian1",
+                  "去|qu4",
+                  "吧|ba5",
+                  "我|wo3",
+                  "怕|pa4"
+                ],
+                "spoken": "na4/wo3 men5/kuai4/zou3/dao4/liang3/bian1/qu4/ba5 , wo3/pa4 .",
+                "de": "Dann gehen wir schnell an die Seite, ich habe Angst.",
+                "why": "Heute darf jeder in der Mitte gehen; Lena macht eher einen Scherz."
+              },
+              {
+                "zh": "那皇帝走中间，是因为中间比较近吗？",
+                "words": [
+                  "那|na4",
+                  "皇帝|huang2 di4",
+                  "走|zou3",
+                  "中间|zhong1 jian1",
+                  "是|shi4",
+                  "因为|yin1 wei4",
+                  "中间|zhong1 jian1",
+                  "比较|bi3 jiao4",
+                  "近|jin4",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/huang2 di4/zou3/zhong1 jian1 , shi4/yin1 wei4/zhong1 jian1/bi3 jiao4/jin4/ma5 ?",
+                "de": "Ging der Kaiser in der Mitte, weil es da kürzer ist?",
+                "why": "Alle Wege sind gleich lang; Xiao Wang hat den Grund schon erklärt: Die Mitte war dem Kaiser vorbehalten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-06",
+          "who": "xiaowang",
+          "zh": "现在的游人谁都可以走。可是几百年前，走错了路可是大事。",
+          "words": [
+            "现在|xian4 zai4",
+            "的|de5",
+            "游人|you2 ren2",
+            "谁|shei2",
+            "都|dou1",
+            "可以|ke3 yi3",
+            "走|zou3",
+            "可是|ke3 shi4",
+            "几|ji3",
+            "百|bai3",
+            "年|nian2",
+            "前|qian2",
+            "走|zou3",
+            "错|cuo4",
+            "了|le5",
+            "路|lu4",
+            "可是|ke3 shi4",
+            "大事|da4 shi4"
+          ],
+          "spoken": "xian4 zai4/de5/you2 ren2/shei2/dou1/ke2 yi2/zou3 . ke3 shi4/ji2/bai3/nian2/qian2 , zou3/cuo4/le5/lu4/ke3 shi4/da4 shi4 .",
+          "de": "Heute dürfen alle Besucher hier gehen. Aber vor ein paar hundert Jahren war ein falscher Weg eine ernste Sache.",
+          "lit": "Die heutigen Besucher dürfen alle gehen. Aber vor ein paar hundert Jahren war es eine große Sache, den falschen Weg zu gehen."
+        },
+        {
+          "id": "h6-cv18-07",
+          "who": "lena",
+          "zh": "我妈妈想知道，故宫是什么时候建好的。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "故宫|gu4 gong1",
+            "是|shi4",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "建|jian4",
+            "好|hao3",
+            "的|de5"
+          ],
+          "spoken": "wo3/ma1 ma5/xiang3/zhi1 dao4 , gu4 gong1/shi4/shen2 me5/shi2 hou5/jian4/hao3/de5 .",
+          "de": "Meine Mutter möchte wissen, wann der Kaiserpalast fertig gebaut wurde.",
+          "lit": "Meine Mama will wissen, wann der Kaiserpalast fertig gebaut wurde.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我妈妈想知道，你是什么时候来北京的。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "想|xiang3",
+                  "知道|zhi1 dao4",
+                  "你|ni3",
+                  "是|shi4",
+                  "什么|shen2 me5",
+                  "时候|shi2 hou5",
+                  "来|lai2",
+                  "北京|bei3 jing1",
+                  "的|de5"
+                ],
+                "spoken": "wo3/ma1 ma5/xiang3/zhi1 dao4 , ni3/shi4/shen2 me5/shi2 hou5/lai2/bei3 jing1/de5 .",
+                "de": "Meine Mutter möchte wissen, wann du nach Peking gekommen bist.",
+                "why": "Die Mutter fragt nach dem Kaiserpalast; Xiao Wang lebt in Berlin."
+              },
+              {
+                "zh": "我妈妈想知道，故宫明天开不开门。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "想|xiang3",
+                  "知道|zhi1 dao4",
+                  "故宫|gu4 gong1",
+                  "明天|ming2 tian1",
+                  "开|kai1",
+                  "不|bu4",
+                  "开|kai1",
+                  "门|men2"
+                ],
+                "spoken": "wo3/ma1 ma5/xiang3/zhi1 dao4 , gu4 gong1/ming2 tian1/kai1/bu5/kai1/men2 .",
+                "de": "Meine Mutter möchte wissen, ob der Kaiserpalast morgen geöffnet hat.",
+                "why": "Die Familie ist gerade dort; am Sonntag fahren sie in den Sommerpalast."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-08",
+          "who": "xiaowang",
+          "zh": "公元一四二零年建好的，到现在六百多年了。一共有二十四个皇帝在这里住过。",
+          "words": [
+            "公元|gong1 yuan2",
+            "一|yi1",
+            "四|si4",
+            "二|er4",
+            "零|ling2",
+            "年|nian2",
+            "建|jian4",
+            "好|hao3",
+            "的|de5",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "六|liu4",
+            "百|bai3",
+            "多|duo1",
+            "年|nian2",
+            "了|le5",
+            "一共|yi2 gong4",
+            "有|you3",
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "个|ge4",
+            "皇帝|huang2 di4",
+            "在|zai4",
+            "这里|zhe4 li3",
+            "住|zhu4",
+            "过|guo5"
+          ],
+          "spoken": "gong1 yuan2/yi1/si4/er4/ling2/nian2/jian4/hao3/de5 , dao4/xian4 zai4/liu4/bai3/duo1/nian2/le5 . yi2 gong4/you3/er4/shi2/si4/ge5/huang2 di4/zai4/zhe4 li5/zhu4/guo5 .",
+          "de": "Fertig war er im Jahr 1420, das ist über sechshundert Jahre her. Insgesamt haben hier vierundzwanzig Kaiser gewohnt.",
+          "lit": "Im Jahr 1420 nach Christus wurde er fertig gebaut, bis jetzt sind es über sechshundert Jahre. Insgesamt haben vierundzwanzig Kaiser hier gewohnt."
+        },
+        {
+          "id": "h6-cv18-09",
+          "who": "lena",
+          "zh": "二十四个？我只记得一个半。",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "个|ge4",
+            "我|wo3",
+            "只|zhi3",
+            "记得|ji4 de5",
+            "一|yi1",
+            "个|ge4",
+            "半|ban4"
+          ],
+          "spoken": "er4/shi2/si4/ge5 ? wo2/zhi3/ji4 de5/yi2/ge5/ban4 .",
+          "de": "Vierundzwanzig? Ich kann mir gerade mal anderthalb merken.",
+          "lit": "Vierundzwanzig? Ich erinnere mich nur an anderthalb.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "二十四个？那他们一起住在这里吗？",
+                "words": [
+                  "二|er4",
+                  "十|shi2",
+                  "四|si4",
+                  "个|ge4",
+                  "那|na4",
+                  "他们|ta1 men5",
+                  "一起|yi4 qi3",
+                  "住|zhu4",
+                  "在|zai4",
+                  "这里|zhe4 li3",
+                  "吗|ma5"
+                ],
+                "spoken": "er4/shi2/si4/ge5 ? na4/ta1 men5/yi4 qi3/zhu4/zai4/zhe4 li5/ma5 ?",
+                "de": "Vierundzwanzig? Haben die alle gleichzeitig hier gewohnt?",
+                "why": "Die Kaiser haben nacheinander regiert, nicht zur selben Zeit."
+              },
+              {
+                "zh": "二十四个？那故宫一定是去年建的。",
+                "words": [
+                  "二|er4",
+                  "十|shi2",
+                  "四|si4",
+                  "个|ge4",
+                  "那|na4",
+                  "故宫|gu4 gong1",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "去年|qu4 nian2",
+                  "建|jian4",
+                  "的|de5"
+                ],
+                "spoken": "er4/shi2/si4/ge5 ? na4/gu4 gong1/yi2 ding4/shi4/qu4 nian2/jian4/de5 .",
+                "de": "Vierundzwanzig? Dann ist der Palast sicher letztes Jahr gebaut worden.",
+                "why": "Xiao Wang hat eben gesagt, dass er über sechshundert Jahre alt ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-10",
+          "who": "xiaowang",
+          "zh": "没关系，他们属于两个朝代，前后一共四百九十一年。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "他们|ta1 men5",
+            "属于|shu3 yu2",
+            "两|liang3",
+            "个|ge4",
+            "朝代|chao2 dai4",
+            "前后|qian2 hou4",
+            "一共|yi2 gong4",
+            "四|si4",
+            "百|bai3",
+            "九|jiu3",
+            "十|shi2",
+            "一|yi1",
+            "年|nian2"
+          ],
+          "spoken": "mei2 guan1 xi5 , ta1 men5/shu3 yu2/liang3/ge5/chao2 dai4 , qian2 hou4/yi2 gong4/si4/bai2/jiu3/shi2/yi1/nian2 .",
+          "de": "Macht nichts. Sie gehörten zu zwei Dynastien, insgesamt vierhunderteinundneunzig Jahre.",
+          "lit": "Macht nichts, sie gehören zu zwei Dynastien, vorher und nachher insgesamt 491 Jahre."
+        },
+        {
+          "id": "h6-cv18-11",
+          "who": "lena",
+          "zh": "我妈妈又问：这么宏大的宫，到底有多少个房间？",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "又|you4",
+            "问|wen4",
+            "这么|zhe4 me5",
+            "宏大|hong2 da4",
+            "的|de5",
+            "宫|gong1",
+            "到底|dao4 di3",
+            "有|you3",
+            "多少|duo1 shao5",
+            "个|ge4",
+            "房间|fang2 jian1"
+          ],
+          "spoken": "wo3/ma1 ma5/you4/wen4 : zhe4 me5/hong2 da4/de5/gong1 , dao4 di2/you3/duo1 shao5/ge5/fang2 jian1 ?",
+          "de": "Meine Mutter fragt noch: Wie viele Räume hat so ein riesiger Palast eigentlich?",
+          "lit": "Meine Mama fragt wieder: So ein gewaltiger Palast, wie viele Räume hat er eigentlich?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我妈妈又问：这么宏大的宫，一个月房租多少钱？",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "又|you4",
+                  "问|wen4",
+                  "这么|zhe4 me5",
+                  "宏大|hong2 da4",
+                  "的|de5",
+                  "宫|gong1",
+                  "一|yi1",
+                  "个|ge4",
+                  "月|yue4",
+                  "房租|fang2 zu1",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "wo3/ma1 ma5/you4/wen4 : zhe4 me5/hong2 da4/de5/gong1 , yi2/ge5/yue4/fang2 zu1/duo1 shao5/qian2 ?",
+                "de": "Meine Mutter fragt noch: Wie viel Miete kostet so ein riesiger Palast im Monat?",
+                "why": "Im Kaiserpalast wohnt heute niemand mehr; dort zahlt man keine Miete."
+              },
+              {
+                "zh": "我妈妈又问：这么宏大的宫，为什么没有人住？",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "又|you4",
+                  "问|wen4",
+                  "这么|zhe4 me5",
+                  "宏大|hong2 da4",
+                  "的|de5",
+                  "宫|gong1",
+                  "为什么|wei4 shen2 me5",
+                  "没有|mei2 you3",
+                  "人|ren2",
+                  "住|zhu4"
+                ],
+                "spoken": "wo3/ma1 ma5/you4/wen4 : zhe4 me5/hong2 da4/de5/gong1 , wei4 shen2 me5/mei2 you3/ren2/zhu4 ?",
+                "de": "Meine Mutter fragt noch: Warum wohnt in so einem riesigen Palast niemand?",
+                "why": "Das passt nicht zu Xiao Wangs Antwort, die von der Zahl der Räume handelt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-12",
+          "who": "xiaowang",
+          "zh": "大概九千多间。可是有一个传说：故宫有九千九百九十九间半。",
+          "words": [
+            "大概|da4 gai4",
+            "九|jiu3",
+            "千|qian1",
+            "多|duo1",
+            "间|jian1",
+            "可是|ke3 shi4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "传说|chuan2 shuo1",
+            "故宫|gu4 gong1",
+            "有|you3",
+            "九|jiu3",
+            "千|qian1",
+            "九|jiu3",
+            "百|bai3",
+            "九|jiu3",
+            "十|shi2",
+            "九|jiu3",
+            "间|jian1",
+            "半|ban4"
+          ],
+          "spoken": "da4 gai4/jiu3/qian1/duo1/jian1 . ke3 shi4/you3/yi2/ge5/chuan2 shuo1 : gu4 gong1/you2/jiu3/qian1/jiu2/bai2/jiu3/shi2/jiu3/jian1/ban4 .",
+          "de": "Ungefähr neuntausend und noch etwas. Aber es gibt eine Legende: Der Palast habe neuntausendneunhundertneunundneunzigeinhalb Räume.",
+          "lit": "Ungefähr über neuntausend. Aber es gibt eine Legende: Der Kaiserpalast hat neuntausendneunhundertneunundneunzigeinhalb Räume."
+        },
+        {
+          "id": "h6-cv18-13",
+          "who": "lena",
+          "zh": "半间？半间房间是什么样子？",
+          "words": [
+            "半|ban4",
+            "间|jian1",
+            "半|ban4",
+            "间|jian1",
+            "房间|fang2 jian1",
+            "是|shi4",
+            "什么|shen2 me5",
+            "样子|yang4 zi5"
+          ],
+          "spoken": "ban4/jian1 ? ban4/jian1/fang2 jian1/shi4/shen2 me5/yang4 zi5 ?",
+          "de": "Einen halben? Wie sieht denn ein halber Raum aus?",
+          "lit": "Einen halben Raum? Wie sieht ein halber Raum aus?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "半间？那是给游人休息的吗？",
+                "words": [
+                  "半|ban4",
+                  "间|jian1",
+                  "那|na4",
+                  "是|shi4",
+                  "给|gei3",
+                  "游人|you2 ren2",
+                  "休息|xiu1 xi5",
+                  "的|de5",
+                  "吗|ma5"
+                ],
+                "spoken": "ban4/jian1 ? na4/shi4/gei3/you2 ren2/xiu1 xi5/de5/ma5 ?",
+                "de": "Einen halben? Ist der für die Besucher zum Ausruhen?",
+                "why": "Xiao Wang erzählt eine alte Legende; mit heutigen Besuchern hat sie nichts zu tun."
+              },
+              {
+                "zh": "九千间？我不信，你在开玩笑。",
+                "words": [
+                  "九|jiu3",
+                  "千|qian1",
+                  "间|jian1",
+                  "我|wo3",
+                  "不|bu4",
+                  "信|xin4",
+                  "你|ni3",
+                  "在|zai4",
+                  "开玩笑|kai1 wan2 xiao4"
+                ],
+                "spoken": "jiu3/qian1/jian1 ? wo3/bu2/xin4 , ni3/zai4/kai1 wan2 xiao4 .",
+                "de": "Neuntausend? Das glaube ich nicht, du machst Witze.",
+                "why": "Xiao Wang nennt die echte Zahl und dann eine Legende; Lena fragt nach dem Seltsamen daran, dem halben Raum."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-14",
+          "who": "xiaowang",
+          "zh": "传说天上的宫有一万间房间，皇帝不敢比天上还多，所以少了半间。",
+          "words": [
+            "传说|chuan2 shuo1",
+            "天上|tian1 shang4",
+            "的|de5",
+            "宫|gong1",
+            "有|you3",
+            "一|yi1",
+            "万|wan4",
+            "间|jian1",
+            "房间|fang2 jian1",
+            "皇帝|huang2 di4",
+            "不|bu4",
+            "敢|gan3",
+            "比|bi3",
+            "天上|tian1 shang4",
+            "还|hai2",
+            "多|duo1",
+            "所以|suo3 yi3",
+            "少|shao3",
+            "了|le5",
+            "半|ban4",
+            "间|jian1"
+          ],
+          "spoken": "chuan2 shuo1/tian1 shang4/de5/gong1/you3/yi2/wan4/jian1/fang2 jian1 , huang2 di4/bu4/gan2/bi3/tian1 shang4/hai2/duo1 , suo2 yi2/shao3/le5/ban4/jian1 .",
+          "de": "Der Legende nach hat der Palast im Himmel zehntausend Räume; der Kaiser wagte nicht, mehr zu haben als der Himmel, darum fehlt ein halber.",
+          "lit": "Die Legende sagt, der Palast im Himmel hat zehntausend Räume, der Kaiser wagte nicht, noch mehr als der Himmel zu haben, darum hat er einen halben Raum weniger."
+        },
+        {
+          "id": "h6-cv18-15",
+          "who": "lena",
+          "zh": "我妈妈说，你讲得比导游还好。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "你|ni3",
+            "讲|jiang3",
+            "得|de5",
+            "比|bi3",
+            "导游|dao3 you2",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "wo3/ma1 ma5/shuo1 , ni2/jiang3/de5/bi2/dao3 you2/hai2/hao3 .",
+          "de": "Meine Mutter sagt, du erklärst besser als eine Reiseführerin.",
+          "lit": "Meine Mama sagt, du erklärst noch besser als ein Reiseführer.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我妈妈说，你讲得太快，她一句也没记住。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "说|shuo1",
+                  "你|ni3",
+                  "讲|jiang3",
+                  "得|de5",
+                  "太|tai4",
+                  "快|kuai4",
+                  "她|ta1",
+                  "一|yi1",
+                  "句|ju4",
+                  "也|ye3",
+                  "没|mei2",
+                  "记|ji4",
+                  "住|zhu4"
+                ],
+                "spoken": "wo3/ma1 ma5/shuo1 , ni2/jiang3/de5/tai4/kuai4 , ta1/yi2/ju4/ye3/mei2/ji4/zhu4 .",
+                "de": "Meine Mutter sagt, du sprichst zu schnell, sie hat sich nichts gemerkt.",
+                "why": "Die Mutter versteht kein Chinesisch; wie schnell Xiao Wang spricht, merkt sie nur an Lenas Übersetzung."
+              },
+              {
+                "zh": "我妈妈说，她想换一个导游。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "说|shuo1",
+                  "她|ta1",
+                  "想|xiang3",
+                  "换|huan4",
+                  "一|yi1",
+                  "个|ge4",
+                  "导游|dao3 you2"
+                ],
+                "spoken": "wo3/ma1 ma5/shuo1 , ta1/xiang3/huan4/yi2/ge5/dao3 you2 .",
+                "de": "Meine Mutter sagt, sie möchte eine andere Reiseführerin.",
+                "why": "Die Mutter ist von Xiao Wang begeistert, wie in der Lektion davor."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-16",
+          "who": "xiaowang",
+          "zh": "其实我也是第一次来故宫。",
+          "words": [
+            "其实|qi2 shi2",
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "来|lai2",
+            "故宫|gu4 gong1"
+          ],
+          "spoken": "qi2 shi2/wo2/ye3/shi4/di4/yi1/ci4/lai2/gu4 gong1 .",
+          "de": "Eigentlich bin ich auch zum ersten Mal im Kaiserpalast.",
+          "lit": "Eigentlich komme ich auch zum ersten Mal in den Kaiserpalast."
+        },
+        {
+          "id": "h6-cv18-17",
+          "who": "lena",
+          "zh": "第一次？那你怎么知道得这么多？我在北京住了四年，知道的还没有你的一半。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "那|na4",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "得|de5",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "我|wo3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "住|zhu4",
+            "了|le5",
+            "四|si4",
+            "年|nian2",
+            "知道|zhi1 dao4",
+            "的|de5",
+            "还|hai2",
+            "没有|mei2 you3",
+            "你|ni3",
+            "的|de5",
+            "一半|yi2 ban4"
+          ],
+          "spoken": "di4/yi1/ci4 ? na4/ni2/zen3 me5/zhi1 dao4/de5/zhe4 me5/duo1 ? wo3/zai4/bei3 jing1/zhu4/le5/si4/nian2 , zhi1 dao4/de5/hai2/mei2 you2/ni3/de5/yi2 ban4 .",
+          "de": "Zum ersten Mal? Woher weißt du dann so viel? Ich wohne seit vier Jahren in Peking und weiß nicht mal halb so viel wie du.",
+          "lit": "Zum ersten Mal? Wie weißt du dann so viel? Ich habe vier Jahre in Peking gewohnt, was ich weiß, ist noch nicht die Hälfte von deinem.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "第一次？那你肯定都是在网上随便看的。",
+                "words": [
+                  "第|di4",
+                  "一|yi1",
+                  "次|ci4",
+                  "那|na4",
+                  "你|ni3",
+                  "肯定|ken3 ding4",
+                  "都|dou1",
+                  "是|shi4",
+                  "在|zai4",
+                  "网上|wang3 shang5",
+                  "随便|sui2 bian4",
+                  "看|kan4",
+                  "的|de5"
+                ],
+                "spoken": "di4/yi1/ci4 ? na4/ni2/ken3 ding4/dou1/shi4/zai4/wang3 shang5/sui2 bian4/kan4/de5 .",
+                "de": "Zum ersten Mal? Dann hast du das bestimmt alles nur irgendwo im Netz gelesen.",
+                "why": "Lena ist ein bisschen neidisch, aber nicht unfreundlich."
+              },
+              {
+                "zh": "第一次？那下次你别来了。",
+                "words": [
+                  "第|di4",
+                  "一|yi1",
+                  "次|ci4",
+                  "那|na4",
+                  "下|xia4",
+                  "次|ci4",
+                  "你|ni3",
+                  "别|bie2",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "di4/yi1/ci4 ? na4/xia4/ci4/ni3/bie2/lai2/le5 .",
+                "de": "Zum ersten Mal? Dann komm nächstes Mal lieber nicht mit.",
+                "why": "So unhöflich ist Lena nicht; sie staunt eher."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-18",
+          "who": "xiaowang",
+          "zh": "我大学学的是历史嘛。在西安的时候，我常带朋友去看古迹，习惯了。",
+          "words": [
+            "我|wo3",
+            "大学|da4 xue2",
+            "学|xue2",
+            "的|de5",
+            "是|shi4",
+            "历史|li4 shi3",
+            "嘛|ma5",
+            "在|zai4",
+            "西安|xi1 an1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "常|chang2",
+            "带|dai4",
+            "朋友|peng2 you5",
+            "去|qu4",
+            "看|kan4",
+            "古迹|gu3 ji4",
+            "习惯|xi2 guan4",
+            "了|le5"
+          ],
+          "spoken": "wo3/da4 xue2/xue2/de5/shi4/li4 shi3/ma5 . zai4/xi1 an1/de5/shi2 hou5 , wo3/chang2/dai4/peng2 you5/qu4/kan4/gu3 ji4 , xi2 guan4/le5 .",
+          "de": "Ich habe doch Geschichte studiert. In Xi’an habe ich oft Freunde zu alten Stätten geführt, ich bin das gewohnt.",
+          "lit": "Was ich an der Uni studiert habe, ist doch Geschichte. Als ich in Xi’an war, habe ich oft Freunde mitgenommen, um historische Stätten anzusehen, ich bin es gewohnt."
+        },
+        {
+          "id": "h6-cv18-19",
+          "who": "xiaowang",
+          "zh": "可是丽娜，没有你，阿姨一句也听不懂。我讲的这些，都是你翻译的。",
+          "words": [
+            "可是|ke3 shi4",
+            "丽娜|li4 na4",
+            "没有|mei2 you3",
+            "你|ni3",
+            "阿姨|a1 yi2",
+            "一|yi1",
+            "句|ju4",
+            "也|ye3",
+            "听|ting1",
+            "不|bu4",
+            "懂|dong3",
+            "我|wo3",
+            "讲|jiang3",
+            "的|de5",
+            "这些|zhe4 xie1",
+            "都|dou1",
+            "是|shi4",
+            "你|ni3",
+            "翻译|fan1 yi4",
+            "的|de5"
+          ],
+          "spoken": "ke3 shi4/li4 na4 , mei2 you2/ni3 , a1 yi2/yi2/ju4/ye3/ting1/bu4/dong3 . wo2/jiang3/de5/zhe4 xie1 , dou1/shi4/ni3/fan1 yi4/de5 .",
+          "de": "Aber Lena, ohne dich versteht deine Mutter kein Wort. Alles, was ich erzähle, übersetzt ja du.",
+          "lit": "Aber Lena, ohne dich versteht die Tante keinen Satz. Das alles, was ich erzähle, hast du übersetzt."
+        },
+        {
+          "id": "h6-cv18-20",
+          "who": "lena",
+          "zh": "那倒是。今天我们两个，一个讲，一个翻译，谁也离不开谁。",
+          "words": [
+            "那|na4",
+            "倒是|dao4 shi4",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "两|liang3",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "讲|jiang3",
+            "一|yi1",
+            "个|ge4",
+            "翻译|fan1 yi4",
+            "谁|shei2",
+            "也|ye3",
+            "离|li2",
+            "不|bu4",
+            "开|kai1",
+            "谁|shei2"
+          ],
+          "spoken": "na4/dao4 shi4 . jin1 tian1/wo3 men5/liang3/ge5 , yi2/ge5/jiang3 , yi2/ge5/fan1 yi4 , shei2/ye3/li2/bu4/kai1/shei2 .",
+          "de": "Das stimmt. Heute sind wir zwei ein Team: Eine erzählt, eine übersetzt, keine kommt ohne die andere aus.",
+          "lit": "Das stimmt doch. Heute wir zwei, eine erzählt, eine übersetzt, keine kann sich von der anderen trennen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那倒是。所以以后你还是学德语吧，我不想翻译了。",
+                "words": [
+                  "那|na4",
+                  "倒是|dao4 shi4",
+                  "所以|suo3 yi3",
+                  "以后|yi3 hou4",
+                  "你|ni3",
+                  "还是|hai2 shi5",
+                  "学|xue2",
+                  "德语|de2 yu3",
+                  "吧|ba5",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "翻译|fan1 yi4",
+                  "了|le5"
+                ],
+                "spoken": "na4/dao4 shi4 . suo2 yi2/yi3 hou4/ni3/hai2 shi5/xue2/de2 yu3/ba5 , wo3/bu4/xiang3/fan1 yi4/le5 .",
+                "de": "Das stimmt. Dann lern du in Zukunft lieber Deutsch, ich habe keine Lust mehr zu übersetzen.",
+                "why": "Xiao Wang lebt seit sechs Jahren in Berlin, und Lena hilft gern."
+              },
+              {
+                "zh": "不对，我妈妈其实都听得懂。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "其实|qi2 shi2",
+                  "都|dou1",
+                  "听|ting1",
+                  "得|de5",
+                  "懂|dong3"
+                ],
+                "spoken": "bu2/dui4 , wo3/ma1 ma5/qi2 shi2/dou1/ting1/de5/dong3 .",
+                "de": "Stimmt nicht, meine Mutter versteht eigentlich alles.",
+                "why": "Lenas Mutter spricht kein Chinesisch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-21",
+          "who": "xiaowang",
+          "zh": "那你帮我告诉阿姨：这里的房子上面为什么都是黄色的？因为在古代，只有皇帝能用黄色。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "帮|bang1",
+            "我|wo3",
+            "告诉|gao4 su5",
+            "阿姨|a1 yi2",
+            "这里|zhe4 li3",
+            "的|de5",
+            "房子|fang2 zi5",
+            "上面|shang4 mian4",
+            "为什么|wei4 shen2 me5",
+            "都|dou1",
+            "是|shi4",
+            "黄色|huang2 se4",
+            "的|de5",
+            "因为|yin1 wei4",
+            "在|zai4",
+            "古代|gu3 dai4",
+            "只有|zhi3 you3",
+            "皇帝|huang2 di4",
+            "能|neng2",
+            "用|yong4",
+            "黄色|huang2 se4"
+          ],
+          "spoken": "na4/ni3/bang1/wo3/gao4 su5/a1 yi2 : zhe4 li5/de5/fang2 zi5/shang4 mian5/wei4 shen2 me5/dou1/shi4/huang2 se4/de5 ? yin1 wei4/zai4/gu3 dai4 , zhi2 you3/huang2 di4/neng2/yong4/huang2 se4 .",
+          "de": "Dann sag deiner Mutter bitte: Warum sind die Dächer hier alle gelb? Weil im Altertum nur der Kaiser Gelb verwenden durfte.",
+          "lit": "Dann hilf mir, der Tante zu sagen: Warum sind oben auf den Häusern hier alle gelb? Weil im Altertum nur der Kaiser Gelb benutzen konnte."
+        },
+        {
+          "id": "h6-cv18-22",
+          "who": "lena",
+          "zh": "我妈妈笑了。她说：我今天穿的就是黄色的衣服，那我算不算皇帝？",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "笑|xiao4",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "我|wo3",
+            "今天|jin1 tian1",
+            "穿|chuan1",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "黄色|huang2 se4",
+            "的|de5",
+            "衣服|yi1 fu5",
+            "那|na4",
+            "我|wo3",
+            "算|suan4",
+            "不|bu4",
+            "算|suan4",
+            "皇帝|huang2 di4"
+          ],
+          "spoken": "wo3/ma1 ma5/xiao4/le5 . ta1/shuo1 : wo3/jin1 tian1/chuan1/de5/jiu4 shi4/huang2 se4/de5/yi1 fu5 , na4/wo3/suan4/bu5/suan4/huang2 di4 ?",
+          "de": "Meine Mutter lacht. Sie sagt: Ich habe heute etwas Gelbes an, bin ich dann auch Kaiserin?",
+          "lit": "Meine Mama hat gelacht. Sie sagt: Was ich heute anhabe, ist gerade gelbe Kleidung, zähle ich dann als Kaiser?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我妈妈哭了。她说：黄色太难看了。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "哭|ku1",
+                  "了|le5",
+                  "她|ta1",
+                  "说|shuo1",
+                  "黄色|huang2 se4",
+                  "太|tai4",
+                  "难看|nan2 kan4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/ma1 ma5/ku1/le5 . ta1/shuo1 : huang2 se4/tai4/nan2 kan4/le5 .",
+                "de": "Meine Mutter weint. Sie sagt: Gelb ist zu hässlich.",
+                "why": "Die Mutter freut sich; zu Gelb hat sie gleich einen Scherz."
+              },
+              {
+                "zh": "我妈妈说：那我们快回去吧，别让皇帝看见。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "说|shuo1",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "快|kuai4",
+                  "回去|hui2 qu4",
+                  "吧|ba5",
+                  "别|bie2",
+                  "让|rang4",
+                  "皇帝|huang2 di4",
+                  "看见|kan4 jian4"
+                ],
+                "spoken": "wo3/ma1 ma5/shuo1 : na4/wo3 men5/kuai4/hui2 qu5/ba5 , bie2/rang4/huang2 di4/kan4 jian4 .",
+                "de": "Meine Mutter sagt: Dann gehen wir schnell zurück, damit uns der Kaiser nicht sieht.",
+                "why": "Hier gibt es längst keinen Kaiser mehr; die Mutter macht einen Scherz über ihre gelbe Kleidung."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-23",
+          "who": "xiaowang",
+          "zh": "算！今天阿姨就是故宫里唯一的皇帝，我们都走两边！",
+          "words": [
+            "算|suan4",
+            "今天|jin1 tian1",
+            "阿姨|a1 yi2",
+            "就是|jiu4 shi4",
+            "故宫|gu4 gong1",
+            "里|li3",
+            "唯一|wei2 yi1",
+            "的|de5",
+            "皇帝|huang2 di4",
+            "我们|wo3 men5",
+            "都|dou1",
+            "走|zou3",
+            "两|liang3",
+            "边|bian1"
+          ],
+          "spoken": "suan4 ! jin1 tian1/a1 yi2/jiu4 shi4/gu4 gong1/li3/wei2 yi1/de5/huang2 di4 , wo3 men5/dou1/zou2/liang3/bian1 !",
+          "de": "Klar! Heute ist deine Mutter der einzige Kaiser im Palast, wir anderen gehen alle an der Seite!",
+          "lit": "Zählt! Heute ist die Tante der einzige Kaiser im Kaiserpalast, wir gehen alle an den beiden Seiten!"
+        },
+        {
+          "id": "h6-cv18-24",
+          "who": "lena",
+          "zh": "那我就是皇帝的翻译。你呢？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "就是|jiu4 shi4",
+            "皇帝|huang2 di4",
+            "的|de5",
+            "翻译|fan1 yi4",
+            "你|ni3",
+            "呢|ne5"
+          ],
+          "spoken": "na4/wo3/jiu4 shi4/huang2 di4/de5/fan1 yi4 . ni3/ne5 ?",
+          "de": "Dann bin ich die Dolmetscherin des Kaisers. Und du?",
+          "lit": "Dann bin ich die Übersetzerin des Kaisers. Und du?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我也是皇帝。你呢？",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "也|ye3",
+                  "是|shi4",
+                  "皇帝|huang2 di4",
+                  "你|ni3",
+                  "呢|ne5"
+                ],
+                "spoken": "na4/wo2/ye3/shi4/huang2 di4 . ni3/ne5 ?",
+                "de": "Dann bin ich auch Kaiser. Und du?",
+                "why": "Xiao Wang hat gerade gesagt, es gibt heute nur einen Kaiser."
+              },
+              {
+                "zh": "那我们回家吧。你呢？",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5",
+                  "你|ni3",
+                  "呢|ne5"
+                ],
+                "spoken": "na4/wo3 men5/hui2/jia1/ba5 . ni3/ne5 ?",
+                "de": "Dann lass uns nach Hause gehen. Und du?",
+                "why": "Die Familie hat erst die Hälfte des Palasts gesehen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv18-25",
+          "who": "xiaowang",
+          "zh": "我？我是给皇帝讲故事的人。走吧，前面还有一半呢！",
+          "words": [
+            "我|wo3",
+            "我|wo3",
+            "是|shi4",
+            "给|gei3",
+            "皇帝|huang2 di4",
+            "讲|jiang3",
+            "故事|gu4 shi5",
+            "的|de5",
+            "人|ren2",
+            "走|zou3",
+            "吧|ba5",
+            "前面|qian2 mian4",
+            "还|hai2",
+            "有|you3",
+            "一半|yi2 ban4",
+            "呢|ne5"
+          ],
+          "spoken": "wo3 ? wo3/shi4/gei3/huang2 di4/jiang3/gu4 shi5/de5/ren2 . zou3/ba5 , qian2 mian5/hai2/you3/yi2 ban4/ne5 !",
+          "de": "Ich? Ich bin die, die dem Kaiser Geschichten erzählt. Kommt, vorne wartet noch die Hälfte!",
+          "lit": "Ich? Ich bin die Person, die dem Kaiser Geschichten erzählt. Gehen wir, vorne gibt es noch eine Hälfte!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo stehen die drei am Anfang?",
+          "options": [
+            "In der Mitte des Kaiserpalasts.",
+            "Vor dem Hotel.",
+            "Im Sommerpalast."
+          ],
+          "answer": 0,
+          "at": "h6-cv18-01"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv18-03",
+          "at": "h6-cv18-04",
+          "q": {
+            "id": "h6-cv18-q1",
+            "zh": "为什么故宫的房子看起来都差不多？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "故宫|gu4 gong1",
+              "的|de5",
+              "房子|fang2 zi5",
+              "看|kan4",
+              "起来|qi3 lai2",
+              "都|dou1",
+              "差不多|cha4 bu5 duo1"
+            ],
+            "spoken": "wei4 shen2 me5/gu4 gong1/de5/fang2 zi5/kan4/qi3 lai5/dou1/cha4 bu5 duo1 ?",
+            "de": "Warum sehen die Gebäude im Kaiserpalast ähnlich aus?"
+          },
+          "options": [
+            {
+              "id": "h6-cv18-q1a",
+              "zh": "故宫讲究对称，左右两边一模一样。",
+              "words": [
+                "故宫|gu4 gong1",
+                "讲究|jiang3 jiu5",
+                "对称|dui4 chen4",
+                "左右|zuo3 you4",
+                "两|liang3",
+                "边|bian1",
+                "一模一样|yi4 mu2 yi2 yang4"
+              ],
+              "spoken": "gu4 gong1/jiang3 jiu5/dui4 chen4 , zuo3 you4/liang3/bian1/yi4 mu2 yi2 yang4 .",
+              "de": "Der Palast achtet auf Symmetrie, links und rechts ist alles gleich."
+            },
+            {
+              "id": "h6-cv18-q1b",
+              "zh": "因为都是同一年建的。",
+              "words": [
+                "因为|yin1 wei4",
+                "都|dou1",
+                "是|shi4",
+                "同一|tong2 yi1",
+                "年|nian2",
+                "建|jian4",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/dou1/shi4/tong2 yi1/nian2/jian4/de5 .",
+              "de": "Weil alle im selben Jahr gebaut wurden."
+            },
+            {
+              "id": "h6-cv18-q1c",
+              "zh": "因为皇帝不喜欢别的样子。",
+              "words": [
+                "因为|yin1 wei4",
+                "皇帝|huang2 di4",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "别的|bie2 de5",
+                "样子|yang4 zi5"
+              ],
+              "spoken": "yin1 wei4/huang2 di4/bu4/xi3 huan5/bie2 de5/yang4 zi5 .",
+              "de": "Weil der Kaiser keine anderen Formen mochte."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv18-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv18-07",
+          "at": "h6-cv18-10",
+          "q": {
+            "id": "h6-cv18-q2",
+            "zh": "故宫是什么时候建好的？有多少个皇帝在这里住过？",
+            "words": [
+              "故宫|gu4 gong1",
+              "是|shi4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "建|jian4",
+              "好|hao3",
+              "的|de5",
+              "有|you3",
+              "多少|duo1 shao5",
+              "个|ge4",
+              "皇帝|huang2 di4",
+              "在|zai4",
+              "这里|zhe4 li3",
+              "住|zhu4",
+              "过|guo5"
+            ],
+            "spoken": "gu4 gong1/shi4/shen2 me5/shi2 hou5/jian4/hao3/de5 ? you3/duo1 shao5/ge5/huang2 di4/zai4/zhe4 li5/zhu4/guo5 ?",
+            "de": "Wann wurde der Kaiserpalast fertig, und wie viele Kaiser haben dort gewohnt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv18-q2a",
+              "zh": "一四二零年，二十四个皇帝。",
+              "words": [
+                "一|yi1",
+                "四|si4",
+                "二|er4",
+                "零|ling2",
+                "年|nian2",
+                "二|er4",
+                "十|shi2",
+                "四|si4",
+                "个|ge4",
+                "皇帝|huang2 di4"
+              ],
+              "spoken": "yi1/si4/er4/ling2/nian2 , er4/shi2/si4/ge5/huang2 di4 .",
+              "de": "Im Jahr 1420, vierundzwanzig Kaiser."
+            },
+            {
+              "id": "h6-cv18-q2b",
+              "zh": "六百年前，四个皇帝。",
+              "words": [
+                "六|liu4",
+                "百|bai3",
+                "年|nian2",
+                "前|qian2",
+                "四|si4",
+                "个|ge4",
+                "皇帝|huang2 di4"
+              ],
+              "spoken": "liu4/bai3/nian2/qian2 , si4/ge5/huang2 di4 .",
+              "de": "Vor sechshundert Jahren, vier Kaiser."
+            },
+            {
+              "id": "h6-cv18-q2c",
+              "zh": "一九二四年，两个皇帝。",
+              "words": [
+                "一|yi1",
+                "九|jiu3",
+                "二|er4",
+                "四|si4",
+                "年|nian2",
+                "两|liang3",
+                "个|ge4",
+                "皇帝|huang2 di4"
+              ],
+              "spoken": "yi1/jiu3/er4/si4/nian2 , liang3/ge5/huang2 di4 .",
+              "de": "Im Jahr 1924, zwei Kaiser."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv18-11",
+          "gap": 5,
+          "wrong": [
+            "对称|dui4 chen4",
+            "游人|you2 ren2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv18-12",
+          "at": "h6-cv18-14",
+          "q": {
+            "id": "h6-cv18-q3",
+            "zh": "传说为什么故宫少了半间房间？",
+            "words": [
+              "传说|chuan2 shuo1",
+              "为什么|wei4 shen2 me5",
+              "故宫|gu4 gong1",
+              "少|shao3",
+              "了|le5",
+              "半|ban4",
+              "间|jian1",
+              "房间|fang2 jian1"
+            ],
+            "spoken": "chuan2 shuo1/wei4 shen2 me5/gu4 gong1/shao3/le5/ban4/jian1/fang2 jian1 ?",
+            "de": "Warum fehlt dem Palast der Legende nach ein halber Raum?"
+          },
+          "options": [
+            {
+              "id": "h6-cv18-q3a",
+              "zh": "皇帝不敢比天上的宫还多。",
+              "words": [
+                "皇帝|huang2 di4",
+                "不|bu4",
+                "敢|gan3",
+                "比|bi3",
+                "天上|tian1 shang4",
+                "的|de5",
+                "宫|gong1",
+                "还|hai2",
+                "多|duo1"
+              ],
+              "spoken": "huang2 di4/bu4/gan2/bi3/tian1 shang4/de5/gong1/hai2/duo1 .",
+              "de": "Der Kaiser wagte nicht, mehr Räume zu haben als der Palast im Himmel."
+            },
+            {
+              "id": "h6-cv18-q3b",
+              "zh": "那半间房间被火烧了。",
+              "words": [
+                "那|na4",
+                "半|ban4",
+                "间|jian1",
+                "房间|fang2 jian1",
+                "被|bei4",
+                "火|huo3",
+                "烧|shao1",
+                "了|le5"
+              ],
+              "spoken": "na4/ban4/jian1/fang2 jian1/bei4/huo3/shao1/le5 .",
+              "de": "Der halbe Raum ist abgebrannt."
+            },
+            {
+              "id": "h6-cv18-q3c",
+              "zh": "钱不够，没有建完。",
+              "words": [
+                "钱|qian2",
+                "不够|bu2 gou4",
+                "没有|mei2 you3",
+                "建|jian4",
+                "完|wan2"
+              ],
+              "spoken": "qian2/bu2 gou4 , mei2 you3/jian4/wan2 .",
+              "de": "Das Geld reichte nicht, er wurde nicht fertig."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie oft war Xiao Wang schon im Kaiserpalast?",
+          "options": [
+            "Sie ist zum ersten Mal da.",
+            "Sie war schon oft da.",
+            "Sie war als Kind einmal da."
+          ],
+          "answer": 0,
+          "at": "h6-cv18-16"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv18-16",
+            "h6-cv18-18",
+            "h6-cv18-25"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv18-19",
+          "at": "h6-cv18-20",
+          "q": {
+            "id": "h6-cv18-q4",
+            "zh": "小王为什么说丽娜很重要？",
+            "words": [
+              "小|xiao3",
+              "王|wang2",
+              "为什么|wei4 shen2 me5",
+              "说|shuo1",
+              "丽娜|li4 na4",
+              "很|hen3",
+              "重要|zhong4 yao4"
+            ],
+            "spoken": "xiao3/wang2/wei4 shen2 me5/shuo1/li4 na4/hen3/zhong4 yao4 ?",
+            "de": "Warum sagt Xiao Wang, Lena sei wichtig?"
+          },
+          "options": [
+            {
+              "id": "h6-cv18-q4a",
+              "zh": "没有丽娜翻译，阿姨听不懂。",
+              "words": [
+                "没有|mei2 you3",
+                "丽娜|li4 na4",
+                "翻译|fan1 yi4",
+                "阿姨|a1 yi2",
+                "听|ting1",
+                "不|bu4",
+                "懂|dong3"
+              ],
+              "spoken": "mei2 you3/li4 na4/fan1 yi4 , a1 yi2/ting1/bu4/dong3 .",
+              "de": "Ohne Lenas Übersetzung versteht die Mutter nichts."
+            },
+            {
+              "id": "h6-cv18-q4b",
+              "zh": "丽娜比她知道得多。",
+              "words": [
+                "丽娜|li4 na4",
+                "比|bi3",
+                "她|ta1",
+                "知道|zhi1 dao4",
+                "得|de5",
+                "多|duo1"
+              ],
+              "spoken": "li4 na4/bi3/ta1/zhi1 dao4/de5/duo1 .",
+              "de": "Lena weiß mehr als sie."
+            },
+            {
+              "id": "h6-cv18-q4c",
+              "zh": "丽娜在北京住得最久。",
+              "words": [
+                "丽娜|li4 na4",
+                "在|zai4",
+                "北京|bei3 jing1",
+                "住|zhu4",
+                "得|de5",
+                "最|zui4",
+                "久|jiu3"
+              ],
+              "spoken": "li4 na4/zai4/bei3 jing1/zhu4/de5/zui4/jiu3 .",
+              "de": "Lena wohnt am längsten in Peking."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sind die Dächer im Kaiserpalast gelb?",
+          "options": [
+            "Gelb durfte früher nur der Kaiser verwenden.",
+            "Gelb war damals die billigste Farbe.",
+            "Die Mutter des Kaisers mochte Gelb."
+          ],
+          "answer": 0,
+          "at": "h6-cv18-21"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "对称|dui4 chen4",
+            "朝代|chao2 dai4",
+            "宏大|hong2 da4",
+            "公元|gong1 yuan2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

@@ -669,6 +669,34 @@
         "道路|dao4 lu4",
         "知道|zhi1 dao4"
       ]
+    },
+    "游人|you2 ren2": {
+      "wrong": [
+        "游泳|you2 yong3",
+        "游戏|you2 xi4",
+        "工人|gong1 ren2"
+      ]
+    },
+    "国宝|guo2 bao3": {
+      "wrong": [
+        "国家|guo2 jia1",
+        "宝贝|bao3 bei4",
+        "国际|guo2 ji4"
+      ]
+    },
+    "现存|xian4 cun2": {
+      "wrong": [
+        "现在|xian4 zai4",
+        "存款|cun2 kuan3",
+        "实现|shi2 xian4"
+      ]
+    },
+    "观光|guan1 guang1": {
+      "wrong": [
+        "观点|guan1 dian3",
+        "阳光|yang2 guang1",
+        "光明|guang1 ming2"
+      ]
     }
   }
 }
