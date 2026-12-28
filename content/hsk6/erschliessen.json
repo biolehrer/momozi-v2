@@ -767,6 +767,27 @@
         "帮助|bang1 zhu4",
         "互联网|hu4 lian2 wang3"
       ]
+    },
+    "日夜|ri4 ye4": {
+      "wrong": [
+        "日记|ri4 ji4",
+        "半夜|ban4 ye4",
+        "生日|sheng1 ri4"
+      ]
+    },
+    "外来|wai4 lai2": {
+      "wrong": [
+        "外面|wai4 mian4",
+        "未来|wei4 lai2",
+        "后来|hou4 lai2"
+      ]
+    },
+    "次数|ci4 shu4": {
+      "wrong": [
+        "数字|shu4 zi4",
+        "数学|shu4 xue2",
+        "速度|su4 du4"
+      ]
     }
   }
 }

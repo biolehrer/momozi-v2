@@ -28338,6 +28338,1357 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv22",
+      "title": "Umsteigen",
+      "scene": "In Frankfurt bleibt bis zum Anschluss gut eine Stunde, und das Gepäck muss neu aufgegeben werden.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        },
+        "staff": {
+          "name": "工作人员",
+          "de": "Mitarbeiterin am Schalter",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv22-01",
+          "who": "haoran",
+          "zh": "终于落地了！离下一班飞机还有一个多小时，来得及吧？坐了十一个小时，我的腿都不是自己的了。",
+          "words": [
+            "终于|zhong1 yu2",
+            "落地|luo4 di4",
+            "了|le5",
+            "离|li2",
+            "下|xia4",
+            "一|yi1",
+            "班|ban1",
+            "飞机|fei1 ji1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "来得及|lai2 de5 ji2",
+            "吧|ba5",
+            "坐|zuo4",
+            "了|le5",
+            "十|shi2",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "我|wo3",
+            "的|de5",
+            "腿|tui3",
+            "都|dou1",
+            "不|bu4",
+            "是|shi4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "了|le5"
+          ],
+          "spoken": "zhong1 yu2/luo4 di4/le5 ! li2/xia4/yi4/ban1/fei1 ji1/hai2/you3/yi2/ge5/duo1/xiao3 shi2 , lai2 de5 ji2/ba5 ? zuo4/le5/shi2/yi1/ge5/xiao3 shi2 , wo3/de5/tui3/dou1/bu2/shi4/zi4 ji3/de5/le5 .",
+          "de": "Endlich gelandet! Bis zum nächsten Flug ist noch gut eine Stunde Zeit, das schaffen wir doch? Nach elf Stunden Sitzen spüre ich meine Beine nicht mehr.",
+          "lit": "Endlich gelandet! Bis zum nächsten Flugzeug ist noch über eine Stunde, schaffen wir es rechtzeitig? Elf Stunden gesessen, meine Beine sind nicht mehr meine eigenen."
+        },
+        {
+          "id": "h6-cv22-02",
+          "who": "lena",
+          "zh": "来得及，可是不能慢。先过护照检查，再取行李，然后重新托运。",
+          "words": [
+            "来得及|lai2 de5 ji2",
+            "可是|ke3 shi4",
+            "不|bu4",
+            "能|neng2",
+            "慢|man4",
+            "先|xian1",
+            "过|guo5",
+            "护照|hu4 zhao4",
+            "检查|jian3 cha2",
+            "再|zai4",
+            "取|qu3",
+            "行李|xing2 li5",
+            "然后|ran2 hou4",
+            "重新|chong2 xin1",
+            "托运|tuo1 yun4"
+          ],
+          "spoken": "lai2 de5 ji2 , ke3 shi4/bu4/neng2/man4 . xian1/guo5/hu4 zhao4/jian3 cha2 , zai4/qu3/xing2 li5 , ran2 hou4/chong2 xin1/tuo1 yun4 .",
+          "de": "Das schaffen wir, aber wir dürfen nicht trödeln. Erst die Passkontrolle, dann das Gepäck holen und neu aufgeben.",
+          "lit": "Wir schaffen es, aber nicht langsam sein. Zuerst durch die Passkontrolle, dann Gepäck holen, danach neu aufgeben.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "来不及了，我们换明天的飞机吧。",
+                "words": [
+                  "来不及|lai2 bu5 ji2",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "换|huan4",
+                  "明天|ming2 tian1",
+                  "的|de5",
+                  "飞机|fei1 ji1",
+                  "吧|ba5"
+                ],
+                "spoken": "lai2 bu5 ji2/le5 , wo3 men5/huan4/ming2 tian1/de5/fei1 ji1/ba5 .",
+                "de": "Das schaffen wir nicht mehr, nehmen wir lieber morgen einen Flug.",
+                "why": "Eine gute Stunde reicht, wenn sie sich beeilen; Lena gibt nicht gleich auf."
+              },
+              {
+                "zh": "行李不用管，到了汉堡再取。",
+                "words": [
+                  "行李|xing2 li5",
+                  "不用|bu2 yong4",
+                  "管|guan3",
+                  "到|dao4",
+                  "了|le5",
+                  "汉堡|han4 bao3",
+                  "再|zai4",
+                  "取|qu3"
+                ],
+                "spoken": "xing2 li5/bu2 yong4/guan3 , dao4/le5/han4 bao3/zai4/qu3 .",
+                "de": "Ums Gepäck müssen wir uns nicht kümmern, das holen wir in Hamburg.",
+                "why": "Mit zwei getrennten Tickets geht das Gepäck nicht von selbst weiter; sie müssen es in Frankfurt holen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv22-03",
+          "who": "xiaoyu",
+          "zh": "第一次在国外转机，我有点儿紧张。你看，排队的人那么多！",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "在|zai4",
+            "国|guo2",
+            "外|wai4",
+            "转机|zhuan3 ji1",
+            "我|wo3",
+            "有点儿|you3 dian3 r5",
+            "紧张|jin3 zhang1",
+            "你|ni3",
+            "看|kan4",
+            "排队|pai2 dui4",
+            "的|de5",
+            "人|ren2",
+            "那么|na4 me5",
+            "多|duo1"
+          ],
+          "spoken": "di4/yi1/ci4/zai4/guo2/wai4/zhuan3 ji1 , wo2/you2 dian2 r5/jin3 zhang1 . ni3/kan4 , pai2 dui4/de5/ren2/na4 me5/duo1 !",
+          "de": "Zum ersten Mal steige ich im Ausland um, ich bin etwas nervös. Schau mal, wie viele Leute anstehen!",
+          "lit": "Zum ersten Mal im Ausland umsteigen, ich bin etwas nervös. Schau, so viele Leute stehen Schlange!"
+        },
+        {
+          "id": "h6-cv22-04",
+          "who": "lena",
+          "zh": "我拿的是德国护照，要走另一个窗口。你们排这边，出来以后在取行李的地方等我。",
+          "words": [
+            "我|wo3",
+            "拿|na2",
+            "的|de5",
+            "是|shi4",
+            "德国|de2 guo2",
+            "护照|hu4 zhao4",
+            "要|yao4",
+            "走|zou3",
+            "另|ling4",
+            "一|yi1",
+            "个|ge4",
+            "窗口|chuang1 kou3",
+            "你们|ni3 men5",
+            "排|pai2",
+            "这边|zhe4 bian1",
+            "出来|chu1 lai2",
+            "以后|yi3 hou4",
+            "在|zai4",
+            "取|qu3",
+            "行李|xing2 li5",
+            "的|de5",
+            "地方|di4 fang5",
+            "等|deng3",
+            "我|wo3"
+          ],
+          "spoken": "wo3/na2/de5/shi4/de2 guo2/hu4 zhao4 , yao4/zou3/ling4/yi2/ge5/chuang1 kou3 . ni3 men5/pai2/zhe4 bian1 , chu1 lai5/yi3 hou4/zai4/qu3/xing2 li5/de5/di4 fang5/deng2/wo3 .",
+          "de": "Ich habe einen deutschen Pass und muss an einen anderen Schalter. Ihr stellt euch hier an und wartet danach an der Gepäckausgabe auf mich.",
+          "lit": "Was ich habe, ist ein deutscher Pass, ich muss zu einem anderen Schalter. Ihr reiht euch hier ein und wartet danach am Ort, wo man das Gepäck holt, auf mich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我们一起排这边吧，人少的窗口不让我们去。",
+                "words": [
+                  "我们|wo3 men5",
+                  "一起|yi4 qi3",
+                  "排|pai2",
+                  "这边|zhe4 bian1",
+                  "吧|ba5",
+                  "人|ren2",
+                  "少|shao3",
+                  "的|de5",
+                  "窗口|chuang1 kou3",
+                  "不|bu4",
+                  "让|rang4",
+                  "我们|wo3 men5",
+                  "去|qu4"
+                ],
+                "spoken": "wo3 men5/yi4 qi3/pai2/zhe4 bian1/ba5 , ren2/shao3/de5/chuang1 kou3/bu2/rang4/wo3 men5/qu4 .",
+                "de": "Stellen wir uns alle hier an, an den Schalter mit wenig Leuten dürfen wir nicht.",
+                "why": "Lena darf mit ihrem deutschen Pass an den anderen Schalter; so ist sie schneller draußen und kann helfen."
+              },
+              {
+                "zh": "你们先走吧，不用等我。",
+                "words": [
+                  "你们|ni3 men5",
+                  "先|xian1",
+                  "走|zou3",
+                  "吧|ba5",
+                  "不用|bu2 yong4",
+                  "等|deng3",
+                  "我|wo3"
+                ],
+                "spoken": "ni3 men5/xian1/zou3/ba5 , bu2 yong4/deng2/wo3 .",
+                "de": "Geht ihr schon mal vor, wartet nicht auf mich.",
+                "why": "Haoran und Xiaoyu kennen den Flughafen nicht; Lena will sich mit ihnen an der Gepäckausgabe treffen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv22-05",
+          "who": "haoran",
+          "zh": "丽娜！警察问我来德国做什么，我说刚结婚，来旅游，他就笑着让我们过去了。",
+          "words": [
+            "丽娜|li4 na4",
+            "警察|jing3 cha2",
+            "问|wen4",
+            "我|wo3",
+            "来|lai2",
+            "德国|de2 guo2",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "我|wo3",
+            "说|shuo1",
+            "刚|gang1",
+            "结婚|jie2 hun1",
+            "来|lai2",
+            "旅游|lv3 you2",
+            "他|ta1",
+            "就|jiu4",
+            "笑|xiao4",
+            "着|zhe5",
+            "让|rang4",
+            "我们|wo3 men5",
+            "过去|guo4 qu4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 ! jing3 cha2/wen4/wo3/lai2/de2 guo2/zuo4/shen2 me5 , wo3/shuo1/gang1/jie2 hun1 , lai2/lv3 you2 , ta1/jiu4/xiao4/zhe5/rang4/wo3 men5/guo4 qu5/le5 .",
+          "de": "Lena! Der Polizist hat gefragt, was ich in Deutschland will, ich habe gesagt, wir haben gerade geheiratet und machen Urlaub, da hat er gelacht und uns durchgelassen.",
+          "lit": "Lena! Der Polizist hat mich gefragt, was ich in Deutschland mache, ich habe gesagt, gerade geheiratet, zum Reisen, da hat er lachend uns durchgehen lassen."
+        },
+        {
+          "id": "h6-cv22-06",
+          "who": "xiaoyu",
+          "zh": "可是我们的箱子呢？怎么还没出来？",
+          "words": [
+            "可是|ke3 shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "箱子|xiang1 zi5",
+            "呢|ne5",
+            "怎么|zen3 me5",
+            "还|hai2",
+            "没|mei2",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "ke3 shi4/wo3 men5/de5/xiang1 zi5/ne5 ? zen3 me5/hai2/mei2/chu1 lai5 ?",
+          "de": "Aber wo sind unsere Koffer? Warum sind sie noch nicht da?",
+          "lit": "Aber unsere Koffer? Warum sind sie noch nicht herausgekommen?"
+        },
+        {
+          "id": "h6-cv22-07",
+          "who": "lena",
+          "zh": "别着急。第一班飞机晚点了，行李也会慢一点儿。你们看，牌子上写着我们的航班。",
+          "words": [
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "第|di4",
+            "一|yi1",
+            "班|ban1",
+            "飞机|fei1 ji1",
+            "晚点|wan3 dian3",
+            "了|le5",
+            "行李|xing2 li5",
+            "也|ye3",
+            "会|hui4",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "你们|ni3 men5",
+            "看|kan4",
+            "牌子|pai2 zi5",
+            "上|shang4",
+            "写|xie3",
+            "着|zhao2",
+            "我们|wo3 men5",
+            "的|de5",
+            "航班|hang2 ban1"
+          ],
+          "spoken": "bie2/zhao2 ji2 . di4/yi1/ban1/fei1 ji1/wan2 dian3/le5 , xing2 li5/ye3/hui4/man4/yi4 dian3 r5 . ni3 men5/kan4 , pai2 zi5/shang5/xie3/zhao2/wo3 men5/de5/hang2 ban1 .",
+          "de": "Keine Sorge. Der erste Flug hatte Verspätung, da kommt auch das Gepäck etwas später. Seht ihr, auf dem Schild steht unser Flug.",
+          "lit": "Nicht eilig sein. Das erste Flugzeug war verspätet, das Gepäck wird auch etwas langsamer sein. Schaut, auf dem Schild steht unser Flug.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "箱子一定是丢了，我们去问警察吧。",
+                "words": [
+                  "箱子|xiang1 zi5",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "丢|diu1",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "去|qu4",
+                  "问|wen4",
+                  "警察|jing3 cha2",
+                  "吧|ba5"
+                ],
+                "spoken": "xiang1 zi5/yi2 ding4/shi4/diu1/le5 , wo3 men5/qu4/wen4/jing3 cha2/ba5 .",
+                "de": "Die Koffer sind bestimmt verloren gegangen, fragen wir die Polizei.",
+                "why": "Es ist noch zu früh zum Aufgeben; bei Verspätung kommt das Gepäck einfach später."
+              },
+              {
+                "zh": "箱子不要了，我们先去登机口。",
+                "words": [
+                  "箱子|xiang1 zi5",
+                  "不要|bu2 yao4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "先|xian1",
+                  "去|qu4",
+                  "登机|deng1 ji1",
+                  "口|kou3"
+                ],
+                "spoken": "xiang1 zi5/bu2 yao4/le5 , wo3 men5/xian1/qu4/deng1 ji1/kou3 .",
+                "de": "Die Koffer lassen wir da, wir gehen schon zum Gate.",
+                "why": "In den Koffern sind ihre Sachen für zwei Wochen; ohne sie zu fliegen kommt nicht infrage."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv22-08",
+          "who": "haoran",
+          "zh": "出来了！三个都在，一个也没少。",
+          "words": [
+            "出来|chu1 lai2",
+            "了|le5",
+            "三|san1",
+            "个|ge4",
+            "都|dou1",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "没|mei2",
+            "少|shao3"
+          ],
+          "spoken": "chu1 lai5/le5 ! san1/ge5/dou1/zai4 , yi2/ge5/ye3/mei2/shao3 .",
+          "de": "Da sind sie! Alle drei sind da, keiner fehlt.",
+          "lit": "Herausgekommen! Alle drei sind da, kein einziger fehlt."
+        },
+        {
+          "id": "h6-cv22-09",
+          "who": "lena",
+          "zh": "好，现在去航空公司的窗口重新托运，然后过安检。",
+          "words": [
+            "好|hao3",
+            "现在|xian4 zai4",
+            "去|qu4",
+            "航空|hang2 kong1",
+            "公司|gong1 si1",
+            "的|de5",
+            "窗口|chuang1 kou3",
+            "重新|chong2 xin1",
+            "托运|tuo1 yun4",
+            "然后|ran2 hou4",
+            "过|guo5",
+            "安检|an1 jian3"
+          ],
+          "spoken": "hao3 , xian4 zai4/qu4/hang2 kong1/gong1 si1/de5/chuang1 kou3/chong2 xin1/tuo1 yun4 , ran2 hou4/guo5/an1 jian3 .",
+          "de": "Gut, jetzt gehen wir an den Schalter der Fluggesellschaft, geben neu auf, und dann durch die Sicherheitskontrolle.",
+          "lit": "Gut, jetzt zum Schalter der Fluggesellschaft, neu aufgeben, danach durch die Sicherheitskontrolle.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，现在我们先坐下来吃一点儿东西吧。",
+                "words": [
+                  "好|hao3",
+                  "现在|xian4 zai4",
+                  "我们|wo3 men5",
+                  "先|xian1",
+                  "坐|zuo4",
+                  "下来|xia4 lai2",
+                  "吃|chi1",
+                  "一点儿|yi4 dian3 r5",
+                  "东西|dong1 xi5",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , xian4 zai4/wo3 men5/xian1/zuo4/xia4 lai5/chi1/yi4 dian3 r5/dong1 xi5/ba5 .",
+                "de": "Gut, jetzt setzen wir uns erst mal hin und essen etwas.",
+                "why": "Die Zeit ist knapp; essen können sie, wenn das Gepäck aufgegeben ist."
+              },
+              {
+                "zh": "好，箱子你们自己带上飞机吧。",
+                "words": [
+                  "好|hao3",
+                  "箱子|xiang1 zi5",
+                  "你们|ni3 men5",
+                  "自己|zi4 ji3",
+                  "带|dai4",
+                  "上|shang4",
+                  "飞机|fei1 ji1",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , xiang1 zi5/ni3 men5/zi4 ji3/dai4/shang4/fei1 ji1/ba5 .",
+                "de": "Gut, die Koffer nehmt ihr selbst mit ins Flugzeug.",
+                "why": "Große Koffer muss man aufgeben; sie passen nicht ins Handgepäck."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv22-10",
+          "who": "staff",
+          "zh": "您好，请出示护照和机票。",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "请|qing3",
+            "出示|chu1 shi4",
+            "护照|hu4 zhao4",
+            "和|he2",
+            "机票|ji1 piao4"
+          ],
+          "spoken": "nin2/hao3 , qing3/chu1 shi4/hu4 zhao4/he2/ji1 piao4 .",
+          "de": "Guten Tag, bitte zeigen Sie Ihre Pässe und Tickets.",
+          "lit": "Guten Tag, bitte zeigen Sie Pass und Flugticket vor."
+        },
+        {
+          "id": "h6-cv22-11",
+          "who": "xiaoyu",
+          "zh": "给您。我们三个人一起，一共三个箱子。",
+          "words": [
+            "给|gei3",
+            "您|nin2",
+            "我们|wo3 men5",
+            "三|san1",
+            "个人|ge4 ren2",
+            "一起|yi4 qi3",
+            "一共|yi2 gong4",
+            "三|san1",
+            "个|ge4",
+            "箱子|xiang1 zi5"
+          ],
+          "spoken": "gei3/nin2 . wo3 men5/san1/ge4 ren2/yi4 qi3 , yi2 gong4/san1/ge5/xiang1 zi5 .",
+          "de": "Bitte sehr. Wir sind zu dritt zusammen, insgesamt drei Koffer.",
+          "lit": "Für Sie. Wir drei Personen zusammen, insgesamt drei Koffer."
+        },
+        {
+          "id": "h6-cv22-12",
+          "who": "staff",
+          "zh": "都没超。登机口是二十八号，半个多小时以后登机，请快一点儿。",
+          "words": [
+            "都|dou1",
+            "没|mei2",
+            "超|chao1",
+            "登机|deng1 ji1",
+            "口|kou3",
+            "是|shi4",
+            "二|er4",
+            "十|shi2",
+            "八|ba1",
+            "号|hao4",
+            "半|ban4",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "以后|yi3 hou4",
+            "登机|deng1 ji1",
+            "请|qing3",
+            "快|kuai4",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "dou1/mei2/chao1 . deng1 ji1/kou3/shi4/er4/shi2/ba1/hao4 , ban4/ge5/duo1/xiao3 shi2/yi3 hou4/deng1 ji1 , qing3/kuai4/yi4 dian3 r5 .",
+          "de": "Alle unter dem Gewicht. Ihr Gate ist die 28, das Boarding beginnt in gut einer halben Stunde, bitte beeilen Sie sich.",
+          "lit": "Keiner hat überschritten. Der Flugsteig ist Nummer achtundzwanzig, in über einer halben Stunde wird eingestiegen, bitte etwas schneller."
+        },
+        {
+          "id": "h6-cv22-13",
+          "who": "haoran",
+          "zh": "过了安检，我想先去买一杯咖啡，飞机上的咖啡太难喝了。在飞机上，我只喝了一口。",
+          "words": [
+            "过|guo4",
+            "了|le5",
+            "安检|an1 jian3",
+            "我|wo3",
+            "想|xiang3",
+            "先|xian1",
+            "去|qu4",
+            "买|mai3",
+            "一|yi1",
+            "杯|bei1",
+            "咖啡|ka1 fei1",
+            "飞机|fei1 ji1",
+            "上|shang4",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "太|tai4",
+            "难|nan2",
+            "喝|he1",
+            "了|le5",
+            "在|zai4",
+            "飞机|fei1 ji1",
+            "上|shang4",
+            "我|wo3",
+            "只|zhi3",
+            "喝|he1",
+            "了|le5",
+            "一|yi1",
+            "口|kou3"
+          ],
+          "spoken": "guo4/le5/an1 jian3 , wo2/xiang3/xian1/qu4/mai3/yi4/bei1/ka1 fei1 , fei1 ji1/shang5/de5/ka1 fei1/tai4/nan2/he1/le5 . zai4/fei1 ji1/shang5 , wo2/zhi3/he1/le5/yi4/kou3 .",
+          "de": "Nach der Sicherheitskontrolle würde ich gern erst einen Kaffee kaufen, der Kaffee im Flugzeug war furchtbar. Im Flugzeug habe ich nur einen Schluck getrunken.",
+          "lit": "Nach der Sicherheitskontrolle will ich zuerst eine Tasse Kaffee kaufen, der Kaffee im Flugzeug ist zu schlecht zu trinken. Im Flugzeug habe ich nur einen Schluck getrunken."
+        },
+        {
+          "id": "h6-cv22-14",
+          "who": "lena",
+          "zh": "放着登机口不找，先找咖啡？到了登机口再买吧，那儿也有。",
+          "words": [
+            "放|fang4",
+            "着|zhe5",
+            "登机|deng1 ji1",
+            "口|kou3",
+            "不|bu4",
+            "找|zhao3",
+            "先|xian1",
+            "找|zhao3",
+            "咖啡|ka1 fei1",
+            "到|dao4",
+            "了|le5",
+            "登机|deng1 ji1",
+            "口|kou3",
+            "再|zai4",
+            "买|mai3",
+            "吧|ba5",
+            "那儿|na4 r5",
+            "也|ye3",
+            "有|you3"
+          ],
+          "spoken": "fang4/zhe5/deng1 ji1/kou3/bu4/zhao3 , xian1/zhao3/ka1 fei1 ? dao4/le5/deng1 ji1/kou3/zai4/mai3/ba5 , na4 r5/ye2/you3 .",
+          "de": "Erst den Kaffee suchen statt das Gate? Kauf ihn am Gate, da gibt es auch welchen.",
+          "lit": "Das Gate liegen lassen und nicht suchen, zuerst Kaffee suchen? Wenn wir am Gate sind, kauf ihn dann, dort gibt es auch welchen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好啊，我们一起去喝咖啡，时间多的是。",
+                "words": [
+                  "好|hao3",
+                  "啊|a5",
+                  "我们|wo3 men5",
+                  "一起|yi4 qi3",
+                  "去|qu4",
+                  "喝|he1",
+                  "咖啡|ka1 fei1",
+                  "时间|shi2 jian1",
+                  "多|duo1",
+                  "的|de5",
+                  "是|shi4"
+                ],
+                "spoken": "hao3/a5 , wo3 men5/yi4 qi3/qu4/he1/ka1 fei1 , shi2 jian1/duo1/de5/shi4 .",
+                "de": "Gute Idee, gehen wir alle Kaffee trinken, wir haben Zeit genug.",
+                "why": "Bis zum Boarding ist es nur gut eine halbe Stunde, und das Gate ist weit; Zeit haben sie nicht."
+              },
+              {
+                "zh": "别喝咖啡了，喝咖啡对身体不好。",
+                "words": [
+                  "别|bie2",
+                  "喝|he1",
+                  "咖啡|ka1 fei1",
+                  "了|le5",
+                  "喝|he1",
+                  "咖啡|ka1 fei1",
+                  "对|dui4",
+                  "身体|shen1 ti3",
+                  "不|bu4",
+                  "好|hao3"
+                ],
+                "spoken": "bie2/he1/ka1 fei1/le5 , he1/ka1 fei1/dui4/shen1 ti3/bu4/hao3 .",
+                "de": "Lass den Kaffee, Kaffee ist ungesund.",
+                "why": "Es geht nicht um die Gesundheit, sondern um die Zeit bis zum Boarding."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv22-15",
+          "who": "xiaoyu",
+          "zh": "丽娜，这么大的机场，你从来不会走错吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "这么|zhe4 me5",
+            "大|da4",
+            "的|de5",
+            "机场|ji1 chang3",
+            "你|ni3",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "会|hui4",
+            "走|zou3",
+            "错|cuo4",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , zhe4 me5/da4/de5/ji1 chang3 , ni3/cong2 lai2/bu2/hui4/zou3/cuo4/ma5 ?",
+          "de": "Lena, auf so einem riesigen Flughafen verläufst du dich nie?",
+          "lit": "Lena, auf einem so großen Flughafen gehst du nie falsch?"
+        },
+        {
+          "id": "h6-cv22-16",
+          "who": "lena",
+          "zh": "会啊，可是牌子写得很清楚。你们看，前面那个就是二十八号。",
+          "words": [
+            "会|hui4",
+            "啊|a5",
+            "可是|ke3 shi4",
+            "牌子|pai2 zi5",
+            "写|xie3",
+            "得|de5",
+            "很|hen3",
+            "清楚|qing1 chu5",
+            "你们|ni3 men5",
+            "看|kan4",
+            "前面|qian2 mian4",
+            "那个|na4 ge5",
+            "就是|jiu4 shi4",
+            "二|er4",
+            "十|shi2",
+            "八|ba1",
+            "号|hao4"
+          ],
+          "spoken": "hui4/a5 , ke3 shi4/pai2 zi5/xie3/de5/hen3/qing1 chu5 . ni3 men5/kan4 , qian2 mian5/na4 ge5/jiu4 shi4/er4/shi2/ba1/hao4 .",
+          "de": "Doch, schon, aber die Schilder sind sehr klar. Seht mal, das da vorne ist die 28.",
+          "lit": "Doch, aber die Schilder sind sehr deutlich geschrieben. Schaut, das vorne ist Nummer achtundzwanzig.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不会，我每个星期都在这儿转机。",
+                "words": [
+                  "不|bu4",
+                  "会|hui4",
+                  "我|wo3",
+                  "每|mei3",
+                  "个|ge4",
+                  "星期|xing1 qi1",
+                  "都|dou1",
+                  "在|zai4",
+                  "这儿|zhe4 r5",
+                  "转机|zhuan3 ji1"
+                ],
+                "spoken": "bu2/hui4 , wo2/mei3/ge5/xing1 qi1/dou1/zai4/zhe4 r5/zhuan3 ji1 .",
+                "de": "Nie, ich steige jede Woche hier um.",
+                "why": "Lena lebt in Peking und fliegt nicht jede Woche über Frankfurt."
+              },
+              {
+                "zh": "会啊，所以我们只好问警察了。",
+                "words": [
+                  "会|hui4",
+                  "啊|a5",
+                  "所以|suo3 yi3",
+                  "我们|wo3 men5",
+                  "只好|zhi3 hao3",
+                  "问|wen4",
+                  "警察|jing3 cha2",
+                  "了|le5"
+                ],
+                "spoken": "hui4/a5 , suo2 yi2/wo3 men5/zhi2 hao3/wen4/jing3 cha2/le5 .",
+                "de": "Doch, deshalb müssen wir jetzt eben die Polizei fragen.",
+                "why": "Das Gate ist schon zu sehen; niemand muss fragen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv22-17",
+          "who": "haoran",
+          "zh": "到了！可是我的头又有点儿晕了，我还是先坐下吧。",
+          "words": [
+            "到|dao4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "的|de5",
+            "头|tou2",
+            "又|you4",
+            "有点儿|you3 dian3 r5",
+            "晕|yun1",
+            "了|le5",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "先|xian1",
+            "坐|zuo4",
+            "下|xia4",
+            "吧|ba5"
+          ],
+          "spoken": "dao4/le5 ! ke3 shi4/wo3/de5/tou2/you4/you2 dian3 r5/yun1/le5 , wo3/hai2 shi5/xian1/zuo4/xia4/ba5 .",
+          "de": "Geschafft! Aber mir ist schon wieder etwas schwindlig, ich setze mich lieber erst hin.",
+          "lit": "Angekommen! Aber mein Kopf ist wieder etwas schwindlig, ich setze mich doch lieber zuerst."
+        },
+        {
+          "id": "h6-cv22-18",
+          "who": "lena",
+          "zh": "你靠在枕头上休息一会儿吧。到了汉堡，我爸爸请你喝啤酒。",
+          "words": [
+            "你|ni3",
+            "靠|kao4",
+            "在|zai4",
+            "枕头|zhen3 tou5",
+            "上|shang4",
+            "休息|xiu1 xi5",
+            "一会儿|yi2 hui4 r5",
+            "吧|ba5",
+            "到|dao4",
+            "了|le5",
+            "汉堡|han4 bao3",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "请|qing3",
+            "你|ni3",
+            "喝|he1",
+            "啤酒|pi2 jiu3"
+          ],
+          "spoken": "ni3/kao4/zai4/zhen3 tou5/shang4/xiu1 xi5/yi2 hui4 r5/ba5 . dao4/le5/han4 bao3 , wo3/ba4 ba5/qing2/ni3/he1/pi2 jiu3 .",
+          "de": "Lehn dich an dein Kissen und ruh dich kurz aus. In Hamburg lädt mein Vater dich auf ein Bier ein.",
+          "lit": "Lehn dich an das Kissen und ruh dich eine Weile aus. Wenn wir in Hamburg sind, lädt mein Vater dich zu Bier ein.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你快去买咖啡吧，喝了就不晕了。",
+                "words": [
+                  "你|ni3",
+                  "快|kuai4",
+                  "去|qu4",
+                  "买|mai3",
+                  "咖啡|ka1 fei1",
+                  "吧|ba5",
+                  "喝|he1",
+                  "了|le5",
+                  "就|jiu4",
+                  "不|bu4",
+                  "晕|yun1",
+                  "了|le5"
+                ],
+                "spoken": "ni3/kuai4/qu4/mai3/ka1 fei1/ba5 , he1/le5/jiu4/bu4/yun1/le5 .",
+                "de": "Geh schnell Kaffee kaufen, dann ist dir nicht mehr schwindlig.",
+                "why": "Haoran ist schwindlig; Kaffee hilft dagegen nicht, Ausruhen schon."
+              },
+              {
+                "zh": "那我们别坐飞机了，坐火车去汉堡吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "别|bie2",
+                  "坐|zuo4",
+                  "飞机|fei1 ji1",
+                  "了|le5",
+                  "坐|zuo4",
+                  "火车|huo3 che1",
+                  "去|qu4",
+                  "汉堡|han4 bao3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/bie2/zuo4/fei1 ji1/le5 , zuo4/huo3 che1/qu4/han4 bao3/ba5 .",
+                "de": "Dann fliegen wir eben nicht, wir fahren mit dem Zug nach Hamburg.",
+                "why": "Der Flug geht gleich; wegen ein bisschen Schwindel ändert niemand jetzt die Reise."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv22-19",
+          "who": "xiaoyu",
+          "zh": "下次我们放着两张便宜的票不买，就买一张，行李一直托运到汉堡！",
+          "words": [
+            "下|xia4",
+            "次|ci4",
+            "我们|wo3 men5",
+            "放|fang4",
+            "着|zhe5",
+            "两|liang3",
+            "张|zhang1",
+            "便宜|pian2 yi5",
+            "的|de5",
+            "票|piao4",
+            "不|bu4",
+            "买|mai3",
+            "就|jiu4",
+            "买|mai3",
+            "一|yi1",
+            "张|zhang1",
+            "行李|xing2 li5",
+            "一直|yi4 zhi2",
+            "托运|tuo1 yun4",
+            "到|dao4",
+            "汉堡|han4 bao3"
+          ],
+          "spoken": "xia4/ci4/wo3 men5/fang4/zhe5/liang3/zhang1/pian2 yi5/de5/piao4/bu4/mai3 , jiu4/mai3/yi4/zhang1 , xing2 li5/yi4 zhi2/tuo1 yun4/dao4/han4 bao3 !",
+          "de": "Nächstes Mal lassen wir die zwei billigen Tickets links liegen und kaufen eins, dann geht das Gepäck gleich bis Hamburg durch!",
+          "lit": "Nächstes Mal lassen wir die zwei billigen Tickets liegen und kaufen sie nicht, kaufen nur eins, das Gepäck wird bis Hamburg durchgehend aufgegeben!"
+        },
+        {
+          "id": "h6-cv22-20",
+          "who": "lena",
+          "zh": "好主意。不过说实话，这样的旅途也很有意思。",
+          "words": [
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "不过|bu2 guo4",
+            "说|shuo1",
+            "实话|shi2 hua4",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "旅途|lv3 tu2",
+            "也|ye3",
+            "很|hen3",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "hao2/zhu3 yi5 . bu2 guo4/shuo1/shi2 hua4 , zhe4 yang4/de5/lv3 tu2/ye2/hen2/you3 yi4 si5 .",
+          "de": "Gute Idee. Aber ehrlich gesagt, so eine Reise ist auch ganz spannend.",
+          "lit": "Gute Idee. Aber ehrlich gesagt, so eine Reise ist auch sehr interessant.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好主意。不过下次我不陪你们了。",
+                "words": [
+                  "好|hao3",
+                  "主意|zhu3 yi5",
+                  "不过|bu2 guo4",
+                  "下|xia4",
+                  "次|ci4",
+                  "我|wo3",
+                  "不|bu4",
+                  "陪|pei2",
+                  "你们|ni3 men5",
+                  "了|le5"
+                ],
+                "spoken": "hao2/zhu3 yi5 . bu2 guo4/xia4/ci4/wo3/bu4/pei2/ni3 men5/le5 .",
+                "de": "Gute Idee. Aber nächstes Mal komme ich nicht mit.",
+                "why": "Lena hat die Reise gern mitgemacht; böse ist sie niemandem."
+              },
+              {
+                "zh": "不行，两张票便宜六百块呢。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "两|liang3",
+                  "张|zhang1",
+                  "票|piao4",
+                  "便宜|pian2 yi5",
+                  "六|liu4",
+                  "百|bai3",
+                  "块|kuai4",
+                  "呢|ne5"
+                ],
+                "spoken": "bu4 xing2 , liang3/zhang1/piao4/pian2 yi5/liu4/bai3/kuai4/ne5 .",
+                "de": "Nein, zwei Tickets sind sechshundert Yuan billiger.",
+                "why": "Nach dem Stress gibt Lena Xiaoyu recht; das Sparen war Haorans Argument."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv22-21",
+          "who": "haoran",
+          "zh": "有意思？我差点儿以为我们要误了飞机！",
+          "words": [
+            "有意思|you3 yi4 si5",
+            "我|wo3",
+            "差点儿|cha4 dian3 r5",
+            "以为|yi3 wei2",
+            "我们|wo3 men5",
+            "要|yao4",
+            "误|wu4",
+            "了|le5",
+            "飞机|fei1 ji1"
+          ],
+          "spoken": "you3 yi4 si5 ? wo3/cha4 dian2 r5/yi3 wei2/wo3 men5/yao4/wu4/le5/fei1 ji1 !",
+          "de": "Spannend? Ich dachte schon fast, wir verpassen den Flug!",
+          "lit": "Interessant? Ich hätte fast gedacht, wir verpassen das Flugzeug!"
+        },
+        {
+          "id": "h6-cv22-22",
+          "who": "staff",
+          "zh": "去汉堡的乘客请登机。",
+          "words": [
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "乘客|cheng2 ke4",
+            "请|qing3",
+            "登机|deng1 ji1"
+          ],
+          "spoken": "qu4/han4 bao3/de5/cheng2 ke4/qing3/deng1 ji1 .",
+          "de": "Fluggäste nach Hamburg bitte zum Einsteigen.",
+          "lit": "Fluggäste nach Hamburg bitte an Bord gehen."
+        },
+        {
+          "id": "h6-cv22-23",
+          "who": "haoran",
+          "zh": "走，走！晓雨，我的枕头别忘了。",
+          "words": [
+            "走|zou3",
+            "走|zou3",
+            "晓雨|xiao3 yu3",
+            "我|wo3",
+            "的|de5",
+            "枕头|zhen3 tou5",
+            "别|bie2",
+            "忘|wang4",
+            "了|le5"
+          ],
+          "spoken": "zou3 , zou3 ! xiao2 yu3 , wo3/de5/zhen3 tou5/bie2/wang4/le5 .",
+          "de": "Los, los! Xiaoyu, vergiss mein Kissen nicht.",
+          "lit": "Geh, geh! Xiaoyu, mein Kissen nicht vergessen."
+        },
+        {
+          "id": "h6-cv22-24",
+          "who": "xiaoyu",
+          "zh": "在你自己手里呢！丽娜，到了汉堡，我们怎么去你家？",
+          "words": [
+            "在|zai4",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "手|shou3",
+            "里|li3",
+            "呢|ne5",
+            "丽娜|li4 na4",
+            "到|dao4",
+            "了|le5",
+            "汉堡|han4 bao3",
+            "我们|wo3 men5",
+            "怎么|zen3 me5",
+            "去|qu4",
+            "你|ni3",
+            "家|jia1"
+          ],
+          "spoken": "zai4/ni3/zi4 ji2/shou3/li5/ne5 ! li4 na4 , dao4/le5/han4 bao3 , wo3 men5/zen3 me5/qu4/ni3/jia1 ?",
+          "de": "Das hast du doch selbst im Arm! Lena, wie kommen wir in Hamburg zu euch?",
+          "lit": "Es ist doch in deiner eigenen Hand! Lena, wenn wir in Hamburg sind, wie gehen wir zu deinem Zuhause?"
+        },
+        {
+          "id": "h6-cv22-25",
+          "who": "lena",
+          "zh": "不用担心。我爸爸和妹妹会到机场来接我们。",
+          "words": [
+            "不用|bu2 yong4",
+            "担心|dan1 xin1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "和|he2",
+            "妹妹|mei4 mei5",
+            "会|hui4",
+            "到|dao4",
+            "机场|ji1 chang3",
+            "来|lai2",
+            "接|jie1",
+            "我们|wo3 men5"
+          ],
+          "spoken": "bu2 yong4/dan1 xin1 . wo3/ba4 ba5/he2/mei4 mei5/hui4/dao4/ji1 chang3/lai2/jie1/wo3 men5 .",
+          "de": "Keine Sorge. Mein Vater und meine Schwester holen uns am Flughafen ab.",
+          "lit": "Keine Sorge. Mein Vater und meine jüngere Schwester kommen zum Flughafen und holen uns ab.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我们得自己坐火车去，路上要五个小时。",
+                "words": [
+                  "我们|wo3 men5",
+                  "得|dei3",
+                  "自己|zi4 ji3",
+                  "坐|zuo4",
+                  "火车|huo3 che1",
+                  "去|qu4",
+                  "路上|lu4 shang5",
+                  "要|yao4",
+                  "五|wu3",
+                  "个|ge4",
+                  "小时|xiao3 shi2"
+                ],
+                "spoken": "wo3 men5/dei3/zi4 ji3/zuo4/huo3 che1/qu4 , lu4 shang5/yao4/wu3/ge5/xiao3 shi2 .",
+                "de": "Wir müssen allein mit dem Zug fahren, das dauert fünf Stunden.",
+                "why": "Lenas Familie holt die drei am Hamburger Flughafen ab."
+              },
+              {
+                "zh": "我也不知道，到了再说吧。",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "到|dao4",
+                  "了|le5",
+                  "再说|zai4 shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo2/ye3/bu4/zhi1 dao4 , dao4/le5/zai4 shuo1/ba5 .",
+                "de": "Weiß ich auch nicht, das sehen wir dann.",
+                "why": "Lena hat alles geplant; ihr Vater und ihre Schwester warten schon."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was müssen sie in Frankfurt als Erstes tun?",
+          "options": [
+            "Durch die Passkontrolle.",
+            "Einen Kaffee kaufen.",
+            "Lenas Vater anrufen."
+          ],
+          "answer": 0,
+          "at": "h6-cv22-02"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv22-03",
+          "q": {
+            "id": "h6-cv22-q1",
+            "zh": "晓雨为什么有点儿紧张？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "为什么|wei4 shen2 me5",
+              "有点儿|you3 dian3 r5",
+              "紧张|jin3 zhang1"
+            ],
+            "spoken": "xiao2 yu3/wei4 shen2 me5/you2 dian2 r5/jin3 zhang1 ?",
+            "de": "Warum ist Xiaoyu etwas nervös?"
+          },
+          "options": [
+            {
+              "id": "h6-cv22-q1a",
+              "zh": "她第一次在国外转机。",
+              "words": [
+                "她|ta1",
+                "第|di4",
+                "一|yi1",
+                "次|ci4",
+                "在|zai4",
+                "国|guo2",
+                "外|wai4",
+                "转机|zhuan3 ji1"
+              ],
+              "spoken": "ta1/di4/yi1/ci4/zai4/guo2/wai4/zhuan3 ji1 .",
+              "de": "Sie steigt zum ersten Mal im Ausland um."
+            },
+            {
+              "id": "h6-cv22-q1b",
+              "zh": "她的护照找不到了。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "护照|hu4 zhao4",
+                "找|zhao3",
+                "不|bu4",
+                "到|dao4",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/hu4 zhao4/zhao3/bu2/dao4/le5 .",
+              "de": "Sie findet ihren Pass nicht."
+            },
+            {
+              "id": "h6-cv22-q1c",
+              "zh": "她不想去汉堡。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "去|qu4",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "ta1/bu4/xiang3/qu4/han4 bao3 .",
+              "de": "Sie will nicht nach Hamburg."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum geht Lena an einen anderen Schalter?",
+          "options": [
+            "Sie hat einen deutschen Pass.",
+            "Sie hat kein Ticket.",
+            "Sie will Kaffee kaufen."
+          ],
+          "answer": 0,
+          "at": "h6-cv22-04"
+        },
+        {
+          "type": "who",
+          "line": "h6-cv22-05"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv22-06",
+          "at": "h6-cv22-07",
+          "q": {
+            "id": "h6-cv22-q2",
+            "zh": "箱子为什么出来得慢？",
+            "words": [
+              "箱子|xiang1 zi5",
+              "为什么|wei4 shen2 me5",
+              "出来|chu1 lai2",
+              "得|de5",
+              "慢|man4"
+            ],
+            "spoken": "xiang1 zi5/wei4 shen2 me5/chu1 lai5/de5/man4 ?",
+            "de": "Warum kommen die Koffer so spät?"
+          },
+          "options": [
+            {
+              "id": "h6-cv22-q2a",
+              "zh": "因为第一班飞机晚点了。",
+              "words": [
+                "因为|yin1 wei4",
+                "第|di4",
+                "一|yi1",
+                "班|ban1",
+                "飞机|fei1 ji1",
+                "晚点|wan3 dian3",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/di4/yi1/ban1/fei1 ji1/wan2 dian3/le5 .",
+              "de": "Weil der erste Flug Verspätung hatte."
+            },
+            {
+              "id": "h6-cv22-q2b",
+              "zh": "因为箱子太重了。",
+              "words": [
+                "因为|yin1 wei4",
+                "箱子|xiang1 zi5",
+                "太|tai4",
+                "重|zhong4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/xiang1 zi5/tai4/zhong4/le5 .",
+              "de": "Weil die Koffer zu schwer sind."
+            },
+            {
+              "id": "h6-cv22-q2c",
+              "zh": "因为他们走错了地方。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "走|zou3",
+                "错|cuo4",
+                "了|le5",
+                "地方|di4 fang5"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/zou3/cuo4/le5/di4 fang5 .",
+              "de": "Weil sie an der falschen Stelle sind."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv22-10",
+          "gap": 3,
+          "wrong": [
+            "拥挤|yong1 ji3",
+            "落地|luo4 di4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv22-12",
+          "at": "h6-cv22-14",
+          "q": {
+            "id": "h6-cv22-q3",
+            "zh": "丽娜为什么不让浩然先去买咖啡？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "先|xian1",
+              "去|qu4",
+              "买|mai3",
+              "咖啡|ka1 fei1"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/bu2/rang4/hao4 ran2/xian1/qu4/mai3/ka1 fei1 ?",
+            "de": "Warum soll Haoran nicht zuerst Kaffee kaufen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv22-q3a",
+              "zh": "因为时间不多，要先找登机口。",
+              "words": [
+                "因为|yin1 wei4",
+                "时间|shi2 jian1",
+                "不|bu4",
+                "多|duo1",
+                "要|yao4",
+                "先|xian1",
+                "找|zhao3",
+                "登机|deng1 ji1",
+                "口|kou3"
+              ],
+              "spoken": "yin1 wei4/shi2 jian1/bu4/duo1 , yao4/xian1/zhao3/deng1 ji1/kou3 .",
+              "de": "Weil die Zeit knapp ist und sie erst das Gate finden müssen."
+            },
+            {
+              "id": "h6-cv22-q3b",
+              "zh": "因为咖啡对身体不好。",
+              "words": [
+                "因为|yin1 wei4",
+                "咖啡|ka1 fei1",
+                "对|dui4",
+                "身体|shen1 ti3",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "yin1 wei4/ka1 fei1/dui4/shen1 ti3/bu4/hao3 .",
+              "de": "Weil Kaffee ungesund ist."
+            },
+            {
+              "id": "h6-cv22-q3c",
+              "zh": "因为机场没有咖啡。",
+              "words": [
+                "因为|yin1 wei4",
+                "机场|ji1 chang3",
+                "没有|mei2 you3",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "yin1 wei4/ji1 chang3/mei2 you3/ka1 fei1 .",
+              "de": "Weil es am Flughafen keinen Kaffee gibt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv22-03",
+            "h6-cv22-12",
+            "h6-cv22-17"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv22-19",
+          "q": {
+            "id": "h6-cv22-q4",
+            "zh": "晓雨下次想怎么买票？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "下|xia4",
+              "次|ci4",
+              "想|xiang3",
+              "怎么|zen3 me5",
+              "买|mai3",
+              "票|piao4"
+            ],
+            "spoken": "xiao2 yu3/xia4/ci4/xiang2/zen3 me5/mai3/piao4 ?",
+            "de": "Wie will Xiaoyu nächstes Mal die Tickets kaufen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv22-q4a",
+              "zh": "只买一张票，行李一直托运到汉堡。",
+              "words": [
+                "只|zhi3",
+                "买|mai3",
+                "一|yi1",
+                "张|zhang1",
+                "票|piao4",
+                "行李|xing2 li5",
+                "一直|yi4 zhi2",
+                "托运|tuo1 yun4",
+                "到|dao4",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "zhi2/mai3/yi4/zhang1/piao4 , xing2 li5/yi4 zhi2/tuo1 yun4/dao4/han4 bao3 .",
+              "de": "Nur ein Ticket, damit das Gepäck bis Hamburg durchgeht."
+            },
+            {
+              "id": "h6-cv22-q4b",
+              "zh": "买最便宜的两张票。",
+              "words": [
+                "买|mai3",
+                "最|zui4",
+                "便宜|pian2 yi5",
+                "的|de5",
+                "两|liang3",
+                "张|zhang1",
+                "票|piao4"
+              ],
+              "spoken": "mai3/zui4/pian2 yi5/de5/liang3/zhang1/piao4 .",
+              "de": "Die zwei billigsten Tickets."
+            },
+            {
+              "id": "h6-cv22-q4c",
+              "zh": "坐火车，不坐飞机。",
+              "words": [
+                "坐|zuo4",
+                "火车|huo3 che1",
+                "不|bu4",
+                "坐|zuo4",
+                "飞机|fei1 ji1"
+              ],
+              "spoken": "zuo4/huo3 che1 , bu2/zuo4/fei1 ji1 .",
+              "de": "Mit dem Zug statt mit dem Flugzeug."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie findet Lena die Reise?",
+          "options": [
+            "Trotz allem spannend.",
+            "Viel zu anstrengend.",
+            "Langweilig."
+          ],
+          "answer": 0,
+          "at": "h6-cv22-20"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "落地|luo4 di4",
+            "出示|chu1 shi4",
+            "旅途|lv3 tu2",
+            "晕|yun1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

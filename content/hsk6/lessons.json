@@ -30364,6 +30364,1477 @@
           "after": "h6-st21"
         }
       ]
+    },
+    {
+      "id": "h6-u22",
+      "title": "Hochzeitsreise nach Hamburg",
+      "icon": "apple",
+      "goal": "Du lernst, über Gepäck, Flüge und Einreise zu sprechen, eine fremde Stadt zu beschreiben, im Kaufhaus einzukaufen und über Familie und Erinnerungen zu reden.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h6-l104",
+          "title": "Drei Koffer",
+          "goal": "Du kannst über Kleidung und Gepäck sprechen, Regeln fürs Fliegen verstehen und mit 这也不…，那也不… sagen, dass nichts passt.",
+          "scene": "Am Abend vor dem Flug packt Xiaoyu drei Koffer, nichts passt. Haoran will sein Kissen mitnehmen.",
+          "kind": "neu",
+          "words": [
+            "袖子|xiu4 zi5",
+            "棉|mian2",
+            "枕头|zhen3 tou5",
+            "携带|xie2 dai4",
+            "托运|tuo1 yun4",
+            "限|xian4",
+            "严禁|yan2 jin4",
+            "保管|bao3 guan3",
+            "一帆风顺|yi4 fan1 feng1 shun4"
+          ],
+          "grammar": [
+            "h6-g421"
+          ],
+          "sentences": [
+            "h6-l104-s01",
+            "h6-l104-s02",
+            "h6-l104-s03",
+            "h6-l104-s04",
+            "h6-l104-s05",
+            "h6-l104-s06",
+            "h6-l104-s07",
+            "h6-l104-s11",
+            "h6-l104-s12",
+            "h6-l104-s13",
+            "h6-l104-s14",
+            "h6-l104-s15",
+            "h6-l104-s16",
+            "h6-l104-s17",
+            "h6-l104-s21",
+            "h6-l104-s22",
+            "h6-l104-s23",
+            "h6-l104-s24",
+            "h6-l104-s25",
+            "h6-l104-s26",
+            "h6-l104-s30",
+            "h6-l104-s31",
+            "h6-l104-s32",
+            "h6-l104-s33",
+            "h6-l104-s34",
+            "h6-l104-s35",
+            "h6-l104-s39",
+            "h6-l104-s40",
+            "h6-l104-s41",
+            "h6-l104-s42",
+            "h6-l104-s43",
+            "h6-l104-s44",
+            "h6-l104-s45",
+            "h6-l104-s46"
+          ],
+          "practice": [
+            "h6-l104-s09",
+            "h6-l104-s10",
+            "h6-l104-s18",
+            "h6-l104-s19",
+            "h6-l104-s27",
+            "h6-l104-s28",
+            "h6-l104-s29",
+            "h6-l104-s36",
+            "h6-l104-s37",
+            "h6-l104-s38"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l104-b01",
+            "h6-l104-b02",
+            "h6-l104-b03",
+            "h6-l104-b04",
+            "h6-l104-b05",
+            "h6-l104-b06",
+            "h6-l104-b07",
+            "h6-l104-b08",
+            "h6-l104-b09",
+            "h6-l104-b10",
+            "h6-l104-b11",
+            "h6-l104-b12",
+            "h6-l104-b25",
+            "h6-l104-b26",
+            "h6-l104-b13",
+            "h6-l104-b14",
+            "h6-l104-b15",
+            "h6-l104-b16",
+            "h6-l104-b17",
+            "h6-l104-b18",
+            "h6-l104-b19",
+            "h6-l104-b20",
+            "h6-l104-b21",
+            "h6-l104-b22",
+            "h6-l104-b23",
+            "h6-l104-b24",
+            "h6-l104-b27",
+            "h6-l104-b28"
+          ],
+          "write": [
+            "一帆风顺|yi4 fan1 feng1 shun4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l104-s14",
+              "gap": 10,
+              "wrong": [
+                "携带|xie2 dai4",
+                "枕头|zhen3 tou5"
+              ]
+            },
+            {
+              "s": "h6-l104-s33",
+              "gap": 14,
+              "wrong": [
+                "托运|tuo1 yun4",
+                "携带|xie2 dai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "袖子|xiu4 zi5",
+                "棉|mian2"
+              ],
+              "grammar": [
+                "h6-g421"
+              ],
+              "sentences": [
+                "h6-l104-s01",
+                "h6-l104-s02",
+                "h6-l104-s03",
+                "h6-l104-s04",
+                "h6-l104-s05",
+                "h6-l104-s06",
+                "h6-l104-s07"
+              ],
+              "practice": [
+                "h6-l104-s09",
+                "h6-l104-s10"
+              ]
+            },
+            {
+              "words": [
+                "枕头|zhen3 tou5",
+                "携带|xie2 dai4",
+                "托运|tuo1 yun4"
+              ],
+              "sentences": [
+                "h6-l104-s11",
+                "h6-l104-s12",
+                "h6-l104-s13",
+                "h6-l104-s14",
+                "h6-l104-s15",
+                "h6-l104-s16",
+                "h6-l104-s17"
+              ],
+              "practice": [
+                "h6-l104-s18",
+                "h6-l104-s19"
+              ]
+            },
+            {
+              "words": [
+                "限|xian4",
+                "严禁|yan2 jin4"
+              ],
+              "sentences": [
+                "h6-l104-s21",
+                "h6-l104-s22",
+                "h6-l104-s23",
+                "h6-l104-s24",
+                "h6-l104-s25",
+                "h6-l104-s26"
+              ],
+              "practice": [
+                "h6-l104-s27",
+                "h6-l104-s28",
+                "h6-l104-s29"
+              ]
+            },
+            {
+              "words": [
+                "保管|bao3 guan3",
+                "一帆风顺|yi4 fan1 feng1 shun4"
+              ],
+              "sentences": [
+                "h6-l104-s30",
+                "h6-l104-s31",
+                "h6-l104-s32",
+                "h6-l104-s33",
+                "h6-l104-s34",
+                "h6-l104-s35"
+              ],
+              "practice": [
+                "h6-l104-s36",
+                "h6-l104-s37",
+                "h6-l104-s38"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l104-s39",
+                "h6-l104-s40",
+                "h6-l104-s41",
+                "h6-l104-s42"
+              ],
+              "fresh": [
+                "h6-l104-b01",
+                "h6-l104-b02",
+                "h6-l104-b03",
+                "h6-l104-b04",
+                "h6-l104-b05",
+                "h6-l104-b06",
+                "h6-l104-b07",
+                "h6-l104-b08",
+                "h6-l104-b09",
+                "h6-l104-b10",
+                "h6-l104-b11",
+                "h6-l104-b12",
+                "h6-l104-b25",
+                "h6-l104-b26"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l104-s43",
+                "h6-l104-s44",
+                "h6-l104-s45",
+                "h6-l104-s46"
+              ],
+              "fresh": [
+                "h6-l104-b13",
+                "h6-l104-b14",
+                "h6-l104-b15",
+                "h6-l104-b16",
+                "h6-l104-b17",
+                "h6-l104-b18",
+                "h6-l104-b19",
+                "h6-l104-b20",
+                "h6-l104-b21",
+                "h6-l104-b22",
+                "h6-l104-b23",
+                "h6-l104-b24",
+                "h6-l104-b27",
+                "h6-l104-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st58",
+          "title": "Hinweise zum Flug",
+          "goal": "Du liest Xiaoyus Nachricht mit den Hinweisen zum Flug und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l105",
+          "title": "Elf Stunden",
+          "goal": "Du kannst über Abflug, Ausreise, einen langen Flug und Umsteigen sprechen und mit 放着…不… eine umständliche Wahl kritisieren.",
+          "scene": "Der Flughafen ist voll, Haoran wird schwindlig, in Frankfurt wird das Umsteigen knapp.",
+          "kind": "neu",
+          "words": [
+            "拥挤|yong1 ji3",
+            "日夜|ri4 ye4",
+            "航空|hang2 kong1",
+            "出境|chu1 jing4",
+            "出示|chu1 shi4",
+            "晕|yun1",
+            "旅途|lv3 tu2",
+            "旅程|lv3 cheng2",
+            "落地|luo4 di4",
+            "误|wu4",
+            "抵达|di3 da2"
+          ],
+          "grammar": [
+            "h6-g420"
+          ],
+          "sentences": [
+            "h6-l105-s01",
+            "h6-l105-s02",
+            "h6-l105-s03",
+            "h6-l105-s04",
+            "h6-l105-s05",
+            "h6-l105-s06",
+            "h6-l105-s10",
+            "h6-l105-s11",
+            "h6-l105-s12",
+            "h6-l105-s13",
+            "h6-l105-s14",
+            "h6-l105-s15",
+            "h6-l105-s16",
+            "h6-l105-s19",
+            "h6-l105-s20",
+            "h6-l105-s21",
+            "h6-l105-s22",
+            "h6-l105-s23",
+            "h6-l105-s24",
+            "h6-l105-s28",
+            "h6-l105-s29",
+            "h6-l105-s30",
+            "h6-l105-s31",
+            "h6-l105-s32",
+            "h6-l105-s33",
+            "h6-l105-s34",
+            "h6-l105-s37",
+            "h6-l105-s38",
+            "h6-l105-s39",
+            "h6-l105-s40",
+            "h6-l105-s41",
+            "h6-l105-s42",
+            "h6-l105-s43",
+            "h6-l105-s44"
+          ],
+          "practice": [
+            "h6-l105-s07",
+            "h6-l105-s08",
+            "h6-l105-s09",
+            "h6-l105-s17",
+            "h6-l105-s18",
+            "h6-l105-s25",
+            "h6-l105-s26",
+            "h6-l105-s27",
+            "h6-l105-s35",
+            "h6-l105-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l105-b01",
+            "h6-l105-b02",
+            "h6-l105-b03",
+            "h6-l105-b04",
+            "h6-l105-b05",
+            "h6-l105-b06",
+            "h6-l105-b07",
+            "h6-l105-b08",
+            "h6-l105-b09",
+            "h6-l105-b10",
+            "h6-l105-b11",
+            "h6-l105-b12",
+            "h6-l105-b13",
+            "h6-l105-b14",
+            "h6-l105-b15",
+            "h6-l105-b16",
+            "h6-l105-b17",
+            "h6-l105-b18",
+            "h6-l105-b19",
+            "h6-l105-b20",
+            "h6-l105-b21",
+            "h6-l105-b22",
+            "h6-l105-b23",
+            "h6-l105-b24",
+            "h6-l105-b25",
+            "h6-l105-b26",
+            "h6-l105-b27",
+            "h6-l105-b28"
+          ],
+          "write": [
+            "抵达|di3 da2"
+          ],
+          "drills": [
+            {
+              "s": "h6-l105-s13",
+              "gap": 8,
+              "wrong": [
+                "出境|chu1 jing4",
+                "拥挤|yong1 ji3"
+              ]
+            },
+            {
+              "s": "h6-l105-s28",
+              "gap": 8,
+              "wrong": [
+                "旅途|lv3 tu2",
+                "拥挤|yong1 ji3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "拥挤|yong1 ji3",
+                "日夜|ri4 ye4"
+              ],
+              "sentences": [
+                "h6-l105-s01",
+                "h6-l105-s02",
+                "h6-l105-s03",
+                "h6-l105-s04",
+                "h6-l105-s05",
+                "h6-l105-s06"
+              ],
+              "practice": [
+                "h6-l105-s07",
+                "h6-l105-s08",
+                "h6-l105-s09"
+              ]
+            },
+            {
+              "words": [
+                "航空|hang2 kong1",
+                "出境|chu1 jing4",
+                "出示|chu1 shi4"
+              ],
+              "sentences": [
+                "h6-l105-s10",
+                "h6-l105-s11",
+                "h6-l105-s12",
+                "h6-l105-s13",
+                "h6-l105-s14",
+                "h6-l105-s15",
+                "h6-l105-s16"
+              ],
+              "practice": [
+                "h6-l105-s17",
+                "h6-l105-s18"
+              ]
+            },
+            {
+              "words": [
+                "晕|yun1",
+                "旅途|lv3 tu2",
+                "旅程|lv3 cheng2"
+              ],
+              "sentences": [
+                "h6-l105-s19",
+                "h6-l105-s20",
+                "h6-l105-s21",
+                "h6-l105-s22",
+                "h6-l105-s23",
+                "h6-l105-s24"
+              ],
+              "practice": [
+                "h6-l105-s25",
+                "h6-l105-s26",
+                "h6-l105-s27"
+              ]
+            },
+            {
+              "words": [
+                "落地|luo4 di4",
+                "误|wu4",
+                "抵达|di3 da2"
+              ],
+              "grammar": [
+                "h6-g420"
+              ],
+              "sentences": [
+                "h6-l105-s28",
+                "h6-l105-s29",
+                "h6-l105-s30",
+                "h6-l105-s31",
+                "h6-l105-s32",
+                "h6-l105-s33",
+                "h6-l105-s34"
+              ],
+              "practice": [
+                "h6-l105-s35",
+                "h6-l105-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l105-s37",
+                "h6-l105-s38",
+                "h6-l105-s39",
+                "h6-l105-s40"
+              ],
+              "fresh": [
+                "h6-l105-b01",
+                "h6-l105-b02",
+                "h6-l105-b03",
+                "h6-l105-b04",
+                "h6-l105-b05",
+                "h6-l105-b06",
+                "h6-l105-b07",
+                "h6-l105-b08",
+                "h6-l105-b09",
+                "h6-l105-b10",
+                "h6-l105-b11",
+                "h6-l105-b12",
+                "h6-l105-b13",
+                "h6-l105-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l105-s41",
+                "h6-l105-s42",
+                "h6-l105-s43",
+                "h6-l105-s44"
+              ],
+              "fresh": [
+                "h6-l105-b15",
+                "h6-l105-b16",
+                "h6-l105-b17",
+                "h6-l105-b18",
+                "h6-l105-b19",
+                "h6-l105-b20",
+                "h6-l105-b21",
+                "h6-l105-b22",
+                "h6-l105-b23",
+                "h6-l105-b24",
+                "h6-l105-b25",
+                "h6-l105-b26",
+                "h6-l105-b27",
+                "h6-l105-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-cv22",
+          "title": "Umsteigen",
+          "goal": "Du spielst Lena und hilfst Haoran und Xiaoyu in Frankfurt, das Gepäck und den Flugsteig zu finden.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l106",
+          "title": "Stadt und Land",
+          "goal": "Du kannst erklären, wie ein Land eingeteilt ist, über Einreise und ferne Orte sprechen und die Erdteile nennen.",
+          "scene": "Lena zeigt Hamburg, Stadt und Bundesland zugleich. Im Museum ist die Welt in kleine Teile geteilt.",
+          "kind": "neu",
+          "words": [
+            "州|zhou1",
+            "划分|hua4 fen1",
+            "划|hua4",
+            "入境|ru4 jing4",
+            "外来|wai4 lai2",
+            "遥远|yao2 yuan3",
+            "远方|yuan3 fang1",
+            "出游|chu1 you2",
+            "北美洲|bei3 mei3 zhou1",
+            "南美洲|nan2 mei3 zhou1",
+            "大洋洲|da4 yang2 zhou1",
+            "次数|ci4 shu4"
+          ],
+          "extra": [
+            "汉堡包|han4 bao3 bao1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l106-s01",
+            "h6-l106-s02",
+            "h6-l106-s03",
+            "h6-l106-s04",
+            "h6-l106-s05",
+            "h6-l106-s06",
+            "h6-l106-s10",
+            "h6-l106-s11",
+            "h6-l106-s12",
+            "h6-l106-s13",
+            "h6-l106-s14",
+            "h6-l106-s15",
+            "h6-l106-s18",
+            "h6-l106-s19",
+            "h6-l106-s20",
+            "h6-l106-s21",
+            "h6-l106-s22",
+            "h6-l106-s23",
+            "h6-l106-s27",
+            "h6-l106-s28",
+            "h6-l106-s29",
+            "h6-l106-s30",
+            "h6-l106-s31",
+            "h6-l106-s32",
+            "h6-l106-s36",
+            "h6-l106-s37",
+            "h6-l106-s38",
+            "h6-l106-s39",
+            "h6-l106-s40",
+            "h6-l106-s41",
+            "h6-l106-s42",
+            "h6-l106-s45",
+            "h6-l106-s43"
+          ],
+          "practice": [
+            "h6-l106-s07",
+            "h6-l106-s08",
+            "h6-l106-s09",
+            "h6-l106-s16",
+            "h6-l106-s17",
+            "h6-l106-s44",
+            "h6-l106-s24",
+            "h6-l106-s25",
+            "h6-l106-s26",
+            "h6-l106-s33",
+            "h6-l106-s34",
+            "h6-l106-s35"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l106-b01",
+            "h6-l106-b02",
+            "h6-l106-b03",
+            "h6-l106-b41",
+            "h6-l106-b04",
+            "h6-l106-b05",
+            "h6-l106-b06",
+            "h6-l106-b07",
+            "h6-l106-b08",
+            "h6-l106-b09",
+            "h6-l106-b10",
+            "h6-l106-b11",
+            "h6-l106-b12",
+            "h6-l106-b13",
+            "h6-l106-b24",
+            "h6-l106-b14",
+            "h6-l106-b15",
+            "h6-l106-b16",
+            "h6-l106-b17",
+            "h6-l106-b18",
+            "h6-l106-b19",
+            "h6-l106-b20",
+            "h6-l106-b21",
+            "h6-l106-b22",
+            "h6-l106-b23",
+            "h6-l106-b30",
+            "h6-l106-b31",
+            "h6-l106-b32"
+          ],
+          "drills": [
+            {
+              "s": "h6-l106-s04",
+              "gap": 4,
+              "wrong": [
+                "托运|tuo1 yun4",
+                "出示|chu1 shi4"
+              ]
+            },
+            {
+              "s": "h6-l106-s31",
+              "gap": 15,
+              "wrong": [
+                "远方|yuan3 fang1",
+                "出游|chu1 you2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "州|zhou1",
+                "划分|hua4 fen1",
+                "划|hua4"
+              ],
+              "extra": [
+                "汉堡包|han4 bao3 bao1"
+              ],
+              "sentences": [
+                "h6-l106-s01",
+                "h6-l106-s02",
+                "h6-l106-s03",
+                "h6-l106-s04",
+                "h6-l106-s05",
+                "h6-l106-s06"
+              ],
+              "practice": [
+                "h6-l106-s07",
+                "h6-l106-s08",
+                "h6-l106-s09"
+              ]
+            },
+            {
+              "words": [
+                "入境|ru4 jing4",
+                "外来|wai4 lai2"
+              ],
+              "sentences": [
+                "h6-l106-s10",
+                "h6-l106-s11",
+                "h6-l106-s12",
+                "h6-l106-s13",
+                "h6-l106-s14",
+                "h6-l106-s15"
+              ],
+              "practice": [
+                "h6-l106-s16",
+                "h6-l106-s17",
+                "h6-l106-s44"
+              ]
+            },
+            {
+              "words": [
+                "遥远|yao2 yuan3",
+                "远方|yuan3 fang1",
+                "出游|chu1 you2"
+              ],
+              "sentences": [
+                "h6-l106-s18",
+                "h6-l106-s19",
+                "h6-l106-s20",
+                "h6-l106-s21",
+                "h6-l106-s22",
+                "h6-l106-s23"
+              ],
+              "practice": [
+                "h6-l106-s24",
+                "h6-l106-s25",
+                "h6-l106-s26"
+              ]
+            },
+            {
+              "words": [
+                "北美洲|bei3 mei3 zhou1",
+                "南美洲|nan2 mei3 zhou1",
+                "大洋洲|da4 yang2 zhou1",
+                "次数|ci4 shu4"
+              ],
+              "sentences": [
+                "h6-l106-s27",
+                "h6-l106-s28",
+                "h6-l106-s29",
+                "h6-l106-s30",
+                "h6-l106-s31",
+                "h6-l106-s32"
+              ],
+              "practice": [
+                "h6-l106-s33",
+                "h6-l106-s34",
+                "h6-l106-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l106-s36",
+                "h6-l106-s37",
+                "h6-l106-s38",
+                "h6-l106-s39"
+              ],
+              "fresh": [
+                "h6-l106-b01",
+                "h6-l106-b02",
+                "h6-l106-b03",
+                "h6-l106-b41",
+                "h6-l106-b04",
+                "h6-l106-b05",
+                "h6-l106-b06",
+                "h6-l106-b07",
+                "h6-l106-b08",
+                "h6-l106-b09",
+                "h6-l106-b10",
+                "h6-l106-b11",
+                "h6-l106-b12",
+                "h6-l106-b13",
+                "h6-l106-b24"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l106-s40",
+                "h6-l106-s41",
+                "h6-l106-s42",
+                "h6-l106-s45",
+                "h6-l106-s43"
+              ],
+              "fresh": [
+                "h6-l106-b14",
+                "h6-l106-b15",
+                "h6-l106-b16",
+                "h6-l106-b17",
+                "h6-l106-b18",
+                "h6-l106-b19",
+                "h6-l106-b20",
+                "h6-l106-b21",
+                "h6-l106-b22",
+                "h6-l106-b23",
+                "h6-l106-b30",
+                "h6-l106-b31",
+                "h6-l106-b32"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-tr22",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Drei Koffer“, „Elf Stunden“ und „Stadt und Land“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l107",
+          "title": "Im Kaufhaus",
+          "goal": "Du kannst im Kaufhaus Geschenke aussuchen, nach der Steuer fragen, etwas zurückgeben und über das Benehmen auf Reisen sprechen.",
+          "scene": "Xiaoyu kauft Geschenke für Harbin und fragt nach der Steuer. Haoran trägt die Tüten und schweigt.",
+          "kind": "neu",
+          "words": [
+            "百货|bai3 huo4",
+            "免税|mian3 shui4",
+            "退税|tui4 shui4",
+            "归还|gui1 huan2",
+            "呆|dai1",
+            "加重|jia1 zhong4",
+            "尽|jin4",
+            "看不起|kan4 bu5 qi3",
+            "素质|su4 zhi4"
+          ],
+          "grammar": [
+            "h6-g429"
+          ],
+          "sentences": [
+            "h6-l107-s01",
+            "h6-l107-s02",
+            "h6-l107-s03",
+            "h6-l107-s04",
+            "h6-l107-s05",
+            "h6-l107-s06",
+            "h6-l107-s10",
+            "h6-l107-s11",
+            "h6-l107-s12",
+            "h6-l107-s13",
+            "h6-l107-s14",
+            "h6-l107-s15",
+            "h6-l107-s19",
+            "h6-l107-s20",
+            "h6-l107-s22",
+            "h6-l107-s23",
+            "h6-l107-s24",
+            "h6-l107-s25",
+            "h6-l107-s29",
+            "h6-l107-s30",
+            "h6-l107-s31",
+            "h6-l107-s32",
+            "h6-l107-s33",
+            "h6-l107-s34",
+            "h6-l107-s21",
+            "h6-l107-s38",
+            "h6-l107-s39",
+            "h6-l107-s40",
+            "h6-l107-s41",
+            "h6-l107-s42",
+            "h6-l107-s43",
+            "h6-l107-s44",
+            "h6-l107-s46",
+            "h6-l107-s45"
+          ],
+          "practice": [
+            "h6-l107-s07",
+            "h6-l107-s08",
+            "h6-l107-s09",
+            "h6-l107-s16",
+            "h6-l107-s17",
+            "h6-l107-s18",
+            "h6-l107-s26",
+            "h6-l107-s27",
+            "h6-l107-s28",
+            "h6-l107-s35",
+            "h6-l107-s36",
+            "h6-l107-s37"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l107-b01",
+            "h6-l107-b02",
+            "h6-l107-b03",
+            "h6-l107-b04",
+            "h6-l107-b05",
+            "h6-l107-b06",
+            "h6-l107-b07",
+            "h6-l107-b08",
+            "h6-l107-b09",
+            "h6-l107-b10",
+            "h6-l107-b11",
+            "h6-l107-b12",
+            "h6-l107-b13",
+            "h6-l107-b14",
+            "h6-l107-b15",
+            "h6-l107-b16",
+            "h6-l107-b17",
+            "h6-l107-b18",
+            "h6-l107-b19",
+            "h6-l107-b20",
+            "h6-l107-b21",
+            "h6-l107-b22",
+            "h6-l107-b23",
+            "h6-l107-b24",
+            "h6-l107-b25"
+          ],
+          "write": [
+            "呆|dai1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l107-s14",
+              "gap": 16,
+              "wrong": [
+                "免税|mian3 shui4",
+                "百货|bai3 huo4"
+              ]
+            },
+            {
+              "s": "h6-l107-s29",
+              "gap": 2,
+              "wrong": [
+                "归还|gui1 huan2",
+                "加重|jia1 zhong4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "百货|bai3 huo4",
+                "免税|mian3 shui4"
+              ],
+              "grammar": [
+                "h6-g429"
+              ],
+              "sentences": [
+                "h6-l107-s01",
+                "h6-l107-s02",
+                "h6-l107-s03",
+                "h6-l107-s04",
+                "h6-l107-s05",
+                "h6-l107-s06"
+              ],
+              "practice": [
+                "h6-l107-s07",
+                "h6-l107-s08",
+                "h6-l107-s09"
+              ]
+            },
+            {
+              "words": [
+                "退税|tui4 shui4",
+                "归还|gui1 huan2"
+              ],
+              "sentences": [
+                "h6-l107-s10",
+                "h6-l107-s11",
+                "h6-l107-s12",
+                "h6-l107-s13",
+                "h6-l107-s14",
+                "h6-l107-s15"
+              ],
+              "practice": [
+                "h6-l107-s16",
+                "h6-l107-s17",
+                "h6-l107-s18"
+              ]
+            },
+            {
+              "words": [
+                "呆|dai1",
+                "加重|jia1 zhong4",
+                "尽|jin4"
+              ],
+              "sentences": [
+                "h6-l107-s19",
+                "h6-l107-s20",
+                "h6-l107-s22",
+                "h6-l107-s23",
+                "h6-l107-s24",
+                "h6-l107-s25"
+              ],
+              "practice": [
+                "h6-l107-s26",
+                "h6-l107-s27",
+                "h6-l107-s28"
+              ]
+            },
+            {
+              "words": [
+                "看不起|kan4 bu5 qi3",
+                "素质|su4 zhi4"
+              ],
+              "sentences": [
+                "h6-l107-s29",
+                "h6-l107-s30",
+                "h6-l107-s31",
+                "h6-l107-s32",
+                "h6-l107-s33",
+                "h6-l107-s34"
+              ],
+              "practice": [
+                "h6-l107-s35",
+                "h6-l107-s36",
+                "h6-l107-s37"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l107-s21",
+                "h6-l107-s38",
+                "h6-l107-s39",
+                "h6-l107-s40",
+                "h6-l107-s41"
+              ],
+              "fresh": [
+                "h6-l107-b01",
+                "h6-l107-b02",
+                "h6-l107-b03",
+                "h6-l107-b04",
+                "h6-l107-b05",
+                "h6-l107-b06",
+                "h6-l107-b07",
+                "h6-l107-b08",
+                "h6-l107-b09",
+                "h6-l107-b10",
+                "h6-l107-b11",
+                "h6-l107-b12"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l107-s42",
+                "h6-l107-s43",
+                "h6-l107-s44",
+                "h6-l107-s46",
+                "h6-l107-s45"
+              ],
+              "fresh": [
+                "h6-l107-b13",
+                "h6-l107-b14",
+                "h6-l107-b15",
+                "h6-l107-b16",
+                "h6-l107-b17",
+                "h6-l107-b18",
+                "h6-l107-b19",
+                "h6-l107-b20",
+                "h6-l107-b21",
+                "h6-l107-b22",
+                "h6-l107-b23",
+                "h6-l107-b24",
+                "h6-l107-b25"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-pc22",
+          "title": "Chinesen auf Reisen",
+          "goal": "Du hörst eine Folge darüber, wie Chinesen heute ins Ausland reisen, und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l108",
+          "title": "Opas Apfelbaum",
+          "goal": "Du kannst über Erinnerungen, Erfahrungen und die heutige Zeit sprechen und erzählen, was ein Ort für jemanden bedeutet.",
+          "scene": "Bei Oma trägt Opas Apfelbaum viele Äpfel. Haoran sticht sich an den Rosen, und Oma hat eine Idee.",
+          "kind": "neu",
+          "words": [
+            "扎|zha1",
+            "专注|zhuan1 zhu4",
+            "赋予|fu4 yu3",
+            "启示|qi3 shi4",
+            "当今|dang1 jin1",
+            "言语|yan2 yu3",
+            "持久|chi2 jiu3",
+            "动态|dong4 tai4",
+            "方方面面|fang1 fang1 mian4 mian4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l108-s01",
+            "h6-l108-s02",
+            "h6-l108-s03",
+            "h6-l108-s04",
+            "h6-l108-s05",
+            "h6-l108-s06",
+            "h6-l108-s10",
+            "h6-l108-s11",
+            "h6-l108-s12",
+            "h6-l108-s13",
+            "h6-l108-s14",
+            "h6-l108-s15",
+            "h6-l108-s19",
+            "h6-l108-s20",
+            "h6-l108-s21",
+            "h6-l108-s22",
+            "h6-l108-s23",
+            "h6-l108-s24",
+            "h6-l108-s28",
+            "h6-l108-s29",
+            "h6-l108-s30",
+            "h6-l108-s31",
+            "h6-l108-s32",
+            "h6-l108-s33",
+            "h6-l108-s37",
+            "h6-l108-s38",
+            "h6-l108-s39",
+            "h6-l108-s40",
+            "h6-l108-s41",
+            "h6-l108-s42",
+            "h6-l108-s43",
+            "h6-l108-s44",
+            "h6-l108-s48"
+          ],
+          "practice": [
+            "h6-l108-s07",
+            "h6-l108-s08",
+            "h6-l108-s09",
+            "h6-l108-s16",
+            "h6-l108-s17",
+            "h6-l108-s18",
+            "h6-l108-s25",
+            "h6-l108-s26",
+            "h6-l108-s27",
+            "h6-l108-s34",
+            "h6-l108-s35",
+            "h6-l108-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l108-b01",
+            "h6-l108-b02",
+            "h6-l108-b03",
+            "h6-l108-b04",
+            "h6-l108-b05",
+            "h6-l108-b06",
+            "h6-l108-b07",
+            "h6-l108-b08",
+            "h6-l108-b09",
+            "h6-l108-b10",
+            "h6-l108-b11",
+            "h6-l108-b12",
+            "h6-l108-b13",
+            "h6-l108-b14",
+            "h6-l108-b15",
+            "h6-l108-b19",
+            "h6-l108-b20",
+            "h6-l108-b21",
+            "h6-l108-b22",
+            "h6-l108-b23",
+            "h6-l108-b24",
+            "h6-l108-b25",
+            "h6-l108-b26",
+            "h6-l108-b27",
+            "h6-l108-b28",
+            "h6-l108-b17",
+            "h6-l108-b18"
+          ],
+          "write": [
+            "赋予|fu4 yu3"
+          ],
+          "drills": [
+            {
+              "s": "h6-l108-s11",
+              "gap": 5,
+              "wrong": [
+                "专注|zhuan1 zhu4",
+                "扎|zha1"
+              ]
+            },
+            {
+              "s": "h6-l108-s30",
+              "gap": 9,
+              "wrong": [
+                "当今|dang1 jin1",
+                "启示|qi3 shi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "扎|zha1",
+                "专注|zhuan1 zhu4"
+              ],
+              "sentences": [
+                "h6-l108-s01",
+                "h6-l108-s02",
+                "h6-l108-s03",
+                "h6-l108-s04",
+                "h6-l108-s05",
+                "h6-l108-s06"
+              ],
+              "practice": [
+                "h6-l108-s07",
+                "h6-l108-s08",
+                "h6-l108-s09"
+              ]
+            },
+            {
+              "words": [
+                "赋予|fu4 yu3",
+                "启示|qi3 shi4"
+              ],
+              "sentences": [
+                "h6-l108-s10",
+                "h6-l108-s11",
+                "h6-l108-s12",
+                "h6-l108-s13",
+                "h6-l108-s14",
+                "h6-l108-s15"
+              ],
+              "practice": [
+                "h6-l108-s16",
+                "h6-l108-s17",
+                "h6-l108-s18"
+              ]
+            },
+            {
+              "words": [
+                "当今|dang1 jin1",
+                "言语|yan2 yu3",
+                "持久|chi2 jiu3"
+              ],
+              "sentences": [
+                "h6-l108-s19",
+                "h6-l108-s20",
+                "h6-l108-s21",
+                "h6-l108-s22",
+                "h6-l108-s23",
+                "h6-l108-s24"
+              ],
+              "practice": [
+                "h6-l108-s25",
+                "h6-l108-s26",
+                "h6-l108-s27"
+              ]
+            },
+            {
+              "words": [
+                "动态|dong4 tai4",
+                "方方面面|fang1 fang1 mian4 mian4"
+              ],
+              "sentences": [
+                "h6-l108-s28",
+                "h6-l108-s29",
+                "h6-l108-s30",
+                "h6-l108-s31",
+                "h6-l108-s32",
+                "h6-l108-s33"
+              ],
+              "practice": [
+                "h6-l108-s34",
+                "h6-l108-s35",
+                "h6-l108-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l108-s37",
+                "h6-l108-s38",
+                "h6-l108-s39",
+                "h6-l108-s40"
+              ],
+              "fresh": [
+                "h6-l108-b01",
+                "h6-l108-b02",
+                "h6-l108-b03",
+                "h6-l108-b04",
+                "h6-l108-b05",
+                "h6-l108-b06",
+                "h6-l108-b07",
+                "h6-l108-b08",
+                "h6-l108-b09",
+                "h6-l108-b10",
+                "h6-l108-b11",
+                "h6-l108-b12",
+                "h6-l108-b13",
+                "h6-l108-b14",
+                "h6-l108-b15"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l108-s41",
+                "h6-l108-s42",
+                "h6-l108-s43",
+                "h6-l108-s44",
+                "h6-l108-s48"
+              ],
+              "fresh": [
+                "h6-l108-b19",
+                "h6-l108-b20",
+                "h6-l108-b21",
+                "h6-l108-b22",
+                "h6-l108-b23",
+                "h6-l108-b24",
+                "h6-l108-b25",
+                "h6-l108-b26",
+                "h6-l108-b27",
+                "h6-l108-b28",
+                "h6-l108-b17",
+                "h6-l108-b18"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st22",
+          "title": "Der Apfelbaum",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-t22",
+          "title": "Test: Hochzeitsreise nach Hamburg",
+          "goal": "Du zeigst, dass du über Gepäck, Flüge, Einkäufe und Erinnerungen sprechen und 放着 … 不 … und 这也不 …，那也不 … nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l104-s15",
+            "h6-l104-s14",
+            "h6-l104-s21",
+            "h6-l104-s24",
+            "h6-l104-s30",
+            "h6-l104-s11",
+            "h6-l104-s06",
+            "h6-l104-s02",
+            "h6-l105-s12",
+            "h6-l105-s13",
+            "h6-l105-s10",
+            "h6-l105-s02",
+            "h6-l105-s04",
+            "h6-l105-s19",
+            "h6-l105-s28",
+            "h6-l105-s34",
+            "h6-l106-s10",
+            "h6-l106-s02",
+            "h6-l106-s04",
+            "h6-l106-s05",
+            "h6-l106-s13",
+            "h6-l106-s19",
+            "h6-l106-s29",
+            "h6-l106-s31",
+            "h6-l107-s01",
+            "h6-l107-s04",
+            "h6-l107-s10",
+            "h6-l107-s15",
+            "h6-l107-s19",
+            "h6-l107-s22",
+            "h6-l107-s24",
+            "h6-l107-s29",
+            "h6-l108-s21",
+            "h6-l108-s28",
+            "h6-l108-s30",
+            "h6-l108-s11",
+            "h6-l108-s13",
+            "h6-l108-s19",
+            "h6-l108-s03",
+            "h6-l108-s22"
+          ],
+          "write": [
+            "一帆风顺|yi4 fan1 feng1 shun4",
+            "抵达|di3 da2",
+            "呆|dai1",
+            "赋予|fu4 yu3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l104-s15",
+                "h6-l104-s14",
+                "h6-l104-s21",
+                "h6-l104-s24",
+                "h6-l104-s30",
+                "h6-l104-s11",
+                "h6-l104-s06",
+                "h6-l104-s02"
+              ]
+            },
+            {
+              "review": [
+                "h6-l105-s12",
+                "h6-l105-s13",
+                "h6-l105-s10",
+                "h6-l105-s02",
+                "h6-l105-s04",
+                "h6-l105-s19",
+                "h6-l105-s28",
+                "h6-l105-s34"
+              ]
+            },
+            {
+              "review": [
+                "h6-l106-s10",
+                "h6-l106-s02",
+                "h6-l106-s04",
+                "h6-l106-s05",
+                "h6-l106-s13",
+                "h6-l106-s19",
+                "h6-l106-s29",
+                "h6-l106-s31"
+              ]
+            },
+            {
+              "review": [
+                "h6-l107-s01",
+                "h6-l107-s04",
+                "h6-l107-s10",
+                "h6-l107-s15",
+                "h6-l107-s19",
+                "h6-l107-s22",
+                "h6-l107-s24",
+                "h6-l107-s29"
+              ]
+            },
+            {
+              "review": [
+                "h6-l108-s21",
+                "h6-l108-s28",
+                "h6-l108-s30",
+                "h6-l108-s11",
+                "h6-l108-s13",
+                "h6-l108-s19",
+                "h6-l108-s03",
+                "h6-l108-s22"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-st58-zeichen",
+          "after": "h6-st58"
+        },
+        {
+          "id": "h6-u22-zeichen",
+          "after": "h6-st22"
+        }
+      ]
     }
   ]
 }

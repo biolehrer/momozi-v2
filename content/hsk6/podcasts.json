@@ -28809,6 +28809,1344 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-pc22",
+      "title": "Chinesen auf Reisen",
+      "scene": "Xinyi in Peking, Haoran per Video aus Hamburg: Wie reisen Chinesen heute ins Ausland?",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc22-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡，在北京。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "在|zai4",
+            "北京|bei3 jing1"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 , zai4/bei3 jing1 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi, in Peking.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi, in Peking."
+        },
+        {
+          "id": "h6-pc22-02",
+          "who": "haoran",
+          "zh": "我是浩然，这次在汉堡。汉堡现在是下午四点，北京已经晚上十点了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这|zhe4",
+            "次|ci4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "汉堡|han4 bao3",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "下午|xia4 wu3",
+            "四|si4",
+            "点|dian3",
+            "北京|bei3 jing1",
+            "已经|yi3 jing1",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 , zhe4/ci4/zai4/han4 bao3 . han4 bao3/xian4 zai4/shi4/xia4 wu3/si4/dian3 , bei3 jing1/yi3 jing1/wan3 shang5/shi2/dian3/le5 .",
+          "de": "Ich bin Haoran, diesmal aus Hamburg. Hier ist es jetzt vier Uhr nachmittags, in Peking schon zehn Uhr abends.",
+          "lit": "Ich bin Haoran, diesmal in Hamburg. In Hamburg ist es jetzt nachmittags vier Uhr, in Peking ist es schon abends zehn Uhr."
+        },
+        {
+          "id": "h6-pc22-03",
+          "who": "xinyi",
+          "zh": "你们是星期六走的吧？旅途怎么样？",
+          "words": [
+            "你们|ni3 men5",
+            "是|shi4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "走|zou3",
+            "的|de5",
+            "吧|ba5",
+            "旅途|lv3 tu2",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ni3 men5/shi4/xing1 qi1/liu4/zou3/de5/ba5 ? lv3 tu2/zen3 me5 yang4 ?",
+          "de": "Ihr seid am Samstag geflogen, oder? Wie war die Reise?",
+          "lit": "Ihr seid am Samstag losgefahren, nicht wahr? Wie war die Reise?"
+        },
+        {
+          "id": "h6-pc22-04",
+          "who": "haoran",
+          "zh": "很长！由于我买的是两张便宜的票，我们在法兰克福转机的时候，得把行李取出来重新托运，差点儿误了飞机。",
+          "words": [
+            "很|hen3",
+            "长|chang2",
+            "由于|you2 yu2",
+            "我|wo3",
+            "买|mai3",
+            "的|de5",
+            "是|shi4",
+            "两|liang3",
+            "张|zhang1",
+            "便宜|pian2 yi5",
+            "的|de5",
+            "票|piao4",
+            "我们|wo3 men5",
+            "在|zai4",
+            "法兰克福|fa3 lan2 ke4 fu2",
+            "转机|zhuan3 ji1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "得|dei3",
+            "把|ba3",
+            "行李|xing2 li5",
+            "取|qu3",
+            "出来|chu1 lai2",
+            "重新|chong2 xin1",
+            "托运|tuo1 yun4",
+            "差点儿|cha4 dian3 r5",
+            "误|wu4",
+            "了|le5",
+            "飞机|fei1 ji1"
+          ],
+          "spoken": "hen3/chang2 ! you2 yu2/wo2/mai3/de5/shi4/liang3/zhang1/pian2 yi5/de5/piao4 , wo3 men5/zai4/fa3 lan2 ke4 fu2/zhuan3 ji1/de5/shi2 hou5 , dei2/ba3/xing2 li5/qu3/chu1 lai5/chong2 xin1/tuo1 yun4 , cha4 dian3 r5/wu4/le5/fei1 ji1 .",
+          "de": "Lang! Weil ich zwei billige Einzeltickets gekauft hatte, mussten wir beim Umsteigen in Frankfurt das Gepäck holen und neu aufgeben, und fast hätten wir den Flug verpasst.",
+          "lit": "Sehr lang! Weil das, was ich gekauft habe, zwei billige Tickets waren, mussten wir beim Umsteigen in Frankfurt das Gepäck herausholen und neu aufgeben, beinahe hätten wir das Flugzeug verpasst."
+        },
+        {
+          "id": "h6-pc22-05",
+          "who": "xinyi",
+          "zh": "便宜的票也有便宜的麻烦。你们没事就好。",
+          "words": [
+            "便宜|pian2 yi5",
+            "的|de5",
+            "票|piao4",
+            "也|ye3",
+            "有|you3",
+            "便宜|pian2 yi5",
+            "的|de5",
+            "麻烦|ma2 fan5",
+            "你们|ni3 men5",
+            "没事|mei2 shi4",
+            "就|jiu4",
+            "好|hao3"
+          ],
+          "spoken": "pian2 yi5/de5/piao4/ye2/you3/pian2 yi5/de5/ma2 fan5 . ni3 men5/mei2 shi4/jiu4/hao3 .",
+          "de": "Billige Tickets haben eben auch ihre Tücken. Hauptsache, euch geht es gut.",
+          "lit": "Billige Tickets haben auch billige Schwierigkeiten. Wenn ihr in Ordnung seid, ist es gut."
+        },
+        {
+          "id": "h6-pc22-06",
+          "who": "haoran",
+          "zh": "没错。所以今天我们就聊这个话题：中国人出境旅游。",
+          "words": [
+            "没|mei2",
+            "错|cuo4",
+            "所以|suo3 yi3",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "聊|liao2",
+            "这个|zhe4 ge5",
+            "话题|hua4 ti2",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "出境|chu1 jing4",
+            "旅游|lv3 you2"
+          ],
+          "spoken": "mei2/cuo4 . suo2 yi3/jin1 tian1/wo3 men5/jiu4/liao2/zhe4 ge5/hua4 ti2 : zhong1 guo2/ren2/chu1 jing4/lv3 you2 .",
+          "de": "Genau. Deshalb reden wir heute über genau das: Chinesen, die ins Ausland reisen.",
+          "lit": "Richtig. Darum plaudern wir heute über dieses Thema: Chinesen reisen über die Grenze."
+        },
+        {
+          "id": "h6-pc22-07",
+          "who": "xinyi",
+          "zh": "这些年，出境旅游的中国人越来越多了。",
+          "words": [
+            "这些|zhe4 xie1",
+            "年|nian2",
+            "出境|chu1 jing4",
+            "旅游|lv3 you2",
+            "的|de5",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "zhe4 xie1/nian2 , chu1 jing4/lv3 you2/de5/zhong1 guo2/ren2/yue4/lai2/yue4/duo1/le5 .",
+          "de": "In den letzten Jahren reisen immer mehr Chinesen ins Ausland.",
+          "lit": "In diesen Jahren sind die Chinesen, die über die Grenze reisen, immer mehr geworden."
+        },
+        {
+          "id": "h6-pc22-08",
+          "who": "haoran",
+          "zh": "我小时候，出国是一件很大的事，家里出游的次数也很少。",
+          "words": [
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "出国|chu1 guo2",
+            "是|shi4",
+            "一|yi1",
+            "件|jian4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "事|shi4",
+            "家|jia1",
+            "里|li3",
+            "出游|chu1 you2",
+            "的|de5",
+            "次数|ci4 shu4",
+            "也|ye3",
+            "很|hen3",
+            "少|shao3"
+          ],
+          "spoken": "wo2/xiao3 shi2 hou5 , chu1 guo2/shi4/yi2/jian4/hen3/da4/de5/shi4 , jia1/li5/chu1 you2/de5/ci4 shu4/ye2/hen2/shao3 .",
+          "de": "Als ich klein war, war eine Auslandsreise eine große Sache, und auch Ausflüge machte unsere Familie selten.",
+          "lit": "Als ich klein war, war ins Ausland gehen eine sehr große Sache, die Male, die die Familie ausflog, waren auch sehr wenige."
+        },
+        {
+          "id": "h6-pc22-09",
+          "who": "xinyi",
+          "zh": "以前大家喜欢跟旅游团，导游带着走，一天看五个地方。",
+          "words": [
+            "以前|yi3 qian2",
+            "大家|da4 jia1",
+            "喜欢|xi3 huan5",
+            "跟|gen1",
+            "旅游|lv3 you2",
+            "团|tuan2",
+            "导游|dao3 you2",
+            "带|dai4",
+            "着|zhe5",
+            "走|zou3",
+            "一|yi1",
+            "天|tian1",
+            "看|kan4",
+            "五|wu3",
+            "个|ge4",
+            "地方|di4 fang5"
+          ],
+          "spoken": "yi3 qian2/da4 jia1/xi3 huan5/gen1/lv3 you2/tuan2 , dao3 you2/dai4/zhe5/zou3 , yi4/tian1/kan4/wu3/ge5/di4 fang5 .",
+          "de": "Früher reisten die meisten mit einer Reisegruppe: Der Reiseleiter führt einen herum, fünf Orte an einem Tag.",
+          "lit": "Früher mochten alle mit einer Reisegruppe mitgehen, der Reiseleiter führt einen, an einem Tag sieht man fünf Orte."
+        },
+        {
+          "id": "h6-pc22-10",
+          "who": "haoran",
+          "zh": "上车睡觉，下车拍照，到了商店就买东西。回到家，谁也说不清楚去了哪些地方。",
+          "words": [
+            "上|shang4",
+            "车|che1",
+            "睡觉|shui4 jiao4",
+            "下|xia4",
+            "车|che1",
+            "拍照|pai1 zhao4",
+            "到|dao4",
+            "了|le5",
+            "商店|shang1 dian4",
+            "就|jiu4",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "回|hui2",
+            "到|dao4",
+            "家|jia1",
+            "谁|shei2",
+            "也|ye3",
+            "说|shuo1",
+            "不|bu4",
+            "清楚|qing1 chu5",
+            "去|qu4",
+            "了|le5",
+            "哪些|na3 xie1",
+            "地方|di4 fang5"
+          ],
+          "spoken": "shang4/che1/shui4 jiao4 , xia4/che1/pai1 zhao4 , dao4/le5/shang1 dian4/jiu4/mai3/dong1 xi5 . hui2/dao4/jia1 , shei2/ye3/shuo1/bu4/qing1 chu5/qu4/le5/na3 xie1/di4 fang5 .",
+          "de": "Im Bus schlafen, beim Aussteigen fotografieren, und im Laden einkaufen. Und zu Hause weiß keiner mehr genau, wo man eigentlich war.",
+          "lit": "Ins Auto steigen, schlafen, aus dem Auto steigen, fotografieren, im Laden angekommen Sachen kaufen. Zurück zu Hause kann keiner deutlich sagen, an welchen Orten man war."
+        },
+        {
+          "id": "h6-pc22-11",
+          "who": "xinyi",
+          "zh": "哈哈，然而现在不一样了。很多年轻人喜欢自己安排，住民宿，一个城市看三四天。",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "然而|ran2 er2",
+            "现在|xian4 zai4",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "喜欢|xi3 huan5",
+            "自己|zi4 ji3",
+            "安排|an1 pai2",
+            "住|zhu4",
+            "民宿|min2 su4",
+            "一|yi1",
+            "个|ge4",
+            "城市|cheng2 shi4",
+            "看|kan4",
+            "三|san1",
+            "四|si4",
+            "天|tian1"
+          ],
+          "spoken": "ha1/ha1 , ran2 er2/xian4 zai4/bu4/yi2 yang4/le5 . hen3/duo1/nian2 qing1/ren2/xi3 huan5/zi4 ji3/an1 pai2 , zhu4/min2 su4 , yi2/ge5/cheng2 shi4/kan4/san1/si4/tian1 .",
+          "de": "Haha, inzwischen ist das anders. Viele junge Leute planen lieber selbst, wohnen in Ferienwohnungen und nehmen sich für eine Stadt drei, vier Tage Zeit.",
+          "lit": "Haha, jedoch ist es jetzt nicht mehr so. Viele junge Leute organisieren lieber selbst, wohnen in Ferienwohnungen, eine Stadt schauen sie sich drei, vier Tage an."
+        },
+        {
+          "id": "h6-pc22-12",
+          "who": "haoran",
+          "zh": "我们这次也是这样，住在丽娜父母家附近的一个小民宿里。离她家只有两条街。",
+          "words": [
+            "我们|wo3 men5",
+            "这|zhe4",
+            "次|ci4",
+            "也|ye3",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "住|zhu4",
+            "在|zai4",
+            "丽娜|li4 na4",
+            "父母|fu4 mu3",
+            "家|jia1",
+            "附近|fu4 jin4",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "民宿|min2 su4",
+            "里|li3",
+            "离|li2",
+            "她|ta1",
+            "家|jia1",
+            "只有|zhi3 you3",
+            "两|liang3",
+            "条|tiao2",
+            "街|jie1"
+          ],
+          "spoken": "wo3 men5/zhe4/ci4/ye3/shi4/zhe4 yang4 , zhu4/zai4/li4 na4/fu4 mu3/jia1/fu4 jin4/de5/yi2/ge5/xiao3/min2 su4/li5 . li2/ta1/jia1/zhi2 you2/liang3/tiao2/jie1 .",
+          "de": "So machen wir es diesmal auch: Wir wohnen in einer kleinen Ferienwohnung in der Nähe von Lenas Eltern. Nur zwei Straßen von ihrem Elternhaus entfernt.",
+          "lit": "Wir sind diesmal auch so, wir wohnen in einer kleinen Ferienwohnung in der Nähe des Hauses von Lenas Eltern. Von ihrem Zuhause sind es nur zwei Straßen."
+        },
+        {
+          "id": "h6-pc22-13",
+          "who": "xinyi",
+          "zh": "那你觉得，自己出游最难的是什么？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "出游|chu1 you2",
+            "最|zui4",
+            "难|nan2",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/ni3/jue2 de5 , zi4 ji3/chu1 you2/zui4/nan2/de5/shi4/shen2 me5 ?",
+          "de": "Was findest du am schwierigsten, wenn man auf eigene Faust reist?",
+          "lit": "Was findest du, ist das Schwierigste, wenn man selbst auf Reisen geht?"
+        },
+        {
+          "id": "h6-pc22-14",
+          "who": "haoran",
+          "zh": "是不了解当地的规定。比如在德国，星期天的商店几乎都不开门。我们在城里走了半天，一家都进不去。",
+          "words": [
+            "是|shi4",
+            "不|bu4",
+            "了解|liao3 jie3",
+            "当地|dang1 di4",
+            "的|de5",
+            "规定|gui1 ding4",
+            "比如|bi3 ru2",
+            "在|zai4",
+            "德国|de2 guo2",
+            "星期天|xing1 qi1 tian1",
+            "的|de5",
+            "商店|shang1 dian4",
+            "几乎|ji1 hu1",
+            "都|dou1",
+            "不|bu4",
+            "开|kai1",
+            "门|men2",
+            "我们|wo3 men5",
+            "在|zai4",
+            "城|cheng2",
+            "里|li3",
+            "走|zou3",
+            "了|le5",
+            "半天|ban4 tian1",
+            "一|yi1",
+            "家|jia1",
+            "都|dou1",
+            "进|jin4",
+            "不|bu4",
+            "去|qu4"
+          ],
+          "spoken": "shi4/bu4/liao2 jie3/dang1 di4/de5/gui1 ding4 . bi3 ru2/zai4/de2 guo2 , xing1 qi1 tian1/de5/shang1 dian4/ji1 hu1/dou1/bu4/kai1/men2 . wo3 men5/zai4/cheng2/li2/zou3/le5/ban4 tian1 , yi4/jia1/dou1/jin4/bu2/qu4 .",
+          "de": "Dass man die Regeln vor Ort nicht kennt. In Deutschland zum Beispiel haben sonntags fast alle Läden zu. Wir sind ewig durch die Stadt gelaufen und kamen in keinen einzigen hinein.",
+          "lit": "Es ist, die örtlichen Regeln nicht zu kennen. Zum Beispiel in Deutschland öffnen die Geschäfte am Sonntag fast alle nicht. Wir sind in der Stadt lange gelaufen, in kein einziges kamen wir hinein."
+        },
+        {
+          "id": "h6-pc22-15",
+          "who": "xinyi",
+          "zh": "这一点很多人想不到。",
+          "words": [
+            "这|zhe4",
+            "一|yi1",
+            "点|dian3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "想|xiang3",
+            "不|bu4",
+            "到|dao4"
+          ],
+          "spoken": "zhe4/yi1/dian2/hen3/duo1/ren2/xiang3/bu2/dao4 .",
+          "de": "Daran denken viele nicht.",
+          "lit": "An diesen Punkt denken viele Menschen nicht."
+        },
+        {
+          "id": "h6-pc22-16",
+          "who": "haoran",
+          "zh": "还有，进入德国严禁带肉，晓雨妈妈准备的香肠只好留在北京了。晓雨到现在还在心疼。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "进入|jin4 ru4",
+            "德国|de2 guo2",
+            "严禁|yan2 jin4",
+            "带|dai4",
+            "肉|rou4",
+            "晓雨|xiao3 yu3",
+            "妈妈|ma1 ma5",
+            "准备|zhun3 bei4",
+            "的|de5",
+            "香肠|xiang1 chang2",
+            "只好|zhi3 hao3",
+            "留|liu2",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "在|zai4",
+            "心疼|xin1 teng2"
+          ],
+          "spoken": "hai2/you3 , jin4 ru4/de2 guo2/yan2 jin4/dai4/rou4 , xiao2 yu3/ma1 ma5/zhun3 bei4/de5/xiang1 chang2/zhi2 hao3/liu2/zai4/bei3 jing1/le5 . xiao2 yu3/dao4/xian4 zai4/hai2/zai4/xin1 teng2 .",
+          "de": "Und es ist streng verboten, Fleisch nach Deutschland mitzunehmen; die Wurst, die Xiaoyus Mutter vorbereitet hatte, musste in Peking bleiben. Xiaoyu tut das bis heute leid.",
+          "lit": "Außerdem ist es beim Betreten Deutschlands streng verboten, Fleisch mitzubringen, die Wurst, die Xiaoyus Mutter vorbereitet hatte, musste eben in Peking bleiben. Xiaoyu tut es bis jetzt noch leid."
+        },
+        {
+          "id": "h6-pc22-17",
+          "who": "xinyi",
+          "zh": "说到买东西，听说昨天晓雨去了百货商店？",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "听说|ting1 shuo1",
+            "昨天|zuo2 tian1",
+            "晓雨|xiao3 yu3",
+            "去|qu4",
+            "了|le5",
+            "百货|bai3 huo4",
+            "商店|shang1 dian4"
+          ],
+          "spoken": "shuo1/dao4/mai3/dong1 xi5 , ting1 shuo1/zuo2 tian1/xiao2 yu3/qu4/le5/bai3 huo4/shang1 dian4 ?",
+          "de": "Apropos Einkaufen: Ich habe gehört, Xiaoyu war gestern im Kaufhaus?",
+          "lit": "Wenn wir vom Einkaufen sprechen, ich habe gehört, gestern ist Xiaoyu ins Kaufhaus gegangen?"
+        },
+        {
+          "id": "h6-pc22-18",
+          "who": "haoran",
+          "zh": "是啊。她在里面一呆就是三个小时，买了二十三件礼物。我负责拿。现在我们的行李比来的时候重了十公斤。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "她|ta1",
+            "在|zai4",
+            "里面|li3 mian4",
+            "一|yi1",
+            "呆|dai1",
+            "就是|jiu4 shi4",
+            "三|san1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "买|mai3",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "三|san1",
+            "件|jian4",
+            "礼物|li3 wu4",
+            "我|wo3",
+            "负责|fu4 ze2",
+            "拿|na2",
+            "现在|xian4 zai4",
+            "我们|wo3 men5",
+            "的|de5",
+            "行李|xing2 li5",
+            "比|bi3",
+            "来|lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "重|zhong4",
+            "了|le5",
+            "十|shi2",
+            "公斤|gong1 jin1"
+          ],
+          "spoken": "shi4/a5 . ta1/zai4/li3 mian5/yi4/dai1/jiu4 shi4/san1/ge5/xiao3 shi2 , mai3/le5/er4/shi2/san1/jian4/li3 wu4 . wo3/fu4 ze2/na2 . xian4 zai4/wo3 men5/de5/xing2 li5/bi3/lai2/de5/shi2 hou5/zhong4/le5/shi2/gong1 jin1 .",
+          "de": "Ja. Sie war gleich drei Stunden drin und hat dreiundzwanzig Geschenke gekauft. Ich war fürs Tragen zuständig. Jetzt ist unser Gepäck zehn Kilo schwerer als bei der Ankunft.",
+          "lit": "Ja. Sie ist drinnen geblieben, und wenn sie bleibt, sind es gleich drei Stunden, sie hat dreiundzwanzig Geschenke gekauft. Ich war fürs Tragen verantwortlich. Jetzt ist unser Gepäck zehn Kilo schwerer als beim Herkommen."
+        },
+        {
+          "id": "h6-pc22-19",
+          "who": "xinyi",
+          "zh": "外国人在德国买东西，可以退税吧？",
+          "words": [
+            "外国|wai4 guo2",
+            "人|ren2",
+            "在|zai4",
+            "德国|de2 guo2",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "可以|ke3 yi3",
+            "退税|tui4 shui4",
+            "吧|ba5"
+          ],
+          "spoken": "wai4 guo2/ren2/zai4/de2 guo2/mai3/dong1 xi5 , ke2 yi3/tui4 shui4/ba5 ?",
+          "de": "Ausländer können sich in Deutschland die Steuer auf Einkäufe erstatten lassen, oder?",
+          "lit": "Wenn Ausländer in Deutschland Sachen kaufen, können sie die Steuer zurückbekommen, nicht wahr?"
+        },
+        {
+          "id": "h6-pc22-20",
+          "who": "haoran",
+          "zh": "可以，不过回国的时候要让海关在表格上盖章。晓雨把每一张表格都保管得好好的。",
+          "words": [
+            "可以|ke3 yi3",
+            "不过|bu2 guo4",
+            "回|hui2",
+            "国|guo2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "要|yao4",
+            "让|rang4",
+            "海关|hai3 guan1",
+            "在|zai4",
+            "表格|biao3 ge2",
+            "上|shang4",
+            "盖|gai4",
+            "章|zhang1",
+            "晓雨|xiao3 yu3",
+            "把|ba3",
+            "每|mei3",
+            "一|yi1",
+            "张|zhang1",
+            "表格|biao3 ge2",
+            "都|dou1",
+            "保管|bao3 guan3",
+            "得|de5",
+            "好好|hao3 hao3",
+            "的|de5"
+          ],
+          "spoken": "ke2 yi3 , bu2 guo4/hui2/guo2/de5/shi2 hou5/yao4/rang4/hai3 guan1/zai4/biao3 ge2/shang4/gai4/zhang1 . xiao2 yu2/ba2/mei3/yi4/zhang1/biao3 ge2/dou1/bao2 guan3/de5/hao2 hao3/de5 .",
+          "de": "Ja, aber bei der Heimreise muss der Zoll das Formular stempeln. Xiaoyu verwahrt jedes einzelne Formular sorgfältig.",
+          "lit": "Ja, aber bei der Rückkehr ins Land muss man den Zoll auf dem Formular stempeln lassen. Xiaoyu bewahrt jedes Formular gut auf."
+        },
+        {
+          "id": "h6-pc22-21",
+          "who": "xinyi",
+          "zh": "此外，机场还有免税商店。有的人出国，主要就是为了买东西。",
+          "words": [
+            "此外|ci3 wai4",
+            "机场|ji1 chang3",
+            "还|hai2",
+            "有|you3",
+            "免税|mian3 shui4",
+            "商店|shang1 dian4",
+            "有的|you3 de5",
+            "人|ren2",
+            "出国|chu1 guo2",
+            "主要|zhu3 yao4",
+            "就是|jiu4 shi4",
+            "为了|wei4 le5",
+            "买|mai3",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "ci3 wai4 , ji1 chang3/hai2/you2/mian3 shui4/shang1 dian4 . you3 de5/ren2/chu1 guo2 , zhu3 yao4/jiu4 shi4/wei4 le5/mai3/dong1 xi5 .",
+          "de": "Außerdem gibt es am Flughafen steuerfreie Läden. Manche reisen vor allem zum Einkaufen ins Ausland.",
+          "lit": "Außerdem gibt es im Flughafen noch steuerfreie Geschäfte. Manche Menschen gehen ins Ausland hauptsächlich, um Sachen zu kaufen."
+        },
+        {
+          "id": "h6-pc22-22",
+          "who": "haoran",
+          "zh": "对于这一点，我以前有点儿看不起。可是这次我明白了，给家里人带礼物，也是一种关心。",
+          "words": [
+            "对于|dui4 yu2",
+            "这|zhe4",
+            "一|yi1",
+            "点|dian3",
+            "我|wo3",
+            "以前|yi3 qian2",
+            "有点儿|you3 dian3 r5",
+            "看不起|kan4 bu5 qi3",
+            "可是|ke3 shi4",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "明白|ming2 bai5",
+            "了|le5",
+            "给|gei3",
+            "家|jia1",
+            "里|li3",
+            "人|ren2",
+            "带|dai4",
+            "礼物|li3 wu4",
+            "也|ye3",
+            "是|shi4",
+            "一|yi1",
+            "种|zhong3",
+            "关心|guan1 xin1"
+          ],
+          "spoken": "dui4 yu2/zhe4/yi1/dian3 , wo2/yi3 qian2/you2 dian3 r5/kan4 bu5 qi3 . ke3 shi4/zhe4/ci4/wo3/ming2 bai5/le5 , gei3/jia1/li5/ren2/dai4/li3 wu4 , ye3/shi4/yi4/zhong3/guan1 xin1 .",
+          "de": "Davon habe ich früher nicht viel gehalten. Aber diesmal habe ich verstanden: Wer der Familie Geschenke mitbringt, zeigt, dass er an sie denkt.",
+          "lit": "Was diesen Punkt betrifft, habe ich früher etwas darauf herabgesehen. Aber diesmal habe ich verstanden, den Familienmitgliedern Geschenke mitzubringen, ist auch eine Art Fürsorge."
+        },
+        {
+          "id": "h6-pc22-23",
+          "who": "xinyi",
+          "zh": "我们收到一位听众的留言。她问：总有人说中国游客素质不高，你们怎么看？",
+          "words": [
+            "我们|wo3 men5",
+            "收到|shou1 dao4",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "的|de5",
+            "留言|liu2 yan2",
+            "她|ta1",
+            "问|wen4",
+            "总|zong3",
+            "有|you3",
+            "人|ren2",
+            "说|shuo1",
+            "中国|zhong1 guo2",
+            "游客|you2 ke4",
+            "素质|su4 zhi4",
+            "不|bu4",
+            "高|gao1",
+            "你们|ni3 men5",
+            "怎么|zen3 me5",
+            "看|kan4"
+          ],
+          "spoken": "wo3 men5/shou1 dao4/yi2/wei4/ting1 zhong4/de5/liu2 yan2 . ta1/wen4 : zong2/you3/ren2/shuo1/zhong1 guo2/you2 ke4/su4 zhi4/bu4/gao1 , ni3 men5/zen3 me5/kan4 ?",
+          "de": "Eine Hörerin hat uns geschrieben. Sie fragt: Immer wieder heißt es, chinesische Touristen hätten kein Benehmen. Was meint ihr?",
+          "lit": "Wir haben die Nachricht einer Hörerin bekommen. Sie fragt: Immer sagen Leute, die Qualität chinesischer Touristen sei nicht hoch, wie seht ihr das?"
+        },
+        {
+          "id": "h6-pc22-24",
+          "who": "haoran",
+          "zh": "昨天在百货商店，我也看到一个旅游团说话声音很大，不过是从北美洲来的。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "在|zai4",
+            "百货|bai3 huo4",
+            "商店|shang1 dian4",
+            "我|wo3",
+            "也|ye3",
+            "看|kan4",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "旅游|lv3 you2",
+            "团|tuan2",
+            "说话|shuo1 hua4",
+            "声音|sheng1 yin1",
+            "很|hen3",
+            "大|da4",
+            "不过|bu2 guo4",
+            "是|shi4",
+            "从|cong2",
+            "北美洲|bei3 mei3 zhou1",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "zuo2 tian1/zai4/bai3 huo4/shang1 dian4 , wo2/ye3/kan4/dao4/yi2/ge5/lv3 you2/tuan2/shuo1 hua4/sheng1 yin1/hen3/da4 , bu2 guo4/shi4/cong2/bei2 mei3 zhou1/lai2/de5 .",
+          "de": "Gestern im Kaufhaus habe ich auch eine Reisegruppe gesehen, die sehr laut war – nur kam sie aus Nordamerika.",
+          "lit": "Gestern im Kaufhaus habe ich auch eine Reisegruppe gesehen, deren Stimmen beim Sprechen sehr laut waren, allerdings kam sie aus Nordamerika."
+        },
+        {
+          "id": "h6-pc22-25",
+          "who": "xinyi",
+          "zh": "所以素质跟是哪国人没有关系。",
+          "words": [
+            "所以|suo3 yi3",
+            "素质|su4 zhi4",
+            "跟|gen1",
+            "是|shi4",
+            "哪|na3",
+            "国|guo2",
+            "人|ren2",
+            "没有|mei2 you3",
+            "关系|guan1 xi4"
+          ],
+          "spoken": "suo2 yi3/su4 zhi4/gen1/shi4/na3/guo2/ren2/mei2 you3/guan1 xi4 .",
+          "de": "Benehmen hat also nichts damit zu tun, woher jemand kommt.",
+          "lit": "Also hat die Qualität nichts damit zu tun, aus welchem Land jemand ist."
+        },
+        {
+          "id": "h6-pc22-26",
+          "who": "haoran",
+          "zh": "丽娜也是这么说的。每个国家都有说话声音大的人，也都有很有礼貌的人。",
+          "words": [
+            "丽娜|li4 na4",
+            "也|ye3",
+            "是|shi4",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "的|de5",
+            "每|mei3",
+            "个|ge4",
+            "国家|guo2 jia1",
+            "都|dou1",
+            "有|you3",
+            "说话|shuo1 hua4",
+            "声音|sheng1 yin1",
+            "大|da4",
+            "的|de5",
+            "人|ren2",
+            "也|ye3",
+            "都|dou1",
+            "有|you3",
+            "很|hen3",
+            "有|you3",
+            "礼貌|li3 mao4",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "li4 na4/ye3/shi4/zhe4 me5/shuo1/de5 . mei3/ge5/guo2 jia1/dou1/you3/shuo1 hua4/sheng1 yin1/da4/de5/ren2 , ye3/dou1/you2/hen2/you2/li3 mao4/de5/ren2 .",
+          "de": "Das sagt Lena auch. In jedem Land gibt es Laute, und überall gibt es sehr höfliche Menschen.",
+          "lit": "Lena hat es auch so gesagt. Jedes Land hat Menschen, deren Stimme beim Sprechen laut ist, und alle haben auch sehr höfliche Menschen."
+        },
+        {
+          "id": "h6-pc22-27",
+          "who": "xinyi",
+          "zh": "我们的听众也可以说说，你们在旅途中遇到过什么有意思的人。",
+          "words": [
+            "我们|wo3 men5",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "说说|shuo1 shuo5",
+            "你们|ni3 men5",
+            "在|zai4",
+            "旅途|lv3 tu2",
+            "中|zhong1",
+            "遇到|yu4 dao4",
+            "过|guo5",
+            "什么|shen2 me5",
+            "有意思|you3 yi4 si5",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "wo3 men5/de5/ting1 zhong4/ye2/ke2 yi3/shuo1 shuo5 , ni3 men5/zai4/lv3 tu2/zhong1/yu4 dao4/guo5/shen2 me5/you3 yi4 si5/de5/ren2 .",
+          "de": "Liebe Hörer, erzählt uns doch auch, welche interessanten Menschen ihr unterwegs getroffen habt.",
+          "lit": "Unsere Hörer können auch erzählen, welche interessanten Menschen ihr auf der Reise getroffen habt."
+        },
+        {
+          "id": "h6-pc22-28",
+          "who": "haoran",
+          "zh": "我先说一个：在汉堡的地铁里，一个小朋友听见我们说中文，就跑过来用中文说：你好！",
+          "words": [
+            "我|wo3",
+            "先|xian1",
+            "说|shuo1",
+            "一|yi1",
+            "个|ge4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "地铁|di4 tie3",
+            "里|li3",
+            "一|yi1",
+            "个|ge4",
+            "小朋友|xiao3 peng2 you3",
+            "听见|ting1 jian4",
+            "我们|wo3 men5",
+            "说|shuo1",
+            "中文|zhong1 wen2",
+            "就|jiu4",
+            "跑|pao3",
+            "过来|guo4 lai2",
+            "用|yong4",
+            "中文|zhong1 wen2",
+            "说|shuo1",
+            "你好|ni3 hao3"
+          ],
+          "spoken": "wo3/xian1/shuo1/yi2/ge5 : zai4/han4 bao3/de5/di4 tie3/li5 , yi2/ge5/xiao3 peng2 you5/ting1 jian4/wo3 men5/shuo1/zhong1 wen2 , jiu4/pao3/guo4 lai5/yong4/zhong1 wen2/shuo1 : ni2 hao3 !",
+          "de": "Ich fange an: In der Hamburger U-Bahn hat uns ein kleines Kind Chinesisch sprechen hören, kam herübergelaufen und sagte auf Chinesisch: Nǐ hǎo!",
+          "lit": "Ich erzähle zuerst eins: In der U-Bahn in Hamburg hat ein Kind gehört, dass wir Chinesisch sprechen, ist herübergelaufen und hat auf Chinesisch gesagt: Hallo!"
+        },
+        {
+          "id": "h6-pc22-29",
+          "who": "xinyi",
+          "zh": "不过出门在外，我们还是可以多注意一点儿：排队，小声说话，尊重当地的习惯。",
+          "words": [
+            "不过|bu2 guo4",
+            "出门|chu1 men2",
+            "在|zai4",
+            "外|wai4",
+            "我们|wo3 men5",
+            "还是|hai2 shi5",
+            "可以|ke3 yi3",
+            "多|duo1",
+            "注意|zhu4 yi4",
+            "一点儿|yi4 dian3 r5",
+            "排队|pai2 dui4",
+            "小|xiao3",
+            "声|sheng1",
+            "说话|shuo1 hua4",
+            "尊重|zun1 zhong4",
+            "当地|dang1 di4",
+            "的|de5",
+            "习惯|xi2 guan4"
+          ],
+          "spoken": "bu2 guo4/chu1 men2/zai4/wai4 , wo3 men5/hai2 shi5/ke2 yi3/duo1/zhu4 yi4/yi4 dian3 r5 : pai2 dui4 , xiao3/sheng1/shuo1 hua4 , zun1 zhong4/dang1 di4/de5/xi2 guan4 .",
+          "de": "Trotzdem können wir unterwegs ein bisschen mehr aufpassen: anstehen, leise sprechen, die Gewohnheiten vor Ort respektieren.",
+          "lit": "Allerdings, wenn man aus dem Haus und draußen ist, können wir doch etwas mehr aufpassen: Schlange stehen, mit leiser Stimme sprechen, die örtlichen Gewohnheiten respektieren."
+        },
+        {
+          "id": "h6-pc22-30",
+          "who": "haoran",
+          "zh": "同意。因此我们今天的建议是：出发以前，先了解一下目的地的规定。",
+          "words": [
+            "同意|tong2 yi4",
+            "因此|yin1 ci3",
+            "我们|wo3 men5",
+            "今天|jin1 tian1",
+            "的|de5",
+            "建议|jian4 yi4",
+            "是|shi4",
+            "出发|chu1 fa1",
+            "以前|yi3 qian2",
+            "先|xian1",
+            "了解|liao3 jie3",
+            "一下|yi2 xia4",
+            "目的地|mu4 di4 di4",
+            "的|de5",
+            "规定|gui1 ding4"
+          ],
+          "spoken": "tong2 yi4 . yin1 ci2/wo3 men5/jin1 tian1/de5/jian4 yi4/shi4 : chu1 fa1/yi3 qian2 , xian1/liao2 jie3/yi2 xia4/mu4 di4 di4/de5/gui1 ding4 .",
+          "de": "Einverstanden. Deshalb lautet unser Tipp heute: Informiert euch vor der Abreise über die Regeln am Reiseziel.",
+          "lit": "Einverstanden. Darum ist unser heutiger Vorschlag: Vor dem Aufbruch zuerst kurz die Vorschriften des Reiseziels kennenlernen."
+        },
+        {
+          "id": "h6-pc22-31",
+          "who": "xinyi",
+          "zh": "比如德国星期天不开门，进入德国不能带肉。",
+          "words": [
+            "比如|bi3 ru2",
+            "德国|de2 guo2",
+            "星期天|xing1 qi1 tian1",
+            "不|bu4",
+            "开|kai1",
+            "门|men2",
+            "进入|jin4 ru4",
+            "德国|de2 guo2",
+            "不|bu4",
+            "能|neng2",
+            "带|dai4",
+            "肉|rou4"
+          ],
+          "spoken": "bi3 ru2/de2 guo2/xing1 qi1 tian1/bu4/kai1/men2 , jin4 ru4/de2 guo2/bu4/neng2/dai4/rou4 .",
+          "de": "Zum Beispiel, dass in Deutschland sonntags die Läden zu sind und man kein Fleisch einführen darf.",
+          "lit": "Zum Beispiel öffnet man in Deutschland sonntags nicht, beim Betreten Deutschlands darf man kein Fleisch mitbringen."
+        },
+        {
+          "id": "h6-pc22-32",
+          "who": "haoran",
+          "zh": "还有，别以为两张便宜的票是好主意。多花一点儿钱，能少很多麻烦。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "别|bie2",
+            "以为|yi3 wei2",
+            "两|liang3",
+            "张|zhang1",
+            "便宜|pian2 yi5",
+            "的|de5",
+            "票|piao4",
+            "是|shi4",
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "多|duo1",
+            "花|hua1",
+            "一点儿|yi4 dian3 r5",
+            "钱|qian2",
+            "能|neng2",
+            "少|shao3",
+            "很|hen3",
+            "多|duo1",
+            "麻烦|ma2 fan5"
+          ],
+          "spoken": "hai2/you3 , bie2/yi3 wei2/liang3/zhang1/pian2 yi5/de5/piao4/shi4/hao2/zhu3 yi5 . duo1/hua1/yi4 dian3 r5/qian2 , neng2/shao2/hen3/duo1/ma2 fan5 .",
+          "de": "Und: Haltet zwei billige Einzeltickets bloß nicht für eine gute Idee. Etwas mehr Geld spart viel Ärger.",
+          "lit": "Außerdem, glaubt nicht, dass zwei billige Tickets eine gute Idee sind. Ein bisschen mehr Geld ausgeben, kann viel weniger Ärger bringen."
+        },
+        {
+          "id": "h6-pc22-33",
+          "who": "xinyi",
+          "zh": "哈哈，这是你这次最大的教训吧？",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "这|zhe4",
+            "是|shi4",
+            "你|ni3",
+            "这|zhe4",
+            "次|ci4",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "教训|jiao4 xun4",
+            "吧|ba5"
+          ],
+          "spoken": "ha1/ha1 , zhe4/shi4/ni3/zhe4/ci4/zui4/da4/de5/jiao4 xun4/ba5 ?",
+          "de": "Haha, das ist wohl deine größte Lehre aus dieser Reise?",
+          "lit": "Haha, das ist deine größte Lehre diesmal, oder?"
+        },
+        {
+          "id": "h6-pc22-34",
+          "who": "haoran",
+          "zh": "是的。明天我们去看丽娜的外婆，下次再跟大家讲。",
+          "words": [
+            "是|shi4",
+            "的|de5",
+            "明天|ming2 tian1",
+            "我们|wo3 men5",
+            "去|qu4",
+            "看|kan4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "外婆|wai4 po2",
+            "下|xia4",
+            "次|ci4",
+            "再|zai4",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "讲|jiang3"
+          ],
+          "spoken": "shi4/de5 . ming2 tian1/wo3 men5/qu4/kan4/li4 na4/de5/wai4 po2 , xia4/ci4/zai4/gen1/da4 jia1/jiang3 .",
+          "de": "Genau. Morgen besuchen wir Lenas Oma, davon erzähle ich euch beim nächsten Mal.",
+          "lit": "Ja. Morgen gehen wir Lenas Oma besuchen, nächstes Mal erzähle ich es allen."
+        },
+        {
+          "id": "h6-pc22-35",
+          "who": "xinyi",
+          "zh": "好，祝你们在汉堡玩得开心！我们下次见！",
+          "words": [
+            "好|hao3",
+            "祝|zhu4",
+            "你们|ni3 men5",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "玩|wan2",
+            "得|de5",
+            "开心|kai1 xin1",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , zhu4/ni3 men5/zai4/han4 bao3/wan2/de5/kai1 xin1 ! wo3 men5/xia4/ci4/jian4 !",
+          "de": "Gut, viel Spaß euch in Hamburg! Bis zum nächsten Mal!",
+          "lit": "Gut, ich wünsche euch, dass ihr in Hamburg fröhlich spielt! Wir sehen uns nächstes Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viel Uhr ist es bei der Aufnahme in Hamburg?",
+          "options": [
+            "Vier Uhr nachmittags.",
+            "Zehn Uhr abends.",
+            "Sechs Uhr abends."
+          ],
+          "answer": 0,
+          "at": "h6-pc22-02"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc22-04",
+          "q": {
+            "id": "h6-pc22-q1",
+            "zh": "为什么他们在法兰克福差点儿误了飞机？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "他们|ta1 men5",
+              "在|zai4",
+              "法兰克福|fa3 lan2 ke4 fu2",
+              "差点儿|cha4 dian3 r5",
+              "误|wu4",
+              "了|le5",
+              "飞机|fei1 ji1"
+            ],
+            "spoken": "wei4 shen2 me5/ta1 men5/zai4/fa3 lan2 ke4 fu2/cha4 dian3 r5/wu4/le5/fei1 ji1 ?",
+            "de": "Warum hätten sie in Frankfurt fast den Flug verpasst?"
+          },
+          "options": [
+            {
+              "id": "h6-pc22-q1a",
+              "zh": "因为浩然买的是两张票，行李得重新托运。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "买|mai3",
+                "的|de5",
+                "是|shi4",
+                "两|liang3",
+                "张|zhang1",
+                "票|piao4",
+                "行李|xing2 li5",
+                "得|dei3",
+                "重新|chong2 xin1",
+                "托运|tuo1 yun4"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/mai3/de5/shi4/liang3/zhang1/piao4 , xing2 li5/dei3/chong2 xin1/tuo1 yun4 .",
+              "de": "Weil Haoran zwei Tickets gekauft hatte und das Gepäck neu aufgegeben werden musste."
+            },
+            {
+              "id": "h6-pc22-q1b",
+              "zh": "因为晓雨找不到护照了。",
+              "words": [
+                "因为|yin1 wei4",
+                "晓雨|xiao3 yu3",
+                "找|zhao3",
+                "不|bu4",
+                "到|dao4",
+                "护照|hu4 zhao4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/xiao2 yu2/zhao3/bu2/dao4/hu4 zhao4/le5 .",
+              "de": "Weil Xiaoyu ihren Pass nicht fand."
+            },
+            {
+              "id": "h6-pc22-q1c",
+              "zh": "因为机场里人太多了。",
+              "words": [
+                "因为|yin1 wei4",
+                "机场|ji1 chang3",
+                "里|li3",
+                "人|ren2",
+                "太|tai4",
+                "多|duo1",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ji1 chang3/li5/ren2/tai4/duo1/le5 .",
+              "de": "Weil im Flughafen zu viele Leute waren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie reisten Chinesen früher meistens?",
+          "options": [
+            "Mit einer Reisegruppe und Reiseleiter.",
+            "Allein mit dem Fahrrad.",
+            "Mit dem Zug durch Europa."
+          ],
+          "answer": 0,
+          "at": "h6-pc22-09"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc22-07",
+          "at": "h6-pc22-12",
+          "q": {
+            "id": "h6-pc22-q2",
+            "zh": "现在很多年轻人怎么旅游？",
+            "words": [
+              "现在|xian4 zai4",
+              "很|hen3",
+              "多|duo1",
+              "年轻|nian2 qing1",
+              "人|ren2",
+              "怎么|zen3 me5",
+              "旅游|lv3 you2"
+            ],
+            "spoken": "xian4 zai4/hen3/duo1/nian2 qing1/ren2/zen3 me5/lv3 you2 ?",
+            "de": "Wie reisen heute viele junge Leute?"
+          },
+          "options": [
+            {
+              "id": "h6-pc22-q2a",
+              "zh": "自己安排，住民宿，一个城市看三四天。",
+              "words": [
+                "自己|zi4 ji3",
+                "安排|an1 pai2",
+                "住|zhu4",
+                "民宿|min2 su4",
+                "一|yi1",
+                "个|ge4",
+                "城市|cheng2 shi4",
+                "看|kan4",
+                "三|san1",
+                "四|si4",
+                "天|tian1"
+              ],
+              "spoken": "zi4 ji3/an1 pai2 , zhu4/min2 su4 , yi2/ge5/cheng2 shi4/kan4/san1/si4/tian1 .",
+              "de": "Sie planen selbst, wohnen in Ferienwohnungen und bleiben drei, vier Tage in einer Stadt."
+            },
+            {
+              "id": "h6-pc22-q2b",
+              "zh": "跟旅游团，一天看五个地方。",
+              "words": [
+                "跟|gen1",
+                "旅游|lv3 you2",
+                "团|tuan2",
+                "一|yi1",
+                "天|tian1",
+                "看|kan4",
+                "五|wu3",
+                "个|ge4",
+                "地方|di4 fang5"
+              ],
+              "spoken": "gen1/lv3 you2/tuan2 , yi4/tian1/kan4/wu3/ge5/di4 fang5 .",
+              "de": "Mit einer Reisegruppe, fünf Orte am Tag."
+            },
+            {
+              "id": "h6-pc22-q2c",
+              "zh": "只去免税商店买东西。",
+              "words": [
+                "只|zhi3",
+                "去|qu4",
+                "免税|mian3 shui4",
+                "商店|shang1 dian4",
+                "买|mai3",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "zhi3/qu4/mian3 shui4/shang1 dian4/mai3/dong1 xi5 .",
+              "de": "Sie gehen nur in steuerfreie Läden einkaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc22-14",
+          "gap": 5,
+          "wrong": [
+            "素质|su4 zhi4",
+            "百货|bai3 huo4"
+          ]
+        },
+        {
+          "q": "Was ist mit der Wurst von Xiaoyus Mutter passiert?",
+          "options": [
+            "Sie blieb in Peking.",
+            "Der Zoll hat sie behalten.",
+            "Haoran hat sie im Flugzeug gegessen."
+          ],
+          "answer": 0,
+          "at": "h6-pc22-16"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc22-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc22-19",
+          "at": "h6-pc22-20",
+          "q": {
+            "id": "h6-pc22-q3",
+            "zh": "在德国退税要做什么？",
+            "words": [
+              "在|zai4",
+              "德国|de2 guo2",
+              "退税|tui4 shui4",
+              "要|yao4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zai4/de2 guo2/tui4 shui4/yao4/zuo4/shen2 me5 ?",
+            "de": "Was muss man in Deutschland für die Steuererstattung tun?"
+          },
+          "options": [
+            {
+              "id": "h6-pc22-q3a",
+              "zh": "回国的时候让海关在表格上盖章。",
+              "words": [
+                "回|hui2",
+                "国|guo2",
+                "的|de5",
+                "时候|shi2 hou5",
+                "让|rang4",
+                "海关|hai3 guan1",
+                "在|zai4",
+                "表格|biao3 ge2",
+                "上|shang4",
+                "盖|gai4",
+                "章|zhang1"
+              ],
+              "spoken": "hui2/guo2/de5/shi2 hou5/rang4/hai3 guan1/zai4/biao3 ge2/shang4/gai4/zhang1 .",
+              "de": "Bei der Heimreise das Formular vom Zoll stempeln lassen."
+            },
+            {
+              "id": "h6-pc22-q3b",
+              "zh": "在商店里多买一件东西。",
+              "words": [
+                "在|zai4",
+                "商店|shang1 dian4",
+                "里|li3",
+                "多|duo1",
+                "买|mai3",
+                "一|yi1",
+                "件|jian4",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "zai4/shang1 dian4/li5/duo1/mai3/yi2/jian4/dong1 xi5 .",
+              "de": "Im Laden ein Stück mehr kaufen."
+            },
+            {
+              "id": "h6-pc22-q3c",
+              "zh": "把东西先托运。",
+              "words": [
+                "把|ba3",
+                "东西|dong1 xi5",
+                "先|xian1",
+                "托运|tuo1 yun4"
+              ],
+              "spoken": "ba3/dong1 xi5/xian1/tuo1 yun4 .",
+              "de": "Die Sachen vorher aufgeben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie sieht Haoran Geschenke für die Familie jetzt?",
+          "options": [
+            "Als Zeichen, dass man an sie denkt.",
+            "Als Geldverschwendung.",
+            "Als Pflicht, die ihn ärgert."
+          ],
+          "answer": 0,
+          "at": "h6-pc22-22"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc22-24",
+          "q": {
+            "id": "h6-pc22-q4",
+            "zh": "浩然在百货商店看到的旅游团是从哪儿来的？",
+            "words": [
+              "浩然|hao4 ran2",
+              "在|zai4",
+              "百货|bai3 huo4",
+              "商店|shang1 dian4",
+              "看|kan4",
+              "到|dao4",
+              "的|de5",
+              "旅游|lv3 you2",
+              "团|tuan2",
+              "是|shi4",
+              "从|cong2",
+              "哪儿|na3 r5",
+              "来|lai2",
+              "的|de5"
+            ],
+            "spoken": "hao4 ran2/zai4/bai3 huo4/shang1 dian4/kan4/dao4/de5/lv3 you2/tuan2/shi4/cong2/na3 r5/lai2/de5 ?",
+            "de": "Woher kam die Reisegruppe, die Haoran im Kaufhaus gesehen hat?"
+          },
+          "options": [
+            {
+              "id": "h6-pc22-q4a",
+              "zh": "北美洲。",
+              "words": [
+                "北美洲|bei3 mei3 zhou1"
+              ],
+              "spoken": "bei2 mei3 zhou1 .",
+              "de": "Aus Nordamerika."
+            },
+            {
+              "id": "h6-pc22-q4b",
+              "zh": "中国。",
+              "words": [
+                "中国|zhong1 guo2"
+              ],
+              "spoken": "zhong1 guo2 .",
+              "de": "Aus China."
+            },
+            {
+              "id": "h6-pc22-q4c",
+              "zh": "南美洲。",
+              "words": [
+                "南美洲|nan2 mei3 zhou1"
+              ],
+              "spoken": "nan2 mei3 zhou1 .",
+              "de": "Aus Südamerika."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc22-05",
+            "h6-pc22-25",
+            "h6-pc22-33"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "百货|bai3 huo4",
+            "免税|mian3 shui4",
+            "退税|tui4 shui4",
+            "素质|su4 zhi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
