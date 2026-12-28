@@ -788,6 +788,27 @@
         "数学|shu4 xue2",
         "速度|su4 du4"
       ]
+    },
+    "海面|hai3 mian4": {
+      "wrong": [
+        "海洋|hai3 yang2",
+        "面包|mian4 bao1",
+        "见面|jian4 mian4"
+      ]
+    },
+    "近来|jin4 lai2": {
+      "wrong": [
+        "将来|jiang1 lai2",
+        "后来|hou4 lai2",
+        "附近|fu4 jin4"
+      ]
+    },
+    "转动|zhuan4 dong4": {
+      "wrong": [
+        "运动|yun4 dong4",
+        "转变|zhuan3 bian4",
+        "动物|dong4 wu4"
+      ]
     }
   }
 }

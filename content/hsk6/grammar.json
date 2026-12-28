@@ -2332,6 +2332,102 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g441",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 430",
+      "title": "Dies und das: 问这问那",
+      "summary": "In der festen Form Verb + 这 + Verb + 那 steht dasselbe einsilbige Verb zweimal: 问这问那 (wèn zhè wèn nà) heißt „nach allem Möglichen fragen“, 想这想那 „an dies und das denken“. Gemeint ist: vieles, eins nach dem anderen, oft mehr als nötig. 晓雨一上船就问这问那。 Kaum ist Xiaoyu an Bord, fragt sie nach allem Möglichen.",
+      "explain": [
+        "Die Form passt zu einsilbigen Verben des Alltags: 买这买那 „dies und das kaufen“, 怕这怕那 „vor allem Möglichen Angst haben“, 说这说那 „über alles Mögliche reden“, 管这管那 „sich in alles einmischen“. Danach kommt kein Objekt mehr; 这 und 那 sind schon die Dinge, nach denen man fragt oder die man kauft.",
+        "Oft klingt ein leiser Vorwurf mit: Es ist zu viel. 别想这想那了 heißt „Hör auf, dir über alles Gedanken zu machen“. Ohne Vorwurf erzählt es nur, wie viel jemand tut, etwa ein neugieriges Kind, das 问这问那."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 这 + Verb + 那",
+          "de": "dies und das …; alles Mögliche …"
+        },
+        {
+          "form": "别 + Verb + 这 + Verb + 那 + 了",
+          "de": "hör auf, alles Mögliche zu …"
+        }
+      ],
+      "examples": [
+        "h6-l110-s19",
+        "h6-l110-s20",
+        "h6-l110-s21"
+      ],
+      "pitfalls": [
+        "Beide Verben sind gleich: 问这问那, nicht 问这说那. Für zwei verschiedene Handlungen sagt man 又…又… oder 一会儿…一会儿…."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g449",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die Flotte des Admirals Zheng He",
+      "summary": "Zheng He, 郑和, war ein Eunuch am Hof der Ming-Dynastie und stammte aus Yunnan. Ab 1405 führte er im Auftrag des Kaisers große Flotten über das Meer nach Westen, bis nach Südasien, Arabien und Ostafrika.",
+      "explain": [
+        "Die „Geschichte der Ming“, 明史 (Míngshǐ), berichtet: Im sechsten Monat des Jahres 1405 brach er zum ersten Mal auf, mit über 27 800 Mann, viel Gold und Seide und 62 großen Schiffen. Unter drei Kaisern fuhr er insgesamt siebenmal, und seine Flotten besuchten über dreißig Länder, darunter Java, Ceylon, Kalikut in Indien und Hormus am Persischen Golf.",
+        "Die Schiffe brachten Seide und Porzellan, 瓷器 (cíqì), und kehrten mit Geschenken und Gesandten zurück. Die Reise selbst heißt 下西洋 (xià Xīyáng) „zum Westmeer fahren“. Nach Zheng Hes Zeit schickte China keine so großen Flotten mehr auf diese Reise."
+      ],
+      "patterns": [
+        {
+          "form": "郑和",
+          "de": "Zheng He, Seefahrer der Ming-Zeit"
+        },
+        {
+          "form": "下西洋 (xià Xīyáng)",
+          "de": "zum Westmeer fahren (die Reisen Zheng Hes)"
+        },
+        {
+          "form": "船队 (chuánduì)",
+          "de": "Flotte"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g440",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 431",
+      "title": "Hin und her: 左思右想",
+      "summary": "In der Form 左 + Verb + 右 + Verb steht dasselbe Verb zweimal, einmal nach 左 „links“ und einmal nach 右 „rechts“: Man tut etwas immer wieder, von allen Seiten, lange. Fest geworden ist 左思右想 „hin und her überlegen“. 丽娜左思右想，最后决定直接说。 Lena überlegt hin und her und beschließt am Ende, es offen zu sagen.",
+      "explain": [
+        "Mit Verben des Alltags bildet man die Form frei: 左想右想 „lange hin und her denken“, 左等右等 „lange und immer weiter warten“, 左劝右劝 „wieder und wieder zureden“. Danach folgt meist, was am Ende herauskam: 他左等右等，朋友也没来。 Er wartet und wartet, aber der Freund kommt nicht.",
+        "Oft steht das Ergebnis mit 最后, 才 oder 还是 dahinter, und oft ist es nicht das erhoffte. 左思右想 klingt etwas gehobener als 左想右想; im Gespräch sagt man auch 想来想去."
+      ],
+      "patterns": [
+        {
+          "form": "左 + Verb + 右 + Verb",
+          "de": "immer wieder, von allen Seiten …"
+        },
+        {
+          "form": "左思右想，最后 …",
+          "de": "hin und her überlegen, und am Ende …"
+        }
+      ],
+      "examples": [
+        "h6-l112-s19",
+        "h6-l112-s21",
+        "h6-l112-s25"
+      ],
+      "pitfalls": [
+        "Beide Verben sind gleich oder bedeuten fast dasselbe, so wie 思 (sī) und 想, die beide „denken“ heißen: 左等右等, nicht 左等右走."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

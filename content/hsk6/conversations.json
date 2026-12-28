@@ -29689,6 +29689,1494 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv23",
+      "title": "Was ist das?",
+      "scene": "Auf der Fähre über die Elbe fragt Xiaoyu nach allem, was sie sieht. Haoran schaut nur den Vögeln zu.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv23-01",
+          "who": "xiaoyu",
+          "zh": "丽娜，这条船真的用地铁的票就能坐吗？我还以为要买别的票呢。",
+          "words": [
+            "丽娜|li4 na4",
+            "这|zhe4",
+            "条|tiao2",
+            "船|chuan2",
+            "真|zhen1",
+            "的|de5",
+            "用|yong4",
+            "地铁|di4 tie3",
+            "的|de5",
+            "票|piao4",
+            "就|jiu4",
+            "能|neng2",
+            "坐|zuo4",
+            "吗|ma5",
+            "我|wo3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "要|yao4",
+            "买|mai3",
+            "别的|bie2 de5",
+            "票|piao4",
+            "呢|ne5"
+          ],
+          "spoken": "li4 na4 , zhe4/tiao2/chuan2/zhen1/de5/yong4/di4 tie3/de5/piao4/jiu4/neng2/zuo4/ma5 ? wo3/hai2/yi3 wei2/yao4/mai3/bie2 de5/piao4/ne5 .",
+          "de": "Lena, kann man mit diesem Schiff wirklich mit dem U-Bahn-Ticket fahren? Ich dachte, man braucht ein anderes Ticket.",
+          "lit": "Lena, kann man dieses Schiff wirklich mit der Karte der U-Bahn fahren? Ich dachte noch, man muss ein anderes Ticket kaufen."
+        },
+        {
+          "id": "h6-cv23-02",
+          "who": "lena",
+          "zh": "对，在汉堡，这种船跟公共汽车一样，买普通的票就行。",
+          "words": [
+            "对|dui4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "这|zhe4",
+            "种|zhong3",
+            "船|chuan2",
+            "跟|gen1",
+            "公共|gong1 gong4",
+            "汽车|qi4 che1",
+            "一样|yi2 yang4",
+            "买|mai3",
+            "普通|pu3 tong1",
+            "的|de5",
+            "票|piao4",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "dui4 , zai4/han4 bao3 , zhe4/zhong3/chuan2/gen1/gong1 gong4/qi4 che1/yi2 yang4 , mai2/pu3 tong1/de5/piao4/jiu4/xing2 .",
+          "de": "Ja, in Hamburg ist so ein Schiff wie ein Bus, ein normales Ticket reicht.",
+          "lit": "Ja, in Hamburg ist diese Art Schiff wie der Bus, eine gewöhnliche Karte kaufen genügt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，可是坐这种船，一张票要一百块。",
+                "words": [
+                  "对|dui4",
+                  "可是|ke3 shi4",
+                  "坐|zuo4",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "船|chuan2",
+                  "一|yi1",
+                  "张|zhang1",
+                  "票|piao4",
+                  "要|yao4",
+                  "一|yi1",
+                  "百|bai3",
+                  "块|kuai4"
+                ],
+                "spoken": "dui4 , ke3 shi4/zuo4/zhe4/zhong3/chuan2 , yi4/zhang1/piao4/yao4/yi4/bai3/kuai4 .",
+                "de": "Ja, aber für so ein Schiff kostet ein Ticket hundert Euro.",
+                "why": "Die Fähre fährt mit dem normalen Ticket, sie ist nicht teuer."
+              },
+              {
+                "zh": "不行，坐这种船要先去银行办手续。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "坐|zuo4",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "船|chuan2",
+                  "要|yao4",
+                  "先|xian1",
+                  "去|qu4",
+                  "银行|yin2 hang2",
+                  "办|ban4",
+                  "手续|shou3 xu4"
+                ],
+                "spoken": "bu4 xing2 , zuo4/zhe4/zhong3/chuan2/yao4/xian1/qu4/yin2 hang2/ban4/shou3 xu4 .",
+                "de": "Nein, für so ein Schiff muss man erst zur Bank und Formalitäten erledigen.",
+                "why": "Sie sitzen schon auf der Fähre, und dafür braucht man nur eine Fahrkarte."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-03",
+          "who": "xiaoyu",
+          "zh": "南岸那些几十米高的大机器是干什么的？看起来像很多只长腿的鸟。",
+          "words": [
+            "南|nan2",
+            "岸|an4",
+            "那些|na4 xie1",
+            "几|ji3",
+            "十|shi2",
+            "米|mi3",
+            "高|gao1",
+            "的|de5",
+            "大|da4",
+            "机器|ji1 qi4",
+            "是|shi4",
+            "干|gan4",
+            "什么|shen2 me5",
+            "的|de5",
+            "看|kan4",
+            "起来|qi3 lai2",
+            "像|xiang4",
+            "很|hen3",
+            "多|duo1",
+            "只|zhi1",
+            "长|chang2",
+            "腿|tui3",
+            "的|de5",
+            "鸟|niao3"
+          ],
+          "spoken": "nan2/an4/na4 xie1/ji3/shi2/mi3/gao1/de5/da4/ji1 qi4/shi4/gan4/shen2 me5/de5 ? kan4/qi3 lai5/xiang4/hen3/duo1/zhi1/chang2/tui3/de5/niao3 .",
+          "de": "Wofür sind die riesigen, Dutzende Meter hohen Maschinen am Südufer? Sie sehen aus wie lauter langbeinige Vögel.",
+          "lit": "Die großen Maschinen am Südufer, die einige zehn Meter hoch sind, wozu sind die? Sieht aus wie viele Vögel mit langen Beinen."
+        },
+        {
+          "id": "h6-cv23-04",
+          "who": "lena",
+          "zh": "它们是吊集装箱的。长胳膊一转动，集装箱就从船上放到了地上。",
+          "words": [
+            "它们|ta1 men5",
+            "是|shi4",
+            "吊|diao4",
+            "集装箱|ji2 zhuang1 xiang1",
+            "的|de5",
+            "长|chang2",
+            "胳膊|ge1 bo5",
+            "一|yi1",
+            "转动|zhuan4 dong4",
+            "集装箱|ji2 zhuang1 xiang1",
+            "就|jiu4",
+            "从|cong2",
+            "船|chuan2",
+            "上|shang4",
+            "放|fang4",
+            "到|dao4",
+            "了|le5",
+            "地|di4",
+            "上|shang4"
+          ],
+          "spoken": "ta1 men5/shi4/diao4/ji2 zhuang1 xiang1/de5 . chang2/ge1 bo5/yi2/zhuan4 dong4 , ji2 zhuang1 xiang1/jiu4/cong2/chuan2/shang4/fang4/dao4/le5/di4/shang4 .",
+          "de": "Die heben Container. Wenn sich der lange Arm dreht, kommt ein Container vom Schiff an Land.",
+          "lit": "Sie heben Container. Sobald sich der lange Arm dreht, wird der Container vom Schiff auf den Boden gestellt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "它们是给游人照相用的，站在上面能看见海。",
+                "words": [
+                  "它们|ta1 men5",
+                  "是|shi4",
+                  "给|gei3",
+                  "游人|you2 ren2",
+                  "照相|zhao4 xiang4",
+                  "用|yong4",
+                  "的|de5",
+                  "站|zhan4",
+                  "在|zai4",
+                  "上面|shang4 mian4",
+                  "能|neng2",
+                  "看见|kan4 jian4",
+                  "海|hai3"
+                ],
+                "spoken": "ta1 men5/shi4/gei3/you2 ren2/zhao4 xiang4/yong4/de5 , zhan4/zai4/shang4 mian5/neng2/kan4 jian4/hai3 .",
+                "de": "Die sind für Touristenfotos, von oben sieht man das Meer.",
+                "why": "Am Südufer sind Hafenanlagen; die Maschinen heben Container."
+              },
+              {
+                "zh": "它们是包包子的机器，比浩然包得快。",
+                "words": [
+                  "它们|ta1 men5",
+                  "是|shi4",
+                  "包|bao1",
+                  "包子|bao1 zi5",
+                  "的|de5",
+                  "机器|ji1 qi4",
+                  "比|bi3",
+                  "浩然|hao4 ran2",
+                  "包|bao1",
+                  "得|de5",
+                  "快|kuai4"
+                ],
+                "spoken": "ta1 men5/shi4/bao1/bao1 zi5/de5/ji1 qi4 , bi3/hao4 ran2/bao1/de5/kuai4 .",
+                "de": "Das sind Baozi-Maschinen, die schneller falten als Haoran.",
+                "why": "So große Maschinen im Hafen haben mit Baozi nichts zu tun."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-05",
+          "who": "xiaoyu",
+          "zh": "那么多集装箱，里面都装着什么呢？",
+          "words": [
+            "那么|na4 me5",
+            "多|duo1",
+            "集装箱|ji2 zhuang1 xiang1",
+            "里面|li3 mian4",
+            "都|dou1",
+            "装|zhuang1",
+            "着|zhe5",
+            "什么|shen2 me5",
+            "呢|ne5"
+          ],
+          "spoken": "na4 me5/duo1/ji2 zhuang1 xiang1 , li3 mian5/dou1/zhuang1/zhe5/shen2 me5/ne5 ?",
+          "de": "So viele Container, was ist da eigentlich drin?",
+          "lit": "So viele Container, was ist darin alles eingepackt?"
+        },
+        {
+          "id": "h6-cv23-06",
+          "who": "lena",
+          "zh": "什么都有：衣服、电脑、玩具、咖啡……很多都是中国运来的。",
+          "words": [
+            "什么|shen2 me5",
+            "都|dou1",
+            "有|you3",
+            "衣服|yi1 fu5",
+            "电脑|dian4 nao3",
+            "玩具|wan2 ju4",
+            "咖啡|ka1 fei1",
+            "很|hen3",
+            "多|duo1",
+            "都|dou1",
+            "是|shi4",
+            "中国|zhong1 guo2",
+            "运|yun4",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "shen2 me5/dou1/you3 : yi1 fu5 , dian4 nao3 , wan2 ju4 , ka1 fei1/hen3/duo1/dou1/shi4/zhong1 guo2/yun4/lai2/de5 .",
+          "de": "Alles Mögliche: Kleidung, Computer, Spielzeug, Kaffee … vieles kommt aus China.",
+          "lit": "Alles gibt es: Kleider, Computer, Spielzeug, Kaffee … viele sind aus China hergebracht worden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "里面什么都没有，都是空的。",
+                "words": [
+                  "里面|li3 mian4",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "没有|mei2 you3",
+                  "都|dou1",
+                  "是|shi4",
+                  "空|kong1",
+                  "的|de5"
+                ],
+                "spoken": "li3 mian5/shen2 me5/dou1/mei2 you3 , dou1/shi4/kong1/de5 .",
+                "de": "Da ist gar nichts drin, alle sind leer.",
+                "why": "Die Container werden voll ver- und entladen; Lena kennt den Inhalt grob."
+              },
+              {
+                "zh": "里面住着很多人，这是一个新的小区。",
+                "words": [
+                  "里面|li3 mian4",
+                  "住|zhu4",
+                  "着|zhe5",
+                  "很|hen3",
+                  "多|duo1",
+                  "人|ren2",
+                  "这|zhe4",
+                  "是|shi4",
+                  "一|yi1",
+                  "个|ge4",
+                  "新|xin1",
+                  "的|de5",
+                  "小区|xiao3 qu1"
+                ],
+                "spoken": "li3 mian5/zhu4/zhe5/hen3/duo1/ren2 , zhe4/shi4/yi2/ge5/xin1/de5/xiao3 qu1 .",
+                "de": "Darin wohnen viele Menschen, das ist eine neue Siedlung.",
+                "why": "Im Hafen stehen Container mit Waren, keine Wohnungen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-07",
+          "who": "haoran",
+          "zh": "你们快看，海上的鸟！它们一直跟着我们的船飞。",
+          "words": [
+            "你们|ni3 men5",
+            "快|kuai4",
+            "看|kan4",
+            "海|hai3",
+            "上|shang4",
+            "的|de5",
+            "鸟|niao3",
+            "它们|ta1 men5",
+            "一直|yi4 zhi2",
+            "跟|gen1",
+            "着|zhe5",
+            "我们|wo3 men5",
+            "的|de5",
+            "船|chuan2",
+            "飞|fei1"
+          ],
+          "spoken": "ni3 men5/kuai4/kan4 , hai3/shang4/de5/niao3 ! ta1 men5/yi4 zhi2/gen1/zhe5/wo3 men5/de5/chuan2/fei1 .",
+          "de": "Seht mal, Meeresvögel! Die fliegen die ganze Zeit hinter unserem Schiff her.",
+          "lit": "Schaut schnell, die Vögel auf dem Meer! Sie fliegen die ganze Zeit unserem Schiff hinterher."
+        },
+        {
+          "id": "h6-cv23-08",
+          "who": "xiaoyu",
+          "zh": "这里又不是海，是河。你别光看鸟，看看那艘大轮船。",
+          "words": [
+            "这里|zhe4 li3",
+            "又|you4",
+            "不|bu4",
+            "是|shi4",
+            "海|hai3",
+            "是|shi4",
+            "河|he2",
+            "你|ni3",
+            "别|bie2",
+            "光|guang1",
+            "看|kan4",
+            "鸟|niao3",
+            "看看|kan4 kan5",
+            "那|na4",
+            "艘|sou1",
+            "大|da4",
+            "轮船|lun2 chuan2"
+          ],
+          "spoken": "zhe4 li5/you4/bu2/shi4/hai3 , shi4/he2 . ni3/bie2/guang1/kan4/niao3 , kan4 kan5/na4/sou1/da4/lun2 chuan2 .",
+          "de": "Das hier ist doch kein Meer, sondern ein Fluss. Schau nicht nur Vögel an, schau dir den großen Frachter an.",
+          "lit": "Hier ist doch kein Meer, es ist ein Fluss. Schau nicht nur die Vögel an, schau dir den großen Dampfer an."
+        },
+        {
+          "id": "h6-cv23-09",
+          "who": "haoran",
+          "zh": "轮船有什么好看的？鸟比船有意思多了。你看，它们飞得多高！",
+          "words": [
+            "轮船|lun2 chuan2",
+            "有|you3",
+            "什么|shen2 me5",
+            "好看|hao3 kan4",
+            "的|de5",
+            "鸟|niao3",
+            "比|bi3",
+            "船|chuan2",
+            "有意思|you3 yi4 si5",
+            "多|duo1",
+            "了|le5",
+            "你|ni3",
+            "看|kan4",
+            "它们|ta1 men5",
+            "飞|fei1",
+            "得|de5",
+            "多|duo1",
+            "高|gao1"
+          ],
+          "spoken": "lun2 chuan2/you3/shen2 me5/hao3 kan4/de5 ? niao2/bi3/chuan2/you3 yi4 si5/duo1/le5 . ni3/kan4 , ta1 men5/fei1/de5/duo1/gao1 !",
+          "de": "Was ist an einem Schiff schon zu sehen? Vögel sind viel spannender. Schau, wie hoch sie fliegen!",
+          "lit": "Was gibt es an Dampfern Schönes anzusehen? Vögel sind viel interessanter als Schiffe. Schau, wie hoch sie fliegen!"
+        },
+        {
+          "id": "h6-cv23-10",
+          "who": "xiaoyu",
+          "zh": "丽娜，那艘船上写的是哪国的字？",
+          "words": [
+            "丽娜|li4 na4",
+            "那|na4",
+            "艘|sou1",
+            "船|chuan2",
+            "上|shang4",
+            "写|xie3",
+            "的|de5",
+            "是|shi4",
+            "哪|na3",
+            "国|guo2",
+            "的|de5",
+            "字|zi4"
+          ],
+          "spoken": "li4 na4 , na4/sou1/chuan2/shang4/xie3/de5/shi4/na3/guo2/de5/zi4 ?",
+          "de": "Lena, in welcher Sprache ist das, was auf dem Schiff steht?",
+          "lit": "Lena, die Schrift auf jenem Schiff, aus welchem Land ist sie?"
+        },
+        {
+          "id": "h6-cv23-11",
+          "who": "lena",
+          "zh": "离得太远，我看不太清楚……好像是中文！上面写着“上海”。",
+          "words": [
+            "离|li2",
+            "得|de5",
+            "太|tai4",
+            "远|yuan3",
+            "我|wo3",
+            "看|kan4",
+            "不|bu4",
+            "太|tai4",
+            "清楚|qing1 chu5",
+            "好像|hao3 xiang4",
+            "是|shi4",
+            "中文|zhong1 wen2",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "着|zhe5",
+            "上海|shang4 hai3"
+          ],
+          "spoken": "li2/de5/tai4/yuan3 , wo3/kan4/bu2/tai4/qing1 chu5/hao3 xiang4/shi4/zhong1 wen2 ! shang4 mian5/xie3/zhe5/shang4 hai3 .",
+          "de": "Es ist zu weit weg, ich kann es nicht genau erkennen … das scheint Chinesisch zu sein! Da steht „Shanghai“.",
+          "lit": "Es ist zu weit entfernt, ich sehe es nicht sehr klar … es scheint Chinesisch zu sein! Darauf steht „Shanghai“.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那是德国的字，写的是“小心，水很深”。",
+                "words": [
+                  "那|na4",
+                  "是|shi4",
+                  "德国|de2 guo2",
+                  "的|de5",
+                  "字|zi4",
+                  "写|xie3",
+                  "的|de5",
+                  "是|shi4",
+                  "小心|xiao3 xin1",
+                  "水|shui3",
+                  "很|hen3",
+                  "深|shen1"
+                ],
+                "spoken": "na4/shi4/de2 guo2/de5/zi4 , xie3/de5/shi4/xiao3 xin1 , shui2/hen3/shen1 .",
+                "de": "Das ist auf Deutsch, da steht „Vorsicht, tiefes Wasser“.",
+                "why": "Auf dem Schiff stehen chinesische Zeichen; gleich sieht Xiaoyu ein Schiff aus China."
+              },
+              {
+                "zh": "船上没有字，只有一个大环。",
+                "words": [
+                  "船|chuan2",
+                  "上|shang4",
+                  "没有|mei2 you3",
+                  "字|zi4",
+                  "只有|zhi3 you3",
+                  "一|yi1",
+                  "个|ge4",
+                  "大|da4",
+                  "环|huan2"
+                ],
+                "spoken": "chuan2/shang4/mei2 you3/zi4 , zhi2 you3/yi2/ge5/da4/huan2 .",
+                "de": "Auf dem Schiff steht nichts, da hängt nur ein großer Ring.",
+                "why": "Xiaoyu sieht Schrift auf dem Schiff; Lena liest sie vor."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-12",
+          "who": "xiaoyu",
+          "zh": "浩然，快看，中国来的船！你上午不是找了半天吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "快|kuai4",
+            "看|kan4",
+            "中国|zhong1 guo2",
+            "来|lai2",
+            "的|de5",
+            "船|chuan2",
+            "你|ni3",
+            "上午|shang4 wu3",
+            "不|bu4",
+            "是|shi4",
+            "找|zhao3",
+            "了|le5",
+            "半天|ban4 tian1",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2 , kuai4/kan4 , zhong1 guo2/lai2/de5/chuan2 ! ni3/shang4 wu3/bu2/shi4/zhao3/le5/ban4 tian1/ma5 ?",
+          "de": "Haoran, schau schnell, ein Schiff aus China! Hast du nicht heute Vormittag ewig danach gesucht?",
+          "lit": "Haoran, schau schnell, ein aus China gekommenes Schiff! Hast du heute Vormittag nicht eine ganze Weile gesucht?"
+        },
+        {
+          "id": "h6-cv23-13",
+          "who": "haoran",
+          "zh": "真的？在哪儿？……哎！我的面包！",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "哎|ai1",
+            "我|wo3",
+            "的|de5",
+            "面包|mian4 bao1"
+          ],
+          "spoken": "zhen1/de5 ? zai4/na3 r5 ? ai1 ! wo3/de5/mian4 bao1 !",
+          "de": "Wirklich? Wo denn? … He! Mein Brötchen!",
+          "lit": "Wirklich? Wo? … Ach! Mein Brot!"
+        },
+        {
+          "id": "h6-cv23-14",
+          "who": "lena",
+          "zh": "被鸟拿走了？汉堡的鸟就是这样，最喜欢游人手里的东西。",
+          "words": [
+            "被|bei4",
+            "鸟|niao3",
+            "拿|na2",
+            "走|zou3",
+            "了|le5",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "鸟|niao3",
+            "就是|jiu4 shi4",
+            "这样|zhe4 yang4",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "游人|you2 ren2",
+            "手|shou3",
+            "里|li3",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "bei4/niao3/na2/zou3/le5 ? han4 bao3/de5/niao3/jiu4 shi4/zhe4 yang4 , zui4/xi3 huan5/you2 ren2/shou3/li5/de5/dong1 xi5 .",
+          "de": "Hat ein Vogel es geschnappt? So sind die Vögel in Hamburg, am liebsten haben sie, was Touristen in der Hand halten.",
+          "lit": "Von einem Vogel weggenommen? Die Vögel Hamburgs sind eben so, am liebsten mögen sie die Sachen in der Hand der Touristen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "被鸟拿走了？那你明天别吃饭了。",
+                "words": [
+                  "被|bei4",
+                  "鸟|niao3",
+                  "拿|na2",
+                  "走|zou3",
+                  "了|le5",
+                  "那|na4",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "别|bie2",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "了|le5"
+                ],
+                "spoken": "bei4/niao3/na2/zou3/le5 ? na4/ni3/ming2 tian1/bie2/chi1/fan4/le5 .",
+                "de": "Ein Vogel hat es geschnappt? Dann isst du morgen eben nichts.",
+                "why": "Lena tröstet Haoran eher und erklärt, warum das passiert."
+              },
+              {
+                "zh": "别着急，鸟一会儿就会把面包送回来。",
+                "words": [
+                  "别|bie2",
+                  "着急|zhao2 ji2",
+                  "鸟|niao3",
+                  "一会儿|yi2 hui4 r5",
+                  "就|jiu4",
+                  "会|hui4",
+                  "把|ba3",
+                  "面包|mian4 bao1",
+                  "送|song4",
+                  "回来|hui2 lai2"
+                ],
+                "spoken": "bie2/zhao2 ji2 , niao3/yi2 hui4 r5/jiu4/hui4/ba3/mian4 bao1/song4/hui2 lai5 .",
+                "de": "Keine Sorge, der Vogel bringt das Brötchen gleich zurück.",
+                "why": "Was ein Vogel geschnappt hat, kommt nicht zurück."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-15",
+          "who": "haoran",
+          "zh": "它放着河里的鱼不吃，跑来吃我的面包，这是什么道理？",
+          "words": [
+            "它|ta1",
+            "放|fang4",
+            "着|zhe5",
+            "河|he2",
+            "里|li3",
+            "的|de5",
+            "鱼|yu2",
+            "不|bu4",
+            "吃|chi1",
+            "跑|pao3",
+            "来|lai2",
+            "吃|chi1",
+            "我|wo3",
+            "的|de5",
+            "面包|mian4 bao1",
+            "这|zhe4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "道理|dao4 li3"
+          ],
+          "spoken": "ta1/fang4/zhe5/he2/li5/de5/yu2/bu4/chi1 , pao3/lai2/chi1/wo3/de5/mian4 bao1 , zhe4/shi4/shen2 me5/dao4 li3 ?",
+          "de": "Die Fische im Fluss lässt er links liegen und frisst ausgerechnet mein Brötchen, wo gibt es denn so was?",
+          "lit": "Er lässt die Fische im Fluss liegen und isst sie nicht, kommt angelaufen und isst mein Brot, was ist das für eine Logik?"
+        },
+        {
+          "id": "h6-cv23-16",
+          "who": "xiaoyu",
+          "zh": "刚才是谁说鸟比船有意思的？",
+          "words": [
+            "刚才|gang1 cai2",
+            "是|shi4",
+            "谁|shei2",
+            "说|shuo1",
+            "鸟|niao3",
+            "比|bi3",
+            "船|chuan2",
+            "有意思|you3 yi4 si5",
+            "的|de5"
+          ],
+          "spoken": "gang1 cai2/shi4/shei2/shuo1/niao2/bi3/chuan2/you3 yi4 si5/de5 ?",
+          "de": "Wer hat vorhin gesagt, Vögel seien spannender als Schiffe?",
+          "lit": "Wer hat vorhin gesagt, dass Vögel interessanter als Schiffe sind?"
+        },
+        {
+          "id": "h6-cv23-17",
+          "who": "xiaoyu",
+          "zh": "丽娜，前面那个岛叫什么？岛上有多少人？",
+          "words": [
+            "丽娜|li4 na4",
+            "前面|qian2 mian4",
+            "那个|na4 ge5",
+            "岛|dao3",
+            "叫|jiao4",
+            "什么|shen2 me5",
+            "岛|dao3",
+            "上|shang4",
+            "有|you3",
+            "多少|duo1 shao5",
+            "人|ren2"
+          ],
+          "spoken": "li4 na4 , qian2 mian5/na4 ge5/dao3/jiao4/shen2 me5 ? dao3/shang4/you3/duo1 shao5/ren2 ?",
+          "de": "Lena, wie heißt die Insel da vorn? Wie viele Leute wohnen dort?",
+          "lit": "Lena, wie heißt jene Insel vorn? Wie viele Menschen gibt es auf der Insel?"
+        },
+        {
+          "id": "h6-cv23-18",
+          "who": "lena",
+          "zh": "名字我知道，可是有多少人，我也说不准。回家我查一查再告诉你。",
+          "words": [
+            "名字|ming2 zi5",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "可是|ke3 shi4",
+            "有|you3",
+            "多少|duo1 shao5",
+            "人|ren2",
+            "我|wo3",
+            "也|ye3",
+            "说|shuo1",
+            "不|bu4",
+            "准|zhun3",
+            "回|hui2",
+            "家|jia1",
+            "我|wo3",
+            "查|cha2",
+            "一|yi1",
+            "查|cha2",
+            "再|zai4",
+            "告诉|gao4 su5",
+            "你|ni3"
+          ],
+          "spoken": "ming2 zi5/wo3/zhi1 dao4 , ke3 shi4/you3/duo1 shao5/ren2 , wo2/ye3/shuo1/bu4/zhun3 . hui2/jia1/wo3/cha2/yi4/cha2/zai4/gao4 su5/ni3 .",
+          "de": "Den Namen weiß ich, aber wie viele dort wohnen, kann ich nicht genau sagen. Zu Hause schaue ich nach und sage es dir.",
+          "lit": "Den Namen weiß ich, aber wie viele Menschen es gibt, kann ich auch nicht genau sagen. Zu Hause schaue ich einmal nach und sage es dir dann.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "岛上没有人，只有鸟。",
+                "words": [
+                  "岛|dao3",
+                  "上|shang4",
+                  "没有|mei2 you3",
+                  "人|ren2",
+                  "只有|zhi3 you3",
+                  "鸟|niao3"
+                ],
+                "spoken": "dao3/shang4/mei2 you3/ren2 , zhi2 you2/niao3 .",
+                "de": "Auf der Insel wohnt niemand, nur Vögel.",
+                "why": "Auf der großen Elbinsel wohnen viele Menschen; Lena weiß nur die Zahl nicht."
+              },
+              {
+                "zh": "这个问题太难了，你以后别问了。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "问题|wen4 ti2",
+                  "太|tai4",
+                  "难|nan2",
+                  "了|le5",
+                  "你|ni3",
+                  "以后|yi3 hou4",
+                  "别|bie2",
+                  "问|wen4",
+                  "了|le5"
+                ],
+                "spoken": "zhe4 ge5/wen4 ti2/tai4/nan2/le5 , ni2/yi3 hou4/bie2/wen4/le5 .",
+                "de": "Die Frage ist zu schwer, frag so was nicht mehr.",
+                "why": "Lena freut sich über Xiaoyus Fragen und sucht die Antwort später heraus."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-19",
+          "who": "xiaoyu",
+          "zh": "那易北河一共有多长？",
+          "words": [
+            "那|na4",
+            "易北河|yi4 bei3 he2",
+            "一共|yi2 gong4",
+            "有|you3",
+            "多|duo1",
+            "长|chang2"
+          ],
+          "spoken": "na4/yi4 bei3 he2/yi2 gong4/you3/duo1/chang2 ?",
+          "de": "Und wie lang ist die Elbe insgesamt?",
+          "lit": "Und wie lang ist die Elbe insgesamt?"
+        },
+        {
+          "id": "h6-cv23-20",
+          "who": "lena",
+          "zh": "这个我知道！一千多公里，从别的国家一直流到海里。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "一|yi1",
+            "千|qian1",
+            "多|duo1",
+            "公里|gong1 li3",
+            "从|cong2",
+            "别的|bie2 de5",
+            "国家|guo2 jia1",
+            "一直|yi4 zhi2",
+            "流|liu2",
+            "到|dao4",
+            "海|hai3",
+            "里|li3"
+          ],
+          "spoken": "zhe4 ge5/wo3/zhi1 dao4 ! yi4/qian1/duo1/gong1 li3 , cong2/bie2 de5/guo2 jia1/yi4 zhi2/liu2/dao4/hai2/li3 .",
+          "de": "Das weiß ich! Gut tausend Kilometer, aus einem anderen Land bis ins Meer.",
+          "lit": "Das weiß ich! Über tausend Kilometer, aus einem anderen Land fließt sie bis ins Meer.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这个我知道！只有十公里，从这里到那个岛。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "只有|zhi3 you3",
+                  "十|shi2",
+                  "公里|gong1 li3",
+                  "从|cong2",
+                  "这里|zhe4 li3",
+                  "到|dao4",
+                  "那个|na4 ge5",
+                  "岛|dao3"
+                ],
+                "spoken": "zhe4 ge5/wo3/zhi1 dao4 ! zhi2 you3/shi2/gong1 li3 , cong2/zhe4 li5/dao4/na4 ge5/dao3 .",
+                "de": "Das weiß ich! Nur zehn Kilometer, von hier bis zu der Insel.",
+                "why": "Die Elbe ist ein großer Fluss und viel länger."
+              },
+              {
+                "zh": "这个我知道！它跟长江一样长。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "它|ta1",
+                  "跟|gen1",
+                  "长|chang2",
+                  "江|jiang1",
+                  "一样|yi2 yang4",
+                  "长|chang2"
+                ],
+                "spoken": "zhe4 ge5/wo3/zhi1 dao4 ! ta1/gen1/chang2/jiang1/yi2 yang4/chang2 .",
+                "de": "Das weiß ich! Sie ist genauso lang wie der Jangtse.",
+                "why": "Der Jangtse ist mehrere Male so lang wie die Elbe."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-21",
+          "who": "haoran",
+          "zh": "晓雨，你从上船开始就问这问那，丽娜的嘴都快干了。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "你|ni3",
+            "从|cong2",
+            "上|shang4",
+            "船|chuan2",
+            "开始|kai1 shi3",
+            "就|jiu4",
+            "问|wen4",
+            "这|zhe4",
+            "问|wen4",
+            "那|na4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "嘴|zui3",
+            "都|dou1",
+            "快|kuai4",
+            "干|gan1",
+            "了|le5"
+          ],
+          "spoken": "xiao2 yu3 , ni3/cong2/shang4/chuan2/kai1 shi3/jiu4/wen4/zhe4/wen4/na4 , li4 na4/de5/zui3/dou1/kuai4/gan1/le5 .",
+          "de": "Xiaoyu, seit wir an Bord sind, fragst du nach allem Möglichen, Lena hat schon einen ganz trockenen Mund.",
+          "lit": "Xiaoyu, seit dem Einsteigen fragst du dies und das, Lenas Mund ist schon fast trocken."
+        },
+        {
+          "id": "h6-cv23-22",
+          "who": "lena",
+          "zh": "没关系，她问这问那，说明她喜欢汉堡。我也喜欢回答。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "她|ta1",
+            "问|wen4",
+            "这|zhe4",
+            "问|wen4",
+            "那|na4",
+            "说明|shuo1 ming2",
+            "她|ta1",
+            "喜欢|xi3 huan5",
+            "汉堡|han4 bao3",
+            "我|wo3",
+            "也|ye3",
+            "喜欢|xi3 huan5",
+            "回答|hui2 da2"
+          ],
+          "spoken": "mei2 guan1 xi5 , ta1/wen4/zhe4/wen4/na4 , shuo1 ming2/ta1/xi3 huan5/han4 bao3 . wo2/ye2/xi3 huan5/hui2 da2 .",
+          "de": "Macht nichts, wenn sie nach allem fragt, zeigt das, dass ihr Hamburg gefällt. Und ich antworte gern.",
+          "lit": "Macht nichts, sie fragt dies und das, das zeigt, dass sie Hamburg mag. Ich antworte auch gern.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，我已经累死了，下船以后我一个字也不想说了。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "已经|yi3 jing1",
+                  "累|lei4",
+                  "死|si3",
+                  "了|le5",
+                  "下|xia4",
+                  "船|chuan2",
+                  "以后|yi3 hou4",
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4",
+                  "字|zi4",
+                  "也|ye3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "说|shuo1",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , wo2/yi3 jing1/lei4/si3/le5 , xia4/chuan2/yi3 hou4/wo3/yi2/ge5/zi4/ye3/bu4/xiang3/shuo1/le5 .",
+                "de": "Stimmt, ich bin todmüde, nach dem Aussteigen sage ich kein Wort mehr.",
+                "why": "Lena beantwortet Xiaoyus Fragen gern, sie ist nicht genervt."
+              },
+              {
+                "zh": "没关系，反正我一个问题也不会回答。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "反正|fan3 zheng4",
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "也|ye3",
+                  "不|bu4",
+                  "会|hui4",
+                  "回答|hui2 da2"
+                ],
+                "spoken": "mei2 guan1 xi5 , fan3 zheng4/wo3/yi2/ge5/wen4 ti2/ye3/bu2/hui4/hui2 da2 .",
+                "de": "Macht nichts, ich kann sowieso keine einzige Frage beantworten.",
+                "why": "Lena hat die meisten Fragen beantwortet."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-23",
+          "who": "haoran",
+          "zh": "那我也问一个：下了船，哪儿还能买到夹鱼的面包？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "也|ye3",
+            "问|wen4",
+            "一|yi1",
+            "个|ge4",
+            "下|xia4",
+            "了|le5",
+            "船|chuan2",
+            "哪儿|na3 r5",
+            "还|hai2",
+            "能|neng2",
+            "买|mai3",
+            "到|dao4",
+            "夹|jia1",
+            "鱼|yu2",
+            "的|de5",
+            "面包|mian4 bao1"
+          ],
+          "spoken": "na4/wo2/ye3/wen4/yi2/ge5 : xia4/le5/chuan2 , na3 r5/hai2/neng2/mai3/dao4/jia1/yu2/de5/mian4 bao1 ?",
+          "de": "Dann frage ich auch mal: Wo kann man nach dem Aussteigen noch ein Brötchen mit Fisch kaufen?",
+          "lit": "Dann frage ich auch eins: Wenn wir vom Schiff runter sind, wo kann man noch Brot mit eingeklemmtem Fisch kaufen?"
+        },
+        {
+          "id": "h6-cv23-24",
+          "who": "lena",
+          "zh": "码头旁边就有。不过这次你要拿紧一点儿，别再让鸟拿走了。",
+          "words": [
+            "码头|ma3 tou2",
+            "旁边|pang2 bian1",
+            "就|jiu4",
+            "有|you3",
+            "不过|bu2 guo4",
+            "这|zhe4",
+            "次|ci4",
+            "你|ni3",
+            "要|yao4",
+            "拿|na2",
+            "紧|jin3",
+            "一点儿|yi4 dian3 r5",
+            "别|bie2",
+            "再|zai4",
+            "让|rang4",
+            "鸟|niao3",
+            "拿|na2",
+            "走|zou3",
+            "了|le5"
+          ],
+          "spoken": "ma3 tou2/pang2 bian1/jiu4/you3 . bu2 guo4/zhe4/ci4/ni3/yao4/na2/jin3/yi4 dian3 r5 , bie2/zai4/rang4/niao3/na2/zou3/le5 .",
+          "de": "Gleich neben dem Anleger. Aber diesmal hältst du es fester, damit es dir kein Vogel mehr wegschnappt.",
+          "lit": "Neben dem Kai gibt es das. Aber diesmal musst du es etwas fester halten, lass es nicht wieder von einem Vogel wegnehmen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "码头旁边就有。这次你买两个，一个给鸟。",
+                "words": [
+                  "码头|ma3 tou2",
+                  "旁边|pang2 bian1",
+                  "就|jiu4",
+                  "有|you3",
+                  "这|zhe4",
+                  "次|ci4",
+                  "你|ni3",
+                  "买|mai3",
+                  "两|liang3",
+                  "个|ge4",
+                  "一|yi1",
+                  "个|ge4",
+                  "给|gei3",
+                  "鸟|niao3"
+                ],
+                "spoken": "ma3 tou2/pang2 bian1/jiu4/you3 . zhe4/ci4/ni2/mai2/liang3/ge5 , yi2/ge5/gei2/niao3 .",
+                "de": "Gleich neben dem Anleger. Diesmal kaufst du zwei, eins für den Vogel.",
+                "why": "Vögel soll man nicht füttern; Lena rät Haoran, besser aufzupassen."
+              },
+              {
+                "zh": "汉堡没有这种面包，你回北京再吃吧。",
+                "words": [
+                  "汉堡|han4 bao3",
+                  "没有|mei2 you3",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "面包|mian4 bao1",
+                  "你|ni3",
+                  "回|hui2",
+                  "北京|bei3 jing1",
+                  "再|zai4",
+                  "吃|chi1",
+                  "吧|ba5"
+                ],
+                "spoken": "han4 bao3/mei2 you3/zhe4/zhong3/mian4 bao1 , ni3/hui2/bei3 jing1/zai4/chi1/ba5 .",
+                "de": "So ein Brötchen gibt es in Hamburg nicht, iss es, wenn du wieder in Peking bist.",
+                "why": "Haoran hat das Brötchen gerade erst in Hamburg gekauft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv23-25",
+          "who": "haoran",
+          "zh": "好，这次我两只手拿着，鸟来了我也不怕。",
+          "words": [
+            "好|hao3",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "两|liang3",
+            "只|zhi1",
+            "手|shou3",
+            "拿|na2",
+            "着|zhe5",
+            "鸟|niao3",
+            "来|lai2",
+            "了|le5",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "怕|pa4"
+          ],
+          "spoken": "hao3 , zhe4/ci4/wo2/liang3/zhi1/shou3/na2/zhe5 , niao3/lai2/le5/wo2/ye3/bu2/pa4 .",
+          "de": "Gut, diesmal halte ich es mit beiden Händen, dann habe ich auch vor Vögeln keine Angst.",
+          "lit": "Gut, diesmal halte ich es mit zwei Händen, kommen Vögel, habe ich auch keine Angst."
+        },
+        {
+          "id": "h6-cv23-26",
+          "who": "xiaoyu",
+          "zh": "你还是小心一点儿吧。你看，它们又飞回来了。",
+          "words": [
+            "你|ni3",
+            "还是|hai2 shi5",
+            "小心|xiao3 xin1",
+            "一点儿|yi4 dian3 r5",
+            "吧|ba5",
+            "你|ni3",
+            "看|kan4",
+            "它们|ta1 men5",
+            "又|you4",
+            "飞|fei1",
+            "回来|hui2 lai2",
+            "了|le5"
+          ],
+          "spoken": "ni3/hai2 shi5/xiao3 xin1/yi4 dian3 r5/ba5 . ni3/kan4 , ta1 men5/you4/fei1/hui2 lai5/le5 .",
+          "de": "Sei lieber vorsichtig. Schau, sie kommen schon wieder zurück.",
+          "lit": "Du sei lieber ein bisschen vorsichtig. Schau, sie sind wieder zurückgeflogen."
+        },
+        {
+          "id": "h6-cv23-27",
+          "who": "lena",
+          "zh": "它们大概还记得你。下了船，我们去码头旁边的店里，坐在里面吃。",
+          "words": [
+            "它们|ta1 men5",
+            "大概|da4 gai4",
+            "还|hai2",
+            "记得|ji4 de5",
+            "你|ni3",
+            "下|xia4",
+            "了|le5",
+            "船|chuan2",
+            "我们|wo3 men5",
+            "去|qu4",
+            "码头|ma3 tou2",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "店|dian4",
+            "里|li3",
+            "坐|zuo4",
+            "在|zai4",
+            "里面|li3 mian4",
+            "吃|chi1"
+          ],
+          "spoken": "ta1 men5/da4 gai4/hai2/ji4 de5/ni3 . xia4/le5/chuan2 , wo3 men5/qu4/ma3 tou2/pang2 bian1/de5/dian4/li5 , zuo4/zai4/li3 mian5/chi1 .",
+          "de": "Die erinnern sich wohl noch an dich. Nach dem Aussteigen gehen wir in den Laden am Anleger und essen drinnen.",
+          "lit": "Sie erinnern sich wahrscheinlich noch an dich. Nach dem Aussteigen gehen wir in den Laden neben dem Anleger und essen drinnen sitzend.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们别吃了，鸟太多了，回家吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "别|bie2",
+                  "吃|chi1",
+                  "了|le5",
+                  "鸟|niao3",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/bie2/chi1/le5 , niao3/tai4/duo1/le5 , hui2/jia1/ba5 .",
+                "de": "Dann lassen wir das Essen, es sind zu viele Vögel, gehen wir nach Hause.",
+                "why": "Haoran hat Hunger und will ein neues Brötchen; Lena hat ihm gerade den Laden gezeigt."
+              },
+              {
+                "zh": "你把面包给鸟吃吧，它们也饿了。",
+                "words": [
+                  "你|ni3",
+                  "把|ba3",
+                  "面包|mian4 bao1",
+                  "给|gei3",
+                  "鸟|niao3",
+                  "吃|chi1",
+                  "吧|ba5",
+                  "它们|ta1 men5",
+                  "也|ye3",
+                  "饿|e4",
+                  "了|le5"
+                ],
+                "spoken": "ni2/ba3/mian4 bao1/gei2/niao3/chi1/ba5 , ta1 men5/ye3/e4/le5 .",
+                "de": "Gib das Brötchen doch den Vögeln, die haben auch Hunger.",
+                "why": "Haoran hat sein erstes Brötchen schon an einen Vogel verloren; Lena will ihm helfen, nicht ihn ärgern."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Womit kann man auf der Fähre fahren?",
+          "options": [
+            "Mit einem normalen Ticket wie im Bus.",
+            "Nur mit einem teuren Sonderticket.",
+            "Nur mit einer Bankkarte."
+          ],
+          "answer": 0,
+          "at": "h6-cv23-02"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv23-04",
+          "gap": 2,
+          "wrong": [
+            "渡|du4",
+            "环|huan2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv23-05",
+          "at": "h6-cv23-06",
+          "q": {
+            "id": "h6-cv23-q1",
+            "zh": "集装箱里都有什么？",
+            "words": [
+              "集装箱|ji2 zhuang1 xiang1",
+              "里|li3",
+              "都|dou1",
+              "有|you3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ji2 zhuang1 xiang1/li3/dou1/you3/shen2 me5 ?",
+            "de": "Was ist in den Containern?"
+          },
+          "options": [
+            {
+              "id": "h6-cv23-q1a",
+              "zh": "衣服、电脑、玩具、咖啡，很多都是中国运来的。",
+              "words": [
+                "衣服|yi1 fu5",
+                "电脑|dian4 nao3",
+                "玩具|wan2 ju4",
+                "咖啡|ka1 fei1",
+                "很|hen3",
+                "多|duo1",
+                "都|dou1",
+                "是|shi4",
+                "中国|zhong1 guo2",
+                "运|yun4",
+                "来|lai2",
+                "的|de5"
+              ],
+              "spoken": "yi1 fu5 , dian4 nao3 , wan2 ju4 , ka1 fei1 , hen3/duo1/dou1/shi4/zhong1 guo2/yun4/lai2/de5 .",
+              "de": "Kleidung, Computer, Spielzeug, Kaffee, vieles kommt aus China."
+            },
+            {
+              "id": "h6-cv23-q1b",
+              "zh": "什么都没有，都是空的。",
+              "words": [
+                "什么|shen2 me5",
+                "都|dou1",
+                "没有|mei2 you3",
+                "都|dou1",
+                "是|shi4",
+                "空|kong1",
+                "的|de5"
+              ],
+              "spoken": "shen2 me5/dou1/mei2 you3 , dou1/shi4/kong1/de5 .",
+              "de": "Gar nichts, sie sind alle leer."
+            },
+            {
+              "id": "h6-cv23-q1c",
+              "zh": "只有从德国运到中国的汽车。",
+              "words": [
+                "只有|zhi3 you3",
+                "从|cong2",
+                "德国|de2 guo2",
+                "运|yun4",
+                "到|dao4",
+                "中国|zhong1 guo2",
+                "的|de5",
+                "汽车|qi4 che1"
+              ],
+              "spoken": "zhi2 you3/cong2/de2 guo2/yun4/dao4/zhong1 guo2/de5/qi4 che1 .",
+              "de": "Nur Autos, die aus Deutschland nach China gebracht werden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv23-07",
+          "at": "h6-cv23-08",
+          "q": {
+            "id": "h6-cv23-q2",
+            "zh": "晓雨为什么说浩然看的不是“海上的鸟”？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "为什么|wei4 shen2 me5",
+              "说|shuo1",
+              "浩然|hao4 ran2",
+              "看|kan4",
+              "的|de5",
+              "不|bu4",
+              "是|shi4",
+              "海|hai3",
+              "上|shang4",
+              "的|de5",
+              "鸟|niao3"
+            ],
+            "spoken": "xiao2 yu3/wei4 shen2 me5/shuo1/hao4 ran2/kan4/de5/bu2/shi4/hai3/shang4/de5/niao3 ?",
+            "de": "Warum sagt Xiaoyu, Haoran sehe keine „Meeresvögel“?"
+          },
+          "options": [
+            {
+              "id": "h6-cv23-q2a",
+              "zh": "因为他们在河上，不在海上。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "在|zai4",
+                "河|he2",
+                "上|shang4",
+                "不|bu4",
+                "在|zai4",
+                "海|hai3",
+                "上|shang4"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/zai4/he2/shang5 , bu2/zai4/hai3/shang4 .",
+              "de": "Weil sie auf einem Fluss sind, nicht auf dem Meer."
+            },
+            {
+              "id": "h6-cv23-q2b",
+              "zh": "因为那些不是鸟，是飞机。",
+              "words": [
+                "因为|yin1 wei4",
+                "那些|na4 xie1",
+                "不|bu4",
+                "是|shi4",
+                "鸟|niao3",
+                "是|shi4",
+                "飞机|fei1 ji1"
+              ],
+              "spoken": "yin1 wei4/na4 xie1/bu2/shi4/niao3 , shi4/fei1 ji1 .",
+              "de": "Weil das keine Vögel sind, sondern Flugzeuge."
+            },
+            {
+              "id": "h6-cv23-q2c",
+              "zh": "因为浩然没戴眼镜。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "没|mei2",
+                "戴|dai4",
+                "眼镜|yan3 jing4"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/mei2/dai4/yan3 jing4 .",
+              "de": "Weil Haoran keine Brille trägt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv23-09"
+        },
+        {
+          "q": "Was steht auf dem Schiff, das Xiaoyu entdeckt?",
+          "options": [
+            "„Shanghai“ auf Chinesisch.",
+            "„Vorsicht“ auf Deutsch.",
+            "Gar nichts."
+          ],
+          "answer": 0,
+          "at": "h6-cv23-11"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv23-12",
+          "at": "h6-cv23-14",
+          "q": {
+            "id": "h6-cv23-q3",
+            "zh": "浩然的面包怎么了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "面包|mian4 bao1",
+              "怎么|zen3 me5",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/de5/mian4 bao1/zen3 me5/le5 ?",
+            "de": "Was ist mit Haorans Brötchen passiert?"
+          },
+          "options": [
+            {
+              "id": "h6-cv23-q3a",
+              "zh": "他找中国船的时候，面包被鸟拿走了。",
+              "words": [
+                "他|ta1",
+                "找|zhao3",
+                "中国|zhong1 guo2",
+                "船|chuan2",
+                "的|de5",
+                "时候|shi2 hou5",
+                "面包|mian4 bao1",
+                "被|bei4",
+                "鸟|niao3",
+                "拿|na2",
+                "走|zou3",
+                "了|le5"
+              ],
+              "spoken": "ta1/zhao3/zhong1 guo2/chuan2/de5/shi2 hou5 , mian4 bao1/bei4/niao3/na2/zou3/le5 .",
+              "de": "Während er nach dem chinesischen Schiff sucht, schnappt ein Vogel das Brötchen weg."
+            },
+            {
+              "id": "h6-cv23-q3b",
+              "zh": "他把面包给了晓雨。",
+              "words": [
+                "他|ta1",
+                "把|ba3",
+                "面包|mian4 bao1",
+                "给|gei3",
+                "了|le5",
+                "晓雨|xiao3 yu3"
+              ],
+              "spoken": "ta1/ba3/mian4 bao1/gei3/le5/xiao2 yu3 .",
+              "de": "Er hat Xiaoyu das Brötchen gegeben."
+            },
+            {
+              "id": "h6-cv23-q3c",
+              "zh": "面包掉进了河里。",
+              "words": [
+                "面包|mian4 bao1",
+                "掉|diao4",
+                "进|jin4",
+                "了|le5",
+                "河|he2",
+                "里|li3"
+              ],
+              "spoken": "mian4 bao1/diao4/jin4/le5/he2/li5 .",
+              "de": "Das Brötchen ist in den Fluss gefallen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was weiß Lena über die Insel nicht genau?",
+          "options": [
+            "Wie viele Menschen dort wohnen.",
+            "Wie die Insel heißt.",
+            "Ob es dort Häuser gibt."
+          ],
+          "answer": 0,
+          "at": "h6-cv23-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv23-23",
+          "at": "h6-cv23-24",
+          "q": {
+            "id": "h6-cv23-q4",
+            "zh": "浩然最后问了丽娜什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "最后|zui4 hou4",
+              "问|wen4",
+              "了|le5",
+              "丽娜|li4 na4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/zui4 hou4/wen4/le5/li4 na4/shen2 me5 ?",
+            "de": "Was fragt Haoran Lena zum Schluss?"
+          },
+          "options": [
+            {
+              "id": "h6-cv23-q4a",
+              "zh": "下船以后哪儿能再买到夹鱼的面包。",
+              "words": [
+                "下|xia4",
+                "船|chuan2",
+                "以后|yi3 hou4",
+                "哪儿|na3 r5",
+                "能|neng2",
+                "再|zai4",
+                "买|mai3",
+                "到|dao4",
+                "夹|jia1",
+                "鱼|yu2",
+                "的|de5",
+                "面包|mian4 bao1"
+              ],
+              "spoken": "xia4/chuan2/yi3 hou4/na3 r5/neng2/zai4/mai3/dao4/jia1/yu2/de5/mian4 bao1 .",
+              "de": "Wo man nach dem Aussteigen wieder ein Brötchen mit Fisch kaufen kann."
+            },
+            {
+              "id": "h6-cv23-q4b",
+              "zh": "易北河有多长。",
+              "words": [
+                "易北河|yi4 bei3 he2",
+                "有|you3",
+                "多|duo1",
+                "长|chang2"
+              ],
+              "spoken": "yi4 bei3 he2/you3/duo1/chang2 .",
+              "de": "Wie lang die Elbe ist."
+            },
+            {
+              "id": "h6-cv23-q4c",
+              "zh": "那个岛上住着多少人。",
+              "words": [
+                "那个|na4 ge5",
+                "岛|dao3",
+                "上|shang4",
+                "住|zhu4",
+                "着|zhe5",
+                "多少|duo1 shao5",
+                "人|ren2"
+              ],
+              "spoken": "na4 ge5/dao3/shang4/zhu4/zhe5/duo1 shao5/ren2 .",
+              "de": "Wie viele Menschen auf der Insel wohnen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv23-02",
+            "h6-cv23-18",
+            "h6-cv23-22"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "集装箱|ji2 zhuang1 xiang1",
+            "转动|zhuan4 dong4",
+            "岛|dao3",
+            "轮船|lun2 chuan2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
