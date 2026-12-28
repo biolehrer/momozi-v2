@@ -973,6 +973,152 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g180",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 419",
+      "title": "Wie man etwas tut: 不禁, 赶忙, 特地, 特意, 偷偷",
+      "summary": "Fünf Wörter, die vor dem Verb stehen und sagen, wie oder warum jemand etwas tut. 不禁 (bùjīn) heißt „unwillkürlich, kann nicht anders als“, 赶忙 (gǎnmáng) „schnell, eilig“, 特地 (tèdì) und 特意 (tèyì) „eigens, extra“, 偷偷 (tōutōu) „heimlich“. 保罗特地从楼上下来。 Paul kommt eigens von oben herunter.",
+      "explain": [
+        "不禁 steht vor Reaktionen, die einfach passieren: 不禁笑了 (bùjīn xiào le) „musste lachen“, 不禁哭了 „kamen die Tränen“, 不禁想起 „musste denken an“. Im Gespräch sagt man dafür eher 忍不住 (rěn bu zhù). 赶忙 erzählt wie 连忙 (liánmáng) und 急忙 (jímáng), was jemand auf etwas hin schnell getan hat: 她赶忙跑出来 „sie kam eilig herausgelaufen“.",
+        "特地 und 特意 sagen, dass man etwas nur für diesen einen Zweck tut, oft mit einem Weg: 特地来看你 (tèdì lái kàn nǐ) „extra gekommen, um dich zu besuchen“. 偷偷 steht mit oder ohne 地 (de) vor dem Verb: 偷偷看了她一眼 (tōutōu kàn le tā yì yǎn) „schaute sie heimlich an“."
+      ],
+      "patterns": [
+        {
+          "form": "不禁 + Verb",
+          "de": "unwillkürlich, kann nicht anders als"
+        },
+        {
+          "form": "赶忙 + Verb",
+          "de": "schnell, eilig (als Reaktion)"
+        },
+        {
+          "form": "特地 / 特意 + Verb",
+          "de": "eigens, extra (für diesen Zweck)"
+        },
+        {
+          "form": "偷偷 / 偷偷地 (tōutōu de) + Verb",
+          "de": "heimlich"
+        }
+      ],
+      "examples": [
+        "h6-l46-s14",
+        "h6-l46-s15",
+        "h6-l46-s16"
+      ],
+      "pitfalls": [
+        "不禁 passt nur zu dem, was einem passiert, nicht zu einem Plan: nicht 我不禁去买了一本书 (wǒ bùjīn qù mǎi le yì běn shū), sondern 我忍不住买了一本书. Ebenso erzählt 赶忙 nur, was geschehen ist; als Bitte sagt man 快 (kuài): nicht 你赶忙来！, sondern 你快来！"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g189",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Alt werden in China, 养老",
+      "summary": "Traditionell sorgen in China die Kinder für ihre alten Eltern. Ein altes Sprichwort sagt 养儿防老 (yǎng ér fáng lǎo): Man zieht Kinder groß, um fürs Alter vorzusorgen. Bis heute verbringen die meisten Alten ihren Lebensabend, 养老 (yǎnglǎo), zu Hause, oft mit Kindern und Enkeln unter einem Dach; der Umzug ins Altersheim, 养老院 (yǎnglǎoyuàn), ist für viele Familien ein schwerer Schritt.",
+      "explain": [
+        "Auch das Gesetz zum Schutz der Rechte älterer Menschen, 老年人权益保障法 (lǎoniánrén quányì bǎozhàng fǎ), geht davon aus: Die Altersversorgung beruht auf dem Leben zu Hause (Artikel 13), und wer nicht bei seinen alten Eltern wohnt, soll sie oft besuchen oder sich bei ihnen melden (Artikel 18, gültig seit dem 1. Juli 2013). In den Zeitungen hieß das damals 常回家看看 (cháng huí jiā kànkan), „komm oft nach Hause“, nach einem bekannten Lied.",
+        "China altert schnell. Ende 2025 waren 323 Millionen Menschen 60 Jahre oder älter, 23,0 % der Bevölkerung (Statistikamt, Bericht vom 28. Februar 2026). Seit dem 1. Januar 2025 steigt das Rentenalter in fünfzehn Jahren langsam an: bei Männern von 60 auf 63, bei Frauen von 50 auf 55 oder von 55 auf 58 Jahre (Beschluss des Nationalen Volkskongresses vom 13. September 2024)."
+      ],
+      "patterns": [
+        {
+          "form": "养老 (yǎnglǎo)",
+          "de": "den Lebensabend verbringen; Altersversorgung"
+        },
+        {
+          "form": "养老院 (yǎnglǎoyuàn)",
+          "de": "Altersheim"
+        },
+        {
+          "form": "常回家看看 (cháng huí jiā kànkan)",
+          "de": "komm oft nach Hause (zu den Eltern)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g185",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 419",
+      "title": "Gegenüberstellung: 特地, 特意, 专门",
+      "summary": "Alle drei heißen oft „eigens, extra“. 特地 und 特意 erzählen, was jemand einmal für einen bestimmten Zweck tut; 专门 kann dasselbe sagen, beschreibt aber auch eine feste, dauernde Aufgabe.",
+      "explain": [
+        "特地 und 特意 (Lektion {lektion:h6-g180}) sind fast gleich und lassen sich meist tauschen. 特地 steht besonders oft bei einem Weg, den man nur für diesen Zweck macht: 特地来, 特地跑过去. 特意 betont, dass man es sich mit Bedacht für jemanden überlegt hat.",
+        "专门 (zhuānmén) sagt zusätzlich, dass etwas auf Dauer nur einer Aufgabe dient: 专门给老人看病 „ist nur für alte Menschen da“, 专门研究 „forscht speziell über“. Es kann auch als 专门的 vor einem Nomen stehen: 专门的地方 (zhuānmén de dìfang). Mit 特地 und 特意 geht beides nicht. Für „mit Absicht“ bei etwas Unangenehmem sagt man 故意 (gùyì), nicht 特意: 我不是故意的 heißt „Das war keine Absicht“."
+      ],
+      "patterns": [
+        {
+          "form": "特地 + 来 / 去 / Verb",
+          "de": "eigens (einmal, für diesen Zweck)"
+        },
+        {
+          "form": "特意 + Verb",
+          "de": "extra, mit Bedacht (für jemanden)"
+        },
+        {
+          "form": "专门 + Verb / 专门的 + Nomen",
+          "de": "eigens; speziell, nur für (auf Dauer)"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "特地",
+            "text": "Eigens, meist ein Weg nur für diesen Zweck.",
+            "sentence": "h6-l49-s37"
+          },
+          {
+            "label": "特意",
+            "text": "Extra und mit Bedacht, für jemanden überlegt.",
+            "sentence": "h6-l49-s38"
+          },
+          {
+            "label": "专门",
+            "text": "Eigens, auch: auf Dauer nur für eine Aufgabe da.",
+            "sentence": "h6-l49-s39"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Paul macht nach der Arbeit einen Umweg in den Hutong, nur um Opa zu besuchen.",
+            "answer": "h6-l49-s37",
+            "wrong": [
+              "h6-l49-s39"
+            ],
+            "why": "Ein einzelner Weg nur für diesen Besuch: Das erzählt 特地. Der Satz mit 专门 beschreibt eine feste Aufgabe."
+          },
+          {
+            "situation": "Oma weiß, was Paul gern isst, und bereitet es für ihn vor.",
+            "answer": "h6-l49-s38",
+            "wrong": [
+              "h6-l49-s39"
+            ],
+            "why": "Etwas mit Bedacht für jemanden tun: Das sagt 特意. Der Satz mit 专门 handelt von einer Ärztin mit fester Aufgabe."
+          },
+          {
+            "situation": "Paul erzählt, dass eine Ärztin im Viertel nur für alte Menschen zuständig ist.",
+            "answer": "h6-l49-s39",
+            "wrong": [
+              "h6-l49-s37"
+            ],
+            "why": "Eine dauernde Aufgabe: Das kann nur 专门 sagen. 特地 erzählt einen einzelnen Weg."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

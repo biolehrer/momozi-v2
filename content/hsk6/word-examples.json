@@ -1433,6 +1433,163 @@
     ],
     "晾|liang4": [
       {"zh": "下雨了，快把晾着的衣服收进来！", "de": "Es regnet, schnell die aufgehängte Wäsche reinholen!", "words": ["下雨|xia4 yu3", "了|le5", "快|kuai4", "把|ba3", "晾|liang4", "着|zhe5", "的|de5", "衣服|yi1 fu5", "收|shou1", "进来|jin4 lai2"]}
+    ],
+    "偷偷|tou1 tou1": [
+      {"zh": "他偷偷把手机带进了教室。", "de": "Er hat heimlich sein Handy mit ins Klassenzimmer genommen.", "words": ["他|ta1", "偷偷|tou1 tou1", "把|ba3", "手机|shou3 ji1", "带|dai4", "进|jin4", "了|le5", "教室|jiao4 shi4"]}
+    ],
+    "不禁|bu4 jin1": [
+      {"zh": "想起小时候的事，他不禁笑了。", "de": "Als er an seine Kindheit dachte, musste er lächeln.", "words": ["想|xiang3", "起|qi3", "小时候|xiao3 shi2 hou5", "的|de5", "事|shi4", "他|ta1", "不禁|bu4 jin1", "笑|xiao4", "了|le5"]}
+    ],
+    "赶忙|gan3 mang2": [
+      {"zh": "看到老人上车，他赶忙站了起来。", "de": "Als er einen alten Mann einsteigen sah, stand er schnell auf.", "words": ["看|kan4", "到|dao4", "老人|lao3 ren2", "上|shang4", "车|che1", "他|ta1", "赶忙|gan3 mang2", "站|zhan4", "了|le5", "起来|qi3 lai2"]}
+    ],
+    "急救|ji2 jiu4": [
+      {"zh": "他在大学里学过急救。", "de": "Er hat an der Uni einen Erste-Hilfe-Kurs gemacht.", "words": ["他|ta1", "在|zai4", "大学|da4 xue2", "里|li3", "学|xue2", "过|guo4", "急救|ji2 jiu4"]}
+    ],
+    "部位|bu4 wei4": [
+      {"zh": "医生问他疼的部位在哪儿。", "de": "Die Ärztin fragte ihn, an welcher Stelle es wehtut.", "words": ["医生|yi1 sheng1", "问|wen4", "他|ta1", "疼|teng2", "的|de5", "部位|bu4 wei4", "在|zai4", "哪儿|na3 r5"]}
+    ],
+    "肿|zhong3": [
+      {"zh": "他的脚肿了，鞋都穿不上了。", "de": "Sein Fuß ist so geschwollen, dass er nicht mal mehr in den Schuh kommt.", "words": ["他|ta1", "的|de5", "脚|jiao3", "肿|zhong3", "了|le5", "鞋|xie2", "都|dou1", "穿|chuan1", "不|bu4", "上|shang4", "了|le5"]}
+    ],
+    "手臂|shou3 bi4": [
+      {"zh": "她举起手臂，向我们打招呼。", "de": "Sie hob den Arm und winkte uns zu.", "words": ["她|ta1", "举|ju3", "起|qi3", "手臂|shou3 bi4", "向|xiang4", "我们|wo3 men5", "打招呼|da3 zhao1 hu5"]}
+    ],
+    "皮|pi2": [
+      {"zh": "晒了一天太阳，他背上的皮都红了。", "de": "Nach einem Tag in der Sonne ist die Haut auf seinem Rücken ganz rot.", "words": ["晒|shai4", "了|le5", "一|yi1", "天|tian1", "太阳|tai4 yang2", "他|ta1", "背|bei4", "上|shang4", "的|de5", "皮|pi2", "都|dou1", "红|hong2", "了|le5"]},
+      {"sense": "Schale", "zh": "苹果皮也可以吃。", "de": "Die Apfelschale kann man auch essen.", "words": ["苹果|ping2 guo3", "皮|pi2", "也|ye3", "可以|ke3 yi3", "吃|chi1"]}
+    ],
+    "伤口|shang1 kou3": [
+      {"zh": "伤口先别碰水，过几天就好了。", "de": "Lass erst mal kein Wasser an die Wunde, in ein paar Tagen ist sie verheilt.", "words": ["伤口|shang1 kou3", "先|xian1", "别|bie2", "碰|peng4", "水|shui3", "过|guo4", "几|ji3", "天|tian1", "就|jiu4", "好|hao3", "了|le5"]}
+    ],
+    "外科|wai4 ke1": [
+      {"zh": "外科在三楼，电梯在左边。", "de": "Die Chirurgie ist im zweiten Stock, der Aufzug ist links.", "words": ["外科|wai4 ke1", "在|zai4", "三|san1", "楼|lou2", "电梯|dian4 ti1", "在|zai4", "左边|zuo3 bian5"]}
+    ],
+    "科|ke1": [
+      {"zh": "这家医院有二十多个科。", "de": "Dieses Krankenhaus hat über zwanzig Abteilungen.", "words": ["这|zhe4", "家|jia1", "医院|yi1 yuan4", "有|you3", "二|er4", "十|shi2", "多|duo1", "个|ge4", "科|ke1"]}
+    ],
+    "患者|huan4 zhe3": [
+      {"zh": "这位患者需要马上做手术。", "de": "Dieser Patient muss sofort operiert werden.", "words": ["这|zhe4", "位|wei4", "患者|huan4 zhe3", "需要|xu1 yao4", "马上|ma3 shang4", "做|zuo4", "手术|shou3 shu4"]}
+    ],
+    "特地|te4 di4": [
+      {"zh": "姐姐特地从上海回来看我。", "de": "Meine Schwester ist extra aus Shanghai zurückgekommen, um mich zu besuchen.", "words": ["姐姐|jie3 jie5", "特地|te4 di4", "从|cong2", "上海|shang4 hai3", "回来|hui2 lai2", "看|kan4", "我|wo3"]}
+    ],
+    "特意|te4 yi4": [
+      {"zh": "她特意穿了一件红衣服去参加婚礼。", "de": "Sie hat extra ein rotes Kleid zur Hochzeit angezogen.", "words": ["她|ta1", "特意|te4 yi4", "穿|chuan1", "了|le5", "一|yi1", "件|jian4", "红|hong2", "衣服|yi1 fu5", "去|qu4", "参加|can1 jia1", "婚礼|hun1 li3"]}
+    ],
+    "检测|jian3 ce4": [
+      {"zh": "这家工厂每天都要检测产品的质量。", "de": "Diese Fabrik prüft jeden Tag die Qualität ihrer Produkte.", "words": ["这|zhe4", "家|jia1", "工厂|gong1 chang3", "每|mei3", "天|tian1", "都|dou1", "要|yao4", "检测|jian3 ce4", "产品|chan3 pin3", "的|de5", "质量|zhi4 liang4"]}
+    ],
+    "血压|xue4 ya1": [
+      {"zh": "量血压以前，先坐下休息五分钟。", "de": "Bevor man den Blutdruck misst, sollte man sich fünf Minuten hinsetzen und ausruhen.", "words": ["量|liang2", "血压|xue4 ya1", "以前|yi3 qian2", "先|xian1", "坐|zuo4", "下|xia4", "休息|xiu1 xi5", "五|wu3", "分钟|fen1 zhong1"]}
+    ],
+    "血液|xue4 ye4": [
+      {"zh": "血液的颜色为什么是红的？", "de": "Warum ist Blut rot?", "words": ["血液|xue4 ye4", "的|de5", "颜色|yan2 se4", "为什么|wei4 shen2 me5", "是|shi4", "红|hong2", "的|de5"]}
+    ],
+    "胸|xiong1": [
+      {"zh": "他摔倒的时候，胸撞到了桌子。", "de": "Beim Sturz ist er mit der Brust gegen den Tisch geprallt.", "words": ["他|ta1", "摔|shuai1", "倒|dao3", "的|de5", "时候|shi2 hou5", "胸|xiong1", "撞|zhuang4", "到|dao4", "了|le5", "桌子|zhuo1 zi5"]}
+    ],
+    "肺|fei4": [
+      {"zh": "空气不好，对肺也不好。", "de": "Schlechte Luft schadet auch der Lunge.", "words": ["空气|kong1 qi4", "不|bu4", "好|hao3", "对|dui4", "肺|fei4", "也|ye3", "不|bu4", "好|hao3"]}
+    ],
+    "症状|zheng4 zhuang4": [
+      {"zh": "发烧和咳嗽都是感冒的症状。", "de": "Fieber und Husten sind Symptome einer Erkältung.", "words": ["发烧|fa1 shao1", "和|he2", "咳嗽|ke2 sou5", "都|dou1", "是|shi4", "感冒|gan3 mao4", "的|de5", "症状|zheng4 zhuang4"]}
+    ],
+    "不适|bu2 shi4": [
+      {"zh": "天气一热，他就感到身体不适。", "de": "Sobald es heiß wird, fühlt er sich unwohl.", "words": ["天气|tian1 qi4", "一|yi1", "热|re4", "他|ta1", "就|jiu4", "感到|gan3 dao4", "身体|shen1 ti3", "不适|bu2 shi4"]}
+    ],
+    "家属|jia1 shu3": [
+      {"zh": "这次旅行，公司的员工可以带家属。", "de": "Zu dieser Reise dürfen die Mitarbeiter der Firma ihre Angehörigen mitnehmen.", "words": ["这|zhe4", "次|ci4", "旅行|lv3 xing2", "公司|gong1 si1", "的|de5", "员工|yuan2 gong1", "可以|ke3 yi3", "带|dai4", "家属|jia1 shu3"]}
+    ],
+    "消毒|xiao1 du2": [
+      {"zh": "毛巾要常常用开水消毒。", "de": "Handtücher sollte man regelmäßig mit kochendem Wasser desinfizieren.", "words": ["毛巾|mao2 jin1", "要|yao4", "常常|chang2 chang2", "用|yong4", "开水|kai1 shui3", "消毒|xiao1 du2"]}
+    ],
+    "感染|gan3 ran3": [
+      {"zh": "他在医院里感染了流感。", "de": "Er hat sich im Krankenhaus mit Grippe angesteckt.", "words": ["他|ta1", "在|zai4", "医院|yi1 yuan4", "里|li3", "感染|gan3 ran3", "了|le5", "流感|liu2 gan3"]}
+    ],
+    "发炎|fa1 yan2": [
+      {"zh": "他耳朵发炎了，什么都听不清楚。", "de": "Sein Ohr hat sich entzündet, er versteht kaum noch etwas.", "words": ["他|ta1", "耳朵|er3 duo5", "发炎|fa1 yan2", "了|le5", "什么|shen2 me5", "都|dou1", "听|ting1", "不|bu4", "清楚|qing1 chu5"]}
+    ],
+    "炎症|yan2 zheng4": [
+      {"zh": "医生说炎症已经好多了。", "de": "Die Ärztin sagt, die Entzündung ist schon viel besser.", "words": ["医生|yi1 sheng1", "说|shuo1", "炎症|yan2 zheng4", "已经|yi3 jing1", "好多|hao3 duo1", "了|le5"]}
+    ],
+    "病毒|bing4 du2": [
+      {"zh": "很多感冒都是病毒引起的。", "de": "Viele Erkältungen werden durch Viren ausgelöst.", "words": ["很|hen3", "多|duo1", "感冒|gan3 mao4", "都|dou1", "是|shi4", "病毒|bing4 du2", "引起|yin3 qi3", "的|de5"]}
+    ],
+    "免疫|mian3 yi4": [
+      {"zh": "免疫能力好的人，感冒几天就好了。", "de": "Wer gute Abwehrkräfte hat, ist eine Erkältung nach ein paar Tagen los.", "words": ["免疫|mian3 yi4", "能力|neng2 li4", "好|hao3", "的|de5", "人|ren2", "感冒|gan3 mao4", "几|ji3", "天|tian1", "就|jiu4", "好|hao3", "了|le5"]}
+    ],
+    "传染|chuan2 ran3": [
+      {"zh": "我感冒了，离我远一点儿，别传染给你。", "de": "Ich bin erkältet, halt Abstand, damit ich dich nicht anstecke.", "words": ["我|wo3", "感冒|gan3 mao4", "了|le5", "离|li2", "我|wo3", "远|yuan3", "一点儿|yi4 dian3 r5", "别|bie2", "传染|chuan2 ran3", "给|gei3", "你|ni3"]}
+    ],
+    "传染病|chuan2 ran3 bing4": [
+      {"zh": "流感是一种常见的传染病。", "de": "Grippe ist eine häufige Infektionskrankheit.", "words": ["流感|liu2 gan3", "是|shi4", "一|yi1", "种|zhong3", "常见|chang2 jian4", "的|de5", "传染病|chuan2 ran3 bing4"]}
+    ],
+    "服用|fu2 yong4": [
+      {"zh": "这种药最好睡觉以前服用。", "de": "Dieses Medikament nimmt man am besten vor dem Schlafengehen ein.", "words": ["这|zhe4", "种|zhong3", "药|yao4", "最好|zui4 hao3", "睡觉|shui4 jiao4", "以前|yi3 qian2", "服用|fu2 yong4"]}
+    ],
+    "功效|gong1 xiao4": [
+      {"zh": "这种药功效不错，就是有点儿贵。", "de": "Das Medikament wirkt gut, ist nur etwas teuer.", "words": ["这|zhe4", "种|zhong3", "药|yao4", "功效|gong1 xiao4", "不错|bu2 cuo4", "就是|jiu4 shi4", "有点儿|you3 dian3 r5", "贵|gui4"]}
+    ],
+    "轮流|lun2 liu2": [
+      {"zh": "孩子们轮流给奶奶打电话。", "de": "Die Kinder rufen abwechselnd bei Oma an.", "words": ["孩子|hai2 zi5", "们|men5", "轮流|lun2 liu2", "给|gei3", "奶奶|nai3 nai5", "打电话|da3 dian4 hua4"]}
+    ],
+    "脖子|bo2 zi5": [
+      {"zh": "他转了转脖子，觉得舒服多了。", "de": "Er drehte ein paarmal den Kopf hin und her und fühlte sich gleich viel besser.", "words": ["他|ta1", "转|zhuan3", "了|le5", "转|zhuan3", "脖子|bo2 zi5", "觉得|jue2 de5", "舒服|shu1 fu5", "多|duo1", "了|le5"]}
+    ],
+    "按摩|an4 mo2": [
+      {"zh": "这家店的按摩很有名，要提前预约。", "de": "Die Massagen in diesem Laden sind berühmt, man muss vorher reservieren.", "words": ["这|zhe4", "家|jia1", "店|dian4", "的|de5", "按摩|an4 mo2", "很|hen3", "有名|you3 ming2", "要|yao4", "提前|ti2 qian2", "预约|yu4 yue1"]}
+    ],
+    "内科|nei4 ke1": [
+      {"zh": "我爸爸是内科医生。", "de": "Mein Vater ist Internist.", "words": ["我|wo3", "爸爸|ba4 ba5", "是|shi4", "内科|nei4 ke1", "医生|yi1 sheng1"]}
+    ],
+    "儿科|er2 ke1": [
+      {"zh": "这家医院的儿科总是人很多。", "de": "In der Kinderheilkunde dieses Krankenhauses ist immer viel los.", "words": ["这|zhe4", "家|jia1", "医院|yi1 yuan4", "的|de5", "儿科|er2 ke1", "总是|zong3 shi4", "人|ren2", "很|hen3", "多|duo1"]}
+    ],
+    "舌头|she2 tou5": [
+      {"zh": "这个菜太辣了，我的舌头都疼了。", "de": "Das Gericht ist so scharf, dass mir sogar die Zunge wehtut.", "words": ["这个|zhe4 ge5", "菜|cai4", "太|tai4", "辣|la4", "了|le5", "我|wo3", "的|de5", "舌头|she2 tou5", "都|dou1", "疼|teng2", "了|le5"]}
+    ],
+    "肝|gan1": [
+      {"zh": "少喝一点儿酒，保护好你的肝。", "de": "Trink weniger Alkohol und schone deine Leber.", "words": ["少|shao3", "喝|he1", "一点儿|yi4 dian3 r5", "酒|jiu3", "保护|bao3 hu4", "好|hao3", "你|ni3", "的|de5", "肝|gan1"]}
+    ],
+    "肠|chang2": [
+      {"zh": "吃了不干净的东西，肠就会不舒服。", "de": "Wer etwas Verdorbenes isst, bekommt Ärger mit dem Darm.", "words": ["吃|chi1", "了|le5", "不|bu4", "干净|gan1 jing4", "的|de5", "东西|dong1 xi5", "肠|chang2", "就|jiu4", "会|hui4", "不|bu4", "舒服|shu1 fu5"]}
+    ],
+    "患|huan4": [
+      {"zh": "他患了重感冒，一个星期没上班。", "de": "Er hatte eine schwere Erkältung und war eine Woche nicht bei der Arbeit.", "words": ["他|ta1", "患|huan4", "了|le5", "重|zhong4", "感冒|gan3 mao4", "一|yi1", "个|ge4", "星期|xing1 qi1", "没|mei2", "上班|shang4 ban1"]}
+    ],
+    "康复|kang1 fu4": [
+      {"zh": "经过半年的练习，他终于康复了。", "de": "Nach einem halben Jahr Training ist er endlich wieder gesund.", "words": ["经过|jing1 guo4", "半|ban4", "年|nian2", "的|de5", "练习|lian4 xi2", "他|ta1", "终于|zhong1 yu2", "康复|kang1 fu4", "了|le5"]}
+    ],
+    "轮椅|lun2 yi3": [
+      {"zh": "他的腿受伤了，只能坐轮椅。", "de": "Er hat sich am Bein verletzt und ist auf den Rollstuhl angewiesen.", "words": ["他|ta1", "的|de5", "腿|tui3", "受伤|shou4 shang1", "了|le5", "只能|zhi3 neng2", "坐|zuo4", "轮椅|lun2 yi3"]}
+    ],
+    "残疾|can2 ji2": [
+      {"zh": "他虽然残疾了，可是从来不放弃。", "de": "Obwohl er eine Behinderung hat, gibt er nie auf.", "words": ["他|ta1", "虽然|sui1 ran2", "残疾|can2 ji2", "了|le5", "可是|ke3 shi4", "从来|cong2 lai2", "不|bu4", "放弃|fang4 qi4"]}
+    ],
+    "养老|yang3 lao3": [
+      {"zh": "他们存了一些钱，准备以后养老用。", "de": "Sie haben etwas Geld gespart, für später, wenn sie alt sind.", "words": ["他们|ta1 men5", "存|cun2", "了|le5", "一些|yi4 xie1", "钱|qian2", "准备|zhun3 bei4", "以后|yi3 hou4", "养老|yang3 lao3", "用|yong4"]}
+    ],
+    "养老院|yang3 lao3 yuan4": [
+      {"zh": "奶奶住在养老院，我们每个周末去看她。", "de": "Oma lebt im Altersheim, wir besuchen sie jedes Wochenende.", "words": ["奶奶|nai3 nai5", "住|zhu4", "在|zai4", "养老院|yang3 lao3 yuan4", "我们|wo3 men5", "每|mei3", "个|ge4", "周末|zhou1 mo4", "去|qu4", "看|kan4", "她|ta1"]}
+    ],
+    "寿命|shou4 ming4": [
+      {"zh": "这种灯的寿命很长。", "de": "Diese Lampen halten sehr lange.", "words": ["这|zhe4", "种|zhong3", "灯|deng1", "的|de5", "寿命|shou4 ming4", "很|hen3", "长|chang2"]}
+    ],
+    "保健|bao3 jian4": [
+      {"zh": "年纪大了，更要注意保健。", "de": "Im Alter muss man noch mehr auf seine Gesundheit achten.", "words": ["年纪|nian2 ji4", "大|da4", "了|le5", "更|geng4", "要|yao4", "注意|zhu4 yi4", "保健|bao3 jian4"]}
+    ],
+    "肥胖|fei2 pang4": [
+      {"zh": "吃太多甜的东西，容易引起肥胖。", "de": "Zu viel Süßes führt leicht zu Übergewicht.", "words": ["吃|chi1", "太|tai4", "多|duo1", "甜|tian2", "的|de5", "东西|dong1 xi5", "容易|rong2 yi4", "引起|yin3 qi3", "肥胖|fei2 pang4"]}
+    ],
+    "防治|fang2 zhi4": [
+      {"zh": "高血压要早发现、早防治。", "de": "Bluthochdruck sollte man früh erkennen, ihm vorbeugen und ihn behandeln.", "words": ["高|gao1", "血压|xue4 ya1", "要|yao4", "早|zao3", "发现|fa1 xian4", "早|zao3", "防治|fang2 zhi4"]}
+    ],
+    "近视|jin4 shi4": [
+      {"zh": "他从小就近视，一直戴着眼镜。", "de": "Er ist seit seiner Kindheit kurzsichtig und trägt immer eine Brille.", "words": ["他|ta1", "从小|cong2 xiao3", "就|jiu4", "近视|jin4 shi4", "一直|yi4 zhi2", "戴|dai4", "着|zhe5", "眼镜|yan3 jing4"]}
+    ],
+    "医药|yi1 yao4": [
+      {"zh": "现在看病的医药费比以前贵多了。", "de": "Arzt- und Arzneikosten sind heute viel höher als früher.", "words": ["现在|xian4 zai4", "看病|kan4 bing4", "的|de5", "医药|yi1 yao4", "费|fei4", "比|bi3", "以前|yi3 qian2", "贵|gui4", "多|duo1", "了|le5"]}
     ]
   }
 }

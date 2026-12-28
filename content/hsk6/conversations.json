@@ -12046,6 +12046,1221 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv10",
+      "title": "Was hat der Arzt gesagt?",
+      "scene": "Lena kommt in die Notaufnahme. Opa hört schlecht und will wissen, was die Ärztin gesagt hat.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "laoye": {
+          "name": "姥爷",
+          "de": "Opa",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv10-01",
+          "who": "haoran",
+          "zh": "丽娜，你来了！你下午不是要去出版社吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "来|lai2",
+            "了|le5",
+            "你|ni3",
+            "下午|xia4 wu3",
+            "不|bu4",
+            "是|shi4",
+            "要|yao4",
+            "去|qu4",
+            "出版社|chu1 ban3 she4",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , ni3/lai2/le5 ! ni3/xia4 wu3/bu2/shi4/yao4/qu4/chu1 ban3 she4/ma5 ?",
+          "de": "Lena, du bist da! Wolltest du heute Nachmittag nicht in den Verlag?",
+          "lit": "Lena, du bist gekommen! Musst du nachmittags nicht zum Verlag gehen?"
+        },
+        {
+          "id": "h6-cv10-02",
+          "who": "lena",
+          "zh": "我跟江主任请了假，她说家里有事，当然先来医院。姥爷怎么样了？",
+          "words": [
+            "我|wo3",
+            "跟|gen1",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "请|qing3",
+            "了|le5",
+            "假|jia3",
+            "她|ta1",
+            "说|shuo1",
+            "家|jia1",
+            "里|li3",
+            "有|you3",
+            "事|shi4",
+            "当然|dang1 ran2",
+            "先|xian1",
+            "来|lai2",
+            "医院|yi1 yuan4",
+            "姥爷|lao3 ye5",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "wo3/gen1/jiang1/zhu3 ren4/qing3/le5/jia3 , ta1/shuo1/jia1/li5/you3/shi4 , dang1 ran2/xian1/lai2/yi1 yuan4 . lao3 ye5/zen3 me5 yang4/le5 ?",
+          "de": "Ich habe mir bei Frau Jiang freigenommen; sie sagt, wenn in der Familie etwas ist, geht das Krankenhaus vor. Wie geht es Opa?",
+          "lit": "Ich habe bei Leiterin Jiang um Urlaub gebeten, sie sagt, wenn zu Hause etwas ist, geht man natürlich zuerst ins Krankenhaus. Wie geht es Opa?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我是来看病的，我的胸有点儿疼。",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "来|lai2",
+                  "看病|kan4 bing4",
+                  "的|de5",
+                  "我|wo3",
+                  "的|de5",
+                  "胸|xiong1",
+                  "有点儿|you3 dian3 r5",
+                  "疼|teng2"
+                ],
+                "spoken": "wo3/shi4/lai2/kan4 bing4/de5 , wo3/de5/xiong1/you2 dian3 r5/teng2 .",
+                "de": "Ich bin hier, um mich untersuchen zu lassen, meine Brust tut etwas weh.",
+                "why": "Lena ist gekommen, um nach Opa zu sehen."
+              },
+              {
+                "zh": "出版社太忙了，我马上就要走。",
+                "words": [
+                  "出版社|chu1 ban3 she4",
+                  "太|tai4",
+                  "忙|mang2",
+                  "了|le5",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "就|jiu4",
+                  "要|yao4",
+                  "走|zou3"
+                ],
+                "spoken": "chu1 ban3 she4/tai4/mang2/le5 , wo2/ma3 shang4/jiu4/yao4/zou3 .",
+                "de": "Im Verlag ist so viel los, ich muss gleich wieder gehen.",
+                "why": "Lena hat sich extra den ganzen Nachmittag freigenommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv10-03",
+          "who": "haoran",
+          "zh": "腿断了，明天上午做手术。可是他耳朵不好，医生说的，他一半都没听清楚。",
+          "words": [
+            "腿|tui3",
+            "断|duan4",
+            "了|le5",
+            "明天|ming2 tian1",
+            "上午|shang4 wu3",
+            "做|zuo4",
+            "手术|shou3 shu4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "耳朵|er3 duo5",
+            "不|bu4",
+            "好|hao3",
+            "医生|yi1 sheng1",
+            "说|shuo1",
+            "的|de5",
+            "他|ta1",
+            "一半|yi2 ban4",
+            "都|dou1",
+            "没|mei2",
+            "听|ting1",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "tui3/duan4/le5 , ming2 tian1/shang4 wu3/zuo4/shou3 shu4 . ke3 shi4/ta1/er3 duo5/bu4/hao3 , yi1 sheng1/shuo1/de5 , ta1/yi2 ban4/dou1/mei2/ting1/qing1 chu5 .",
+          "de": "Das Bein ist gebrochen, morgen Vormittag wird er operiert. Aber er hört schlecht, von dem, was die Ärztin gesagt hat, hat er die Hälfte nicht verstanden.",
+          "lit": "Das Bein ist gebrochen, morgen Vormittag macht man die Operation. Aber seine Ohren sind nicht gut, was die Ärztin gesagt hat, davon hat er die Hälfte nicht deutlich gehört."
+        },
+        {
+          "id": "h6-cv10-04",
+          "who": "laoye",
+          "zh": "丽娜来了！快坐。他们都不告诉我，医生到底说什么了？",
+          "words": [
+            "丽娜|li4 na4",
+            "来|lai2",
+            "了|le5",
+            "快|kuai4",
+            "坐|zuo4",
+            "他们|ta1 men5",
+            "都|dou1",
+            "不|bu4",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "医生|yi1 sheng1",
+            "到底|dao4 di3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/lai2/le5 ! kuai4/zuo4 . ta1 men5/dou1/bu2/gao4 su5/wo3 , yi1 sheng1/dao4 di3/shuo1/shen2 me5/le5 ?",
+          "de": "Lena ist da! Setz dich. Die anderen sagen mir ja nichts. Was hat die Ärztin denn nun gesagt?",
+          "lit": "Lena ist gekommen! Setz dich schnell. Sie sagen mir alle nichts, was hat die Ärztin eigentlich gesagt?"
+        },
+        {
+          "id": "h6-cv10-05",
+          "who": "lena",
+          "zh": "姥爷，您的腿断了，断的部位在上面，靠近腰。医生说，明天要做手术。",
+          "words": [
+            "姥爷|lao3 ye5",
+            "您|nin2",
+            "的|de5",
+            "腿|tui3",
+            "断|duan4",
+            "了|le5",
+            "断|duan4",
+            "的|de5",
+            "部位|bu4 wei4",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "靠近|kao4 jin4",
+            "腰|yao1",
+            "医生|yi1 sheng1",
+            "说|shuo1",
+            "明天|ming2 tian1",
+            "要|yao4",
+            "做|zuo4",
+            "手术|shou3 shu4"
+          ],
+          "spoken": "lao3 ye5 , nin2/de5/tui3/duan4/le5 , duan4/de5/bu4 wei4/zai4/shang4 mian5 , kao4 jin4/yao1 . yi1 sheng1/shuo1 , ming2 tian1/yao4/zuo4/shou3 shu4 .",
+          "de": "Opa, Ihr Bein ist gebrochen, ganz oben, nahe der Hüfte. Die Ärztin sagt, morgen müssen Sie operiert werden.",
+          "lit": "Opa, Ihr Bein ist gebrochen, die gebrochene Stelle ist oben, nahe der Taille. Die Ärztin sagt, morgen muss man eine Operation machen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "姥爷，您没事，明天就能回家了。",
+                "words": [
+                  "姥爷|lao3 ye5",
+                  "您|nin2",
+                  "没事|mei2 shi4",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "能|neng2",
+                  "回|hui2",
+                  "家|jia1",
+                  "了|le5"
+                ],
+                "spoken": "lao3 ye5 , nin2/mei2 shi4 , ming2 tian1/jiu4/neng2/hui2/jia1/le5 .",
+                "de": "Opa, Ihnen fehlt nichts, morgen können Sie nach Hause.",
+                "why": "Opa muss operiert werden, Lena soll ihm nichts vormachen."
+              },
+              {
+                "zh": "姥爷，医生说您的肺有问题。",
+                "words": [
+                  "姥爷|lao3 ye5",
+                  "医生|yi1 sheng1",
+                  "说|shuo1",
+                  "您|nin2",
+                  "的|de5",
+                  "肺|fei4",
+                  "有|you3",
+                  "问题|wen4 ti2"
+                ],
+                "spoken": "lao3 ye5 , yi1 sheng1/shuo1/nin2/de5/fei4/you3/wen4 ti2 .",
+                "de": "Opa, die Ärztin sagt, mit Ihrer Lunge stimmt etwas nicht.",
+                "why": "Die Lunge ist in Ordnung, gebrochen ist das Bein."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv10-06",
+          "who": "laoye",
+          "zh": "什么？手机？我的手机在家里呢。",
+          "words": [
+            "什么|shen2 me5",
+            "手机|shou3 ji1",
+            "我|wo3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "呢|ne5"
+          ],
+          "spoken": "shen2 me5 ? shou3 ji1 ? wo3/de5/shou3 ji1/zai4/jia1/li5/ne5 .",
+          "de": "Was? Handy? Mein Handy ist zu Hause.",
+          "lit": "Was? Handy? Mein Handy ist doch zu Hause."
+        },
+        {
+          "id": "h6-cv10-07",
+          "who": "haoran",
+          "zh": "姥爷，不是手机，是手术！明天给您做手术！",
+          "words": [
+            "姥爷|lao3 ye5",
+            "不|bu4",
+            "是|shi4",
+            "手机|shou3 ji1",
+            "是|shi4",
+            "手术|shou3 shu4",
+            "明天|ming2 tian1",
+            "给|gei3",
+            "您|nin2",
+            "做|zuo4",
+            "手术|shou3 shu4"
+          ],
+          "spoken": "lao3 ye5 , bu2/shi4/shou3 ji1 , shi4/shou3 shu4 ! ming2 tian1/gei3/nin2/zuo4/shou3 shu4 !",
+          "de": "Opa, nicht Handy, Operation! Morgen wirst du operiert!",
+          "lit": "Opa, nicht Handy, sondern Operation! Morgen macht man dir eine Operation!"
+        },
+        {
+          "id": "h6-cv10-08",
+          "who": "laoye",
+          "zh": "哦，手术啊。我年轻的时候什么苦没吃过？一个小手术，不要紧。",
+          "words": [
+            "哦|o4",
+            "手术|shou3 shu4",
+            "啊|a5",
+            "我|wo3",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "什么|shen2 me5",
+            "苦|ku3",
+            "没|mei2",
+            "吃|chi1",
+            "过|guo5",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "手术|shou3 shu4",
+            "不要紧|bu2 yao4 jin3"
+          ],
+          "spoken": "o4 , shou3 shu4/a5 . wo3/nian2 qing1/de5/shi2 hou5/shen2 me5/ku3/mei2/chi1/guo5 ? yi2/ge5/xiao2/shou3 shu4 , bu2 yao4 jin3 .",
+          "de": "Ach so, eine Operation. Was habe ich als junger Mann nicht alles durchgemacht? Eine kleine Operation, halb so schlimm.",
+          "lit": "Oh, Operation. Als ich jung war, welche Bitternis habe ich nicht gegessen? Eine kleine Operation, macht nichts."
+        },
+        {
+          "id": "h6-cv10-09",
+          "who": "lena",
+          "zh": "姥爷，您真勇敢。医生还说，今天晚上十二点以后不能吃东西，也不能喝水。",
+          "words": [
+            "姥爷|lao3 ye5",
+            "您|nin2",
+            "真|zhen1",
+            "勇敢|yong3 gan3",
+            "医生|yi1 sheng1",
+            "还|hai2",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "以后|yi3 hou4",
+            "不|bu4",
+            "能|neng2",
+            "吃|chi1",
+            "东西|dong1 xi5",
+            "也|ye3",
+            "不|bu4",
+            "能|neng2",
+            "喝|he1",
+            "水|shui3"
+          ],
+          "spoken": "lao3 ye5 , nin2/zhen1/yong2 gan3 . yi1 sheng1/hai2/shuo1 , jin1 tian1/wan3 shang5/shi2/er4/dian2/yi3 hou4/bu4/neng2/chi1/dong1 xi5 , ye3/bu4/neng2/he1/shui3 .",
+          "de": "Opa, Sie sind wirklich tapfer. Die Ärztin hat außerdem gesagt: Ab Mitternacht dürfen Sie nichts mehr essen und auch nichts trinken.",
+          "lit": "Opa, Sie sind wirklich mutig. Die Ärztin hat noch gesagt, heute Abend nach zwölf Uhr kann man nichts essen und auch kein Wasser trinken.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "姥爷，手术以后您就能去跑步了。",
+                "words": [
+                  "姥爷|lao3 ye5",
+                  "手术|shou3 shu4",
+                  "以后|yi3 hou4",
+                  "您|nin2",
+                  "就|jiu4",
+                  "能|neng2",
+                  "去|qu4",
+                  "跑步|pao3 bu4",
+                  "了|le5"
+                ],
+                "spoken": "lao3 ye5 , shou3 shu4/yi3 hou4/nin2/jiu4/neng2/qu4/pao3 bu4/le5 .",
+                "de": "Opa, nach der Operation können Sie gleich joggen gehen.",
+                "why": "So schnell geht das nicht, Opa ist 83 und hat einen Bruch."
+              },
+              {
+                "zh": "姥爷，今天晚上您想吃什么就吃什么。",
+                "words": [
+                  "姥爷|lao3 ye5",
+                  "今天|jin1 tian1",
+                  "晚上|wan3 shang5",
+                  "您|nin2",
+                  "想|xiang3",
+                  "吃|chi1",
+                  "什么|shen2 me5",
+                  "就|jiu4",
+                  "吃|chi1",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "lao3 ye5 , jin1 tian1/wan3 shang5/nin2/xiang3/chi1/shen2 me5/jiu4/chi1/shen2 me5 .",
+                "de": "Opa, heute Abend dürfen Sie essen, was Sie wollen.",
+                "why": "Ab Mitternacht darf er nichts mehr essen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv10-10",
+          "who": "laoye",
+          "zh": "十二点以前要多吃东西？好啊！浩然，去给我买十个包子！",
+          "words": [
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "以前|yi3 qian2",
+            "要|yao4",
+            "多|duo1",
+            "吃|chi1",
+            "东西|dong1 xi5",
+            "好|hao3",
+            "啊|a5",
+            "浩然|hao4 ran2",
+            "去|qu4",
+            "给|gei3",
+            "我|wo3",
+            "买|mai3",
+            "十|shi2",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "shi2/er4/dian2/yi3 qian2/yao4/duo1/chi1/dong1 xi5 ? hao3/a5 ! hao4 ran2 , qu4/gei2/wo2/mai3/shi2/ge5/bao1 zi5 !",
+          "de": "Vor Mitternacht soll ich viel essen? Prima! Haoran, hol mir zehn Baozi!",
+          "lit": "Vor zwölf Uhr muss man viel essen? Gut! Haoran, geh mir zehn Baozi kaufen!"
+        },
+        {
+          "id": "h6-cv10-11",
+          "who": "haoran",
+          "zh": "姥爷，您又听错了！是十二点以后不能吃！",
+          "words": [
+            "姥爷|lao3 ye5",
+            "您|nin2",
+            "又|you4",
+            "听|ting1",
+            "错|cuo4",
+            "了|le5",
+            "是|shi4",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "以后|yi3 hou4",
+            "不|bu4",
+            "能|neng2",
+            "吃|chi1"
+          ],
+          "spoken": "lao3 ye5 , nin2/you4/ting1/cuo4/le5 ! shi4/shi2/er4/dian2/yi3 hou4/bu4/neng2/chi1 !",
+          "de": "Opa, du hast dich schon wieder verhört! Ab Mitternacht darfst du nichts essen!",
+          "lit": "Opa, du hast wieder falsch gehört! Es ist: Nach zwölf Uhr kann man nicht essen!"
+        },
+        {
+          "id": "h6-cv10-12",
+          "who": "lena",
+          "zh": "不过十二点以前可以吃一点儿清淡的。我去给您买一些吧？",
+          "words": [
+            "不过|bu2 guo4",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "以前|yi3 qian2",
+            "可以|ke3 yi3",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "清淡|qing1 dan4",
+            "的|de5",
+            "我|wo3",
+            "去|qu4",
+            "给|gei3",
+            "您|nin2",
+            "买|mai3",
+            "一些|yi4 xie1",
+            "吧|ba5"
+          ],
+          "spoken": "bu2 guo4/shi2/er4/dian2/yi3 qian2/ke2 yi3/chi1/yi4 dian3 r5/qing1 dan4/de5 . wo3/qu4/gei3/nin2/mai3/yi4 xie1/ba5 ?",
+          "de": "Aber vor Mitternacht dürfen Sie etwas Leichtes essen. Soll ich Ihnen etwas holen?",
+          "lit": "Aber vor zwölf Uhr kann man ein bisschen Leichtes essen. Ich gehe Ihnen etwas kaufen, ja?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们现在去吃火锅吧！",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "现在|xian4 zai4",
+                  "去|qu4",
+                  "吃|chi1",
+                  "火锅|huo3 guo1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/xian4 zai4/qu4/chi1/huo3 guo1/ba5 !",
+                "de": "Dann gehen wir jetzt Feuertopf essen!",
+                "why": "Opa liegt mit gebrochenem Bein in der Notaufnahme."
+              },
+              {
+                "zh": "您什么都不能吃了，今天也不行。",
+                "words": [
+                  "您|nin2",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "不|bu4",
+                  "能|neng2",
+                  "吃|chi1",
+                  "了|le5",
+                  "今天|jin1 tian1",
+                  "也|ye3",
+                  "不行|bu4 xing2"
+                ],
+                "spoken": "nin2/shen2 me5/dou1/bu4/neng2/chi1/le5 , jin1 tian1/ye3/bu4 xing2 .",
+                "de": "Sie dürfen gar nichts mehr essen, heute auch nicht.",
+                "why": "Erst ab Mitternacht darf er nichts mehr essen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv10-13",
+          "who": "laoye",
+          "zh": "清淡的没意思。浩然，你偷偷给我带两个包子来，别让你姥姥知道。",
+          "words": [
+            "清淡|qing1 dan4",
+            "的|de5",
+            "没意思|mei2 yi4 si5",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "偷偷|tou1 tou1",
+            "给|gei3",
+            "我|wo3",
+            "带|dai4",
+            "两|liang3",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "来|lai2",
+            "别|bie2",
+            "让|rang4",
+            "你|ni3",
+            "姥姥|lao3 lao5",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "qing1 dan4/de5/mei2 yi4 si5 . hao4 ran2 , ni3/tou1 tou1/gei2/wo3/dai4/liang3/ge5/bao1 zi5/lai2 , bie2/rang4/ni2/lao3 lao5/zhi1 dao4 .",
+          "de": "Leichtes Essen ist langweilig. Haoran, bring mir heimlich zwei Baozi mit und sag Oma nichts.",
+          "lit": "Leichtes ist langweilig. Haoran, bring mir heimlich zwei Baozi her, lass deine Oma es nicht wissen."
+        },
+        {
+          "id": "h6-cv10-14",
+          "who": "haoran",
+          "zh": "姥姥要是知道了，我就完了。丽娜，你说呢？",
+          "words": [
+            "姥姥|lao3 lao5",
+            "要是|yao4 shi5",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "我|wo3",
+            "就|jiu4",
+            "完|wan2",
+            "了|le5",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "说|shuo1",
+            "呢|ne5"
+          ],
+          "spoken": "lao3 lao5/yao4 shi5/zhi1 dao4/le5 , wo3/jiu4/wan2/le5 . li4 na4 , ni3/shuo1/ne5 ?",
+          "de": "Wenn Oma das erfährt, bin ich dran. Lena, was meinst du?",
+          "lit": "Wenn Oma es erfährt, bin ich erledigt. Lena, was sagst du?"
+        },
+        {
+          "id": "h6-cv10-15",
+          "who": "lena",
+          "zh": "我看还是听医生的。等手术做完了，我特地给您送包子来，好不好？",
+          "words": [
+            "我|wo3",
+            "看|kan4",
+            "还是|hai2 shi5",
+            "听|ting1",
+            "医生|yi1 sheng1",
+            "的|de5",
+            "等|deng3",
+            "手术|shou3 shu4",
+            "做|zuo4",
+            "完|wan2",
+            "了|le5",
+            "我|wo3",
+            "特地|te4 di4",
+            "给|gei3",
+            "您|nin2",
+            "送|song4",
+            "包子|bao1 zi5",
+            "来|lai2",
+            "好|hao3",
+            "不|bu4",
+            "好|hao3"
+          ],
+          "spoken": "wo3/kan4/hai2 shi5/ting1/yi1 sheng1/de5 . deng2/shou3 shu4/zuo4/wan2/le5 , wo3/te4 di4/gei3/nin2/song4/bao1 zi5/lai2 , hao3/bu5/hao3 ?",
+          "de": "Ich finde, wir halten uns an die Ärztin. Wenn die Operation vorbei ist, bringe ich Ihnen eigens Baozi vorbei, einverstanden?",
+          "lit": "Ich finde, man hört doch auf die Ärztin. Wenn die Operation fertig ist, bringe ich Ihnen extra Baozi, gut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好主意，我们偷偷去买二十个！",
+                "words": [
+                  "好|hao3",
+                  "主意|zhu3 yi5",
+                  "我们|wo3 men5",
+                  "偷偷|tou1 tou1",
+                  "去|qu4",
+                  "买|mai3",
+                  "二|er4",
+                  "十|shi2",
+                  "个|ge4"
+                ],
+                "spoken": "hao2/zhu3 yi5 , wo3 men5/tou1 tou1/qu4/mai3/er4/shi2/ge5 !",
+                "de": "Gute Idee, wir kaufen heimlich zwanzig!",
+                "why": "Lena hält sich an die Ärztin: vor der Operation nur Leichtes."
+              },
+              {
+                "zh": "您以后再也不能吃包子了。",
+                "words": [
+                  "您|nin2",
+                  "以后|yi3 hou4",
+                  "再|zai4",
+                  "也|ye3",
+                  "不|bu4",
+                  "能|neng2",
+                  "吃|chi1",
+                  "包子|bao1 zi5",
+                  "了|le5"
+                ],
+                "spoken": "nin2/yi3 hou4/zai4/ye3/bu4/neng2/chi1/bao1 zi5/le5 .",
+                "de": "Sie dürfen nie wieder Baozi essen.",
+                "why": "Nach der Operation darf er wieder Baozi essen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv10-16",
+          "who": "laoye",
+          "zh": "好，这可是你说的！要马师傅做的，肉的。",
+          "words": [
+            "好|hao3",
+            "这|zhe4",
+            "可是|ke3 shi4",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "要|yao4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "做|zuo4",
+            "的|de5",
+            "肉|rou4",
+            "的|de5"
+          ],
+          "spoken": "hao3 , zhe4/ke3 shi4/ni3/shuo1/de5 ! yao4/ma3/shi1 fu5/zuo4/de5 , rou4/de5 .",
+          "de": "Gut, das hast du gesagt! Aber die von Meister Ma, mit Fleisch.",
+          "lit": "Gut, das hast aber du gesagt! Es müssen von Meister Ma gemachte sein, mit Fleisch."
+        },
+        {
+          "id": "h6-cv10-17",
+          "who": "haoran",
+          "zh": "没问题，我让马师傅特意给您做几个最大的。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "让|rang4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "特意|te4 yi4",
+            "给|gei3",
+            "您|nin2",
+            "做|zuo4",
+            "几|ji3",
+            "个|ge4",
+            "最|zui4",
+            "大|da4",
+            "的|de5"
+          ],
+          "spoken": "mei2/wen4 ti2 , wo3/rang4/ma3/shi1 fu5/te4 yi4/gei3/nin2/zuo4/ji3/ge5/zui4/da4/de5 .",
+          "de": "Kein Problem, ich sage Meister Ma, er soll extra für dich ein paar ganz große machen.",
+          "lit": "Kein Problem, ich lasse Meister Ma extra für dich ein paar der größten machen."
+        },
+        {
+          "id": "h6-cv10-18",
+          "who": "laoye",
+          "zh": "对了，门口的灯谁去换？天一黑，院子里什么都看不清楚。",
+          "words": [
+            "对|dui4",
+            "了|le5",
+            "门口|men2 kou3",
+            "的|de5",
+            "灯|deng1",
+            "谁|shei2",
+            "去|qu4",
+            "换|huan4",
+            "天|tian1",
+            "一|yi1",
+            "黑|hei1",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "看|kan4",
+            "不|bu4",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "dui4/le5 , men2 kou3/de5/deng1/shei2/qu4/huan4 ? tian1/yi4/hei1 , yuan4 zi5/li5/shen2 me5/dou1/kan4/bu4/qing1 chu5 .",
+          "de": "Ach ja, wer wechselt jetzt die Lampe am Tor? Sobald es dunkel ist, sieht man im Hof gar nichts.",
+          "lit": "Richtig, wer geht die Lampe am Eingang wechseln? Sobald der Himmel dunkel wird, sieht man im Hof nichts deutlich."
+        },
+        {
+          "id": "h6-cv10-19",
+          "who": "lena",
+          "zh": "姥爷，您就别想灯了！就是因为换灯，您才摔下来的。",
+          "words": [
+            "姥爷|lao3 ye5",
+            "您|nin2",
+            "就|jiu4",
+            "别|bie2",
+            "想|xiang3",
+            "灯|deng1",
+            "了|le5",
+            "就是|jiu4 shi4",
+            "因为|yin1 wei4",
+            "换|huan4",
+            "灯|deng1",
+            "您|nin2",
+            "才|cai2",
+            "摔|shuai1",
+            "下来|xia4 lai2",
+            "的|de5"
+          ],
+          "spoken": "lao3 ye5 , nin2/jiu4/bie2/xiang3/deng1/le5 ! jiu4 shi4/yin1 wei4/huan4/deng1 , nin2/cai2/shuai1/xia4 lai5/de5 .",
+          "de": "Opa, vergessen Sie die Lampe! Gerade wegen der Lampe sind Sie doch heruntergefallen.",
+          "lit": "Opa, denken Sie doch nicht an die Lampe! Gerade weil Sie die Lampe gewechselt haben, sind Sie heruntergefallen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您明天自己回家换吧。",
+                "words": [
+                  "您|nin2",
+                  "明天|ming2 tian1",
+                  "自己|zi4 ji3",
+                  "回|hui2",
+                  "家|jia1",
+                  "换|huan4",
+                  "吧|ba5"
+                ],
+                "spoken": "nin2/ming2 tian1/zi4 ji3/hui2/jia1/huan4/ba5 .",
+                "de": "Dann gehen Sie morgen nach Hause und wechseln sie selbst.",
+                "why": "Opa wird morgen operiert und kann nicht laufen."
+              },
+              {
+                "zh": "灯没坏，是您的眼睛不好。",
+                "words": [
+                  "灯|deng1",
+                  "没|mei2",
+                  "坏|huai4",
+                  "是|shi4",
+                  "您|nin2",
+                  "的|de5",
+                  "眼睛|yan3 jing5",
+                  "不|bu4",
+                  "好|hao3"
+                ],
+                "spoken": "deng1/mei2/huai4 , shi4/nin2/de5/yan3 jing5/bu4/hao3 .",
+                "de": "Die Lampe ist nicht kaputt, Ihre Augen sind schlecht.",
+                "why": "Die Lampe ist seit Tagen kaputt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv10-20",
+          "who": "haoran",
+          "zh": "我让我爸爸今天晚上就换。姥爷，以后这种事您千万别自己做了。",
+          "words": [
+            "我|wo3",
+            "让|rang4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "就|jiu4",
+            "换|huan4",
+            "姥爷|lao3 ye5",
+            "以后|yi3 hou4",
+            "这|zhe4",
+            "种|zhong3",
+            "事|shi4",
+            "您|nin2",
+            "千万|qian1 wan4",
+            "别|bie2",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "了|le5"
+          ],
+          "spoken": "wo3/rang4/wo3/ba4 ba5/jin1 tian1/wan3 shang5/jiu4/huan4 . lao3 ye5 , yi3 hou4/zhe4/zhong3/shi4/nin2/qian1 wan4/bie2/zi4 ji3/zuo4/le5 .",
+          "de": "Ich sage Papa, er soll sie heute Abend wechseln. Opa, so etwas machst du künftig bloß nicht mehr allein.",
+          "lit": "Ich lasse meinen Papa sie heute Abend schon wechseln. Opa, so eine Sache darfst du künftig auf keinen Fall selbst machen."
+        },
+        {
+          "id": "h6-cv10-21",
+          "who": "laoye",
+          "zh": "知道了，知道了。我又不是孩子。",
+          "words": [
+            "知道|zhi1 dao4",
+            "了|le5",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "我|wo3",
+            "又|you4",
+            "不|bu4",
+            "是|shi4",
+            "孩子|hai2 zi5"
+          ],
+          "spoken": "zhi1 dao4/le5 , zhi1 dao4/le5 . wo3/you4/bu2/shi4/hai2 zi5 .",
+          "de": "Schon gut, schon gut. Ich bin doch kein Kind.",
+          "lit": "Ich weiß, ich weiß. Ich bin doch kein Kind."
+        },
+        {
+          "id": "h6-cv10-22",
+          "who": "lena",
+          "zh": "姥爷，您不是孩子，可是您是我们大家最重要的人。",
+          "words": [
+            "姥爷|lao3 ye5",
+            "您|nin2",
+            "不|bu4",
+            "是|shi4",
+            "孩子|hai2 zi5",
+            "可是|ke3 shi4",
+            "您|nin2",
+            "是|shi4",
+            "我们|wo3 men5",
+            "大家|da4 jia1",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "lao3 ye5 , nin2/bu2/shi4/hai2 zi5 , ke3 shi4/nin2/shi4/wo3 men5/da4 jia1/zui4/zhong4 yao4/de5/ren2 .",
+          "de": "Opa, Sie sind kein Kind, aber Sie sind für uns alle der wichtigste Mensch.",
+          "lit": "Opa, Sie sind kein Kind, aber Sie sind für uns alle die wichtigste Person.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您就是孩子，所以要听我们的。",
+                "words": [
+                  "您|nin2",
+                  "就是|jiu4 shi4",
+                  "孩子|hai2 zi5",
+                  "所以|suo3 yi3",
+                  "要|yao4",
+                  "听|ting1",
+                  "我们|wo3 men5",
+                  "的|de5"
+                ],
+                "spoken": "nin2/jiu4 shi4/hai2 zi5 , suo2 yi3/yao4/ting1/wo3 men5/de5 .",
+                "de": "Sie sind eben ein Kind, also hören Sie auf uns.",
+                "why": "Das wäre respektlos gegenüber Opa."
+              },
+              {
+                "zh": "那您明天自己去做手术吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "明天|ming2 tian1",
+                  "自己|zi4 ji3",
+                  "去|qu4",
+                  "做|zuo4",
+                  "手术|shou3 shu4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/ming2 tian1/zi4 ji3/qu4/zuo4/shou3 shu4/ba5 .",
+                "de": "Dann gehen Sie morgen eben allein zur Operation.",
+                "why": "Das wäre unfreundlich und hilft Opa nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv10-23",
+          "who": "laoye",
+          "zh": "听丽娜这么一说，我不禁有点儿感动了。好，我听你们的。",
+          "words": [
+            "听|ting1",
+            "丽娜|li4 na4",
+            "这么|zhe4 me5",
+            "一|yi1",
+            "说|shuo1",
+            "我|wo3",
+            "不禁|bu4 jin1",
+            "有点儿|you3 dian3 r5",
+            "感动|gan3 dong4",
+            "了|le5",
+            "好|hao3",
+            "我|wo3",
+            "听|ting1",
+            "你们|ni3 men5",
+            "的|de5"
+          ],
+          "spoken": "ting1/li4 na4/zhe4 me5/yi4/shuo1 , wo3/bu4 jin1/you2 dian2 r5/gan3 dong4/le5 . hao3 , wo3/ting1/ni3 men5/de5 .",
+          "de": "Wenn Lena das so sagt, bin ich doch ein bisschen gerührt. Gut, ich höre auf euch.",
+          "lit": "Als ich Lena so sprechen höre, bin ich unwillkürlich ein bisschen gerührt. Gut, ich höre auf euch."
+        },
+        {
+          "id": "h6-cv10-24",
+          "who": "haoran",
+          "zh": "姥姥回来了！姥爷，包子的事，一个字也别说！",
+          "words": [
+            "姥姥|lao3 lao5",
+            "回来|hui2 lai2",
+            "了|le5",
+            "姥爷|lao3 ye5",
+            "包子|bao1 zi5",
+            "的|de5",
+            "事|shi4",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "别|bie2",
+            "说|shuo1"
+          ],
+          "spoken": "lao3 lao5/hui2 lai5/le5 ! lao3 ye5 , bao1 zi5/de5/shi4 , yi2/ge5/zi4/ye3/bie2/shuo1 !",
+          "de": "Oma kommt zurück! Opa, kein Wort über die Baozi!",
+          "lit": "Oma ist zurückgekommen! Opa, über die Sache mit den Baozi sagst du kein einziges Wort!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-cv10-03",
+          "at": "h6-cv10-05",
+          "q": {
+            "id": "h6-cv10-q1",
+            "zh": "姥爷的腿怎么了？",
+            "words": [
+              "姥爷|lao3 ye5",
+              "的|de5",
+              "腿|tui3",
+              "怎么|zen3 me5",
+              "了|le5"
+            ],
+            "spoken": "lao3 ye5/de5/tui2/zen3 me5/le5 ?",
+            "de": "Was ist mit Opas Bein?"
+          },
+          "options": [
+            {
+              "id": "h6-cv10-q1a",
+              "zh": "断了，明天要做手术。",
+              "words": [
+                "断|duan4",
+                "了|le5",
+                "明天|ming2 tian1",
+                "要|yao4",
+                "做|zuo4",
+                "手术|shou3 shu4"
+              ],
+              "spoken": "duan4/le5 , ming2 tian1/yao4/zuo4/shou3 shu4 .",
+              "de": "Es ist gebrochen, morgen wird er operiert."
+            },
+            {
+              "id": "h6-cv10-q1b",
+              "zh": "肿了，不用做手术。",
+              "words": [
+                "肿|zhong3",
+                "了|le5",
+                "不用|bu2 yong4",
+                "做|zuo4",
+                "手术|shou3 shu4"
+              ],
+              "spoken": "zhong3/le5 , bu2 yong4/zuo4/shou3 shu4 .",
+              "de": "Es ist geschwollen, eine Operation ist nicht nötig."
+            },
+            {
+              "id": "h6-cv10-q1c",
+              "zh": "没事，明天就能回家。",
+              "words": [
+                "没事|mei2 shi4",
+                "明天|ming2 tian1",
+                "就|jiu4",
+                "能|neng2",
+                "回|hui2",
+                "家|jia1"
+              ],
+              "spoken": "mei2 shi4 , ming2 tian1/jiu4/neng2/hui2/jia1 .",
+              "de": "Nichts, morgen kann er nach Hause."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was versteht Opa statt „Operation“?",
+          "options": [
+            "Handy",
+            "Baozi",
+            "Lampe"
+          ],
+          "answer": 0,
+          "at": "h6-cv10-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv10-09",
+          "at": "h6-cv10-10",
+          "q": {
+            "id": "h6-cv10-q2",
+            "zh": "姥爷以为十二点以前要做什么？",
+            "words": [
+              "姥爷|lao3 ye5",
+              "以为|yi3 wei2",
+              "十|shi2",
+              "二|er4",
+              "点|dian3",
+              "以前|yi3 qian2",
+              "要|yao4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "lao3 ye5/yi3 wei2/shi2/er4/dian2/yi3 qian2/yao4/zuo4/shen2 me5 ?",
+            "de": "Was glaubt Opa, was er vor Mitternacht tun soll?"
+          },
+          "options": [
+            {
+              "id": "h6-cv10-q2a",
+              "zh": "多吃东西。",
+              "words": [
+                "多|duo1",
+                "吃|chi1",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "duo1/chi1/dong1 xi5 .",
+              "de": "Viel essen."
+            },
+            {
+              "id": "h6-cv10-q2b",
+              "zh": "不喝水。",
+              "words": [
+                "不|bu4",
+                "喝|he1",
+                "水|shui3"
+              ],
+              "spoken": "bu4/he1/shui3 .",
+              "de": "Kein Wasser trinken."
+            },
+            {
+              "id": "h6-cv10-q2c",
+              "zh": "回家换灯。",
+              "words": [
+                "回|hui2",
+                "家|jia1",
+                "换|huan4",
+                "灯|deng1"
+              ],
+              "spoken": "hui2/jia1/huan4/deng1 .",
+              "de": "Nach Hause gehen und die Lampe wechseln."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv10-13"
+        },
+        {
+          "q": "Wovor hat Haoran Angst?",
+          "options": [
+            "Dass Oma von den Baozi erfährt.",
+            "Dass Opa zu wenig isst.",
+            "Dass Lena zu spät kommt."
+          ],
+          "answer": 0,
+          "at": "h6-cv10-14",
+          "from": "h6-cv10-13"
+        },
+        {
+          "q": "Was für Baozi möchte Opa nach der Operation?",
+          "options": [
+            "Die von Meister Ma, mit Fleisch.",
+            "Leichte Baozi aus dem Krankenhaus.",
+            "Gemüse-Baozi von Oma."
+          ],
+          "answer": 0,
+          "at": "h6-cv10-16",
+          "from": "h6-cv10-15"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv10-18",
+          "at": "h6-cv10-19",
+          "q": {
+            "id": "h6-cv10-q3",
+            "zh": "姥爷是怎么摔下来的？",
+            "words": [
+              "姥爷|lao3 ye5",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "摔|shuai1",
+              "下来|xia4 lai2",
+              "的|de5"
+            ],
+            "spoken": "lao3 ye5/shi4/zen3 me5/shuai1/xia4 lai5/de5 ?",
+            "de": "Wie ist Opa heruntergefallen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv10-q3a",
+              "zh": "他自己去换门口的灯。",
+              "words": [
+                "他|ta1",
+                "自己|zi4 ji3",
+                "去|qu4",
+                "换|huan4",
+                "门口|men2 kou3",
+                "的|de5",
+                "灯|deng1"
+              ],
+              "spoken": "ta1/zi4 ji3/qu4/huan4/men2 kou3/de5/deng1 .",
+              "de": "Er wollte selbst die Lampe am Tor wechseln."
+            },
+            {
+              "id": "h6-cv10-q3b",
+              "zh": "他去买包子的时候。",
+              "words": [
+                "他|ta1",
+                "去|qu4",
+                "买|mai3",
+                "包子|bao1 zi5",
+                "的|de5",
+                "时候|shi2 hou5"
+              ],
+              "spoken": "ta1/qu4/mai3/bao1 zi5/de5/shi2 hou5 .",
+              "de": "Als er Baozi kaufen ging."
+            },
+            {
+              "id": "h6-cv10-q3c",
+              "zh": "他在医院里走路的时候。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "医院|yi1 yuan4",
+                "里|li3",
+                "走路|zou3 lu4",
+                "的|de5",
+                "时候|shi2 hou5"
+              ],
+              "spoken": "ta1/zai4/yi1 yuan4/li5/zou3 lu4/de5/shi2 hou5 .",
+              "de": "Als er im Krankenhaus herumlief."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv10-23",
+          "gap": 6,
+          "wrong": [
+            "偷偷|tou1 tou1",
+            "特地|te4 di4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv10-20",
+          "at": "h6-cv10-23",
+          "q": {
+            "id": "h6-cv10-q4",
+            "zh": "最后姥爷决定怎么做？",
+            "words": [
+              "最后|zui4 hou4",
+              "姥爷|lao3 ye5",
+              "决定|jue2 ding4",
+              "怎么|zen3 me5",
+              "做|zuo4"
+            ],
+            "spoken": "zui4 hou4/lao3 ye5/jue2 ding4/zen3 me5/zuo4 ?",
+            "de": "Wozu entschließt sich Opa am Ende?"
+          },
+          "options": [
+            {
+              "id": "h6-cv10-q4a",
+              "zh": "听大家的。",
+              "words": [
+                "听|ting1",
+                "大家|da4 jia1",
+                "的|de5"
+              ],
+              "spoken": "ting1/da4 jia1/de5 .",
+              "de": "Auf alle zu hören."
+            },
+            {
+              "id": "h6-cv10-q4b",
+              "zh": "自己去换灯。",
+              "words": [
+                "自己|zi4 ji3",
+                "去|qu4",
+                "换|huan4",
+                "灯|deng1"
+              ],
+              "spoken": "zi4 ji3/qu4/huan4/deng1 .",
+              "de": "Die Lampe selbst zu wechseln."
+            },
+            {
+              "id": "h6-cv10-q4c",
+              "zh": "偷偷吃包子。",
+              "words": [
+                "偷偷|tou1 tou1",
+                "吃|chi1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "tou1 tou1/chi1/bao1 zi5 .",
+              "de": "Heimlich Baozi zu essen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv10-05",
+            "h6-cv10-11",
+            "h6-cv10-20"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "部位|bu4 wei4",
+            "偷偷|tou1 tou1",
+            "特意|te4 yi4",
+            "不禁|bu4 jin1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

@@ -12509,6 +12509,1412 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc10",
+      "title": "Alt werden, aber wie?",
+      "scene": "Paul ist zu Gast. Nach Opas Sturz sprechen Xinyi und Haoran mit ihm über das Altwerden.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc10-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc10-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天我们请来了一位老朋友：保罗医生。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "老|lao3",
+            "朋友|peng2 you5",
+            "保罗|bao3 luo2",
+            "医生|yi1 sheng1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/wo3 men5/qing3/lai2/le5/yi2/wei4/lao3/peng2 you5 : bao3 luo2/yi1 sheng1 .",
+          "de": "Ich bin Haoran. Heute haben wir einen alten Freund eingeladen: Doktor Paul.",
+          "lit": "Ich bin Haoran. Heute haben wir einen alten Freund eingeladen: Arzt Paul."
+        },
+        {
+          "id": "h6-pc10-03",
+          "who": "paul",
+          "zh": "大家好，又见面了。上次我来播客，也是因为浩然家里有人住院。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "又|you4",
+            "见面|jian4 mian4",
+            "了|le5",
+            "上|shang4",
+            "次|ci4",
+            "我|wo3",
+            "来|lai2",
+            "播客|bo1 ke4",
+            "也|ye3",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "浩然|hao4 ran2",
+            "家|jia1",
+            "里|li3",
+            "有|you3",
+            "人|ren2",
+            "住院|zhu4 yuan4"
+          ],
+          "spoken": "da4 jia1/hao3 , you4/jian4 mian4/le5 . shang4/ci4/wo3/lai2/bo1 ke4 , ye3/shi4/yin1 wei4/hao4 ran2/jia1/li5/you3/ren2/zhu4 yuan4 .",
+          "de": "Hallo zusammen, da bin ich wieder. Als ich das letzte Mal hier war, lag auch gerade jemand aus Haorans Familie im Krankenhaus.",
+          "lit": "Hallo alle, wir sehen uns wieder. Als ich letztes Mal zum Podcast kam, war es auch, weil in Haorans Familie jemand im Krankenhaus lag."
+        },
+        {
+          "id": "h6-pc10-04",
+          "who": "haoran",
+          "zh": "是啊。这个月我姥爷在院子里摔倒了，腿断了，断的地方在最上面，靠近腰。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "这个|zhe4 ge5",
+            "月|yue4",
+            "我|wo3",
+            "姥爷|lao3 ye5",
+            "在|zai4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "摔|shuai1",
+            "倒|dao3",
+            "了|le5",
+            "腿|tui3",
+            "断|duan4",
+            "了|le5",
+            "断|duan4",
+            "的|de5",
+            "地方|di4 fang5",
+            "在|zai4",
+            "最|zui4",
+            "上面|shang4 mian4",
+            "靠近|kao4 jin4",
+            "腰|yao1"
+          ],
+          "spoken": "shi4/a5 . zhe4 ge5/yue4/wo2/lao3 ye5/zai4/yuan4 zi5/li5/shuai1/dao3/le5 , tui3/duan4/le5 , duan4/de5/di4 fang5/zai4/zui4/shang4 mian5 , kao4 jin4/yao1 .",
+          "de": "Ja. Diesen Monat ist mein Opa im Hof gestürzt und hat sich das Bein gebrochen, ganz oben, nahe der Hüfte.",
+          "lit": "Ja. Diesen Monat ist mein Opa im Hof hingefallen, das Bein ist gebrochen, die gebrochene Stelle ist ganz oben, nahe der Hüfte."
+        },
+        {
+          "id": "h6-pc10-05",
+          "who": "xinyi",
+          "zh": "他现在怎么样了？",
+          "words": [
+            "他|ta1",
+            "现在|xian4 zai4",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "ta1/xian4 zai4/zen3 me5 yang4/le5 ?",
+          "de": "Wie geht es ihm jetzt?",
+          "lit": "Wie ist er jetzt?"
+        },
+        {
+          "id": "h6-pc10-06",
+          "who": "haoran",
+          "zh": "上个星期六出院了。现在白天坐轮椅，每天做康复练习，已经能自己走十几步了。",
+          "words": [
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "出院|chu1 yuan4",
+            "了|le5",
+            "现在|xian4 zai4",
+            "白天|bai2 tian1",
+            "坐|zuo4",
+            "轮椅|lun2 yi3",
+            "每|mei3",
+            "天|tian1",
+            "做|zuo4",
+            "康复|kang1 fu4",
+            "练习|lian4 xi2",
+            "已经|yi3 jing1",
+            "能|neng2",
+            "自己|zi4 ji3",
+            "走|zou3",
+            "十|shi2",
+            "几|ji3",
+            "步|bu4",
+            "了|le5"
+          ],
+          "spoken": "shang4/ge5/xing1 qi1/liu4/chu1 yuan4/le5 . xian4 zai4/bai2 tian1/zuo4/lun2 yi3 , mei3/tian1/zuo4/kang1 fu4/lian4 xi2 , yi3 jing1/neng2/zi4 ji2/zou3/shi2/ji3/bu4/le5 .",
+          "de": "Er ist letzten Samstag entlassen worden. Tagsüber sitzt er im Rollstuhl, macht jeden Tag Reha-Übungen und schafft schon über zehn Schritte allein.",
+          "lit": "Letzten Samstag wurde er entlassen. Jetzt sitzt er tagsüber im Rollstuhl, macht jeden Tag Rehabilitationsübungen und kann schon zehn und ein paar Schritte selbst gehen."
+        },
+        {
+          "id": "h6-pc10-07",
+          "who": "xinyi",
+          "zh": "保罗，为什么老人这么容易摔倒？",
+          "words": [
+            "保罗|bao3 luo2",
+            "为什么|wei4 shen2 me5",
+            "老人|lao3 ren2",
+            "这么|zhe4 me5",
+            "容易|rong2 yi4",
+            "摔|shuai1",
+            "倒|dao3"
+          ],
+          "spoken": "bao3 luo2 , wei4 shen2 me5/lao3 ren2/zhe4 me5/rong2 yi4/shuai1/dao3 ?",
+          "de": "Paul, warum stürzen alte Menschen so leicht?",
+          "lit": "Paul, warum fallen alte Menschen so leicht hin?"
+        },
+        {
+          "id": "h6-pc10-08",
+          "who": "paul",
+          "zh": "原因很多。随着年龄增长，腿上的肌肉越来越少，平衡也越来越差。",
+          "words": [
+            "原因|yuan2 yin1",
+            "很|hen3",
+            "多|duo1",
+            "随着|sui2 zhe5",
+            "年龄|nian2 ling2",
+            "增长|zeng1 zhang3",
+            "腿|tui3",
+            "上|shang4",
+            "的|de5",
+            "肌肉|ji1 rou4",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "少|shao3",
+            "平衡|ping2 heng2",
+            "也|ye3",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "差|cha4"
+          ],
+          "spoken": "yuan2 yin1/hen3/duo1 . sui2 zhe5/nian2 ling2/zeng1 zhang3 , tui3/shang4/de5/ji1 rou4/yue4/lai2/yue4/shao3 , ping2 heng2/ye3/yue4/lai2/yue4/cha4 .",
+          "de": "Dafür gibt es viele Gründe. Mit dem Alter werden die Beinmuskeln weniger und das Gleichgewicht schlechter.",
+          "lit": "Gründe gibt es viele. Mit dem Wachsen des Alters werden die Muskeln an den Beinen immer weniger, auch das Gleichgewicht wird immer schlechter."
+        },
+        {
+          "id": "h6-pc10-09",
+          "who": "paul",
+          "zh": "此外，很多老人眼睛不好，晚上光线又暗，一不小心就摔了。",
+          "words": [
+            "此外|ci3 wai4",
+            "很|hen3",
+            "多|duo1",
+            "老人|lao3 ren2",
+            "眼睛|yan3 jing5",
+            "不|bu4",
+            "好|hao3",
+            "晚上|wan3 shang5",
+            "光线|guang1 xian4",
+            "又|you4",
+            "暗|an4",
+            "一|yi1",
+            "不|bu4",
+            "小心|xiao3 xin1",
+            "就|jiu4",
+            "摔|shuai1",
+            "了|le5"
+          ],
+          "spoken": "ci3 wai4 , hen3/duo1/lao3 ren2/yan3 jing5/bu4/hao3 , wan3 shang5/guang1 xian4/you4/an4 , yi2/bu4/xiao3 xin1/jiu4/shuai1/le5 .",
+          "de": "Außerdem sehen viele alte Menschen schlecht, und wenn abends das Licht schwach ist, stürzen sie bei der kleinsten Unachtsamkeit.",
+          "lit": "Außerdem sind die Augen vieler alter Menschen nicht gut, abends ist das Licht auch noch dunkel, einmal nicht aufgepasst, schon sind sie hingefallen."
+        },
+        {
+          "id": "h6-pc10-10",
+          "who": "haoran",
+          "zh": "我姥爷就是这样。门口的灯坏了，他偷偷站到椅子上去换。",
+          "words": [
+            "我|wo3",
+            "姥爷|lao3 ye5",
+            "就是|jiu4 shi4",
+            "这样|zhe4 yang4",
+            "门口|men2 kou3",
+            "的|de5",
+            "灯|deng1",
+            "坏|huai4",
+            "了|le5",
+            "他|ta1",
+            "偷偷|tou1 tou1",
+            "站|zhan4",
+            "到|dao4",
+            "椅子|yi3 zi5",
+            "上去|shang4 qu4",
+            "换|huan4"
+          ],
+          "spoken": "wo2/lao3 ye5/jiu4 shi4/zhe4 yang4 . men2 kou3/de5/deng1/huai4/le5 , ta1/tou1 tou1/zhan4/dao4/yi3 zi5/shang4 qu5/huan4 .",
+          "de": "Genau so war es bei meinem Opa. Die Lampe am Tor war kaputt, und er ist heimlich auf einen Stuhl gestiegen, um sie zu wechseln.",
+          "lit": "Mein Opa war genau so. Die Lampe am Eingang war kaputt, er stellte sich heimlich auf einen Stuhl, um sie zu wechseln."
+        },
+        {
+          "id": "h6-pc10-11",
+          "who": "paul",
+          "zh": "这是最危险的。我常常跟老人说：等一等没关系，千万别爬高。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "最|zui4",
+            "危险|wei1 xian3",
+            "的|de5",
+            "我|wo3",
+            "常常|chang2 chang2",
+            "跟|gen1",
+            "老人|lao3 ren2",
+            "说|shuo1",
+            "等|deng3",
+            "一|yi1",
+            "等|deng3",
+            "没关系|mei2 guan1 xi5",
+            "千万|qian1 wan4",
+            "别|bie2",
+            "爬|pa2",
+            "高|gao1"
+          ],
+          "spoken": "zhe4/shi4/zui4/wei1 xian3/de5 . wo3/chang2 chang2/gen1/lao3 ren2/shuo1 : deng3/yi4/deng3/mei2 guan1 xi5 , qian1 wan4/bie2/pa2/gao1 .",
+          "de": "Das ist das Gefährlichste. Ich sage alten Leuten oft: Warten schadet nicht, aber klettert bloß nirgendwo hinauf.",
+          "lit": "Das ist das Gefährlichste. Ich sage alten Menschen oft: Ein bisschen warten macht nichts, klettert auf keinen Fall nach oben."
+        },
+        {
+          "id": "h6-pc10-12",
+          "who": "xinyi",
+          "zh": "那在家里应该注意什么呢？",
+          "words": [
+            "那|na4",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "应该|ying1 gai1",
+            "注意|zhu4 yi4",
+            "什么|shen2 me5",
+            "呢|ne5"
+          ],
+          "spoken": "na4/zai4/jia1/li5/ying1 gai1/zhu4 yi4/shen2 me5/ne5 ?",
+          "de": "Und worauf sollte man zu Hause achten?",
+          "lit": "Worauf sollte man dann zu Hause achten?"
+        },
+        {
+          "id": "h6-pc10-13",
+          "who": "paul",
+          "zh": "灯要亮，地面不能滑，卫生间里最好有能扶的地方。尤其是晚上起来上厕所，最容易发生意外。",
+          "words": [
+            "灯|deng1",
+            "要|yao4",
+            "亮|liang4",
+            "地面|di4 mian4",
+            "不|bu4",
+            "能|neng2",
+            "滑|hua2",
+            "卫生间|wei4 sheng1 jian1",
+            "里|li3",
+            "最好|zui4 hao3",
+            "有|you3",
+            "能|neng2",
+            "扶|fu2",
+            "的|de5",
+            "地方|di4 fang5",
+            "尤其|you2 qi2",
+            "是|shi4",
+            "晚上|wan3 shang5",
+            "起来|qi3 lai2",
+            "上|shang4",
+            "厕所|ce4 suo3",
+            "最|zui4",
+            "容易|rong2 yi4",
+            "发生|fa1 sheng1",
+            "意外|yi4 wai4"
+          ],
+          "spoken": "deng1/yao4/liang4 , di4 mian4/bu4/neng2/hua2 , wei4 sheng1 jian1/li3/zui4 hao2/you3/neng2/fu2/de5/di4 fang5 . you2 qi2/shi4/wan3 shang5/qi3 lai5/shang4/ce4 suo3 , zui4/rong2 yi4/fa1 sheng1/yi4 wai4 .",
+          "de": "Das Licht muss hell sein, der Boden darf nicht rutschig sein, und im Bad sollte man sich irgendwo festhalten können. Vor allem nachts, wenn man zur Toilette aufsteht, passiert am leichtesten ein Unfall.",
+          "lit": "Die Lampen müssen hell sein, der Boden darf nicht rutschig sein, im Bad gibt es am besten eine Stelle, an der man sich festhalten kann. Besonders wenn man abends aufsteht und zur Toilette geht, geschieht am leichtesten ein Unfall."
+        },
+        {
+          "id": "h6-pc10-14",
+          "who": "xinyi",
+          "zh": "我看到一个数字：二零二五年底，中国六十岁以上的人已经有三亿多了。",
+          "words": [
+            "我|wo3",
+            "看|kan4",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "数字|shu4 zi4",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "五|wu3",
+            "年底|nian2 di3",
+            "中国|zhong1 guo2",
+            "六|liu4",
+            "十|shi2",
+            "岁|sui4",
+            "以上|yi3 shang4",
+            "的|de5",
+            "人|ren2",
+            "已经|yi3 jing1",
+            "有|you3",
+            "三|san1",
+            "亿|yi4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "wo3/kan4/dao4/yi2/ge5/shu4 zi4 : er4/ling2/er4/wu3/nian2 di3 , zhong1 guo2/liu4/shi2/sui4/yi3 shang4/de5/ren2/yi3 jing1/you3/san1/yi4/duo1/le5 .",
+          "de": "Ich habe eine Zahl gelesen: Ende 2025 gab es in China schon über 300 Millionen Menschen ab sechzig.",
+          "lit": "Ich habe eine Zahl gesehen: Ende 2025 gab es in China schon über dreihundert Millionen Menschen von sechzig Jahren und darüber."
+        },
+        {
+          "id": "h6-pc10-15",
+          "who": "haoran",
+          "zh": "这么多！差不多每四五个人里就有一个。",
+          "words": [
+            "这么|zhe4 me5",
+            "多|duo1",
+            "差不多|cha4 bu5 duo1",
+            "每|mei3",
+            "四|si4",
+            "五|wu3",
+            "个|ge4",
+            "人|ren2",
+            "里|li3",
+            "就|jiu4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "zhe4 me5/duo1 ! cha4 bu5 duo1/mei3/si4/wu3/ge5/ren2/li3/jiu4/you3/yi2/ge5 .",
+          "de": "So viele! Das ist ja fast jeder Vierte oder Fünfte.",
+          "lit": "So viele! Fast unter je vier, fünf Menschen ist einer."
+        },
+        {
+          "id": "h6-pc10-16",
+          "who": "paul",
+          "zh": "人的寿命比以前长多了，这是好事。然而，活得长，不一定活得好。",
+          "words": [
+            "人|ren2",
+            "的|de5",
+            "寿命|shou4 ming4",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "长|chang2",
+            "多|duo1",
+            "了|le5",
+            "这|zhe4",
+            "是|shi4",
+            "好|hao3",
+            "事|shi4",
+            "然而|ran2 er2",
+            "活|huo2",
+            "得|de5",
+            "长|chang2",
+            "不|bu4",
+            "一定|yi2 ding4",
+            "活|huo2",
+            "得|de5",
+            "好|hao3"
+          ],
+          "spoken": "ren2/de5/shou4 ming4/bi2/yi3 qian2/chang2/duo1/le5 , zhe4/shi4/hao3/shi4 . ran2 er2 , huo2/de5/chang2 , bu4/yi2 ding4/huo2/de5/hao3 .",
+          "de": "Die Menschen leben viel länger als früher, das ist gut. Aber lange leben heißt nicht unbedingt gut leben.",
+          "lit": "Die Lebensdauer der Menschen ist viel länger als früher, das ist eine gute Sache. Jedoch: lange leben heißt nicht unbedingt gut leben."
+        },
+        {
+          "id": "h6-pc10-17",
+          "who": "paul",
+          "zh": "很多老人有高血压、肥胖这些问题，因此保健要从年轻的时候开始。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "老人|lao3 ren2",
+            "有|you3",
+            "高|gao1",
+            "血压|xue4 ya1",
+            "肥胖|fei2 pang4",
+            "这些|zhe4 xie1",
+            "问题|wen4 ti2",
+            "因此|yin1 ci3",
+            "保健|bao3 jian4",
+            "要|yao4",
+            "从|cong2",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "开始|kai1 shi3"
+          ],
+          "spoken": "hen3/duo1/lao3 ren2/you3/gao1/xue4 ya1 , fei2 pang4/zhe4 xie1/wen4 ti2 , yin1 ci2/bao3 jian4/yao4/cong2/nian2 qing1/de5/shi2 hou5/kai1 shi3 .",
+          "de": "Viele Ältere haben Bluthochdruck oder Übergewicht, deshalb muss die Gesundheitsvorsorge schon in jungen Jahren anfangen.",
+          "lit": "Viele alte Menschen haben solche Probleme wie Bluthochdruck und Fettleibigkeit, deshalb muss Gesundheitspflege in der Jugend beginnen."
+        },
+        {
+          "id": "h6-pc10-18",
+          "who": "xinyi",
+          "zh": "保罗，你自己有什么保健的方法？",
+          "words": [
+            "保罗|bao3 luo2",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "有|you3",
+            "什么|shen2 me5",
+            "保健|bao3 jian4",
+            "的|de5",
+            "方法|fang1 fa3"
+          ],
+          "spoken": "bao3 luo2 , ni3/zi4 ji2/you3/shen2 me5/bao3 jian4/de5/fang1 fa3 ?",
+          "de": "Paul, wie hältst du selbst dich gesund?",
+          "lit": "Paul, was hast du selbst für Methoden der Gesundheitspflege?"
+        },
+        {
+          "id": "h6-pc10-19",
+          "who": "paul",
+          "zh": "我每天骑车上班，做饭少放盐，每个星期弹一次钢琴，让心情好一点儿。",
+          "words": [
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "骑|qi2",
+            "车|che1",
+            "上班|shang4 ban1",
+            "做饭|zuo4 fan4",
+            "少|shao3",
+            "放|fang4",
+            "盐|yan2",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "弹|tan2",
+            "一|yi1",
+            "次|ci4",
+            "钢琴|gang1 qin2",
+            "让|rang4",
+            "心情|xin1 qing2",
+            "好|hao3",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "wo2/mei3/tian1/qi2/che1/shang4 ban1 , zuo4 fan4/shao3/fang4/yan2 , mei3/ge5/xing1 qi1/tan2/yi2/ci4/gang1 qin2 , rang4/xin1 qing2/hao3/yi4 dian3 r5 .",
+          "de": "Ich fahre jeden Tag mit dem Rad zur Arbeit, salze beim Kochen sparsam und spiele einmal pro Woche Klavier, das hebt die Stimmung.",
+          "lit": "Ich fahre jeden Tag mit dem Rad zur Arbeit, beim Kochen tue ich wenig Salz hinein, jede Woche spiele ich einmal Klavier, damit die Stimmung ein bisschen besser wird."
+        },
+        {
+          "id": "h6-pc10-20",
+          "who": "haoran",
+          "zh": "晓雨说，从下个月开始，每天早上要我陪她去跑步。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "从|cong2",
+            "下|xia4",
+            "个|ge4",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "要|yao4",
+            "我|wo3",
+            "陪|pei2",
+            "她|ta1",
+            "去|qu4",
+            "跑步|pao3 bu4"
+          ],
+          "spoken": "xiao2 yu3/shuo1 , cong2/xia4/ge5/yue4/kai1 shi3 , mei3/tian1/zao3 shang5/yao4/wo3/pei2/ta1/qu4/pao3 bu4 .",
+          "de": "Xiaoyu sagt, ab nächstem Monat soll ich jeden Morgen mit ihr laufen gehen.",
+          "lit": "Xiaoyu sagt, ab nächstem Monat will sie, dass ich sie jeden Morgen zum Laufen begleite."
+        },
+        {
+          "id": "h6-pc10-21",
+          "who": "paul",
+          "zh": "很好，我支持晓雨！",
+          "words": [
+            "很|hen3",
+            "好|hao3",
+            "我|wo3",
+            "支持|zhi1 chi2",
+            "晓雨|xiao3 yu3"
+          ],
+          "spoken": "hen2/hao3 , wo3/zhi1 chi2/xiao2 yu3 !",
+          "de": "Sehr gut, da halte ich zu Xiaoyu!",
+          "lit": "Sehr gut, ich unterstütze Xiaoyu!"
+        },
+        {
+          "id": "h6-pc10-22",
+          "who": "xinyi",
+          "zh": "浩然，你听起来好像不太高兴啊。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "听|ting1",
+            "起来|qi3 lai2",
+            "好像|hao3 xiang4",
+            "不|bu4",
+            "太|tai4",
+            "高兴|gao1 xing4",
+            "啊|a5"
+          ],
+          "spoken": "hao4 ran2 , ni3/ting1/qi3 lai5/hao3 xiang4/bu2/tai4/gao1 xing4/a5 .",
+          "de": "Haoran, du klingst nicht gerade begeistert.",
+          "lit": "Haoran, du hörst dich an, als wärst du nicht sehr froh."
+        },
+        {
+          "id": "h6-pc10-23",
+          "who": "haoran",
+          "zh": "我只是在想：早上六点我去跑步，店里的包子谁来做？",
+          "words": [
+            "我|wo3",
+            "只是|zhi3 shi4",
+            "在|zai4",
+            "想|xiang3",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "我|wo3",
+            "去|qu4",
+            "跑步|pao3 bu4",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "谁|shei2",
+            "来|lai2",
+            "做|zuo4"
+          ],
+          "spoken": "wo2/zhi3 shi4/zai4/xiang3 : zao3 shang5/liu4/dian2/wo3/qu4/pao3 bu4 , dian4/li5/de5/bao1 zi5/shei2/lai2/zuo4 ?",
+          "de": "Ich frage mich nur: Wenn ich morgens um sechs laufen gehe, wer macht dann im Laden die Baozi?",
+          "lit": "Ich denke nur gerade: Wenn ich morgens um sechs laufen gehe, wer macht dann die Baozi im Laden?"
+        },
+        {
+          "id": "h6-pc10-24",
+          "who": "xinyi",
+          "zh": "下面我们说一说养老吧。浩然，你们家现在打算怎么办？",
+          "words": [
+            "下面|xia4 mian4",
+            "我们|wo3 men5",
+            "说|shuo1",
+            "一|yi1",
+            "说|shuo1",
+            "养老|yang3 lao3",
+            "吧|ba5",
+            "浩然|hao4 ran2",
+            "你们|ni3 men5",
+            "家|jia1",
+            "现在|xian4 zai4",
+            "打算|da3 suan4",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "xia4 mian5/wo3 men5/shuo1/yi4/shuo1/yang2 lao3/ba5 . hao4 ran2 , ni3 men5/jia1/xian4 zai4/da3 suan4/zen3 me5 ban4 ?",
+          "de": "Kommen wir zum Alter. Haoran, was hat deine Familie jetzt vor?",
+          "lit": "Als Nächstes reden wir mal über die Altersversorgung. Haoran, was plant eure Familie jetzt zu tun?"
+        },
+        {
+          "id": "h6-pc10-25",
+          "who": "haoran",
+          "zh": "舅舅想让姥爷和姥姥去养老院，姥姥说什么也不去。最后决定先在家里养老，白天请一个人来帮忙。",
+          "words": [
+            "舅舅|jiu4 jiu5",
+            "想|xiang3",
+            "让|rang4",
+            "姥爷|lao3 ye5",
+            "和|he2",
+            "姥姥|lao3 lao5",
+            "去|qu4",
+            "养老院|yang3 lao3 yuan4",
+            "姥姥|lao3 lao5",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "也|ye3",
+            "不|bu4",
+            "去|qu4",
+            "最后|zui4 hou4",
+            "决定|jue2 ding4",
+            "先|xian1",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "养老|yang3 lao3",
+            "白天|bai2 tian1",
+            "请|qing3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "来|lai2",
+            "帮忙|bang1 mang2"
+          ],
+          "spoken": "jiu4 jiu5/xiang3/rang4/lao3 ye5/he2/lao3 lao5/qu4/yang2 lao3 yuan4 , lao3 lao5/shuo1/shen2 me5/ye3/bu2/qu4 . zui4 hou4/jue2 ding4/xian1/zai4/jia1/li5/yang2 lao3 , bai2 tian1/qing3/yi2/ge5/ren2/lai2/bang1 mang2 .",
+          "de": "Mein Onkel wollte Opa und Oma ins Altersheim schicken, aber Oma will auf keinen Fall. Am Ende haben wir beschlossen, dass sie vorerst zu Hause bleiben und tagsüber jemand zum Helfen kommt.",
+          "lit": "Der Onkel wollte Opa und Oma ins Altersheim gehen lassen, Oma sagt, sie gehe um nichts in der Welt. Schließlich wurde beschlossen, zuerst zu Hause alt zu werden und tagsüber eine Person zum Helfen zu holen."
+        },
+        {
+          "id": "h6-pc10-26",
+          "who": "xinyi",
+          "zh": "以前很多人觉得，生孩子就是为了老了以后有人照顾。",
+          "words": [
+            "以前|yi3 qian2",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "觉得|jue2 de5",
+            "生|sheng1",
+            "孩子|hai2 zi5",
+            "就是|jiu4 shi4",
+            "为了|wei4 le5",
+            "老|lao3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "有|you3",
+            "人|ren2",
+            "照顾|zhao4 gu4"
+          ],
+          "spoken": "yi3 qian2/hen3/duo1/ren2/jue2 de5 , sheng1/hai2 zi5/jiu4 shi4/wei4 le5/lao3/le5/yi3 hou4/you3/ren2/zhao4 gu4 .",
+          "de": "Früher meinten viele, man bekomme Kinder, damit sich im Alter jemand um einen kümmert.",
+          "lit": "Früher fanden viele Menschen, Kinder zu bekommen sei genau dafür, dass sich jemand kümmert, wenn man alt ist."
+        },
+        {
+          "id": "h6-pc10-27",
+          "who": "paul",
+          "zh": "在德国，大部分老人不跟孩子住在一起。很多人一个人住，需要帮助的时候，就去养老院。",
+          "words": [
+            "在|zai4",
+            "德国|de2 guo2",
+            "大|da4",
+            "部分|bu4 fen5",
+            "老人|lao3 ren2",
+            "不|bu4",
+            "跟|gen1",
+            "孩子|hai2 zi5",
+            "住|zhu4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "住|zhu4",
+            "需要|xu1 yao4",
+            "帮助|bang1 zhu4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "就|jiu4",
+            "去|qu4",
+            "养老院|yang3 lao3 yuan4"
+          ],
+          "spoken": "zai4/de2 guo2 , da4/bu4 fen5/lao3 ren2/bu4/gen1/hai2 zi5/zhu4/zai4/yi4 qi3 . hen3/duo1/ren2/yi2/ge5/ren2/zhu4 , xu1 yao4/bang1 zhu4/de5/shi2 hou5 , jiu4/qu4/yang2 lao3 yuan4 .",
+          "de": "In Deutschland wohnen die meisten Älteren nicht mit ihren Kindern zusammen. Viele leben allein und gehen ins Altersheim, wenn sie Hilfe brauchen.",
+          "lit": "In Deutschland wohnen die meisten alten Menschen nicht mit den Kindern zusammen. Viele wohnen allein, und wenn sie Hilfe brauchen, gehen sie ins Altersheim."
+        },
+        {
+          "id": "h6-pc10-28",
+          "who": "paul",
+          "zh": "我爸爸妈妈也是两个人住在慕尼黑。每个星期天我都给他们打视频电话。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "也|ye3",
+            "是|shi4",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "住|zhu4",
+            "在|zai4",
+            "慕尼黑|mu4 ni2 hei1",
+            "每|mei3",
+            "个|ge4",
+            "星期天|xing1 qi1 tian1",
+            "我|wo3",
+            "都|dou1",
+            "给|gei3",
+            "他们|ta1 men5",
+            "打|da3",
+            "视频|shi4 pin2",
+            "电话|dian4 hua4"
+          ],
+          "spoken": "wo3/ba4 ba5/ma1 ma5/ye3/shi4/liang3/ge5/ren2/zhu4/zai4/mu4 ni2 hei1 . mei3/ge5/xing1 qi1 tian1/wo3/dou1/gei3/ta1 men5/da3/shi4 pin2/dian4 hua4 .",
+          "de": "Meine Eltern leben auch für sich allein in München, nur die beiden. Jeden Sonntag rufe ich sie per Video an.",
+          "lit": "Mein Vater und meine Mutter wohnen auch zu zweit in München. Jeden Sonntag mache ich mit ihnen einen Videoanruf."
+        },
+        {
+          "id": "h6-pc10-29",
+          "who": "xinyi",
+          "zh": "中国的法律里有这样一条，大家叫它“常回家看看”：不跟父母住在一起的子女，要常去看望父母。",
+          "words": [
+            "中国|zhong1 guo2",
+            "的|de5",
+            "法律|fa3 lv4",
+            "里|li3",
+            "有|you3",
+            "这样|zhe4 yang4",
+            "一|yi1",
+            "条|tiao2",
+            "大家|da4 jia1",
+            "叫|jiao4",
+            "它|ta1",
+            "常|chang2",
+            "回|hui2",
+            "家|jia1",
+            "看看|kan4 kan5",
+            "不|bu4",
+            "跟|gen1",
+            "父母|fu4 mu3",
+            "住|zhu4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "的|de5",
+            "子女|zi3 nv3",
+            "要|yao4",
+            "常|chang2",
+            "去|qu4",
+            "看望|kan4 wang4",
+            "父母|fu4 mu3"
+          ],
+          "spoken": "zhong1 guo2/de5/fa3 lv4/li2/you3/zhe4 yang4/yi4/tiao2 , da4 jia1/jiao4/ta1/chang2/hui2/jia1/kan4 kan5 : bu4/gen1/fu4 mu3/zhu4/zai4/yi4 qi3/de5/zi2 nv3 , yao4/chang2/qu4/kan4 wang4/fu4 mu3 .",
+          "de": "Im chinesischen Recht gibt es eine Vorschrift, die alle „Komm oft nach Hause“ nennen: Kinder, die nicht bei ihren Eltern wohnen, sollen sie oft besuchen.",
+          "lit": "Im Gesetz Chinas gibt es so einen Artikel, alle nennen ihn „Oft nach Hause kommen und schauen“: Kinder, die nicht mit den Eltern zusammenwohnen, sollen die Eltern oft besuchen."
+        },
+        {
+          "id": "h6-pc10-30",
+          "who": "haoran",
+          "zh": "这个我不用担心。我每个星期一都回胡同，现在下了班也常去，因为姥爷要我陪他练习走路。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "不用|bu2 yong4",
+            "担心|dan1 xin1",
+            "我|wo3",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "都|dou1",
+            "回|hui2",
+            "胡同|hu2 tong4",
+            "现在|xian4 zai4",
+            "下|xia4",
+            "了|le5",
+            "班|ban1",
+            "也|ye3",
+            "常|chang2",
+            "去|qu4",
+            "因为|yin1 wei4",
+            "姥爷|lao3 ye5",
+            "要|yao4",
+            "我|wo3",
+            "陪|pei2",
+            "他|ta1",
+            "练习|lian4 xi2",
+            "走路|zou3 lu4"
+          ],
+          "spoken": "zhe4 ge5/wo3/bu2 yong4/dan1 xin1 . wo2/mei3/ge5/xing1 qi1/yi1/dou1/hui2/hu2 tong4 , xian4 zai4/xia4/le5/ban1/ye3/chang2/qu4 , yin1 wei4/lao3 ye5/yao4/wo3/pei2/ta1/lian4 xi2/zou3 lu4 .",
+          "de": "Darüber muss ich mir keine Sorgen machen. Ich bin jeden Montag im Hutong, und im Moment gehe ich auch nach der Arbeit oft hin, weil Opa mit mir das Gehen üben will.",
+          "lit": "Darüber brauche ich mir keine Sorgen zu machen. Jeden Montag gehe ich in den Hutong zurück, jetzt gehe ich auch nach Feierabend oft hin, weil Opa will, dass ich ihn beim Gehenüben begleite."
+        },
+        {
+          "id": "h6-pc10-31",
+          "who": "paul",
+          "zh": "对于老人来说，家人的陪伴比什么药都有用。",
+          "words": [
+            "对于|dui4 yu2",
+            "老人|lao3 ren2",
+            "来|lai2",
+            "说|shuo1",
+            "家人|jia1 ren2",
+            "的|de5",
+            "陪伴|pei2 ban4",
+            "比|bi3",
+            "什么|shen2 me5",
+            "药|yao4",
+            "都|dou1",
+            "有用|you3 yong4"
+          ],
+          "spoken": "dui4 yu2/lao3 ren2/lai2/shuo1 , jia1 ren2/de5/pei2 ban4/bi3/shen2 me5/yao4/dou1/you3 yong4 .",
+          "de": "Für alte Menschen hilft die Gesellschaft der Familie mehr als jede Medizin.",
+          "lit": "Für alte Menschen ist die Begleitung der Familie nützlicher als irgendeine Arznei."
+        },
+        {
+          "id": "h6-pc10-32",
+          "who": "xinyi",
+          "zh": "还有一个变化：退休年龄也在提高。从二零二五年开始，用十五年的时间，男的从六十岁提高到六十三岁，女的也要晚几年退休。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "变化|bian4 hua4",
+            "退休|tui4 xiu1",
+            "年龄|nian2 ling2",
+            "也|ye3",
+            "在|zai4",
+            "提高|ti2 gao1",
+            "从|cong2",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "五|wu3",
+            "年|nian2",
+            "开始|kai1 shi3",
+            "用|yong4",
+            "十|shi2",
+            "五|wu3",
+            "年|nian2",
+            "的|de5",
+            "时间|shi2 jian1",
+            "男|nan2",
+            "的|de5",
+            "从|cong2",
+            "六|liu4",
+            "十|shi2",
+            "岁|sui4",
+            "提高|ti2 gao1",
+            "到|dao4",
+            "六|liu4",
+            "十|shi2",
+            "三|san1",
+            "岁|sui4",
+            "女|nv3",
+            "的|de5",
+            "也|ye3",
+            "要|yao4",
+            "晚|wan3",
+            "几|ji3",
+            "年|nian2",
+            "退休|tui4 xiu1"
+          ],
+          "spoken": "hai2/you3/yi2/ge5/bian4 hua4 : tui4 xiu1/nian2 ling2/ye3/zai4/ti2 gao1 . cong2/er4/ling2/er4/wu3/nian2/kai1 shi3 , yong4/shi2/wu3/nian2/de5/shi2 jian1 , nan2/de5/cong2/liu4/shi2/sui4/ti2 gao1/dao4/liu4/shi2/san1/sui4 , nv3/de5/ye3/yao4/wan2/ji3/nian2/tui4 xiu1 .",
+          "de": "Und noch eine Veränderung: Das Rentenalter steigt. Ab 2025 wird es über fünfzehn Jahre für Männer von sechzig auf dreiundsechzig angehoben, und auch Frauen gehen ein paar Jahre später in Rente.",
+          "lit": "Es gibt noch eine Veränderung: Das Rentenalter wird auch erhöht. Ab 2025, mit einer Zeit von fünfzehn Jahren, wird es bei Männern von sechzig auf dreiundsechzig erhöht, auch Frauen müssen ein paar Jahre später in Rente gehen."
+        },
+        {
+          "id": "h6-pc10-33",
+          "who": "xinyi",
+          "zh": "最后一个问题：保罗，怎么才能活到一百岁？",
+          "words": [
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "保罗|bao3 luo2",
+            "怎么|zen3 me5",
+            "才|cai2",
+            "能|neng2",
+            "活|huo2",
+            "到|dao4",
+            "一|yi1",
+            "百|bai3",
+            "岁|sui4"
+          ],
+          "spoken": "zui4 hou4/yi2/ge5/wen4 ti2 : bao3 luo2 , zen3 me5/cai2/neng2/huo2/dao4/yi4/bai3/sui4 ?",
+          "de": "Letzte Frage: Paul, wie wird man hundert?",
+          "lit": "Eine letzte Frage: Paul, wie kann man hundert Jahre alt werden?"
+        },
+        {
+          "id": "h6-pc10-34",
+          "who": "paul",
+          "zh": "我的回答很简单：多走路，少生气，每天晚上睡够七个小时。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "回答|hui2 da2",
+            "很|hen3",
+            "简单|jian3 dan1",
+            "多|duo1",
+            "走路|zou3 lu4",
+            "少|shao3",
+            "生气|sheng1 qi4",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "睡|shui4",
+            "够|gou4",
+            "七|qi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "wo3/de5/hui2 da2/hen2/jian3 dan1 : duo1/zou3 lu4 , shao3/sheng1 qi4 , mei3/tian1/wan3 shang5/shui4/gou4/qi1/ge5/xiao3 shi2 .",
+          "de": "Meine Antwort ist ganz einfach: viel gehen, wenig ärgern und jede Nacht sieben Stunden schlafen.",
+          "lit": "Meine Antwort ist sehr einfach: viel zu Fuß gehen, wenig ärgern, jeden Abend genug schlafen, sieben Stunden."
+        },
+        {
+          "id": "h6-pc10-35",
+          "who": "xinyi",
+          "zh": "睡够七个小时？浩然，我听说你在医院的椅子上睡觉的时候，整个病房都没睡好。",
+          "words": [
+            "睡|shui4",
+            "够|gou4",
+            "七|qi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "的|de5",
+            "椅子|yi3 zi5",
+            "上|shang4",
+            "睡觉|shui4 jiao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "整个|zheng3 ge4",
+            "病房|bing4 fang2",
+            "都|dou1",
+            "没|mei2",
+            "睡|shui4",
+            "好|hao3"
+          ],
+          "spoken": "shui4/gou4/qi1/ge5/xiao3 shi2 ? hao4 ran2 , wo3/ting1 shuo1/ni3/zai4/yi1 yuan4/de5/yi3 zi5/shang5/shui4 jiao4/de5/shi2 hou5 , zheng3 ge4/bing4 fang2/dou1/mei2/shui4/hao3 .",
+          "de": "Sieben Stunden schlafen? Haoran, ich habe gehört, als du im Krankenhaus auf dem Stuhl geschlafen hast, hat das ganze Zimmer schlecht geschlafen.",
+          "lit": "Sieben Stunden genug schlafen? Haoran, ich habe gehört, als du im Krankenhaus auf dem Stuhl geschlafen hast, hat das ganze Krankenzimmer nicht gut geschlafen."
+        },
+        {
+          "id": "h6-pc10-36",
+          "who": "haoran",
+          "zh": "不是整个病房！姥爷就睡得很好。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "整个|zheng3 ge4",
+            "病房|bing4 fang2",
+            "姥爷|lao3 ye5",
+            "就|jiu4",
+            "睡|shui4",
+            "得|de5",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "bu2/shi4/zheng3 ge4/bing4 fang2 ! lao3 ye5/jiu4/shui4/de5/hen2/hao3 .",
+          "de": "Nicht das ganze Zimmer! Opa hat prima geschlafen.",
+          "lit": "Nicht das ganze Krankenzimmer! Opa hat gerade sehr gut geschlafen."
+        },
+        {
+          "id": "h6-pc10-37",
+          "who": "paul",
+          "zh": "那是因为他耳朵不好。好了，祝姥爷早一点儿康复，十月在婚礼上自己走进院子！",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "他|ta1",
+            "耳朵|er3 duo5",
+            "不|bu4",
+            "好|hao3",
+            "好|hao3",
+            "了|le5",
+            "祝|zhu4",
+            "姥爷|lao3 ye5",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "康复|kang1 fu4",
+            "十|shi2",
+            "月|yue4",
+            "在|zai4",
+            "婚礼|hun1 li3",
+            "上|shang4",
+            "自己|zi4 ji3",
+            "走|zou3",
+            "进|jin4",
+            "院子|yuan4 zi5"
+          ],
+          "spoken": "na4/shi4/yin1 wei4/ta1/er3 duo5/bu4/hao3 . hao3/le5 , zhu4/lao3 ye5/zao3/yi4 dian3 r5/kang1 fu4 , shi2/yue4/zai4/hun1 li3/shang4/zi4 ji2/zou3/jin4/yuan4 zi5 !",
+          "de": "Das liegt an seinen Ohren. Also dann: Gute Besserung für Opa, und im Oktober bei der Hochzeit soll er selbst in den Hof spazieren!",
+          "lit": "Das ist, weil seine Ohren nicht gut sind. Gut, ich wünsche Opa, dass er bald genest und im Oktober bei der Hochzeit selbst in den Hof geht!"
+        },
+        {
+          "id": "h6-pc10-38",
+          "who": "xinyi",
+          "zh": "谢谢保罗！我们下期再见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "保罗|bao3 luo2",
+            "我们|wo3 men5",
+            "下|xia4",
+            "期|qi1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "xie4 xie5/bao3 luo2 ! wo3 men5/xia4/qi1/zai4 jian4 !",
+          "de": "Danke, Paul! Bis zur nächsten Folge!",
+          "lit": "Danke, Paul! Wir sehen uns nächste Folge wieder!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-pc10-05",
+          "at": "h6-pc10-06",
+          "q": {
+            "id": "h6-pc10-q1",
+            "zh": "姥爷现在怎么样了？",
+            "words": [
+              "姥爷|lao3 ye5",
+              "现在|xian4 zai4",
+              "怎么样|zen3 me5 yang4",
+              "了|le5"
+            ],
+            "spoken": "lao3 ye5/xian4 zai4/zen3 me5 yang4/le5 ?",
+            "de": "Wie geht es Opa jetzt?"
+          },
+          "options": [
+            {
+              "id": "h6-pc10-q1a",
+              "zh": "已经出院了，每天做康复练习。",
+              "words": [
+                "已经|yi3 jing1",
+                "出院|chu1 yuan4",
+                "了|le5",
+                "每|mei3",
+                "天|tian1",
+                "做|zuo4",
+                "康复|kang1 fu4",
+                "练习|lian4 xi2"
+              ],
+              "spoken": "yi3 jing1/chu1 yuan4/le5 , mei3/tian1/zuo4/kang1 fu4/lian4 xi2 .",
+              "de": "Er ist entlassen und macht jeden Tag Reha-Übungen."
+            },
+            {
+              "id": "h6-pc10-q1b",
+              "zh": "还在医院里，不能下床。",
+              "words": [
+                "还|hai2",
+                "在|zai4",
+                "医院|yi1 yuan4",
+                "里|li3",
+                "不|bu4",
+                "能|neng2",
+                "下|xia4",
+                "床|chuang2"
+              ],
+              "spoken": "hai2/zai4/yi1 yuan4/li5 , bu4/neng2/xia4/chuang2 .",
+              "de": "Er liegt noch im Krankenhaus und darf nicht aufstehen."
+            },
+            {
+              "id": "h6-pc10-q1c",
+              "zh": "已经能自己去跑步了。",
+              "words": [
+                "已经|yi3 jing1",
+                "能|neng2",
+                "自己|zi4 ji3",
+                "去|qu4",
+                "跑步|pao3 bu4",
+                "了|le5"
+              ],
+              "spoken": "yi3 jing1/neng2/zi4 ji3/qu4/pao3 bu4/le5 .",
+              "de": "Er kann schon allein joggen gehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum stürzen alte Menschen laut Paul leicht?",
+          "options": [
+            "Die Beinmuskeln werden weniger und das Gleichgewicht schlechter.",
+            "Sie nehmen zu viele Medikamente.",
+            "Sie tragen die falschen Schuhe."
+          ],
+          "answer": 0,
+          "at": "h6-pc10-08"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc10-10"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc10-12",
+          "at": "h6-pc10-13",
+          "q": {
+            "id": "h6-pc10-q2",
+            "zh": "保罗觉得家里要注意什么？",
+            "words": [
+              "保罗|bao3 luo2",
+              "觉得|jue2 de5",
+              "家|jia1",
+              "里|li3",
+              "要|yao4",
+              "注意|zhu4 yi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bao3 luo2/jue2 de5/jia1/li5/yao4/zhu4 yi4/shen2 me5 ?",
+            "de": "Worauf sollte man laut Paul zu Hause achten?"
+          },
+          "options": [
+            {
+              "id": "h6-pc10-q2a",
+              "zh": "灯要亮，地面不能滑。",
+              "words": [
+                "灯|deng1",
+                "要|yao4",
+                "亮|liang4",
+                "地面|di4 mian4",
+                "不|bu4",
+                "能|neng2",
+                "滑|hua2"
+              ],
+              "spoken": "deng1/yao4/liang4 , di4 mian4/bu4/neng2/hua2 .",
+              "de": "Helles Licht, kein rutschiger Boden."
+            },
+            {
+              "id": "h6-pc10-q2b",
+              "zh": "门要关好，窗户要常开。",
+              "words": [
+                "门|men2",
+                "要|yao4",
+                "关|guan1",
+                "好|hao3",
+                "窗户|chuang1 hu5",
+                "要|yao4",
+                "常|chang2",
+                "开|kai1"
+              ],
+              "spoken": "men2/yao4/guan1/hao3 , chuang1 hu5/yao4/chang2/kai1 .",
+              "de": "Die Tür gut schließen, das Fenster oft öffnen."
+            },
+            {
+              "id": "h6-pc10-q2c",
+              "zh": "家里不能放椅子。",
+              "words": [
+                "家|jia1",
+                "里|li3",
+                "不|bu4",
+                "能|neng2",
+                "放|fang4",
+                "椅子|yi3 zi5"
+              ],
+              "spoken": "jia1/li5/bu4/neng2/fang4/yi3 zi5 .",
+              "de": "Zu Hause darf kein Stuhl stehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Menschen in China sind sechzig oder älter?",
+          "options": [
+            "Fast jeder Vierte oder Fünfte.",
+            "Jeder Zehnte.",
+            "Fast die Hälfte."
+          ],
+          "answer": 0,
+          "at": "h6-pc10-15"
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc10-16",
+          "gap": 2,
+          "wrong": [
+            "残疾|can2 ji2",
+            "轮椅|lun2 yi3"
+          ]
+        },
+        {
+          "q": "Was tut Paul für seine Gesundheit?",
+          "options": [
+            "Er fährt Rad, salzt sparsam und spielt Klavier.",
+            "Er läuft jeden Morgen um sechs.",
+            "Er geht jeden Tag schwimmen."
+          ],
+          "answer": 0,
+          "at": "h6-pc10-19"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc10-20",
+          "at": "h6-pc10-23",
+          "q": {
+            "id": "h6-pc10-q3",
+            "zh": "浩然为什么好像不太高兴？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "好像|hao3 xiang4",
+              "不|bu4",
+              "太|tai4",
+              "高兴|gao1 xing4"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/hao3 xiang4/bu2/tai4/gao1 xing4 ?",
+            "de": "Warum wirkt Haoran nicht begeistert?"
+          },
+          "options": [
+            {
+              "id": "h6-pc10-q3a",
+              "zh": "他早上去跑步，店里的包子就没人做了。",
+              "words": [
+                "他|ta1",
+                "早上|zao3 shang5",
+                "去|qu4",
+                "跑步|pao3 bu4",
+                "店|dian4",
+                "里|li3",
+                "的|de5",
+                "包子|bao1 zi5",
+                "就|jiu4",
+                "没|mei2",
+                "人|ren2",
+                "做|zuo4",
+                "了|le5"
+              ],
+              "spoken": "ta1/zao3 shang5/qu4/pao3 bu4 , dian4/li5/de5/bao1 zi5/jiu4/mei2/ren2/zuo4/le5 .",
+              "de": "Wenn er morgens läuft, macht niemand im Laden die Baozi."
+            },
+            {
+              "id": "h6-pc10-q3b",
+              "zh": "他觉得跑步对身体不好。",
+              "words": [
+                "他|ta1",
+                "觉得|jue2 de5",
+                "跑步|pao3 bu4",
+                "对|dui4",
+                "身体|shen1 ti3",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "ta1/jue2 de5/pao3 bu4/dui4/shen1 ti3/bu4/hao3 .",
+              "de": "Er hält Laufen für ungesund."
+            },
+            {
+              "id": "h6-pc10-q3c",
+              "zh": "晓雨不想跟他一起跑步。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "不|bu4",
+                "想|xiang3",
+                "跟|gen1",
+                "他|ta1",
+                "一起|yi4 qi3",
+                "跑步|pao3 bu4"
+              ],
+              "spoken": "xiao2 yu3/bu4/xiang3/gen1/ta1/yi4 qi2/pao3 bu4 .",
+              "de": "Xiaoyu will nicht mit ihm laufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie hält Paul Kontakt zu seinen Eltern?",
+          "options": [
+            "Er ruft sie jeden Sonntag per Video an.",
+            "Er besucht sie jeden Monat.",
+            "Sie wohnen bei ihm in Peking."
+          ],
+          "answer": 0,
+          "at": "h6-pc10-28"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc10-29",
+          "at": "h6-pc10-31",
+          "q": {
+            "id": "h6-pc10-q4",
+            "zh": "保罗觉得，对老人来说什么最有用？",
+            "words": [
+              "保罗|bao3 luo2",
+              "觉得|jue2 de5",
+              "对|dui4",
+              "老人|lao3 ren2",
+              "来|lai2",
+              "说|shuo1",
+              "什么|shen2 me5",
+              "最|zui4",
+              "有用|you3 yong4"
+            ],
+            "spoken": "bao3 luo2/jue2 de5 , dui4/lao3 ren2/lai2/shuo1/shen2 me5/zui4/you3 yong4 ?",
+            "de": "Was hilft alten Menschen laut Paul am meisten?"
+          },
+          "options": [
+            {
+              "id": "h6-pc10-q4a",
+              "zh": "家人的陪伴。",
+              "words": [
+                "家人|jia1 ren2",
+                "的|de5",
+                "陪伴|pei2 ban4"
+              ],
+              "spoken": "jia1 ren2/de5/pei2 ban4 .",
+              "de": "Die Gesellschaft der Familie."
+            },
+            {
+              "id": "h6-pc10-q4b",
+              "zh": "好的养老院。",
+              "words": [
+                "好|hao3",
+                "的|de5",
+                "养老院|yang3 lao3 yuan4"
+              ],
+              "spoken": "hao3/de5/yang2 lao3 yuan4 .",
+              "de": "Ein gutes Altersheim."
+            },
+            {
+              "id": "h6-pc10-q4c",
+              "zh": "很贵的药。",
+              "words": [
+                "很|hen3",
+                "贵|gui4",
+                "的|de5",
+                "药|yao4"
+              ],
+              "spoken": "hen3/gui4/de5/yao4 .",
+              "de": "Teure Medizin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc10-09",
+            "h6-pc10-17",
+            "h6-pc10-26",
+            "h6-pc10-32"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "寿命|shou4 ming4",
+            "养老|yang3 lao3",
+            "康复|kang1 fu4",
+            "保健|bao3 jian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
