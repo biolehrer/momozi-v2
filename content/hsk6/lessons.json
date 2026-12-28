@@ -10023,6 +10023,1472 @@
           "after": "h6-st43"
         }
       ]
+    },
+    {
+      "id": "h6-u08",
+      "title": "Das Angebot",
+      "icon": "signboard",
+      "goal": "Du lernst, über Firmen, Marken, Börse, Geld und Verträge zu sprechen, Zahlen und Anteile zu vergleichen und zwischen Möglichkeiten zu wählen.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h6-l36",
+          "title": "Besuch von gegenüber",
+          "goal": "Du kannst über Konzerne, Börsengänge und Übernahmen sprechen und mit 至于 zu einem neuen Punkt überleiten.",
+          "scene": "Ein Manager der Kette 大福 kommt in den Laden: Der Konzern will Haorans Marke kaufen.",
+          "kind": "neu",
+          "words": [
+            "集团|ji2 tuan2",
+            "庞大|pang2 da4",
+            "上市|shang4 shi4",
+            "收购|shou1 gou4",
+            "商标|shang1 biao1",
+            "至于|zhi4 yu2",
+            "主导|zhu3 dao3",
+            "占据|zhan4 ju4",
+            "渠道|qu2 dao4",
+            "潜力|qian2 li4",
+            "看好|kan4 hao3"
+          ],
+          "grammar": [
+            "h6-g141"
+          ],
+          "sentences": [
+            "h6-l36-s01",
+            "h6-l36-s02",
+            "h6-l36-s03",
+            "h6-l36-s04",
+            "h6-l36-s05",
+            "h6-l36-s08",
+            "h6-l36-s09",
+            "h6-l36-s10",
+            "h6-l36-s11",
+            "h6-l36-s12",
+            "h6-l36-s17",
+            "h6-l36-s18",
+            "h6-l36-s19",
+            "h6-l36-s20",
+            "h6-l36-s23",
+            "h6-l36-s24",
+            "h6-l36-s25",
+            "h6-l36-s26",
+            "h6-l36-s27",
+            "h6-l36-s31",
+            "h6-l36-s32",
+            "h6-l36-s33",
+            "h6-l36-s34",
+            "h6-l36-s37",
+            "h6-l36-s38",
+            "h6-l36-s39",
+            "h6-l36-s40",
+            "h6-l36-s41",
+            "h6-l36-s42"
+          ],
+          "practice": [
+            "h6-l36-s06",
+            "h6-l36-s07",
+            "h6-l36-s13",
+            "h6-l36-s14",
+            "h6-l36-s15",
+            "h6-l36-s16",
+            "h6-l36-s21",
+            "h6-l36-s22",
+            "h6-l36-s28",
+            "h6-l36-s29",
+            "h6-l36-s30",
+            "h6-l36-s35",
+            "h6-l36-s36",
+            "h6-l36-s43",
+            "h6-l36-s44"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l36-b01",
+            "h6-l36-b02",
+            "h6-l36-b03",
+            "h6-l36-b04",
+            "h6-l36-b05",
+            "h6-l36-b10",
+            "h6-l36-b11",
+            "h6-l36-b15",
+            "h6-l36-b16",
+            "h6-l36-b08",
+            "h6-l36-b21",
+            "h6-l36-b22",
+            "h6-l36-b23",
+            "h6-l36-b24",
+            "h6-l36-b06",
+            "h6-l36-b07",
+            "h6-l36-b09",
+            "h6-l36-b12",
+            "h6-l36-b26",
+            "h6-l36-b27"
+          ],
+          "write": [
+            "商标|shang1 biao1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l36-s09",
+              "gap": 3,
+              "wrong": [
+                "上市|shang4 shi4",
+                "商标|shang1 biao1"
+              ]
+            },
+            {
+              "s": "h6-l36-s31",
+              "gap": 9,
+              "wrong": [
+                "渠道|qu2 dao4",
+                "商标|shang1 biao1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "集团|ji2 tuan2",
+                "庞大|pang2 da4"
+              ],
+              "sentences": [
+                "h6-l36-s01",
+                "h6-l36-s02",
+                "h6-l36-s03",
+                "h6-l36-s04",
+                "h6-l36-s05"
+              ],
+              "practice": [
+                "h6-l36-s06",
+                "h6-l36-s07"
+              ],
+              "fresh": [
+                "h6-l36-b01",
+                "h6-l36-b02",
+                "h6-l36-b03",
+                "h6-l36-b04",
+                "h6-l36-b05"
+              ]
+            },
+            {
+              "words": [
+                "上市|shang4 shi4",
+                "收购|shou1 gou4",
+                "商标|shang1 biao1"
+              ],
+              "sentences": [
+                "h6-l36-s08",
+                "h6-l36-s09",
+                "h6-l36-s10",
+                "h6-l36-s11",
+                "h6-l36-s12"
+              ],
+              "practice": [
+                "h6-l36-s13",
+                "h6-l36-s14",
+                "h6-l36-s15",
+                "h6-l36-s16"
+              ]
+            },
+            {
+              "words": [
+                "至于|zhi4 yu2"
+              ],
+              "grammar": [
+                "h6-g141"
+              ],
+              "sentences": [
+                "h6-l36-s17",
+                "h6-l36-s18",
+                "h6-l36-s19",
+                "h6-l36-s20"
+              ],
+              "practice": [
+                "h6-l36-s21",
+                "h6-l36-s22"
+              ],
+              "fresh": [
+                "h6-l36-b10",
+                "h6-l36-b11"
+              ]
+            },
+            {
+              "words": [
+                "主导|zhu3 dao3",
+                "占据|zhan4 ju4",
+                "渠道|qu2 dao4"
+              ],
+              "sentences": [
+                "h6-l36-s23",
+                "h6-l36-s24",
+                "h6-l36-s25",
+                "h6-l36-s26",
+                "h6-l36-s27"
+              ],
+              "practice": [
+                "h6-l36-s28",
+                "h6-l36-s29",
+                "h6-l36-s30"
+              ],
+              "fresh": [
+                "h6-l36-b15",
+                "h6-l36-b16"
+              ]
+            },
+            {
+              "words": [
+                "潜力|qian2 li4",
+                "看好|kan4 hao3"
+              ],
+              "sentences": [
+                "h6-l36-s31",
+                "h6-l36-s32",
+                "h6-l36-s33",
+                "h6-l36-s34"
+              ],
+              "practice": [
+                "h6-l36-s35",
+                "h6-l36-s36"
+              ],
+              "fresh": [
+                "h6-l36-b08",
+                "h6-l36-b21",
+                "h6-l36-b22",
+                "h6-l36-b23",
+                "h6-l36-b24"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l36-s37",
+                "h6-l36-s38",
+                "h6-l36-s39",
+                "h6-l36-s40",
+                "h6-l36-s41",
+                "h6-l36-s42"
+              ],
+              "practice": [
+                "h6-l36-s43",
+                "h6-l36-s44"
+              ],
+              "fresh": [
+                "h6-l36-b06",
+                "h6-l36-b07",
+                "h6-l36-b09",
+                "h6-l36-b12",
+                "h6-l36-b26",
+                "h6-l36-b27"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l37",
+          "title": "Xiaoyu rechnet",
+          "goal": "Du kannst über Vermögen, Gewinn, Verlust und Anteile sprechen und mit 要么 … 要么 … zwei Wege nennen.",
+          "scene": "Xiaoyu rechnet nach, was der Laden wert ist, und liest den Bericht der Kette.",
+          "kind": "neu",
+          "words": [
+            "资产|zi1 chan3",
+            "收益|shou1 yi4",
+            "占比|zhan4 bi3",
+            "百分点|bai3 fen1 dian3",
+            "人均|ren2 jun1",
+            "要么|yao4 me5",
+            "亏损|kui1 sun3",
+            "比重|bi3 zhong4",
+            "倍增|bei4 zeng1",
+            "幅度|fu2 du4",
+            "大幅|da4 fu2"
+          ],
+          "grammar": [
+            "h6-g140"
+          ],
+          "sentences": [
+            "h6-l37-s01",
+            "h6-l37-s02",
+            "h6-l37-s03",
+            "h6-l37-s04",
+            "h6-l37-s05",
+            "h6-l37-s06",
+            "h6-l37-s07",
+            "h6-l37-s10",
+            "h6-l37-s11",
+            "h6-l37-s12",
+            "h6-l37-s13",
+            "h6-l37-s14",
+            "h6-l37-s15",
+            "h6-l37-s19",
+            "h6-l37-s20",
+            "h6-l37-s21",
+            "h6-l37-s22",
+            "h6-l37-s23",
+            "h6-l37-s26",
+            "h6-l37-s27",
+            "h6-l37-s28",
+            "h6-l37-s29",
+            "h6-l37-s30",
+            "h6-l37-s31",
+            "h6-l37-s35",
+            "h6-l37-s36",
+            "h6-l37-s37",
+            "h6-l37-s38",
+            "h6-l37-s39",
+            "h6-l37-s42",
+            "h6-l37-s43",
+            "h6-l37-s44",
+            "h6-l37-s45",
+            "h6-l37-s46",
+            "h6-l37-s47"
+          ],
+          "practice": [
+            "h6-l37-s08",
+            "h6-l37-s09",
+            "h6-l37-s16",
+            "h6-l37-s17",
+            "h6-l37-s18",
+            "h6-l37-s24",
+            "h6-l37-s25",
+            "h6-l37-s32",
+            "h6-l37-s33",
+            "h6-l37-s34",
+            "h6-l37-s40",
+            "h6-l37-s41",
+            "h6-l37-s48",
+            "h6-l37-s49",
+            "h6-l37-s50"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l37-b09",
+            "h6-l37-b14",
+            "h6-l37-b02",
+            "h6-l37-b07",
+            "h6-l37-b16",
+            "h6-l37-b25",
+            "h6-l37-b27",
+            "h6-l37-b01",
+            "h6-l37-b17",
+            "h6-l37-b18",
+            "h6-l37-b30"
+          ],
+          "write": [
+            "资产|zi1 chan3"
+          ],
+          "drills": [
+            {
+              "s": "h6-l37-s06",
+              "gap": 6,
+              "wrong": [
+                "资产|zi1 chan3",
+                "商标|shang1 biao1"
+              ]
+            },
+            {
+              "s": "h6-l37-s28",
+              "gap": 13,
+              "wrong": [
+                "收益|shou1 yi4",
+                "倍增|bei4 zeng1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "资产|zi1 chan3",
+                "收益|shou1 yi4"
+              ],
+              "sentences": [
+                "h6-l37-s01",
+                "h6-l37-s02",
+                "h6-l37-s03",
+                "h6-l37-s04",
+                "h6-l37-s05",
+                "h6-l37-s06",
+                "h6-l37-s07"
+              ],
+              "practice": [
+                "h6-l37-s08",
+                "h6-l37-s09"
+              ]
+            },
+            {
+              "words": [
+                "占比|zhan4 bi3",
+                "百分点|bai3 fen1 dian3",
+                "人均|ren2 jun1"
+              ],
+              "sentences": [
+                "h6-l37-s10",
+                "h6-l37-s11",
+                "h6-l37-s12",
+                "h6-l37-s13",
+                "h6-l37-s14",
+                "h6-l37-s15"
+              ],
+              "practice": [
+                "h6-l37-s16",
+                "h6-l37-s17",
+                "h6-l37-s18"
+              ]
+            },
+            {
+              "words": [
+                "要么|yao4 me5"
+              ],
+              "grammar": [
+                "h6-g140"
+              ],
+              "sentences": [
+                "h6-l37-s19",
+                "h6-l37-s20",
+                "h6-l37-s21",
+                "h6-l37-s22",
+                "h6-l37-s23"
+              ],
+              "practice": [
+                "h6-l37-s24",
+                "h6-l37-s25"
+              ],
+              "fresh": [
+                "h6-l37-b09",
+                "h6-l37-b14"
+              ]
+            },
+            {
+              "words": [
+                "亏损|kui1 sun3",
+                "比重|bi3 zhong4",
+                "倍增|bei4 zeng1"
+              ],
+              "sentences": [
+                "h6-l37-s26",
+                "h6-l37-s27",
+                "h6-l37-s28",
+                "h6-l37-s29",
+                "h6-l37-s30",
+                "h6-l37-s31"
+              ],
+              "practice": [
+                "h6-l37-s32",
+                "h6-l37-s33",
+                "h6-l37-s34"
+              ]
+            },
+            {
+              "words": [
+                "幅度|fu2 du4",
+                "大幅|da4 fu2"
+              ],
+              "sentences": [
+                "h6-l37-s35",
+                "h6-l37-s36",
+                "h6-l37-s37",
+                "h6-l37-s38",
+                "h6-l37-s39"
+              ],
+              "practice": [
+                "h6-l37-s40",
+                "h6-l37-s41"
+              ],
+              "fresh": [
+                "h6-l37-b02",
+                "h6-l37-b07",
+                "h6-l37-b16",
+                "h6-l37-b25",
+                "h6-l37-b27"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l37-s42",
+                "h6-l37-s43",
+                "h6-l37-s44",
+                "h6-l37-s45",
+                "h6-l37-s46",
+                "h6-l37-s47"
+              ],
+              "practice": [
+                "h6-l37-s48",
+                "h6-l37-s49",
+                "h6-l37-s50"
+              ],
+              "fresh": [
+                "h6-l37-b01",
+                "h6-l37-b17",
+                "h6-l37-b18",
+                "h6-l37-b30"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-cv08",
+          "title": "Was ist ein Fenster wert?",
+          "goal": "Du spielst Lena, fragst nach, was das Angebot von Dafu wirklich bedeutet, und hilfst Haoran beim Nachdenken.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l38",
+          "title": "Onkel und die Börse",
+          "goal": "Du kannst über Aktien, Börse, Geldanlage und Krisen sprechen und sagen, was echter Reichtum ist.",
+          "scene": "Mittagessen im Hofhaus: Der Onkel handelt mit Aktien und rät, das Geld anzulegen.",
+          "kind": "neu",
+          "words": [
+            "股票|gu3 piao4",
+            "股市|gu3 shi4",
+            "炒股|chao3 gu3",
+            "跌|die1",
+            "持有|chi2 you3",
+            "投资|tou2 zi1",
+            "金融|jin1 rong2",
+            "危机|wei1 ji1",
+            "货币|huo4 bi4",
+            "财富|cai2 fu4",
+            "金钱|jin1 qian2"
+          ],
+          "extra": [
+            "老字号|lao3 zi4 hao4"
+          ],
+          "grammar": [
+            "h6-g149"
+          ],
+          "sentences": [
+            "h6-l38-s01",
+            "h6-l38-s02",
+            "h6-l38-s03",
+            "h6-l38-s04",
+            "h6-l38-s05",
+            "h6-l38-s06",
+            "h6-l38-s10",
+            "h6-l38-s11",
+            "h6-l38-s12",
+            "h6-l38-s13",
+            "h6-l38-s14",
+            "h6-l38-s15",
+            "h6-l38-s19",
+            "h6-l38-s20",
+            "h6-l38-s21",
+            "h6-l38-s22",
+            "h6-l38-s23",
+            "h6-l38-s24",
+            "h6-l38-s28",
+            "h6-l38-s29",
+            "h6-l38-s30",
+            "h6-l38-s31",
+            "h6-l38-s32",
+            "h6-l38-s33",
+            "h6-l38-s34",
+            "h6-l38-s37",
+            "h6-l38-s38",
+            "h6-l38-s39",
+            "h6-l38-s40",
+            "h6-l38-s41",
+            "h6-l38-s42"
+          ],
+          "practice": [
+            "h6-l38-s07",
+            "h6-l38-s08",
+            "h6-l38-s09",
+            "h6-l38-s16",
+            "h6-l38-s17",
+            "h6-l38-s18",
+            "h6-l38-s25",
+            "h6-l38-s26",
+            "h6-l38-s27",
+            "h6-l38-s35",
+            "h6-l38-s36",
+            "h6-l38-s43",
+            "h6-l38-s44",
+            "h6-l38-s45"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l38-b01",
+            "h6-l38-b02",
+            "h6-l38-b03",
+            "h6-l38-b04",
+            "h6-l38-b05",
+            "h6-l38-b06",
+            "h6-l38-b07",
+            "h6-l38-b08",
+            "h6-l38-b09",
+            "h6-l38-b10",
+            "h6-l38-b13",
+            "h6-l38-b16",
+            "h6-l38-b17",
+            "h6-l38-b18",
+            "h6-l38-b19",
+            "h6-l38-b20",
+            "h6-l38-b21",
+            "h6-l38-b22",
+            "h6-l38-b23",
+            "h6-l38-b24",
+            "h6-l38-b25",
+            "h6-l38-b26",
+            "h6-l38-b27",
+            "h6-l38-b28",
+            "h6-l38-b29",
+            "h6-l38-b30",
+            "h6-l38-b31"
+          ],
+          "write": [
+            "股票|gu3 piao4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l38-s11",
+              "gap": 8,
+              "wrong": [
+                "投资|tou2 zi1",
+                "炒股|chao3 gu3"
+              ]
+            },
+            {
+              "s": "h6-l38-s23",
+              "gap": 8,
+              "wrong": [
+                "金融|jin1 rong2",
+                "危机|wei1 ji1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "股票|gu3 piao4",
+                "股市|gu3 shi4",
+                "炒股|chao3 gu3"
+              ],
+              "sentences": [
+                "h6-l38-s01",
+                "h6-l38-s02",
+                "h6-l38-s03",
+                "h6-l38-s04",
+                "h6-l38-s05",
+                "h6-l38-s06"
+              ],
+              "practice": [
+                "h6-l38-s07",
+                "h6-l38-s08",
+                "h6-l38-s09"
+              ]
+            },
+            {
+              "words": [
+                "跌|die1",
+                "持有|chi2 you3",
+                "投资|tou2 zi1"
+              ],
+              "sentences": [
+                "h6-l38-s10",
+                "h6-l38-s11",
+                "h6-l38-s12",
+                "h6-l38-s13",
+                "h6-l38-s14",
+                "h6-l38-s15"
+              ],
+              "practice": [
+                "h6-l38-s16",
+                "h6-l38-s17",
+                "h6-l38-s18"
+              ]
+            },
+            {
+              "words": [
+                "金融|jin1 rong2",
+                "危机|wei1 ji1",
+                "货币|huo4 bi4"
+              ],
+              "sentences": [
+                "h6-l38-s19",
+                "h6-l38-s20",
+                "h6-l38-s21",
+                "h6-l38-s22",
+                "h6-l38-s23",
+                "h6-l38-s24"
+              ],
+              "practice": [
+                "h6-l38-s25",
+                "h6-l38-s26",
+                "h6-l38-s27"
+              ]
+            },
+            {
+              "words": [
+                "财富|cai2 fu4",
+                "金钱|jin1 qian2"
+              ],
+              "extra": [
+                "老字号|lao3 zi4 hao4"
+              ],
+              "grammar": [
+                "h6-g149"
+              ],
+              "sentences": [
+                "h6-l38-s28",
+                "h6-l38-s29",
+                "h6-l38-s30",
+                "h6-l38-s31",
+                "h6-l38-s32",
+                "h6-l38-s33",
+                "h6-l38-s34"
+              ],
+              "practice": [
+                "h6-l38-s35",
+                "h6-l38-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l38-s37",
+                "h6-l38-s38",
+                "h6-l38-s39",
+                "h6-l38-s40",
+                "h6-l38-s41"
+              ],
+              "fresh": [
+                "h6-l38-b01",
+                "h6-l38-b02",
+                "h6-l38-b03",
+                "h6-l38-b04",
+                "h6-l38-b05",
+                "h6-l38-b06",
+                "h6-l38-b07",
+                "h6-l38-b08",
+                "h6-l38-b09",
+                "h6-l38-b10",
+                "h6-l38-b13",
+                "h6-l38-b16"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l38-s42"
+              ],
+              "practice": [
+                "h6-l38-s43",
+                "h6-l38-s44",
+                "h6-l38-s45"
+              ],
+              "fresh": [
+                "h6-l38-b17",
+                "h6-l38-b18",
+                "h6-l38-b19",
+                "h6-l38-b20",
+                "h6-l38-b21",
+                "h6-l38-b22",
+                "h6-l38-b23",
+                "h6-l38-b24",
+                "h6-l38-b25",
+                "h6-l38-b26",
+                "h6-l38-b27",
+                "h6-l38-b28",
+                "h6-l38-b29",
+                "h6-l38-b30",
+                "h6-l38-b31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-pc08",
+          "title": "Groß gegen klein",
+          "goal": "Du hörst eine Folge über große Ketten und kleine Läden und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l39",
+          "title": "Beim Anwalt",
+          "goal": "Du kannst über Verträge, Rechte an einer Marke, Fusionen und Pleiten sprechen und Aussichten einschätzen.",
+          "scene": "Am Montag liest Pauls Freund, der Anwalt, mit Haoran den Vertrag der Kette.",
+          "kind": "neu",
+          "words": [
+            "顾问|gu4 wen4",
+            "转让|zhuan3 rang4",
+            "专利|zhuan1 li4",
+            "占有|zhan4 you3",
+            "合并|he2 bing4",
+            "资本|zi1 ben3",
+            "破产|po4 chan3",
+            "倒闭|dao3 bi4",
+            "款|kuan3",
+            "前景|qian2 jing3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l39-s01",
+            "h6-l39-s02",
+            "h6-l39-s03",
+            "h6-l39-s04",
+            "h6-l39-s05",
+            "h6-l39-s06",
+            "h6-l39-s10",
+            "h6-l39-s11",
+            "h6-l39-s12",
+            "h6-l39-s13",
+            "h6-l39-s14",
+            "h6-l39-s17",
+            "h6-l39-s18",
+            "h6-l39-s19",
+            "h6-l39-s20",
+            "h6-l39-s21",
+            "h6-l39-s24",
+            "h6-l39-s25",
+            "h6-l39-s26",
+            "h6-l39-s27",
+            "h6-l39-s28",
+            "h6-l39-s31",
+            "h6-l39-s32",
+            "h6-l39-s33",
+            "h6-l39-s34",
+            "h6-l39-s35",
+            "h6-l39-s39",
+            "h6-l39-s40",
+            "h6-l39-s41",
+            "h6-l39-s42",
+            "h6-l39-s43",
+            "h6-l39-s44",
+            "h6-l39-s45"
+          ],
+          "practice": [
+            "h6-l39-s07",
+            "h6-l39-s08",
+            "h6-l39-s09",
+            "h6-l39-s15",
+            "h6-l39-s16",
+            "h6-l39-s22",
+            "h6-l39-s23",
+            "h6-l39-s29",
+            "h6-l39-s30",
+            "h6-l39-s36",
+            "h6-l39-s37",
+            "h6-l39-s38",
+            "h6-l39-s46",
+            "h6-l39-s47"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l39-b01",
+            "h6-l39-b02",
+            "h6-l39-b06",
+            "h6-l39-b07",
+            "h6-l39-b08",
+            "h6-l39-b11",
+            "h6-l39-b12",
+            "h6-l39-b13",
+            "h6-l39-b14",
+            "h6-l39-b15",
+            "h6-l39-b16",
+            "h6-l39-b17",
+            "h6-l39-b18",
+            "h6-l39-b19",
+            "h6-l39-b20",
+            "h6-l39-b22",
+            "h6-l39-b23",
+            "h6-l39-b24",
+            "h6-l39-b27",
+            "h6-l39-b28",
+            "h6-l39-b29",
+            "h6-l39-b30"
+          ],
+          "write": [
+            "专利|zhuan1 li4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l39-s03",
+              "gap": 4,
+              "wrong": [
+                "收购|shou1 gou4",
+                "投资|tou2 zi1"
+              ]
+            },
+            {
+              "s": "h6-l39-s26",
+              "gap": 8,
+              "wrong": [
+                "破产|po4 chan3",
+                "合并|he2 bing4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "顾问|gu4 wen4",
+                "转让|zhuan3 rang4"
+              ],
+              "sentences": [
+                "h6-l39-s01",
+                "h6-l39-s02",
+                "h6-l39-s03",
+                "h6-l39-s04",
+                "h6-l39-s05",
+                "h6-l39-s06"
+              ],
+              "practice": [
+                "h6-l39-s07",
+                "h6-l39-s08",
+                "h6-l39-s09"
+              ]
+            },
+            {
+              "words": [
+                "专利|zhuan1 li4",
+                "占有|zhan4 you3"
+              ],
+              "sentences": [
+                "h6-l39-s10",
+                "h6-l39-s11",
+                "h6-l39-s12",
+                "h6-l39-s13",
+                "h6-l39-s14"
+              ],
+              "practice": [
+                "h6-l39-s15",
+                "h6-l39-s16"
+              ],
+              "fresh": [
+                "h6-l39-b01",
+                "h6-l39-b02",
+                "h6-l39-b06",
+                "h6-l39-b07",
+                "h6-l39-b08"
+              ]
+            },
+            {
+              "words": [
+                "合并|he2 bing4",
+                "资本|zi1 ben3"
+              ],
+              "sentences": [
+                "h6-l39-s17",
+                "h6-l39-s18",
+                "h6-l39-s19",
+                "h6-l39-s20",
+                "h6-l39-s21"
+              ],
+              "practice": [
+                "h6-l39-s22",
+                "h6-l39-s23"
+              ],
+              "fresh": [
+                "h6-l39-b11",
+                "h6-l39-b12",
+                "h6-l39-b13",
+                "h6-l39-b14",
+                "h6-l39-b15"
+              ]
+            },
+            {
+              "words": [
+                "破产|po4 chan3",
+                "倒闭|dao3 bi4"
+              ],
+              "sentences": [
+                "h6-l39-s24",
+                "h6-l39-s25",
+                "h6-l39-s26",
+                "h6-l39-s27",
+                "h6-l39-s28"
+              ],
+              "practice": [
+                "h6-l39-s29",
+                "h6-l39-s30"
+              ],
+              "fresh": [
+                "h6-l39-b16",
+                "h6-l39-b17",
+                "h6-l39-b18",
+                "h6-l39-b19",
+                "h6-l39-b20"
+              ]
+            },
+            {
+              "words": [
+                "款|kuan3",
+                "前景|qian2 jing3"
+              ],
+              "sentences": [
+                "h6-l39-s31",
+                "h6-l39-s32",
+                "h6-l39-s33",
+                "h6-l39-s34",
+                "h6-l39-s35"
+              ],
+              "practice": [
+                "h6-l39-s36",
+                "h6-l39-s37",
+                "h6-l39-s38"
+              ],
+              "fresh": [
+                "h6-l39-b22",
+                "h6-l39-b23",
+                "h6-l39-b24"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l39-s39",
+                "h6-l39-s40",
+                "h6-l39-s41",
+                "h6-l39-s42",
+                "h6-l39-s43",
+                "h6-l39-s44",
+                "h6-l39-s45"
+              ],
+              "practice": [
+                "h6-l39-s46",
+                "h6-l39-s47"
+              ],
+              "fresh": [
+                "h6-l39-b27",
+                "h6-l39-b28",
+                "h6-l39-b29",
+                "h6-l39-b30"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-tr08",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Besuch von gegenüber“, „Xiaoyu rechnet“, „Onkel und die Börse“ und „Beim Anwalt“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l40",
+          "title": "Die Verhandlung",
+          "goal": "Du kannst über Verhandlungen, Hersteller und Aufträge sprechen und 要么, 或者 und 还是 unterscheiden.",
+          "scene": "Verhandlung in der Zentrale neben der Fabrik der Kette. Haoran gibt seine Antwort.",
+          "kind": "neu",
+          "words": [
+            "谈判|tan2 pan4",
+            "策略|ce4 lve4",
+            "厂家|chang3 jia1",
+            "厂商|chang3 shang1",
+            "产出|chan3 chu1",
+            "流通|liu2 tong1",
+            "订单|ding4 dan1",
+            "时机|shi2 ji1",
+            "成交|cheng2 jiao1"
+          ],
+          "grammar": [
+            "h6-g145"
+          ],
+          "sentences": [
+            "h6-l40-s01",
+            "h6-l40-s02",
+            "h6-l40-s03",
+            "h6-l40-s04",
+            "h6-l40-s08",
+            "h6-l40-s09",
+            "h6-l40-s10",
+            "h6-l40-s11",
+            "h6-l40-s12",
+            "h6-l40-s13",
+            "h6-l40-s17",
+            "h6-l40-s18",
+            "h6-l40-s19",
+            "h6-l40-s20",
+            "h6-l40-s21",
+            "h6-l40-s25",
+            "h6-l40-s26",
+            "h6-l40-s27",
+            "h6-l40-s29",
+            "h6-l40-s30",
+            "h6-l40-s31",
+            "h6-l40-s32",
+            "h6-l40-s33",
+            "h6-l40-s34",
+            "h6-l40-s37",
+            "h6-l40-s38",
+            "h6-l40-s39",
+            "h6-l40-s40",
+            "h6-l40-s41",
+            "h6-l40-s42",
+            "h6-l40-s43"
+          ],
+          "practice": [
+            "h6-l40-s05",
+            "h6-l40-s06",
+            "h6-l40-s07",
+            "h6-l40-s14",
+            "h6-l40-s15",
+            "h6-l40-s16",
+            "h6-l40-s22",
+            "h6-l40-s23",
+            "h6-l40-s24",
+            "h6-l40-s28",
+            "h6-l40-s35",
+            "h6-l40-s36",
+            "h6-l40-s44",
+            "h6-l40-s45"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l40-b01",
+            "h6-l40-b02",
+            "h6-l40-b03",
+            "h6-l40-b04",
+            "h6-l40-b05",
+            "h6-l40-b06",
+            "h6-l40-b17",
+            "h6-l40-b19",
+            "h6-l40-b07",
+            "h6-l40-b08",
+            "h6-l40-b09",
+            "h6-l40-b10",
+            "h6-l40-b11",
+            "h6-l40-b12",
+            "h6-l40-b13",
+            "h6-l40-b14",
+            "h6-l40-b22",
+            "h6-l40-b23",
+            "h6-l40-b24",
+            "h6-l40-b28",
+            "h6-l40-b29",
+            "h6-l40-b30",
+            "h6-l40-b31"
+          ],
+          "write": [
+            "谈判|tan2 pan4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l40-s10",
+              "gap": 4,
+              "wrong": [
+                "生产|sheng1 chan3",
+                "制造|zhi4 zao4"
+              ]
+            },
+            {
+              "s": "h6-l40-s30",
+              "gap": 3,
+              "wrong": [
+                "策略|ce4 lve4",
+                "谈判|tan2 pan4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "谈判|tan2 pan4",
+                "策略|ce4 lve4"
+              ],
+              "sentences": [
+                "h6-l40-s01",
+                "h6-l40-s02",
+                "h6-l40-s03",
+                "h6-l40-s04"
+              ],
+              "practice": [
+                "h6-l40-s05",
+                "h6-l40-s06",
+                "h6-l40-s07"
+              ],
+              "fresh": [
+                "h6-l40-b01",
+                "h6-l40-b02",
+                "h6-l40-b03",
+                "h6-l40-b04",
+                "h6-l40-b05"
+              ]
+            },
+            {
+              "words": [
+                "厂家|chang3 jia1",
+                "厂商|chang3 shang1",
+                "产出|chan3 chu1"
+              ],
+              "sentences": [
+                "h6-l40-s08",
+                "h6-l40-s09",
+                "h6-l40-s10",
+                "h6-l40-s11",
+                "h6-l40-s12",
+                "h6-l40-s13"
+              ],
+              "practice": [
+                "h6-l40-s14",
+                "h6-l40-s15",
+                "h6-l40-s16"
+              ]
+            },
+            {
+              "words": [
+                "流通|liu2 tong1",
+                "订单|ding4 dan1"
+              ],
+              "sentences": [
+                "h6-l40-s17",
+                "h6-l40-s18",
+                "h6-l40-s19",
+                "h6-l40-s20",
+                "h6-l40-s21"
+              ],
+              "practice": [
+                "h6-l40-s22",
+                "h6-l40-s23",
+                "h6-l40-s24"
+              ],
+              "fresh": [
+                "h6-l40-b06",
+                "h6-l40-b17",
+                "h6-l40-b19"
+              ]
+            },
+            {
+              "grammar": [
+                "h6-g145"
+              ],
+              "sentences": [
+                "h6-l40-s25",
+                "h6-l40-s26",
+                "h6-l40-s27"
+              ],
+              "practice": [
+                "h6-l40-s28"
+              ],
+              "fresh": [
+                "h6-l40-b07",
+                "h6-l40-b08",
+                "h6-l40-b09",
+                "h6-l40-b10",
+                "h6-l40-b11",
+                "h6-l40-b12",
+                "h6-l40-b13",
+                "h6-l40-b14"
+              ]
+            },
+            {
+              "words": [
+                "时机|shi2 ji1",
+                "成交|cheng2 jiao1"
+              ],
+              "sentences": [
+                "h6-l40-s29",
+                "h6-l40-s30",
+                "h6-l40-s31",
+                "h6-l40-s32",
+                "h6-l40-s33",
+                "h6-l40-s34"
+              ],
+              "practice": [
+                "h6-l40-s35",
+                "h6-l40-s36"
+              ],
+              "fresh": [
+                "h6-l40-b22",
+                "h6-l40-b23",
+                "h6-l40-b24"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l40-s37",
+                "h6-l40-s38",
+                "h6-l40-s39",
+                "h6-l40-s40",
+                "h6-l40-s41",
+                "h6-l40-s42",
+                "h6-l40-s43"
+              ],
+              "practice": [
+                "h6-l40-s44",
+                "h6-l40-s45"
+              ],
+              "fresh": [
+                "h6-l40-b28",
+                "h6-l40-b29",
+                "h6-l40-b30",
+                "h6-l40-b31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st08",
+          "title": "Das andere Fenster",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st44",
+          "title": "An unsere Stammkunden",
+          "goal": "Du liest einen Aushang im Fenster des Baozi-Ladens und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-t08",
+          "title": "Test: Das Angebot",
+          "goal": "Du zeigst, dass du über Firmen, Marken, Börse, Verträge und Verhandlungen sprechen und 至于, 要么, 或者 und 还是 richtig nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l36-s03",
+            "h6-l36-s09",
+            "h6-l36-s12",
+            "h6-l36-s17",
+            "h6-l36-s24",
+            "h6-l36-s27",
+            "h6-l36-s33",
+            "h6-l37-s04",
+            "h6-l37-s07",
+            "h6-l37-s10",
+            "h6-l37-s19",
+            "h6-l37-s28",
+            "h6-l37-s36",
+            "h6-l37-s44",
+            "h6-l38-s03",
+            "h6-l38-s11",
+            "h6-l38-s19",
+            "h6-l38-s23",
+            "h6-l38-s31",
+            "h6-l38-s32",
+            "h6-l38-s38",
+            "h6-l39-s03",
+            "h6-l39-s11",
+            "h6-l39-s18",
+            "h6-l39-s26",
+            "h6-l39-s34",
+            "h6-l39-s39",
+            "h6-l39-s44",
+            "h6-l40-s03",
+            "h6-l40-s10",
+            "h6-l40-s18",
+            "h6-l40-s25",
+            "h6-l40-s27",
+            "h6-l40-s30",
+            "h6-l40-s34"
+          ],
+          "write": [
+            "商标|shang1 biao1",
+            "资产|zi1 chan3",
+            "股票|gu3 piao4",
+            "专利|zhuan1 li4",
+            "谈判|tan2 pan4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l36-s03",
+                "h6-l36-s09",
+                "h6-l36-s12",
+                "h6-l36-s17",
+                "h6-l36-s24",
+                "h6-l36-s27",
+                "h6-l36-s33"
+              ]
+            },
+            {
+              "review": [
+                "h6-l37-s04",
+                "h6-l37-s07",
+                "h6-l37-s10",
+                "h6-l37-s19",
+                "h6-l37-s28",
+                "h6-l37-s36",
+                "h6-l37-s44"
+              ]
+            },
+            {
+              "review": [
+                "h6-l38-s03",
+                "h6-l38-s11",
+                "h6-l38-s19",
+                "h6-l38-s23",
+                "h6-l38-s31",
+                "h6-l38-s32",
+                "h6-l38-s38"
+              ]
+            },
+            {
+              "review": [
+                "h6-l39-s03",
+                "h6-l39-s11",
+                "h6-l39-s18",
+                "h6-l39-s26",
+                "h6-l39-s34",
+                "h6-l39-s39",
+                "h6-l39-s44"
+              ]
+            },
+            {
+              "review": [
+                "h6-l40-s03",
+                "h6-l40-s10",
+                "h6-l40-s18",
+                "h6-l40-s25",
+                "h6-l40-s27",
+                "h6-l40-s30",
+                "h6-l40-s34"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv08-zeichen",
+          "after": "h6-cv08"
+        },
+        {
+          "id": "h6-u08-zeichen",
+          "after": "h6-st44"
+        }
+      ]
     }
   ]
 }

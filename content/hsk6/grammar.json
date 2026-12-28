@@ -620,6 +620,175 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g141",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 423",
+      "title": "Was … angeht: 至于",
+      "summary": "至于 (zhìyú) heißt „was … angeht, was … betrifft“. Es leitet zu einem neuen Punkt über, der zum vorigen gehört. 我们想买你的品牌 (wǒmen xiǎng mǎi nǐ de pǐnpái)，至于价钱 (zhìyú jiàqian)，可以再谈。 Wir wollen Ihre Marke kaufen; über den Preis kann man noch reden.",
+      "explain": [
+        "至于 steht am Anfang des zweiten Satzteils, dahinter das neue Thema und ein Komma. Vorn steht, was man sicher weiß oder zuerst sagen will; mit 至于 geht man zu einem Nebenpunkt über, über den man oft weniger weiß: 至于以后 (zhìyú yǐhòu)，再说吧 „was später ist, sehen wir dann“.",
+        "Oft folgt 就更 … 了 (jiù gèng … le), wenn für den neuen Punkt dasselbe erst recht gilt: 我说得不好，至于写，就更不行了 (wǒ shuō de bù hǎo zhìyú xiě jiù gèng bùxíng le) „ich spreche nicht gut, und mit dem Schreiben geht es erst recht nicht“.",
+        "Als Verb heißt 至于 auch „so weit kommen“, meist verneint oder als Frage: 不至于 (búzhìyú) „so schlimm wird es nicht“, 至于吗？ (zhìyú ma) „muss das sein?“"
+      ],
+      "patterns": [
+        {
+          "form": "…，至于 (zhìyú) + Thema，…",
+          "de": "…; was … angeht, …"
+        },
+        {
+          "form": "…，至于 + Thema，就更 … 了",
+          "de": "…, und mit … erst recht"
+        }
+      ],
+      "examples": [
+        "h6-l36-s17",
+        "h6-l36-s18",
+        "h6-l36-s19"
+      ],
+      "pitfalls": [
+        "至于 steht vor dem neuen Thema am Anfang des Satzteils, nicht hinter einem Verb: nicht 我们谈至于价钱 (wǒmen tán zhìyú jiàqian), sondern 至于价钱，我们再谈 (zhìyú jiàqian wǒmen zài tán)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g140",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 453",
+      "title": "Entweder oder: 要么 …，要么 …",
+      "summary": "要么 … 要么 … (yàome … yàome …) heißt „entweder … oder …“. Es stellt zwei Möglichkeiten nebeneinander, und eine davon muss es sein. 要么卖 (yàome mài)，要么不卖 (yàome bú mài)。 Entweder verkaufen oder nicht verkaufen.",
+      "explain": [
+        "要么 steht vor jeder der beiden Möglichkeiten, vor dem Verb oder vor dem Subjekt: 要么你来 (yàome nǐ lái)，要么我去 „entweder kommst du, oder ich komme zu dir“. Es klingt entschieden: Es gibt nur diese beiden Wege, keinen dritten.",
+        "Die feste Wendung 要么不做，要做就做好 (yàome bú zuò yào zuò jiù zuò hǎo) heißt „entweder man lässt es, oder man macht es richtig“.",
+        "Steht 要么 nur einmal, bringt es einen Vorschlag: 要么你帮我决定吧 (yàome nǐ bāng wǒ juédìng ba) „oder du entscheidest für mich“."
+      ],
+      "patterns": [
+        {
+          "form": "要么 + A，要么 + B",
+          "de": "entweder A oder B"
+        },
+        {
+          "form": "要么不 + V，要 + V 就 …",
+          "de": "entweder gar nicht, oder dann richtig"
+        }
+      ],
+      "examples": [
+        "h6-l37-s19",
+        "h6-l37-s20",
+        "h6-l37-s21"
+      ],
+      "pitfalls": [
+        "In Fragen steht 还是, nicht 要么: 你卖还是不卖？ (nǐ mài háishi bú mài) „Verkaufst du oder nicht?“ 要么 … 要么 … steht in Aussagen."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g149",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Alte Marken (老字号)",
+      "summary": "老字号 (lǎozìhào) nennt man Läden und Marken mit langer Geschichte. Den Titel 中华老字号 (Zhōnghuá lǎozìhào) vergibt das Handelsministerium (商务部, Shāngwùbù) zusammen mit anderen Ministerien. Nach den Regeln von 2023 muss eine Marke dafür mindestens fünfzig Jahre alt sein, und ihr Hauptgeschäft muss seit mindestens dreißig Jahren ohne Unterbrechung laufen.",
+      "explain": [
+        "Bekannte 老字号 in Peking sind 全聚德 (Quánjùdé), wo man seit 1864 Pekingente brät, und die Apotheke 同仁堂 (Tóngréntáng). Sie wurde 1669 gegründet und lieferte ab 1723 Arznei an den Kaiserhof.",
+        "Im Februar 2024 kamen 382 Marken neu auf die Liste, seitdem sind es 1.455. Die Liste wird grundsätzlich alle drei Jahre überprüft; bei der Überprüfung 2024 haben 55 Marken den Titel verloren. Ein alter Name allein genügt also nicht."
+      ],
+      "patterns": [
+        {
+          "form": "老字号 (lǎozìhào)",
+          "de": "alte, bekannte Marke"
+        },
+        {
+          "form": "中华老字号 (Zhōnghuá lǎozìhào)",
+          "de": "staatlich anerkannte alte Marke"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g145",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 453",
+      "title": "Gegenüberstellung: 要么, 或者, 还是",
+      "summary": "Alle drei heißen „oder“. 还是 steht in Fragen, 或者 in Aussagen mit freier Wahl, 要么 in Aussagen, wenn es nur diese Möglichkeiten gibt und eine davon sein muss.",
+      "explain": [
+        "还是 (Lektion {lektion:h2-g11}) fragt nach einer Wahl: 你今天签还是明天签？ „Unterschreibst du heute oder morgen?“ 或者 (Lektion {lektion:h3-g55}) nennt in einer Aussage Möglichkeiten, die alle in Ordnung sind: 星期四或者星期五都行 (xīngqīsì huòzhě xīngqīwǔ dōu xíng) „Donnerstag oder Freitag, beides geht“.",
+        "要么 (Lektion {lektion:h6-g140}) klingt entschieden: Es gibt nur diese Wege, und einer muss es sein, oft mit Nachdruck oder Druck: 要么今天签，要么别签 „entweder heute unterschreiben oder gar nicht“."
+      ],
+      "patterns": [
+        {
+          "form": "A 还是 B？",
+          "de": "A oder B? (Frage)"
+        },
+        {
+          "form": "A 或者 B 都 …",
+          "de": "A oder B, beides geht"
+        },
+        {
+          "form": "要么 A，要么 B",
+          "de": "entweder A oder B, nichts anderes"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "还是",
+            "text": "In Fragen: Welche der Möglichkeiten?",
+            "sentence": "h6-l40-s25"
+          },
+          {
+            "label": "或者",
+            "text": "In Aussagen: Beide Möglichkeiten sind in Ordnung.",
+            "sentence": "h6-l40-s26"
+          },
+          {
+            "label": "要么",
+            "text": "In Aussagen: Nur diese Wege, einer muss es sein.",
+            "sentence": "h6-l40-s27"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Der Manager will von Haoran wissen, an welchem Tag er unterschreibt.",
+            "answer": "h6-l40-s25",
+            "wrong": [
+              "h6-l40-s27"
+            ],
+            "why": "Eine Frage nach einer Wahl: 还是. 要么 … 要么 … steht nicht in Fragen."
+          },
+          {
+            "situation": "Der Manager sagt, wo Haoran als Berater arbeitet, sei egal.",
+            "answer": "h6-l40-s26",
+            "wrong": [
+              "h6-l40-s27"
+            ],
+            "why": "Beide Orte sind in Ordnung, niemand wird gedrängt: 或者."
+          },
+          {
+            "situation": "Der Manager setzt Haoran unter Druck: Das Angebot gilt nur heute.",
+            "answer": "h6-l40-s27",
+            "wrong": [
+              "h6-l40-s26"
+            ],
+            "why": "Nur diese zwei Wege, und Haoran soll sich sofort entscheiden: 要么 … 要么 …."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
