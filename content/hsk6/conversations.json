@@ -21229,6 +21229,1486 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv17",
+      "title": "Kabelsalat",
+      "scene": "Freitagabend im Laden: Lena und Xiao Zhou bauen die Technik auf. Meister Ma will nicht ins Bild.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "zhou": {
+          "name": "小周",
+          "de": "Xiao Zhou",
+          "voice": "f"
+        },
+        "ma": {
+          "name": "马师傅",
+          "de": "Meister Ma",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv17-01",
+          "who": "zhou",
+          "zh": "丽娜，这么多东西，哪个是摄像头的，哪个是麦克风的？",
+          "words": [
+            "丽娜|li4 na4",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "东西|dong1 xi5",
+            "哪个|na3 ge5",
+            "是|shi4",
+            "摄像头|she4 xiang4 tou2",
+            "的|de5",
+            "哪个|na3 ge5",
+            "是|shi4",
+            "麦克风|mai4 ke4 feng1",
+            "的|de5"
+          ],
+          "spoken": "li4 na4 , zhe4 me5/duo1/dong1 xi5 , na3 ge5/shi4/she4 xiang4 tou2/de5 , na3 ge5/shi4/mai4 ke4 feng1/de5 ?",
+          "de": "Lena, so viel Zeug – was gehört zur Kamera und was zu den Mikrofonen?",
+          "lit": "Lena, so viele Sachen, welches ist das der Kamera, welches ist das des Mikrofons?"
+        },
+        {
+          "id": "h6-cv17-02",
+          "who": "lena",
+          "zh": "黑的是摄像头的，白的是麦克风的。地上的都要用胶带贴好。",
+          "words": [
+            "黑|hei1",
+            "的|de5",
+            "是|shi4",
+            "摄像头|she4 xiang4 tou2",
+            "的|de5",
+            "白|bai2",
+            "的|de5",
+            "是|shi4",
+            "麦克风|mai4 ke4 feng1",
+            "的|de5",
+            "地|di4",
+            "上|shang4",
+            "的|de5",
+            "都|dou1",
+            "要|yao4",
+            "用|yong4",
+            "胶带|jiao1 dai4",
+            "贴|tie1",
+            "好|hao3"
+          ],
+          "spoken": "hei1/de5/shi4/she4 xiang4 tou2/de5 , bai2/de5/shi4/mai4 ke4 feng1/de5 . di4/shang4/de5/dou1/yao4/yong4/jiao1 dai4/tie1/hao3 .",
+          "de": "Die schwarzen gehören zur Kamera, die weißen zu den Mikrofonen. Alles auf dem Boden muss mit Klebeband festgeklebt werden.",
+          "lit": "Die schwarzen sind die der Kamera, die weißen sind die der Mikrofone. Was auf dem Boden ist, muss man alles mit Klebeband gut ankleben.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "黑的白的都一样，你随便插吧。",
+                "words": [
+                  "黑|hei1",
+                  "的|de5",
+                  "白|bai2",
+                  "的|de5",
+                  "都|dou1",
+                  "一样|yi2 yang4",
+                  "你|ni3",
+                  "随便|sui2 bian4",
+                  "插|cha1",
+                  "吧|ba5"
+                ],
+                "spoken": "hei1/de5/bai2/de5/dou1/yi2 yang4 , ni3/sui2 bian4/cha1/ba5 .",
+                "de": "Schwarz oder weiß ist egal, steck sie einfach irgendwo ein.",
+                "why": "Lena hat die Technik genau geplant; Kamera und Mikrofone haben eigene Anschlüsse."
+              },
+              {
+                "zh": "地上的不用管，明天没有人来。",
+                "words": [
+                  "地|di4",
+                  "上|shang4",
+                  "的|de5",
+                  "不用|bu2 yong4",
+                  "管|guan3",
+                  "明天|ming2 tian1",
+                  "没有|mei2 you3",
+                  "人|ren2",
+                  "来|lai2"
+                ],
+                "spoken": "di4/shang4/de5/bu2 yong4/guan3 , ming2 tian1/mei2 you3/ren2/lai2 .",
+                "de": "Um das auf dem Boden müssen wir uns nicht kümmern, morgen kommt niemand.",
+                "why": "Morgen ist die Live-Sendung im Laden, es kommen viele Leute."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-03",
+          "who": "zhou",
+          "zh": "明天的直播也录像吗？",
+          "words": [
+            "明天|ming2 tian1",
+            "的|de5",
+            "直播|zhi2 bo1",
+            "也|ye3",
+            "录像|lu4 xiang4",
+            "吗|ma5"
+          ],
+          "spoken": "ming2 tian1/de5/zhi2 bo1/ye3/lu4 xiang4/ma5 ?",
+          "de": "Wird die Livesendung morgen auch aufgezeichnet?",
+          "lit": "Wird die Livesendung morgen auch als Video aufgenommen?"
+        },
+        {
+          "id": "h6-cv17-04",
+          "who": "lena",
+          "zh": "录。直播结束以后，录像会放在我们的频道上，没看上的人还能再看。",
+          "words": [
+            "录|lu4",
+            "直播|zhi2 bo1",
+            "结束|jie2 shu4",
+            "以后|yi3 hou4",
+            "录像|lu4 xiang4",
+            "会|hui4",
+            "放|fang4",
+            "在|zai4",
+            "我们|wo3 men5",
+            "的|de5",
+            "频道|pin2 dao4",
+            "上|shang4",
+            "没|mei2",
+            "看|kan4",
+            "上|shang4",
+            "的|de5",
+            "人|ren2",
+            "还|hai2",
+            "能|neng2",
+            "再|zai4",
+            "看|kan4"
+          ],
+          "spoken": "lu4 . zhi2 bo1/jie2 shu4/yi3 hou4 , lu4 xiang4/hui4/fang4/zai4/wo3 men5/de5/pin2 dao4/shang4 , mei2/kan4/shang4/de5/ren2/hai2/neng2/zai4/kan4 .",
+          "de": "Ja. Nach der Sendung kommt die Aufzeichnung in unseren Kanal, wer sie verpasst hat, kann sie nachschauen.",
+          "lit": "Ja, aufnehmen. Nach dem Ende der Livesendung wird die Aufzeichnung auf unseren Kanal gestellt, wer sie nicht gesehen hat, kann sie noch einmal sehen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不录。直播完了就没有了，谁也看不到。",
+                "words": [
+                  "不|bu4",
+                  "录|lu4",
+                  "直播|zhi2 bo1",
+                  "完|wan2",
+                  "了|le5",
+                  "就|jiu4",
+                  "没有|mei2 you3",
+                  "了|le5",
+                  "谁|shei2",
+                  "也|ye3",
+                  "看|kan4",
+                  "不|bu4",
+                  "到|dao4"
+                ],
+                "spoken": "bu2/lu4 . zhi2 bo1/wan2/le5/jiu4/mei2 you3/le5 , shei2/ye3/kan4/bu2/dao4 .",
+                "de": "Nein. Nach der Sendung ist alles weg, keiner kann es mehr sehen.",
+                "why": "Lena hat die Aufzeichnung fest eingeplant; sie kommt in den Kanal."
+              },
+              {
+                "zh": "录。可是录像只给马师傅一个人看。",
+                "words": [
+                  "录|lu4",
+                  "可是|ke3 shi4",
+                  "录像|lu4 xiang4",
+                  "只|zhi3",
+                  "给|gei3",
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "一|yi1",
+                  "个人|ge4 ren2",
+                  "看|kan4"
+                ],
+                "spoken": "lu4 . ke3 shi4/lu4 xiang4/zhi2/gei2/ma3/shi1 fu5/yi2/ge4 ren2/kan4 .",
+                "de": "Ja. Aber die Aufzeichnung darf nur Meister Ma sehen.",
+                "why": "Die Aufzeichnung ist für alle Zuschauer gedacht, nicht nur für Meister Ma."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-05",
+          "who": "zhou",
+          "zh": "明天店里会来很多人，万一有人踩到了，就麻烦了。",
+          "words": [
+            "明天|ming2 tian1",
+            "店|dian4",
+            "里|li3",
+            "会|hui4",
+            "来|lai2",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "万一|wan4 yi1",
+            "有|you3",
+            "人|ren2",
+            "踩|cai3",
+            "到|dao4",
+            "了|le5",
+            "就|jiu4",
+            "麻烦|ma2 fan5",
+            "了|le5"
+          ],
+          "spoken": "ming2 tian1/dian4/li5/hui4/lai2/hen3/duo1/ren2 , wan4 yi1/you3/ren2/cai3/dao4/le5 , jiu4/ma2 fan5/le5 .",
+          "de": "Morgen kommen viele Leute in den Laden; falls jemand drauftritt, gibt es Ärger.",
+          "lit": "Morgen werden viele Leute in den Laden kommen, falls jemand darauf tritt, ist es lästig."
+        },
+        {
+          "id": "h6-cv17-06",
+          "who": "lena",
+          "zh": "所以都要走墙边，人走中间。你把这个贴到门口。",
+          "words": [
+            "所以|suo3 yi3",
+            "都|dou1",
+            "要|yao4",
+            "走|zou3",
+            "墙|qiang2",
+            "边|bian1",
+            "人|ren2",
+            "走|zou3",
+            "中间|zhong1 jian1",
+            "你|ni3",
+            "把|ba3",
+            "这个|zhe4 ge5",
+            "贴|tie1",
+            "到|dao4",
+            "门口|men2 kou3"
+          ],
+          "spoken": "suo2 yi3/dou1/yao4/zou3/qiang2/bian1 , ren2/zou3/zhong1 jian1 . ni2/ba3/zhe4 ge5/tie1/dao4/men2 kou3 .",
+          "de": "Darum läuft alles an der Wand entlang, die Leute gehen in der Mitte. Kleb du das hier bis zur Tür.",
+          "lit": "Darum muss alles an der Wand entlang gehen, Menschen gehen in der Mitte. Du klebst dieses bis zum Eingang.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "所以都放在中间，大家看得见就不会踩了。",
+                "words": [
+                  "所以|suo3 yi3",
+                  "都|dou1",
+                  "放|fang4",
+                  "在|zai4",
+                  "中间|zhong1 jian1",
+                  "大家|da4 jia1",
+                  "看|kan4",
+                  "得|de5",
+                  "见|jian4",
+                  "就|jiu4",
+                  "不|bu4",
+                  "会|hui4",
+                  "踩|cai3",
+                  "了|le5"
+                ],
+                "spoken": "suo2 yi3/dou1/fang4/zai4/zhong1 jian1 , da4 jia1/kan4/de5/jian4/jiu4/bu2/hui4/cai3/le5 .",
+                "de": "Darum legen wir alles in die Mitte; wenn alle es sehen, tritt keiner drauf.",
+                "why": "In der Mitte laufen die Leute; dort würde erst recht jemand drauftreten."
+              },
+              {
+                "zh": "那我们明天不直播了。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "不|bu4",
+                  "直播|zhi2 bo1",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3 men5/ming2 tian1/bu4/zhi2 bo1/le5 .",
+                "de": "Dann senden wir morgen eben nicht live.",
+                "why": "Die Sendung zum vierten Jahrestag ist fest geplant; ein Kabel ist kein Grund abzusagen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-07",
+          "who": "ma",
+          "zh": "你们在厨房门口搞什么？我明天还要从这儿走呢。",
+          "words": [
+            "你们|ni3 men5",
+            "在|zai4",
+            "厨房|chu2 fang2",
+            "门口|men2 kou3",
+            "搞|gao3",
+            "什么|shen2 me5",
+            "我|wo3",
+            "明天|ming2 tian1",
+            "还|hai2",
+            "要|yao4",
+            "从|cong2",
+            "这儿|zhe4 r5",
+            "走|zou3",
+            "呢|ne5"
+          ],
+          "spoken": "ni3 men5/zai4/chu2 fang2/men2 kou2/gao3/shen2 me5 ? wo3/ming2 tian1/hai2/yao4/cong2/zhe4 r5/zou3/ne5 .",
+          "de": "Was macht ihr da vor der Küchentür? Hier muss ich morgen noch durch.",
+          "lit": "Was macht ihr am Küchenausgang? Ich muss morgen noch von hier gehen."
+        },
+        {
+          "id": "h6-cv17-08",
+          "who": "lena",
+          "zh": "马师傅，您放心，门口什么都没有。这个摄像头对着窗台，拍不到厨房。",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "您|nin2",
+            "放心|fang4 xin1",
+            "门口|men2 kou3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "没有|mei2 you3",
+            "这个|zhe4 ge5",
+            "摄像头|she4 xiang4 tou2",
+            "对|dui4",
+            "着|zhe5",
+            "窗台|chuang1 tai2",
+            "拍|pai1",
+            "不|bu4",
+            "到|dao4",
+            "厨房|chu2 fang2"
+          ],
+          "spoken": "ma3/shi1 fu5 , nin2/fang4 xin1 , men2 kou3/shen2 me5/dou1/mei2 you3 . zhe4 ge5/she4 xiang4 tou2/dui4/zhe5/chuang1 tai2 , pai1/bu2/dao4/chu2 fang2 .",
+          "de": "Keine Sorge, Meister Ma, an der Tür liegt nichts. Diese Kamera zeigt auf die Fensterbank, die Küche ist nicht im Bild.",
+          "lit": "Meister Ma, seien Sie beruhigt, am Eingang ist nichts. Diese Kamera ist auf die Fensterbank gerichtet, die Küche kann sie nicht aufnehmen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "马师傅，明天您得在厨房门口说两句。",
+                "words": [
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "明天|ming2 tian1",
+                  "您|nin2",
+                  "得|dei3",
+                  "在|zai4",
+                  "厨房|chu2 fang2",
+                  "门口|men2 kou3",
+                  "说|shuo1",
+                  "两|liang3",
+                  "句|ju4"
+                ],
+                "spoken": "ma3/shi1 fu5 , ming2 tian1/nin2/dei3/zai4/chu2 fang2/men2 kou3/shuo1/liang3/ju4 .",
+                "de": "Meister Ma, morgen müssen Sie an der Küchentür ein paar Sätze sagen.",
+                "why": "Meister Ma will nicht vor die Kamera; Lena verspricht ihm das Gegenteil."
+              },
+              {
+                "zh": "马师傅，厨房明天不开门。",
+                "words": [
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "厨房|chu2 fang2",
+                  "明天|ming2 tian1",
+                  "不|bu4",
+                  "开|kai1",
+                  "门|men2"
+                ],
+                "spoken": "ma3/shi1 fu5 , chu2 fang2/ming2 tian1/bu4/kai1/men2 .",
+                "de": "Meister Ma, die Küche bleibt morgen geschlossen.",
+                "why": "Der Laden hat morgen viele Gäste, die Küche wird gebraucht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-09",
+          "who": "ma",
+          "zh": "拍不到我就好。凡是镜头能看见的地方，我都不去。",
+          "words": [
+            "拍|pai1",
+            "不|bu4",
+            "到|dao4",
+            "我|wo3",
+            "就|jiu4",
+            "好|hao3",
+            "凡是|fan2 shi4",
+            "镜头|jing4 tou2",
+            "能|neng2",
+            "看见|kan4 jian4",
+            "的|de5",
+            "地方|di4 fang5",
+            "我|wo3",
+            "都|dou1",
+            "不|bu4",
+            "去|qu4"
+          ],
+          "spoken": "pai1/bu2/dao4/wo3/jiu4/hao3 . fan2 shi4/jing4 tou2/neng2/kan4 jian4/de5/di4 fang5 , wo3/dou1/bu2/qu4 .",
+          "de": "Hauptsache, ich bin nicht drauf. Wohin die Kamera sehen kann, da gehe ich nicht hin.",
+          "lit": "Wenn sie mich nicht aufnehmen kann, ist es gut. Alle Orte, die das Objektiv sehen kann, gehe ich nicht hin."
+        },
+        {
+          "id": "h6-cv17-10",
+          "who": "zhou",
+          "zh": "导演的纪录片里不是也有您吗？",
+          "words": [
+            "导演|dao3 yan3",
+            "的|de5",
+            "纪录片|ji4 lu4 pian4",
+            "里|li3",
+            "不|bu4",
+            "是|shi4",
+            "也|ye3",
+            "有|you3",
+            "您|nin2",
+            "吗|ma5"
+          ],
+          "spoken": "dao2 yan3/de5/ji4 lu4 pian4/li3/bu2/shi4/ye2/you3/nin2/ma5 ?",
+          "de": "Aber im Dokumentarfilm des Regisseurs sind Sie doch auch?",
+          "lit": "Gibt es im Dokumentarfilm des Regisseurs nicht auch Sie?"
+        },
+        {
+          "id": "h6-cv17-11",
+          "who": "ma",
+          "zh": "那是他早上四点拍的，我没看见他。要是看见了，我早就躲起来了。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "他|ta1",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "拍|pai1",
+            "的|de5",
+            "我|wo3",
+            "没|mei2",
+            "看见|kan4 jian4",
+            "他|ta1",
+            "要是|yao4 shi5",
+            "看见|kan4 jian4",
+            "了|le5",
+            "我|wo3",
+            "早|zao3",
+            "就|jiu4",
+            "躲|duo3",
+            "起来|qi3 lai2",
+            "了|le5"
+          ],
+          "spoken": "na4/shi4/ta1/zao3 shang5/si4/dian3/pai1/de5 , wo3/mei2/kan4 jian4/ta1 . yao4 shi5/kan4 jian4/le5 , wo2/zao3/jiu4/duo2/qi3 lai5/le5 .",
+          "de": "Das hat er um vier Uhr morgens gefilmt, ich habe ihn nicht bemerkt. Sonst hätte ich mich längst versteckt.",
+          "lit": "Das hat er um vier Uhr morgens gefilmt, ich habe ihn nicht gesehen. Wenn ich ihn gesehen hätte, hätte ich mich längst versteckt."
+        },
+        {
+          "id": "h6-cv17-12",
+          "who": "lena",
+          "zh": "小周，你对着麦克风说一句，我试试声音。",
+          "words": [
+            "小|xiao3",
+            "周|zhou1",
+            "你|ni3",
+            "对|dui4",
+            "着|zhe5",
+            "麦克风|mai4 ke4 feng1",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "我|wo3",
+            "试试|shi4 shi5",
+            "声音|sheng1 yin1"
+          ],
+          "spoken": "xiao3/zhou1 , ni3/dui4/zhe5/mai4 ke4 feng1/shuo1/yi2/ju4 , wo3/shi4 shi5/sheng1 yin1 .",
+          "de": "Xiao Zhou, sag mal einen Satz ins Mikrofon, ich teste den Ton.",
+          "lit": "Xiao Zhou, du sprichst einen Satz gegen das Mikrofon, ich probiere den Ton.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "小周，你把麦克风关上，我试试声音。",
+                "words": [
+                  "小|xiao3",
+                  "周|zhou1",
+                  "你|ni3",
+                  "把|ba3",
+                  "麦克风|mai4 ke4 feng1",
+                  "关|guan1",
+                  "上|shang4",
+                  "我|wo3",
+                  "试试|shi4 shi5",
+                  "声音|sheng1 yin1"
+                ],
+                "spoken": "xiao3/zhou1 , ni2/ba3/mai4 ke4 feng1/guan1/shang4 , wo3/shi4 shi5/sheng1 yin1 .",
+                "de": "Xiao Zhou, schalt das Mikrofon aus, ich teste den Ton.",
+                "why": "Bei ausgeschaltetem Mikrofon kann Lena den Ton nicht prüfen."
+              },
+              {
+                "zh": "小周，你先回家吧，声音明天再试。",
+                "words": [
+                  "小|xiao3",
+                  "周|zhou1",
+                  "你|ni3",
+                  "先|xian1",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5",
+                  "声音|sheng1 yin1",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "试|shi4"
+                ],
+                "spoken": "xiao3/zhou1 , ni3/xian1/hui2/jia1/ba5 , sheng1 yin1/ming2 tian1/zai4/shi4 .",
+                "de": "Xiao Zhou, geh erst mal nach Hause, den Ton testen wir morgen.",
+                "why": "Die Probe ist heute, damit morgen bei der Sendung nichts schiefgeht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-13",
+          "who": "zhou",
+          "zh": "喂，喂！今天晚上好热啊，店里怎么只有一个空调？",
+          "words": [
+            "喂|wei4",
+            "喂|wei4",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "好|hao3",
+            "热|re4",
+            "啊|a5",
+            "店|dian4",
+            "里|li3",
+            "怎么|zen3 me5",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "个|ge4",
+            "空调|kong1 tiao2"
+          ],
+          "spoken": "wei4 , wei4 ! jin1 tian1/wan3 shang5/hao3/re4/a5 , dian4/li5/zen3 me5/zhi2 you3/yi2/ge5/kong1 tiao2 ?",
+          "de": "Hallo, hallo! Ist das heiß heute Abend – warum hat der Laden nur eine Klimaanlage?",
+          "lit": "Hallo, hallo! Heute Abend ist es so heiß, wieso hat der Laden nur eine Klimaanlage?"
+        },
+        {
+          "id": "h6-cv17-14",
+          "who": "lena",
+          "zh": "声音很清楚，两个麦克风的频率我昨天就调好了。你看，字幕也出来了。",
+          "words": [
+            "声音|sheng1 yin1",
+            "很|hen3",
+            "清楚|qing1 chu5",
+            "两|liang3",
+            "个|ge4",
+            "麦克风|mai4 ke4 feng1",
+            "的|de5",
+            "频率|pin2 lv4",
+            "我|wo3",
+            "昨天|zuo2 tian1",
+            "就|jiu4",
+            "调|tiao2",
+            "好|hao3",
+            "了|le5",
+            "你|ni3",
+            "看|kan4",
+            "字幕|zi4 mu4",
+            "也|ye3",
+            "出来|chu1 lai2",
+            "了|le5"
+          ],
+          "spoken": "sheng1 yin1/hen3/qing1 chu5 , liang3/ge5/mai4 ke4 feng1/de5/pin2 lv4/wo3/zuo2 tian1/jiu4/tiao2/hao3/le5 . ni3/kan4 , zi4 mu4/ye3/chu1 lai5/le5 .",
+          "de": "Der Ton ist klar, die Frequenzen der beiden Mikrofone habe ich schon gestern eingestellt. Schau, die Untertitel sind auch da.",
+          "lit": "Der Ton ist sehr klar, die Frequenz der zwei Mikrofone habe ich gestern schon gut eingestellt. Schau, die Untertitel sind auch herausgekommen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "声音一会儿有，一会儿没有，明天只能不用麦克风了。",
+                "words": [
+                  "声音|sheng1 yin1",
+                  "一会儿|yi2 hui4 r5",
+                  "有|you3",
+                  "一会儿|yi2 hui4 r5",
+                  "没有|mei2 you3",
+                  "明天|ming2 tian1",
+                  "只能|zhi3 neng2",
+                  "不用|bu2 yong4",
+                  "麦克风|mai4 ke4 feng1",
+                  "了|le5"
+                ],
+                "spoken": "sheng1 yin1/yi2 hui4 r5/you3 , yi2 hui4 r5/mei2 you3 , ming2 tian1/zhi3 neng2/bu2 yong4/mai4 ke4 feng1/le5 .",
+                "de": "Der Ton ist mal da, mal weg, morgen müssen wir ohne Mikrofone auskommen.",
+                "why": "Lena hat die Frequenzen schon eingestellt; der Ton ist klar."
+              },
+              {
+                "zh": "我听不见，你说的是德语吗？",
+                "words": [
+                  "我|wo3",
+                  "听|ting1",
+                  "不见|bu2 jian4",
+                  "你|ni3",
+                  "说|shuo1",
+                  "的|de5",
+                  "是|shi4",
+                  "德语|de2 yu3",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/ting1/bu2 jian4 , ni3/shuo1/de5/shi4/de2 yu3/ma5 ?",
+                "de": "Ich höre nichts – sprichst du Deutsch?",
+                "why": "Xiao Zhou spricht Chinesisch, und der Ton funktioniert."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-15",
+          "who": "zhou",
+          "zh": "字幕真快！比我写得还快。",
+          "words": [
+            "字幕|zi4 mu4",
+            "真|zhen1",
+            "快|kuai4",
+            "比|bi3",
+            "我|wo3",
+            "写|xie3",
+            "得|de5",
+            "还|hai2",
+            "快|kuai4"
+          ],
+          "spoken": "zi4 mu4/zhen1/kuai4 ! bi2/wo2/xie3/de5/hai2/kuai4 .",
+          "de": "Die Untertitel sind echt schnell! Schneller, als ich schreiben kann.",
+          "lit": "Die Untertitel sind wirklich schnell! Noch schneller als ich schreibe."
+        },
+        {
+          "id": "h6-cv17-16",
+          "who": "lena",
+          "zh": "可是浩然说得太快，字幕时常会写错。明天我得一直看着。",
+          "words": [
+            "可是|ke3 shi4",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "字幕|zi4 mu4",
+            "时常|shi2 chang2",
+            "会|hui4",
+            "写|xie3",
+            "错|cuo4",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "得|de5",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "着|zhe5"
+          ],
+          "spoken": "ke3 shi4/hao4 ran2/shuo1/de5/tai4/kuai4 , zi4 mu4/shi2 chang2/hui4/xie3/cuo4 . ming2 tian1/wo3/de5/yi4 zhi2/kan4/zhe5 .",
+          "de": "Aber Haoran redet zu schnell, dann machen die Untertitel oft Fehler. Morgen muss ich sie die ganze Zeit im Auge behalten.",
+          "lit": "Aber Haoran spricht zu schnell, die Untertitel schreiben oft falsch. Morgen muss ich die ganze Zeit hinschauen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然说得慢，字幕从来不会错。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "说|shuo1",
+                  "得|de5",
+                  "慢|man4",
+                  "字幕|zi4 mu4",
+                  "从来|cong2 lai2",
+                  "不|bu4",
+                  "会|hui4",
+                  "错|cuo4"
+                ],
+                "spoken": "hao4 ran2/shuo1/de5/man4 , zi4 mu4/cong2 lai2/bu2/hui4/cuo4 .",
+                "de": "Haoran spricht langsam, die Untertitel sind nie falsch.",
+                "why": "Haoran spricht eher schnell; darum muss Lena aufpassen."
+              },
+              {
+                "zh": "字幕写错了也没关系，反正没有人看。",
+                "words": [
+                  "字幕|zi4 mu4",
+                  "写|xie3",
+                  "错|cuo4",
+                  "了|le5",
+                  "也|ye3",
+                  "没关系|mei2 guan1 xi5",
+                  "反正|fan3 zheng4",
+                  "没有|mei2 you3",
+                  "人|ren2",
+                  "看|kan4"
+                ],
+                "spoken": "zi4 mu4/xie3/cuo4/le5/ye3/mei2 guan1 xi5 , fan3 zheng4/mei2 you3/ren2/kan4 .",
+                "de": "Fehler in den Untertiteln sind egal, die liest sowieso keiner.",
+                "why": "Für ausländische Zuschauer, die Chinesisch lernen, sind die Untertitel wichtig."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-17",
+          "who": "zhou",
+          "zh": "那我明天提醒他：慢一点儿，再慢一点儿！",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "明天|ming2 tian1",
+            "提醒|ti2 xing3",
+            "他|ta1",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "再|zai4",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "na4/wo3/ming2 tian1/ti2 xing3/ta1 : man4/yi4 dian3 r5 , zai4/man4/yi4 dian3 r5 !",
+          "de": "Dann erinnere ich ihn morgen: langsamer, noch langsamer!",
+          "lit": "Dann erinnere ich ihn morgen: etwas langsamer, noch etwas langsamer!"
+        },
+        {
+          "id": "h6-cv17-18",
+          "who": "lena",
+          "zh": "现在看画面……等一下，马师傅，您怎么坐在镜头前面了？",
+          "words": [
+            "现在|xian4 zai4",
+            "看|kan4",
+            "画面|hua4 mian4",
+            "等|deng3",
+            "一下|yi2 xia4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "您|nin2",
+            "怎么|zen3 me5",
+            "坐|zuo4",
+            "在|zai4",
+            "镜头|jing4 tou2",
+            "前面|qian2 mian4",
+            "了|le5"
+          ],
+          "spoken": "xian4 zai4/kan4/hua4 mian4/deng3/yi2 xia4 , ma3/shi1 fu5 , nin2/zen3 me5/zuo4/zai4/jing4 tou2/qian2 mian5/le5 ?",
+          "de": "Jetzt das Bild … Moment mal, Meister Ma, wieso sitzen Sie denn vor der Kamera?",
+          "lit": "Jetzt das Bild ansehen … warte kurz, Meister Ma, wieso sitzen Sie vor dem Objektiv?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "现在看画面……太好了，画面里一个人也没有。",
+                "words": [
+                  "现在|xian4 zai4",
+                  "看|kan4",
+                  "画面|hua4 mian4",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "画面|hua4 mian4",
+                  "里|li3",
+                  "一|yi1",
+                  "个人|ge4 ren2",
+                  "也|ye3",
+                  "没有|mei2 you3"
+                ],
+                "spoken": "xian4 zai4/kan4/hua4 mian4/tai4/hao3/le5 , hua4 mian4/li3/yi2/ge4 ren2/ye3/mei2 you3 .",
+                "de": "Jetzt das Bild … prima, es ist niemand zu sehen.",
+                "why": "Im Bild sitzt Meister Ma; Lena bemerkt ihn."
+              },
+              {
+                "zh": "现在看画面……马师傅，您的包子太好吃了。",
+                "words": [
+                  "现在|xian4 zai4",
+                  "看|kan4",
+                  "画面|hua4 mian4",
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "您|nin2",
+                  "的|de5",
+                  "包子|bao1 zi5",
+                  "太|tai4",
+                  "好吃|hao3 chi1",
+                  "了|le5"
+                ],
+                "spoken": "xian4 zai4/kan4/hua4 mian4/ma3/shi1 fu5 , nin2/de5/bao1 zi5/tai4/hao3 chi1/le5 .",
+                "de": "Jetzt das Bild … Meister Ma, Ihre Baozi sind köstlich.",
+                "why": "Lena prüft das Bild und wundert sich, dass Meister Ma darin sitzt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-19",
+          "who": "ma",
+          "zh": "厨房里太热了。店里只有这一个空调，就在窗台这儿。",
+          "words": [
+            "厨房|chu2 fang2",
+            "里|li3",
+            "太|tai4",
+            "热|re4",
+            "了|le5",
+            "店|dian4",
+            "里|li3",
+            "只有|zhi3 you3",
+            "这|zhe4",
+            "一|yi1",
+            "个|ge4",
+            "空调|kong1 tiao2",
+            "就|jiu4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "chu2 fang2/li5/tai4/re4/le5 . dian4/li5/zhi2 you3/zhe4/yi2/ge5/kong1 tiao2 , jiu4/zai4/chuang1 tai2/zhe4 r5 .",
+          "de": "In der Küche ist es zu heiß. Der Laden hat nur diese eine Klimaanlage, und die ist hier an der Fensterbank.",
+          "lit": "In der Küche ist es zu heiß. Der Laden hat nur diese eine Klimaanlage, sie ist genau hier an der Fensterbank."
+        },
+        {
+          "id": "h6-cv17-20",
+          "who": "lena",
+          "zh": "那明天我们把厨房的门打开，让冷风吹进去？",
+          "words": [
+            "那|na4",
+            "明天|ming2 tian1",
+            "我们|wo3 men5",
+            "把|ba3",
+            "厨房|chu2 fang2",
+            "的|de5",
+            "门|men2",
+            "打开|da3 kai1",
+            "让|rang4",
+            "冷|leng3",
+            "风|feng1",
+            "吹|chui1",
+            "进去|jin4 qu4"
+          ],
+          "spoken": "na4/ming2 tian1/wo3 men5/ba3/chu2 fang2/de5/men2/da3 kai1 , rang4/leng3/feng1/chui1/jin4 qu5 ?",
+          "de": "Dann machen wir morgen die Küchentür auf, damit die kühle Luft hineinweht?",
+          "lit": "Dann öffnen wir morgen die Tür der Küche und lassen den kalten Wind hineinblasen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那明天我们把空调关上吧，大家都别吹。",
+                "words": [
+                  "那|na4",
+                  "明天|ming2 tian1",
+                  "我们|wo3 men5",
+                  "把|ba3",
+                  "空调|kong1 tiao2",
+                  "关|guan1",
+                  "上|shang4",
+                  "吧|ba5",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "别|bie2",
+                  "吹|chui1"
+                ],
+                "spoken": "na4/ming2 tian1/wo3 men5/ba3/kong1 tiao2/guan1/shang4/ba5 , da4 jia1/dou1/bie2/chui1 .",
+                "de": "Dann schalten wir morgen die Klimaanlage aus, dann hat keiner was davon.",
+                "why": "Bei der Hitze und vielen Gästen wäre das keine Lösung."
+              },
+              {
+                "zh": "那您明天别来了，我们自己做包子。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "明天|ming2 tian1",
+                  "别|bie2",
+                  "来|lai2",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "自己|zi4 ji3",
+                  "做|zuo4",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "na4/nin2/ming2 tian1/bie2/lai2/le5 , wo3 men5/zi4 ji3/zuo4/bao1 zi5 .",
+                "de": "Dann kommen Sie morgen eben nicht, wir machen die Baozi selbst.",
+                "why": "Ohne Meister Ma gibt es keine Baozi; Lena sucht eine Lösung für ihn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-21",
+          "who": "ma",
+          "zh": "没用，厨房太远，风吹不到。明天客人排队，也要吹空调。",
+          "words": [
+            "没|mei2",
+            "用|yong4",
+            "厨房|chu2 fang2",
+            "太|tai4",
+            "远|yuan3",
+            "风|feng1",
+            "吹|chui1",
+            "不|bu4",
+            "到|dao4",
+            "明天|ming2 tian1",
+            "客人|ke4 ren2",
+            "排队|pai2 dui4",
+            "也|ye3",
+            "要|yao4",
+            "吹|chui1",
+            "空调|kong1 tiao2"
+          ],
+          "spoken": "mei2/yong4 , chu2 fang2/tai4/yuan3 , feng1/chui1/bu2/dao4 . ming2 tian1/ke4 ren2/pai2 dui4 , ye3/yao4/chui1/kong1 tiao2 .",
+          "de": "Bringt nichts, die Küche ist zu weit weg, da kommt kein Lüftchen an. Und morgen stehen die Gäste Schlange, die wollen auch Kühlung.",
+          "lit": "Nutzlos, die Küche ist zu weit, der Wind bläst nicht bis dahin. Morgen stehen die Gäste Schlange, sie müssen auch die Klimaanlage abbekommen."
+        },
+        {
+          "id": "h6-cv17-22",
+          "who": "zhou",
+          "zh": "那就把摄像头往左边调一调？",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "把|ba3",
+            "摄像头|she4 xiang4 tou2",
+            "往|wang3",
+            "左边|zuo3 bian5",
+            "调|tiao2",
+            "一|yi1",
+            "调|tiao2"
+          ],
+          "spoken": "na4/jiu4/ba3/she4 xiang4 tou2/wang2/zuo3 bian5/tiao2/yi4/tiao2 ?",
+          "de": "Dann drehen wir die Kamera eben etwas nach links?",
+          "lit": "Dann stellen wir die Kamera etwas nach links ein?"
+        },
+        {
+          "id": "h6-cv17-23",
+          "who": "lena",
+          "zh": "往左边就拍不到欣怡和浩然了。明天他们是主播，得在画面中间。",
+          "words": [
+            "往|wang3",
+            "左边|zuo3 bian5",
+            "就|jiu4",
+            "拍|pai1",
+            "不|bu4",
+            "到|dao4",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "了|le5",
+            "明天|ming2 tian1",
+            "他们|ta1 men5",
+            "是|shi4",
+            "主播|zhu3 bo1",
+            "得|dei3",
+            "在|zai4",
+            "画面|hua4 mian4",
+            "中间|zhong1 jian1"
+          ],
+          "spoken": "wang2/zuo3 bian5/jiu4/pai1/bu2/dao4/xin1 yi2/he2/hao4 ran2/le5 . ming2 tian1/ta1 men5/shi4/zhu3 bo1 , dei3/zai4/hua4 mian4/zhong1 jian1 .",
+          "de": "Weiter links sind Xinyi und Haoran nicht mehr im Bild. Morgen moderieren sie, sie müssen in der Bildmitte sein.",
+          "lit": "Nach links kann man Xinyi und Haoran nicht mehr aufnehmen. Morgen sind sie die Moderatoren, sie müssen in der Mitte des Bildes sein.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "往左边就好了，明天的主播是马师傅。",
+                "words": [
+                  "往|wang3",
+                  "左边|zuo3 bian5",
+                  "就|jiu4",
+                  "好|hao3",
+                  "了|le5",
+                  "明天|ming2 tian1",
+                  "的|de5",
+                  "主播|zhu3 bo1",
+                  "是|shi4",
+                  "马|ma3",
+                  "师傅|shi1 fu5"
+                ],
+                "spoken": "wang2/zuo3 bian5/jiu4/hao3/le5 , ming2 tian1/de5/zhu3 bo1/shi4/ma3/shi1 fu5 .",
+                "de": "Links ist gut, morgen moderiert ja Meister Ma.",
+                "why": "Xinyi und Haoran moderieren; Meister Ma will gerade nicht vor die Kamera."
+              },
+              {
+                "zh": "往左边也行，反正没有人看。",
+                "words": [
+                  "往|wang3",
+                  "左边|zuo3 bian5",
+                  "也|ye3",
+                  "行|xing2",
+                  "反正|fan3 zheng4",
+                  "没有|mei2 you3",
+                  "人|ren2",
+                  "看|kan4"
+                ],
+                "spoken": "wang2/zuo3 bian5/ye3/xing2 , fan3 zheng4/mei2 you3/ren2/kan4 .",
+                "de": "Links geht auch, es schaut ja sowieso keiner zu.",
+                "why": "Zur Sendung zum vierten Jahrestag erwarten sie viele Zuschauer."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-24",
+          "who": "zhou",
+          "zh": "马师傅，那您明天就坐在这儿吧，正好上镜头。",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "那|na4",
+            "您|nin2",
+            "明天|ming2 tian1",
+            "就|jiu4",
+            "坐|zuo4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "吧|ba5",
+            "正好|zheng4 hao3",
+            "上|shang4",
+            "镜头|jing4 tou2"
+          ],
+          "spoken": "ma3/shi1 fu5 , na4/nin2/ming2 tian1/jiu4/zuo4/zai4/zhe4 r5/ba5 , zheng4 hao3/shang4/jing4 tou2 .",
+          "de": "Meister Ma, dann sitzen Sie morgen eben hier – passt doch perfekt ins Bild.",
+          "lit": "Meister Ma, dann sitzen Sie morgen genau hier, gerade richtig, um ins Bild zu kommen."
+        },
+        {
+          "id": "h6-cv17-25",
+          "who": "ma",
+          "zh": "……那我不说话，我就坐在这儿包包子。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "不|bu4",
+            "说话|shuo1 hua4",
+            "我|wo3",
+            "就|jiu4",
+            "坐|zuo4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "包|bao1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "na4/wo3/bu4/shuo1 hua4 , wo3/jiu4/zuo4/zai4/zhe4 r5/bao1/bao1 zi5 .",
+          "de": "… Dann sage ich aber nichts. Ich sitze hier und falte Baozi.",
+          "lit": "… Dann spreche ich nicht, ich sitze nur hier und mache Baozi."
+        },
+        {
+          "id": "h6-cv17-26",
+          "who": "lena",
+          "zh": "好！明天的观众一定会问：窗台前面那位包包子的师傅是谁？",
+          "words": [
+            "好|hao3",
+            "明天|ming2 tian1",
+            "的|de5",
+            "观众|guan1 zhong4",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "问|wen4",
+            "窗台|chuang1 tai2",
+            "前面|qian2 mian4",
+            "那|na4",
+            "位|wei4",
+            "包|bao1",
+            "包子|bao1 zi5",
+            "的|de5",
+            "师傅|shi1 fu5",
+            "是|shi4",
+            "谁|shei2"
+          ],
+          "spoken": "hao3 ! ming2 tian1/de5/guan1 zhong4/yi2 ding4/hui4/wen4 : chuang1 tai2/qian2 mian5/na4/wei4/bao1/bao1 zi5/de5/shi1 fu5/shi4/shei2 ?",
+          "de": "Abgemacht! Die Zuschauer werden morgen bestimmt fragen: Wer ist der Meister, der da an der Fensterbank Baozi faltet?",
+          "lit": "Gut! Die Zuschauer von morgen werden bestimmt fragen: Wer ist der Meister vor der Fensterbank, der Baozi macht?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好！明天您一定要对着镜头说五分钟。",
+                "words": [
+                  "好|hao3",
+                  "明天|ming2 tian1",
+                  "您|nin2",
+                  "一定|yi2 ding4",
+                  "要|yao4",
+                  "对|dui4",
+                  "着|zhe5",
+                  "镜头|jing4 tou2",
+                  "说|shuo1",
+                  "五|wu3",
+                  "分钟|fen1 zhong1"
+                ],
+                "spoken": "hao3 ! ming2 tian1/nin2/yi2 ding4/yao4/dui4/zhe5/jing4 tou2/shuo1/wu3/fen1 zhong1 .",
+                "de": "Abgemacht! Morgen müssen Sie fünf Minuten in die Kamera sprechen.",
+                "why": "Meister Ma hat gerade gesagt, dass er nichts sagt."
+              },
+              {
+                "zh": "好！那我们明天把窗台搬走。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "把|ba3",
+                  "窗台|chuang1 tai2",
+                  "搬|ban1",
+                  "走|zou3"
+                ],
+                "spoken": "hao3 ! na4/wo3 men5/ming2 tian1/ba3/chuang1 tai2/ban1/zou3 .",
+                "de": "Abgemacht! Dann räumen wir morgen die Fensterbank weg.",
+                "why": "Eine Fensterbank lässt sich nicht wegtragen, und dort verkauft der Laden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv17-27",
+          "who": "zhou",
+          "zh": "我就说：这是我们店里最怕热的人。",
+          "words": [
+            "我|wo3",
+            "就|jiu4",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "我们|wo3 men5",
+            "店|dian4",
+            "里|li3",
+            "最|zui4",
+            "怕|pa4",
+            "热|re4",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "wo3/jiu4/shuo1 : zhe4/shi4/wo3 men5/dian4/li5/zui4/pa4/re4/de5/ren2 .",
+          "de": "Dann sage ich: Das ist der Mensch in unserem Laden, der Hitze am wenigsten verträgt.",
+          "lit": "Ich sage dann: Das ist der Mensch in unserem Laden, der sich am meisten vor Hitze fürchtet."
+        },
+        {
+          "id": "h6-cv17-28",
+          "who": "ma",
+          "zh": "也是最怕镜头的人。",
+          "words": [
+            "也|ye3",
+            "是|shi4",
+            "最|zui4",
+            "怕|pa4",
+            "镜头|jing4 tou2",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "ye3/shi4/zui4/pa4/jing4 tou2/de5/ren2 .",
+          "de": "Und der am meisten Angst vor der Kamera hat.",
+          "lit": "Auch der Mensch, der sich am meisten vor dem Objektiv fürchtet."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wofür sind die weißen Anschlüsse?",
+          "options": [
+            "Für die Mikrofone.",
+            "Für die Kamera.",
+            "Für die Klimaanlage."
+          ],
+          "answer": 0,
+          "at": "h6-cv17-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv17-05",
+          "at": "h6-cv17-06",
+          "q": {
+            "id": "h6-cv17-q1",
+            "zh": "为什么东西都要贴在墙边？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "东西|dong1 xi5",
+              "都|dou1",
+              "要|yao4",
+              "贴|tie1",
+              "在|zai4",
+              "墙|qiang2",
+              "边|bian1"
+            ],
+            "spoken": "wei4 shen2 me5/dong1 xi5/dou1/yao4/tie1/zai4/qiang2/bian1 ?",
+            "de": "Warum soll alles an der Wand entlang festgeklebt werden?"
+          },
+          "options": [
+            {
+              "id": "h6-cv17-q1a",
+              "zh": "明天人多，万一有人踩到，就麻烦了。",
+              "words": [
+                "明天|ming2 tian1",
+                "人|ren2",
+                "多|duo1",
+                "万一|wan4 yi1",
+                "有|you3",
+                "人|ren2",
+                "踩|cai3",
+                "到|dao4",
+                "就|jiu4",
+                "麻烦|ma2 fan5",
+                "了|le5"
+              ],
+              "spoken": "ming2 tian1/ren2/duo1 , wan4 yi1/you3/ren2/cai3/dao4 , jiu4/ma2 fan5/le5 .",
+              "de": "Morgen sind viele Leute da; falls jemand drauftritt, gibt es Ärger."
+            },
+            {
+              "id": "h6-cv17-q1b",
+              "zh": "墙边比较好看。",
+              "words": [
+                "墙|qiang2",
+                "边|bian1",
+                "比较|bi3 jiao4",
+                "好看|hao3 kan4"
+              ],
+              "spoken": "qiang2/bian1/bi3 jiao4/hao3 kan4 .",
+              "de": "An der Wand sieht es schöner aus."
+            },
+            {
+              "id": "h6-cv17-q1c",
+              "zh": "马师傅不喜欢黑色的东西。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "黑色|hei1 se4",
+                "的|de5",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "ma3/shi1 fu5/bu4/xi3 huan5/hei1 se4/de5/dong1 xi5 .",
+              "de": "Meister Ma mag nichts Schwarzes."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was verspricht Lena Meister Ma?",
+          "options": [
+            "Die Kamera zeigt auf die Fensterbank, die Küche ist nicht im Bild.",
+            "Er darf morgen frei nehmen.",
+            "Er bekommt eine eigene Klimaanlage."
+          ],
+          "answer": 0,
+          "at": "h6-cv17-08"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv17-09",
+          "at": "h6-cv17-11",
+          "q": {
+            "id": "h6-cv17-q2",
+            "zh": "马师傅为什么也在纪录片里？",
+            "words": [
+              "马|ma3",
+              "师傅|shi1 fu5",
+              "为什么|wei4 shen2 me5",
+              "也|ye3",
+              "在|zai4",
+              "纪录片|ji4 lu4 pian4",
+              "里|li3"
+            ],
+            "spoken": "ma3/shi1 fu5/wei4 shen2 me5/ye3/zai4/ji4 lu4 pian4/li3 ?",
+            "de": "Warum ist Meister Ma trotzdem im Dokumentarfilm?"
+          },
+          "options": [
+            {
+              "id": "h6-cv17-q2a",
+              "zh": "导演早上四点拍的，他没看见导演。",
+              "words": [
+                "导演|dao3 yan3",
+                "早上|zao3 shang5",
+                "四|si4",
+                "点|dian3",
+                "拍|pai1",
+                "的|de5",
+                "他|ta1",
+                "没|mei2",
+                "看见|kan4 jian4",
+                "导演|dao3 yan3"
+              ],
+              "spoken": "dao2 yan2/zao3 shang5/si4/dian3/pai1/de5 , ta1/mei2/kan4 jian4/dao2 yan3 .",
+              "de": "Der Regisseur filmte um vier Uhr morgens, und er hat ihn nicht bemerkt."
+            },
+            {
+              "id": "h6-cv17-q2b",
+              "zh": "他很想上电视。",
+              "words": [
+                "他|ta1",
+                "很|hen3",
+                "想|xiang3",
+                "上|shang4",
+                "电视|dian4 shi4"
+              ],
+              "spoken": "ta1/hen2/xiang3/shang4/dian4 shi4 .",
+              "de": "Er wollte unbedingt ins Fernsehen."
+            },
+            {
+              "id": "h6-cv17-q2c",
+              "zh": "小周请他去的。",
+              "words": [
+                "小|xiao3",
+                "周|zhou1",
+                "请|qing3",
+                "他|ta1",
+                "去|qu4",
+                "的|de5"
+              ],
+              "spoken": "xiao3/zhou1/qing3/ta1/qu4/de5 .",
+              "de": "Xiao Zhou hat ihn darum gebeten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv17-14",
+          "gap": 16,
+          "wrong": [
+            "频道|pin2 dao4",
+            "主播|zhu3 bo1"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h6-cv17-19"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv17-15",
+          "at": "h6-cv17-19",
+          "q": {
+            "id": "h6-cv17-q3",
+            "zh": "马师傅为什么坐在镜头前面？",
+            "words": [
+              "马|ma3",
+              "师傅|shi1 fu5",
+              "为什么|wei4 shen2 me5",
+              "坐|zuo4",
+              "在|zai4",
+              "镜头|jing4 tou2",
+              "前面|qian2 mian4"
+            ],
+            "spoken": "ma3/shi1 fu5/wei4 shen2 me5/zuo4/zai4/jing4 tou2/qian2 mian5 ?",
+            "de": "Warum sitzt Meister Ma vor der Kamera?"
+          },
+          "options": [
+            {
+              "id": "h6-cv17-q3a",
+              "zh": "厨房太热，店里唯一的空调在窗台那儿。",
+              "words": [
+                "厨房|chu2 fang2",
+                "太|tai4",
+                "热|re4",
+                "店|dian4",
+                "里|li3",
+                "唯一|wei2 yi1",
+                "的|de5",
+                "空调|kong1 tiao2",
+                "在|zai4",
+                "窗台|chuang1 tai2",
+                "那儿|na4 r5"
+              ],
+              "spoken": "chu2 fang2/tai4/re4 , dian4/li5/wei2 yi1/de5/kong1 tiao2/zai4/chuang1 tai2/na4 r5 .",
+              "de": "In der Küche ist es zu heiß, und die einzige Klimaanlage ist an der Fensterbank."
+            },
+            {
+              "id": "h6-cv17-q3b",
+              "zh": "他想上直播。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "上|shang4",
+                "直播|zhi2 bo1"
+              ],
+              "spoken": "ta1/xiang3/shang4/zhi2 bo1 .",
+              "de": "Er will in die Livesendung."
+            },
+            {
+              "id": "h6-cv17-q3c",
+              "zh": "丽娜请他坐在那儿。",
+              "words": [
+                "丽娜|li4 na4",
+                "请|qing3",
+                "他|ta1",
+                "坐|zuo4",
+                "在|zai4",
+                "那儿|na4 r5"
+              ],
+              "spoken": "li4 na4/qing3/ta1/zuo4/zai4/na4 r5 .",
+              "de": "Lena hat ihn gebeten, sich dorthin zu setzen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv17-12",
+            "h6-cv17-22",
+            "h6-cv17-25"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv17-22",
+          "at": "h6-cv17-23",
+          "q": {
+            "id": "h6-cv17-q4",
+            "zh": "摄像头为什么不能对着左边？",
+            "words": [
+              "摄像头|she4 xiang4 tou2",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "能|neng2",
+              "对|dui4",
+              "着|zhe5",
+              "左边|zuo3 bian5"
+            ],
+            "spoken": "she4 xiang4 tou2/wei4 shen2 me5/bu4/neng2/dui4/zhe5/zuo3 bian5 ?",
+            "de": "Warum kann die Kamera nicht nach links zeigen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv17-q4a",
+              "zh": "那样就拍不到欣怡和浩然了。",
+              "words": [
+                "那样|na4 yang4",
+                "就|jiu4",
+                "拍|pai1",
+                "不|bu4",
+                "到|dao4",
+                "欣怡|xin1 yi2",
+                "和|he2",
+                "浩然|hao4 ran2",
+                "了|le5"
+              ],
+              "spoken": "na4 yang4/jiu4/pai1/bu2/dao4/xin1 yi2/he2/hao4 ran2/le5 .",
+              "de": "Dann wären Xinyi und Haoran nicht mehr im Bild."
+            },
+            {
+              "id": "h6-cv17-q4b",
+              "zh": "左边太黑了。",
+              "words": [
+                "左边|zuo3 bian5",
+                "太|tai4",
+                "黑|hei1",
+                "了|le5"
+              ],
+              "spoken": "zuo3 bian5/tai4/hei1/le5 .",
+              "de": "Links ist es zu dunkel."
+            },
+            {
+              "id": "h6-cv17-q4c",
+              "zh": "马师傅说不行。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "说|shuo1",
+                "不行|bu4 xing2"
+              ],
+              "spoken": "ma3/shi1 fu5/shuo1/bu4 xing2 .",
+              "de": "Meister Ma ist dagegen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will Meister Ma morgen tun?",
+          "options": [
+            "An der Fensterbank sitzen und Baozi falten, ohne zu sprechen.",
+            "Zu Hause bleiben.",
+            "Mit Xinyi moderieren."
+          ],
+          "answer": 0,
+          "at": "h6-cv17-25"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "镜头|jing4 tou2",
+            "字幕|zi4 mu4",
+            "频率|pin2 lv4",
+            "主播|zhu3 bo1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

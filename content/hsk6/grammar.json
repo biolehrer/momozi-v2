@@ -1728,6 +1728,92 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g321",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 443",
+      "title": "Schau, wie er …: 瞧把他高兴得 (qiáo bǎ tā gāoxìng de)",
+      "summary": "瞧 (qiáo) heißt im Gespräch dasselbe wie 看 (kàn) „schauen“. Mit 瞧把 + Person + Adjektiv + 得 (de) ruft man aus, in welchem Zustand jemand gerade ist: „Schau nur, wie … er ist!“ Nach 得 (de) steht oft nichts mehr; wie sehr, denkt sich jeder selbst. 瞧把他高兴得 (qiáo bǎ tā gāoxìng de)！ Schau nur, wie er sich freut!",
+      "explain": [
+        "Der Satz sieht aus wie ein Satz mit 把, aber niemand tut der Person etwas: Ein Ereignis hat sie in diesen Zustand gebracht. Darum passen Gefühle und Zustände: 瞧把你得意得 (qiáo bǎ nǐ déyì de) „du bist ja ganz stolz!“, 瞧把孩子累得 (qiáo bǎ háizi lèi de) „schau, wie müde das Kind ist!“.",
+        "Statt 瞧 sagt man ebenso 看 (kàn): 看把你急得 (kàn bǎ nǐ jí de) „du bist ja ganz ungeduldig!“. Oft folgt doch noch, wie sehr: 瞧把他高兴得跳了起来 (qiáo bǎ tā gāoxìng de tiào le qǐlái) „er hat vor Freude einen Sprung gemacht“. Im Netz und in Chats steht statt 得 (de) oft 的; gesprochen klingt beides gleich (de)."
+      ],
+      "patterns": [
+        {
+          "form": "瞧 / 看 (kàn) + 把 + Person + Adjektiv + 得 (de), oft ohne „wie sehr“",
+          "de": "schau nur, wie … er/sie/du ist!"
+        }
+      ],
+      "examples": [
+        "h6-l81-s12",
+        "h6-l81-s13"
+      ],
+      "pitfalls": [
+        "Die Wendung ist ein Ausruf über jemanden, den man vor sich sieht, oft halb neckend. Für eine sachliche Aussage mit Grund passt sie nicht; dann sagt man einfach 他很高兴，因为他赢了比赛 „er freut sich, weil er den Wettkampf gewonnen hat“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g320",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 448",
+      "title": "Schau dich an: 看你吓的 (kàn nǐ xià de)",
+      "summary": "Mit 看你 (kàn nǐ) + Adjektiv oder Verb + 的 (de) sagt man jemandem halb neckend, halb beruhigend, wie er gerade aussieht: „Schau dich an, wie … du bist!“ Meist heißt das zugleich: Das ist doch nicht so schlimm. 看你吓的 (kàn nǐ xià de)，是我！ Du bist ja ganz erschrocken – ich bin’s nur!",
+      "explain": [
+        "Dazwischen steht, was man an dem anderen sieht: 看你急的 (kàn nǐ jí de) „du bist ja ganz ungeduldig“, 看你累的 (kàn nǐ lèi de) „du bist ja völlig erschöpft“, 看你高兴的 (kàn nǐ gāoxìng de) „du strahlst ja richtig“. Statt 你 kann auch eine andere Person stehen: 看他吓的 (kàn tā xià de) „schau, wie erschrocken er ist“.",
+        "Die Wendung ist nah an der aus Lektion {lektion:h6-g321}: Mit 把 betont man, was jemanden in diesen Zustand gebracht hat, etwa 看把你吓的 (kàn bǎ nǐ xià de); ohne 把 schaut man nur auf die Person. Folgt noch, wie sehr, steht 得 (de): 看你吓得脸都白了 (kàn nǐ xià de liǎn dōu bái le) „du bist ja ganz blass vor Schreck“."
+      ],
+      "patterns": [
+        {
+          "form": "看 (kàn) + 你 / Person + Adjektiv / Verb + 的",
+          "de": "schau dich an, wie … du bist! (neckend oder beruhigend)"
+        }
+      ],
+      "examples": [
+        "h6-l83-s14",
+        "h6-l83-s15"
+      ],
+      "pitfalls": [
+        "Das ist kein 看 (kàn) „ansehen“ mit Objekt: 看你吓的 (kàn nǐ xià de) heißt nicht „sieh an, was du erschreckt hast“. Ernsthafte Kritik passt nicht hinein; die Wendung klingt immer freundlich oder spöttisch, nie förmlich."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g329",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Netzsprache",
+      "summary": "Im chinesischen Netz entstehen ständig neue Wörter, 网络用语 (wǎngluò yòngyǔ). Viele sind nach einem Jahr vergessen, manche gehen in die Alltagssprache ein: 点赞 (diǎnzàn) „mit Daumen hoch loben“ steht heute sogar in der HSK-Wortliste.",
+      "explain": [
+        "Das staatliche Zentrum für Sprachressourcen, 国家语言资源监测与研究中心, wählt jedes Jahr zehn Netzwörter des Jahres aus, die 年度十大网络用语 (niándù shí dà wǎngluò yòngyǔ). Bekannte Beispiele: 吃瓜群众 (chīguā qúnzhòng), wörtlich „die Melonen essende Menge“, für Leute, die einem Streit im Netz nur zuschauen, und 打call (dǎ call) für „jemanden anfeuern“.",
+        "Beim Anschauen von Videos laufen oft Kommentare quer über das Bild, 弹幕 (dànmù), wörtlich „Geschossvorhang“. Darin stehen gern Zahlen: 666 (liùliùliù) heißt „klasse, stark gemacht“, weil es wie 溜溜溜 (liùliùliù) „geschickt“ klingt."
+      ],
+      "patterns": [
+        {
+          "form": "网络用语 (wǎngluò yòngyǔ)",
+          "de": "Netzsprache"
+        },
+        {
+          "form": "弹幕 (dànmù)",
+          "de": "Kommentare, die über das Video laufen"
+        },
+        {
+          "form": "吃瓜群众 (chīguā qúnzhòng)",
+          "de": "Leute, die nur zuschauen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

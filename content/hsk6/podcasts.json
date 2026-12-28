@@ -21799,6 +21799,1431 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc17",
+      "title": "Vier Jahre live",
+      "scene": "Ausschnitt der Live-Sendung zum vierten Jahrestag: ein Gast, Hörerfragen und Geschichten aus Harbin.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "daoyan": {
+          "name": "导演",
+          "de": "der Regisseur",
+          "voice": "m"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc17-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收看我们的直播！今天是我们播客的四周年纪念日。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收看|shou1 kan4",
+            "我们|wo3 men5",
+            "的|de5",
+            "直播|zhi2 bo1",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "我们|wo3 men5",
+            "播客|bo1 ke4",
+            "的|de5",
+            "四周|si4 zhou1",
+            "年纪|nian2 ji4",
+            "念|nian4",
+            "日|ri4"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 kan4/wo3 men5/de5/zhi2 bo1 ! jin1 tian1/shi4/wo3 men5/bo1 ke4/de5/si4 zhou1/nian2 ji4/nian4/ri4 .",
+          "de": "Hallo zusammen und willkommen zu unserer Livesendung! Heute wird unser Podcast vier Jahre alt.",
+          "lit": "Hallo alle, willkommen beim Zuschauen unserer Livesendung! Heute ist der Gedenktag zum vierjährigen Bestehen unseres Podcasts."
+        },
+        {
+          "id": "h6-pc17-02",
+          "who": "haoran",
+          "zh": "我是浩然。四年前欣怡录了第一期，当时只有三十个人听，到今天已经播了两百多期。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "四|si4",
+            "年|nian2",
+            "前|qian2",
+            "欣怡|xin1 yi2",
+            "录|lu4",
+            "了|le5",
+            "第|di4",
+            "一|yi1",
+            "期|qi1",
+            "当时|dang1 shi2",
+            "只有|zhi3 you3",
+            "三|san1",
+            "十|shi2",
+            "个人|ge4 ren2",
+            "听|ting1",
+            "到|dao4",
+            "今天|jin1 tian1",
+            "已经|yi3 jing1",
+            "播|bo1",
+            "了|le5",
+            "两|liang3",
+            "百|bai3",
+            "多|duo1",
+            "期|qi1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . si4/nian2/qian2/xin1 yi2/lu4/le5/di4/yi1/qi1 , dang1 shi2/zhi2 you3/san1/shi2/ge4 ren2/ting1 , dao4/jin1 tian1/yi3 jing1/bo1/le5/liang2/bai3/duo1/qi1 .",
+          "de": "Ich bin Haoran. Vor vier Jahren hat Xinyi die erste Folge aufgenommen, damals hörten nur dreißig Leute zu; inzwischen sind es über zweihundert Folgen.",
+          "lit": "Ich bin Haoran. Vor vier Jahren hat Xinyi die erste Folge aufgenommen, damals hörten nur dreißig Leute, bis heute sind schon über zweihundert Folgen gesendet worden."
+        },
+        {
+          "id": "h6-pc17-03",
+          "who": "xinyi",
+          "zh": "第一期我录了五遍。浩然第一次来的时候，还迟到了十五分钟。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "期|qi1",
+            "我|wo3",
+            "录|lu4",
+            "了|le5",
+            "五|wu3",
+            "遍|bian4",
+            "浩然|hao4 ran2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "来|lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "还|hai2",
+            "迟到|chi2 dao4",
+            "了|le5",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "di4/yi1/qi1/wo3/lu4/le5/wu3/bian4 . hao4 ran2/di4/yi1/ci4/lai2/de5/shi2 hou5 , hai2/chi2 dao4/le5/shi2/wu3/fen1 zhong1 .",
+          "de": "Die erste Folge habe ich fünfmal aufgenommen. Und als Haoran zum ersten Mal kam, war er eine Viertelstunde zu spät.",
+          "lit": "Die erste Folge habe ich fünfmal aufgenommen. Als Haoran das erste Mal kam, kam er auch noch eine Viertelstunde zu spät."
+        },
+        {
+          "id": "h6-pc17-04",
+          "who": "haoran",
+          "zh": "四年了，我还是每次都迟到。这也是一种坚持嘛。",
+          "words": [
+            "四|si4",
+            "年|nian2",
+            "了|le5",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "迟到|chi2 dao4",
+            "这|zhe4",
+            "也|ye3",
+            "是|shi4",
+            "一|yi1",
+            "种|zhong3",
+            "坚持|jian1 chi2",
+            "嘛|ma5"
+          ],
+          "spoken": "si4/nian2/le5 , wo3/hai2 shi5/mei3/ci4/dou1/chi2 dao4 . zhe4/ye3/shi4/yi4/zhong3/jian1 chi2/ma5 .",
+          "de": "Vier Jahre, und ich komme immer noch jedes Mal zu spät. Das ist doch auch eine Art Ausdauer.",
+          "lit": "Vier Jahre, ich komme immer noch jedes Mal zu spät. Das ist ja auch eine Art Beharrlichkeit."
+        },
+        {
+          "id": "h6-pc17-05",
+          "who": "xinyi",
+          "zh": "由于去年只用了一部手机，声音一会儿大一会儿小，今年丽娜从出版社借来了两个摄像头。",
+          "words": [
+            "由于|you2 yu2",
+            "去年|qu4 nian2",
+            "只|zhi3",
+            "用|yong4",
+            "了|le5",
+            "一|yi1",
+            "部|bu4",
+            "手机|shou3 ji1",
+            "声音|sheng1 yin1",
+            "一会儿|yi2 hui4 r5",
+            "大|da4",
+            "一会儿|yi2 hui4 r5",
+            "小|xiao3",
+            "今年|jin1 nian2",
+            "丽娜|li4 na4",
+            "从|cong2",
+            "出版社|chu1 ban3 she4",
+            "借|jie4",
+            "来|lai2",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "摄像头|she4 xiang4 tou2"
+          ],
+          "spoken": "you2 yu2/qu4 nian2/zhi3/yong4/le5/yi2/bu4/shou3 ji1 , sheng1 yin1/yi2 hui4 r5/da4/yi2 hui4 r5/xiao3 , jin1 nian2/li4 na4/cong2/chu1 ban3 she4/jie4/lai2/le5/liang3/ge5/she4 xiang4 tou2 .",
+          "de": "Weil wir letztes Jahr nur ein Handy hatten und der Ton mal laut, mal leise war, hat Lena dieses Jahr zwei Kameras aus dem Verlag geliehen.",
+          "lit": "Weil man letztes Jahr nur ein Handy benutzt hat und der Ton mal laut, mal leise war, hat Lena dieses Jahr aus dem Verlag zwei Kameras geliehen."
+        },
+        {
+          "id": "h6-pc17-06",
+          "who": "xinyi",
+          "zh": "此外，画面下面还有字幕，学中文的朋友可以一边听一边看。",
+          "words": [
+            "此外|ci3 wai4",
+            "画面|hua4 mian4",
+            "下面|xia4 mian4",
+            "还|hai2",
+            "有|you3",
+            "字幕|zi4 mu4",
+            "学|xue2",
+            "中文|zhong1 wen2",
+            "的|de5",
+            "朋友|peng2 you5",
+            "可以|ke3 yi3",
+            "一边|yi4 bian1",
+            "听|ting1",
+            "一边|yi4 bian1",
+            "看|kan4"
+          ],
+          "spoken": "ci3 wai4 , hua4 mian4/xia4 mian5/hai2/you3/zi4 mu4 , xue2/zhong1 wen2/de5/peng2 you5/ke2 yi3/yi4 bian1/ting1/yi4 bian1/kan4 .",
+          "de": "Außerdem gibt es unten im Bild Untertitel; wer Chinesisch lernt, kann zuhören und mitlesen.",
+          "lit": "Außerdem gibt es unter dem Bild auch Untertitel, Freunde, die Chinesisch lernen, können zugleich hören und sehen."
+        },
+        {
+          "id": "h6-pc17-07",
+          "who": "haoran",
+          "zh": "字幕是人工智能做的，所以我今天说话要慢一点儿。",
+          "words": [
+            "字幕|zi4 mu4",
+            "是|shi4",
+            "人工智能|ren2 gong1 zhi4 neng2",
+            "做|zuo4",
+            "的|de5",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "今天|jin1 tian1",
+            "说话|shuo1 hua4",
+            "要|yao4",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "zi4 mu4/shi4/ren2 gong1 zhi4 neng2/zuo4/de5 , suo2 yi2/wo3/jin1 tian1/shuo1 hua4/yao4/man4/yi4 dian3 r5 .",
+          "de": "Die Untertitel macht eine KI, darum muss ich heute etwas langsamer sprechen.",
+          "lit": "Die Untertitel sind von künstlicher Intelligenz gemacht, darum muss ich heute etwas langsamer sprechen."
+        },
+        {
+          "id": "h6-pc17-08",
+          "who": "xinyi",
+          "zh": "今天还有一位特别的观众：晓雨。她就坐在下面，一直在笑。",
+          "words": [
+            "今天|jin1 tian1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "特别|te4 bie2",
+            "的|de5",
+            "观众|guan1 zhong4",
+            "晓雨|xiao3 yu3",
+            "她|ta1",
+            "就|jiu4",
+            "坐|zuo4",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "笑|xiao4"
+          ],
+          "spoken": "jin1 tian1/hai2/you3/yi2/wei4/te4 bie2/de5/guan1 zhong4 : xiao2 yu3 . ta1/jiu4/zuo4/zai4/xia4 mian5 , yi4 zhi2/zai4/xiao4 .",
+          "de": "Heute ist auch eine besondere Zuschauerin da: Xiaoyu. Sie sitzt gleich hier unten und lacht die ganze Zeit.",
+          "lit": "Heute gibt es noch eine besondere Zuschauerin: Xiaoyu. Sie sitzt gleich unten und lacht die ganze Zeit."
+        },
+        {
+          "id": "h6-pc17-09",
+          "who": "xiaoyu",
+          "zh": "我是来听他有没有乱说的。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "来|lai2",
+            "听|ting1",
+            "他|ta1",
+            "有|you3",
+            "没有|mei2 you3",
+            "乱|luan4",
+            "说|shuo1",
+            "的|de5"
+          ],
+          "spoken": "wo3/shi4/lai2/ting1/ta1/you3/mei2 you3/luan4/shuo1/de5 .",
+          "de": "Ich bin gekommen, um aufzupassen, dass er keinen Unsinn erzählt.",
+          "lit": "Ich bin gekommen, um zu hören, ob er Unsinn redet."
+        },
+        {
+          "id": "h6-pc17-10",
+          "who": "haoran",
+          "zh": "有你在这儿，我哪儿敢乱说？",
+          "words": [
+            "有|you3",
+            "你|ni3",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "我|wo3",
+            "哪儿|na3 r5",
+            "敢|gan3",
+            "乱|luan4",
+            "说|shuo1"
+          ],
+          "spoken": "you2/ni3/zai4/zhe4 r5 , wo2/na2 r5/gan3/luan4/shuo1 ?",
+          "de": "Wenn du hier bist, wie könnte ich mich da trauen, Unsinn zu erzählen?",
+          "lit": "Wenn du hier bist, wo würde ich wagen, Unsinn zu reden?"
+        },
+        {
+          "id": "h6-pc17-11",
+          "who": "xinyi",
+          "zh": "那我们一会儿就知道了。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "一会儿|yi2 hui4 r5",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "了|le5"
+          ],
+          "spoken": "na4/wo3 men5/yi2 hui4 r5/jiu4/zhi1 dao4/le5 .",
+          "de": "Das werden wir ja gleich sehen.",
+          "lit": "Dann werden wir es gleich wissen."
+        },
+        {
+          "id": "h6-pc17-12",
+          "who": "xinyi",
+          "zh": "今天的第一个环节是访谈。嘉宾是一位拍纪录片的导演，导演，您好！",
+          "words": [
+            "今天|jin1 tian1",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "环节|huan2 jie2",
+            "是|shi4",
+            "访谈|fang3 tan2",
+            "嘉宾|jia1 bin1",
+            "是|shi4",
+            "一|yi1",
+            "位|wei4",
+            "拍|pai1",
+            "纪录片|ji4 lu4 pian4",
+            "的|de5",
+            "导演|dao3 yan3",
+            "导演|dao3 yan3",
+            "您|nin2",
+            "好|hao3"
+          ],
+          "spoken": "jin1 tian1/de5/di4/yi1/ge5/huan2 jie2/shi4/fang3 tan2 . jia1 bin1/shi4/yi2/wei4/pai1/ji4 lu4 pian4/de5/dao2 yan3 , dao2 yan3 , nin2/hao3 !",
+          "de": "Der erste Programmpunkt heute ist ein Gespräch. Unser Gast ist ein Dokumentarfilmer – guten Abend!",
+          "lit": "Der erste Programmteil heute ist ein Interview. Der Gast ist ein Regisseur, der Dokumentarfilme dreht. Regisseur, guten Tag!"
+        },
+        {
+          "id": "h6-pc17-13",
+          "who": "daoyan",
+          "zh": "大家好。去年我在这家店拍过马师傅。早上四点，他一个人在厨房里包包子。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "去年|qu4 nian2",
+            "我|wo3",
+            "在|zai4",
+            "这|zhe4",
+            "家|jia1",
+            "店|dian4",
+            "拍|pai1",
+            "过|guo4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "他|ta1",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "在|zai4",
+            "厨房|chu2 fang2",
+            "里|li3",
+            "包|bao1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "da4 jia1/hao3 . qu4 nian2/wo3/zai4/zhe4/jia1/dian4/pai1/guo4/ma3/shi1 fu5 . zao3 shang5/si4/dian3 , ta1/yi2/ge4 ren2/zai4/chu2 fang2/li5/bao1/bao1 zi5 .",
+          "de": "Hallo zusammen. Letztes Jahr habe ich in diesem Laden Meister Ma gefilmt: um vier Uhr morgens, allein in der Küche beim Baozi-Falten.",
+          "lit": "Hallo alle. Letztes Jahr habe ich in diesem Laden Meister Ma gefilmt. Um vier Uhr morgens macht er allein in der Küche Baozi."
+        },
+        {
+          "id": "h6-pc17-14",
+          "who": "xinyi",
+          "zh": "那个镜头我们都看过。马师傅说，他根本不知道您在拍。",
+          "words": [
+            "那个|na4 ge5",
+            "镜头|jing4 tou2",
+            "我们|wo3 men5",
+            "都|dou1",
+            "看|kan4",
+            "过|guo4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "说|shuo1",
+            "他|ta1",
+            "根本|gen1 ben3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "您|nin2",
+            "在|zai4",
+            "拍|pai1"
+          ],
+          "spoken": "na4 ge5/jing4 tou2/wo3 men5/dou1/kan4/guo4 . ma3/shi1 fu5/shuo1 , ta1/gen1 ben3/bu4/zhi1 dao4/nin2/zai4/pai1 .",
+          "de": "Die Szene kennen wir alle. Meister Ma sagt, er habe überhaupt nicht gemerkt, dass Sie filmen.",
+          "lit": "Diese Einstellung haben wir alle gesehen. Meister Ma sagt, er wusste überhaupt nicht, dass Sie filmten."
+        },
+        {
+          "id": "h6-pc17-15",
+          "who": "daoyan",
+          "zh": "对。尽管他不喜欢镜头，那却是我拍得最好的一个镜头。",
+          "words": [
+            "对|dui4",
+            "尽管|jin3 guan3",
+            "他|ta1",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "镜头|jing4 tou2",
+            "那|na4",
+            "却|que4",
+            "是|shi4",
+            "我|wo3",
+            "拍|pai1",
+            "得|de5",
+            "最好|zui4 hao3",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "镜头|jing4 tou2"
+          ],
+          "spoken": "dui4 . jin2 guan3/ta1/bu4/xi3 huan5/jing4 tou2 , na4/que4/shi4/wo3/pai1/de5/zui4 hao3/de5/yi2/ge5/jing4 tou2 .",
+          "de": "Stimmt. Obwohl er Kameras nicht mag, ist das die beste Einstellung, die mir je gelungen ist.",
+          "lit": "Richtig. Obwohl er das Objektiv nicht mag, war das doch die Einstellung, die ich am besten gefilmt habe."
+        },
+        {
+          "id": "h6-pc17-16",
+          "who": "haoran",
+          "zh": "马师傅今天也在，就坐在窗台前面。大家瞧，他在包包子，一句也不说。",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "今天|jin1 tian1",
+            "也|ye3",
+            "在|zai4",
+            "就|jiu4",
+            "坐|zuo4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "前面|qian2 mian4",
+            "大家|da4 jia1",
+            "瞧|qiao2",
+            "他|ta1",
+            "在|zai4",
+            "包|bao1",
+            "包子|bao1 zi5",
+            "一|yi1",
+            "句|ju4",
+            "也|ye3",
+            "不|bu4",
+            "说|shuo1"
+          ],
+          "spoken": "ma3/shi1 fu5/jin1 tian1/ye3/zai4 , jiu4/zuo4/zai4/chuang1 tai2/qian2 mian5 . da4 jia1/qiao2 , ta1/zai4/bao1/bao1 zi5 , yi2/ju4/ye3/bu4/shuo1 .",
+          "de": "Meister Ma ist heute auch da, er sitzt direkt an der Fensterbank. Schaut mal, er faltet Baozi und sagt kein Wort.",
+          "lit": "Meister Ma ist heute auch da, er sitzt genau vor der Fensterbank. Alle schauen, er macht Baozi und sagt keinen Satz."
+        },
+        {
+          "id": "h6-pc17-17",
+          "who": "xinyi",
+          "zh": "好，下面是听众的问题。有一位听众问：哈尔滨冬天到底有多冷？",
+          "words": [
+            "好|hao3",
+            "下面|xia4 mian4",
+            "是|shi4",
+            "听众|ting1 zhong4",
+            "的|de5",
+            "问题|wen4 ti2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "问|wen4",
+            "哈尔滨|ha1 er3 bin1",
+            "冬天|dong1 tian1",
+            "到底|dao4 di3",
+            "有|you3",
+            "多|duo1",
+            "冷|leng3"
+          ],
+          "spoken": "hao3 , xia4 mian5/shi4/ting1 zhong4/de5/wen4 ti2 . you3/yi2/wei4/ting1 zhong4/wen4 : ha1 er3 bin1/dong1 tian1/dao4 di2/you3/duo1/leng3 ?",
+          "de": "Gut, jetzt die Fragen unserer Hörer. Jemand fragt: Wie kalt ist es im Winter in Harbin eigentlich?",
+          "lit": "Gut, als Nächstes die Fragen der Hörer. Ein Hörer fragt: Wie kalt ist Harbin im Winter eigentlich?"
+        },
+        {
+          "id": "h6-pc17-18",
+          "who": "haoran",
+          "zh": "这个我知道！我一月去的，零下五十度！我的耳朵差点儿冻掉了。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "我|wo3",
+            "一|yi1",
+            "月|yue4",
+            "去|qu4",
+            "的|de5",
+            "零下|ling2 xia4",
+            "五|wu3",
+            "十|shi2",
+            "度|du4",
+            "我|wo3",
+            "的|de5",
+            "耳朵|er3 duo5",
+            "差点儿|cha4 dian3 r5",
+            "冻|dong4",
+            "掉|diao4",
+            "了|le5"
+          ],
+          "spoken": "zhe4 ge5/wo3/zhi1 dao4 ! wo3/yi1/yue4/qu4/de5 , ling2 xia4/wu3/shi2/du4 ! wo3/de5/er3 duo5/cha4 dian3 r5/dong4/diao4/le5 .",
+          "de": "Das weiß ich! Ich war im Januar da: minus fünfzig Grad! Mir sind fast die Ohren abgefroren.",
+          "lit": "Das weiß ich! Ich bin im Januar hingefahren, minus fünfzig Grad! Meine Ohren sind fast abgefroren."
+        },
+        {
+          "id": "h6-pc17-19",
+          "who": "xiaoyu",
+          "zh": "别听他的，太夸张了，那天是零下三十度。",
+          "words": [
+            "别|bie2",
+            "听|ting1",
+            "他|ta1",
+            "的|de5",
+            "太|tai4",
+            "夸张|kua1 zhang1",
+            "了|le5",
+            "那|na4",
+            "天|tian1",
+            "是|shi4",
+            "零下|ling2 xia4",
+            "三|san1",
+            "十|shi2",
+            "度|du4"
+          ],
+          "spoken": "bie2/ting1/ta1/de5 , tai4/kua1 zhang1/le5 , na4/tian1/shi4/ling2 xia4/san1/shi2/du4 .",
+          "de": "Hört nicht auf ihn, das ist maßlos übertrieben – an dem Tag waren es minus dreißig.",
+          "lit": "Hört nicht auf ihn, das ist zu übertrieben, an dem Tag waren es minus dreißig Grad."
+        },
+        {
+          "id": "h6-pc17-20",
+          "who": "haoran",
+          "zh": "三十度也很冷！我只带了一件很薄的大衣，晓雨的妈妈一看就急了。",
+          "words": [
+            "三|san1",
+            "十|shi2",
+            "度|du4",
+            "也|ye3",
+            "很|hen3",
+            "冷|leng3",
+            "我|wo3",
+            "只|zhi3",
+            "带|dai4",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "很|hen3",
+            "薄|bao2",
+            "的|de5",
+            "大衣|da4 yi1",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "一|yi1",
+            "看|kan4",
+            "就|jiu4",
+            "急|ji2",
+            "了|le5"
+          ],
+          "spoken": "san1/shi2/du4/ye2/hen2/leng3 ! wo2/zhi3/dai4/le5/yi2/jian4/hen3/bao2/de5/da4 yi1 , xiao2 yu3/de5/ma1 ma5/yi2/kan4/jiu4/ji2/le5 .",
+          "de": "Dreißig ist auch kalt! Ich hatte nur einen dünnen Mantel dabei, und Xiaoyus Mutter war sofort besorgt.",
+          "lit": "Dreißig Grad ist auch sehr kalt! Ich habe nur einen sehr dünnen Mantel mitgenommen, Xiaoyus Mutter hat ihn gesehen und sich gleich aufgeregt."
+        },
+        {
+          "id": "h6-pc17-21",
+          "who": "xinyi",
+          "zh": "所以她给你找了一件羽绒服？",
+          "words": [
+            "所以|suo3 yi3",
+            "她|ta1",
+            "给|gei3",
+            "你|ni3",
+            "找|zhao3",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "羽绒服|yu3 rong2 fu2"
+          ],
+          "spoken": "suo2 yi3/ta1/gei2/ni2/zhao3/le5/yi2/jian4/yu3 rong2 fu2 ?",
+          "de": "Und darum hat sie dir eine Daunenjacke besorgt?",
+          "lit": "Darum hat sie dir eine Daunenjacke gesucht?"
+        },
+        {
+          "id": "h6-pc17-22",
+          "who": "haoran",
+          "zh": "对，是晓雨爸爸的旧羽绒服。穿上以后，我的两只手都露在外面。",
+          "words": [
+            "对|dui4",
+            "是|shi4",
+            "晓雨|xiao3 yu3",
+            "爸爸|ba4 ba5",
+            "的|de5",
+            "旧|jiu4",
+            "羽绒服|yu3 rong2 fu2",
+            "穿|chuan1",
+            "上|shang4",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "的|de5",
+            "两|liang3",
+            "只|zhi1",
+            "手|shou3",
+            "都|dou1",
+            "露|lu4",
+            "在|zai4",
+            "外面|wai4 mian4"
+          ],
+          "spoken": "dui4 , shi4/xiao2 yu3/ba4 ba5/de5/jiu4/yu3 rong2 fu2 . chuan1/shang4/yi3 hou4 , wo3/de5/liang3/zhi1/shou3/dou1/lu4/zai4/wai4 mian5 .",
+          "de": "Genau, die alte Daunenjacke von Xiaoyus Vater. Als ich sie anhatte, schauten meine Hände vorne heraus.",
+          "lit": "Ja, es ist die alte Daunenjacke von Xiaoyus Papa. Nachdem ich sie angezogen hatte, waren meine beiden Hände draußen."
+        },
+        {
+          "id": "h6-pc17-23",
+          "who": "xiaoyu",
+          "zh": "瞧把他得意得！走的时候，我爸爸把它送给他了。",
+          "words": [
+            "瞧|qiao2",
+            "把|ba3",
+            "他|ta1",
+            "得意|de2 yi4",
+            "得|de5",
+            "走|zou3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "把|ba3",
+            "它|ta1",
+            "送|song4",
+            "给|gei3",
+            "他|ta1",
+            "了|le5"
+          ],
+          "spoken": "qiao2/ba3/ta1/de2 yi4/de5 ! zou3/de5/shi2 hou5 , wo3/ba4 ba5/ba3/ta1/song4/gei3/ta1/le5 .",
+          "de": "Seht nur, wie stolz er ist! Bei der Abreise hat mein Vater sie ihm geschenkt.",
+          "lit": "Schaut, wie stolz er ist! Als er wegging, hat mein Papa sie ihm geschenkt."
+        },
+        {
+          "id": "h6-pc17-24",
+          "who": "haoran",
+          "zh": "他说：穿走吧，过年还要回来。我觉得，这是我收到的最好的礼物。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "穿|chuan1",
+            "走|zou3",
+            "吧|ba5",
+            "过年|guo4 nian2",
+            "还|hai2",
+            "要|yao4",
+            "回来|hui2 lai2",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "收到|shou1 dao4",
+            "的|de5",
+            "最好|zui4 hao3",
+            "的|de5",
+            "礼物|li3 wu4"
+          ],
+          "spoken": "ta1/shuo1 : chuan1/zou3/ba5 , guo4 nian2/hai2/yao4/hui2 lai5 . wo3/jue2 de5 , zhe4/shi4/wo3/shou1 dao4/de5/zui4 hao3/de5/li3 wu4 .",
+          "de": "Er sagte: Nimm sie mit, zu Neujahr kommst du ja wieder. Für mich ist das das schönste Geschenk, das ich je bekommen habe.",
+          "lit": "Er sagte: Zieh sie an und geh, zu Neujahr musst du wiederkommen. Ich finde, das ist das beste Geschenk, das ich bekommen habe."
+        },
+        {
+          "id": "h6-pc17-25",
+          "who": "xinyi",
+          "zh": "还有一位听众问：你和晓雨的爸爸平时聊什么？",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "问|wen4",
+            "你|ni3",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "平时|ping2 shi2",
+            "聊|liao2",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hai2/you3/yi2/wei4/ting1 zhong4/wen4 : ni3/he2/xiao2 yu3/de5/ba4 ba5/ping2 shi2/liao2/shen2 me5 ?",
+          "de": "Ein anderer Hörer fragt: Worüber redest du sonst mit Xiaoyus Vater?",
+          "lit": "Noch ein Hörer fragt: Worüber plauderst du und Xiaoyus Papa gewöhnlich?"
+        },
+        {
+          "id": "h6-pc17-26",
+          "who": "haoran",
+          "zh": "他开了三十五年火车，只聊火车。我一进门，他就问：小刘啊，火车你坐过几回？",
+          "words": [
+            "他|ta1",
+            "开|kai1",
+            "了|le5",
+            "三|san1",
+            "十|shi2",
+            "五|wu3",
+            "年|nian2",
+            "火车|huo3 che1",
+            "只|zhi3",
+            "聊|liao2",
+            "火车|huo3 che1",
+            "我|wo3",
+            "一|yi1",
+            "进|jin4",
+            "门|men2",
+            "他|ta1",
+            "就|jiu4",
+            "问|wen4",
+            "小|xiao3",
+            "刘|liu2",
+            "啊|a5",
+            "火车|huo3 che1",
+            "你|ni3",
+            "坐|zuo4",
+            "过|guo4",
+            "几|ji3",
+            "回|hui2"
+          ],
+          "spoken": "ta1/kai1/le5/san1/shi2/wu3/nian2/huo3 che1 , zhi3/liao2/huo3 che1 . wo3/yi2/jin4/men2 , ta1/jiu4/wen4 : xiao3/liu2/a5 , huo3 che1/ni3/zuo4/guo4/ji3/hui2 ?",
+          "de": "Er ist fünfunddreißig Jahre lang Lok gefahren und redet nur über Züge. Kaum bin ich zur Tür herein, fragt er: Na, Xiao Liu, wie oft bist du schon Zug gefahren?",
+          "lit": "Er ist fünfunddreißig Jahre Zug gefahren und plaudert nur über Züge. Sobald ich zur Tür hereinkomme, fragt er: Xiao Liu, wie viele Male bist du schon Zug gefahren?"
+        },
+        {
+          "id": "h6-pc17-27",
+          "who": "haoran",
+          "zh": "我说坐过很多回，他说：成！我说我爸爸是开出租车的，他也说：成！",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "坐|zuo4",
+            "过|guo4",
+            "很|hen3",
+            "多|duo1",
+            "回|hui2",
+            "他|ta1",
+            "说|shuo1",
+            "成|cheng2",
+            "我|wo3",
+            "说|shuo1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "是|shi4",
+            "开|kai1",
+            "出租车|chu1 zu1 che1",
+            "的|de5",
+            "他|ta1",
+            "也|ye3",
+            "说|shuo1",
+            "成|cheng2"
+          ],
+          "spoken": "wo3/shuo1/zuo4/guo4/hen3/duo1/hui2 , ta1/shuo1 : cheng2 ! wo3/shuo1/wo3/ba4 ba5/shi4/kai1/chu1 zu1 che1/de5 , ta1/ye3/shuo1 : cheng2 !",
+          "de": "Ich sage: schon oft. Er sagt: 成! Ich sage, mein Vater fährt Taxi. Er sagt wieder: 成!",
+          "lit": "Ich sage, ich bin viele Male gefahren, er sagt: In Ordnung! Ich sage, mein Papa fährt Taxi, er sagt auch: In Ordnung!"
+        },
+        {
+          "id": "h6-pc17-28",
+          "who": "xinyi",
+          "zh": "浩然，你学得太夸张了。晓雨的爸爸说不定正在看呢！",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "学|xue2",
+            "得|de5",
+            "太|tai4",
+            "夸张|kua1 zhang1",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "说不定|shuo1 bu5 ding4",
+            "正在|zheng4 zai4",
+            "看|kan4",
+            "呢|ne5"
+          ],
+          "spoken": "hao4 ran2 , ni3/xue2/de5/tai4/kua1 zhang1/le5 . xiao2 yu3/de5/ba4 ba5/shuo1 bu5 ding4/zheng4 zai4/kan4/ne5 !",
+          "de": "Haoran, du übertreibst maßlos beim Nachmachen. Vielleicht schaut Xiaoyus Vater gerade zu!",
+          "lit": "Haoran, du ahmst zu übertrieben nach. Xiaoyus Papa schaut vielleicht gerade zu!"
+        },
+        {
+          "id": "h6-pc17-29",
+          "who": "xiaoyu",
+          "zh": "我爸爸可不是只会说一个字。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "可|ke3",
+            "不|bu4",
+            "是|shi4",
+            "只|zhi3",
+            "会|hui4",
+            "说|shuo1",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "wo3/ba4 ba5/ke3/bu2/shi4/zhi3/hui4/shuo1/yi2/ge5/zi4 .",
+          "de": "Mein Vater kann übrigens mehr als nur ein Wort.",
+          "lit": "Mein Papa kann aber nicht nur ein Zeichen sagen."
+        },
+        {
+          "id": "h6-pc17-30",
+          "who": "daoyan",
+          "zh": "对于拍纪录片的人来说，这种家里的小故事最有意思。因此我常常跟年轻人说：先拍你自己的家。",
+          "words": [
+            "对于|dui4 yu2",
+            "拍|pai1",
+            "纪录片|ji4 lu4 pian4",
+            "的|de5",
+            "人|ren2",
+            "来|lai2",
+            "说|shuo1",
+            "这|zhe4",
+            "种|zhong3",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "小|xiao3",
+            "故事|gu4 shi5",
+            "最|zui4",
+            "有意思|you3 yi4 si5",
+            "因此|yin1 ci3",
+            "我|wo3",
+            "常常|chang2 chang2",
+            "跟|gen1",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "说|shuo1",
+            "先|xian1",
+            "拍|pai1",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "家|jia1"
+          ],
+          "spoken": "dui4 yu2/pai1/ji4 lu4 pian4/de5/ren2/lai2/shuo1 , zhe4/zhong3/jia1/li5/de5/xiao3/gu4 shi5/zui4/you3 yi4 si5 . yin1 ci2/wo3/chang2 chang2/gen1/nian2 qing1/ren2/shuo1 : xian1/pai1/ni3/zi4 ji3/de5/jia1 .",
+          "de": "Für jemanden, der Dokumentarfilme dreht, sind solche kleinen Familiengeschichten das Spannendste. Darum sage ich jungen Leuten oft: Filmt zuerst eure eigene Familie.",
+          "lit": "Für Leute, die Dokumentarfilme drehen, sind solche kleinen Geschichten aus der Familie am interessantesten. Deshalb sage ich jungen Leuten oft: Filme zuerst dein eigenes Zuhause."
+        },
+        {
+          "id": "h6-pc17-31",
+          "who": "xinyi",
+          "zh": "还有一条留言，是一个上中学的女孩儿写的：浩然是我的偶像！",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "条|tiao2",
+            "留言|liu2 yan2",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "上|shang4",
+            "中学|zhong1 xue2",
+            "的|de5",
+            "女孩儿|nv3 hai2 r5",
+            "写|xie3",
+            "的|de5",
+            "浩然|hao4 ran2",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "偶像|ou3 xiang4"
+          ],
+          "spoken": "hai2/you3/yi4/tiao2/liu2 yan2 , shi4/yi2/ge5/shang4/zhong1 xue2/de5/nv3 hai2 r5/xie3/de5 : hao4 ran2/shi4/wo3/de5/ou3 xiang4 !",
+          "de": "Noch eine Nachricht, von einem Mädchen aus der Mittelschule: Haoran ist mein Idol!",
+          "lit": "Es gibt noch eine Nachricht, die ein Mädchen, das in die Mittelschule geht, geschrieben hat: Haoran ist mein Idol!"
+        },
+        {
+          "id": "h6-pc17-32",
+          "who": "haoran",
+          "zh": "偶像？我？我每次都迟到，可不能当偶像。",
+          "words": [
+            "偶像|ou3 xiang4",
+            "我|wo3",
+            "我|wo3",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "迟到|chi2 dao4",
+            "可|ke3",
+            "不|bu4",
+            "能|neng2",
+            "当|dang1",
+            "偶像|ou3 xiang4"
+          ],
+          "spoken": "ou3 xiang4 ? wo3 ? wo2/mei3/ci4/dou1/chi2 dao4 , ke3/bu4/neng2/dang1/ou3 xiang4 .",
+          "de": "Idol? Ich? Ich komme jedes Mal zu spät, ich tauge doch nicht zum Vorbild.",
+          "lit": "Idol? Ich? Ich komme jedes Mal zu spät, ich kann doch kein Idol sein."
+        },
+        {
+          "id": "h6-pc17-33",
+          "who": "xinyi",
+          "zh": "她说她崇拜你，因为你敢把自己的生活讲给大家听。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "她|ta1",
+            "崇拜|chong2 bai4",
+            "你|ni3",
+            "因为|yin1 wei4",
+            "你|ni3",
+            "敢|gan3",
+            "把|ba3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "讲|jiang3",
+            "给|gei3",
+            "大家|da4 jia1",
+            "听|ting1"
+          ],
+          "spoken": "ta1/shuo1/ta1/chong2 bai4/ni3 , yin1 wei4/ni2/gan2/ba3/zi4 ji3/de5/sheng1 huo2/jiang2/gei3/da4 jia1/ting1 .",
+          "de": "Sie schreibt, sie bewundere dich, weil du dich traust, allen von deinem Leben zu erzählen.",
+          "lit": "Sie sagt, sie verehrt dich, weil du wagst, dein eigenes Leben allen zum Hören zu erzählen."
+        },
+        {
+          "id": "h6-pc17-34",
+          "who": "haoran",
+          "zh": "那我也说一句：我的偶像是马师傅。他包的包子，每一个都一样好。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "也|ye3",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "我|wo3",
+            "的|de5",
+            "偶像|ou3 xiang4",
+            "是|shi4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "他|ta1",
+            "包|bao1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "每|mei3",
+            "一|yi1",
+            "个|ge4",
+            "都|dou1",
+            "一样|yi2 yang4",
+            "好|hao3"
+          ],
+          "spoken": "na4/wo2/ye3/shuo1/yi2/ju4 : wo3/de5/ou3 xiang4/shi4/ma3/shi1 fu5 . ta1/bao1/de5/bao1 zi5 , mei3/yi2/ge5/dou1/yi2 yang4/hao3 .",
+          "de": "Dann sage ich auch mal was: Mein Idol ist Meister Ma. Jedes seiner Baozi ist gleich gut.",
+          "lit": "Dann sage ich auch einen Satz: Mein Idol ist Meister Ma. Die Baozi, die er macht, jedes einzelne ist gleich gut."
+        },
+        {
+          "id": "h6-pc17-35",
+          "who": "daoyan",
+          "zh": "现在的年轻人不太喜欢完美的东西，他们喜欢真实的生活。这也是一种潮流。",
+          "words": [
+            "现在|xian4 zai4",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "不|bu4",
+            "太|tai4",
+            "喜欢|xi3 huan5",
+            "完美|wan2 mei3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "他们|ta1 men5",
+            "喜欢|xi3 huan5",
+            "真实|zhen1 shi2",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "这|zhe4",
+            "也|ye3",
+            "是|shi4",
+            "一|yi1",
+            "种|zhong3",
+            "潮流|chao2 liu2"
+          ],
+          "spoken": "xian4 zai4/de5/nian2 qing1/ren2/bu2/tai4/xi3 huan5/wan2 mei3/de5/dong1 xi5 , ta1 men5/xi3 huan5/zhen1 shi2/de5/sheng1 huo2 . zhe4/ye3/shi4/yi4/zhong3/chao2 liu2 .",
+          "de": "Junge Leute mögen heute nichts allzu Perfektes, sie mögen das echte Leben. Auch das ist ein Trend.",
+          "lit": "Die jungen Leute von heute mögen keine perfekten Dinge so sehr, sie mögen das wirkliche Leben. Das ist auch eine Art Trend."
+        },
+        {
+          "id": "h6-pc17-36",
+          "who": "xinyi",
+          "zh": "时间过得真快，在线观众已经超过了八千人。谢谢大家！",
+          "words": [
+            "时间|shi2 jian1",
+            "过|guo5",
+            "得|de5",
+            "真|zhen1",
+            "快|kuai4",
+            "在线|zai4 xian4",
+            "观众|guan1 zhong4",
+            "已经|yi3 jing1",
+            "超过|chao1 guo4",
+            "了|le5",
+            "八|ba1",
+            "千|qian1",
+            "人|ren2",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1"
+          ],
+          "spoken": "shi2 jian1/guo5/de5/zhen1/kuai4 , zai4 xian4/guan1 zhong4/yi3 jing1/chao1 guo4/le5/ba1/qian1/ren2 . xie4 xie5/da4 jia1 !",
+          "de": "Die Zeit vergeht wie im Flug – schon über achttausend Zuschauer sind dabei. Danke euch allen!",
+          "lit": "Die Zeit vergeht wirklich schnell, die Online-Zuschauer sind schon über achttausend. Danke allen!"
+        },
+        {
+          "id": "h6-pc17-37",
+          "who": "haoran",
+          "zh": "也谢谢马师傅。他今天一句也没说，包了三百个包子。",
+          "words": [
+            "也|ye3",
+            "谢谢|xie4 xie5",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "他|ta1",
+            "今天|jin1 tian1",
+            "一|yi1",
+            "句|ju4",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1",
+            "包|bao1",
+            "了|le5",
+            "三|san1",
+            "百|bai3",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ye3/xie4 xie5/ma3/shi1 fu5 . ta1/jin1 tian1/yi2/ju4/ye3/mei2/shuo1 , bao1/le5/san1/bai3/ge5/bao1 zi5 .",
+          "de": "Und danke an Meister Ma. Er hat heute kein Wort gesagt und dreihundert Baozi gefaltet.",
+          "lit": "Auch danke Meister Ma. Er hat heute keinen Satz gesagt und dreihundert Baozi gemacht."
+        },
+        {
+          "id": "h6-pc17-38",
+          "who": "xinyi",
+          "zh": "下个月我们还会直播。大家下次见！",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "月|yue4",
+            "我们|wo3 men5",
+            "还|hai2",
+            "会|hui4",
+            "直播|zhi2 bo1",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "xia4/ge5/yue4/wo3 men5/hai2/hui4/zhi2 bo1 . da4 jia1/xia4/ci4/jian4 !",
+          "de": "Nächsten Monat senden wir wieder live. Bis zum nächsten Mal!",
+          "lit": "Nächsten Monat werden wir noch live senden. Alle, bis zum nächsten Mal!"
+        },
+        {
+          "id": "h6-pc17-39",
+          "who": "haoran",
+          "zh": "成！",
+          "words": [
+            "成|cheng2"
+          ],
+          "spoken": "cheng2 !",
+          "de": "Geht klar!",
+          "lit": "In Ordnung!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Leute hörten die erste Folge?",
+          "options": [
+            "Etwa dreißig.",
+            "Etwa dreihundert.",
+            "Über achttausend."
+          ],
+          "answer": 0,
+          "at": "h6-pc17-02"
+        },
+        {
+          "q": "Warum will Haoran heute langsamer sprechen?",
+          "options": [
+            "Die Untertitel macht eine KI.",
+            "Er ist erkältet.",
+            "Der Gast versteht ihn sonst nicht."
+          ],
+          "answer": 0,
+          "at": "h6-pc17-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc17-13",
+          "at": "h6-pc17-15",
+          "q": {
+            "id": "h6-pc17-q1",
+            "zh": "导演为什么说那是他拍得最好的镜头？",
+            "words": [
+              "导演|dao3 yan3",
+              "为什么|wei4 shen2 me5",
+              "说|shuo1",
+              "那|na4",
+              "是|shi4",
+              "他|ta1",
+              "拍|pai1",
+              "得|de5",
+              "最好|zui4 hao3",
+              "的|de5",
+              "镜头|jing4 tou2"
+            ],
+            "spoken": "dao2 yan3/wei4 shen2 me5/shuo1/na4/shi4/ta1/pai1/de5/zui4 hao3/de5/jing4 tou2 ?",
+            "de": "Warum nennt der Regisseur das seine beste Einstellung?"
+          },
+          "options": [
+            {
+              "id": "h6-pc17-q1a",
+              "zh": "马师傅一个人在厨房包包子，不知道有人在拍。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "一|yi1",
+                "个人|ge4 ren2",
+                "在|zai4",
+                "厨房|chu2 fang2",
+                "包|bao1",
+                "包子|bao1 zi5",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "有|you3",
+                "人|ren2",
+                "在|zai4",
+                "拍|pai1"
+              ],
+              "spoken": "ma3/shi1 fu5/yi2/ge4 ren2/zai4/chu2 fang2/bao1/bao1 zi5 , bu4/zhi1 dao4/you3/ren2/zai4/pai1 .",
+              "de": "Meister Ma faltet allein in der Küche Baozi und weiß nicht, dass jemand filmt."
+            },
+            {
+              "id": "h6-pc17-q1b",
+              "zh": "马师傅对着镜头说了很多。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "对|dui4",
+                "着|zhe5",
+                "镜头|jing4 tou2",
+                "说|shuo1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1"
+              ],
+              "spoken": "ma3/shi1 fu5/dui4/zhe5/jing4 tou2/shuo1/le5/hen3/duo1 .",
+              "de": "Meister Ma hat viel in die Kamera gesprochen."
+            },
+            {
+              "id": "h6-pc17-q1c",
+              "zh": "那天店里有八千个客人。",
+              "words": [
+                "那|na4",
+                "天|tian1",
+                "店|dian4",
+                "里|li3",
+                "有|you3",
+                "八|ba1",
+                "千|qian1",
+                "个|ge4",
+                "客人|ke4 ren2"
+              ],
+              "spoken": "na4/tian1/dian4/li5/you3/ba1/qian1/ge5/ke4 ren2 .",
+              "de": "An dem Tag waren achttausend Gäste im Laden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-pc17-19"
+        },
+        {
+          "q": "Was hatte Haoran für Harbin dabei?",
+          "options": [
+            "Nur einen dünnen Mantel.",
+            "Eine neue Daunenjacke.",
+            "Zwei Daunenjacken."
+          ],
+          "answer": 0,
+          "at": "h6-pc17-20"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc17-21",
+          "at": "h6-pc17-24",
+          "q": {
+            "id": "h6-pc17-q2",
+            "zh": "浩然的羽绒服是从哪儿来的？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "羽绒服|yu3 rong2 fu2",
+              "是|shi4",
+              "从|cong2",
+              "哪儿|na3 r5",
+              "来|lai2",
+              "的|de5"
+            ],
+            "spoken": "hao4 ran2/de5/yu3 rong2 fu2/shi4/cong2/na3 r5/lai2/de5 ?",
+            "de": "Woher hat Haoran seine Daunenjacke?"
+          },
+          "options": [
+            {
+              "id": "h6-pc17-q2a",
+              "zh": "是晓雨爸爸的旧羽绒服，后来送给了他。",
+              "words": [
+                "是|shi4",
+                "晓雨|xiao3 yu3",
+                "爸爸|ba4 ba5",
+                "的|de5",
+                "旧|jiu4",
+                "羽绒服|yu3 rong2 fu2",
+                "后来|hou4 lai2",
+                "送|song4",
+                "给|gei3",
+                "了|le5",
+                "他|ta1"
+              ],
+              "spoken": "shi4/xiao2 yu3/ba4 ba5/de5/jiu4/yu3 rong2 fu2 , hou4 lai2/song4/gei3/le5/ta1 .",
+              "de": "Es ist die alte Jacke von Xiaoyus Vater, die er ihm später geschenkt hat."
+            },
+            {
+              "id": "h6-pc17-q2b",
+              "zh": "是他在哈尔滨买的。",
+              "words": [
+                "是|shi4",
+                "他|ta1",
+                "在|zai4",
+                "哈尔滨|ha1 er3 bin1",
+                "买|mai3",
+                "的|de5"
+              ],
+              "spoken": "shi4/ta1/zai4/ha1 er3 bin1/mai3/de5 .",
+              "de": "Er hat sie in Harbin gekauft."
+            },
+            {
+              "id": "h6-pc17-q2c",
+              "zh": "是马师傅借给他的。",
+              "words": [
+                "是|shi4",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "借|jie4",
+                "给|gei3",
+                "他|ta1",
+                "的|de5"
+              ],
+              "spoken": "shi4/ma3/shi1 fu5/jie4/gei3/ta1/de5 .",
+              "de": "Meister Ma hat sie ihm geliehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc17-28",
+          "gap": 5,
+          "wrong": [
+            "时尚|shi2 shang4",
+            "崇拜|chong2 bai4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc17-25",
+          "at": "h6-pc17-27",
+          "q": {
+            "id": "h6-pc17-q3",
+            "zh": "晓雨的爸爸跟浩然聊什么？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "的|de5",
+              "爸爸|ba4 ba5",
+              "跟|gen1",
+              "浩然|hao4 ran2",
+              "聊|liao2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao2 yu3/de5/ba4 ba5/gen1/hao4 ran2/liao2/shen2 me5 ?",
+            "de": "Worüber redet Xiaoyus Vater mit Haoran?"
+          },
+          "options": [
+            {
+              "id": "h6-pc17-q3a",
+              "zh": "只聊火车。",
+              "words": [
+                "只|zhi3",
+                "聊|liao2",
+                "火车|huo3 che1"
+              ],
+              "spoken": "zhi3/liao2/huo3 che1 .",
+              "de": "Nur über Züge."
+            },
+            {
+              "id": "h6-pc17-q3b",
+              "zh": "只聊包子。",
+              "words": [
+                "只|zhi3",
+                "聊|liao2",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "zhi3/liao2/bao1 zi5 .",
+              "de": "Nur über Baozi."
+            },
+            {
+              "id": "h6-pc17-q3c",
+              "zh": "聊哈尔滨的天气。",
+              "words": [
+                "聊|liao2",
+                "哈尔滨|ha1 er3 bin1",
+                "的|de5",
+                "天气|tian1 qi4"
+              ],
+              "spoken": "liao2/ha1 er3 bin1/de5/tian1 qi4 .",
+              "de": "Über das Wetter in Harbin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc17-04",
+            "h6-pc17-18",
+            "h6-pc17-37"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc17-28",
+          "at": "h6-pc17-30",
+          "q": {
+            "id": "h6-pc17-q4",
+            "zh": "对于拍纪录片的人来说，什么最有意思？",
+            "words": [
+              "对于|dui4 yu2",
+              "拍|pai1",
+              "纪录片|ji4 lu4 pian4",
+              "的|de5",
+              "人|ren2",
+              "来|lai2",
+              "说|shuo1",
+              "什么|shen2 me5",
+              "最|zui4",
+              "有意思|you3 yi4 si5"
+            ],
+            "spoken": "dui4 yu2/pai1/ji4 lu4 pian4/de5/ren2/lai2/shuo1 , shen2 me5/zui4/you3 yi4 si5 ?",
+            "de": "Was ist für Dokumentarfilmer am spannendsten?"
+          },
+          "options": [
+            {
+              "id": "h6-pc17-q4a",
+              "zh": "家里的小故事。",
+              "words": [
+                "家|jia1",
+                "里|li3",
+                "的|de5",
+                "小|xiao3",
+                "故事|gu4 shi5"
+              ],
+              "spoken": "jia1/li5/de5/xiao3/gu4 shi5 .",
+              "de": "Kleine Geschichten aus der Familie."
+            },
+            {
+              "id": "h6-pc17-q4b",
+              "zh": "很冷的天气。",
+              "words": [
+                "很|hen3",
+                "冷|leng3",
+                "的|de5",
+                "天气|tian1 qi4"
+              ],
+              "spoken": "hen2/leng3/de5/tian1 qi4 .",
+              "de": "Sehr kaltes Wetter."
+            },
+            {
+              "id": "h6-pc17-q4c",
+              "zh": "有名的人。",
+              "words": [
+                "有名|you3 ming2",
+                "的|de5",
+                "人|ren2"
+              ],
+              "spoken": "you3 ming2/de5/ren2 .",
+              "de": "Berühmte Leute."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Baozi hat Meister Ma in der Sendung gefaltet?",
+          "options": [
+            "Dreihundert.",
+            "Dreißig.",
+            "Achttausend."
+          ],
+          "answer": 0,
+          "at": "h6-pc17-37"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "访谈|fang3 tan2",
+            "夸张|kua1 zhang1",
+            "瞧|qiao2",
+            "播|bo1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
