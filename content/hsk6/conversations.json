@@ -19857,6 +19857,1378 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv16",
+      "title": "Probe in der Küche",
+      "scene": "Am Sonntagabend probt Lena in der Küche ihre Verteidigung. Xinyi und Haoran spielen die Kommission.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv16-01",
+          "who": "xinyi",
+          "zh": "好，从现在开始，我是答辩老师，你是学生。请开始吧，你只有二十分钟。",
+          "words": [
+            "好|hao3",
+            "从|cong2",
+            "现在|xian4 zai4",
+            "开始|kai1 shi3",
+            "我|wo3",
+            "是|shi4",
+            "答辩|da2 bian4",
+            "老师|lao3 shi1",
+            "你|ni3",
+            "是|shi4",
+            "学生|xue2 sheng1",
+            "请|qing3",
+            "开始|kai1 shi3",
+            "吧|ba5",
+            "你|ni3",
+            "只有|zhi3 you3",
+            "二|er4",
+            "十|shi2",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "hao3 , cong2/xian4 zai4/kai1 shi3 , wo3/shi4/da2 bian4/lao3 shi1 , ni3/shi4/xue2 sheng1 . qing3/kai1 shi3/ba5 , ni2/zhi2 you3/er4/shi2/fen1 zhong1 .",
+          "de": "Gut, ab jetzt bin ich die Prüferin und du die Studentin. Bitte fang an, du hast nur zwanzig Minuten.",
+          "lit": "Gut, von jetzt an bin ich die Verteidigungslehrerin, du bist die Studentin. Bitte fang an, du hast nur zwanzig Minuten."
+        },
+        {
+          "id": "h6-cv16-02",
+          "who": "lena",
+          "zh": "各位老师好，我研究的问题是：孩子学德语的时候，为什么不敢说。",
+          "words": [
+            "各位|ge4 wei4",
+            "老师|lao3 shi1",
+            "好|hao3",
+            "我|wo3",
+            "研究|yan2 jiu1",
+            "的|de5",
+            "问题|wen4 ti2",
+            "是|shi4",
+            "孩子|hai2 zi5",
+            "学|xue2",
+            "德语|de2 yu3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "为什么|wei4 shen2 me5",
+            "不|bu4",
+            "敢|gan3",
+            "说|shuo1"
+          ],
+          "spoken": "ge4 wei4/lao3 shi1/hao3 , wo3/yan2 jiu1/de5/wen4 ti2/shi4 : hai2 zi5/xue2/de2 yu3/de5/shi2 hou5 , wei4 shen2 me5/bu4/gan3/shuo1 .",
+          "de": "Guten Tag allerseits. Meine Frage lautet: Warum trauen sich Kinder beim Deutschlernen nicht zu sprechen?",
+          "lit": "Alle Lehrer, guten Tag, das Problem, das ich erforsche, ist: Wenn Kinder Deutsch lernen, warum trauen sie sich nicht zu sprechen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "各位老师好，我今天不太想讲。",
+                "words": [
+                  "各位|ge4 wei4",
+                  "老师|lao3 shi1",
+                  "好|hao3",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "太|tai4",
+                  "想|xiang3",
+                  "讲|jiang3"
+                ],
+                "spoken": "ge4 wei4/lao3 shi1/hao3 , wo3/jin1 tian1/bu2/tai4/xiang2/jiang3 .",
+                "de": "Guten Tag allerseits, ich habe heute keine große Lust zu reden.",
+                "why": "Lena will üben; eine Verteidigung beginnt mit dem Thema der Arbeit."
+              },
+              {
+                "zh": "欣怡，别闹了，我们去吃饭吧。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "别|bie2",
+                  "闹|nao4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "去|qu4",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "xin1 yi2 , bie2/nao4/le5 , wo3 men5/qu4/chi1/fan4/ba5 .",
+                "de": "Xinyi, lass den Quatsch, lass uns essen gehen.",
+                "why": "Lena hat Xinyi selbst um die Probe gebeten; sie bricht nicht gleich ab."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-03",
+          "who": "haoran",
+          "zh": "等一下！答辩老师不是有三位吗？我也来当一位。",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "答辩|da2 bian4",
+            "老师|lao3 shi1",
+            "不|bu4",
+            "是|shi4",
+            "有|you3",
+            "三|san1",
+            "位|wei4",
+            "吗|ma5",
+            "我|wo3",
+            "也|ye3",
+            "来|lai2",
+            "当|dang1",
+            "一|yi1",
+            "位|wei4"
+          ],
+          "spoken": "deng3/yi2 xia4 ! da2 bian4/lao3 shi1/bu2/shi4/you3/san1/wei4/ma5 ? wo2/ye3/lai2/dang1/yi2/wei4 .",
+          "de": "Moment! Sind es nicht drei Prüfer? Ich mache auch einen.",
+          "lit": "Warte kurz! Sind die Verteidigungslehrer nicht drei? Ich komme auch und bin einer."
+        },
+        {
+          "id": "h6-cv16-04",
+          "who": "xinyi",
+          "zh": "好，浩然老师请坐。丽娜，你从头开始讲。",
+          "words": [
+            "好|hao3",
+            "浩然|hao4 ran2",
+            "老师|lao3 shi1",
+            "请|qing3",
+            "坐|zuo4",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "从|cong2",
+            "头|tou2",
+            "开始|kai1 shi3",
+            "讲|jiang3"
+          ],
+          "spoken": "hao3 , hao4 ran2/lao3 shi1/qing3/zuo4 . li4 na4 , ni3/cong2/tou2/kai1 shi2/jiang3 .",
+          "de": "Gut, Herr Lehrer Haoran, bitte setzen Sie sich. Lena, fang von vorn an.",
+          "lit": "Gut, Lehrer Haoran, bitte setzen. Lena, du fängst vom Anfang an zu sprechen."
+        },
+        {
+          "id": "h6-cv16-05",
+          "who": "lena",
+          "zh": "……所以我的结论是：孩子们不是不会说，是怕说错。谢谢各位老师。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "的|de5",
+            "结论|jie2 lun4",
+            "是|shi4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "是|shi4",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4",
+            "谢谢|xie4 xie5",
+            "各位|ge4 wei4",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "suo2 yi2/wo3/de5/jie2 lun4/shi4 : hai2 zi5/men5/bu2/shi4/bu2/hui4/shuo1 , shi4/pa4/shuo1/cuo4 . xie4 xie5/ge4 wei4/lao3 shi1 .",
+          "de": "… Mein Ergebnis ist also: Die Kinder können sprechen, sie haben nur Angst vor Fehlern. Vielen Dank.",
+          "lit": "… Darum ist meine Schlussfolgerung: Die Kinder können nicht nicht sprechen, sie fürchten, falsch zu sprechen. Danke allen Lehrern.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "……所以我的结论是：孩子们都不喜欢德语。谢谢各位老师。",
+                "words": [
+                  "所以|suo3 yi3",
+                  "我|wo3",
+                  "的|de5",
+                  "结论|jie2 lun4",
+                  "是|shi4",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "都|dou1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "德语|de2 yu3",
+                  "谢谢|xie4 xie5",
+                  "各位|ge4 wei4",
+                  "老师|lao3 shi1"
+                ],
+                "spoken": "suo2 yi2/wo3/de5/jie2 lun4/shi4 : hai2 zi5/men5/dou1/bu4/xi3 huan5/de2 yu3 . xie4 xie5/ge4 wei4/lao3 shi1 .",
+                "de": "… Mein Ergebnis ist also: Die Kinder mögen alle kein Deutsch. Vielen Dank.",
+                "why": "Lenas Arbeit handelt von der Angst vor Fehlern, nicht davon, dass die Kinder Deutsch nicht mögen."
+              },
+              {
+                "zh": "……所以我的结论是：德语太难了，不要学。谢谢各位老师。",
+                "words": [
+                  "所以|suo3 yi3",
+                  "我|wo3",
+                  "的|de5",
+                  "结论|jie2 lun4",
+                  "是|shi4",
+                  "德语|de2 yu3",
+                  "太|tai4",
+                  "难|nan2",
+                  "了|le5",
+                  "不要|bu2 yao4",
+                  "学|xue2",
+                  "谢谢|xie4 xie5",
+                  "各位|ge4 wei4",
+                  "老师|lao3 shi1"
+                ],
+                "spoken": "suo2 yi2/wo3/de5/jie2 lun4/shi4 : de2 yu3/tai4/nan2/le5 , bu2 yao4/xue2 . xie4 xie5/ge4 wei4/lao3 shi1 .",
+                "de": "… Mein Ergebnis ist also: Deutsch ist zu schwer, lernt es nicht. Vielen Dank.",
+                "why": "Eine Deutschlehrerin rät nicht vom Deutschlernen ab."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-06",
+          "who": "xinyi",
+          "zh": "我有一个疑惑。你只观察了十五个孩子，这个结论是不是太片面了？",
+          "words": [
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "疑惑|yi2 huo4",
+            "你|ni3",
+            "只|zhi3",
+            "观察|guan1 cha2",
+            "了|le5",
+            "十|shi2",
+            "五|wu3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "这个|zhe4 ge5",
+            "结论|jie2 lun4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "太|tai4",
+            "片面|pian4 mian4",
+            "了|le5"
+          ],
+          "spoken": "wo2/you3/yi2/ge5/yi2 huo4 . ni2/zhi3/guan1 cha2/le5/shi2/wu3/ge5/hai2 zi5 , zhe4 ge5/jie2 lun4/shi4/bu5/shi4/tai4/pian4 mian4/le5 ?",
+          "de": "Ich habe da einen Zweifel. Du hast nur fünfzehn Kinder beobachtet – ist dieses Ergebnis nicht zu einseitig?",
+          "lit": "Ich habe einen Zweifel. Du hast nur fünfzehn Kinder beobachtet, ist diese Schlussfolgerung nicht zu einseitig?"
+        },
+        {
+          "id": "h6-cv16-07",
+          "who": "lena",
+          "zh": "十五个孩子确实不多。可是每个孩子我都观察了一个学期，每次上课都有记录。",
+          "words": [
+            "十|shi2",
+            "五|wu3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "确实|que4 shi2",
+            "不|bu4",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "我|wo3",
+            "都|dou1",
+            "观察|guan1 cha2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "学期|xue2 qi1",
+            "每|mei3",
+            "次|ci4",
+            "上课|shang4 ke4",
+            "都|dou1",
+            "有|you3",
+            "记录|ji4 lu4"
+          ],
+          "spoken": "shi2/wu3/ge5/hai2 zi5/que4 shi2/bu4/duo1 . ke3 shi4/mei3/ge5/hai2 zi5/wo3/dou1/guan1 cha2/le5/yi2/ge5/xue2 qi1 , mei3/ci4/shang4 ke4/dou1/you3/ji4 lu4 .",
+          "de": "Fünfzehn Kinder sind tatsächlich nicht viele. Aber jedes Kind habe ich ein ganzes Halbjahr beobachtet, und jede Stunde ist protokolliert.",
+          "lit": "Fünfzehn Kinder sind wirklich nicht viele. Aber jedes Kind habe ich ein Semester lang beobachtet, jedes Mal im Unterricht gibt es Aufzeichnungen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "十五个孩子已经很多了，您不懂。",
+                "words": [
+                  "十|shi2",
+                  "五|wu3",
+                  "个|ge4",
+                  "孩子|hai2 zi5",
+                  "已经|yi3 jing1",
+                  "很|hen3",
+                  "多|duo1",
+                  "了|le5",
+                  "您|nin2",
+                  "不|bu4",
+                  "懂|dong3"
+                ],
+                "spoken": "shi2/wu3/ge5/hai2 zi5/yi3 jing1/hen3/duo1/le5 , nin2/bu4/dong3 .",
+                "de": "Fünfzehn Kinder sind schon viele, davon verstehen Sie nichts.",
+                "why": "Einer Prüferin sagt man nicht, sie verstehe nichts; Lena erklärt lieber ihren Weg."
+              },
+              {
+                "zh": "那我明天再去找一百个孩子。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "去|qu4",
+                  "找|zhao3",
+                  "一|yi1",
+                  "百|bai3",
+                  "个|ge4",
+                  "孩子|hai2 zi5"
+                ],
+                "spoken": "na4/wo3/ming2 tian1/zai4/qu4/zhao3/yi4/bai3/ge5/hai2 zi5 .",
+                "de": "Dann suche ich mir morgen eben noch hundert Kinder.",
+                "why": "Drei Tage vor der Verteidigung kann Lena keine neuen Daten sammeln."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-08",
+          "who": "xinyi",
+          "zh": "你自己当老师，又自己观察自己的学生，这本身就让人质疑。你的立场是什么？",
+          "words": [
+            "你|ni3",
+            "自己|zi4 ji3",
+            "当|dang1",
+            "老师|lao3 shi1",
+            "又|you4",
+            "自己|zi4 ji3",
+            "观察|guan1 cha2",
+            "自己|zi4 ji3",
+            "的|de5",
+            "学生|xue2 sheng1",
+            "这|zhe4",
+            "本身|ben3 shen1",
+            "就|jiu4",
+            "让|rang4",
+            "人|ren2",
+            "质疑|zhi4 yi2",
+            "你|ni3",
+            "的|de5",
+            "立场|li4 chang3",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ni3/zi4 ji3/dang1/lao3 shi1 , you4/zi4 ji3/guan1 cha2/zi4 ji3/de5/xue2 sheng1 , zhe4/ben3 shen1/jiu4/rang4/ren2/zhi4 yi2 . ni3/de5/li4 chang3/shi4/shen2 me5 ?",
+          "de": "Du bist selbst die Lehrerin und beobachtest deine eigenen Schüler – das allein weckt schon Zweifel. Was ist dein Standpunkt?",
+          "lit": "Du bist selbst Lehrerin und beobachtest auch selbst deine eigenen Schüler, das an sich lässt Leute schon zweifeln. Was ist dein Standpunkt?"
+        },
+        {
+          "id": "h6-cv16-09",
+          "who": "lena",
+          "zh": "我的立场是：孩子只在熟悉的老师面前，才会说出心里的想法。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "立场|li4 chang3",
+            "是|shi4",
+            "孩子|hai2 zi5",
+            "只|zhi3",
+            "在|zai4",
+            "熟悉|shu2 xi5",
+            "的|de5",
+            "老师|lao3 shi1",
+            "面前|mian4 qian2",
+            "才|cai2",
+            "会|hui4",
+            "说|shuo1",
+            "出|chu1",
+            "心里|xin1 li3",
+            "的|de5",
+            "想法|xiang3 fa3"
+          ],
+          "spoken": "wo3/de5/li4 chang3/shi4 : hai2 zi5/zhi3/zai4/shu2 xi5/de5/lao3 shi1/mian4 qian2 , cai2/hui4/shuo1/chu1/xin1 li3/de5/xiang2 fa3 .",
+          "de": "Mein Standpunkt ist: Nur vor einer vertrauten Lehrerin sagen Kinder, was sie wirklich denken.",
+          "lit": "Mein Standpunkt ist: Kinder sagen nur vor einem vertrauten Lehrer die Gedanken in ihrem Herzen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我的立场是：别的老师都不会观察孩子。",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "立场|li4 chang3",
+                  "是|shi4",
+                  "别的|bie2 de5",
+                  "老师|lao3 shi1",
+                  "都|dou1",
+                  "不|bu4",
+                  "会|hui4",
+                  "观察|guan1 cha2",
+                  "孩子|hai2 zi5"
+                ],
+                "spoken": "wo3/de5/li4 chang3/shi4 : bie2 de5/lao3 shi1/dou1/bu2/hui4/guan1 cha2/hai2 zi5 .",
+                "de": "Mein Standpunkt ist: Andere Lehrkräfte können Kinder gar nicht beobachten.",
+                "why": "Lena wertet andere Lehrkräfte nicht ab; es geht um das Vertrauen der Kinder."
+              },
+              {
+                "zh": "我的立场是：我没有立场。",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "立场|li4 chang3",
+                  "是|shi4",
+                  "我|wo3",
+                  "没有|mei2 you3",
+                  "立场|li4 chang3"
+                ],
+                "spoken": "wo3/de5/li4 chang3/shi4 : wo3/mei2 you3/li4 chang3 .",
+                "de": "Mein Standpunkt ist: Ich habe keinen.",
+                "why": "Lena hat einen klaren Standpunkt und vertritt ihn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-10",
+          "who": "xinyi",
+          "zh": "那“怕”这个东西，你用什么来衡量？用尺子吗？",
+          "words": [
+            "那|na4",
+            "怕|pa4",
+            "这个|zhe4 ge5",
+            "东西|dong1 xi5",
+            "你|ni3",
+            "用|yong4",
+            "什么|shen2 me5",
+            "来|lai2",
+            "衡量|heng2 liang2",
+            "用|yong4",
+            "尺子|chi3 zi5",
+            "吗|ma5"
+          ],
+          "spoken": "na4/pa4/zhe4 ge5/dong1 xi5 , ni3/yong4/shen2 me5/lai2/heng2 liang2 ? yong4/chi3 zi5/ma5 ?",
+          "de": "Und diese „Angst“ – womit misst du die? Mit einem Lineal?",
+          "lit": "Dann dieses Ding „Angst“, womit misst du es? Benutzt du ein Lineal?"
+        },
+        {
+          "id": "h6-cv16-11",
+          "who": "lena",
+          "zh": "我用每个孩子一节课主动说了几次来衡量。",
+          "words": [
+            "我|wo3",
+            "用|yong4",
+            "每|mei3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "一|yi1",
+            "节|jie2",
+            "课|ke4",
+            "主动|zhu3 dong4",
+            "说|shuo1",
+            "了|le5",
+            "几|ji3",
+            "次|ci4",
+            "来|lai2",
+            "衡量|heng2 liang2"
+          ],
+          "spoken": "wo3/yong4/mei3/ge5/hai2 zi5/yi4/jie2/ke4/zhu3 dong4/shuo1/le5/ji3/ci4/lai2/heng2 liang2 .",
+          "de": "Ich messe sie daran, wie oft jedes Kind in einer Stunde von sich aus etwas sagt.",
+          "lit": "Ich messe es damit, wie viele Male jedes Kind in einer Stunde von sich aus gesprochen hat.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我用孩子的考试成绩来衡量。",
+                "words": [
+                  "我|wo3",
+                  "用|yong4",
+                  "孩子|hai2 zi5",
+                  "的|de5",
+                  "考试|kao3 shi4",
+                  "成绩|cheng2 ji4",
+                  "来|lai2",
+                  "衡量|heng2 liang2"
+                ],
+                "spoken": "wo3/yong4/hai2 zi5/de5/kao3 shi4/cheng2 ji4/lai2/heng2 liang2 .",
+                "de": "Ich messe sie an den Prüfungsnoten der Kinder.",
+                "why": "Noten zeigen, was ein Kind kann, nicht, ob es sich zu sprechen traut."
+              },
+              {
+                "zh": "这个不能衡量，我是猜的。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "不|bu4",
+                  "能|neng2",
+                  "衡量|heng2 liang2",
+                  "我|wo3",
+                  "是|shi4",
+                  "猜|cai1",
+                  "的|de5"
+                ],
+                "spoken": "zhe4 ge5/bu4/neng2/heng2 liang2 , wo3/shi4/cai1/de5 .",
+                "de": "Das kann man nicht messen, ich habe geraten.",
+                "why": "Lena hat jede Stunde protokolliert, sie hat nicht geraten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-12",
+          "who": "xinyi",
+          "zh": "游戏的时候说的也算吗？游戏的环境是人为的！这个回答我不满意！",
+          "words": [
+            "游戏|you2 xi4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "说|shuo1",
+            "的|de5",
+            "也|ye3",
+            "算|suan4",
+            "吗|ma5",
+            "游戏|you2 xi4",
+            "的|de5",
+            "环境|huan2 jing4",
+            "是|shi4",
+            "人为|ren2 wei2",
+            "的|de5",
+            "这个|zhe4 ge5",
+            "回答|hui2 da2",
+            "我|wo3",
+            "不|bu4",
+            "满意|man3 yi4"
+          ],
+          "spoken": "you2 xi4/de5/shi2 hou5/shuo1/de5/ye3/suan4/ma5 ? you2 xi4/de5/huan2 jing4/shi4/ren2 wei2/de5 ! zhe4 ge5/hui2 da2/wo3/bu4/man3 yi4 !",
+          "de": "Zählt auch, was sie beim Spielen sagen? Spiele sind eine künstliche Situation! Mit dieser Antwort bin ich nicht zufrieden!",
+          "lit": "Was beim Spielen gesagt wird, zählt das auch? Die Umgebung beim Spiel ist künstlich gemacht! Mit dieser Antwort bin ich nicht zufrieden!"
+        },
+        {
+          "id": "h6-cv16-13",
+          "who": "lena",
+          "zh": "欣怡，你比真的答辩老师还厉害！你再这么问，我就要笑出来了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "比|bi3",
+            "真|zhen1",
+            "的|de5",
+            "答辩|da2 bian4",
+            "老师|lao3 shi1",
+            "还|hai2",
+            "厉害|li4 hai5",
+            "你|ni3",
+            "再|zai4",
+            "这么|zhe4 me5",
+            "问|wen4",
+            "我|wo3",
+            "就|jiu4",
+            "要|yao4",
+            "笑|xiao4",
+            "出来|chu1 lai2",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2 , ni2/bi3/zhen1/de5/da2 bian4/lao3 shi1/hai2/li4 hai5 ! ni3/zai4/zhe4 me5/wen4 , wo3/jiu4/yao4/xiao4/chu1 lai5/le5 .",
+          "de": "Xinyi, du bist ja strenger als eine echte Prüferin! Wenn du so weiterfragst, muss ich gleich lachen.",
+          "lit": "Xinyi, du bist noch heftiger als echte Verteidigungslehrer! Wenn du noch so fragst, werde ich gleich herauslachen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "欣怡，你说得对，我的论文不行，我不答辩了。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "你|ni3",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "我|wo3",
+                  "的|de5",
+                  "论文|lun4 wen2",
+                  "不行|bu4 xing2",
+                  "我|wo3",
+                  "不|bu4",
+                  "答辩|da2 bian4",
+                  "了|le5"
+                ],
+                "spoken": "xin1 yi2 , ni3/shuo1/de5/dui4 , wo3/de5/lun4 wen2/bu4 xing2 , wo3/bu4/da2 bian4/le5 .",
+                "de": "Xinyi, du hast recht, meine Arbeit taugt nichts, ich verteidige nicht.",
+                "why": "Es ist nur eine Probe; Lena gibt deswegen nicht auf."
+              },
+              {
+                "zh": "欣怡，你怎么知道答辩的问题？",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "你|ni3",
+                  "怎么|zen3 me5",
+                  "知道|zhi1 dao4",
+                  "答辩|da2 bian4",
+                  "的|de5",
+                  "问题|wen4 ti2"
+                ],
+                "spoken": "xin1 yi2 , ni2/zen3 me5/zhi1 dao4/da2 bian4/de5/wen4 ti2 ?",
+                "de": "Xinyi, woher kennst du die Fragen der Verteidigung?",
+                "why": "Xinyi kennt die Fragen nicht, sie denkt sie sich aus."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-14",
+          "who": "xinyi",
+          "zh": "不许笑！答辩的时候不许笑！",
+          "words": [
+            "不许|bu4 xu3",
+            "笑|xiao4",
+            "答辩|da2 bian4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "不许|bu4 xu3",
+            "笑|xiao4"
+          ],
+          "spoken": "bu4 xu3/xiao4 ! da2 bian4/de5/shi2 hou5/bu4 xu3/xiao4 !",
+          "de": "Nicht lachen! Bei der Verteidigung wird nicht gelacht!",
+          "lit": "Lachen nicht erlaubt! Bei der Verteidigung ist Lachen nicht erlaubt!"
+        },
+        {
+          "id": "h6-cv16-15",
+          "who": "haoran",
+          "zh": "我也有一个问题，很重要的问题。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "很|hen3",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "wo2/ye2/you3/yi2/ge5/wen4 ti2 , hen3/zhong4 yao4/de5/wen4 ti2 .",
+          "de": "Ich habe auch eine Frage, eine sehr wichtige.",
+          "lit": "Ich habe auch ein Problem, ein sehr wichtiges Problem."
+        },
+        {
+          "id": "h6-cv16-16",
+          "who": "xinyi",
+          "zh": "好，浩然老师，请问。",
+          "words": [
+            "好|hao3",
+            "浩然|hao4 ran2",
+            "老师|lao3 shi1",
+            "请问|qing3 wen4"
+          ],
+          "spoken": "hao3 , hao4 ran2/lao3 shi1 , qing3 wen4 .",
+          "de": "Gut, Herr Lehrer Haoran, bitte sehr.",
+          "lit": "Gut, Lehrer Haoran, bitte fragen Sie."
+        },
+        {
+          "id": "h6-cv16-17",
+          "who": "haoran",
+          "zh": "你的论文里，有没有写到包子？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "论文|lun4 wen2",
+            "里|li3",
+            "有|you3",
+            "没有|mei2 you3",
+            "写|xie3",
+            "到|dao4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ni3/de5/lun4 wen2/li3 , you3/mei2 you2/xie3/dao4/bao1 zi5 ?",
+          "de": "Kommen in deiner Arbeit Baozi vor?",
+          "lit": "In deiner Arbeit, hast du über Baozi geschrieben oder nicht?"
+        },
+        {
+          "id": "h6-cv16-18",
+          "who": "lena",
+          "zh": "没有。凡是跟包子有关的，你都要问吗？",
+          "words": [
+            "没有|mei2 you3",
+            "凡是|fan2 shi4",
+            "跟|gen1",
+            "包子|bao1 zi5",
+            "有关|you3 guan1",
+            "的|de5",
+            "你|ni3",
+            "都|dou1",
+            "要|yao4",
+            "问|wen4",
+            "吗|ma5"
+          ],
+          "spoken": "mei2 you3 . fan2 shi4/gen1/bao1 zi5/you3 guan1/de5 , ni3/dou1/yao4/wen4/ma5 ?",
+          "de": "Nein. Musst du bei allem, was mit Baozi zu tun hat, nachfragen?",
+          "lit": "Nein. Alles, was mit Baozi zu tun hat, willst du alles fragen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "有，第三章都是写包子的。",
+                "words": [
+                  "有|you3",
+                  "第|di4",
+                  "三|san1",
+                  "章|zhang1",
+                  "都|dou1",
+                  "是|shi4",
+                  "写|xie3",
+                  "包子|bao1 zi5",
+                  "的|de5"
+                ],
+                "spoken": "you3 , di4/san1/zhang1/dou1/shi4/xie3/bao1 zi5/de5 .",
+                "de": "Ja, das ganze dritte Kapitel handelt von Baozi.",
+                "why": "Lenas Arbeit handelt von Kindern, die Deutsch lernen, nicht von Baozi."
+              },
+              {
+                "zh": "没有。可是我明天去你的店里买。",
+                "words": [
+                  "没有|mei2 you3",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "去|qu4",
+                  "你|ni3",
+                  "的|de5",
+                  "店|dian4",
+                  "里|li3",
+                  "买|mai3"
+                ],
+                "spoken": "mei2 you3 . ke3 shi4/wo3/ming2 tian1/qu4/ni3/de5/dian4/li5/mai3 .",
+                "de": "Nein. Aber ich komme morgen zum Kaufen in deinen Laden.",
+                "why": "Haorans Frage ist ein Witz; Lena antwortet nicht mit einem Einkaufsplan."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-19",
+          "who": "haoran",
+          "zh": "那就是一篇没有包子的论文。我给它的评估是：优秀，减一点儿。",
+          "words": [
+            "那|na4",
+            "就是|jiu4 shi4",
+            "一|yi1",
+            "篇|pian1",
+            "没有|mei2 you3",
+            "包子|bao1 zi5",
+            "的|de5",
+            "论文|lun4 wen2",
+            "我|wo3",
+            "给|gei3",
+            "它|ta1",
+            "的|de5",
+            "评估|ping2 gu1",
+            "是|shi4",
+            "优秀|you1 xiu4",
+            "减|jian3",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "na4/jiu4 shi4/yi4/pian1/mei2 you3/bao1 zi5/de5/lun4 wen2 . wo2/gei3/ta1/de5/ping2 gu1/shi4 : you1 xiu4 , jian3/yi4 dian3 r5 .",
+          "de": "Also eine Arbeit ohne Baozi. Meine Bewertung: sehr gut, mit kleinem Abzug.",
+          "lit": "Dann ist es eine Arbeit ohne Baozi. Meine Bewertung für sie ist: hervorragend, ein bisschen abgezogen."
+        },
+        {
+          "id": "h6-cv16-20",
+          "who": "xinyi",
+          "zh": "浩然，你这样考核学生，太不认真了！",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "这样|zhe4 yang4",
+            "考核|kao3 he2",
+            "学生|xue2 sheng1",
+            "太|tai4",
+            "不|bu4",
+            "认真|ren4 zhen1",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2 , ni3/zhe4 yang4/kao3 he2/xue2 sheng1 , tai4/bu2/ren4 zhen1/le5 !",
+          "de": "Haoran, so prüft man doch keine Studierenden, das ist überhaupt nicht ernst!",
+          "lit": "Haoran, wenn du Studenten so prüfst, ist das zu wenig ernsthaft!"
+        },
+        {
+          "id": "h6-cv16-21",
+          "who": "haoran",
+          "zh": "我很认真。店里的客人也一样：凡是第一次来的，都不好意思问价钱，怕问错。",
+          "words": [
+            "我|wo3",
+            "很|hen3",
+            "认真|ren4 zhen1",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "客人|ke4 ren2",
+            "也|ye3",
+            "一样|yi2 yang4",
+            "凡是|fan2 shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "来|lai2",
+            "的|de5",
+            "都|dou1",
+            "不好意思|bu4 hao3 yi4 si5",
+            "问|wen4",
+            "价钱|jia4 qian2",
+            "怕|pa4",
+            "问|wen4",
+            "错|cuo4"
+          ],
+          "spoken": "wo2/hen3/ren4 zhen1 . dian4/li5/de5/ke4 ren2/ye3/yi2 yang4 : fan2 shi4/di4/yi1/ci4/lai2/de5 , dou1/bu4 hao3 yi4 si5/wen4/jia4 qian2 , pa4/wen4/cuo4 .",
+          "de": "Ich meine das ernst. Bei den Gästen im Laden ist es genauso: Wer zum ersten Mal kommt, traut sich nicht, nach dem Preis zu fragen – aus Angst, etwas Falsches zu fragen.",
+          "lit": "Ich bin sehr ernsthaft. Die Gäste im Laden sind auch gleich: Alle, die zum ersten Mal kommen, genieren sich, nach dem Preis zu fragen, sie fürchten, falsch zu fragen."
+        },
+        {
+          "id": "h6-cv16-22",
+          "who": "lena",
+          "zh": "你说的很有道理！第一次的时候，大人和孩子都一样紧张。",
+          "words": [
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "很|hen3",
+            "有|you3",
+            "道理|dao4 li3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "大人|da4 ren5",
+            "和|he2",
+            "孩子|hai2 zi5",
+            "都|dou1",
+            "一样|yi2 yang4",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "ni3/shuo1/de5/hen2/you3/dao4 li3 ! di4/yi1/ci4/de5/shi2 hou5 , da4 ren5/he2/hai2 zi5/dou1/yi2 yang4/jin3 zhang1 .",
+          "de": "Da ist was dran! Beim ersten Mal sind Erwachsene und Kinder gleich nervös.",
+          "lit": "Was du sagst, hat sehr viel Vernunft! Beim ersten Mal sind Erwachsene und Kinder genauso angespannt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你说的不对，大人从来不紧张。",
+                "words": [
+                  "你|ni3",
+                  "说|shuo1",
+                  "的|de5",
+                  "不|bu4",
+                  "对|dui4",
+                  "大人|da4 ren5",
+                  "从来|cong2 lai2",
+                  "不|bu4",
+                  "紧张|jin3 zhang1"
+                ],
+                "spoken": "ni3/shuo1/de5/bu2/dui4 , da4 ren5/cong2 lai2/bu4/jin3 zhang1 .",
+                "de": "Das stimmt nicht, Erwachsene sind nie nervös.",
+                "why": "Lena hat selbst vor ihrem ersten Vortrag gezittert; sie weiß, dass auch Erwachsene nervös sind."
+              },
+              {
+                "zh": "你说的对，所以客人应该少问。",
+                "words": [
+                  "你|ni3",
+                  "说|shuo1",
+                  "的|de5",
+                  "对|dui4",
+                  "所以|suo3 yi3",
+                  "客人|ke4 ren2",
+                  "应该|ying1 gai1",
+                  "少|shao3",
+                  "问|wen4"
+                ],
+                "spoken": "ni3/shuo1/de5/dui4 , suo2 yi3/ke4 ren2/ying1 gai1/shao3/wen4 .",
+                "de": "Du hast recht, darum sollen Gäste weniger fragen.",
+                "why": "Haoran meint, man soll Fremden die Angst nehmen, nicht, dass sie schweigen sollen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-23",
+          "who": "haoran",
+          "zh": "所以我的建议是：答辩以前，先吃两个包子。吃饱了，就不怕了。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "的|de5",
+            "建议|jian4 yi4",
+            "是|shi4",
+            "答辩|da2 bian4",
+            "以前|yi3 qian2",
+            "先|xian1",
+            "吃|chi1",
+            "两|liang3",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "吃|chi1",
+            "饱|bao3",
+            "了|le5",
+            "就|jiu4",
+            "不|bu4",
+            "怕|pa4",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi2/wo3/de5/jian4 yi4/shi4 : da2 bian4/yi3 qian2 , xian1/chi1/liang3/ge5/bao1 zi5 . chi1/bao3/le5 , jiu4/bu2/pa4/le5 .",
+          "de": "Darum mein Rat: Vor der Verteidigung erst mal zwei Baozi essen. Mit vollem Bauch hat man keine Angst.",
+          "lit": "Darum ist mein Vorschlag: Vor der Verteidigung zuerst zwei Baozi essen. Wenn man satt ist, fürchtet man sich nicht mehr."
+        },
+        {
+          "id": "h6-cv16-24",
+          "who": "xinyi",
+          "zh": "好吧，这是今天最切实的一个建议。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "这|zhe4",
+            "是|shi4",
+            "今天|jin1 tian1",
+            "最|zui4",
+            "切实|qie4 shi2",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "建议|jian4 yi4"
+          ],
+          "spoken": "hao3/ba5 , zhe4/shi4/jin1 tian1/zui4/qie4 shi2/de5/yi2/ge5/jian4 yi4 .",
+          "de": "Na gut, das ist der praktischste Vorschlag des Abends.",
+          "lit": "Na gut, das ist heute der praktischste Vorschlag."
+        },
+        {
+          "id": "h6-cv16-25",
+          "who": "lena",
+          "zh": "谢谢两位老师。我现在一点儿也不紧张了，就是好饿。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "两|liang3",
+            "位|wei4",
+            "老师|lao3 shi1",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "紧张|jin3 zhang1",
+            "了|le5",
+            "就是|jiu4 shi4",
+            "好|hao3",
+            "饿|e4"
+          ],
+          "spoken": "xie4 xie5/liang3/wei4/lao3 shi1 . wo3/xian4 zai4/yi4 dian2 r5/ye3/bu4/jin3 zhang1/le5 , jiu4 shi4/hao3/e4 .",
+          "de": "Danke, liebe Prüfer. Jetzt bin ich überhaupt nicht mehr nervös, nur furchtbar hungrig.",
+          "lit": "Danke, zwei Lehrer. Ich bin jetzt kein bisschen mehr angespannt, nur sehr hungrig.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢两位老师。我现在更紧张了，什么都不想吃。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "两|liang3",
+                  "位|wei4",
+                  "老师|lao3 shi1",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "更|geng4",
+                  "紧张|jin3 zhang1",
+                  "了|le5",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "不|bu4",
+                  "想|xiang3",
+                  "吃|chi1"
+                ],
+                "spoken": "xie4 xie5/liang3/wei4/lao3 shi1 . wo3/xian4 zai4/geng4/jin3 zhang1/le5 , shen2 me5/dou1/bu4/xiang3/chi1 .",
+                "de": "Danke, liebe Prüfer. Jetzt bin ich noch nervöser und will gar nichts essen.",
+                "why": "Nach dem Lachen ist Lena entspannter, nicht nervöser."
+              },
+              {
+                "zh": "谢谢两位老师。下次请你们早一点儿来。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "两|liang3",
+                  "位|wei4",
+                  "老师|lao3 shi1",
+                  "下|xia4",
+                  "次|ci4",
+                  "请|qing3",
+                  "你们|ni3 men5",
+                  "早|zao3",
+                  "一点儿|yi4 dian3 r5",
+                  "来|lai2"
+                ],
+                "spoken": "xie4 xie5/liang3/wei4/lao3 shi1 . xia4/ci4/qing2/ni3 men5/zao3/yi4 dian3 r5/lai2 .",
+                "de": "Danke, liebe Prüfer. Kommt nächstes Mal bitte etwas früher.",
+                "why": "Beide waren rechtzeitig da; das passt nicht zum Ende der Probe."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv16-26",
+          "who": "haoran",
+          "zh": "包子在锅里，还热着呢！",
+          "words": [
+            "包子|bao1 zi5",
+            "在|zai4",
+            "锅|guo1",
+            "里|li3",
+            "还|hai2",
+            "热|re4",
+            "着|zhe5",
+            "呢|ne5"
+          ],
+          "spoken": "bao1 zi5/zai4/guo1/li5 , hai2/re4/zhe5/ne5 !",
+          "de": "Die Baozi sind im Topf und noch warm!",
+          "lit": "Die Baozi sind im Topf, sie sind noch heiß!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer spielt in der Probe den dritten Prüfer?",
+          "options": [
+            "Haoran.",
+            "Xinyi.",
+            "Frau Gao."
+          ],
+          "answer": 0,
+          "at": "h6-cv16-03"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv16-06",
+          "q": {
+            "id": "h6-cv16-q1",
+            "zh": "欣怡的第一个疑惑是什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "第|di4",
+              "一|yi1",
+              "个|ge4",
+              "疑惑|yi2 huo4",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/de5/di4/yi1/ge5/yi2 huo4/shi4/shen2 me5 ?",
+            "de": "Was ist Xinyis erster Zweifel?"
+          },
+          "options": [
+            {
+              "id": "h6-cv16-q1a",
+              "zh": "只观察了十五个孩子，结论太片面。",
+              "words": [
+                "只|zhi3",
+                "观察|guan1 cha2",
+                "了|le5",
+                "十|shi2",
+                "五|wu3",
+                "个|ge4",
+                "孩子|hai2 zi5",
+                "结论|jie2 lun4",
+                "太|tai4",
+                "片面|pian4 mian4"
+              ],
+              "spoken": "zhi3/guan1 cha2/le5/shi2/wu3/ge5/hai2 zi5 , jie2 lun4/tai4/pian4 mian4 .",
+              "de": "Nur fünfzehn Kinder beobachtet, das Ergebnis ist zu einseitig."
+            },
+            {
+              "id": "h6-cv16-q1b",
+              "zh": "论文的题目太长。",
+              "words": [
+                "论文|lun4 wen2",
+                "的|de5",
+                "题目|ti2 mu4",
+                "太|tai4",
+                "长|chang2"
+              ],
+              "spoken": "lun4 wen2/de5/ti2 mu4/tai4/chang2 .",
+              "de": "Der Titel der Arbeit ist zu lang."
+            },
+            {
+              "id": "h6-cv16-q1c",
+              "zh": "丽娜讲得太快了。",
+              "words": [
+                "丽娜|li4 na4",
+                "讲|jiang3",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "了|le5"
+              ],
+              "spoken": "li4 na4/jiang3/de5/tai4/kuai4/le5 .",
+              "de": "Lena spricht zu schnell."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie antwortet Lena darauf?",
+          "options": [
+            "Sie hat jedes Kind ein Halbjahr lang in jeder Stunde beobachtet.",
+            "Sie will noch hundert Kinder suchen.",
+            "Sie sagt, fünfzehn Kinder seien sehr viele."
+          ],
+          "answer": 0,
+          "at": "h6-cv16-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv16-08",
+          "at": "h6-cv16-11",
+          "q": {
+            "id": "h6-cv16-q2",
+            "zh": "丽娜怎么衡量孩子的“怕”？",
+            "words": [
+              "丽娜|li4 na4",
+              "怎么|zen3 me5",
+              "衡量|heng2 liang2",
+              "孩子|hai2 zi5",
+              "的|de5",
+              "怕|pa4"
+            ],
+            "spoken": "li4 na4/zen3 me5/heng2 liang2/hai2 zi5/de5/pa4 ?",
+            "de": "Wie misst Lena die „Angst“ der Kinder?"
+          },
+          "options": [
+            {
+              "id": "h6-cv16-q2a",
+              "zh": "看每个孩子一节课主动说了几次。",
+              "words": [
+                "看|kan4",
+                "每|mei3",
+                "个|ge4",
+                "孩子|hai2 zi5",
+                "一|yi1",
+                "节|jie2",
+                "课|ke4",
+                "主动|zhu3 dong4",
+                "说|shuo1",
+                "了|le5",
+                "几|ji3",
+                "次|ci4"
+              ],
+              "spoken": "kan4/mei3/ge5/hai2 zi5/yi4/jie2/ke4/zhu3 dong4/shuo1/le5/ji3/ci4 .",
+              "de": "Sie zählt, wie oft jedes Kind in einer Stunde von sich aus spricht."
+            },
+            {
+              "id": "h6-cv16-q2b",
+              "zh": "看孩子的考试成绩。",
+              "words": [
+                "看|kan4",
+                "孩子|hai2 zi5",
+                "的|de5",
+                "考试|kao3 shi4",
+                "成绩|cheng2 ji4"
+              ],
+              "spoken": "kan4/hai2 zi5/de5/kao3 shi4/cheng2 ji4 .",
+              "de": "Sie schaut auf die Prüfungsnoten."
+            },
+            {
+              "id": "h6-cv16-q2c",
+              "zh": "问孩子的父母。",
+              "words": [
+                "问|wen4",
+                "孩子|hai2 zi5",
+                "的|de5",
+                "父母|fu4 mu3"
+              ],
+              "spoken": "wen4/hai2 zi5/de5/fu4 mu3 .",
+              "de": "Sie fragt die Eltern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv16-12",
+          "gap": 12,
+          "wrong": [
+            "片面|pian4 mian4",
+            "切实|qie4 shi2"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h6-cv16-14"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv16-17",
+          "q": {
+            "id": "h6-cv16-q3",
+            "zh": "浩然的问题是什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "问题|wen4 ti2",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/de5/wen4 ti2/shi4/shen2 me5 ?",
+            "de": "Was ist Haorans Frage?"
+          },
+          "options": [
+            {
+              "id": "h6-cv16-q3a",
+              "zh": "论文里有没有写到包子。",
+              "words": [
+                "论文|lun4 wen2",
+                "里|li3",
+                "有|you3",
+                "没有|mei2 you3",
+                "写|xie3",
+                "到|dao4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "lun4 wen2/li2/you3/mei2 you2/xie3/dao4/bao1 zi5 .",
+              "de": "Ob in der Arbeit Baozi vorkommen."
+            },
+            {
+              "id": "h6-cv16-q3b",
+              "zh": "论文一共有多少页。",
+              "words": [
+                "论文|lun4 wen2",
+                "一共|yi2 gong4",
+                "有|you3",
+                "多少|duo1 shao5",
+                "页|ye4"
+              ],
+              "spoken": "lun4 wen2/yi2 gong4/you3/duo1 shao5/ye4 .",
+              "de": "Wie viele Seiten die Arbeit hat."
+            },
+            {
+              "id": "h6-cv16-q3c",
+              "zh": "答辩以后去哪儿吃饭。",
+              "words": [
+                "答辩|da2 bian4",
+                "以后|yi3 hou4",
+                "去|qu4",
+                "哪儿|na3 r5",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "da2 bian4/yi3 hou4/qu4/na3 r5/chi1/fan4 .",
+              "de": "Wo man nach der Verteidigung essen geht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv16-10",
+            "h6-cv16-19",
+            "h6-cv16-23"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv16-20",
+          "at": "h6-cv16-22",
+          "q": {
+            "id": "h6-cv16-q4",
+            "zh": "浩然为什么说自己很认真？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "说|shuo1",
+              "自己|zi4 ji3",
+              "很|hen3",
+              "认真|ren4 zhen1"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/shuo1/zi4 ji2/hen3/ren4 zhen1 ?",
+            "de": "Warum sagt Haoran, er meine es ernst?"
+          },
+          "options": [
+            {
+              "id": "h6-cv16-q4a",
+              "zh": "店里第一次来的客人也怕问错，跟孩子一样。",
+              "words": [
+                "店|dian4",
+                "里|li3",
+                "第|di4",
+                "一|yi1",
+                "次|ci4",
+                "来|lai2",
+                "的|de5",
+                "客人|ke4 ren2",
+                "也|ye3",
+                "怕|pa4",
+                "问|wen4",
+                "错|cuo4",
+                "跟|gen1",
+                "孩子|hai2 zi5",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "dian4/li5/di4/yi1/ci4/lai2/de5/ke4 ren2/ye3/pa4/wen4/cuo4 , gen1/hai2 zi5/yi2 yang4 .",
+              "de": "Gäste, die zum ersten Mal in den Laden kommen, haben auch Angst, falsch zu fragen, genau wie die Kinder."
+            },
+            {
+              "id": "h6-cv16-q4b",
+              "zh": "他读过丽娜的论文。",
+              "words": [
+                "他|ta1",
+                "读|du2",
+                "过|guo5",
+                "丽娜|li4 na4",
+                "的|de5",
+                "论文|lun4 wen2"
+              ],
+              "spoken": "ta1/du2/guo5/li4 na4/de5/lun4 wen2 .",
+              "de": "Er hat Lenas Arbeit gelesen."
+            },
+            {
+              "id": "h6-cv16-q4c",
+              "zh": "他以前当过老师。",
+              "words": [
+                "他|ta1",
+                "以前|yi3 qian2",
+                "当|dang1",
+                "过|guo5",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "ta1/yi3 qian2/dang1/guo5/lao3 shi1 .",
+              "de": "Er war früher Lehrer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was rät Haoran Lena für den Tag der Verteidigung?",
+          "options": [
+            "Vorher zwei Baozi essen.",
+            "Langsamer sprechen.",
+            "Nicht lachen."
+          ],
+          "answer": 0,
+          "at": "h6-cv16-23"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "疑惑|yi2 huo4",
+            "立场|li4 chang3",
+            "衡量|heng2 liang2",
+            "质疑|zhi4 yi2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

@@ -1579,6 +1579,155 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g301",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 455",
+      "title": "Alles, was …: 凡是 …，都 …",
+      "summary": "凡是 (fánshì) steht am Anfang und heißt „alles, was …; jeder, der …“: Es fasst eine ganze Gruppe zusammen, und für alle gilt dasselbe. Im zweiten Teil steht fast immer 都 (dōu). 凡是参加答辩的学生，都要提前十分钟到。 Alle Studierenden, die verteidigen, müssen zehn Minuten früher da sein.",
+      "explain": [
+        "Hinter 凡是 steht, wer oder was gemeint ist, meist mit 的 (de): 凡是老师提的问题 „jede Frage, die die Lehrenden stellen“, 凡是去过那儿的人 (fánshì qù guo nàr de rén) „alle, die schon dort waren“. Danach sagt 都, dass es ohne Ausnahme für alle gilt.",
+        "凡是 klingt etwas schriftlich und steht gern in Regeln, Aushängen und festen Überzeugungen. Im Gespräch sagt man oft einfacher 只要是 (zhǐyào shì) … 都 (dōu) … oder nur 所有 … 都 …"
+      ],
+      "patterns": [
+        {
+          "form": "凡是 + (Wer / Was) 的 …，都 …",
+          "de": "alles, was …; jeder, der …"
+        }
+      ],
+      "examples": [
+        "h6-l76-s04",
+        "h6-l76-s05",
+        "h6-l76-s06"
+      ],
+      "pitfalls": [
+        "凡是 steht nicht vor einer einzelnen Person oder Sache: nicht 凡是这个学生都…, sondern 这个学生… Es braucht eine Gruppe, für die etwas gilt."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g311",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan)",
+      "title": "Wie sehr!: 好不 + Adjektiv",
+      "summary": "好不 (hǎobù) vor einem zweisilbigen Adjektiv heißt nicht „nicht gut“, sondern „wie sehr!, überaus“: 好不紧张 heißt dasselbe wie 好紧张 (hǎo jǐnzhāng) „so nervös!“. Das 不 verneint hier nichts. 她心里好不紧张。 Sie ist innerlich so aufgeregt.",
+      "explain": [
+        "Die Wendung klingt erzählend, fast wie in einem Roman, und steht oft am Ende eines Satzes über Gefühle oder Stimmung: 好不热闹 (hǎobù rènao) „wie lebhaft!“, 好不开心 „wie froh!“, 好不得意 (hǎobù déyì) „wie stolz!“.",
+        "Ebenso heißen 好不容易 und 好容易 beide „mit Mühe“ (Lektion {lektion:h6-g081}). Wer etwas wirklich verneinen will, sagt 很不 oder 一点儿也不: 一点儿也不紧张 „gar nicht nervös“."
+      ],
+      "patterns": [
+        {
+          "form": "好不 + zweisilbiges Adjektiv",
+          "de": "wie sehr!, überaus (= 好 + Adjektiv)"
+        }
+      ],
+      "examples": [
+        "h6-l76-s24",
+        "h6-l76-s25"
+      ],
+      "pitfalls": [
+        "Nicht mit der Frage „Ist es gut? Einverstanden?“ verwechseln, bei der nach 好不 noch einmal 好 (hǎo) folgt. In der Wendung steht nach 好不 immer ein zweisilbiges Adjektiv wie 紧张 oder 热闹."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g300",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 424",
+      "title": "Wegen (schriftlich): 因",
+      "summary": "因 (yīn) ist die schriftliche Kurzform von 因为 (yīnwèi) und steht vor einem Nomen oder kurzen Satz: 因病 (yīn bìng) „wegen Krankheit“, 因雨 „wegen Regen“. Oft folgt 而 (ér) vor dem Verb: 比赛因雨而推迟。 Das Spiel wird wegen Regen verschoben.",
+      "explain": [
+        "因 steht vor allem in Berichten, Mitteilungen und Arbeiten: 因时间有限 (yīn shíjiān yǒuxiàn) „da die Zeit begrenzt ist“, 因故 (yīn gù) „aus bestimmten Gründen“. Mit 而 dazwischen klingt der Satz noch fester: 因 + Grund + 而 + Folge.",
+        "Im Gespräch sagt man 因为 und antwortet auf 为什么 nie nur mit 因: 为什么没来？ – 因为我病了。 Von 因 kommt auch 因此 (yīncǐ) „deshalb“."
+      ],
+      "patterns": [
+        {
+          "form": "因 + Nomen / kurzer Satz",
+          "de": "wegen (schriftlich)"
+        },
+        {
+          "form": "因 + Grund + 而 + Folge",
+          "de": "wegen … geschieht …"
+        }
+      ],
+      "examples": [
+        "h6-l77-s10",
+        "h6-l77-s11",
+        "h6-l77-s12"
+      ],
+      "pitfalls": [
+        "因 braucht einen Grund dahinter und steht vor dem Verb, nicht am Satzende: nicht 他没来上课，因病, sondern 他因病没来上课."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g310",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan)",
+      "title": "Der Grund, warum: 之所以 …，是因为 …",
+      "summary": "Mit 之所以 (zhīsuǒyǐ) nennt man zuerst das Ergebnis und dann mit 是因为 (shì yīnwèi) den Grund: „Dass …, liegt daran, dass …“. 我之所以只选了十五个孩子，是因为我想了解每一个孩子。 Dass ich nur fünfzehn Kinder genommen habe, liegt daran, dass ich jedes Kind kennen wollte.",
+      "explain": [
+        "Die Reihenfolge ist umgekehrt wie bei 因为 … 所以 …: Was geschehen ist, steht vorn, der Grund wird danach betont. Das passt, wenn das Ergebnis schon bekannt ist und man es erklären will, etwa in einer Arbeit oder vor einer Kommission.",
+        "之所以 steht hinter dem Subjekt: 他之所以…, 这本书之所以… Statt 是因为 kann im Text auch 是由于 (shì yóuyú) oder 在于 (zàiyú) stehen: 问题之所以难，在于… „Dass das Problem schwer ist, liegt an …“"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 之所以 + Ergebnis，是因为 + Grund",
+          "de": "dass …, liegt daran, dass …"
+        }
+      ],
+      "examples": [
+        "h6-l77-s28",
+        "h6-l77-s29",
+        "h6-l77-s30"
+      ],
+      "pitfalls": [
+        "Nicht vertauschen: Hinter 之所以 steht das Ergebnis, hinter 是因为 der Grund. 是 darf nicht fehlen: nicht 之所以…，因为…, sondern 之所以…，是因为…."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g309",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Akademische Grade und Talare (学位, 学位服)",
+      "summary": "Chinesische Hochschulen vergeben drei akademische Grade, 学位 (xuéwèi): 学士 (xuéshì) für den Bachelor, 硕士 (shuòshì) für den Master und 博士 (bóshì) für den Doktor. Zur Feier trägt man einen Talar, das 学位服 (xuéwèifú).",
+      "explain": [
+        "Die Form des Talars legte 1994 ein Rundschreiben des Büros der Kommission für akademische Grade beim Staatsrat fest. Sie folgt dem internationalen Brauch mit vier Teilen: Talar 学位袍 (xuéwèipáo), Schulterbehang 垂布 (chuíbù), Hut 学位帽 (xuéwèimào) und Quaste 流苏 (liúsū). Chinesisch sind kleine Muster: Pfingstrosen auf dem Behang und die Große Mauer an den Ärmeln.",
+        "Die Farben zeigen den Grad: Beim Master ist der Talar blau und dunkelblau und die Quaste dunkelblau, beim Doktor ist der Talar schwarz und rot und die Quaste rot. Bei der Verleihung, dem 拨穗 (bōsuì), schiebt die Rektorin oder der Dekan jedem die Quaste von der rechten auf die linke Seite des Huts."
+      ],
+      "patterns": [
+        {
+          "form": "学位 (xuéwèi)",
+          "de": "akademischer Grad"
+        },
+        {
+          "form": "学位服 (xuéwèifú)",
+          "de": "Talar"
+        },
+        {
+          "form": "拨穗 (bōsuì)",
+          "de": "die Quaste umlegen (bei der Verleihung)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

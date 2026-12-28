@@ -613,6 +613,34 @@
         "米饭|mi3 fan4",
         "电脑|dian4 nao3"
       ]
+    },
+    "无疑|wu2 yi2": {
+      "wrong": [
+        "无论|wu2 lun4",
+        "怀疑|huai2 yi2",
+        "无法|wu2 fa3"
+      ]
+    },
+    "学位|xue2 wei4": {
+      "wrong": [
+        "学校|xue2 xiao4",
+        "座位|zuo4 wei4",
+        "单位|dan1 wei4"
+      ]
+    },
+    "发光|fa1 guang1": {
+      "wrong": [
+        "发现|fa1 xian4",
+        "阳光|yang2 guang1",
+        "发明|fa1 ming2"
+      ]
+    },
+    "动力|dong4 li4": {
+      "wrong": [
+        "动物|dong4 wu4",
+        "运动|yun4 dong4",
+        "能力|neng2 li4"
+      ]
     }
   }
 }
