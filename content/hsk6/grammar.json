@@ -2531,6 +2531,70 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g480",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 447",
+      "title": "Das eine ist das eine: X 归 X，Y 归 Y",
+      "summary": "Mit X 归 X (X guī X) gibt man zu, dass etwas stimmt, und sagt gleich danach, worauf es eigentlich ankommt: 贵归贵，可是质量很好 (guì guī guì kěshì zhìliàng hěn hǎo) „Teuer ist es schon, aber die Qualität ist gut.“",
+      "explain": [
+        "Meist folgt ein Satz mit 可是, 但是, 就是 oder 还是. Oft wird mit 归 ein Lob zugegeben und danach der Einwand gebracht, oder umgekehrt: 好看归好看，就是太贵了。 Hübsch ist es ja, nur zu teuer. 累归累，这份工作他很喜欢。 Anstrengend ist sie schon, aber er mag die Arbeit.",
+        "Mit zwei Teilen, X 归 X，Y 归 Y, hält man zwei Dinge auseinander, die nichts miteinander zu tun haben sollen: 朋友归朋友，生意归生意 (péngyou guī péngyou, shēngyi guī shēngyi) „Freundschaft ist Freundschaft, und Geschäft ist Geschäft.“ 说归说，做归做 „Reden ist das eine, Tun das andere.“"
+      ],
+      "patterns": [
+        {
+          "form": "X 归 X，可是 / 就是 …",
+          "de": "X ist schon so, aber …"
+        },
+        {
+          "form": "X 归 X，Y 归 Y",
+          "de": "X ist das eine, Y ist das andere"
+        }
+      ],
+      "examples": [
+        "h6-l120-s28",
+        "h6-l120-s29",
+        "h6-l120-s30"
+      ],
+      "pitfalls": [
+        "Beide Male steht dasselbe Wort, ohne 很 oder 太: 贵归贵, nicht 贵归很贵. 归 heißt hier nicht „gehören“ wie in 这本书归你 (zhè běn shū guī nǐ).",
+        "Die Form klingt gesprochen. In einem Aufsatz schreibt man eher 虽然 …，但是 …."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g489",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Tee für die Eltern und 改口",
+      "summary": "Am Hochzeitstag reichen Braut und Bräutigam den Eltern Tee: 敬茶 (jìng chá). Danach nennen sie die Eltern des anderen zum ersten Mal „Mama“ und „Papa“. Das heißt 改口 (gǎikǒu), wörtlich „den Mund ändern“.",
+      "explain": [
+        "Bis zur Hochzeit sagt man zu den Eltern des Partners meist 叔叔 (shūshu) und 阿姨 (āyí). Beim 敬茶 (jìng chá) hält man die Tasse mit beiden Händen und verbeugt sich, in manchen Familien kniet man dabei. Die Eltern trinken, sagen ein paar gute Wünsche und geben einen roten Umschlag, das 改口费 (gǎikǒufèi), „Geld für die neue Anrede“.",
+        "Wie es genau abläuft, ist von Ort zu Ort und von Familie zu Familie verschieden: ob man kniet oder steht, ob es am Morgen zu Hause oder auf der Feier geschieht, wer nach den Eltern an der Reihe ist. Oft folgen die Großeltern und andere ältere Verwandte."
+      ],
+      "patterns": [
+        {
+          "form": "敬茶 (jìng chá)",
+          "de": "den Eltern und Älteren Tee reichen"
+        },
+        {
+          "form": "改口 (gǎikǒu)",
+          "de": "die Anrede ändern, nun „Mama“ und „Papa“ sagen"
+        },
+        {
+          "form": "改口费 (gǎikǒufèi)",
+          "de": "roter Umschlag für die neue Anrede"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

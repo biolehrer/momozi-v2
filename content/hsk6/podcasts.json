@@ -32935,6 +32935,1200 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-pc25",
+      "title": "Vor der Hochzeit",
+      "scene": "Am Abend vor der Feier sprechen Xinyi und Lena über die Hochzeit. Haoran darf nicht mitreden.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc25-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。明天就是浩然和晓雨的婚礼了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "明天|ming2 tian1",
+            "就是|jiu4 shi4",
+            "浩然|hao4 ran2",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "婚礼|hun1 li3",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 . ming2 tian1/jiu4 shi4/hao4 ran2/he2/xiao2 yu3/de5/hun1 li3/le5 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi. Morgen ist die Hochzeit von Haoran und Xiaoyu.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi. Morgen ist schon die Hochzeit von Haoran und Xiaoyu."
+        },
+        {
+          "id": "h6-pc25-02",
+          "who": "lena",
+          "zh": "大家好，我是丽娜。明天我站在新娘旁边，所以现在有点儿紧张。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "站|zhan4",
+            "在|zai4",
+            "新娘|xin1 niang2",
+            "旁边|pang2 bian1",
+            "所以|suo3 yi3",
+            "现在|xian4 zai4",
+            "有点儿|you3 dian3 r5",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/li4 na4 . ming2 tian1/wo3/zhan4/zai4/xin1 niang2/pang2 bian1 , suo2 yi3/xian4 zai4/you2 dian2 r5/jin3 zhang1 .",
+          "de": "Hallo, ich bin Lena. Morgen stehe ich neben der Braut, darum bin ich jetzt etwas nervös.",
+          "lit": "Hallo alle, ich bin Lena. Morgen stehe ich neben der Braut, darum bin ich jetzt etwas nervös."
+        },
+        {
+          "id": "h6-pc25-03",
+          "who": "xinyi",
+          "zh": "浩然今天不能来。因为我们要说的是明天早上把门堵上的事，新郎不能听。",
+          "words": [
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "不|bu4",
+            "能|neng2",
+            "来|lai2",
+            "因为|yin1 wei4",
+            "我们|wo3 men5",
+            "要|yao4",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "把|ba3",
+            "门|men2",
+            "堵|du3",
+            "上|shang4",
+            "的|de5",
+            "事|shi4",
+            "新郎|xin1 lang2",
+            "不|bu4",
+            "能|neng2",
+            "听|ting1"
+          ],
+          "spoken": "hao4 ran2/jin1 tian1/bu4/neng2/lai2 . yin1 wei4/wo3 men5/yao4/shuo1/de5/shi4/ming2 tian1/zao3 shang5/ba3/men2/du3/shang4/de5/shi4 , xin1 lang2/bu4/neng2/ting1 .",
+          "de": "Haoran kann heute nicht dabei sein. Wir reden nämlich darüber, wie wir morgen früh die Tür versperren, und das darf der Bräutigam nicht hören.",
+          "lit": "Haoran kann heute nicht kommen. Weil das, worüber wir heute sprechen, das Versperren der Tür morgen früh ist, darf der Bräutigam nicht zuhören."
+        },
+        {
+          "id": "h6-pc25-04",
+          "who": "lena",
+          "zh": "浩然，如果你在听，请马上别听了！",
+          "words": [
+            "浩然|hao4 ran2",
+            "如果|ru2 guo3",
+            "你|ni3",
+            "在|zai4",
+            "听|ting1",
+            "请|qing3",
+            "马上|ma3 shang4",
+            "别|bie2",
+            "听|ting1",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2 , ru2 guo2/ni3/zai4/ting1 , qing2/ma3 shang4/bie2/ting1/le5 !",
+          "de": "Haoran, falls du zuhörst: Hör sofort auf!",
+          "lit": "Haoran, wenn du zuhörst, hör bitte sofort auf zu hören!"
+        },
+        {
+          "id": "h6-pc25-05",
+          "who": "xinyi",
+          "zh": "我们先说说中国的婚礼。丽娜，你觉得一场中国婚礼最重要的要素是什么？",
+          "words": [
+            "我们|wo3 men5",
+            "先|xian1",
+            "说说|shuo1 shuo5",
+            "中国|zhong1 guo2",
+            "的|de5",
+            "婚礼|hun1 li3",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "觉得|jue2 de5",
+            "一|yi1",
+            "场|chang3",
+            "中国|zhong1 guo2",
+            "婚礼|hun1 li3",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "要素|yao4 su4",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "wo3 men5/xian1/shuo1 shuo5/zhong1 guo2/de5/hun1 li3 . li4 na4 , ni3/jue2 de5/yi4/chang3/zhong1 guo2/hun1 li3/zui4/zhong4 yao4/de5/yao4 su4/shi4/shen2 me5 ?",
+          "de": "Reden wir erst über chinesische Hochzeiten. Lena, was ist für dich das Wichtigste an einer chinesischen Hochzeit?",
+          "lit": "Wir sprechen zuerst über chinesische Hochzeiten. Lena, was findest du, ist das wichtigste Element einer chinesischen Hochzeit?"
+        },
+        {
+          "id": "h6-pc25-06",
+          "who": "lena",
+          "zh": "我觉得是红色。这两个星期，胡同里到处都是红灯笼、红布，门上还贴着双喜。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "是|shi4",
+            "红色|hong2 se4",
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "到处|dao4 chu4",
+            "都|dou1",
+            "是|shi4",
+            "红|hong2",
+            "灯笼|deng1 long5",
+            "红|hong2",
+            "布|bu4",
+            "门|men2",
+            "上|shang4",
+            "还|hai2",
+            "贴|tie1",
+            "着|zhe5",
+            "双喜|shuang1 xi3"
+          ],
+          "spoken": "wo3/jue2 de5/shi4/hong2 se4 . zhe4/liang3/ge5/xing1 qi1 , hu2 tong4/li3/dao4 chu4/dou1/shi4/hong2/deng1 long5 , hong2/bu4 , men2/shang5/hai2/tie1/zhe5/shuang1 xi3 .",
+          "de": "Ich finde: Rot. In den letzten zwei Wochen hingen im Hutong überall rote Laternen und rote Tücher, und an den Türen kleben Doppelglückszeichen.",
+          "lit": "Ich finde, es ist Rot. Diese zwei Wochen ist im Hutong überall rote Laternen, rotes Tuch, an den Türen klebt noch Doppelglück."
+        },
+        {
+          "id": "h6-pc25-07",
+          "who": "xinyi",
+          "zh": "对，红色是喜事的颜色。此外，还有很多特定的习俗，比如新郎早上要来接新娘。",
+          "words": [
+            "对|dui4",
+            "红色|hong2 se4",
+            "是|shi4",
+            "喜事|xi3 shi4",
+            "的|de5",
+            "颜色|yan2 se4",
+            "此外|ci3 wai4",
+            "还|hai2",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "特定|te4 ding4",
+            "的|de5",
+            "习俗|xi2 su2",
+            "比如|bi3 ru2",
+            "新郎|xin1 lang2",
+            "早上|zao3 shang5",
+            "要|yao4",
+            "来|lai2",
+            "接|jie1",
+            "新娘|xin1 niang2"
+          ],
+          "spoken": "dui4 , hong2 se4/shi4/xi3 shi4/de5/yan2 se4 . ci3 wai4 , hai2/you2/hen3/duo1/te4 ding4/de5/xi2 su2 , bi3 ru2/xin1 lang2/zao3 shang5/yao4/lai2/jie1/xin1 niang2 .",
+          "de": "Genau, Rot ist die Farbe der Freude. Außerdem gibt es viele bestimmte Bräuche, zum Beispiel holt der Bräutigam am Morgen die Braut ab.",
+          "lit": "Ja, Rot ist die Farbe freudiger Ereignisse. Außerdem gibt es noch viele bestimmte Bräuche, zum Beispiel muss der Bräutigam morgens kommen, um die Braut abzuholen."
+        },
+        {
+          "id": "h6-pc25-08",
+          "who": "lena",
+          "zh": "这个我在德国从来没见过。在德国，婚礼常常在下午，大家一起吃饭、跳舞，一直跳到半夜。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "在|zai4",
+            "德国|de2 guo2",
+            "从来|cong2 lai2",
+            "没|mei2",
+            "见|jian4",
+            "过|guo5",
+            "在|zai4",
+            "德国|de2 guo2",
+            "婚礼|hun1 li3",
+            "常常|chang2 chang2",
+            "在|zai4",
+            "下午|xia4 wu3",
+            "大家|da4 jia1",
+            "一起|yi4 qi3",
+            "吃|chi1",
+            "饭|fan4",
+            "跳舞|tiao4 wu3",
+            "一直|yi4 zhi2",
+            "跳|tiao4",
+            "到|dao4",
+            "半夜|ban4 ye4"
+          ],
+          "spoken": "zhe4 ge5/wo3/zai4/de2 guo2/cong2 lai2/mei2/jian4/guo5 . zai4/de2 guo2 , hun1 li3/chang2 chang2/zai4/xia4 wu3 , da4 jia1/yi4 qi3/chi1/fan4 , tiao4 wu3 , yi4 zhi2/tiao4/dao4/ban4 ye4 .",
+          "de": "Das habe ich in Deutschland nie erlebt. Dort ist die Hochzeit oft am Nachmittag, alle essen zusammen und tanzen bis Mitternacht.",
+          "lit": "Das habe ich in Deutschland noch nie gesehen. In Deutschland ist die Hochzeit oft am Nachmittag, alle essen zusammen, tanzen, tanzen bis Mitternacht."
+        },
+        {
+          "id": "h6-pc25-09",
+          "who": "xinyi",
+          "zh": "德国的新娘也穿红色的衣服吗？",
+          "words": [
+            "德国|de2 guo2",
+            "的|de5",
+            "新娘|xin1 niang2",
+            "也|ye3",
+            "穿|chuan1",
+            "红色|hong2 se4",
+            "的|de5",
+            "衣服|yi1 fu5",
+            "吗|ma5"
+          ],
+          "spoken": "de2 guo2/de5/xin1 niang2/ye3/chuan1/hong2 se4/de5/yi1 fu5/ma5 ?",
+          "de": "Tragen Bräute in Deutschland auch Rot?",
+          "lit": "Tragen deutsche Bräute auch rote Kleidung?"
+        },
+        {
+          "id": "h6-pc25-10",
+          "who": "lena",
+          "zh": "一般穿白色的。然而，晓雨明天两种都穿：早上穿红裙子，中午换她自己的白裙子。",
+          "words": [
+            "一般|yi4 ban1",
+            "穿|chuan1",
+            "白色|bai2 se4",
+            "的|de5",
+            "然而|ran2 er2",
+            "晓雨|xiao3 yu3",
+            "明天|ming2 tian1",
+            "两|liang3",
+            "种|zhong3",
+            "都|dou1",
+            "穿|chuan1",
+            "早上|zao3 shang5",
+            "穿|chuan1",
+            "红|hong2",
+            "裙子|qun2 zi5",
+            "中午|zhong1 wu3",
+            "换|huan4",
+            "她|ta1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "白|bai2",
+            "裙子|qun2 zi5"
+          ],
+          "spoken": "yi4 ban1/chuan1/bai2 se4/de5 . ran2 er2 , xiao2 yu3/ming2 tian1/liang2/zhong3/dou1/chuan1 : zao3 shang5/chuan1/hong2/qun2 zi5 , zhong1 wu3/huan4/ta1/zi4 ji3/de5/bai2/qun2 zi5 .",
+          "de": "Meist Weiß. Xiaoyu trägt morgen aber beides: morgens das rote Kleid, mittags ihr eigenes weißes.",
+          "lit": "Gewöhnlich tragen sie weiße. Jedoch trägt Xiaoyu morgen beide Arten: morgens das rote Kleid, mittags wechselt sie in ihr eigenes weißes Kleid."
+        },
+        {
+          "id": "h6-pc25-11",
+          "who": "xinyi",
+          "zh": "那条红裙子是浩然妈妈给她定制的吧？我听说又精致又精美。",
+          "words": [
+            "那|na4",
+            "条|tiao2",
+            "红|hong2",
+            "裙子|qun2 zi5",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "妈妈|ma1 ma5",
+            "给|gei3",
+            "她|ta1",
+            "定制|ding4 zhi4",
+            "的|de5",
+            "吧|ba5",
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "又|you4",
+            "精致|jing1 zhi4",
+            "又|you4",
+            "精美|jing1 mei3"
+          ],
+          "spoken": "na4/tiao2/hong2/qun2 zi5/shi4/hao4 ran2/ma1 ma5/gei3/ta1/ding4 zhi4/de5/ba5 ? wo3/ting1 shuo1/you4/jing1 zhi4/you4/jing1 mei3 .",
+          "de": "Das rote Kleid hat Haorans Mutter für sie anfertigen lassen, oder? Ich habe gehört, es sei fein gearbeitet und wunderschön.",
+          "lit": "Dieses rote Kleid hat Haorans Mama für sie anfertigen lassen, oder? Ich habe gehört, es sei fein und prachtvoll."
+        },
+        {
+          "id": "h6-pc25-12",
+          "who": "lena",
+          "zh": "对，也非常昂贵。晓雨平时穿得很朴素，开始的时候她有点儿不想穿。",
+          "words": [
+            "对|dui4",
+            "也|ye3",
+            "非常|fei1 chang2",
+            "昂贵|ang2 gui4",
+            "晓雨|xiao3 yu3",
+            "平时|ping2 shi2",
+            "穿|chuan1",
+            "得|de5",
+            "很|hen3",
+            "朴素|pu3 su4",
+            "开始|kai1 shi3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "有点儿|you3 dian3 r5",
+            "不|bu4",
+            "想|xiang3",
+            "穿|chuan1"
+          ],
+          "spoken": "dui4 , ye3/fei1 chang2/ang2 gui4 . xiao2 yu3/ping2 shi2/chuan1/de5/hen2/pu3 su4 , kai1 shi3/de5/shi2 hou5/ta1/you2 dian3 r5/bu4/xiang3/chuan1 .",
+          "de": "Ja, und sehr teuer. Xiaoyu kleidet sich sonst schlicht, anfangs wollte sie es nicht so recht anziehen.",
+          "lit": "Ja, auch äußerst teuer. Xiaoyu kleidet sich gewöhnlich sehr schlicht, am Anfang wollte sie es ein bisschen nicht anziehen."
+        },
+        {
+          "id": "h6-pc25-13",
+          "who": "xinyi",
+          "zh": "好看归好看，一天穿两条裙子，不累吗？",
+          "words": [
+            "好看|hao3 kan4",
+            "归|gui1",
+            "好看|hao3 kan4",
+            "一|yi1",
+            "天|tian1",
+            "穿|chuan1",
+            "两|liang3",
+            "条|tiao2",
+            "裙子|qun2 zi5",
+            "不|bu4",
+            "累|lei4",
+            "吗|ma5"
+          ],
+          "spoken": "hao3 kan4/gui1/hao3 kan4 , yi4/tian1/chuan1/liang3/tiao2/qun2 zi5 , bu2/lei4/ma5 ?",
+          "de": "Schön ist das schon, aber zwei Kleider an einem Tag, ist das nicht anstrengend?",
+          "lit": "Schön ist schön, an einem Tag zwei Kleider tragen, ist das nicht ermüdend?"
+        },
+        {
+          "id": "h6-pc25-14",
+          "who": "lena",
+          "zh": "累也值得。而且换衣服的时候，她还可以换别的珠宝。",
+          "words": [
+            "累|lei4",
+            "也|ye3",
+            "值得|zhi2 de2",
+            "而且|er2 qie3",
+            "换|huan4",
+            "衣服|yi1 fu5",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "还|hai2",
+            "可以|ke3 yi3",
+            "换|huan4",
+            "别的|bie2 de5",
+            "珠宝|zhu1 bao3"
+          ],
+          "spoken": "lei4/ye3/zhi2 de2 . er2 qie3/huan4/yi1 fu5/de5/shi2 hou5 , ta1/hai2/ke2 yi3/huan4/bie2 de5/zhu1 bao3 .",
+          "de": "Anstrengend schon, aber es lohnt sich. Und beim Umziehen kann sie auch anderen Schmuck anlegen.",
+          "lit": "Auch wenn es müde macht, es lohnt sich. Außerdem kann sie beim Kleidungswechsel noch anderen Schmuck wechseln."
+        },
+        {
+          "id": "h6-pc25-15",
+          "who": "xinyi",
+          "zh": "什么珠宝？快告诉大家！",
+          "words": [
+            "什么|shen2 me5",
+            "珠宝|zhu1 bao3",
+            "快|kuai4",
+            "告诉|gao4 su5",
+            "大家|da4 jia1"
+          ],
+          "spoken": "shen2 me5/zhu1 bao3 ? kuai4/gao4 su5/da4 jia1 !",
+          "de": "Welchen Schmuck? Erzähl schon!",
+          "lit": "Was für Schmuck? Sag es schnell allen!"
+        },
+        {
+          "id": "h6-pc25-16",
+          "who": "lena",
+          "zh": "不行，这是一个惊喜。我只能说，跟我外婆有关。",
+          "words": [
+            "不行|bu4 xing2",
+            "这|zhe4",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "惊喜|jing1 xi3",
+            "我|wo3",
+            "只能|zhi3 neng2",
+            "说|shuo1",
+            "跟|gen1",
+            "我|wo3",
+            "外婆|wai4 po2",
+            "有关|you3 guan1"
+          ],
+          "spoken": "bu4 xing2 , zhe4/shi4/yi2/ge5/jing1 xi3 . wo2/zhi3 neng2/shuo1 , gen1/wo3/wai4 po2/you3 guan1 .",
+          "de": "Nein, das ist eine Überraschung. Ich kann nur sagen, dass es mit meiner Oma zu tun hat.",
+          "lit": "Geht nicht, das ist eine Überraschung. Ich kann nur sagen, es hat mit meiner Oma zu tun."
+        },
+        {
+          "id": "h6-pc25-17",
+          "who": "xinyi",
+          "zh": "说到外婆，她这次也从汉堡来了。她对明天的婚礼有什么想法？",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "外婆|wai4 po2",
+            "她|ta1",
+            "这|zhe4",
+            "次|ci4",
+            "也|ye3",
+            "从|cong2",
+            "汉堡|han4 bao3",
+            "来|lai2",
+            "了|le5",
+            "她|ta1",
+            "对|dui4",
+            "明天|ming2 tian1",
+            "的|de5",
+            "婚礼|hun1 li3",
+            "有|you3",
+            "什么|shen2 me5",
+            "想法|xiang3 fa3"
+          ],
+          "spoken": "shuo1/dao4/wai4 po2 , ta1/zhe4/ci4/ye3/cong2/han4 bao3/lai2/le5 . ta1/dui4/ming2 tian1/de5/hun1 li2/you3/shen2 me5/xiang2 fa3 ?",
+          "de": "Apropos Oma: Sie ist ja auch aus Hamburg gekommen. Was denkt sie über die Hochzeit morgen?",
+          "lit": "Wenn man von Oma spricht, sie ist diesmal auch aus Hamburg gekommen. Was für Gedanken hat sie zur Hochzeit morgen?"
+        },
+        {
+          "id": "h6-pc25-18",
+          "who": "lena",
+          "zh": "她特别兴奋。由于她不会说中文，她每天让我教她一句。今天她学会了恭喜。",
+          "words": [
+            "她|ta1",
+            "特别|te4 bie2",
+            "兴奋|xing1 fen4",
+            "由于|you2 yu2",
+            "她|ta1",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "中文|zhong1 wen2",
+            "她|ta1",
+            "每|mei3",
+            "天|tian1",
+            "让|rang4",
+            "我|wo3",
+            "教|jiao1",
+            "她|ta1",
+            "一|yi1",
+            "句|ju4",
+            "今天|jin1 tian1",
+            "她|ta1",
+            "学会|xue2 hui4",
+            "了|le5",
+            "恭喜|gong1 xi3"
+          ],
+          "spoken": "ta1/te4 bie2/xing1 fen4 . you2 yu2/ta1/bu2/hui4/shuo1/zhong1 wen2 , ta1/mei3/tian1/rang4/wo3/jiao1/ta1/yi2/ju4 . jin1 tian1/ta1/xue2 hui4/le5/gong1 xi3 .",
+          "de": "Sie ist ganz aufgeregt. Weil sie kein Chinesisch kann, lässt sie sich jeden Tag einen Satz beibringen. Heute hat sie „Gratuliere“ gelernt.",
+          "lit": "Sie ist besonders aufgeregt. Weil sie kein Chinesisch kann, lässt sie mich ihr jeden Tag einen Satz beibringen. Heute hat sie „Gratuliere“ gelernt."
+        },
+        {
+          "id": "h6-pc25-19",
+          "who": "xinyi",
+          "zh": "太可爱了！她有没有担心什么？",
+          "words": [
+            "太|tai4",
+            "可爱|ke3 ai4",
+            "了|le5",
+            "她|ta1",
+            "有|you3",
+            "没有|mei2 you3",
+            "担心|dan1 xin1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "tai4/ke3 ai4/le5 ! ta1/you3/mei2 you3/dan1 xin1/shen2 me5 ?",
+          "de": "Wie süß! Macht sie sich auch Sorgen?",
+          "lit": "Zu niedlich! Macht sie sich über irgendetwas Sorgen?"
+        },
+        {
+          "id": "h6-pc25-20",
+          "who": "lena",
+          "zh": "她怕明天的习俗太多，她听不懂。我说不用懂，跟着大家笑就行了。",
+          "words": [
+            "她|ta1",
+            "怕|pa4",
+            "明天|ming2 tian1",
+            "的|de5",
+            "习俗|xi2 su2",
+            "太|tai4",
+            "多|duo1",
+            "她|ta1",
+            "听|ting1",
+            "不|bu4",
+            "懂|dong3",
+            "我|wo3",
+            "说|shuo1",
+            "不用|bu2 yong4",
+            "懂|dong3",
+            "跟|gen1",
+            "着|zhe5",
+            "大家|da4 jia1",
+            "笑|xiao4",
+            "就|jiu4",
+            "行|xing2",
+            "了|le5"
+          ],
+          "spoken": "ta1/pa4/ming2 tian1/de5/xi2 su2/tai4/duo1 , ta1/ting1/bu4/dong3 . wo3/shuo1/bu2 yong4/dong3 , gen1/zhe5/da4 jia1/xiao4/jiu4/xing2/le5 .",
+          "de": "Sie fürchtet, dass es morgen so viele Bräuche gibt und sie nichts versteht. Ich habe gesagt, sie muss nichts verstehen, sie soll einfach mit allen lachen.",
+          "lit": "Sie fürchtet, morgen sind die Bräuche zu viele und sie versteht sie nicht. Ich sage, man muss nicht verstehen, mit allen lachen genügt."
+        },
+        {
+          "id": "h6-pc25-21",
+          "who": "xinyi",
+          "zh": "好，现在说堵门。我们准备了三个问题，浩然一定答不上来。",
+          "words": [
+            "好|hao3",
+            "现在|xian4 zai4",
+            "说|shuo1",
+            "堵|du3",
+            "门|men2",
+            "我们|wo3 men5",
+            "准备|zhun3 bei4",
+            "了|le5",
+            "三|san1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "浩然|hao4 ran2",
+            "一定|yi2 ding4",
+            "答|da2",
+            "不|bu4",
+            "上来|shang4 lai2"
+          ],
+          "spoken": "hao3 , xian4 zai4/shuo1/du3/men2 . wo3 men5/zhun3 bei4/le5/san1/ge5/wen4 ti2 , hao4 ran2/yi2 ding4/da2/bu2/shang4 lai5 .",
+          "de": "Gut, jetzt zum Versperren der Tür. Wir haben drei Fragen vorbereitet, die Haoran bestimmt nicht beantworten kann.",
+          "lit": "Gut, jetzt sprechen wir über das Türversperren. Wir haben drei Fragen vorbereitet, Haoran kann sie bestimmt nicht beantworten."
+        },
+        {
+          "id": "h6-pc25-22",
+          "who": "haoran",
+          "zh": "喂？欣怡，我是浩然。我能不能也说一句？",
+          "words": [
+            "喂|wei4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "也|ye3",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4"
+          ],
+          "spoken": "wei4 ? xin1 yi2 , wo3/shi4/hao4 ran2 . wo3/neng2/bu5/neng2/ye3/shuo1/yi2/ju4 ?",
+          "de": "Hallo? Xinyi, hier ist Haoran. Darf ich auch was sagen?",
+          "lit": "Hallo? Xinyi, ich bin Haoran. Kann ich auch einen Satz sagen?"
+        },
+        {
+          "id": "h6-pc25-23",
+          "who": "xinyi",
+          "zh": "不能！你一说，我们的问题就都被你听见了。",
+          "words": [
+            "不|bu4",
+            "能|neng2",
+            "你|ni3",
+            "一|yi1",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "的|de5",
+            "问题|wen4 ti2",
+            "就|jiu4",
+            "都|dou1",
+            "被|bei4",
+            "你|ni3",
+            "听见|ting1 jian4",
+            "了|le5"
+          ],
+          "spoken": "bu4/neng2 ! ni3/yi4/shuo1 , wo3 men5/de5/wen4 ti2/jiu4/dou1/bei4/ni3/ting1 jian4/le5 .",
+          "de": "Nein! Sobald du redest, hast du alle unsere Fragen gehört.",
+          "lit": "Nein! Sobald du sprichst, sind unsere Fragen alle von dir gehört worden."
+        },
+        {
+          "id": "h6-pc25-24",
+          "who": "haoran",
+          "zh": "那我只说一句：明天我要给大家唱一首歌。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "只|zhi3",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "要|yao4",
+            "给|gei3",
+            "大家|da4 jia1",
+            "唱|chang4",
+            "一|yi1",
+            "首|shou3",
+            "歌|ge1"
+          ],
+          "spoken": "na4/wo2/zhi3/shuo1/yi2/ju4 : ming2 tian1/wo3/yao4/gei3/da4 jia1/chang4/yi4/shou3/ge1 .",
+          "de": "Dann nur ein Satz: Morgen singe ich euch ein Lied.",
+          "lit": "Dann sage ich nur einen Satz: Morgen will ich allen ein Lied singen."
+        },
+        {
+          "id": "h6-pc25-25",
+          "who": "lena",
+          "zh": "你唱歌？那我们得先给邻居们准备一点儿糖果，让他们别生气。",
+          "words": [
+            "你|ni3",
+            "唱|chang4",
+            "歌|ge1",
+            "那|na4",
+            "我们|wo3 men5",
+            "得|dei3",
+            "先|xian1",
+            "给|gei3",
+            "邻居|lin2 ju1",
+            "们|men5",
+            "准备|zhun3 bei4",
+            "一点儿|yi4 dian3 r5",
+            "糖果|tang2 guo3",
+            "让|rang4",
+            "他们|ta1 men5",
+            "别|bie2",
+            "生气|sheng1 qi4"
+          ],
+          "spoken": "ni3/chang4/ge1 ? na4/wo3 men5/dei3/xian1/gei3/lin2 ju1/men5/zhun3 bei4/yi4 dian3 r5/tang2 guo3 , rang4/ta1 men5/bie2/sheng1 qi4 .",
+          "de": "Du singst? Dann müssen wir den Nachbarn vorher ein paar Bonbons hinstellen, damit sie nicht böse werden.",
+          "lit": "Du singst? Dann müssen wir zuerst den Nachbarn ein paar Bonbons vorbereiten, damit sie nicht wütend werden."
+        },
+        {
+          "id": "h6-pc25-26",
+          "who": "xinyi",
+          "zh": "好了，浩然，明天见！我们接着说。丽娜，你明天几点起床？",
+          "words": [
+            "好|hao3",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "明天|ming2 tian1",
+            "见|jian4",
+            "我们|wo3 men5",
+            "接着|jie1 zhe5",
+            "说|shuo1",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "明天|ming2 tian1",
+            "几|ji3",
+            "点|dian3",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "hao3/le5 , hao4 ran2 , ming2 tian1/jian4 ! wo3 men5/jie1 zhe5/shuo1 . li4 na4 , ni3/ming2 tian1/ji2/dian2/qi3 chuang2 ?",
+          "de": "So, Haoran, bis morgen! Wir machen weiter. Lena, wann stehst du morgen auf?",
+          "lit": "Gut, Haoran, bis morgen! Wir sprechen weiter. Lena, um wie viel Uhr stehst du morgen auf?"
+        },
+        {
+          "id": "h6-pc25-27",
+          "who": "lena",
+          "zh": "四点半。我先给自己化妆，再给晓雨化妆。画眉毛我已经练了一个星期了。",
+          "words": [
+            "四|si4",
+            "点|dian3",
+            "半|ban4",
+            "我|wo3",
+            "先|xian1",
+            "给|gei3",
+            "自己|zi4 ji3",
+            "化妆|hua4 zhuang1",
+            "再|zai4",
+            "给|gei3",
+            "晓雨|xiao3 yu3",
+            "化妆|hua4 zhuang1",
+            "画|hua4",
+            "眉毛|mei2 mao5",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "练|lian4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "了|le5"
+          ],
+          "spoken": "si4/dian3/ban4 . wo3/xian1/gei3/zi4 ji3/hua4 zhuang1 , zai4/gei2/xiao2 yu3/hua4 zhuang1 . hua4/mei2 mao5/wo2/yi3 jing1/lian4/le5/yi2/ge5/xing1 qi1/le5 .",
+          "de": "Um halb fünf. Erst schminke ich mich, dann Xiaoyu. Augenbrauen malen übe ich schon seit einer Woche.",
+          "lit": "Halb fünf. Zuerst schminke ich mich selbst, dann schminke ich Xiaoyu. Das Augenbrauenmalen übe ich schon eine Woche."
+        },
+        {
+          "id": "h6-pc25-28",
+          "who": "xinyi",
+          "zh": "我明天要唱一首东北的老歌，是晓雨的妈妈教我的，尤其是最后一句，我练了很多次。",
+          "words": [
+            "我|wo3",
+            "明天|ming2 tian1",
+            "要|yao4",
+            "唱|chang4",
+            "一|yi1",
+            "首|shou3",
+            "东北|dong1 bei3",
+            "的|de5",
+            "老|lao3",
+            "歌|ge1",
+            "是|shi4",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "教|jiao1",
+            "我|wo3",
+            "的|de5",
+            "尤其|you2 qi2",
+            "是|shi4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "句|ju4",
+            "我|wo3",
+            "练|lian4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "次|ci4"
+          ],
+          "spoken": "wo3/ming2 tian1/yao4/chang4/yi4/shou3/dong1 bei3/de5/lao3/ge1 , shi4/xiao2 yu3/de5/ma1 ma5/jiao1/wo3/de5 , you2 qi2/shi4/zui4 hou4/yi2/ju4 , wo3/lian4/le5/hen3/duo1/ci4 .",
+          "de": "Ich singe morgen ein altes Lied aus dem Nordosten, das mir Xiaoyus Mutter beigebracht hat; vor allem die letzte Zeile habe ich oft geübt.",
+          "lit": "Ich will morgen ein altes Lied aus dem Nordosten singen, Xiaoyus Mama hat es mir beigebracht, besonders die letzte Zeile habe ich viele Male geübt."
+        },
+        {
+          "id": "h6-pc25-29",
+          "who": "lena",
+          "zh": "你唱得那么好，晓雨的妈妈一定会哭。",
+          "words": [
+            "你|ni3",
+            "唱|chang4",
+            "得|de5",
+            "那么|na4 me5",
+            "好|hao3",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "哭|ku1"
+          ],
+          "spoken": "ni3/chang4/de5/na4 me5/hao3 , xiao2 yu3/de5/ma1 ma5/yi2 ding4/hui4/ku1 .",
+          "de": "Du singst so schön, Xiaoyus Mutter wird bestimmt weinen.",
+          "lit": "Du singst so gut, Xiaoyus Mama wird bestimmt weinen."
+        },
+        {
+          "id": "h6-pc25-30",
+          "who": "xinyi",
+          "zh": "哭也没关系，反正丽娜会重新化妆！",
+          "words": [
+            "哭|ku1",
+            "也|ye3",
+            "没关系|mei2 guan1 xi5",
+            "反正|fan3 zheng4",
+            "丽娜|li4 na4",
+            "会|hui4",
+            "重新|chong2 xin1",
+            "化妆|hua4 zhuang1"
+          ],
+          "spoken": "ku1/ye3/mei2 guan1 xi5 , fan3 zheng4/li4 na4/hui4/chong2 xin1/hua4 zhuang1 !",
+          "de": "Macht nichts, Lena schminkt ja einfach neu!",
+          "lit": "Weinen macht auch nichts, sowieso schminkt Lena neu!"
+        },
+        {
+          "id": "h6-pc25-31",
+          "who": "lena",
+          "zh": "不行不行，我只会给新娘化妆。",
+          "words": [
+            "不行|bu4 xing2",
+            "不行|bu4 xing2",
+            "我|wo3",
+            "只|zhi3",
+            "会|hui4",
+            "给|gei3",
+            "新娘|xin1 niang2",
+            "化妆|hua4 zhuang1"
+          ],
+          "spoken": "bu4 xing2/bu4 xing2 , wo2/zhi3/hui4/gei3/xin1 niang2/hua4 zhuang1 .",
+          "de": "Nein, nein, ich kann nur die Braut schminken.",
+          "lit": "Geht nicht, geht nicht, ich kann nur die Braut schminken."
+        },
+        {
+          "id": "h6-pc25-32",
+          "who": "xinyi",
+          "zh": "好，今天就到这儿。祝浩然和晓雨幸福，我们明天在胡同里见！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "祝|zhu4",
+            "浩然|hao4 ran2",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "幸福|xing4 fu2",
+            "我们|wo3 men5",
+            "明天|ming2 tian1",
+            "在|zai4",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . zhu4/hao4 ran2/he2/xiao2 yu3/xing4 fu2 , wo3 men5/ming2 tian1/zai4/hu2 tong4/li3/jian4 !",
+          "de": "Gut, das war’s für heute. Wir wünschen Haoran und Xiaoyu viel Glück, und wir sehen uns morgen im Hutong!",
+          "lit": "Gut, heute bis hierher. Wir wünschen Haoran und Xiaoyu Glück, wir sehen uns morgen im Hutong!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Haoran heute nicht dabei?",
+          "options": [
+            "Es geht um das Versperren der Tür, das darf der Bräutigam nicht hören.",
+            "Er ist krank.",
+            "Er muss im Laden arbeiten."
+          ],
+          "answer": 0,
+          "at": "h6-pc25-03"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc25-05",
+          "at": "h6-pc25-06",
+          "q": {
+            "id": "h6-pc25-q1",
+            "zh": "丽娜觉得中国婚礼最重要的要素是什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "中国|zhong1 guo2",
+              "婚礼|hun1 li3",
+              "最|zui4",
+              "重要|zhong4 yao4",
+              "的|de5",
+              "要素|yao4 su4",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/jue2 de5/zhong1 guo2/hun1 li3/zui4/zhong4 yao4/de5/yao4 su4/shi4/shen2 me5 ?",
+            "de": "Was ist für Lena das Wichtigste an einer chinesischen Hochzeit?"
+          },
+          "options": [
+            {
+              "id": "h6-pc25-q1a",
+              "zh": "红色。",
+              "words": [
+                "红色|hong2 se4"
+              ],
+              "spoken": "hong2 se4 .",
+              "de": "Die Farbe Rot."
+            },
+            {
+              "id": "h6-pc25-q1b",
+              "zh": "跳舞。",
+              "words": [
+                "跳舞|tiao4 wu3"
+              ],
+              "spoken": "tiao4 wu3 .",
+              "de": "Das Tanzen."
+            },
+            {
+              "id": "h6-pc25-q1c",
+              "zh": "白裙子。",
+              "words": [
+                "白|bai2",
+                "裙子|qun2 zi5"
+              ],
+              "spoken": "bai2/qun2 zi5 .",
+              "de": "Das weiße Kleid."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc25-07",
+          "at": "h6-pc25-08",
+          "q": {
+            "id": "h6-pc25-q2",
+            "zh": "德国的婚礼常常是什么样的？",
+            "words": [
+              "德国|de2 guo2",
+              "的|de5",
+              "婚礼|hun1 li3",
+              "常常|chang2 chang2",
+              "是|shi4",
+              "什么|shen2 me5",
+              "样|yang4",
+              "的|de5"
+            ],
+            "spoken": "de2 guo2/de5/hun1 li3/chang2 chang2/shi4/shen2 me5/yang4/de5 ?",
+            "de": "Wie sieht eine deutsche Hochzeit oft aus?"
+          },
+          "options": [
+            {
+              "id": "h6-pc25-q2a",
+              "zh": "在下午，大家一起吃饭、跳舞，跳到半夜。",
+              "words": [
+                "在|zai4",
+                "下午|xia4 wu3",
+                "大家|da4 jia1",
+                "一起|yi4 qi3",
+                "吃|chi1",
+                "饭|fan4",
+                "跳舞|tiao4 wu3",
+                "跳|tiao4",
+                "到|dao4",
+                "半夜|ban4 ye4"
+              ],
+              "spoken": "zai4/xia4 wu3 , da4 jia1/yi4 qi3/chi1/fan4 , tiao4 wu3 , tiao4/dao4/ban4 ye4 .",
+              "de": "Am Nachmittag; alle essen zusammen und tanzen bis Mitternacht."
+            },
+            {
+              "id": "h6-pc25-q2b",
+              "zh": "新郎早上去接新娘。",
+              "words": [
+                "新郎|xin1 lang2",
+                "早上|zao3 shang5",
+                "去|qu4",
+                "接|jie1",
+                "新娘|xin1 niang2"
+              ],
+              "spoken": "xin1 lang2/zao3 shang5/qu4/jie1/xin1 niang2 .",
+              "de": "Der Bräutigam holt am Morgen die Braut ab."
+            },
+            {
+              "id": "h6-pc25-q2c",
+              "zh": "新娘穿红裙子。",
+              "words": [
+                "新娘|xin1 niang2",
+                "穿|chuan1",
+                "红|hong2",
+                "裙子|qun2 zi5"
+              ],
+              "spoken": "xin1 niang2/chuan1/hong2/qun2 zi5 .",
+              "de": "Die Braut trägt ein rotes Kleid."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc25-10",
+          "gap": 4,
+          "wrong": [
+            "此外|ci3 wai4",
+            "尤其|you2 qi2"
+          ]
+        },
+        {
+          "q": "Was zieht Xiaoyu morgen an?",
+          "options": [
+            "Morgens das rote Kleid, mittags ihr eigenes weißes.",
+            "Den ganzen Tag das rote Kleid.",
+            "Nur ihr weißes Kleid."
+          ],
+          "answer": 0,
+          "at": "h6-pc25-10"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc25-13"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc25-17",
+          "at": "h6-pc25-20",
+          "q": {
+            "id": "h6-pc25-q3",
+            "zh": "外婆担心什么？",
+            "words": [
+              "外婆|wai4 po2",
+              "担心|dan1 xin1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wai4 po2/dan1 xin1/shen2 me5 ?",
+            "de": "Worüber macht sich Oma Sorgen?"
+          },
+          "options": [
+            {
+              "id": "h6-pc25-q3a",
+              "zh": "明天的习俗太多，她听不懂。",
+              "words": [
+                "明天|ming2 tian1",
+                "的|de5",
+                "习俗|xi2 su2",
+                "太|tai4",
+                "多|duo1",
+                "她|ta1",
+                "听|ting1",
+                "不|bu4",
+                "懂|dong3"
+              ],
+              "spoken": "ming2 tian1/de5/xi2 su2/tai4/duo1 , ta1/ting1/bu4/dong3 .",
+              "de": "Dass es morgen zu viele Bräuche gibt und sie nichts versteht."
+            },
+            {
+              "id": "h6-pc25-q3b",
+              "zh": "她不会跳舞。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "会|hui4",
+                "跳舞|tiao4 wu3"
+              ],
+              "spoken": "ta1/bu2/hui4/tiao4 wu3 .",
+              "de": "Dass sie nicht tanzen kann."
+            },
+            {
+              "id": "h6-pc25-q3c",
+              "zh": "她的裙子太贵。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "裙子|qun2 zi5",
+                "太|tai4",
+                "贵|gui4"
+              ],
+              "spoken": "ta1/de5/qun2 zi5/tai4/gui4 .",
+              "de": "Dass ihr Kleid zu teuer ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kündigt Haoran am Telefon an?",
+          "options": [
+            "Er will morgen ein Lied singen.",
+            "Er kommt erst mittags.",
+            "Er kennt alle Fragen schon."
+          ],
+          "answer": 0,
+          "at": "h6-pc25-24"
+        },
+        {
+          "q": "Wann steht Lena morgen auf?",
+          "options": [
+            "Um halb fünf.",
+            "Um acht.",
+            "Um zehn."
+          ],
+          "answer": 0,
+          "at": "h6-pc25-27"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc25-28",
+          "q": {
+            "id": "h6-pc25-q4",
+            "zh": "欣怡明天要唱什么歌？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "明天|ming2 tian1",
+              "要|yao4",
+              "唱|chang4",
+              "什么|shen2 me5",
+              "歌|ge1"
+            ],
+            "spoken": "xin1 yi2/ming2 tian1/yao4/chang4/shen2 me5/ge1 ?",
+            "de": "Was für ein Lied singt Xinyi morgen?"
+          },
+          "options": [
+            {
+              "id": "h6-pc25-q4a",
+              "zh": "一首东北的老歌，是晓雨的妈妈教她的。",
+              "words": [
+                "一|yi1",
+                "首|shou3",
+                "东北|dong1 bei3",
+                "的|de5",
+                "老|lao3",
+                "歌|ge1",
+                "是|shi4",
+                "晓雨|xiao3 yu3",
+                "的|de5",
+                "妈妈|ma1 ma5",
+                "教|jiao1",
+                "她|ta1",
+                "的|de5"
+              ],
+              "spoken": "yi4/shou3/dong1 bei3/de5/lao3/ge1 , shi4/xiao2 yu3/de5/ma1 ma5/jiao1/ta1/de5 .",
+              "de": "Ein altes Lied aus dem Nordosten, das ihr Xiaoyus Mutter beigebracht hat."
+            },
+            {
+              "id": "h6-pc25-q4b",
+              "zh": "一首德国的歌，是外婆教她的。",
+              "words": [
+                "一|yi1",
+                "首|shou3",
+                "德国|de2 guo2",
+                "的|de5",
+                "歌|ge1",
+                "是|shi4",
+                "外婆|wai4 po2",
+                "教|jiao1",
+                "她|ta1",
+                "的|de5"
+              ],
+              "spoken": "yi4/shou3/de2 guo2/de5/ge1 , shi4/wai4 po2/jiao1/ta1/de5 .",
+              "de": "Ein deutsches Lied, das ihr Oma beigebracht hat."
+            },
+            {
+              "id": "h6-pc25-q4c",
+              "zh": "浩然写的一首新歌。",
+              "words": [
+                "浩然|hao4 ran2",
+                "写|xie3",
+                "的|de5",
+                "一|yi1",
+                "首|shou3",
+                "新|xin1",
+                "歌|ge1"
+              ],
+              "spoken": "hao4 ran2/xie3/de5/yi4/shou3/xin1/ge1 .",
+              "de": "Ein neues Lied, das Haoran geschrieben hat."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc25-06",
+            "h6-pc25-18",
+            "h6-pc25-29"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "化妆|hua4 zhuang1",
+            "精致|jing1 zhi4",
+            "昂贵|ang2 gui4",
+            "眉毛|mei2 mao5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

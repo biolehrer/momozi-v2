@@ -32641,6 +32641,1181 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv25",
+      "title": "Rote Umschläge",
+      "scene": "Im Zimmer der Braut: Haoran sucht ihren roten Schuh, und Paul verhandelt mit den Brautjungfern.",
+      "role": "lena",
+      "speakers": {
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv25-01",
+          "who": "paul",
+          "zh": "丽娜，我们都是德国人，你就告诉我吧：新娘的鞋藏在哪儿？",
+          "words": [
+            "丽娜|li4 na4",
+            "我们|wo3 men5",
+            "都|dou1",
+            "是|shi4",
+            "德国|de2 guo2",
+            "人|ren2",
+            "你|ni3",
+            "就|jiu4",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "吧|ba5",
+            "新娘|xin1 niang2",
+            "的|de5",
+            "鞋|xie2",
+            "藏|cang2",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "li4 na4 , wo3 men5/dou1/shi4/de2 guo2/ren2 , ni3/jiu4/gao4 su5/wo3/ba5 : xin1 niang2/de5/xie2/cang2/zai4/na3 r5 ?",
+          "de": "Lena, wir sind doch beide Deutsche, sag es mir einfach: Wo ist der Schuh der Braut versteckt?",
+          "lit": "Lena, wir sind alle Deutsche, sag es mir doch: Wo ist der Schuh der Braut versteckt?"
+        },
+        {
+          "id": "h6-cv25-02",
+          "who": "lena",
+          "zh": "德国人归德国人，今天我是伴娘，不能告诉你。",
+          "words": [
+            "德国|de2 guo2",
+            "人|ren2",
+            "归|gui1",
+            "德国|de2 guo2",
+            "人|ren2",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "是|shi4",
+            "伴娘|ban4 niang2",
+            "不|bu4",
+            "能|neng2",
+            "告诉|gao4 su5",
+            "你|ni3"
+          ],
+          "spoken": "de2 guo2/ren2/gui1/de2 guo2/ren2 , jin1 tian1/wo3/shi4/ban4 niang2 , bu4/neng2/gao4 su5/ni3 .",
+          "de": "Deutsche hin oder her, heute bin ich Brautjungfer, ich darf es dir nicht sagen.",
+          "lit": "Deutsche sind Deutsche, heute bin ich Brautjungfer, ich kann es dir nicht sagen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "鞋在电饭锅里，你快去拿吧。",
+                "words": [
+                  "鞋|xie2",
+                  "在|zai4",
+                  "电饭锅|dian4 fan4 guo1",
+                  "里|li3",
+                  "你|ni3",
+                  "快|kuai4",
+                  "去|qu4",
+                  "拿|na2",
+                  "吧|ba5"
+                ],
+                "spoken": "xie2/zai4/dian4 fan4 guo1/li3 , ni3/kuai4/qu4/na2/ba5 .",
+                "de": "Der Schuh ist im Reiskocher, hol ihn schnell.",
+                "why": "Eine Brautjungfer verrät das Versteck nicht gleich bei der ersten Frage."
+              },
+              {
+                "zh": "我不是德国人，我听不懂你说什么。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "是|shi4",
+                  "德国|de2 guo2",
+                  "人|ren2",
+                  "我|wo3",
+                  "听|ting1",
+                  "不|bu4",
+                  "懂|dong3",
+                  "你|ni3",
+                  "说|shuo1",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "wo3/bu2/shi4/de2 guo2/ren2 , wo3/ting1/bu4/dong2/ni3/shuo1/shen2 me5 .",
+                "de": "Ich bin keine Deutsche, ich verstehe dich nicht.",
+                "why": "Lena ist Deutsche und versteht Paul sehr gut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv25-03",
+          "who": "paul",
+          "zh": "那这个红包给你。里面的钱够你喝一个星期的咖啡。",
+          "words": [
+            "那|na4",
+            "这个|zhe4 ge5",
+            "红包|hong2 bao1",
+            "给|gei3",
+            "你|ni3",
+            "里面|li3 mian4",
+            "的|de5",
+            "钱|qian2",
+            "够|gou4",
+            "你|ni3",
+            "喝|he1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "的|de5",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "na4/zhe4 ge5/hong2 bao1/gei2/ni3 . li3 mian5/de5/qian2/gou4/ni3/he1/yi2/ge5/xing1 qi1/de5/ka1 fei1 .",
+          "de": "Dann gebe ich dir diesen roten Umschlag. Das Geld darin reicht dir für eine Woche Kaffee.",
+          "lit": "Dann gebe ich dir diesen roten Umschlag. Das Geld darin reicht dir, eine Woche Kaffee zu trinken."
+        },
+        {
+          "id": "h6-cv25-04",
+          "who": "lena",
+          "zh": "一个红包？我们有三个伴娘呢，每个伴娘都有一个才公平。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "红包|hong2 bao1",
+            "我们|wo3 men5",
+            "有|you3",
+            "三|san1",
+            "个|ge4",
+            "伴娘|ban4 niang2",
+            "呢|ne5",
+            "每|mei3",
+            "个|ge4",
+            "伴娘|ban4 niang2",
+            "都|dou1",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "才|cai2",
+            "公平|gong1 ping2"
+          ],
+          "spoken": "yi2/ge5/hong2 bao1 ? wo3 men5/you3/san1/ge5/ban4 niang2/ne5 , mei3/ge5/ban4 niang2/dou1/you3/yi2/ge5/cai2/gong1 ping2 .",
+          "de": "Ein Umschlag? Wir sind drei Brautjungfern, nur einer für jede ist gerecht.",
+          "lit": "Ein roter Umschlag? Wir haben doch drei Brautjungfern, erst wenn jede Brautjungfer einen hat, ist es gerecht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一个红包太多了，我不要。",
+                "words": [
+                  "一|yi1",
+                  "个|ge4",
+                  "红包|hong2 bao1",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5",
+                  "我|wo3",
+                  "不要|bu2 yao4"
+                ],
+                "spoken": "yi2/ge5/hong2 bao1/tai4/duo1/le5 , wo3/bu2 yao4 .",
+                "de": "Ein Umschlag ist zu viel, den will ich nicht.",
+                "why": "Die Brautjungfern wollen eher mehr Umschläge, nicht weniger."
+              },
+              {
+                "zh": "谢谢，我现在就告诉你鞋在哪儿。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "就|jiu4",
+                  "告诉|gao4 su5",
+                  "你|ni3",
+                  "鞋|xie2",
+                  "在|zai4",
+                  "哪儿|na3 r5"
+                ],
+                "spoken": "xie4 xie5 , wo3/xian4 zai4/jiu4/gao4 su5/ni3/xie2/zai4/na3 r5 .",
+                "de": "Danke, dann sage ich dir jetzt, wo der Schuh ist.",
+                "why": "So schnell geben die Brautjungfern nicht nach; sie wollen mehr Umschläge."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv25-05",
+          "who": "paul",
+          "zh": "好，三个伴娘，三个红包。现在可以说了吗？",
+          "words": [
+            "好|hao3",
+            "三|san1",
+            "个|ge4",
+            "伴娘|ban4 niang2",
+            "三|san1",
+            "个|ge4",
+            "红包|hong2 bao1",
+            "现在|xian4 zai4",
+            "可以|ke3 yi3",
+            "说|shuo1",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "hao3 , san1/ge5/ban4 niang2 , san1/ge5/hong2 bao1 . xian4 zai4/ke2 yi3/shuo1/le5/ma5 ?",
+          "de": "Gut, drei Brautjungfern, drei Umschläge. Sagst du es mir jetzt?",
+          "lit": "Gut, drei Brautjungfern, drei rote Umschläge. Kannst du es jetzt sagen?"
+        },
+        {
+          "id": "h6-cv25-06",
+          "who": "lena",
+          "zh": "我只能告诉你：鞋不在床底下，也不在柜子里。",
+          "words": [
+            "我|wo3",
+            "只能|zhi3 neng2",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "鞋|xie2",
+            "不|bu4",
+            "在|zai4",
+            "床|chuang2",
+            "底下|di3 xia5",
+            "也|ye3",
+            "不|bu4",
+            "在|zai4",
+            "柜子|gui4 zi5",
+            "里|li3"
+          ],
+          "spoken": "wo2/zhi3 neng2/gao4 su5/ni3 : xie2/bu2/zai4/chuang2/di3 xia5 , ye3/bu2/zai4/gui4 zi5/li5 .",
+          "de": "Ich kann dir nur sagen: Der Schuh ist nicht unter dem Bett und auch nicht im Schrank.",
+          "lit": "Ich kann dir nur sagen: Der Schuh ist nicht unter dem Bett und auch nicht im Schrank.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我只能告诉你：鞋在新娘的脚上。",
+                "words": [
+                  "我|wo3",
+                  "只能|zhi3 neng2",
+                  "告诉|gao4 su5",
+                  "你|ni3",
+                  "鞋|xie2",
+                  "在|zai4",
+                  "新娘|xin1 niang2",
+                  "的|de5",
+                  "脚|jiao3",
+                  "上|shang4"
+                ],
+                "spoken": "wo2/zhi3 neng2/gao4 su5/ni3 : xie2/zai4/xin1 niang2/de5/jiao3/shang4 .",
+                "de": "Ich kann dir nur sagen: Der Schuh ist an Xiaoyus Fuß.",
+                "why": "Der Schuh ist versteckt, Haoran muss ihn ja suchen."
+              },
+              {
+                "zh": "红包我不收，你拿回去吧。",
+                "words": [
+                  "红包|hong2 bao1",
+                  "我|wo3",
+                  "不|bu4",
+                  "收|shou1",
+                  "你|ni3",
+                  "拿|na2",
+                  "回去|hui2 qu4",
+                  "吧|ba5"
+                ],
+                "spoken": "hong2 bao1/wo3/bu4/shou1 , ni3/na2/hui2 qu5/ba5 .",
+                "de": "Die Umschläge nehme ich nicht, nimm sie wieder mit.",
+                "why": "Lena hat gerade für jede Brautjungfer einen Umschlag verlangt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv25-07",
+          "who": "paul",
+          "zh": "这两个地方我们都看过了！这个提示看似有用，其实一点儿用也没有。",
+          "words": [
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "地方|di4 fang5",
+            "我们|wo3 men5",
+            "都|dou1",
+            "看|kan4",
+            "过|guo4",
+            "了|le5",
+            "这个|zhe4 ge5",
+            "提示|ti2 shi4",
+            "看似|kan4 si4",
+            "有用|you3 yong4",
+            "其实|qi2 shi2",
+            "一点儿|yi4 dian3 r5",
+            "用|yong4",
+            "也|ye3",
+            "没有|mei2 you3"
+          ],
+          "spoken": "zhe4/liang3/ge5/di4 fang5/wo3 men5/dou1/kan4/guo4/le5 ! zhe4 ge5/ti2 shi4/kan4 si4/you3 yong4 , qi2 shi2/yi4 dian3 r5/yong4/ye3/mei2 you3 .",
+          "de": "Da haben wir schon beide nachgesehen! Der Hinweis klingt nützlich, hilft aber überhaupt nicht.",
+          "lit": "Diese beiden Orte haben wir alle angeschaut! Dieser Hinweis scheint nützlich, in Wirklichkeit nützt er überhaupt nichts."
+        },
+        {
+          "id": "h6-cv25-08",
+          "who": "xinyi",
+          "zh": "保罗，你们德国的婚礼上也有这样的游戏吗？",
+          "words": [
+            "保罗|bao3 luo2",
+            "你们|ni3 men5",
+            "德国|de2 guo2",
+            "的|de5",
+            "婚礼|hun1 li3",
+            "上|shang4",
+            "也|ye3",
+            "有|you3",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "游戏|you2 xi4",
+            "吗|ma5"
+          ],
+          "spoken": "bao3 luo2 , ni3 men5/de2 guo2/de5/hun1 li3/shang4/ye2/you3/zhe4 yang4/de5/you2 xi4/ma5 ?",
+          "de": "Paul, gibt es bei euch in Deutschland auf Hochzeiten auch solche Spiele?",
+          "lit": "Paul, gibt es auf euren deutschen Hochzeiten auch solche Spiele?"
+        },
+        {
+          "id": "h6-cv25-09",
+          "who": "paul",
+          "zh": "有的地方有。朋友们把新娘带到一个酒吧里，新郎得去找她。",
+          "words": [
+            "有的|you3 de5",
+            "地方|di4 fang5",
+            "有|you3",
+            "朋友|peng2 you5",
+            "们|men5",
+            "把|ba3",
+            "新娘|xin1 niang2",
+            "带|dai4",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "酒吧|jiu3 ba1",
+            "里|li3",
+            "新郎|xin1 lang2",
+            "得|dei3",
+            "去|qu4",
+            "找|zhao3",
+            "她|ta1"
+          ],
+          "spoken": "you3 de5/di4 fang5/you3 . peng2 you5/men5/ba3/xin1 niang2/dai4/dao4/yi2/ge5/jiu3 ba1/li3 , xin1 lang2/dei3/qu4/zhao3/ta1 .",
+          "de": "An manchen Orten schon. Freunde bringen die Braut in eine Kneipe, und der Bräutigam muss sie suchen.",
+          "lit": "Manche Orte haben es. Die Freunde bringen die Braut in eine Bar, der Bräutigam muss sie suchen gehen."
+        },
+        {
+          "id": "h6-cv25-10",
+          "who": "lena",
+          "zh": "对，找到了以后，酒吧里大家喝的酒，都要新郎付钱。",
+          "words": [
+            "对|dui4",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "以后|yi3 hou4",
+            "酒吧|jiu3 ba1",
+            "里|li3",
+            "大家|da4 jia1",
+            "喝|he1",
+            "的|de5",
+            "酒|jiu3",
+            "都|dou1",
+            "要|yao4",
+            "新郎|xin1 lang2",
+            "付|fu4",
+            "钱|qian2"
+          ],
+          "spoken": "dui4 , zhao3/dao4/le5/yi3 hou4 , jiu3 ba1/li3/da4 jia1/he1/de5/jiu3 , dou1/yao4/xin1 lang2/fu4/qian2 .",
+          "de": "Genau, und wenn er sie gefunden hat, zahlt der Bräutigam alles, was die Leute in der Kneipe getrunken haben.",
+          "lit": "Ja, nachdem er sie gefunden hat, muss der Bräutigam für den Alkohol, den alle in der Bar getrunken haben, bezahlen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，找到了以后，新娘要请新郎吃饭。",
+                "words": [
+                  "对|dui4",
+                  "找|zhao3",
+                  "到|dao4",
+                  "了|le5",
+                  "以后|yi3 hou4",
+                  "新娘|xin1 niang2",
+                  "要|yao4",
+                  "请|qing3",
+                  "新郎|xin1 lang2",
+                  "吃|chi1",
+                  "饭|fan4"
+                ],
+                "spoken": "dui4 , zhao3/dao4/le5/yi3 hou4 , xin1 niang2/yao4/qing3/xin1 lang2/chi1/fan4 .",
+                "de": "Genau, und danach lädt die Braut den Bräutigam zum Essen ein.",
+                "why": "Beim deutschen Brauch zahlt der Bräutigam die Getränke, nicht die Braut."
+              },
+              {
+                "zh": "不对，德国的新郎从来不去酒吧。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "德国|de2 guo2",
+                  "的|de5",
+                  "新郎|xin1 lang2",
+                  "从来|cong2 lai2",
+                  "不|bu4",
+                  "去|qu4",
+                  "酒吧|jiu3 ba1"
+                ],
+                "spoken": "bu2/dui4 , de2 guo2/de5/xin1 lang2/cong2 lai2/bu2/qu4/jiu3 ba1 .",
+                "de": "Stimmt nicht, deutsche Bräutigame gehen nie in eine Kneipe.",
+                "why": "Paul hat den Brauch richtig erzählt; Lena kennt ihn auch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv25-11",
+          "who": "paul",
+          "zh": "那今天还算便宜。再给你们一个红包，就当是酒钱。",
+          "words": [
+            "那|na4",
+            "今天|jin1 tian1",
+            "还|hai2",
+            "算|suan4",
+            "便宜|pian2 yi5",
+            "再|zai4",
+            "给|gei3",
+            "你们|ni3 men5",
+            "一|yi1",
+            "个|ge4",
+            "红包|hong2 bao1",
+            "就|jiu4",
+            "当|dang4",
+            "是|shi4",
+            "酒|jiu3",
+            "钱|qian2"
+          ],
+          "spoken": "na4/jin1 tian1/hai2/suan4/pian2 yi5 . zai4/gei2/ni3 men5/yi2/ge5/hong2 bao1 , jiu4/dang4/shi4/jiu3/qian2 .",
+          "de": "Dann ist es heute ja noch günstig. Hier noch ein Umschlag für euch, nehmt ihn als Getränkegeld.",
+          "lit": "Dann gilt es heute noch als billig. Ich gebe euch noch einen roten Umschlag, betrachtet ihn als Geld für den Alkohol."
+        },
+        {
+          "id": "h6-cv25-12",
+          "who": "lena",
+          "zh": "好，再给你一个提示：跟吃有关。",
+          "words": [
+            "好|hao3",
+            "再|zai4",
+            "给|gei3",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "提示|ti2 shi4",
+            "跟|gen1",
+            "吃|chi1",
+            "有关|you3 guan1"
+          ],
+          "spoken": "hao3 , zai4/gei2/ni3/yi2/ge5/ti2 shi4 : gen1/chi1/you3 guan1 .",
+          "de": "Gut, dann noch ein Hinweis: Es hat mit Essen zu tun.",
+          "lit": "Gut, ich gebe dir noch einen Hinweis: Es hat mit Essen zu tun.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，再给你一个提示：跟唱歌有关。",
+                "words": [
+                  "好|hao3",
+                  "再|zai4",
+                  "给|gei3",
+                  "你|ni3",
+                  "一|yi1",
+                  "个|ge4",
+                  "提示|ti2 shi4",
+                  "跟|gen1",
+                  "唱|chang4",
+                  "歌|ge1",
+                  "有关|you3 guan1"
+                ],
+                "spoken": "hao3 , zai4/gei2/ni3/yi2/ge5/ti2 shi4 : gen1/chang4/ge1/you3 guan1 .",
+                "de": "Gut, dann noch ein Hinweis: Es hat mit Singen zu tun.",
+                "why": "Der Schuh ist im Reiskocher; mit Singen hat das nichts zu tun."
+              },
+              {
+                "zh": "不行，一个红包换不了提示。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "一|yi1",
+                  "个|ge4",
+                  "红包|hong2 bao1",
+                  "换|huan4",
+                  "不|bu4",
+                  "了|liao3",
+                  "提示|ti2 shi4"
+                ],
+                "spoken": "bu4 xing2 , yi2/ge5/hong2 bao1/huan4/bu4/liao3/ti2 shi4 .",
+                "de": "Nein, für einen Umschlag gibt es keinen Hinweis.",
+                "why": "Lena nimmt den Umschlag und gibt dafür einen Hinweis."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv25-13",
+          "who": "paul",
+          "zh": "跟吃有关？浩然，快去看看冰箱！",
+          "words": [
+            "跟|gen1",
+            "吃|chi1",
+            "有关|you3 guan1",
+            "浩然|hao4 ran2",
+            "快|kuai4",
+            "去|qu4",
+            "看看|kan4 kan5",
+            "冰箱|bing1 xiang1"
+          ],
+          "spoken": "gen1/chi1/you3 guan1 ? hao4 ran2 , kuai4/qu4/kan4 kan5/bing1 xiang1 !",
+          "de": "Mit Essen? Haoran, schnell, schau in den Kühlschrank!",
+          "lit": "Hat mit Essen zu tun? Haoran, schnell, geh und schau in den Kühlschrank!"
+        },
+        {
+          "id": "h6-cv25-14",
+          "who": "xinyi",
+          "zh": "冰箱里没有。你看浩然，急得满头是汗，唱歌是他的弱点，找东西也是。",
+          "words": [
+            "冰箱|bing1 xiang1",
+            "里|li3",
+            "没有|mei2 you3",
+            "你|ni3",
+            "看|kan4",
+            "浩然|hao4 ran2",
+            "急|ji2",
+            "得|de5",
+            "满|man3",
+            "头|tou2",
+            "是|shi4",
+            "汗|han4",
+            "唱|chang4",
+            "歌|ge1",
+            "是|shi4",
+            "他|ta1",
+            "的|de5",
+            "弱点|ruo4 dian3",
+            "找|zhao3",
+            "东西|dong1 xi5",
+            "也|ye3",
+            "是|shi4"
+          ],
+          "spoken": "bing1 xiang1/li3/mei2 you3 . ni3/kan4/hao4 ran2 , ji2/de5/man3/tou2/shi4/han4 , chang4/ge1/shi4/ta1/de5/ruo4 dian3 , zhao3/dong1 xi5/ye3/shi4 .",
+          "de": "Im Kühlschrank ist er nicht. Schau dir Haoran an, er ist vor Aufregung ganz verschwitzt: Singen ist seine Schwäche, Suchen auch.",
+          "lit": "Im Kühlschrank ist er nicht. Schau Haoran an, er ist so ungeduldig, dass der ganze Kopf voller Schweiß ist; Singen ist seine Schwäche, Sachen suchen auch."
+        },
+        {
+          "id": "h6-cv25-15",
+          "who": "paul",
+          "zh": "这是最后一个红包了，我的口袋已经空了。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "红包|hong2 bao1",
+            "了|le5",
+            "我|wo3",
+            "的|de5",
+            "口袋|kou3 dai5",
+            "已经|yi3 jing1",
+            "空|kong1",
+            "了|le5"
+          ],
+          "spoken": "zhe4/shi4/zui4 hou4/yi2/ge5/hong2 bao1/le5 , wo3/de5/kou3 dai5/yi3 jing1/kong1/le5 .",
+          "de": "Das ist der letzte Umschlag, meine Taschen sind leer.",
+          "lit": "Das ist schon der letzte rote Umschlag, meine Tasche ist schon leer."
+        },
+        {
+          "id": "h6-cv25-16",
+          "who": "lena",
+          "zh": "欣怡，你说吧。再不说，新郎就要哭了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "说|shuo1",
+            "吧|ba5",
+            "再|zai4",
+            "不|bu4",
+            "说|shuo1",
+            "新郎|xin1 lang2",
+            "就|jiu4",
+            "要|yao4",
+            "哭|ku1",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2 , ni3/shuo1/ba5 . zai4/bu4/shuo1 , xin1 lang2/jiu4/yao4/ku1/le5 .",
+          "de": "Xinyi, sag du es. Wenn wir es nicht bald verraten, fängt der Bräutigam noch an zu weinen.",
+          "lit": "Xinyi, sag du es. Wenn du es noch länger nicht sagst, weint der Bräutigam gleich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "欣怡，别理他，红包还不够。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "别|bie2",
+                  "理|li3",
+                  "他|ta1",
+                  "红包|hong2 bao1",
+                  "还|hai2",
+                  "不够|bu2 gou4"
+                ],
+                "spoken": "xin1 yi2 , bie2/li3/ta1 , hong2 bao1/hai2/bu2 gou4 .",
+                "de": "Xinyi, beachte ihn nicht, die Umschläge reichen noch nicht.",
+                "why": "Paul hat keine Umschläge mehr, und es ist Zeit, das Versteck zu verraten."
+              },
+              {
+                "zh": "欣怡，你先把红包都还给保罗。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "你|ni3",
+                  "先|xian1",
+                  "把|ba3",
+                  "红包|hong2 bao1",
+                  "都|dou1",
+                  "还|huan2",
+                  "给|gei3",
+                  "保罗|bao3 luo2"
+                ],
+                "spoken": "xin1 yi2 , ni3/xian1/ba3/hong2 bao1/dou1/huan2/gei2/bao3 luo2 .",
+                "de": "Xinyi, gib Paul erst alle Umschläge zurück.",
+                "why": "Die Umschläge bekommen die Brautjungfern; zurückgegeben werden sie nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv25-17",
+          "who": "xinyi",
+          "zh": "好，我说：在厨房的电饭锅里！",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "说|shuo1",
+            "在|zai4",
+            "厨房|chu2 fang2",
+            "的|de5",
+            "电饭锅|dian4 fan4 guo1",
+            "里|li3"
+          ],
+          "spoken": "hao3 , wo3/shuo1 : zai4/chu2 fang2/de5/dian4 fan4 guo1/li3 !",
+          "de": "Gut, ich sag’s: im Reiskocher in der Küche!",
+          "lit": "Gut, ich sage es: im Reiskocher in der Küche!"
+        },
+        {
+          "id": "h6-cv25-18",
+          "who": "paul",
+          "zh": "电饭锅？你们中国人真会藏东西！",
+          "words": [
+            "电饭锅|dian4 fan4 guo1",
+            "你们|ni3 men5",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "真|zhen1",
+            "会|hui4",
+            "藏|cang2",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "dian4 fan4 guo1 ? ni3 men5/zhong1 guo2/ren2/zhen1/hui4/cang2/dong1 xi5 !",
+          "de": "Im Reiskocher? Ihr Chinesen könnt echt gut verstecken!",
+          "lit": "Reiskocher? Ihr Chinesen könnt wirklich Sachen verstecken!"
+        },
+        {
+          "id": "h6-cv25-19",
+          "who": "lena",
+          "zh": "玩归玩，鞋给新娘穿以前，可要先擦干净。",
+          "words": [
+            "玩|wan2",
+            "归|gui1",
+            "玩|wan2",
+            "鞋|xie2",
+            "给|gei3",
+            "新娘|xin1 niang2",
+            "穿|chuan1",
+            "以前|yi3 qian2",
+            "可|ke3",
+            "要|yao4",
+            "先|xian1",
+            "擦|ca1",
+            "干净|gan1 jing4"
+          ],
+          "spoken": "wan2/gui1/wan2 , xie2/gei3/xin1 niang2/chuan1/yi3 qian2 , ke3/yao4/xian1/ca1/gan1 jing4 .",
+          "de": "Spaß beiseite: Bevor die Braut den Schuh anzieht, muss er aber erst sauber gewischt werden.",
+          "lit": "Spielen ist Spielen, bevor der Schuh der Braut angezogen wird, muss er zuerst sauber gewischt werden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "玩归玩，鞋现在还是我的。",
+                "words": [
+                  "玩|wan2",
+                  "归|gui1",
+                  "玩|wan2",
+                  "鞋|xie2",
+                  "现在|xian4 zai4",
+                  "还是|hai2 shi5",
+                  "我|wo3",
+                  "的|de5"
+                ],
+                "spoken": "wan2/gui1/wan2 , xie2/xian4 zai4/hai2 shi5/wo3/de5 .",
+                "de": "Spaß beiseite, der Schuh gehört jetzt immer noch mir.",
+                "why": "Der Schuh gehört Xiaoyu, und das Spiel ist vorbei."
+              },
+              {
+                "zh": "不用擦，电饭锅里很干净，新娘直接穿吧。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "擦|ca1",
+                  "电饭锅|dian4 fan4 guo1",
+                  "里|li3",
+                  "很|hen3",
+                  "干净|gan1 jing4",
+                  "新娘|xin1 niang2",
+                  "直接|zhi2 jie1",
+                  "穿|chuan1",
+                  "吧|ba5"
+                ],
+                "spoken": "bu2 yong4/ca1 , dian4 fan4 guo1/li2/hen3/gan1 jing4 , xin1 niang2/zhi2 jie1/chuan1/ba5 .",
+                "de": "Nicht abwischen, im Reiskocher ist es sauber, die Braut kann ihn gleich anziehen.",
+                "why": "Ein Schuh im Reiskocher sollte man vorher besser abwischen; Lena achtet auf die Braut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv25-20",
+          "who": "paul",
+          "zh": "放心，我拿我的衬衫给它擦。今天新娘最重要。",
+          "words": [
+            "放心|fang4 xin1",
+            "我|wo3",
+            "拿|na2",
+            "我|wo3",
+            "的|de5",
+            "衬衫|chen4 shan1",
+            "给|gei3",
+            "它|ta1",
+            "擦|ca1",
+            "今天|jin1 tian1",
+            "新娘|xin1 niang2",
+            "最|zui4",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "fang4 xin1 , wo3/na2/wo3/de5/chen4 shan1/gei3/ta1/ca1 . jin1 tian1/xin1 niang2/zui4/zhong4 yao4 .",
+          "de": "Keine Sorge, ich wische ihn mit meinem Hemd ab. Heute ist die Braut am wichtigsten.",
+          "lit": "Sei beruhigt, ich nehme mein Hemd, um ihn abzuwischen. Heute ist die Braut am wichtigsten."
+        },
+        {
+          "id": "h6-cv25-21",
+          "who": "lena",
+          "zh": "那你的衬衫一会儿也要撒一点儿香水了。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "的|de5",
+            "衬衫|chen4 shan1",
+            "一会儿|yi2 hui4 r5",
+            "也|ye3",
+            "要|yao4",
+            "撒|sa3",
+            "一点儿|yi4 dian3 r5",
+            "香水|xiang1 shui3",
+            "了|le5"
+          ],
+          "spoken": "na4/ni3/de5/chen4 shan1/yi2 hui4 r5/ye3/yao4/sa3/yi4 dian3 r5/xiang1 shui3/le5 .",
+          "de": "Dann braucht dein Hemd nachher aber auch einen Spritzer Parfüm.",
+          "lit": "Dann muss man auf dein Hemd nachher auch ein bisschen Parfüm streuen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你一会儿要穿新娘的裙子了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "一会儿|yi2 hui4 r5",
+                  "要|yao4",
+                  "穿|chuan1",
+                  "新娘|xin1 niang2",
+                  "的|de5",
+                  "裙子|qun2 zi5",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/yi2 hui4 r5/yao4/chuan1/xin1 niang2/de5/qun2 zi5/le5 .",
+                "de": "Dann musst du nachher das Kleid der Braut anziehen.",
+                "why": "Paul trägt nicht das Kleid der Braut; es geht um sein Hemd."
+              },
+              {
+                "zh": "那你的衬衫要放进电饭锅里了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "的|de5",
+                  "衬衫|chen4 shan1",
+                  "要|yao4",
+                  "放|fang4",
+                  "进|jin4",
+                  "电饭锅|dian4 fan4 guo1",
+                  "里|li3",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/de5/chen4 shan1/yao4/fang4/jin4/dian4 fan4 guo1/li3/le5 .",
+                "de": "Dann kommt dein Hemd jetzt in den Reiskocher.",
+                "why": "Der Reiskocher war nur das Versteck des Schuhs."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum sagt Lena Paul das Versteck nicht?",
+          "options": [
+            "Weil sie heute Brautjungfer ist.",
+            "Weil sie es selbst nicht weiß.",
+            "Weil sie Paul nicht mag."
+          ],
+          "answer": 0,
+          "at": "h6-cv25-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv25-03",
+          "at": "h6-cv25-04",
+          "q": {
+            "id": "h6-cv25-q1",
+            "zh": "丽娜为什么说一个红包不够？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "说|shuo1",
+              "一|yi1",
+              "个|ge4",
+              "红包|hong2 bao1",
+              "不够|bu2 gou4"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/shuo1/yi2/ge5/hong2 bao1/bu2 gou4 ?",
+            "de": "Warum reicht Lena ein Umschlag nicht?"
+          },
+          "options": [
+            {
+              "id": "h6-cv25-q1a",
+              "zh": "因为有三个伴娘，每个伴娘都有一个才公平。",
+              "words": [
+                "因为|yin1 wei4",
+                "有|you3",
+                "三|san1",
+                "个|ge4",
+                "伴娘|ban4 niang2",
+                "每|mei3",
+                "个|ge4",
+                "伴娘|ban4 niang2",
+                "都|dou1",
+                "有|you3",
+                "一|yi1",
+                "个|ge4",
+                "才|cai2",
+                "公平|gong1 ping2"
+              ],
+              "spoken": "yin1 wei4/you3/san1/ge5/ban4 niang2 , mei3/ge5/ban4 niang2/dou1/you3/yi2/ge5/cai2/gong1 ping2 .",
+              "de": "Weil es drei Brautjungfern gibt und nur einer für jede gerecht ist."
+            },
+            {
+              "id": "h6-cv25-q1b",
+              "zh": "因为她想喝很多咖啡。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "想|xiang3",
+                "喝|he1",
+                "很|hen3",
+                "多|duo1",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "yin1 wei4/ta1/xiang3/he1/hen3/duo1/ka1 fei1 .",
+              "de": "Weil sie viel Kaffee trinken will."
+            },
+            {
+              "id": "h6-cv25-q1c",
+              "zh": "因为红包里没有钱。",
+              "words": [
+                "因为|yin1 wei4",
+                "红包|hong2 bao1",
+                "里|li3",
+                "没有|mei2 you3",
+                "钱|qian2"
+              ],
+              "spoken": "yin1 wei4/hong2 bao1/li3/mei2 you3/qian2 .",
+              "de": "Weil in dem Umschlag kein Geld ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv25-07",
+          "gap": 11,
+          "wrong": [
+            "明亮|ming2 liang4",
+            "弱点|ruo4 dian3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv25-08",
+          "at": "h6-cv25-10",
+          "q": {
+            "id": "h6-cv25-q2",
+            "zh": "保罗说德国有的地方有什么游戏？",
+            "words": [
+              "保罗|bao3 luo2",
+              "说|shuo1",
+              "德国|de2 guo2",
+              "有的|you3 de5",
+              "地方|di4 fang5",
+              "有|you3",
+              "什么|shen2 me5",
+              "游戏|you2 xi4"
+            ],
+            "spoken": "bao3 luo2/shuo1/de2 guo2/you3 de5/di4 fang5/you3/shen2 me5/you2 xi4 ?",
+            "de": "Was für ein Spiel gibt es laut Paul an manchen Orten in Deutschland?"
+          },
+          "options": [
+            {
+              "id": "h6-cv25-q2a",
+              "zh": "朋友们把新娘带到酒吧里，新郎得去找她。",
+              "words": [
+                "朋友|peng2 you5",
+                "们|men5",
+                "把|ba3",
+                "新娘|xin1 niang2",
+                "带|dai4",
+                "到|dao4",
+                "酒吧|jiu3 ba1",
+                "里|li3",
+                "新郎|xin1 lang2",
+                "得|dei3",
+                "去|qu4",
+                "找|zhao3",
+                "她|ta1"
+              ],
+              "spoken": "peng2 you5/men5/ba3/xin1 niang2/dai4/dao4/jiu3 ba1/li3 , xin1 lang2/dei3/qu4/zhao3/ta1 .",
+              "de": "Freunde bringen die Braut in eine Kneipe, und der Bräutigam muss sie suchen."
+            },
+            {
+              "id": "h6-cv25-q2b",
+              "zh": "新娘把新郎的鞋藏起来。",
+              "words": [
+                "新娘|xin1 niang2",
+                "把|ba3",
+                "新郎|xin1 lang2",
+                "的|de5",
+                "鞋|xie2",
+                "藏|cang2",
+                "起来|qi3 lai2"
+              ],
+              "spoken": "xin1 niang2/ba3/xin1 lang2/de5/xie2/cang2/qi3 lai5 .",
+              "de": "Die Braut versteckt die Schuhe des Bräutigams."
+            },
+            {
+              "id": "h6-cv25-q2c",
+              "zh": "新郎要给每个人一个红包。",
+              "words": [
+                "新郎|xin1 lang2",
+                "要|yao4",
+                "给|gei3",
+                "每|mei3",
+                "个人|ge4 ren2",
+                "一|yi1",
+                "个|ge4",
+                "红包|hong2 bao1"
+              ],
+              "spoken": "xin1 lang2/yao4/gei2/mei3/ge4 ren2/yi2/ge5/hong2 bao1 .",
+              "de": "Der Bräutigam muss jedem einen roten Umschlag geben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Lenas zweiter Hinweis?",
+          "options": [
+            "Es hat mit Essen zu tun.",
+            "Es hat mit Singen zu tun.",
+            "Der Schuh ist im Kühlschrank."
+          ],
+          "answer": 0,
+          "at": "h6-cv25-12"
+        },
+        {
+          "type": "who",
+          "line": "h6-cv25-14"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv25-15",
+          "at": "h6-cv25-17",
+          "q": {
+            "id": "h6-cv25-q3",
+            "zh": "鞋最后在哪儿？",
+            "words": [
+              "鞋|xie2",
+              "最后|zui4 hou4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "xie2/zui4 hou4/zai4/na3 r5 ?",
+            "de": "Wo ist der Schuh am Ende?"
+          },
+          "options": [
+            {
+              "id": "h6-cv25-q3a",
+              "zh": "在厨房的电饭锅里。",
+              "words": [
+                "在|zai4",
+                "厨房|chu2 fang2",
+                "的|de5",
+                "电饭锅|dian4 fan4 guo1",
+                "里|li3"
+              ],
+              "spoken": "zai4/chu2 fang2/de5/dian4 fan4 guo1/li3 .",
+              "de": "Im Reiskocher in der Küche."
+            },
+            {
+              "id": "h6-cv25-q3b",
+              "zh": "在冰箱里。",
+              "words": [
+                "在|zai4",
+                "冰箱|bing1 xiang1",
+                "里|li3"
+              ],
+              "spoken": "zai4/bing1 xiang1/li3 .",
+              "de": "Im Kühlschrank."
+            },
+            {
+              "id": "h6-cv25-q3c",
+              "zh": "在床底下。",
+              "words": [
+                "在|zai4",
+                "床|chuang2",
+                "底下|di3 xia5"
+              ],
+              "spoken": "zai4/chuang2/di3 xia5 .",
+              "de": "Unter dem Bett."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will Paul mit dem Schuh machen?",
+          "options": [
+            "Ihn mit seinem Hemd sauber wischen.",
+            "Ihn in den Kühlschrank stellen.",
+            "Ihn selbst anziehen."
+          ],
+          "answer": 0,
+          "at": "h6-cv25-20"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv25-19",
+          "at": "h6-cv25-21",
+          "q": {
+            "id": "h6-cv25-q4",
+            "zh": "丽娜最后为什么说保罗的衬衫要撒香水？",
+            "words": [
+              "丽娜|li4 na4",
+              "最后|zui4 hou4",
+              "为什么|wei4 shen2 me5",
+              "说|shuo1",
+              "保罗|bao3 luo2",
+              "的|de5",
+              "衬衫|chen4 shan1",
+              "要|yao4",
+              "撒|sa3",
+              "香水|xiang1 shui3"
+            ],
+            "spoken": "li4 na4/zui4 hou4/wei4 shen2 me5/shuo1/bao3 luo2/de5/chen4 shan1/yao4/sa3/xiang1 shui3 ?",
+            "de": "Warum braucht Pauls Hemd laut Lena am Ende Parfüm?"
+          },
+          "options": [
+            {
+              "id": "h6-cv25-q4a",
+              "zh": "因为他要用衬衫擦电饭锅里的鞋。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "要|yao4",
+                "用|yong4",
+                "衬衫|chen4 shan1",
+                "擦|ca1",
+                "电饭锅|dian4 fan4 guo1",
+                "里|li3",
+                "的|de5",
+                "鞋|xie2"
+              ],
+              "spoken": "yin1 wei4/ta1/yao4/yong4/chen4 shan1/ca1/dian4 fan4 guo1/li3/de5/xie2 .",
+              "de": "Weil er mit dem Hemd den Schuh aus dem Reiskocher abwischen will."
+            },
+            {
+              "id": "h6-cv25-q4b",
+              "zh": "因为他要穿新娘的裙子。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "要|yao4",
+                "穿|chuan1",
+                "新娘|xin1 niang2",
+                "的|de5",
+                "裙子|qun2 zi5"
+              ],
+              "spoken": "yin1 wei4/ta1/yao4/chuan1/xin1 niang2/de5/qun2 zi5 .",
+              "de": "Weil er das Kleid der Braut anziehen will."
+            },
+            {
+              "id": "h6-cv25-q4c",
+              "zh": "因为他的衬衫是新的。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "的|de5",
+                "衬衫|chen4 shan1",
+                "是|shi4",
+                "新|xin1",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/ta1/de5/chen4 shan1/shi4/xin1/de5 .",
+              "de": "Weil sein Hemd neu ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv25-02",
+            "h6-cv25-11",
+            "h6-cv25-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "伴娘|ban4 niang2",
+            "提示|ti2 shi4",
+            "公平|gong1 ping2",
+            "弱点|ruo4 dian3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
