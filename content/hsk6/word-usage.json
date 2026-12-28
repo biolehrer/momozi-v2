@@ -2363,6 +2363,743 @@
         "任务|ren4 wu5"
       ],
       "why": "订单 ist ein Auftrag von Kunden, eine Bestellung (接订单). 任务 ist eine Aufgabe, die man erledigen soll."
+    },
+    {
+      "words": [
+        "村庄|cun1 zhuang1",
+        "村|cun1",
+        "农村|nong2 cun1",
+        "乡|xiang1",
+        "乡村|xiang1 cun1"
+      ],
+      "why": "村庄 ist ein Dorf als Siedlung, eher schriftlich (山里的小村庄). 村 ist das kurze Alltagswort (村里). 农村 und 乡村 meinen das Land im Gegensatz zur Stadt, 乡 auch die Heimat."
+    },
+    {
+      "words": [
+        "城镇|cheng2 zhen4",
+        "镇|zhen4"
+      ],
+      "why": "城镇 sind Städte und kleinere Orte zusammen, das Gegenteil vom Land (去城镇工作). 镇 ist ein einzelner kleiner Ort, ein Marktflecken (镇上的超市)."
+    },
+    {
+      "words": [
+        "不时|bu4 shi2",
+        "有时|you3 shi2",
+        "偶尔|ou3 er3"
+      ],
+      "why": "不时 heißt „immer wieder“: in kurzen Abständen, oft während etwas anderem (他不时看看手表). 有时 heißt „manchmal“, 偶尔 „gelegentlich, selten“."
+    },
+    {
+      "words": [
+        "一时|yi4 shi2",
+        "暂时|zan4 shi2",
+        "临时|lin2 shi2"
+      ],
+      "why": "一时 heißt „für einen Moment“, oft bei Gedanken und Gefühlen (一时想不起来). 暂时 heißt „vorläufig, für jetzt“, 临时 „kurzfristig, aushilfsweise“ (临时工)."
+    },
+    {
+      "words": [
+        "仍旧|reng2 jiu4",
+        "依旧|yi1 jiu4",
+        "仍然|reng2 ran2",
+        "依然|yi1 ran2",
+        "仍|reng2",
+        "还是|hai2 shi5"
+      ],
+      "why": "仍然, 依然, 仍旧, 依旧 und 仍 heißen „noch immer“ und klingen schriftlicher als 还是. 仍旧 und 依旧 betonen „wie früher“; 依旧 kann allein am Satzende stehen (风景依旧)."
+    },
+    {
+      "words": [
+        "一向|yi2 xiang4",
+        "从来|cong2 lai2",
+        "始终|shi3 zhong1"
+      ],
+      "why": "一向 heißt „schon immer“ bei Gewohnheiten und Eigenschaften (他一向很客气). 从来 steht meist verneint (从来没去过). 始终 heißt „von Anfang bis Ende, die ganze Zeit“."
+    },
+    {
+      "words": [
+        "兴起|xing1 qi3",
+        "产生|chan3 sheng1",
+        "形成|xing2 cheng2"
+      ],
+      "why": "兴起 heißt „aufkommen, in Mode kommen“ bei Bewegungen und neuen Dingen (乡村旅游兴起了). 产生 heißt „entstehen, hervorrufen“ (问题、感情), 形成 „sich bilden, Gestalt annehmen“."
+    },
+    {
+      "words": [
+        "传承|chuan2 cheng2",
+        "传|chuan2",
+        "传递|chuan2 di4",
+        "转告|zhuan3 gao4"
+      ],
+      "why": "传承 heißt Bräuche, Können und Kultur über Generationen weitergeben (传承文化). 传 und 传递 geben Dinge oder Nachrichten weiter, 转告 richtet jemandem etwas aus."
+    },
+    {
+      "words": [
+        "勤劳|qin2 lao2",
+        "努力|nu3 li4",
+        "勤奋|qin2 fen4",
+        "用功|yong4 gong1"
+      ],
+      "why": "勤劳 heißt „fleißig“ bei körperlicher Arbeit, oft als Lob für Bauern und Eltern (勤劳的农民). 勤奋 und 用功 heißen fleißig beim Lernen, 努力 „sich anstrengen“."
+    },
+    {
+      "words": [
+        "用心|yong4 xin1",
+        "细心|xi4 xin1"
+      ],
+      "why": "用心 heißt „mit Hingabe, mit ganzem Herzen“ bei der Sache sein (用心学). 细心 heißt „sorgfältig, achtsam“ auf Kleinigkeiten (细心的护士)."
+    },
+    {
+      "words": [
+        "结|jie1",
+        "结果|jie1 guo3"
+      ],
+      "why": "结 (jiē) heißt „ansetzen“ und nennt, was wächst (树上结了很多梨). 结果 (jiēguǒ) heißt „Früchte tragen“ und steht ohne Objekt (还没结果). 结果 (jiéguǒ) ist das Ergebnis."
+    },
+    {
+      "words": [
+        "培育|pei2 yu4",
+        "培养|pei2 yang3"
+      ],
+      "why": "培育 heißt Pflanzen oder Tiere züchten und großziehen (培育新品种). 培养 heißt vor allem Menschen ausbilden und fördern (培养人才), auch Gewohnheiten."
+    },
+    {
+      "words": [
+        "野|ye3",
+        "田|tian2",
+        "农田|nong2 tian2",
+        "疯狂|feng1 kuang2"
+      ],
+      "why": "野 heißt „wild“ bei Pflanzen und Tieren (野花, 野鸭); „Feld“ nur in 田野 und 野外. Das Feld zum Anbauen ist 田, Ackerland 农田. 疯狂 heißt „wild, verrückt“ bei Menschen."
+    },
+    {
+      "words": [
+        "庄稼|zhuang1 jia5",
+        "粮食|liang2 shi5"
+      ],
+      "why": "庄稼 sind die Pflanzen auf dem Feld, solange sie wachsen (庄稼长得很好). 粮食 ist das geerntete Getreide als Nahrung (买粮食)."
+    },
+    {
+      "words": [
+        "水稻|shui3 dao4",
+        "米|mi3",
+        "大米|da4 mi3"
+      ],
+      "why": "水稻 ist Reis als Pflanze auf dem nassen Feld (种水稻). 大米 und 米 sind der geschälte, rohe Reis zum Kochen; gekochter Reis heißt 米饭."
+    },
+    {
+      "words": [
+        "沟|gou1",
+        "挖|wa1"
+      ],
+      "why": "沟 ist ein Graben, eine Rinne (水沟). 挖 ist das Verb „graben“ (挖沟 = einen Graben ausheben)."
+    },
+    {
+      "words": [
+        "山坡|shan1 po1",
+        "坡|po1"
+      ],
+      "why": "山坡 ist der Hang eines Bergs (山坡上的坟). 坡 ist jeder Hang und jede Steigung, auch auf Straßen (上坡, 下坡)."
+    },
+    {
+      "words": [
+        "割|ge1",
+        "剪|jian3",
+        "切|qie1"
+      ],
+      "why": "割 heißt „schneiden, mähen“ mit Sichel oder Messer, vor allem Gras und Getreide (割草). 剪 schneidet mit der Schere, 切 mit dem Messer auf dem Brett (切菜)."
+    },
+    {
+      "words": [
+        "治理|zhi4 li3",
+        "治|zhi4"
+      ],
+      "why": "治理 heißt „in den Griff bekommen, in Ordnung bringen“: Fluss, Umwelt, Verkehr (治理河流). 治 heißt kurz „behandeln, heilen“, in festen Wörtern auch „regieren“."
+    },
+    {
+      "words": [
+        "偷偷|tou1 tou1",
+        "悄悄|qiao1 qiao1",
+        "暗|an4"
+      ],
+      "why": "偷偷 heißt „heimlich“: andere sollen es nicht merken, oft bei etwas Verbotenem (偷偷吃). 悄悄 heißt „leise, unbemerkt“. 暗 heißt „dunkel“, „heimlich“ nur in Wörtern."
+    },
+    {
+      "words": [
+        "赶忙|gan3 mang2",
+        "抓紧|zhua1 jin3"
+      ],
+      "why": "赶忙 heißt „schnell, eilig“ und steht vor dem Verb, wenn jemand sofort auf etwas reagiert (赶忙跑过去). 抓紧 heißt „sich ranhalten, keine Zeit verlieren“ (抓紧时间)."
+    },
+    {
+      "words": [
+        "部位|bu4 wei4",
+        "地点|di4 dian3",
+        "地方|di4 fang5",
+        "处|chu4",
+        "职位|zhi2 wei4"
+      ],
+      "why": "部位 ist eine Stelle am Körper oder an einem Gerät (受伤的部位). 地点 und 地方 sind Orte, 处 ein Ort oder eine Abteilung. 职位 ist eine Stelle im Beruf."
+    },
+    {
+      "words": [
+        "手臂|shou3 bi4",
+        "胳膊|ge1 bo5",
+        "穷|qiong2"
+      ],
+      "why": "手臂 ist der Arm, etwas schriftlicher; im Alltag sagt man 胳膊. 穷 heißt „arm“ im Sinn von „ohne Geld“."
+    },
+    {
+      "words": [
+        "皮|pi2",
+        "皮肤|pi2 fu1",
+        "碗|wan3"
+      ],
+      "why": "皮 ist Haut, Leder oder die Schale von Obst (苹果皮). 皮肤 ist die Haut des Menschen, eher in Medizin und Pflege. 碗 ist eine Schale zum Essen."
+    },
+    {
+      "words": [
+        "特地|te4 di4",
+        "特意|te4 yi4",
+        "专门|zhuan1 men2",
+        "故意|gu4 yi4"
+      ],
+      "why": "特地 und 特意 heißen „extra, eigens“ für einen Zweck (特地来看你). 专门 heißt auch „speziell, nur für“ (专门给老人看病). 故意 heißt „absichtlich“, meist bei etwas Schlechtem."
+    },
+    {
+      "words": [
+        "科|ke1",
+        "部门|bu4 men2",
+        "处|chu4",
+        "行|hang2",
+        "学科|xue2 ke1",
+        "科目|ke1 mu4"
+      ],
+      "why": "科 ist eine Abteilung im Krankenhaus (外科, 儿科). 部门 und 处 sind Abteilungen in Firma oder Amt. Ein Fach heißt 学科 oder 科目, eine Branche 行."
+    },
+    {
+      "words": [
+        "检测|jian3 ce4",
+        "考|kao3",
+        "测|ce4",
+        "测试|ce4 shi4",
+        "试验|shi4 yan4"
+      ],
+      "why": "检测 heißt „untersuchen, prüfen“ mit Geräten (检测血液). 考 heißt „eine Prüfung machen“. 测 und 测试 heißen „messen, testen“, 试验 ist ein Versuch."
+    },
+    {
+      "words": [
+        "血液|xue4 ye4",
+        "血|xie3"
+      ],
+      "why": "血液 ist „Blut“ als Fachwort (血液检测). Im Alltag sagt man 血 (xiě, in Wörtern xuè)."
+    },
+    {
+      "words": [
+        "患者|huan4 zhe3",
+        "病人|bing4 ren2"
+      ],
+      "why": "患者 ist „Patient“, schriftlich, in Krankenhaus und Zeitung. 病人 ist das Alltagswort."
+    },
+    {
+      "words": [
+        "家属|jia1 shu3",
+        "亲人|qin1 ren2"
+      ],
+      "why": "家属 sind „Angehörige“ im Amtsdeutsch: die Familie eines Patienten oder Mitarbeiters (病人家属). 亲人 sind die nahen Verwandten, mit Gefühl."
+    },
+    {
+      "words": [
+        "炎症|yan2 zheng4",
+        "发炎|fa1 yan2"
+      ],
+      "why": "炎症 ist die Entzündung als Nomen (没有炎症). 发炎 heißt „sich entzünden“ und steht als Verb (伤口发炎了)."
+    },
+    {
+      "words": [
+        "传染|chuan2 ran3",
+        "感染|gan3 ran3"
+      ],
+      "why": "传染 heißt „anstecken“: eine Krankheit geht auf andere über (传染给别人). 感染 heißt „sich infizieren“: Erreger kommen in den Körper oder in eine Wunde."
+    },
+    {
+      "words": [
+        "服用|fu2 yong4",
+        "服|fu2",
+        "占|zhan4",
+        "占据|zhan4 ju4",
+        "占有|zhan4 you3"
+      ],
+      "why": "服用 heißt „einnehmen“ bei Medizin, schriftlich (每天服用两次), 服 ebenso, kurz. 占, 占据 und 占有 heißen „einnehmen“ im Sinn von besetzen: Platz, Gebiet, Markt."
+    },
+    {
+      "words": [
+        "功效|gong1 xiao4",
+        "效果|xiao4 guo3",
+        "作用|zuo4 yong4"
+      ],
+      "why": "功效 ist die Wirkung eines Mittels, schriftlich (中药的功效). 效果 ist der Erfolg, den etwas bringt, 作用 Wirkung und Funktion allgemein."
+    },
+    {
+      "words": [
+        "偷|tou1",
+        "偷偷|tou1 tou1",
+        "悄悄|qiao1 qiao1",
+        "暗|an4"
+      ],
+      "why": "偷 heißt „stehlen“ (偷钱), vor einem Verb auch „heimlich“. 偷偷 heißt „heimlich“ und steht vor dem Verb (偷偷看). 悄悄 heißt „leise, unbemerkt“, 暗 „dunkel“."
+    },
+    {
+      "words": [
+        "财物|cai2 wu4",
+        "财产|cai2 chan3",
+        "资产|zi1 chan3"
+      ],
+      "why": "财物 sind Geld und Sachen, die man bei sich hat (保管好财物). 财产 ist das ganze Eigentum, auch Haus und Land. 资产 ist das Vermögen einer Firma, ein Wort der Wirtschaft."
+    },
+    {
+      "words": [
+        "痕迹|hen2 ji4",
+        "线索|xian4 suo3"
+      ],
+      "why": "痕迹 ist eine sichtbare Spur, die etwas hinterlassen hat (没有痕迹). 线索 ist ein Hinweis, der bei der Suche weiterhilft (找到线索)."
+    },
+    {
+      "words": [
+        "隐藏|yin3 cang2",
+        "藏|cang2"
+      ],
+      "why": "隐藏 heißt „verbergen“, schriftlich, auch bei Gefühlen oder Gefahren (隐藏的问题). 藏 heißt im Alltag „verstecken“ (把钱藏起来)."
+    },
+    {
+      "words": [
+        "中等|zhong1 deng3",
+        "办法|ban4 fa3",
+        "手段|shou3 duan4",
+        "资金|zi1 jin1",
+        "途径|tu2 jing4"
+      ],
+      "why": "中等 heißt „mittel“ im Sinn von durchschnittlich (中等个子). 办法, 手段 und 途径 sind Mittel und Wege, etwas zu erreichen; 资金 sind Geldmittel."
+    },
+    {
+      "words": [
+        "犹如|you2 ru2",
+        "如同|ru2 tong2",
+        "如|ru2",
+        "如何|ru2 he2",
+        "怎么|zen3 me5",
+        "怎样|zen3 yang4",
+        "怎么样|zen3 me5 yang4",
+        "像|xiang4",
+        "似的|shi4 de5",
+        "多|duo1",
+        "多么|duo1 me5"
+      ],
+      "why": "犹如 vergleicht schriftlich: „gleichsam wie“ (犹如一块石头). 如同 und 如 ebenso, 像 und 似的 im Alltag. 如何, 怎么, 怎样, 怎么样 fragen „wie?“, 多 und 多么 staunen."
+    },
+    {
+      "words": [
+        "认定|ren4 ding4",
+        "定|ding4",
+        "规定|gui1 ding4",
+        "确定|que4 ding4",
+        "制定|zhi4 ding4"
+      ],
+      "why": "认定 heißt „fest überzeugt sein, als sicher ansehen“ (他认定是她). 定 und 确定 heißen „festlegen“, 规定 ist eine Regel, 制定 heißt „Pläne oder Regeln ausarbeiten“."
+    },
+    {
+      "words": [
+        "老实|lao3 shi5",
+        "诚实|cheng2 shi2",
+        "实在|shi2 zai4"
+      ],
+      "why": "老实 heißt „ehrlich, brav“: jemand sagt die Wahrheit und macht keinen Ärger (老实人). 诚实 heißt „ehrlich“ als Charakterzug. 实在 heißt „wirklich, echt“."
+    },
+    {
+      "words": [
+        "欺骗|qi1 pian4",
+        "骗|pian4"
+      ],
+      "why": "欺骗 heißt „betrügen, täuschen“, schriftlicher und schwerer (欺骗顾客). 骗 ist das Alltagswort (别骗我)."
+    },
+    {
+      "words": [
+        "吓|xia4",
+        "吃惊|chi1 jing1"
+      ],
+      "why": "吓 heißt „erschrecken“: jemandem Angst machen oder Angst bekommen (吓了一跳). 吃惊 heißt „überrascht, erstaunt sein“."
+    },
+    {
+      "words": [
+        "当场|dang1 chang3",
+        "现场|xian4 chang3",
+        "线下|xian4 xia4"
+      ],
+      "why": "当场 heißt „auf der Stelle“ und steht vor dem Verb (当场捉住). 现场 ist der Ort, an dem etwas passiert (在现场). 线下 heißt „offline, vor Ort statt im Netz“."
+    },
+    {
+      "words": [
+        "摄像头|she4 xiang4 tou2",
+        "相机|xiang4 ji1"
+      ],
+      "why": "摄像头 ist eine Kamera, die filmt, fest an Wand oder Computer (门口的摄像头). 相机 ist ein Fotoapparat."
+    },
+    {
+      "words": [
+        "跟踪|gen1 zong1",
+        "追|zhui1",
+        "追求|zhui1 qiu2",
+        "关注|guan1 zhu4"
+      ],
+      "why": "跟踪 heißt „heimlich verfolgen, beschatten“ (跟踪小偷儿). 追 heißt „hinterherlaufen, verfolgen“, 追求 „nach etwas streben“, 关注 „aufmerksam verfolgen“, etwa Nachrichten."
+    },
+    {
+      "words": [
+        "拦|lan2",
+        "阻止|zu3 zhi3"
+      ],
+      "why": "拦 heißt „aufhalten, sich in den Weg stellen“, oft mit dem Körper (拦住他). 阻止 heißt „verhindern“, dass etwas geschieht."
+    },
+    {
+      "words": [
+        "逃|tao2",
+        "逃跑|tao2 pao3"
+      ],
+      "why": "逃 und 逃跑 heißen beide „fliehen“. 逃 ist kürzer und nimmt gern ein Ziel oder eine Richtung (逃到外地). 逃跑 steht gern allein am Satzende (他想逃跑)."
+    },
+    {
+      "words": [
+        "捉|zhuo1",
+        "抓|zhua1"
+      ],
+      "why": "捉 heißt „fangen“: wer flieht oder wegläuft, wird gefasst (捉小偷儿). 抓 heißt „greifen, packen“ und im Alltag auch „fangen“."
+    },
+    {
+      "words": [
+        "真相|zhen1 xiang4",
+        "实话|shi2 hua4"
+      ],
+      "why": "真相 ist die wahre Sachlage, die man erst herausfindet (真相清楚了). 实话 ist, was jemand ehrlich sagt (说实话)."
+    },
+    {
+      "words": [
+        "证实|zheng4 shi2",
+        "确认|que4 ren4",
+        "验证|yan4 zheng4",
+        "肯定|ken3 ding4"
+      ],
+      "why": "证实 heißt „mit Beweisen bestätigen“ (视频证实了). 确认 heißt „bestätigen, sich vergewissern“, 验证 „überprüfen“. 肯定 heißt „sicher, bestimmt“ oder „bejahen“."
+    },
+    {
+      "words": [
+        "公安|gong1 an1",
+        "警察|jing3 cha2"
+      ],
+      "why": "公安 ist die Polizei als Behörde, schriftlich (公安局). 警察 ist der Polizist und im Alltag die Polizei."
+    },
+    {
+      "words": [
+        "处罚|chu3 fa2",
+        "惩罚|cheng2 fa2",
+        "罚|fa2"
+      ],
+      "why": "处罚 ist die Strafe durch Amt oder Gesetz (依法处罚). 惩罚 heißt „bestrafen“ allgemein, auch in Familie oder Spiel. 罚 ist kurz und alltäglich, oft mit Geld (罚款)."
+    },
+    {
+      "words": [
+        "追究|zhui1 jiu1",
+        "检查|jian3 cha2",
+        "调查|diao4 cha2",
+        "调|diao4",
+        "调研|diao4 yan2",
+        "探讨|tan4 tao3"
+      ],
+      "why": "追究 heißt „zur Rechenschaft ziehen, einer Sache nachgehen“ (追究责任). 调查, 调研 und 检查 heißen „untersuchen“, 探讨 „erörtern“; 调 (diào) heißt „versetzen“."
+    },
+    {
+      "words": [
+        "赔偿|pei2 chang2",
+        "补偿|bu3 chang2",
+        "赔|pei2"
+      ],
+      "why": "赔偿 heißt „Schaden ersetzen“, wenn man schuld ist (赔偿损失). 补偿 gleicht einen Verlust aus, auch ohne Schuld. 赔 ist das Alltagswort (赔钱)."
+    },
+    {
+      "words": [
+        "纠纷|jiu1 fen1",
+        "矛盾|mao2 dun4"
+      ],
+      "why": "纠纷 ist ein Streitfall, der geschlichtet werden muss (邻居之间的纠纷). 矛盾 ist ein Widerspruch oder eine Spannung zwischen Menschen."
+    },
+    {
+      "words": [
+        "公正|gong1 zheng4",
+        "公平|gong1 ping2"
+      ],
+      "why": "公正 heißt „gerecht, unparteiisch“: ein Urteil oder ein Mensch hält zu keiner Seite. 公平 heißt „fair, gleich verteilt“ (不公平)."
+    },
+    {
+      "words": [
+        "透露|tou4 lu4",
+        "暴露|bao4 lu4",
+        "露|lu4"
+      ],
+      "why": "透露 heißt „verraten, durchsickern lassen“, meist mit Absicht (透露消息). 暴露 heißt „ans Licht bringen“, oft gegen den Willen (摄像头把他暴露了). 露 (lù) allein heißt „sehen lassen“."
+    },
+    {
+      "words": [
+        "修复|xiu1 fu4",
+        "修|xiu1",
+        "修理|xiu1 li3",
+        "维修|wei2 xiu1",
+        "恢复|hui1 fu4",
+        "还原|huan2 yuan2"
+      ],
+      "why": "修复 heißt „reparieren, wiederherstellen“, bei Wertvollem oder Beziehungen (修复关系). 修, 修理 und 维修 reparieren Geräte. 恢复 und 还原 bringen in den alten Zustand."
+    },
+    {
+      "words": [
+        "型号|xing2 hao4",
+        "类型|lei4 xing2",
+        "模式|mo2 shi4"
+      ],
+      "why": "型号 ist die Modellbezeichnung eines Geräts (手机的型号). 类型 ist ein Typ, eine Art von etwas. 模式 ist ein Muster oder Modus, etwa 长辈模式."
+    },
+    {
+      "words": [
+        "性能|xing4 neng2",
+        "功能|gong1 neng2",
+        "作用|zuo4 yong4",
+        "职务|zhi2 wu4"
+      ],
+      "why": "性能 ist die Leistung eines Geräts: wie gut es arbeitet (性能好). 功能 sind seine Funktionen, also was es kann; 作用 ist die Wirkung. 职务 ist eine Funktion im Amt."
+    },
+    {
+      "words": [
+        "性能|xing4 neng2",
+        "成绩|cheng2 ji4",
+        "表现|biao3 xian4",
+        "成就|cheng2 jiu4",
+        "效率|xiao4 lv4"
+      ],
+      "why": "性能 ist die technische Leistung einer Maschine. 成绩 ist die Leistung in Schule und Sport, 表现 wie sich jemand zeigt, 成就 eine große Leistung, 效率 die Effizienz."
+    },
+    {
+      "words": [
+        "存储|cun2 chu3",
+        "储存|chu3 cun2",
+        "存|cun2",
+        "保存|bao3 cun2",
+        "存放|cun2 fang4"
+      ],
+      "why": "存储 heißt „speichern“ bei Daten und Geräten (存储照片). 储存 lagert Vorräte und Energie, 存放 stellt Dinge ab, 存 legt Geld oder Sachen ab, 保存 heißt „aufbewahren“."
+    },
+    {
+      "words": [
+        "启动|qi3 dong4",
+        "出发|chu1 fa1",
+        "起飞|qi3 fei1"
+      ],
+      "why": "启动 heißt „starten“ bei Maschinen, Programmen und Projekten (启动手机). 出发 heißt „aufbrechen, losfahren“; 起飞 sagt man vom Flugzeug: „abheben“."
+    },
+    {
+      "words": [
+        "运行|yun4 xing2",
+        "跑|pao3",
+        "跑步|pao3 bu4",
+        "行走|xing2 zou3"
+      ],
+      "why": "运行 heißt „laufen“ im Sinn von in Betrieb sein: Programme, Maschinen, Züge (软件在运行). 跑 und 跑步 heißen „rennen, joggen“, 行走 „zu Fuß gehen“."
+    },
+    {
+      "words": [
+        "故障|gu4 zhang4",
+        "缺陷|que1 xian4"
+      ],
+      "why": "故障 ist eine Störung: Ein Gerät läuft nicht mehr richtig (出了故障). 缺陷 ist ein Mangel, den etwas von Anfang an hat."
+    },
+    {
+      "words": [
+        "查询|cha2 xun2",
+        "查|cha2",
+        "查找|cha2 zhao3",
+        "参考|can1 kao3"
+      ],
+      "why": "查询 heißt „abfragen“: Daten oder Auskunft bei einer Stelle (查询天气). 查 und 查找 heißen „nachschlagen, suchen“. 参考 heißt „zum Vergleich heranziehen“."
+    },
+    {
+      "words": [
+        "文档|wen2 dang4",
+        "文件|wen2 jian4",
+        "证件|zheng4 jian4",
+        "文献|wen2 xian4"
+      ],
+      "why": "文档 ist eine Datei am Computer oder Handy (打开文档). 文件 ist ein Dokument, eine Akte, auch eine Datei. 证件 ist ein Ausweis, 文献 ist Fachliteratur."
+    },
+    {
+      "words": [
+        "粘贴|zhan1 tie1",
+        "贴|tie1"
+      ],
+      "why": "粘贴 heißt „einfügen“ am Computer und „ankleben“, eher schriftlich (复制粘贴). 贴 ist das Alltagswort fürs Kleben (贴照片)."
+    },
+    {
+      "words": [
+        "马虎|ma3 hu5",
+        "粗心|cu1 xin1",
+        "随便|sui2 bian4"
+      ],
+      "why": "马虎 heißt „schlampig“ bei der Arbeit, mündlich (做事马虎). 粗心 heißt „unachtsam“: Man übersieht etwas. 随便 heißt „beliebig, wie man will“."
+    },
+    {
+      "words": [
+        "以便|yi3 bian4",
+        "为了|wei4 le5",
+        "以|yi3"
+      ],
+      "why": "以便 heißt „damit, um zu“ und leitet schriftlich den zweiten Satzteil ein (…，以便…). 为了 nennt den Zweck vorne. 以 heißt „um zu“ in festen Ausdrücken."
+    },
+    {
+      "words": [
+        "扫描|sao3 miao2",
+        "扫|sao3"
+      ],
+      "why": "扫描 heißt „scannen“: Fotos, Papiere, Codes (扫描照片). 扫 heißt „kehren, fegen“ und im Alltag auch „scannen“ beim Code (扫码)."
+    },
+    {
+      "words": [
+        "图像|tu2 xiang4",
+        "画|hua4",
+        "图|tu2",
+        "图片|tu2 pian4",
+        "画面|hua4 mian4",
+        "图画|tu2 hua4",
+        "形象|xing2 xiang4"
+      ],
+      "why": "图像 ist ein Bild, das ein Gerät zeigt oder erzeugt. 图片 und 图 sind Bilder und Fotos, 画 und 图画 gemalt, 画面 ist das Bild auf dem Schirm, 形象 das Bild von jemandem."
+    },
+    {
+      "words": [
+        "输出|shu1 chu1",
+        "花|hua1",
+        "花费|hua1 fei4",
+        "期|qi1",
+        "版|ban3",
+        "版本|ban3 ben3"
+      ],
+      "why": "输出 heißt Daten „ausgeben, exportieren“ (输出文件). Geld ausgeben heißt 花 oder 花费. Die Ausgabe einer Zeitschrift ist 期, die eines Buches 版 oder 版本."
+    },
+    {
+      "words": [
+        "传输|chuan2 shu1",
+        "转让|zhuan3 rang4"
+      ],
+      "why": "传输 heißt Daten oder Signale „übertragen“ (传输照片). 转让 heißt Rechte oder Besitz an andere übertragen."
+    },
+    {
+      "words": [
+        "转换|zhuan3 huan4",
+        "换|huan4",
+        "倒|dao3",
+        "更换|geng1 huan4"
+      ],
+      "why": "转换 heißt „umwandeln, umstellen“ in eine andere Form (转换文件). 换 und 更换 heißen „wechseln, austauschen“, 倒 heißt „umsteigen, wechseln“ unterwegs."
+    },
+    {
+      "words": [
+        "精准|jing1 zhun3",
+        "准确|zhun3 que4",
+        "准|zhun3",
+        "仔细|zi3 xi4",
+        "刚|gang1",
+        "刚好|gang1 hao3",
+        "就是|jiu4 shi4",
+        "整|zheng3"
+      ],
+      "why": "精准 heißt „präzise, punktgenau“ (精准定位). 准确 und 准 heißen „genau, richtig“, 仔细 „sorgfältig“. 刚, 刚好, 就是 und 整 heißen „genau“ bei Zeit, Menge oder Zustimmung."
+    },
+    {
+      "words": [
+        "生成|sheng1 cheng2",
+        "产生|chan3 sheng1",
+        "形成|xing2 cheng2",
+        "兴起|xing1 qi3"
+      ],
+      "why": "生成 heißt „erzeugen“, oft von Computer oder KI (生成图片). 产生 heißt „entstehen, hervorrufen“, 形成 „sich bilden“, 兴起 „aufkommen“."
+    },
+    {
+      "words": [
+        "识别|shi2 bie2",
+        "区别|qu1 bie2",
+        "分别|fen1 bie2",
+        "认|ren4"
+      ],
+      "why": "识别 heißt „erkennen, unterscheiden“, genau hinsehend oder per Technik (识别声音). 区别 und 分别 heißen „unterscheiden“, 认 heißt „erkennen“ bei Bekannten."
+    },
+    {
+      "words": [
+        "提示|ti2 shi4",
+        "提醒|ti2 xing3",
+        "指出|zhi3 chu1",
+        "线索|xian4 suo3"
+      ],
+      "why": "提示 ist ein Hinweis, auch auf dem Bildschirm (系统提示). 提醒 heißt „erinnern, Bescheid geben“, 指出 „auf etwas hinweisen“. 线索 ist ein Hinweis bei der Suche."
+    },
+    {
+      "words": [
+        "指定|zhi3 ding4",
+        "确立|que4 li4",
+        "定|ding4",
+        "规定|gui1 ding4",
+        "确定|que4 ding4",
+        "制定|zhi4 ding4",
+        "认定|ren4 ding4"
+      ],
+      "why": "指定 heißt „bestimmen“: eine Person, einen Ort, eine Zeit (指定地点). 确立 heißt Regeln oder Ziele fest etablieren. 定, 确定 „festlegen“, 规定 Regel, 制定 „ausarbeiten“, 认定 „überzeugt sein“."
+    },
+    {
+      "words": [
+        "许可|xu3 ke3",
+        "让|rang4",
+        "允许|yun3 xu3",
+        "准|zhun3"
+      ],
+      "why": "许可 ist die Erlaubnis, schriftlich, oft amtlich (得到许可). 允许 heißt „erlauben“, 让 „lassen“. 准 erlaubt oder verbietet in Regeln (不准拍照)."
+    },
+    {
+      "words": [
+        "适宜|shi4 yi2",
+        "合适|he2 shi4",
+        "适合|shi4 he2",
+        "适当|shi4 dang4",
+        "适用|shi4 yong4"
+      ],
+      "why": "适宜 heißt „geeignet, zuträglich“, schriftlich, etwa beim Wetter (适宜旅游). 合适 und 适合 sind die Alltagswörter, 适当 heißt „angemessen“, 适用 „anwendbar“."
+    },
+    {
+      "words": [
+        "来往|lai2 wang3",
+        "联系|lian2 xi4",
+        "交往|jiao1 wang3",
+        "接触|jie1 chu4"
+      ],
+      "why": "来往 heißt „miteinander zu tun haben“ (跟邻居来往). 联系 ist Kontakt per Telefon oder Brief, 交往 Umgang und Freundschaft, 接触 „in Berührung kommen“."
+    },
+    {
+      "words": [
+        "佩服|pei4 fu2",
+        "羡慕|xian4 mu4",
+        "欣赏|xin1 shang3"
+      ],
+      "why": "佩服 heißt „bewundern“ aus Respekt vor Können oder Mut (我很佩服他). 羡慕 heißt „beneiden“: Man hätte es selbst gern. 欣赏 heißt „schätzen, genießen“."
+    },
+    {
+      "words": [
+        "钟头|zhong1 tou2",
+        "小时|xiao3 shi2",
+        "时|shi2"
+      ],
+      "why": "钟头 heißt „Stunde“ als Dauer, mündlich (两个钟头). 小时 ist das gewöhnliche Wort, 时 steht schriftlich und bei Uhrzeiten."
     }
   ],
   "examples": {}

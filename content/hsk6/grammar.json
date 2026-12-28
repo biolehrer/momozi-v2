@@ -789,6 +789,531 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g160",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 417",
+      "title": "Zeitweise und wie immer: 一时, 不时, 仍旧, 依旧, 一向",
+      "summary": "Fünf Zeitwörter, die vor dem Verb oder Adjektiv stehen: 一时 (yìshí) „für einen Moment“, 不时 (bùshí) „immer wieder, ab und zu“, 仍旧 (réngjiù) und 依旧 (yījiù) „noch immer, wie früher“, 一向 (yíxiàng) „schon immer, seit jeher“. 爷爷一时没认出来。 Opa erkennt es einen Moment lang nicht.",
+      "explain": [
+        "一时 sagt, dass etwas nur kurz so ist, meist mit einer Verneinung oder mit 想不起来, 说不出来: 他一时想不起来她的名字 „ihr Name fällt ihm im Moment nicht ein“. 不时 heißt, dass etwas in kurzen Abständen immer wieder geschieht: 他不时往窗户外面看 (tā bùshí wǎng chuānghu wàimiàn kàn) „er schaut immer wieder aus dem Fenster“.",
+        "仍旧 und 依旧 sagen, dass sich etwas nicht verändert hat, obwohl Zeit vergangen ist oder man es anders erwarten würde. Beide klingen etwas schriftlicher als 还 (hái). 一向 sagt, dass etwas schon lange und immer so ist, oft eine Eigenschaft: 二奶奶一向热情 „die Großtante ist schon immer herzlich“."
+      ],
+      "patterns": [
+        {
+          "form": "一时 + (没/不) Verb",
+          "de": "einen Moment lang (nicht) …"
+        },
+        {
+          "form": "不时 + Verb",
+          "de": "immer wieder …"
+        },
+        {
+          "form": "仍旧 / 依旧 + Verb/Adjektiv",
+          "de": "noch immer …, wie früher"
+        },
+        {
+          "form": "一向 + Verb/Adjektiv",
+          "de": "schon immer …"
+        }
+      ],
+      "examples": [
+        "h6-l41-s33",
+        "h6-l41-s34",
+        "h6-l41-s35"
+      ],
+      "pitfalls": [
+        "一向 beschreibt eine Gewohnheit oder Eigenschaft über lange Zeit, nicht einen einzelnen Zeitraum: 他一向起得早 (tā yíxiàng qǐ de zǎo) „er steht schon immer früh auf“, aber nicht 我昨天一向在家. Für „die ganze Zeit“ an einem Tag sagt man 一直 (yìzhí): 我昨天一直在家 „ich war gestern die ganze Zeit zu Hause“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g170",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan)",
+      "title": "Wendung: 饮水思源",
+      "summary": "饮水思源 (yǐnshuǐsīyuán) heißt wörtlich „beim Wassertrinken an die Quelle denken“: Wer etwas Gutes hat, soll nicht vergessen, woher es kommt und wem er es verdankt. 爷爷说：这就叫饮水思源。 Opa sagt: Das nennt man „an die Quelle denken“.",
+      "explain": [
+        "Die vier Zeichen sind alte Schriftsprache: 饮 (yǐn) heißt „trinken“ wie in 饮料 (yǐnliào), 思 (sī) „denken an“ wie in 思考 (sīkǎo), 源 (yuán) „Quelle“ wie in 资源 (zīyuán).",
+        "Man sagt die Wendung über Eltern, Lehrer, frühere Generationen oder alle, die einem geholfen haben, oft nach 这就叫 … „das nennt man …“ oder als Mahnung: 做人要饮水思源 (zuòrén yào yǐnshuǐsīyuán) „man soll nie vergessen, wem man etwas verdankt“."
+      ],
+      "patterns": [
+        {
+          "form": "…，这就叫饮水思源",
+          "de": "…, das nennt man: an die Quelle denken"
+        },
+        {
+          "form": "要饮水思源",
+          "de": "man soll nicht vergessen, wem man etwas verdankt"
+        }
+      ],
+      "examples": [
+        "h6-l42-s41",
+        "h6-l42-s42"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g165",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 417",
+      "title": "Gegenüberstellung: 仍旧, 依旧, 仍然, 依然",
+      "summary": "Alle vier heißen „noch immer, nach wie vor“ und stehen vor dem Verb oder Adjektiv. Sie unterscheiden sich vor allem im Klang: 仍然 ist das gewöhnliche Wort, die anderen klingen schriftlicher, und 依旧 kann auch allein am Satzende stehen.",
+      "explain": [
+        "仍然 (réngrán) hört man im Gespräch wie in Texten; im Gespräch sagt man oft auch einfach 还 (hái). 依然 (yīrán) bedeutet dasselbe, klingt aber gehobener, wie in einem Bericht, einer Rede oder einem Lied.",
+        "仍旧 (réngjiù) und 依旧 (yījiù) (Lektion {lektion:h6-g160}) enthalten 旧 (jiù) „alt, früher“ und betonen: so wie früher. 依旧 (seltener auch 依然 und 仍旧) kann ohne Verb am Satzende stehen: 风景依旧 „die Landschaft ist wie früher“. Nach 仍然 muss dagegen immer ein Verb oder Adjektiv folgen."
+      ],
+      "patterns": [
+        {
+          "form": "仍然 + Verb/Adjektiv",
+          "de": "noch immer … (gewöhnlich)"
+        },
+        {
+          "form": "依然 / 仍旧 / 依旧 + Verb/Adjektiv",
+          "de": "noch immer … (schriftlicher)"
+        },
+        {
+          "form": "Nomen + 依旧",
+          "de": "… ist wie früher"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Nicht: 风景仍然。 Nach 仍然 folgt ein Verb oder Adjektiv: 风景仍然很美, oder kurz: 风景依旧。"
+      ],
+      "contrast": {
+        "sides": [
+          {
+            "label": "仍然",
+            "text": "Das gewöhnliche „noch immer“, im Gespräch wie im Text.",
+            "sentence": "h6-l43-s46"
+          },
+          {
+            "label": "依然",
+            "text": "Dasselbe, gehobener: in Berichten, Reden und Liedern.",
+            "sentence": "h6-l43-s47"
+          },
+          {
+            "label": "仍旧",
+            "text": "Wie 仍然, betont aber „so wie früher“; etwas schriftlicher.",
+            "sentence": "h6-l43-s48"
+          },
+          {
+            "label": "依旧",
+            "text": "Kann auch allein am Satzende stehen: … ist wie früher.",
+            "sentence": "h6-l43-s49"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Haoran steht nass im Graben und ruft, dass das Wasser im April immer noch eiskalt ist.",
+            "answer": "h6-l43-s46",
+            "wrong": [
+              "h6-l43-s47"
+            ],
+            "why": "Ein Ausruf im Gespräch: Dafür ist 仍然 das gewöhnliche Wort. 依然 klingt nach einem geschriebenen Text."
+          },
+          {
+            "situation": "Lena schreibt in ihrem Artikel, dass die Felder am Fluss trotz allem weiter bestellt werden.",
+            "answer": "h6-l43-s47",
+            "wrong": [
+              "h6-l43-s46"
+            ],
+            "why": "In einem geschriebenen Artikel passt das gehobene 依然. 仍然 ginge auch, Haorans Ausruf aber gehört ins Gespräch."
+          },
+          {
+            "situation": "Opa schaut auf Berge und Fluss und sagt mit wenigen Worten, dass sie wie früher sind, nur er ist alt geworden.",
+            "answer": "h6-l43-s49",
+            "wrong": [
+              "h6-l43-s48"
+            ],
+            "why": "Ohne Verb am Satzende steht 依旧: 山依旧. Nach 仍旧 folgt ein Verb, wie in 仍旧去地里劳动."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g169",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Qingming, 清明节",
+      "summary": "Qingming, 清明节 (Qīngmíngjié), ist der Tag des Totengedenkens. Familien fahren in ihre Heimatorte und pflegen die Gräber der Vorfahren, 扫墓 (sǎomù): Sie schneiden das Gras, häufen frische Erde auf und legen Blumen, Obst und Essen vor das Grab. Zugleich ist Frühling, und viele machen einen Ausflug ins Grüne, 踏青 (tàqīng).",
+      "explain": [
+        "Das Fest fällt auf 清明 (qīngmíng) „klar und hell“, einen der 二十四节气 (èrshísì jiéqì), der 24 Jahresabschnitte (Lektion {lektion:h5-g270}), meist auf den 4. oder 5. April; 2028 ist es Dienstag, der 4. April. Seit 2008 ist Qingming in China ein gesetzlicher Feiertag (Beschluss des Staatsrats vom 14. Dezember 2007).",
+        "Früher verbrannte man am Grab Papiergeld, 纸钱 (zhǐqián). Heute ermuntern die Behörden dazu, Blumen niederzulegen oder Bäume zu pflanzen, und bieten Gedenkseiten im Netz an (Rundschreiben vom März 2026). In den Bergen geht es auch um Waldbrände: In der örtlichen Brandschutzzeit ist Feuer im Freien verboten (Verordnung über Wald- und Graslandbrände, Artikel 27, gültig seit 1. Januar 2026).",
+        "Ein altes Gedicht, das man Du Mu, 杜牧 (Dù Mù), aus dem 9. Jahrhundert zuschreibt, beginnt mit 清明时节雨纷纷 (Qīngmíng shíjié yǔ fēnfēn) „zur Zeit von Qingming fällt dichter Regen“. An manchen Orten steckt man zu Qingming Weidenzweige an die Tür, 插柳 (chā liǔ)."
+      ],
+      "patterns": [
+        {
+          "form": "清明节 (Qīngmíngjié)",
+          "de": "Qingming, Fest des Totengedenkens"
+        },
+        {
+          "form": "扫墓 (sǎomù)",
+          "de": "die Gräber pflegen"
+        },
+        {
+          "form": "踏青 (tàqīng)",
+          "de": "Ausflug ins Grüne im Frühling"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g180",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 419",
+      "title": "Wie man etwas tut: 不禁, 赶忙, 特地, 特意, 偷偷",
+      "summary": "Fünf Wörter, die vor dem Verb stehen und sagen, wie oder warum jemand etwas tut. 不禁 (bùjīn) heißt „unwillkürlich, kann nicht anders als“, 赶忙 (gǎnmáng) „schnell, eilig“, 特地 (tèdì) und 特意 (tèyì) „eigens, extra“, 偷偷 (tōutōu) „heimlich“. 保罗特地从楼上下来。 Paul kommt eigens von oben herunter.",
+      "explain": [
+        "不禁 steht vor Reaktionen, die einfach passieren: 不禁笑了 (bùjīn xiào le) „musste lachen“, 不禁哭了 „kamen die Tränen“, 不禁想起 „musste denken an“. Im Gespräch sagt man dafür eher 忍不住 (rěn bu zhù). 赶忙 erzählt wie 连忙 (liánmáng) und 急忙 (jímáng), was jemand auf etwas hin schnell getan hat: 她赶忙跑出来 „sie kam eilig herausgelaufen“.",
+        "特地 und 特意 sagen, dass man etwas nur für diesen einen Zweck tut, oft mit einem Weg: 特地来看你 (tèdì lái kàn nǐ) „extra gekommen, um dich zu besuchen“. 偷偷 steht mit oder ohne 地 (de) vor dem Verb: 偷偷看了她一眼 (tōutōu kàn le tā yì yǎn) „schaute sie heimlich an“."
+      ],
+      "patterns": [
+        {
+          "form": "不禁 + Verb",
+          "de": "unwillkürlich, kann nicht anders als"
+        },
+        {
+          "form": "赶忙 + Verb",
+          "de": "schnell, eilig (als Reaktion)"
+        },
+        {
+          "form": "特地 / 特意 + Verb",
+          "de": "eigens, extra (für diesen Zweck)"
+        },
+        {
+          "form": "偷偷 / 偷偷地 (tōutōu de) + Verb",
+          "de": "heimlich"
+        }
+      ],
+      "examples": [
+        "h6-l46-s14",
+        "h6-l46-s15",
+        "h6-l46-s16"
+      ],
+      "pitfalls": [
+        "不禁 passt nur zu dem, was einem passiert, nicht zu einem Plan: nicht 我不禁去买了一本书 (wǒ bùjīn qù mǎi le yì běn shū), sondern 我忍不住买了一本书. Ebenso erzählt 赶忙 nur, was geschehen ist; als Bitte sagt man 快 (kuài): nicht 你赶忙来！, sondern 你快来！"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g189",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Alt werden in China, 养老",
+      "summary": "Traditionell sorgen in China die Kinder für ihre alten Eltern. Ein altes Sprichwort sagt 养儿防老 (yǎng ér fáng lǎo): Man zieht Kinder groß, um fürs Alter vorzusorgen. Bis heute verbringen die meisten Alten ihren Lebensabend, 养老 (yǎnglǎo), zu Hause, oft mit Kindern und Enkeln unter einem Dach; der Umzug ins Altersheim, 养老院 (yǎnglǎoyuàn), ist für viele Familien ein schwerer Schritt.",
+      "explain": [
+        "Auch das Gesetz zum Schutz der Rechte älterer Menschen, 老年人权益保障法 (lǎoniánrén quányì bǎozhàng fǎ), geht davon aus: Die Altersversorgung beruht auf dem Leben zu Hause (Artikel 13), und wer nicht bei seinen alten Eltern wohnt, soll sie oft besuchen oder sich bei ihnen melden (Artikel 18, gültig seit dem 1. Juli 2013). In den Zeitungen hieß das damals 常回家看看 (cháng huí jiā kànkan), „komm oft nach Hause“, nach einem bekannten Lied.",
+        "China altert schnell. Ende 2025 waren 323 Millionen Menschen 60 Jahre oder älter, 23,0 % der Bevölkerung (Statistikamt, Bericht vom 28. Februar 2026). Seit dem 1. Januar 2025 steigt das Rentenalter in fünfzehn Jahren langsam an: bei Männern von 60 auf 63, bei Frauen von 50 auf 55 oder von 55 auf 58 Jahre (Beschluss des Nationalen Volkskongresses vom 13. September 2024)."
+      ],
+      "patterns": [
+        {
+          "form": "养老 (yǎnglǎo)",
+          "de": "den Lebensabend verbringen; Altersversorgung"
+        },
+        {
+          "form": "养老院 (yǎnglǎoyuàn)",
+          "de": "Altersheim"
+        },
+        {
+          "form": "常回家看看 (cháng huí jiā kànkan)",
+          "de": "komm oft nach Hause (zu den Eltern)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g185",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 419",
+      "title": "Gegenüberstellung: 特地, 特意, 专门",
+      "summary": "Alle drei heißen oft „eigens, extra“. 特地 und 特意 erzählen, was jemand einmal für einen bestimmten Zweck tut; 专门 kann dasselbe sagen, beschreibt aber auch eine feste, dauernde Aufgabe.",
+      "explain": [
+        "特地 und 特意 (Lektion {lektion:h6-g180}) sind fast gleich und lassen sich meist tauschen. 特地 steht besonders oft bei einem Weg, den man nur für diesen Zweck macht: 特地来, 特地跑过去. 特意 betont, dass man es sich mit Bedacht für jemanden überlegt hat.",
+        "专门 (zhuānmén) sagt zusätzlich, dass etwas auf Dauer nur einer Aufgabe dient: 专门给老人看病 „ist nur für alte Menschen da“, 专门研究 „forscht speziell über“. Es kann auch als 专门的 vor einem Nomen stehen: 专门的地方 (zhuānmén de dìfang). Mit 特地 und 特意 geht beides nicht. Für „mit Absicht“ bei etwas Unangenehmem sagt man 故意 (gùyì), nicht 特意: 我不是故意的 heißt „Das war keine Absicht“."
+      ],
+      "patterns": [
+        {
+          "form": "特地 + 来 / 去 / Verb",
+          "de": "eigens (einmal, für diesen Zweck)"
+        },
+        {
+          "form": "特意 + Verb",
+          "de": "extra, mit Bedacht (für jemanden)"
+        },
+        {
+          "form": "专门 + Verb / 专门的 + Nomen",
+          "de": "eigens; speziell, nur für (auf Dauer)"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "特地",
+            "text": "Eigens, meist ein Weg nur für diesen Zweck.",
+            "sentence": "h6-l49-s37"
+          },
+          {
+            "label": "特意",
+            "text": "Extra und mit Bedacht, für jemanden überlegt.",
+            "sentence": "h6-l49-s38"
+          },
+          {
+            "label": "专门",
+            "text": "Eigens, auch: auf Dauer nur für eine Aufgabe da.",
+            "sentence": "h6-l49-s39"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Paul macht nach der Arbeit einen Umweg in den Hutong, nur um Opa zu besuchen.",
+            "answer": "h6-l49-s37",
+            "wrong": [
+              "h6-l49-s39"
+            ],
+            "why": "Ein einzelner Weg nur für diesen Besuch: Das erzählt 特地. Der Satz mit 专门 beschreibt eine feste Aufgabe."
+          },
+          {
+            "situation": "Oma weiß, was Paul gern isst, und bereitet es für ihn vor.",
+            "answer": "h6-l49-s38",
+            "wrong": [
+              "h6-l49-s39"
+            ],
+            "why": "Etwas mit Bedacht für jemanden tun: Das sagt 特意. Der Satz mit 专门 handelt von einer Ärztin mit fester Aufgabe."
+          },
+          {
+            "situation": "Paul erzählt, dass eine Ärztin im Viertel nur für alte Menschen zuständig ist.",
+            "answer": "h6-l49-s39",
+            "wrong": [
+              "h6-l49-s37"
+            ],
+            "why": "Eine dauernde Aufgabe: Das kann nur 专门 sagen. 特地 erzählt einen einzelnen Weg."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g201",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 439",
+      "title": "Ausgerechnet ich: 到 + Person + 头上 (tóu shàng) + 来了",
+      "summary": "Mit Verb + 到 + Person + 头上 (tóu shàng) + 来了 sagt man empört, dass etwas Unangenehmes ausgerechnet einen selbst trifft, oft ganz unerwartet. Wer fragt „Das Geld fehlt, und jetzt soll ich schuld sein?“, sagt: 怎么 + 怪 + 到 + 我 + 头上 (tóu shàng) + 来了？",
+      "explain": [
+        "Vor 到 steht, was einem angetan wird: 怪 (guài) „die Schuld geben“, 骗 (piàn) „betrügen“, 偷 (tōu) „stehlen“, 算 (suàn) „anrechnen“. Nach 到 steht die Person, die es trifft, meist 我 oder 自己, aber auch andere, etwa ein Polizist, den ausgerechnet ein Dieb bestiehlt. 头上 (tóu shàng) heißt hier nicht „auf dem Kopf“.",
+        "Oft stehen 怎么 (zěnme) davor, wenn man empört fragt, oder 竟然 (jìngrán) und 居然 (jūrán) „tatsächlich, ausgerechnet“, wenn man staunt. Die Beispiele unten zeigen beides."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 到 + Person + 头上 (tóu shàng) + 来了",
+          "de": "trifft ausgerechnet …"
+        },
+        {
+          "form": "怎么 + 怪 + 到 + 我 + 头上 (tóu shàng) + 来了？",
+          "de": "Wieso soll ausgerechnet ich schuld sein?"
+        }
+      ],
+      "examples": [
+        "h6-l51-s13",
+        "h6-l51-s17",
+        "h6-l51-s18"
+      ],
+      "pitfalls": [
+        "Nach 到 steht der, den es trifft, nicht der Täter: 他 + 骗 + 到 + 我 + 头上 (tóu shàng) + 来了 heißt „jetzt betrügt er sogar mich“, nicht „ich betrüge ihn“. Für Erfreuliches passt die Form nicht, sie klingt immer nach Ärger."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g200",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 441",
+      "title": "Na warte: 好你个 (hǎo nǐ ge) …",
+      "summary": "Mit 好你个 (hǎo nǐ ge) + Name oder Bezeichnung ruft man aus, wenn man herausfindet, was jemand getan hat: halb empört, halb überrascht, unter Freunden auch im Scherz. 好你个小偷儿，原来是你！ (hǎo nǐ ge xiǎotōur yuánlái shì nǐ) Na warte, du Dieb, du warst das also!",
+      "explain": [
+        "Nach 好你个 (hǎo nǐ ge) steht ein Name, etwa 好你个浩然 (hǎo nǐ ge Hàorán), oder ein Wort für die Person: 好你个小偷儿 (hǎo nǐ ge xiǎotōur), 好你个骗子 (hǎo nǐ ge piànzi). Danach sagt man meist, was man entdeckt hat, oft mit 原来 (yuánlái) „also, wie sich zeigt“: 好你个小王，原来是你吃了我的蛋糕！",
+        "Gemeint ist immer der, den man anspricht, auch wenn er gar nicht da ist, etwa vor einem Video. Unter Freunden klingt es neckend, gegenüber einem Täter wütend."
+      ],
+      "patterns": [
+        {
+          "form": "好你个 (hǎo nǐ ge) + Name / Person，…",
+          "de": "Na warte, … ! (empört oder neckend)"
+        },
+        {
+          "form": "好你个 (hǎo nǐ ge) + Person，原来是你 …！",
+          "de": "Du warst das also!"
+        }
+      ],
+      "examples": [
+        "h6-l52-s10",
+        "h6-l52-s12"
+      ],
+      "pitfalls": [
+        "Die Form ist sehr umgangssprachlich und wird nicht für Ältere oder Fremde gebraucht, die man respektvoll anspricht. 好 (hǎo) heißt hier nicht „gut“, und 个 (ge) steht ohne Zahl davor."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g209",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Schlichtung im Wohnviertel, 人民调解 (rénmín tiáojiě)",
+      "summary": "Streit unter Nachbarn landet in China selten zuerst vor Gericht. Erste Anlaufstelle ist oft das Schlichtungskomitee des Wohnviertels: Leute aus der Nachbarschaft setzen sich mit beiden Seiten an einen Tisch. Diese Volksschlichtung heißt 人民调解 (rénmín tiáojiě).",
+      "explain": [
+        "Seit dem 1. Januar 2011 regelt sie ein eigenes Gesetz, das 人民调解法 (rénmín tiáojiě fǎ). Die Komitees gehören zu den Einwohner- und Dorfkomitees und haben drei bis neun Mitglieder (Artikel 8). Die Schlichtung ist freiwillig und kostet nichts (Artikel 3 und 4). Die Schlichter entscheiden nicht, sie sollen überzeugen und zureden, bis beide Seiten sich selbst einigen (Artikel 2); der Weg zum Gericht bleibt offen.",
+        "Einigen sich beide Seiten, wird das schriftlich festgehalten und bindet sie (Artikel 31). Wer sichergehen will, kann die Einigung binnen 30 Tagen von einem Gericht bestätigen lassen (Artikel 33). Dahinter steht ein alter Gedanke aus den Gesprächen des Konfuzius, 论语 (Lúnyǔ): 和为贵 (hé wéi guì) „Eintracht ist das Kostbarste“."
+      ],
+      "patterns": [
+        {
+          "form": "调解 (tiáojiě)",
+          "de": "schlichten, vermitteln"
+        },
+        {
+          "form": "居委会 (jūwěihuì)",
+          "de": "Einwohnerkomitee des Wohnviertels"
+        },
+        {
+          "form": "和为贵 (hé wéi guì)",
+          "de": "Eintracht ist das Kostbarste"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g220",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 459",
+      "title": "Damit: …，以便 …",
+      "summary": "以便 (yǐbiàn) verbindet zwei Satzteile: Vorn steht, was man tut, hinter 以便 steht, wozu: damit etwas danach leichter oder überhaupt möglich ist. Es klingt schriftlich und steht gern in Bitten, Hinweisen und Berichten. 请留下您的电话，以便我们联系您。 Bitte hinterlassen Sie Ihre Telefonnummer, damit wir Sie erreichen können.",
+      "explain": [
+        "以便 steht am Anfang des zweiten Satzteils, nach dem Komma. Danach kommt, was durch das Erste möglich werden soll: 以便联系 (yǐbiàn liánxì) „damit man Kontakt aufnehmen kann“, 以便以后再看 (yǐbiàn yǐhòu zài kàn) „damit man es später noch einmal ansehen kann“. Oft hat der zweite Teil eine andere Person als Subjekt: 我把钥匙放在门口，以便你回来的时候拿。",
+        "Im Gespräch sagt man dafür meist 好 (hǎo) oder setzt den Zweck mit 为了 (wèile) nach vorn: 你把电话写下来，好联系 (nǐ bǎ diànhuà xiě xiàlai hǎo liánxì) „schreib die Nummer auf, dann können wir uns melden“; 为了联系方便，请留下电话。 以便 passt besser zu Aushängen, Briefen und Ansagen."
+      ],
+      "patterns": [
+        {
+          "form": "A，以便 B",
+          "de": "A tun, damit B (leichter) möglich ist"
+        },
+        {
+          "form": "请 …，以便 …",
+          "de": "bitte …, damit …"
+        },
+        {
+          "form": "为了 B，A",
+          "de": "um B zu …, A tun (Zweck vorn)"
+        }
+      ],
+      "examples": [
+        "h6-l56-s21",
+        "h6-l56-s22",
+        "h6-l56-s23"
+      ],
+      "pitfalls": [
+        "以便 steht nicht am Satzanfang: nicht 以便联系，请留下电话, sondern 请留下电话，以便联系. Wer den Zweck nach vorn stellen will, nimmt 为了: 为了联系方便，请留下电话。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g229",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Ältere im digitalen Alltag (银发族)",
+      "summary": "Ältere Menschen heißen in China gern 银发族 (yínfàzú) „die Silberhaarigen“. Wer heute ohne Smartphone lebt, hat es schwer: Bezahlen, Arzttermine, Bus und Taxi, vieles geht über das Handy. Trotzdem sind viele Ältere längst online, und immer mehr probieren auch künstliche Intelligenz aus.",
+      "explain": [
+        "Im November 2020 hat der Staatsrat einen Plan beschlossen, wie man den Älteren im digitalen Alltag hilft (国办发〔2020〕45号, vom 15. November, veröffentlicht am 24. November). Darin steht unter anderem: Niemand darf Bargeld ablehnen; Krankenhäuser behalten Schalter, an denen Menschen bei Anmeldung und Bezahlung helfen; und Apps sollen eine einfache Fassung mit großer Schrift und Sprache bekommen.",
+        "Diese Fassung heißt in vielen Apps 长辈模式 (zhǎngbèi móshì) „Modus für die Älteren“ oder 关怀模式 (guānhuái móshì) „Fürsorge-Modus“. Für die Kluft zwischen Jung und Alt gibt es ein eigenes Wort: 数字鸿沟 (shùzì hónggōu) „digitaler Graben“. Ende 2025 hatten 30,9 Millionen Menschen ab 60 schon künstliche Intelligenz benutzt, 9,4 Millionen mehr als ein halbes Jahr davor (CNNIC, 57. Bericht zur Internetentwicklung, Februar 2026). Wie Lena und Xinyi bringen in vielen Wohnvierteln Freiwillige, Enkel und Nachbarn den Älteren das Handy bei."
+      ],
+      "patterns": [
+        {
+          "form": "银发族 (yínfàzú)",
+          "de": "die Älteren, „die Silberhaarigen“"
+        },
+        {
+          "form": "长辈模式 (zhǎngbèi móshì)",
+          "de": "Modus für Ältere: große Schrift, einfache Bedienung"
+        },
+        {
+          "form": "数字鸿沟 (shùzì hónggōu)",
+          "de": "digitale Kluft"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g230",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan)",
+      "title": "Lieber … als …: 与其 …，不如 …",
+      "summary": "与其 A，不如 B (yǔqí A, bùrú B) wägt zwei Möglichkeiten ab und entscheidet sich für die zweite: Statt A ist B besser. 与其自己想半天，不如问问人工智能。 Statt selbst lange zu grübeln, frag lieber die KI.",
+      "explain": [
+        "与其 (yǔqí) steht vor der Möglichkeit, die man verwirft, 不如 (bùrú) vor der, die man vorzieht. Beide Teile sind meist Verben oder kurze Sätze: 与其坐车，不如走路 (yǔqí zuò chē, bùrú zǒulù) „statt mit dem Bus zu fahren, lieber zu Fuß gehen“. Mit 还不如 (hái bùrú) klingt der zweite Teil noch etwas stärker: Das wäre sogar besser.",
+        "不如 kennt man schon als „nicht so gut wie“: 我的汉语不如他 (wǒ de Hànyǔ bùrú tā) „mein Chinesisch ist nicht so gut wie seins“. In 与其 … 不如 … steckt dasselbe: A ist nicht so gut wie B. Das Muster klingt etwas überlegt und steht im Gespräch gern bei Ratschlägen."
+      ],
+      "patterns": [
+        {
+          "form": "与其 A，不如 B",
+          "de": "statt A lieber B"
+        },
+        {
+          "form": "与其 A，还不如 (hái bùrú) B",
+          "de": "statt A wäre B sogar besser"
+        }
+      ],
+      "examples": [
+        "h6-l58-s19",
+        "h6-l58-s21",
+        "h6-l58-s22"
+      ],
+      "pitfalls": [
+        "Das Bessere steht immer hinten nach 不如, nicht nach 与其: 与其在家等，不如去看看 (yǔqí zài jiā děng bùrú qù kànkan) heißt „statt zu Hause zu warten, lieber hingehen und nachsehen“. Wer die Teile vertauscht, sagt das Gegenteil."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

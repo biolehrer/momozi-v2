@@ -100,7 +100,7 @@
       "part": "宀",
       "place": "oben",
       "note": "Ein Dach über dem Zeichen: 家 „Zuhause“, 室 „Raum“.",
-      "alsoIn": ["管"]
+      "alsoIn": ["管", "稼"]
     },
     {
       "part": "女",
@@ -115,7 +115,7 @@
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神", "别", "源"],
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神", "别", "源", "种"],
       "noMeaning": ["四"]
     },
     {
@@ -126,7 +126,7 @@
     },
     {
       "part": "木",
-      "alsoIn": ["箱", "和", "香", "愁"],
+      "alsoIn": ["箱", "和", "香", "愁", "稼", "种", "秋", "科"],
       "noMeaning": ["来"]
     },
     {
@@ -141,7 +141,7 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快", "除", "灯", "则", "愁", "念", "顶", "顺", "领"],
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快", "除", "灯", "则", "愁", "念", "顶", "顺", "领", "秋"],
       "noMeaning": ["花"]
     },
     {
@@ -159,13 +159,13 @@
       "fullPinyin": "huo3",
       "place": "unten",
       "note": "Vier Punkte unten: eine Form von 火 „Feuer“. 然 (rán) bedeutete zuerst „brennen“.",
-      "alsoIn": ["灯", "愁"]
+      "alsoIn": ["灯", "愁", "秋"]
     },
     {
       "part": "口",
       "place": "links",
       "note": "Als Baustein meist klein und links. Zeichen damit haben oft mit Mund und Sprechen zu tun: 叫 „rufen“, 吗 am Ende einer Frage, 咱们 „wir“.",
-      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神", "别", "源"]
+      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神", "别", "源", "种"]
     },
     {
       "part": "扌",
@@ -300,7 +300,7 @@
       "part": "火",
       "place": "links",
       "note": "Als Zeichen heißt 火 (huǒ) „Feuer“, wie in 火车. Links im Zeichen wird es schmaler: 灯 (dēng) „Lampe“ war früher ein Licht mit offener Flamme.",
-      "alsoIn": ["愁"]
+      "alsoIn": ["愁", "秋"]
     },
     {
       "part": "耳",

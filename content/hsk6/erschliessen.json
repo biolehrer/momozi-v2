@@ -312,6 +312,195 @@
         "专家|zhuan1 jia1",
         "国家|guo2 jia1"
       ]
+    },
+    "后代|hou4 dai4": {
+      "wrong": [
+        "后来|hou4 lai2",
+        "时代|shi2 dai4",
+        "代表|dai4 biao3"
+      ]
+    },
+    "种地|zhong4 di4": {
+      "wrong": [
+        "种类|zhong3 lei4",
+        "地球|di4 qiu2",
+        "地铁|di4 tie3"
+      ]
+    },
+    "农产品|nong2 chan3 pin3": {
+      "wrong": [
+        "农民|nong2 min2",
+        "商品|shang1 pin3",
+        "用品|yong4 pin3"
+      ]
+    },
+    "清晨|qing1 chen2": {
+      "wrong": [
+        "清楚|qing1 chu5",
+        "晚上|wan3 shang5",
+        "下午|xia4 wu3"
+      ]
+    },
+    "丰收|feng1 shou1": {
+      "wrong": [
+        "丰富|feng1 fu4",
+        "收入|shou1 ru4",
+        "收拾|shou1 shi5"
+      ]
+    },
+    "山顶|shan1 ding3": {
+      "wrong": [
+        "山区|shan1 qu1",
+        "地铁|di4 tie3",
+        "收入|shou1 ru4"
+      ]
+    },
+    "急救|ji2 jiu4": {
+      "wrong": [
+        "急忙|ji2 mang2",
+        "救护车|jiu4 hu4 che1",
+        "着急|zhao2 ji2"
+      ]
+    },
+    "伤口|shang1 kou3": {
+      "wrong": [
+        "受伤|shou4 shang1",
+        "伤心|shang1 xin1",
+        "口袋|kou3 dai5"
+      ]
+    },
+    "血压|xue4 ya1": {
+      "wrong": [
+        "压力|ya1 li4",
+        "血|xie3",
+        "体温|ti3 wen1"
+      ]
+    },
+    "儿科|er2 ke1": {
+      "wrong": [
+        "儿子|er2 zi5",
+        "外科|wai4 ke1",
+        "科学|ke1 xue2"
+      ]
+    },
+    "养老院|yang3 lao3 yuan4": {
+      "wrong": [
+        "院子|yuan4 zi5",
+        "学院|xue2 yuan4",
+        "法院|fa3 yuan4"
+      ]
+    },
+    "近视|jin4 shi4": {
+      "wrong": [
+        "电视|dian4 shi4",
+        "附近|fu4 jin4",
+        "重视|zhong4 shi4"
+      ]
+    },
+    "肥胖|fei2 pang4": {
+      "wrong": [
+        "减肥|jian3 fei2",
+        "瘦|shou4",
+        "健康|jian4 kang1"
+      ]
+    },
+    "小偷儿|xiao3 tou1 r5": {
+      "wrong": [
+        "小孩儿|xiao3 hai2 r5",
+        "偷偷|tou1 tou1",
+        "小伙子|xiao3 huo3 zi5"
+      ]
+    },
+    "实话|shi2 hua4": {
+      "wrong": [
+        "实在|shi2 zai4",
+        "笑话|xiao4 hua5",
+        "电话|dian4 hua4"
+      ]
+    },
+    "认错|ren4 cuo4": {
+      "wrong": [
+        "认识|ren4 shi5",
+        "错过|cuo4 guo4",
+        "认真|ren4 zhen1"
+      ]
+    },
+    "骗子|pian4 zi5": {
+      "wrong": [
+        "骗|pian4",
+        "鼻子|bi2 zi5",
+        "被子|bei4 zi5"
+      ]
+    },
+    "打架|da3 jia4": {
+      "wrong": [
+        "打扮|da3 ban5",
+        "书架|shu1 jia4",
+        "打折|da3 zhe2"
+      ]
+    },
+    "修复|xiu1 fu4": {
+      "wrong": [
+        "复习|fu4 xi2",
+        "修改|xiu1 gai3",
+        "复杂|fu4 za2"
+      ]
+    },
+    "违规|wei2 gui1": {
+      "wrong": [
+        "规律|gui1 lv4",
+        "规模|gui1 mo2",
+        "规定|gui1 ding4"
+      ]
+    },
+    "国产|guo2 chan3": {
+      "wrong": [
+        "产品|chan3 pin3",
+        "国际|guo2 ji4",
+        "生产|sheng1 chan3"
+      ]
+    },
+    "联网|lian2 wang3": {
+      "wrong": [
+        "联系|lian2 xi4",
+        "网球|wang3 qiu2",
+        "网页|wang3 ye4"
+      ]
+    },
+    "实时|shi2 shi2": {
+      "wrong": [
+        "实际|shi2 ji4",
+        "及时|ji2 shi2",
+        "时间|shi2 jian1"
+      ]
+    },
+    "多媒体|duo1 mei2 ti3": {
+      "wrong": [
+        "媒体|mei2 ti3",
+        "多数|duo1 shu4",
+        "体育|ti3 yu4"
+      ]
+    },
+    "飞速|fei1 su4": {
+      "wrong": [
+        "飞机|fei1 ji1",
+        "速度|su4 du4",
+        "起飞|qi3 fei1"
+      ]
+    },
+    "数字化|shu4 zi4 hua4": {
+      "wrong": [
+        "数字|shu4 zi4",
+        "变化|bian4 hua4",
+        "数学|shu4 xue2"
+      ]
+    },
+    "钟头|zhong1 tou2": {
+      "wrong": [
+        "闹钟|nao4 zhong1",
+        "头发|tou2 fa5",
+        "分钟|fen1 zhong1"
+      ]
     }
   }
 }
