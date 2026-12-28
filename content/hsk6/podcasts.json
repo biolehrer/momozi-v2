@@ -4150,6 +4150,1436 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc04",
+      "title": "Zwei Neujahre",
+      "scene": "Haoran ist aus Harbin per Video dabei, Lena ist Gast bei Xinyi. Alle erzählen vom Neujahrsfest.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc04-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。今天是一期特别的节目。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "一|yi1",
+            "期|qi1",
+            "特别|te4 bie2",
+            "的|de5",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 . jin1 tian1/shi4/yi4/qi1/te4 bie2/de5/jie2 mu4 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi. Heute gibt es eine besondere Folge.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi. Heute ist eine besondere Folge."
+        },
+        {
+          "id": "h6-pc04-02",
+          "who": "haoran",
+          "zh": "我是浩然。特别在哪儿呢？我不在北京，我在哈尔滨，跟大家视频。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "特别|te4 bie2",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "呢|ne5",
+            "我|wo3",
+            "不|bu4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "我|wo3",
+            "在|zai4",
+            "哈尔滨|ha1 er3 bin1",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "视频|shi4 pin2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . te4 bie2/zai4/na3 r5/ne5 ? wo3/bu2/zai4/bei3 jing1 , wo3/zai4/ha1 er3 bin1 , gen1/da4 jia1/shi4 pin2 .",
+          "de": "Ich bin Haoran. Was daran besonders ist? Ich bin nicht in Peking, sondern in Harbin und per Video dabei.",
+          "lit": "Ich bin Haoran. Wo ist das Besondere? Ich bin nicht in Peking, ich bin in Harbin und mache mit allen Video."
+        },
+        {
+          "id": "h6-pc04-03",
+          "who": "xinyi",
+          "zh": "而且今天还有一位嘉宾：丽娜。她今年的除夕是在浩然家过的。",
+          "words": [
+            "而且|er2 qie3",
+            "今天|jin1 tian1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "嘉宾|jia1 bin1",
+            "丽娜|li4 na4",
+            "她|ta1",
+            "今年|jin1 nian2",
+            "的|de5",
+            "除夕|chu2 xi1",
+            "是|shi4",
+            "在|zai4",
+            "浩然|hao4 ran2",
+            "家|jia1",
+            "过|guo4",
+            "的|de5"
+          ],
+          "spoken": "er2 qie3/jin1 tian1/hai2/you3/yi2/wei4/jia1 bin1 : li4 na4 . ta1/jin1 nian2/de5/chu2 xi1/shi4/zai4/hao4 ran2/jia1/guo4/de5 .",
+          "de": "Und heute haben wir auch einen Gast: Lena. Sie hat den Neujahrsabend dieses Jahr bei Haorans Familie verbracht.",
+          "lit": "Außerdem gibt es heute noch einen Gast: Lena. Den Neujahrsabend dieses Jahres hat sie bei Haoran zu Hause verbracht."
+        },
+        {
+          "id": "h6-pc04-04",
+          "who": "lena",
+          "zh": "大家好！浩然去了晓雨家，我去了浩然家，我们好像换了一下。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "浩然|hao4 ran2",
+            "去|qu4",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "家|jia1",
+            "我|wo3",
+            "去|qu4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "家|jia1",
+            "我们|wo3 men5",
+            "好像|hao3 xiang4",
+            "换|huan4",
+            "了|le5",
+            "一下|yi2 xia4"
+          ],
+          "spoken": "da4 jia1/hao3 ! hao4 ran2/qu4/le5/xiao2 yu3/jia1 , wo3/qu4/le5/hao4 ran2/jia1 , wo3 men5/hao3 xiang4/huan4/le5/yi2 xia4 .",
+          "de": "Hallo zusammen! Haoran war bei Xiaoyus Familie und ich bei Haorans, als hätten wir getauscht.",
+          "lit": "Hallo alle! Haoran ist zu Xiaoyu nach Hause gegangen, ich zu Haoran nach Hause, wir haben wohl einmal getauscht."
+        },
+        {
+          "id": "h6-pc04-05",
+          "who": "haoran",
+          "zh": "是啊。那我先说哈尔滨。除夕晚上，晓雨家两边的亲属一起在饭店吃年夜饭，一共二十三个人。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "那|na4",
+            "我|wo3",
+            "先|xian1",
+            "说|shuo1",
+            "哈尔滨|ha1 er3 bin1",
+            "除夕|chu2 xi1",
+            "晚上|wan3 shang5",
+            "晓雨|xiao3 yu3",
+            "家|jia1",
+            "两|liang3",
+            "边|bian1",
+            "的|de5",
+            "亲属|qin1 shu3",
+            "一起|yi4 qi3",
+            "在|zai4",
+            "饭店|fan4 dian4",
+            "吃|chi1",
+            "年夜饭|nian2 ye4 fan4",
+            "一共|yi2 gong4",
+            "二|er4",
+            "十|shi2",
+            "三|san1",
+            "个人|ge4 ren2"
+          ],
+          "spoken": "shi4/a5 . na4/wo3/xian1/shuo1/ha1 er3 bin1 . chu2 xi1/wan3 shang5 , xiao2 yu3/jia1/liang3/bian1/de5/qin1 shu3/yi4 qi3/zai4/fan4 dian4/chi1/nian2 ye4 fan4 , yi2 gong4/er4/shi2/san1/ge4 ren2 .",
+          "de": "Genau. Dann fange ich mit Harbin an. Am Neujahrsabend haben die Verwandten von beiden Seiten von Xiaoyus Familie zusammen im Restaurant gegessen, dreiundzwanzig Leute.",
+          "lit": "Ja. Dann spreche ich zuerst über Harbin. Am Neujahrsabend haben die Verwandten beider Seiten von Xiaoyus Familie zusammen im Restaurant das Neujahrsessen gegessen, insgesamt dreiundzwanzig Menschen."
+        },
+        {
+          "id": "h6-pc04-06",
+          "who": "xinyi",
+          "zh": "二十三个！他们你都是第一次见吧？",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "三|san1",
+            "个|ge4",
+            "他们|ta1 men5",
+            "你|ni3",
+            "都|dou1",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "见|jian4",
+            "吧|ba5"
+          ],
+          "spoken": "er4/shi2/san1/ge5 ! ta1 men5/ni3/dou1/shi4/di4/yi1/ci4/jian4/ba5 ?",
+          "de": "Dreiundzwanzig! Die hast du doch alle zum ersten Mal gesehen, oder?",
+          "lit": "Dreiundzwanzig! Die hast du alle zum ersten Mal gesehen, oder?"
+        },
+        {
+          "id": "h6-pc04-07",
+          "who": "haoran",
+          "zh": "对，所以晓雨在我手机里写了一张表，谁是姑姑，谁是大姨、二姨，都写在上面。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "晓雨|xiao3 yu3",
+            "在|zai4",
+            "我|wo3",
+            "手机|shou3 ji1",
+            "里|li3",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "表|biao3",
+            "谁|shei2",
+            "是|shi4",
+            "姑姑|gu1 gu5",
+            "谁|shei2",
+            "是|shi4",
+            "大|da4",
+            "姨|yi2",
+            "二|er4",
+            "姨|yi2",
+            "都|dou1",
+            "写|xie3",
+            "在|zai4",
+            "上面|shang4 mian4"
+          ],
+          "spoken": "dui4 , suo2 yi2/xiao2 yu3/zai4/wo2/shou3 ji1/li5/xie3/le5/yi4/zhang1/biao3 , shei2/shi4/gu1 gu5 , shei2/shi4/da4/yi2 , er4/yi2 , dou1/xie3/zai4/shang4 mian5 .",
+          "de": "Ja, deshalb hat Xiaoyu mir eine Liste ins Handy geschrieben: wer die Tante väterlicherseits ist, wer die älteste und wer die zweite Tante mütterlicherseits, alles steht drauf.",
+          "lit": "Ja, darum hat Xiaoyu in mein Handy eine Liste geschrieben, wer die Tante ist, wer erste und zweite Tante mütterlicherseits ist, alles steht darauf."
+        },
+        {
+          "id": "h6-pc04-08",
+          "who": "xinyi",
+          "zh": "我听晓雨说，你在松花江边把二姨的老公叫成了爷爷？",
+          "words": [
+            "我|wo3",
+            "听|ting1",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "你|ni3",
+            "在|zai4",
+            "松花江|song1 hua1 jiang1",
+            "边|bian1",
+            "把|ba3",
+            "二|er4",
+            "姨|yi2",
+            "的|de5",
+            "老公|lao3 gong1",
+            "叫|jiao4",
+            "成|cheng2",
+            "了|le5",
+            "爷爷|ye2 ye5"
+          ],
+          "spoken": "wo3/ting1/xiao2 yu3/shuo1 , ni3/zai4/song1 hua1 jiang1/bian1/ba3/er4/yi2/de5/lao3 gong1/jiao4/cheng2/le5/ye2 ye5 ?",
+          "de": "Xiaoyu hat mir erzählt, dass du am Songhua-Fluss den Mann der zweiten Tante mit „Opa“ angesprochen hast?",
+          "lit": "Ich habe Xiaoyu sagen hören, du hast am Ufer des Songhua-Flusses den Mann der zweiten Tante als Opa angesprochen?"
+        },
+        {
+          "id": "h6-pc04-09",
+          "who": "haoran",
+          "zh": "那天零下三十度，他头发上都是冰，我的两个手机也都没电了！我们还是说别的吧。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "零下|ling2 xia4",
+            "三|san1",
+            "十|shi2",
+            "度|du4",
+            "他|ta1",
+            "头发|tou2 fa5",
+            "上|shang4",
+            "都|dou1",
+            "是|shi4",
+            "冰|bing1",
+            "我|wo3",
+            "的|de5",
+            "两|liang3",
+            "个|ge4",
+            "手机|shou3 ji1",
+            "也|ye3",
+            "都|dou1",
+            "没|mei2",
+            "电|dian4",
+            "了|le5",
+            "我们|wo3 men5",
+            "还是|hai2 shi5",
+            "说|shuo1",
+            "别的|bie2 de5",
+            "吧|ba5"
+          ],
+          "spoken": "na4/tian1/ling2 xia4/san1/shi2/du4 , ta1/tou2 fa5/shang4/dou1/shi4/bing1 , wo3/de5/liang3/ge5/shou3 ji1/ye3/dou1/mei2/dian4/le5 ! wo3 men5/hai2 shi5/shuo1/bie2 de5/ba5 .",
+          "de": "An dem Tag waren es minus dreißig Grad, sein Haar war voller Eis, und meine beiden Handys waren leer! Reden wir lieber über etwas anderes.",
+          "lit": "An dem Tag waren es minus dreißig Grad, auf seinen Haaren war überall Eis, meine zwei Handys hatten auch beide keinen Strom! Lasst uns doch über anderes sprechen."
+        },
+        {
+          "id": "h6-pc04-10",
+          "who": "xinyi",
+          "zh": "好吧。对于第一次去对象家过年的人，你有什么建议？",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "对于|dui4 yu2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "去|qu4",
+            "对象|dui4 xiang4",
+            "家|jia1",
+            "过年|guo4 nian2",
+            "的|de5",
+            "人|ren2",
+            "你|ni3",
+            "有|you3",
+            "什么|shen2 me5",
+            "建议|jian4 yi4"
+          ],
+          "spoken": "hao3/ba5 . dui4 yu2/di4/yi1/ci4/qu4/dui4 xiang4/jia1/guo4 nian2/de5/ren2 , ni2/you3/shen2 me5/jian4 yi4 ?",
+          "de": "Na gut. Was rätst du jemandem, der zum ersten Mal bei der Familie seiner Partnerin oder seines Partners Neujahr feiert?",
+          "lit": "Gut. Für Menschen, die zum ersten Mal zur Familie des Partners gehen, um Neujahr zu feiern, was hast du für Vorschläge?"
+        },
+        {
+          "id": "h6-pc04-11",
+          "who": "haoran",
+          "zh": "第一，规矩要懂。长辈不动筷子，别人不能先吃；干杯的时候，你的杯子要比长辈的低一点儿。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "规矩|gui1 ju5",
+            "要|yao4",
+            "懂|dong3",
+            "长辈|zhang3 bei4",
+            "不|bu4",
+            "动|dong4",
+            "筷子|kuai4 zi5",
+            "别人|bie2 ren2",
+            "不|bu4",
+            "能|neng2",
+            "先|xian1",
+            "吃|chi1",
+            "干杯|gan1 bei1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "你|ni3",
+            "的|de5",
+            "杯子|bei1 zi5",
+            "要|yao4",
+            "比|bi3",
+            "长辈|zhang3 bei4",
+            "的|de5",
+            "低|di1",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "di4/yi1 , gui1 ju5/yao4/dong3 . zhang3 bei4/bu2/dong4/kuai4 zi5 , bie2 ren2/bu4/neng2/xian1/chi1 ; gan1 bei1/de5/shi2 hou5 , ni3/de5/bei1 zi5/yao4/bi2/zhang3 bei4/de5/di1/yi4 dian3 r5 .",
+          "de": "Erstens: die Regeln kennen. Solange die Älteren nicht zu den Stäbchen greifen, isst niemand; beim Anstoßen hältst du dein Glas etwas tiefer als die Älteren.",
+          "lit": "Erstens, die Regeln muss man verstehen. Solange die Älteren die Stäbchen nicht bewegen, dürfen andere nicht zuerst essen; beim Anstoßen muss dein Glas etwas niedriger sein als das der Älteren."
+        },
+        {
+          "id": "h6-pc04-12",
+          "who": "haoran",
+          "zh": "第二，红包要准备够。我两天一共发了二十多个，东一个红包，西一个红包。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "红包|hong2 bao1",
+            "要|yao4",
+            "准备|zhun3 bei4",
+            "够|gou4",
+            "我|wo3",
+            "两|liang3",
+            "天|tian1",
+            "一共|yi2 gong4",
+            "发|fa1",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "个|ge4",
+            "东|dong1",
+            "一|yi1",
+            "个|ge4",
+            "红包|hong2 bao1",
+            "西|xi1",
+            "一|yi1",
+            "个|ge4",
+            "红包|hong2 bao1"
+          ],
+          "spoken": "di4/er4 , hong2 bao1/yao4/zhun3 bei4/gou4 . wo2/liang3/tian1/yi2 gong4/fa1/le5/er4/shi2/duo1/ge5 , dong1/yi2/ge5/hong2 bao1 , xi1/yi2/ge5/hong2 bao1 .",
+          "de": "Zweitens: genug rote Umschläge vorbereiten. Ich habe in zwei Tagen über zwanzig verteilt, hier einen, da einen.",
+          "lit": "Zweitens, rote Umschläge muss man genug vorbereiten. Ich habe in zwei Tagen insgesamt über zwanzig verteilt, hier ein roter Umschlag, dort ein roter Umschlag."
+        },
+        {
+          "id": "h6-pc04-13",
+          "who": "lena",
+          "zh": "第三，要会喝酒吧？东北人都很好客。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "要|yao4",
+            "会|hui4",
+            "喝|he1",
+            "酒|jiu3",
+            "吧|ba5",
+            "东北|dong1 bei3",
+            "人|ren2",
+            "都|dou1",
+            "很|hen3",
+            "好客|hao4 ke4"
+          ],
+          "spoken": "di4/san1 , yao4/hui4/he1/jiu3/ba5 ? dong1 bei3/ren2/dou1/hen3/hao4 ke4 .",
+          "de": "Drittens: trinkfest sein, oder? Die Leute im Nordosten sind doch alle sehr gastfreundlich.",
+          "lit": "Drittens, man muss trinken können, oder? Die Leute aus dem Nordosten sind alle sehr gastfreundlich."
+        },
+        {
+          "id": "h6-pc04-14",
+          "who": "haoran",
+          "zh": "本来是这样。可是我妈妈在视频里让我少喝一点儿，大伙儿就不再给我倒酒了。",
+          "words": [
+            "本来|ben3 lai2",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "在|zai4",
+            "视频|shi4 pin2",
+            "里|li3",
+            "让|rang4",
+            "我|wo3",
+            "少|shao3",
+            "喝|he1",
+            "一点儿|yi4 dian3 r5",
+            "大伙儿|da4 huo3 r5",
+            "就|jiu4",
+            "不|bu4",
+            "再|zai4",
+            "给|gei3",
+            "我|wo3",
+            "倒|dao4",
+            "酒|jiu3",
+            "了|le5"
+          ],
+          "spoken": "ben3 lai2/shi4/zhe4 yang4 . ke3 shi4/wo3/ma1 ma5/zai4/shi4 pin2/li3/rang4/wo2/shao3/he1/yi4 dian3 r5 , da4 huo3 r5/jiu4/bu2/zai4/gei2/wo3/dao4/jiu3/le5 .",
+          "de": "Eigentlich schon. Aber meine Mutter hat mir im Video gesagt, ich solle weniger trinken, und da hat mir keiner mehr nachgeschenkt.",
+          "lit": "Eigentlich ist es so. Aber meine Mama hat mich im Video weniger trinken lassen, da haben alle mir keinen Schnaps mehr eingeschenkt."
+        },
+        {
+          "id": "h6-pc04-15",
+          "who": "xinyi",
+          "zh": "丽娜，你呢？在北京的四合院里过年，有什么特别的？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "呢|ne5",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "四合院|si4 he2 yuan4",
+            "里|li3",
+            "过年|guo4 nian2",
+            "有|you3",
+            "什么|shen2 me5",
+            "特别|te4 bie2",
+            "的|de5"
+          ],
+          "spoken": "li4 na4 , ni3/ne5 ? zai4/bei3 jing1/de5/si4 he2 yuan4/li3/guo4 nian2 , you3/shen2 me5/te4 bie2/de5 ?",
+          "de": "Lena, und du? Was war besonders daran, im Hofhaus in Peking Neujahr zu feiern?",
+          "lit": "Lena, und du? Im Pekinger Hofhaus Neujahr feiern, was gab es Besonderes?"
+        },
+        {
+          "id": "h6-pc04-16",
+          "who": "lena",
+          "zh": "最特别的是饺子。浩然的姥姥给我示范了两遍，我一个人包了五十多个。",
+          "words": [
+            "最|zui4",
+            "特别|te4 bie2",
+            "的|de5",
+            "是|shi4",
+            "饺子|jiao3 zi5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "姥姥|lao3 lao5",
+            "给|gei3",
+            "我|wo3",
+            "示范|shi4 fan4",
+            "了|le5",
+            "两|liang3",
+            "遍|bian4",
+            "我|wo3",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "包|bao1",
+            "了|le5",
+            "五|wu3",
+            "十|shi2",
+            "多|duo1",
+            "个|ge4"
+          ],
+          "spoken": "zui4/te4 bie2/de5/shi4/jiao3 zi5 . hao4 ran2/de5/lao3 lao5/gei2/wo3/shi4 fan4/le5/liang3/bian4 , wo3/yi2/ge4 ren2/bao1/le5/wu3/shi2/duo1/ge5 .",
+          "de": "Am besondersten waren die Jiaozi. Haorans Oma hat es mir zweimal vorgemacht, und ich habe allein über fünfzig gefaltet.",
+          "lit": "Das Besonderste waren die Jiaozi. Haorans Oma hat mir zweimal vorgeführt, ich allein habe über fünfzig gefaltet."
+        },
+        {
+          "id": "h6-pc04-17",
+          "who": "lena",
+          "zh": "还有，吃年夜饭的时候，阿姨给浩然也放了一双筷子。她说，人不在，筷子也要在。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "吃|chi1",
+            "年夜饭|nian2 ye4 fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "阿姨|a1 yi2",
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "也|ye3",
+            "放|fang4",
+            "了|le5",
+            "一|yi1",
+            "双|shuang1",
+            "筷子|kuai4 zi5",
+            "她|ta1",
+            "说|shuo1",
+            "人|ren2",
+            "不|bu4",
+            "在|zai4",
+            "筷子|kuai4 zi5",
+            "也|ye3",
+            "要|yao4",
+            "在|zai4"
+          ],
+          "spoken": "hai2/you3 , chi1/nian2 ye4 fan4/de5/shi2 hou5 , a1 yi2/gei3/hao4 ran2/ye3/fang4/le5/yi4/shuang1/kuai4 zi5 . ta1/shuo1 , ren2/bu2/zai4 , kuai4 zi5/ye3/yao4/zai4 .",
+          "de": "Und beim Neujahrsessen hat Haorans Mutter auch für Haoran Stäbchen hingelegt. Sie sagt: Ist der Mensch nicht da, müssen wenigstens die Stäbchen da sein.",
+          "lit": "Außerdem hat Tante beim Neujahrsessen auch für Haoran ein Paar Stäbchen hingelegt. Sie sagt, der Mensch ist nicht da, die Stäbchen müssen aber da sein."
+        },
+        {
+          "id": "h6-pc04-18",
+          "who": "haoran",
+          "zh": "我妈妈就是这样。我在哈尔滨吃饭，北京的桌子上还有我的座位。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "就是|jiu4 shi4",
+            "这样|zhe4 yang4",
+            "我|wo3",
+            "在|zai4",
+            "哈尔滨|ha1 er3 bin1",
+            "吃|chi1",
+            "饭|fan4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "还|hai2",
+            "有|you3",
+            "我|wo3",
+            "的|de5",
+            "座位|zuo4 wei4"
+          ],
+          "spoken": "wo3/ma1 ma5/jiu4 shi4/zhe4 yang4 . wo3/zai4/ha1 er3 bin1/chi1/fan4 , bei3 jing1/de5/zhuo1 zi5/shang5/hai2/you2/wo3/de5/zuo4 wei4 .",
+          "de": "So ist meine Mutter. Ich esse in Harbin, und am Tisch in Peking habe ich trotzdem meinen Platz.",
+          "lit": "Meine Mama ist eben so. Ich esse in Harbin, auf dem Tisch in Peking gibt es noch meinen Platz."
+        },
+        {
+          "id": "h6-pc04-19",
+          "who": "xinyi",
+          "zh": "我今年在爷爷奶奶家过年，姑姑也带着儿子来了。最有意思的是红包。",
+          "words": [
+            "我|wo3",
+            "今年|jin1 nian2",
+            "在|zai4",
+            "爷爷|ye2 ye5",
+            "奶奶|nai3 nai5",
+            "家|jia1",
+            "过年|guo4 nian2",
+            "姑姑|gu1 gu5",
+            "也|ye3",
+            "带|dai4",
+            "着|zhe5",
+            "儿子|er2 zi5",
+            "来|lai2",
+            "了|le5",
+            "最|zui4",
+            "有意思|you3 yi4 si5",
+            "的|de5",
+            "是|shi4",
+            "红包|hong2 bao1"
+          ],
+          "spoken": "wo3/jin1 nian2/zai4/ye2 ye5/nai3 nai5/jia1/guo4 nian2 , gu1 gu5/ye3/dai4/zhe5/er2 zi5/lai2/le5 . zui4/you3 yi4 si5/de5/shi4/hong2 bao1 .",
+          "de": "Ich war dieses Jahr bei meinen Großeltern, auch meine Tante ist mit ihrem Sohn gekommen. Am interessantesten waren die roten Umschläge.",
+          "lit": "Ich habe dieses Jahr bei Opa und Oma Neujahr gefeiert, die Tante ist auch mit ihrem Sohn gekommen. Das Interessanteste waren die roten Umschläge."
+        },
+        {
+          "id": "h6-pc04-20",
+          "who": "xinyi",
+          "zh": "以前姑姑都是给我弟弟一个大红包，今年她用手机发，我弟弟马上就收到了。",
+          "words": [
+            "以前|yi3 qian2",
+            "姑姑|gu1 gu5",
+            "都|dou1",
+            "是|shi4",
+            "给|gei3",
+            "我|wo3",
+            "弟弟|di4 di5",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "红包|hong2 bao1",
+            "今年|jin1 nian2",
+            "她|ta1",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "发|fa1",
+            "我|wo3",
+            "弟弟|di4 di5",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "收到|shou1 dao4",
+            "了|le5"
+          ],
+          "spoken": "yi3 qian2/gu1 gu5/dou1/shi4/gei2/wo3/di4 di5/yi2/ge5/da4/hong2 bao1 , jin1 nian2/ta1/yong4/shou3 ji1/fa1 , wo3/di4 di5/ma3 shang4/jiu4/shou1 dao4/le5 .",
+          "de": "Früher hat die Tante meinem Bruder immer einen dicken Umschlag gegeben; dieses Jahr hat sie ihn per Handy geschickt, und mein Bruder hatte ihn sofort.",
+          "lit": "Früher gab die Tante meinem jüngeren Bruder immer einen großen roten Umschlag, dieses Jahr hat sie ihn mit dem Handy verschickt, mein Bruder hat ihn sofort bekommen."
+        },
+        {
+          "id": "h6-pc04-21",
+          "who": "haoran",
+          "zh": "又快捷又方便。可是你爷爷喜欢吗？",
+          "words": [
+            "又|you4",
+            "快捷|kuai4 jie2",
+            "又|you4",
+            "方便|fang1 bian4",
+            "可是|ke3 shi4",
+            "你|ni3",
+            "爷爷|ye2 ye5",
+            "喜欢|xi3 huan5",
+            "吗|ma5"
+          ],
+          "spoken": "you4/kuai4 jie2/you4/fang1 bian4 . ke3 shi4/ni3/ye2 ye5/xi3 huan5/ma5 ?",
+          "de": "Schnell und bequem. Aber gefällt das deinem Opa?",
+          "lit": "Schnell und bequem. Aber mag dein Opa das?"
+        },
+        {
+          "id": "h6-pc04-22",
+          "who": "xinyi",
+          "zh": "不太喜欢。他说，现在拜年的途径越来越多，可是他还是喜欢上门拜年，能看到人。",
+          "words": [
+            "不|bu4",
+            "太|tai4",
+            "喜欢|xi3 huan5",
+            "他|ta1",
+            "说|shuo1",
+            "现在|xian4 zai4",
+            "拜年|bai4 nian2",
+            "的|de5",
+            "途径|tu2 jing4",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "还是|hai2 shi5",
+            "喜欢|xi3 huan5",
+            "上门|shang4 men2",
+            "拜年|bai4 nian2",
+            "能|neng2",
+            "看|kan4",
+            "到|dao4",
+            "人|ren2"
+          ],
+          "spoken": "bu2/tai4/xi3 huan5 . ta1/shuo1 , xian4 zai4/bai4 nian2/de5/tu2 jing4/yue4/lai2/yue4/duo1 , ke3 shi4/ta1/hai2 shi5/xi3 huan5/shang4 men2/bai4 nian2 , neng2/kan4/dao4/ren2 .",
+          "de": "Nicht so sehr. Er sagt, heute gebe es immer mehr Wege, ein gutes Jahr zu wünschen, aber er besuche die Leute lieber, dann sehe man sich.",
+          "lit": "Nicht sehr. Er sagt, jetzt werden die Wege, Neujahrsgrüße zu überbringen, immer mehr, aber er mag es trotzdem, an die Tür zu kommen und Neujahr zu wünschen, man kann die Menschen sehen."
+        },
+        {
+          "id": "h6-pc04-23",
+          "who": "lena",
+          "zh": "我觉得爷爷说得对。由于工作太忙，很多人只在手机上说一句新年快乐，见面的时间越来越少。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "由于|you2 yu2",
+            "工作|gong1 zuo4",
+            "太|tai4",
+            "忙|mang2",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "只|zhi3",
+            "在|zai4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "新年|xin1 nian2",
+            "快乐|kuai4 le4",
+            "见面|jian4 mian4",
+            "的|de5",
+            "时间|shi2 jian1",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "少|shao3"
+          ],
+          "spoken": "wo3/jue2 de5/ye2 ye5/shuo1/de5/dui4 . you2 yu2/gong1 zuo4/tai4/mang2 , hen3/duo1/ren2/zhi3/zai4/shou3 ji1/shang5/shuo1/yi2/ju4/xin1 nian2/kuai4 le4 , jian4 mian4/de5/shi2 jian1/yue4/lai2/yue4/shao3 .",
+          "de": "Ich finde, dein Opa hat recht. Weil die Arbeit so viel Zeit frisst, schicken viele nur noch ein „Frohes neues Jahr“ übers Handy, und man sieht sich immer seltener.",
+          "lit": "Ich finde, Opa hat recht. Weil die Arbeit zu beschäftigt ist, sagen viele Menschen nur auf dem Handy einen Satz „Frohes neues Jahr“, die Zeit, sich zu sehen, wird immer weniger."
+        },
+        {
+          "id": "h6-pc04-24",
+          "who": "xinyi",
+          "zh": "因此，很多人回家过年，最重要的不是红包，是跟家人在一起。",
+          "words": [
+            "因此|yin1 ci3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "回|hui2",
+            "家|jia1",
+            "过年|guo4 nian2",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "红包|hong2 bao1",
+            "是|shi4",
+            "跟|gen1",
+            "家人|jia1 ren2",
+            "在|zai4",
+            "一起|yi4 qi3"
+          ],
+          "spoken": "yin1 ci3 , hen3/duo1/ren2/hui2/jia1/guo4 nian2 , zui4/zhong4 yao4/de5/bu2/shi4/hong2 bao1 , shi4/gen1/jia1 ren2/zai4/yi4 qi3 .",
+          "de": "Deshalb ist für viele, die zum Fest nach Hause fahren, das Wichtigste nicht der rote Umschlag, sondern die Zeit mit der Familie.",
+          "lit": "Deshalb ist für viele Menschen, die nach Hause gehen, um Neujahr zu feiern, das Wichtigste nicht der rote Umschlag, sondern mit der Familie zusammen zu sein."
+        },
+        {
+          "id": "h6-pc04-25",
+          "who": "xinyi",
+          "zh": "丽娜，德国人过新年也走亲戚吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "德国|de2 guo2",
+            "人|ren2",
+            "过|guo4",
+            "新年|xin1 nian2",
+            "也|ye3",
+            "走|zou3",
+            "亲戚|qin1 qi5",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , de2 guo2/ren2/guo4/xin1 nian2/ye2/zou3/qin1 qi5/ma5 ?",
+          "de": "Lena, besuchen die Deutschen zu Neujahr auch die Verwandten?",
+          "lit": "Lena, gehen Deutsche beim Neujahrsfeiern auch Verwandte besuchen?"
+        },
+        {
+          "id": "h6-pc04-26",
+          "who": "lena",
+          "zh": "不太一样。在德国，一家人团圆是在十二月二十四号前后，新年晚上很多人跟朋友一起过。",
+          "words": [
+            "不|bu4",
+            "太|tai4",
+            "一样|yi2 yang4",
+            "在|zai4",
+            "德国|de2 guo2",
+            "一|yi1",
+            "家人|jia1 ren2",
+            "团圆|tuan2 yuan2",
+            "是|shi4",
+            "在|zai4",
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4",
+            "前后|qian2 hou4",
+            "新年|xin1 nian2",
+            "晚上|wan3 shang5",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "跟|gen1",
+            "朋友|peng2 you5",
+            "一起|yi4 qi3",
+            "过|guo5"
+          ],
+          "spoken": "bu2/tai4/yi2 yang4 . zai4/de2 guo2 , yi4/jia1 ren2/tuan2 yuan2/shi4/zai4/shi2/er4/yue4/er4/shi2/si4/hao4/qian2 hou4 , xin1 nian2/wan3 shang5/hen3/duo1/ren2/gen1/peng2 you5/yi4 qi3/guo5 .",
+          "de": "Nicht so ganz. In Deutschland kommt die Familie um den 24. Dezember zusammen; Silvester feiern viele mit Freunden.",
+          "lit": "Nicht ganz gleich. In Deutschland kommt die Familie um den 24. Dezember herum zusammen, den Neujahrsabend verbringen viele mit Freunden."
+        },
+        {
+          "id": "h6-pc04-27",
+          "who": "lena",
+          "zh": "此外，新年第一天很多德国人在家休息，不太去别人家拜访。",
+          "words": [
+            "此外|ci3 wai4",
+            "新年|xin1 nian2",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "很|hen3",
+            "多|duo1",
+            "德国|de2 guo2",
+            "人|ren2",
+            "在|zai4",
+            "家|jia1",
+            "休息|xiu1 xi5",
+            "不|bu4",
+            "太|tai4",
+            "去|qu4",
+            "别人|bie2 ren2",
+            "家|jia1",
+            "拜访|bai4 fang3"
+          ],
+          "spoken": "ci3 wai4 , xin1 nian2/di4/yi1/tian1/hen3/duo1/de2 guo2/ren2/zai4/jia1/xiu1 xi5 , bu2/tai4/qu4/bie2 ren2/jia1/bai4 fang3 .",
+          "de": "Außerdem bleiben viele Deutsche am ersten Januar zu Hause und ruhen sich aus; zu Besuch geht man da kaum.",
+          "lit": "Außerdem ruhen sich am ersten Tag des neuen Jahres viele Deutsche zu Hause aus und gehen kaum zu anderen zu Besuch."
+        },
+        {
+          "id": "h6-pc04-28",
+          "who": "haoran",
+          "zh": "那跟我们正好相反。在中国，新年第一天是最忙的。",
+          "words": [
+            "那|na4",
+            "跟|gen1",
+            "我们|wo3 men5",
+            "正好|zheng4 hao3",
+            "相反|xiang1 fan3",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "新年|xin1 nian2",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "是|shi4",
+            "最|zui4",
+            "忙|mang2",
+            "的|de5"
+          ],
+          "spoken": "na4/gen1/wo3 men5/zheng4 hao3/xiang1 fan3 . zai4/zhong1 guo2 , xin1 nian2/di4/yi1/tian1/shi4/zui4/mang2/de5 .",
+          "de": "Dann ist es bei uns genau umgekehrt. In China ist der erste Tag des Jahres der vollste.",
+          "lit": "Dann ist es mit uns genau entgegengesetzt. In China ist der erste Tag des neuen Jahres der geschäftigste."
+        },
+        {
+          "id": "h6-pc04-29",
+          "who": "xinyi",
+          "zh": "浩然，听众们最想知道的事，你还没说呢。",
+          "words": [
+            "浩然|hao4 ran2",
+            "听众|ting1 zhong4",
+            "们|men5",
+            "最|zui4",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "的|de5",
+            "事|shi4",
+            "你|ni3",
+            "还|hai2",
+            "没|mei2",
+            "说|shuo1",
+            "呢|ne5"
+          ],
+          "spoken": "hao4 ran2 , ting1 zhong4/men5/zui4/xiang3/zhi1 dao4/de5/shi4 , ni3/hai2/mei2/shuo1/ne5 .",
+          "de": "Haoran, das, was unsere Hörer am meisten wissen wollen, hast du noch gar nicht erzählt.",
+          "lit": "Haoran, die Sache, die die Hörer am meisten wissen wollen, hast du noch nicht gesagt."
+        },
+        {
+          "id": "h6-pc04-30",
+          "who": "haoran",
+          "zh": "什么事？",
+          "words": [
+            "什么|shen2 me5",
+            "事|shi4"
+          ],
+          "spoken": "shen2 me5/shi4 ?",
+          "de": "Was denn?",
+          "lit": "Welche Sache?"
+        },
+        {
+          "id": "h6-pc04-31",
+          "who": "xinyi",
+          "zh": "婚礼啊！听说昨天两家的父母视频了？",
+          "words": [
+            "婚礼|hun1 li3",
+            "啊|a5",
+            "听说|ting1 shuo1",
+            "昨天|zuo2 tian1",
+            "两|liang3",
+            "家|jia1",
+            "的|de5",
+            "父母|fu4 mu3",
+            "视频|shi4 pin2",
+            "了|le5"
+          ],
+          "spoken": "hun1 li3/a5 ! ting1 shuo1/zuo2 tian1/liang3/jia1/de5/fu4 mu3/shi4 pin2/le5 ?",
+          "de": "Die Hochzeit natürlich! Gestern hatten doch eure Eltern ein Videogespräch, oder?",
+          "lit": "Die Hochzeit! Ich habe gehört, gestern haben die Eltern beider Familien Video gemacht?"
+        },
+        {
+          "id": "h6-pc04-32",
+          "who": "haoran",
+          "zh": "对。我们的婚礼十月一号在北京办，就在我们家的院子里。是我姥姥说的，晓雨的爸爸一拍桌子：成！",
+          "words": [
+            "对|dui4",
+            "我们|wo3 men5",
+            "的|de5",
+            "婚礼|hun1 li3",
+            "十|shi2",
+            "月|yue4",
+            "一|yi1",
+            "号|hao4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "办|ban4",
+            "就|jiu4",
+            "在|zai4",
+            "我们|wo3 men5",
+            "家|jia1",
+            "的|de5",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "是|shi4",
+            "我|wo3",
+            "姥姥|lao3 lao5",
+            "说|shuo1",
+            "的|de5",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "一|yi1",
+            "拍|pai1",
+            "桌子|zhuo1 zi5",
+            "成|cheng2"
+          ],
+          "spoken": "dui4 . wo3 men5/de5/hun1 li3/shi2/yue4/yi1/hao4/zai4/bei3 jing1/ban4 , jiu4/zai4/wo3 men5/jia1/de5/yuan4 zi5/li5 . shi4/wo2/lao3 lao5/shuo1/de5 , xiao2 yu3/de5/ba4 ba5/yi4/pai1/zhuo1 zi5 : cheng2 !",
+          "de": "Ja. Wir feiern am 1. Oktober in Peking, direkt bei uns im Hof. Das war Omas Idee, und Xiaoyus Vater hat auf den Tisch geschlagen: Abgemacht!",
+          "lit": "Ja. Unsere Hochzeitsfeier wird am ersten Oktober in Peking gemacht, eben in unserem Hof. Meine Oma hat es gesagt, Xiaoyus Vater hat einmal auf den Tisch geschlagen: Geht!"
+        },
+        {
+          "id": "h6-pc04-33",
+          "who": "xinyi",
+          "zh": "听说你妈妈已经开始叫晓雨媳妇了？",
+          "words": [
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "已经|yi3 jing1",
+            "开始|kai1 shi3",
+            "叫|jiao4",
+            "晓雨|xiao3 yu3",
+            "媳妇|xi2 fu5",
+            "了|le5"
+          ],
+          "spoken": "ting1 shuo1/ni3/ma1 ma5/yi3 jing1/kai1 shi3/jiao4/xiao2 yu3/xi2 fu5/le5 ?",
+          "de": "Ich habe gehört, deine Mutter nennt Xiaoyu schon „Schwiegertochter“?",
+          "lit": "Ich habe gehört, deine Mama hat schon angefangen, Xiaoyu Schwiegertochter zu nennen?"
+        },
+        {
+          "id": "h6-pc04-34",
+          "who": "haoran",
+          "zh": "叫了一晚上！晓雨的妈妈说，还没结婚呢，怎么就叫上了？",
+          "words": [
+            "叫|jiao4",
+            "了|le5",
+            "一|yi1",
+            "晚上|wan3 shang5",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "还|hai2",
+            "没|mei2",
+            "结婚|jie2 hun1",
+            "呢|ne5",
+            "怎么|zen3 me5",
+            "就|jiu4",
+            "叫|jiao4",
+            "上|shang4",
+            "了|le5"
+          ],
+          "spoken": "jiao4/le5/yi4/wan3 shang5 ! xiao2 yu3/de5/ma1 ma5/shuo1 , hai2/mei2/jie2 hun1/ne5 , zen3 me5/jiu4/jiao4/shang4/le5 ?",
+          "de": "Den ganzen Abend! Xiaoyus Mutter meinte, sie seien doch noch gar nicht verheiratet, wieso sie schon so rufe?",
+          "lit": "Einen ganzen Abend lang gerufen! Xiaoyus Mama sagte, sie haben noch nicht geheiratet, wieso ruft sie schon so?"
+        },
+        {
+          "id": "h6-pc04-35",
+          "who": "lena",
+          "zh": "那你们什么时候去登记？",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "去|qu4",
+            "登记|deng1 ji4"
+          ],
+          "spoken": "na4/ni3 men5/shen2 me5/shi2 hou5/qu4/deng1 ji4 ?",
+          "de": "Und wann geht ihr zum Standesamt?",
+          "lit": "Wann geht ihr dann registrieren?"
+        },
+        {
+          "id": "h6-pc04-36",
+          "who": "haoran",
+          "zh": "这个嘛，是我们两个人的秘密。",
+          "words": [
+            "这个|zhe4 ge5",
+            "嘛|ma5",
+            "是|shi4",
+            "我们|wo3 men5",
+            "两|liang3",
+            "个人|ge4 ren2",
+            "的|de5",
+            "秘密|mi4 mi4"
+          ],
+          "spoken": "zhe4 ge5/ma5 , shi4/wo3 men5/liang3/ge4 ren2/de5/mi4 mi4 .",
+          "de": "Tja, das ist unser Geheimnis.",
+          "lit": "Das hier, das ist ein Geheimnis von uns beiden."
+        },
+        {
+          "id": "h6-pc04-37",
+          "who": "xinyi",
+          "zh": "好吧。晓雨嫁到北京来，我们的节目就多了一个听众。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "晓雨|xiao3 yu3",
+            "嫁|jia4",
+            "到|dao4",
+            "北京|bei3 jing1",
+            "来|lai2",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "就|jiu4",
+            "多|duo1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "听众|ting1 zhong4"
+          ],
+          "spoken": "hao3/ba5 . xiao2 yu3/jia4/dao4/bei3 jing1/lai2 , wo3 men5/de5/jie2 mu4/jiu4/duo1/le5/yi2/ge5/ting1 zhong4 .",
+          "de": "Na gut. Wenn Xiaoyu nach Peking heiratet, hat unsere Sendung einen Hörer mehr.",
+          "lit": "Gut. Wenn Xiaoyu nach Peking heiratet, hat unsere Sendung einen Hörer mehr."
+        },
+        {
+          "id": "h6-pc04-38",
+          "who": "haoran",
+          "zh": "不是多了一个听众，是多了一个嘉宾！",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "多|duo1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "听众|ting1 zhong4",
+            "是|shi4",
+            "多|duo1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "嘉宾|jia1 bin1"
+          ],
+          "spoken": "bu2/shi4/duo1/le5/yi2/ge5/ting1 zhong4 , shi4/duo1/le5/yi2/ge5/jia1 bin1 !",
+          "de": "Nicht einen Hörer mehr, sondern einen Gast mehr!",
+          "lit": "Nicht ein Hörer mehr, sondern ein Gast mehr!"
+        },
+        {
+          "id": "h6-pc04-39",
+          "who": "lena",
+          "zh": "两个新年，两家人，最后都是团圆。祝大家新的一年一切顺利！",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "新年|xin1 nian2",
+            "两|liang3",
+            "家人|jia1 ren2",
+            "最后|zui4 hou4",
+            "都|dou1",
+            "是|shi4",
+            "团圆|tuan2 yuan2",
+            "祝|zhu4",
+            "大家|da4 jia1",
+            "新|xin1",
+            "的|de5",
+            "一|yi1",
+            "年|nian2",
+            "一切|yi2 qie4",
+            "顺利|shun4 li4"
+          ],
+          "spoken": "liang3/ge5/xin1 nian2 , liang3/jia1 ren2 , zui4 hou4/dou1/shi4/tuan2 yuan2 . zhu4/da4 jia1/xin1/de5/yi4/nian2/yi2 qie4/shun4 li4 !",
+          "de": "Zwei Neujahrsfeste, zwei Familien, und am Ende kommen doch alle zusammen. Allen ein gutes neues Jahr, und dass alles glattgeht!",
+          "lit": "Zwei Neujahre, zwei Familien, am Ende ist es immer Zusammenkommen. Ich wünsche allen, dass im neuen Jahr alles glattgeht!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-pc04-03",
+          "at": "h6-pc04-04",
+          "q": {
+            "id": "h6-pc04-q1",
+            "zh": "丽娜今年的除夕是在哪儿过的？",
+            "words": [
+              "丽娜|li4 na4",
+              "今年|jin1 nian2",
+              "的|de5",
+              "除夕|chu2 xi1",
+              "是|shi4",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "过|guo5",
+              "的|de5"
+            ],
+            "spoken": "li4 na4/jin1 nian2/de5/chu2 xi1/shi4/zai4/na3 r5/guo5/de5 ?",
+            "de": "Wo hat Lena dieses Jahr den Neujahrsabend verbracht?"
+          },
+          "options": [
+            {
+              "id": "h6-pc04-q1a",
+              "zh": "在浩然家。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "家|jia1"
+              ],
+              "spoken": "zai4/hao4 ran2/jia1 .",
+              "de": "Bei Haorans Familie."
+            },
+            {
+              "id": "h6-pc04-q1b",
+              "zh": "在晓雨家。",
+              "words": [
+                "在|zai4",
+                "晓雨|xiao3 yu3",
+                "家|jia1"
+              ],
+              "spoken": "zai4/xiao2 yu3/jia1 .",
+              "de": "Bei Xiaoyus Familie."
+            },
+            {
+              "id": "h6-pc04-q1c",
+              "zh": "在欣怡的爷爷奶奶家。",
+              "words": [
+                "在|zai4",
+                "欣怡|xin1 yi2",
+                "的|de5",
+                "爷爷|ye2 ye5",
+                "奶奶|nai3 nai5",
+                "家|jia1"
+              ],
+              "spoken": "zai4/xin1 yi2/de5/ye2 ye5/nai3 nai5/jia1 .",
+              "de": "Bei Xinyis Großeltern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hat Haoran den Mann am Fluss falsch angesprochen?",
+          "options": [
+            "Sein Haar war voller Eis, und beide Handys waren leer.",
+            "Er hatte die Liste verloren.",
+            "Der Mann wollte so genannt werden."
+          ],
+          "answer": 0,
+          "at": "h6-pc04-09",
+          "from": "h6-pc04-08"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc04-10",
+          "at": "h6-pc04-11",
+          "q": {
+            "id": "h6-pc04-q2",
+            "zh": "吃年夜饭的时候有什么规矩？",
+            "words": [
+              "吃|chi1",
+              "年夜饭|nian2 ye4 fan4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "有|you3",
+              "什么|shen2 me5",
+              "规矩|gui1 ju5"
+            ],
+            "spoken": "chi1/nian2 ye4 fan4/de5/shi2 hou5/you3/shen2 me5/gui1 ju5 ?",
+            "de": "Welche Regel gilt beim Neujahrsessen?"
+          },
+          "options": [
+            {
+              "id": "h6-pc04-q2a",
+              "zh": "长辈不动筷子，别人不能先吃。",
+              "words": [
+                "长辈|zhang3 bei4",
+                "不|bu4",
+                "动|dong4",
+                "筷子|kuai4 zi5",
+                "别人|bie2 ren2",
+                "不|bu4",
+                "能|neng2",
+                "先|xian1",
+                "吃|chi1"
+              ],
+              "spoken": "zhang3 bei4/bu2/dong4/kuai4 zi5 , bie2 ren2/bu4/neng2/xian1/chi1 .",
+              "de": "Solange die Älteren nicht anfangen, isst niemand."
+            },
+            {
+              "id": "h6-pc04-q2b",
+              "zh": "年纪最小的人先吃。",
+              "words": [
+                "年纪|nian2 ji4",
+                "最|zui4",
+                "小|xiao3",
+                "的|de5",
+                "人|ren2",
+                "先|xian1",
+                "吃|chi1"
+              ],
+              "spoken": "nian2 ji4/zui4/xiao3/de5/ren2/xian1/chi1 .",
+              "de": "Der Jüngste isst zuerst."
+            },
+            {
+              "id": "h6-pc04-q2c",
+              "zh": "谁都不能喝酒。",
+              "words": [
+                "谁|shei2",
+                "都|dou1",
+                "不|bu4",
+                "能|neng2",
+                "喝|he1",
+                "酒|jiu3"
+              ],
+              "spoken": "shei2/dou1/bu4/neng2/he1/jiu3 .",
+              "de": "Niemand darf trinken."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hat Haoran keinen Schnaps mehr bekommen?",
+          "options": [
+            "Seine Mutter hatte ihn im Video gebeten, weniger zu trinken.",
+            "Er hatte gesagt, er müsse noch Auto fahren.",
+            "Der Schnaps war alle."
+          ],
+          "answer": 0,
+          "at": "h6-pc04-14"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc04-17"
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc04-22",
+          "gap": 8,
+          "wrong": [
+            "面子|mian4 zi5",
+            "材质|cai2 zhi4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc04-23",
+          "at": "h6-pc04-24",
+          "q": {
+            "id": "h6-pc04-q3",
+            "zh": "很多人回家过年，最重要的是什么？",
+            "words": [
+              "很|hen3",
+              "多|duo1",
+              "人|ren2",
+              "回|hui2",
+              "家|jia1",
+              "过年|guo4 nian2",
+              "最|zui4",
+              "重要|zhong4 yao4",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hen3/duo1/ren2/hui2/jia1/guo4 nian2 , zui4/zhong4 yao4/de5/shi4/shen2 me5 ?",
+            "de": "Was ist für viele, die zum Fest heimfahren, das Wichtigste?"
+          },
+          "options": [
+            {
+              "id": "h6-pc04-q3a",
+              "zh": "跟家人在一起。",
+              "words": [
+                "跟|gen1",
+                "家人|jia1 ren2",
+                "在|zai4",
+                "一起|yi4 qi3"
+              ],
+              "spoken": "gen1/jia1 ren2/zai4/yi4 qi3 .",
+              "de": "Mit der Familie zusammen zu sein."
+            },
+            {
+              "id": "h6-pc04-q3b",
+              "zh": "拿红包。",
+              "words": [
+                "拿|na2",
+                "红包|hong2 bao1"
+              ],
+              "spoken": "na2/hong2 bao1 .",
+              "de": "Rote Umschläge zu bekommen."
+            },
+            {
+              "id": "h6-pc04-q3c",
+              "zh": "在手机上拜年。",
+              "words": [
+                "在|zai4",
+                "手机|shou3 ji1",
+                "上|shang4",
+                "拜年|bai4 nian2"
+              ],
+              "spoken": "zai4/shou3 ji1/shang5/bai4 nian2 .",
+              "de": "Per Handy Neujahrsgrüße zu schicken."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist laut Lena in Deutschland anders?",
+          "options": [
+            "Die Familie trifft sich um den 24. Dezember, Silvester feiert man oft mit Freunden.",
+            "Am 1. Januar besucht man alle Verwandten.",
+            "Zu Silvester isst man Jiaozi."
+          ],
+          "answer": 0,
+          "at": "h6-pc04-26",
+          "from": "h6-pc04-25"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc04-29",
+          "at": "h6-pc04-32",
+          "q": {
+            "id": "h6-pc04-q4",
+            "zh": "婚礼在哪儿办？",
+            "words": [
+              "婚礼|hun1 li3",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "办|ban4"
+            ],
+            "spoken": "hun1 li3/zai4/na3 r5/ban4 ?",
+            "de": "Wo wird die Hochzeit gefeiert?"
+          },
+          "options": [
+            {
+              "id": "h6-pc04-q4a",
+              "zh": "在浩然家的院子里。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "家|jia1",
+                "的|de5",
+                "院子|yuan4 zi5",
+                "里|li3"
+              ],
+              "spoken": "zai4/hao4 ran2/jia1/de5/yuan4 zi5/li5 .",
+              "de": "Im Hof von Haorans Familie."
+            },
+            {
+              "id": "h6-pc04-q4b",
+              "zh": "在哈尔滨的饭店里。",
+              "words": [
+                "在|zai4",
+                "哈尔滨|ha1 er3 bin1",
+                "的|de5",
+                "饭店|fan4 dian4",
+                "里|li3"
+              ],
+              "spoken": "zai4/ha1 er3 bin1/de5/fan4 dian4/li5 .",
+              "de": "In einem Restaurant in Harbin."
+            },
+            {
+              "id": "h6-pc04-q4c",
+              "zh": "在晓雨工作的银行。",
+              "words": [
+                "在|zai4",
+                "晓雨|xiao3 yu3",
+                "工作|gong1 zuo4",
+                "的|de5",
+                "银行|yin2 hang2"
+              ],
+              "spoken": "zai4/xiao2 yu3/gong1 zuo4/de5/yin2 hang2 .",
+              "de": "In Xiaoyus Bank."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Haoran über den Tag beim Standesamt?",
+          "options": [
+            "Das bleibt ihr Geheimnis.",
+            "Es ist der 1. Oktober.",
+            "Sie gehen nächste Woche in Harbin hin."
+          ],
+          "answer": 0,
+          "at": "h6-pc04-36",
+          "from": "h6-pc04-35"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc04-05",
+            "h6-pc04-20",
+            "h6-pc04-28",
+            "h6-pc04-39"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "途径|tu2 jing4",
+            "嫁|jia4",
+            "示范|shi4 fan4",
+            "拜访|bai4 fang3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

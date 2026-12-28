@@ -102,6 +102,48 @@
         "打印|da3 yin4",
         "印象|yin4 xiang4"
       ]
+    },
+    "方言|fang1 yan2": {
+      "wrong": [
+        "方向|fang1 xiang4",
+        "语言|yu3 yan2",
+        "地方|di4 fang5"
+      ]
+    },
+    "好客|hao4 ke4": {
+      "wrong": [
+        "客气|ke4 qi5",
+        "好奇|hao4 qi2",
+        "客人|ke4 ren2"
+      ]
+    },
+    "糖果|tang2 guo3": {
+      "wrong": [
+        "水果|shui3 guo3",
+        "结果|jie2 guo3",
+        "苹果|ping2 guo3"
+      ]
+    },
+    "放飞|fang4 fei1": {
+      "wrong": [
+        "放心|fang4 xin1",
+        "起飞|qi3 fei1",
+        "放假|fang4 jia4"
+      ]
+    },
+    "订婚|ding4 hun1": {
+      "wrong": [
+        "结婚|jie2 hun1",
+        "离婚|li2 hun1",
+        "预订|yu4 ding4"
+      ]
+    },
+    "公民|gong1 min2": {
+      "wrong": [
+        "公司|gong1 si1",
+        "农民|nong2 min2",
+        "人民|ren2 min2"
+      ]
     }
   }
 }

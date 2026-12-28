@@ -5,7 +5,148 @@
     "date": "2026-12-27"
   },
   "usage": {},
-  "groups": [],
+  "groups": [
+    {
+      "id": "heiraten",
+      "de": "heiraten",
+      "lines": [
+        {
+          "words": [
+            "结婚|jie2 hun1"
+          ],
+          "text": "Heiraten, für beide gleich, ohne Richtung: 我们结婚了",
+          "cue": "beide heiraten, allgemein"
+        },
+        {
+          "words": [
+            "嫁|jia4"
+          ],
+          "text": "Die Frau heiratet in die Familie des Mannes, der Mann steht hinter 给: 嫁给他",
+          "cue": "die Frau heiratet ihn"
+        },
+        {
+          "words": [
+            "娶|qu3"
+          ],
+          "text": "Der Mann nimmt eine Frau zur Ehe, sie steht direkt dahinter: 娶她",
+          "cue": "der Mann heiratet sie"
+        }
+      ],
+      "tip": "Die Frau 嫁给 den Mann; beim Mann steht die Frau direkt hinter dem Verb. 结婚 passt immer, für beide.",
+      "quiz": [
+        {
+          "text": "Oma erzählt: Mit zwanzig hat sie Opa geheiratet und ist in sein Dorf gezogen.",
+          "answer": "嫁|jia4",
+          "wrong": [
+            "娶|qu3"
+          ]
+        },
+        {
+          "text": "Der Vater erzählt stolz: Mein Sohn heiratet eine Frau aus Harbin.",
+          "answer": "娶|qu3",
+          "wrong": [
+            "嫁|jia4"
+          ]
+        },
+        {
+          "text": "Auf der Einladung steht: Wir heiraten am 1. Oktober!",
+          "answer": "结婚|jie2 hun1",
+          "wrong": [
+            "嫁|jia4",
+            "娶|qu3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tante",
+      "de": "Tante",
+      "lines": [
+        {
+          "words": [
+            "阿姨|a1 yi2"
+          ],
+          "text": "Anrede für Frauen im Alter der Eltern, auch für Nachbarinnen und Fremde: 王阿姨",
+          "cue": "Anrede, auch für Fremde"
+        },
+        {
+          "words": [
+            "姑姑|gu1 gu5"
+          ],
+          "text": "Die Schwester des Vaters: 我姑姑",
+          "cue": "Schwester des Vaters"
+        },
+        {
+          "words": [
+            "姨|yi2"
+          ],
+          "text": "Die Schwester der Mutter, oft mit Zahl davor: 大姨、二姨、小姨",
+          "cue": "Schwester der Mutter"
+        }
+      ],
+      "tip": "Familie des Vaters: 姑姑. Für die Schwestern der Mutter gibt es ein eigenes Wort. Fremde Frauen grüßt man mit 阿姨.",
+      "quiz": [
+        {
+          "text": "Die ältere Schwester deines Vaters kommt zum Neujahrsessen.",
+          "answer": "姑姑|gu1 gu5",
+          "wrong": [
+            "姨|yi2"
+          ]
+        },
+        {
+          "text": "Die jüngste Schwester deiner Mutter ruft an.",
+          "answer": "姨|yi2",
+          "wrong": [
+            "姑姑|gu1 gu5"
+          ]
+        },
+        {
+          "text": "Im Hof grüßt dich eine Nachbarin, etwa so alt wie deine Mutter.",
+          "answer": "阿姨|a1 yi2",
+          "wrong": [
+            "姑姑|gu1 gu5",
+            "姨|yi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neffe",
+      "de": "Neffe",
+      "lines": [
+        {
+          "words": [
+            "外甥|wai4 sheng5"
+          ],
+          "text": "Der Sohn der Schwester: 姐姐的儿子",
+          "cue": "Sohn der Schwester"
+        },
+        {
+          "words": [
+            "侄子|zhi2 zi5"
+          ],
+          "text": "Der Sohn des Bruders: 哥哥的儿子",
+          "cue": "Sohn des Bruders"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Sohn deines älteren Bruders kommt dieses Jahr in die Schule.",
+          "answer": "侄子|zhi2 zi5",
+          "wrong": [
+            "外甥|wai4 sheng5"
+          ]
+        },
+        {
+          "text": "Deine Schwester zeigt dir stolz ihren neugeborenen Sohn.",
+          "answer": "外甥|wai4 sheng5",
+          "wrong": [
+            "侄子|zhi2 zi5"
+          ]
+        }
+      ]
+    }
+  ],
   "distinct": [
     {
       "words": [
@@ -983,6 +1124,326 @@
         "踢|ti1"
       ],
       "why": "踩 heißt „treten auf“: den Fuß auf etwas setzen (踩到脚). 踢 heißt „treten, kicken“ mit einem Schwung des Fußes (踢球)."
+    },
+    {
+      "words": [
+        "拜访|bai4 fang3",
+        "看望|kan4 wang4",
+        "访问|fang3 wen4",
+        "看|kan4"
+      ],
+      "why": "拜访 heißt „jemanden höflich besuchen“, oft Ältere oder Geschäftspartner. 看望 heißt „nach jemandem sehen“ (Kranke, Alte). 访问 ist ein offizieller Besuch, 看 das Alltagswort."
+    },
+    {
+      "words": [
+        "不耐烦|bu2 nai4 fan2",
+        "急|ji2"
+      ],
+      "why": "不耐烦 heißt „keine Geduld mehr haben, genervt sein“ (等得不耐烦). 急 heißt „eilig, dringend“ und „ungeduldig“, weil man es eilig hat."
+    },
+    {
+      "words": [
+        "材质|cai2 zhi4",
+        "材料|cai2 liao4",
+        "资料|zi1 liao4"
+      ],
+      "why": "材质 ist die Beschaffenheit des Materials, aus dem ein Ding ist (衣服的材质). 材料 ist Material zum Herstellen, auch Unterlagen. 资料 sind Unterlagen und Daten."
+    },
+    {
+      "words": [
+        "成|cheng2",
+        "会|hui4",
+        "要|yao4",
+        "变|bian4",
+        "成为|cheng2 wei2",
+        "将|jiang1",
+        "将要|jiang1 yao4"
+      ],
+      "why": "成 heißt „zu etwas werden“ meist hinter einem Verb (变成, 翻译成) und auch „gelingen“. 会, 要, 将, 将要 sagen Zukunft, 变 heißt „sich ändern“, 成为 „zu etwas werden“."
+    },
+    {
+      "words": [
+        "处处|chu4 chu4",
+        "到处|dao4 chu4",
+        "四处|si4 chu4",
+        "各地|ge4 di4",
+        "遍|bian4"
+      ],
+      "why": "处处 heißt „überall, in jeder Hinsicht“ (处处小心). 到处 und 四处 heißen „überall herum“ (到处找). 各地 sind „verschiedene Orte“. 遍 heißt „überall“ als Ergebnis (走遍)."
+    },
+    {
+      "words": [
+        "打击|da3 ji1",
+        "打|da3"
+      ],
+      "why": "打击 heißt „schwer treffen, bekämpfen“ und „ein Schlag“ im übertragenen Sinn (打击很大). 打 ist das Alltagswort für „schlagen“ und viele Tätigkeiten."
+    },
+    {
+      "words": [
+        "大伙儿|da4 huo3 r5",
+        "大家|da4 jia1"
+      ],
+      "why": "大伙儿 ist mündlich und nordchinesisch für 大家 „alle“, besonders für eine Gruppe, die etwas zusammen tut."
+    },
+    {
+      "words": [
+        "大伙儿|da4 huo3 r5",
+        "都|dou1",
+        "全|quan2",
+        "全都|quan2 dou1",
+        "所有|suo3 you3",
+        "全体|quan2 ti3",
+        "各位|ge4 wei4"
+      ],
+      "why": "大伙儿 „wir alle, ihr alle“ ist ein Pronomen (Subjekt, Objekt). 都, 全, 全都 stehen vor dem Verb, 所有 und 全体 vor einem Nomen, 各位 ist eine Anrede."
+    },
+    {
+      "words": [
+        "顶|ding3",
+        "极为|ji2 wei2",
+        "极其|ji2 qi2",
+        "极|ji2",
+        "非常|fei1 chang2",
+        "十分|shi2 fen1",
+        "异常|yi4 chang2"
+      ],
+      "why": "极为 und 极其 sind schriftlich, 非常 und 十分 Alltag, 极 steht auch hinter dem Adjektiv (好极了), 异常 heißt eher „ungewöhnlich“. 顶 heißt nur mündlich „äußerst“ (顶好)."
+    },
+    {
+      "words": [
+        "发愁|fa1 chou2",
+        "担心|dan1 xin1",
+        "着急|zhao2 ji2"
+      ],
+      "why": "发愁 heißt „sich den Kopf zerbrechen“, weil man nicht weiß, wie man ein Problem löst (为钱发愁). 担心 heißt „befürchten, dass etwas passiert“, 着急 „unruhig sein“."
+    },
+    {
+      "words": [
+        "浮|fu2",
+        "飞|fei1",
+        "游|you2",
+        "游泳|you2 yong3",
+        "滑|hua2",
+        "滑行|hua2 xing2"
+      ],
+      "why": "浮 heißt „treiben, schweben“, ohne sich selbst zu bewegen (浮在水上). 飞 ist „fliegen“, 游 und 游泳 „schwimmen“ aus eigener Kraft, 滑 und 滑行 „gleiten“."
+    },
+    {
+      "words": [
+        "姑姑|gu1 gu5",
+        "姨|yi2",
+        "大妈|da4 ma1"
+      ],
+      "why": "姑姑 und 姨 sind echte Tanten (Schwester des Vaters, der Mutter). 大妈 ist eine freundliche Anrede für ältere Frauen, die man nicht näher kennt."
+    },
+    {
+      "words": [
+        "规矩|gui1 ju5",
+        "调|tiao2"
+      ],
+      "why": "Deutsches Wort mit zwei Bedeutungen: „die Regeln“, Sitten (规矩) und „regeln“, einstellen (调)."
+    },
+    {
+      "words": [
+        "接连|jie1 lian2",
+        "一一|yi1 yi1",
+        "连续|lian2 xu4",
+        "陆续|lu4 xu4",
+        "先后|xian1 hou4"
+      ],
+      "why": "接连 heißt „mehrmals direkt hintereinander“ (接连下雨). 一一 heißt „jeden einzeln“. 连续 heißt „ohne Pause“, 陆续 „nach und nach“, 先后 „der Reihe nach“."
+    },
+    {
+      "words": [
+        "一一|yi1 yi1",
+        "单|dan1",
+        "单独|dan1 du2",
+        "个别|ge4 bie2"
+      ],
+      "why": "一一 heißt „jeden einzeln, einen nach dem anderen“ (一一回答). 单 und 单独 heißen „allein, für sich“, 个别 heißt „vereinzelt, nur wenige“."
+    },
+    {
+      "words": [
+        "剧烈|ju4 lie4",
+        "激烈|ji1 lie4",
+        "强烈|qiang2 lie4",
+        "厉害|li4 hai5"
+      ],
+      "why": "剧烈 heißt „heftig“ bei Bewegung und Schmerz (剧烈运动). 激烈 sagt man bei Wettkampf und Streit, 强烈 bei Gefühlen, Wünschen, Licht, 厉害 ist mündlich."
+    },
+    {
+      "words": [
+        "剧烈|ju4 lie4",
+        "浓厚|nong2 hou4",
+        "浓|nong2",
+        "强|qiang2",
+        "强大|qiang2 da4",
+        "坚强|jian1 qiang2",
+        "强烈|qiang2 lie4",
+        "大大|da4 da4"
+      ],
+      "why": "„Stark“ hat viele Seiten: 剧烈 heftig, 浓厚 tief, dicht (Interesse), 浓 kräftig (Tee), 强 und 强大 mächtig, 坚强 standhaft, 强烈 heftig (Gefühl), 大大 erheblich."
+    },
+    {
+      "words": [
+        "浓厚|nong2 hou4",
+        "紧密|jin3 mi4"
+      ],
+      "why": "浓厚 heißt „dicht“ bei Nebel und Stimmung, auch „tief“ bei Interesse. 紧密 heißt „eng, dicht“ bei Verbindungen und Zusammenarbeit (紧密合作)."
+    },
+    {
+      "words": [
+        "快捷|kuai4 jie2",
+        "快|kuai4",
+        "赶快|gan3 kuai4",
+        "快速|kuai4 su4",
+        "迅速|xun4 su4"
+      ],
+      "why": "快捷 heißt „schnell und bequem“ bei Wegen, Diensten, Verbindungen. 快 ist das Alltagswort, 赶快 heißt „schnell, sofort“, 快速 und 迅速 beschreiben das Tempo."
+    },
+    {
+      "words": [
+        "轮|lun2",
+        "圈|quan1"
+      ],
+      "why": "轮 ist eine Runde im Wettkampf, ein Durchgang (第一轮比赛). 圈 ist eine Runde im Kreis, um etwas herum (跑三圈)."
+    },
+    {
+      "words": [
+        "轮|lun2",
+        "该|gai1"
+      ],
+      "why": "轮 heißt „an der Reihe sein“ in einer festen Folge (轮到他). 该 heißt „sollen, müssen“ und mündlich „jetzt ist … dran“ (该你了)."
+    },
+    {
+      "words": [
+        "轮|lun2",
+        "自行车|zi4 xing2 che1"
+      ],
+      "why": "Deutsches Wort mit zwei Bedeutungen: „Rad“ als Teil eines Wagens (轮) und „Rad“ für Fahrrad (自行车)."
+    },
+    {
+      "words": [
+        "面子|mian4 zi5",
+        "脸|lian3",
+        "面|mian4"
+      ],
+      "why": "面子 ist das Ansehen vor anderen (爱面子, 给面子). 脸 ist das Gesicht am Kopf. 面 heißt „Gesicht“ nur in festen Wörtern, sonst „Seite“ oder „Nudeln“."
+    },
+    {
+      "words": [
+        "面子|mian4 zi5",
+        "荣誉|rong2 yu4"
+      ],
+      "why": "面子 ist das Ansehen, das man vor anderen haben will. 荣誉 ist eine echte Ehre, eine Auszeichnung oder ein Ehrentitel."
+    },
+    {
+      "words": [
+        "亲属|qin1 shu3",
+        "亲戚|qin1 qi5",
+        "亲|qin1"
+      ],
+      "why": "亲属 sind alle Angehörigen, auch Eltern und Ehepartner, eher schriftlich. 亲戚 sind Verwandte außerhalb der engsten Familie. 亲 heißt „verwandt, eigen“."
+    },
+    {
+      "words": [
+        "圈|quan1",
+        "县|xian4"
+      ],
+      "why": "Deutsches Wort mit zwei Bedeutungen: „Kreis“ als Linie oder Ring (圈) und „Kreis“ als Verwaltungsbezirk (县)."
+    },
+    {
+      "words": [
+        "圈|quan1",
+        "戒指|jie4 zhi5"
+      ],
+      "why": "圈 ist ein Ring als Form, eine Linie im Kreis oder eine Runde (跑三圈). 戒指 ist der Ring am Finger, ein Schmuckstück."
+    },
+    {
+      "words": [
+        "圈|quan1",
+        "圆|yuan2"
+      ],
+      "why": "圈 ist ein Kreis als Linie, Ring oder Runde (画一个圈). 圆 heißt „rund“ und ist der Kreis als Form."
+    },
+    {
+      "words": [
+        "糖果|tang2 guo3",
+        "糖|tang2"
+      ],
+      "why": "糖果 sind Bonbons und Süßigkeiten zum Naschen. 糖 heißt „Zucker“ und mündlich auch „Bonbon“ (吃糖)."
+    },
+    {
+      "words": [
+        "途径|tu2 jing4",
+        "路|lu4",
+        "道|dao4",
+        "道路|dao4 lu4",
+        "路程|lu4 cheng2"
+      ],
+      "why": "途径 ist ein Weg im übertragenen Sinn, ein Mittel, um etwas zu erreichen. 路, 道 und 道路 sind Wege und Straßen, 路程 ist die Strecke, die man zurücklegt."
+    },
+    {
+      "words": [
+        "途径|tu2 jing4",
+        "办法|ban4 fa3",
+        "手段|shou3 duan4"
+      ],
+      "why": "途径 ist der Weg, auf dem man zu etwas kommt (学习的途径). 办法 ist eine Lösung für ein Problem, 手段 ein Mittel oder eine Methode, oft eine Taktik."
+    },
+    {
+      "words": [
+        "途径|tu2 jing4",
+        "资金|zi1 jin1"
+      ],
+      "why": "Deutsches Wort mit zwei Bedeutungen: „Mittel“ als Weg zum Ziel (途径) und „Mittel“ als Geld, Kapital (资金)."
+    },
+    {
+      "words": [
+        "途径|tu2 jing4",
+        "掉|diao4"
+      ],
+      "why": "Deutsches Wort zweimal: „der Weg“ zu einem Ziel (途径) und „weg“ hinter einem Verb (扔掉)."
+    },
+    {
+      "words": [
+        "媳妇|xi2 fu5",
+        "妻子|qi1 zi5",
+        "老婆|lao3 po5",
+        "太太|tai4 tai5"
+      ],
+      "why": "媳妇 heißt „Schwiegertochter“ und mündlich, vor allem im Norden, „Ehefrau“. 妻子 ist neutral, 老婆 sehr umgangssprachlich, 太太 höflich."
+    },
+    {
+      "words": [
+        "炸|zha4",
+        "洒|sa3"
+      ],
+      "why": "Deutsches Wort mit zwei Bedeutungen: „sprengen“ als in die Luft jagen (炸) und „sprengen“ als Wasser verspritzen (洒)."
+    },
+    {
+      "words": [
+        "指挥|zhi3 hui1",
+        "管理|guan3 li3",
+        "主持|zhu3 chi2"
+      ],
+      "why": "指挥 heißt „leiten“, indem man Anweisungen gibt, auch „dirigieren“ (指挥交通). 管理 heißt „verwalten“, 主持 „leiten, moderieren“ bei Sitzungen und Sendungen."
+    },
+    {
+      "words": [
+        "祝愿|zhu4 yuan4",
+        "祝|zhu4",
+        "愿|yuan4",
+        "希望|xi1 wang4"
+      ],
+      "why": "祝愿 heißt „jemandem Gutes wünschen“, feierlich (祝愿大家幸福). 祝 ist dasselbe, kurz und alltäglich. 愿 ist schriftlich, 希望 heißt „hoffen“."
+    },
+    {
+      "words": [
+        "习俗|xi2 su2",
+        "风俗|feng1 su2"
+      ],
+      "why": "习俗 sind Bräuche, die sich lange gefestigt haben, oft zu Festen (过年的习俗). 风俗 sind die Sitten einer Gegend allgemein (风俗习惯)."
     }
   ],
   "examples": {}

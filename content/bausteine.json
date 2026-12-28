@@ -41,7 +41,7 @@
     },
     {
       "part": "土",
-      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺", "教", "胜"],
+      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺", "教", "胜", "社"],
       "noMeaning": ["走", "去"]
     },
     {
@@ -114,7 +114,7 @@
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的", "肠"],
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神"],
       "noMeaning": ["四"]
     },
     {
@@ -125,13 +125,13 @@
     },
     {
       "part": "木",
-      "alsoIn": ["箱", "和", "香"],
+      "alsoIn": ["箱", "和", "香", "愁"],
       "noMeaning": ["来"]
     },
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的", "肠"],
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的", "肠", "意", "神"],
       "noMeaning": ["得", "踢", "错"]
     },
     {
@@ -140,7 +140,7 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快", "除", "灯", "则"],
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快", "除", "灯", "则", "愁", "念", "顶", "顺", "领"],
       "noMeaning": ["花"]
     },
     {
@@ -158,13 +158,13 @@
       "fullPinyin": "huo3",
       "place": "unten",
       "note": "Vier Punkte unten: eine Form von 火 „Feuer“. 然 (rán) bedeutete zuerst „brennen“.",
-      "alsoIn": ["灯"]
+      "alsoIn": ["灯", "愁"]
     },
     {
       "part": "口",
       "place": "links",
       "note": "Als Baustein meist klein und links. Zeichen damit haben oft mit Mund und Sprechen zu tun: 叫 „rufen“, 吗 am Ende einer Frage, 咱们 „wir“.",
-      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香", "的", "肠"]
+      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神"]
     },
     {
       "part": "扌",
@@ -227,7 +227,7 @@
       "fullPinyin": "xin1",
       "place": "links",
       "note": "So sieht 心 (xīn) „Herz“ links im Zeichen aus, oft bei Gefühlen: 怕 (pà) „sich fürchten“. In 快 „schnell“ trägt es nichts zur Bedeutung bei.",
-      "alsoIn": ["忘", "急"],
+      "alsoIn": ["忘", "急", "愁", "意", "念"],
       "noMeaning": ["快"]
     },
     {
@@ -241,7 +241,8 @@
       "part": "禾",
       "place": "oben",
       "note": "Als Zeichen heißt 禾 (hé) „Getreidehalm“. 香 (xiāng) „duftend“ meint den süßen Duft von frischem Getreide; in 和 (hé) „und“ gibt der Baustein nur den Klang.",
-      "noMeaning": ["和"]
+      "noMeaning": ["和"],
+      "alsoIn": ["愁"]
     },
     {
       "part": "力",
@@ -297,7 +298,8 @@
     {
       "part": "火",
       "place": "links",
-      "note": "Als Zeichen heißt 火 (huǒ) „Feuer“, wie in 火车. Links im Zeichen wird es schmaler: 灯 (dēng) „Lampe“ war früher ein Licht mit offener Flamme."
+      "note": "Als Zeichen heißt 火 (huǒ) „Feuer“, wie in 火车. Links im Zeichen wird es schmaler: 灯 (dēng) „Lampe“ war früher ein Licht mit offener Flamme.",
+      "alsoIn": ["愁"]
     },
     {
       "part": "耳",
