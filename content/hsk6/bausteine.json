@@ -2,7 +2,7 @@
   "level": 6,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "bausteine": [
     {
@@ -262,6 +262,66 @@
         "国",
         "回",
         "图"
+      ]
+    },
+    {
+      "part": "雨",
+      "de": "Regen",
+      "unit": "h6-u20",
+      "chars": [
+        "雷"
+      ]
+    },
+    {
+      "part": "力",
+      "de": "Kraft",
+      "unit": "h6-u21",
+      "chars": [
+        "劣"
+      ],
+      "known": [
+        "男",
+        "努",
+        "办"
+      ]
+    },
+    {
+      "part": "巾",
+      "de": "Tuch",
+      "unit": "h6-u22",
+      "chars": [
+        "帆"
+      ],
+      "known": [
+        "帮",
+        "带",
+        "市"
+      ]
+    },
+    {
+      "part": "口",
+      "de": "Mund",
+      "unit": "h6-u22",
+      "chars": [
+        "呆"
+      ],
+      "known": [
+        "叫",
+        "吗",
+        "告"
+      ]
+    },
+    {
+      "part": "讠",
+      "de": "Sprache, Wort",
+      "unit": "h6-u23",
+      "chars": [
+        "谓"
+      ],
+      "known": [
+        "说",
+        "请",
+        "语"
       ]
     }
   ]

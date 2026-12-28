@@ -2,7 +2,7 @@
   "level": 6,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "units": [
     {
@@ -452,6 +452,131 @@
         {
           "text": "einen Garten und seine alten Geschichten erklären",
           "sentence": "h6-l88-s14"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u19",
+      "hanzi": "职",
+      "pinyin": "zhi2",
+      "meaning": "Amt, Posten",
+      "from": "职员|zhi2 yuan2",
+      "can": [
+        {
+          "text": "Kolleginnen und Vorgesetzte passend anreden",
+          "sentence": "h6-l89-s29"
+        },
+        {
+          "text": "Fristen für Anfang, Mitte und Ende des Monats planen",
+          "sentence": "h6-l91-s12"
+        },
+        {
+          "text": "Meinungen einholen und einen Vorschlag annehmen",
+          "sentence": "h6-l92-s20"
+        },
+        {
+          "text": "von Nachtdienst, Versetzung und Nackenschmerzen erzählen",
+          "sentence": "h6-l93-s12"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u20",
+      "hanzi": "暑",
+      "pinyin": "shu3",
+      "meaning": "Sommerhitze",
+      "from": "中暑|zhong4 shu3",
+      "can": [
+        {
+          "text": "über Hitze, Luftfeuchtigkeit und seltenes Wetter sprechen",
+          "sentence": "h6-l94-s11"
+        },
+        {
+          "text": "erklären, warum abends der Strom knapp wird",
+          "sentence": "h6-l95-s05"
+        },
+        {
+          "text": "einen Hitzschlag erkennen und Hilfe holen",
+          "sentence": "h6-l96-s22"
+        },
+        {
+          "text": "Gewitter, Schauer und Regenbogen beschreiben",
+          "sentence": "h6-l97-s13"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u21",
+      "hanzi": "援",
+      "pinyin": "yuan2",
+      "meaning": "helfen; Hilfe",
+      "from": "救援|jiu4 yuan2",
+      "can": [
+        {
+          "text": "über Unwetter, Hochwasser und Naturkatastrophen sprechen",
+          "sentence": "h6-l99-s33"
+        },
+        {
+          "text": "erzählen, wie Menschen aus dem Wasser gerettet werden",
+          "sentence": "h6-l100-s20"
+        },
+        {
+          "text": "sagen, was nur unter einer Bedingung geschieht",
+          "sentence": "h6-l101-s19"
+        },
+        {
+          "text": "über Spenden, Hilfe und den Wiederaufbau sprechen",
+          "sentence": "h6-l103-s26"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u22",
+      "hanzi": "途",
+      "pinyin": "tu2",
+      "meaning": "Weg; unterwegs",
+      "from": "旅途|lv3 tu2",
+      "can": [
+        {
+          "text": "über Gepäck und die Regeln beim Fliegen sprechen",
+          "sentence": "h6-l104-s21"
+        },
+        {
+          "text": "von Abflug, Umsteigen und Ankunft erzählen",
+          "sentence": "h6-l105-s34"
+        },
+        {
+          "text": "im Kaufhaus einkaufen und nach der Steuer fragen",
+          "sentence": "h6-l107-s10"
+        },
+        {
+          "text": "sagen, welche Bedeutung jemand einer Sache gibt",
+          "sentence": "h6-l108-s11"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u23",
+      "hanzi": "港",
+      "pinyin": "gang3",
+      "meaning": "Hafen",
+      "from": "港口|gang3 kou3",
+      "can": [
+        {
+          "text": "über Häfen, Schiffe und Container sprechen",
+          "sentence": "h6-l109-s11"
+        },
+        {
+          "text": "eine Fahrt übers Wasser und Richtungen beschreiben",
+          "sentence": "h6-l110-s45"
+        },
+        {
+          "text": "über alte Maschinen und den Preis langer Reisen sprechen",
+          "sentence": "h6-l111-s19"
+        },
+        {
+          "text": "Kritik höflich und passend vorbringen",
+          "sentence": "h6-l112-s21"
         }
       ]
     }

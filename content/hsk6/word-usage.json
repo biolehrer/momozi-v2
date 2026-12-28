@@ -2,7 +2,7 @@
   "level": 6,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "usage": {},
   "groups": [
@@ -4713,6 +4713,926 @@
         "暗|an4"
       ],
       "why": "密 heißt „geheim“ nur in Wörtern (密码, 保密). 秘密 ist das Geheimnis, 暗 heißt „dunkel, heimlich“."
+    },
+    {
+      "words": [
+        "打卡|da3 ka3",
+        "报到|bao4 dao4",
+        "入住|ru4 zhu4"
+      ],
+      "why": "打卡 heißt „stempeln“: mit Karte oder Handy Arbeitsbeginn und -ende festhalten (上班打卡). 报到 heißt „sich anmelden“ am ersten Tag, 入住 „im Hotel einchecken“."
+    },
+    {
+      "words": [
+        "职员|zhi2 yuan2",
+        "职工|zhi2 gong1"
+      ],
+      "why": "职员 ist eine Angestellte oder ein Angestellter im Büro (公司职员). 职工 meint alle Beschäftigten eines Betriebs, auch in Fabrik und Werkstatt."
+    },
+    {
+      "words": [
+        "上级|shang4 ji2",
+        "领导|ling3 dao3"
+      ],
+      "why": "上级 ist die Stelle oder Person direkt über einem in der Hierarchie (我的上级). 领导 ist die Führung, auch als Anrede für Chefinnen und Chefs."
+    },
+    {
+      "words": [
+        "主管|zhu3 guan3",
+        "主任|zhu3 ren4",
+        "院长|yuan4 zhang3",
+        "长|zhang3"
+      ],
+      "why": "主管 heißt „zuständig sein“ und ist die leitende Person eines Bereichs in Firmen. 主任 leitet ein Büro oder eine Abteilung, 院长 ein Institut oder Krankenhaus, 长 nur in Wörtern."
+    },
+    {
+      "words": [
+        "同行|tong2 hang2",
+        "同事|tong2 shi4"
+      ],
+      "why": "同行 (tóngháng) sind Leute aus derselben Branche, oft aus anderen Firmen. 同事 sind Kolleginnen und Kollegen am selben Arbeitsplatz."
+    },
+    {
+      "words": [
+        "助理|zhu4 li3",
+        "助手|zhu4 shou3"
+      ],
+      "why": "助理 ist eine Stelle: Assistent(in) mit festen Aufgaben (经理助理). 助手 ist allgemeiner „Helfer(in)“ bei einer Arbeit, auch ohne Stelle."
+    },
+    {
+      "words": [
+        "姐|jie3",
+        "姐姐|jie3 jie5"
+      ],
+      "why": "姐姐 ist die ältere Schwester. 姐 steht allein meist hinter einem Namen und ist dann eine herzliche Anrede für eine etwas ältere Frau, auch unter Kolleginnen und Kollegen (丽娜姐)."
+    },
+    {
+      "words": [
+        "卡片|ka3 pian4",
+        "卡|ka3",
+        "地图|di4 tu2",
+        "图|tu2"
+      ],
+      "why": "卡片 ist ein Kärtchen aus Papier oder Plastik, etwa zum Lernen oder als Ausweis. 卡 ist die Karte im Alltag (Bankkarte), 地图 und 图 sind Landkarte und Bild."
+    },
+    {
+      "words": [
+        "职责|zhi2 ze2",
+        "责任|ze2 ren4",
+        "义务|yi4 wu4"
+      ],
+      "why": "职责 sind die Aufgaben, für die man auf einem Posten zuständig ist (这是我的职责). 责任 ist Verantwortung oder Schuld, 义务 eine Pflicht, oft ohne Lohn."
+    },
+    {
+      "words": [
+        "事项|shi4 xiang4",
+        "事|shi4",
+        "事情|shi4 qing5"
+      ],
+      "why": "事项 ist ein Punkt auf einer Liste oder Tagesordnung (注意事项). 事 und 事情 sind „Sache, Angelegenheit“ im Alltag."
+    },
+    {
+      "words": [
+        "流程|liu2 cheng2",
+        "过程|guo4 cheng2"
+      ],
+      "why": "流程 ist ein fester Ablauf mit Schritten, etwa in Firma oder Amt (办事流程). 过程 ist der Verlauf, wie etwas geschehen ist."
+    },
+    {
+      "words": [
+        "规范|gui1 fan4",
+        "标准|biao1 zhun3",
+        "水平|shui3 ping2"
+      ],
+      "why": "规范 ist eine Norm, wie etwas richtig gemacht wird, auch „normgerecht“ (规范的写法). 标准 ist der Maßstab, an dem man misst, 水平 das erreichte Niveau."
+    },
+    {
+      "words": [
+        "期限|qi1 xian4",
+        "为期|wei2 qi1"
+      ],
+      "why": "期限 ist die Frist, bis zu der etwas fertig sein muss (期限到了). 为期 steht vor einer Dauer: 为期三天 „drei Tage lang“."
+    },
+    {
+      "words": [
+        "进度|jin4 du4",
+        "进步|jin4 bu4"
+      ],
+      "why": "进度 ist der Stand einer Arbeit nach Plan (进度很快). 进步 heißt „Fortschritte machen, besser werden“ (他进步了)."
+    },
+    {
+      "words": [
+        "预定|yu4 ding4",
+        "预订|yu4 ding4",
+        "预约|yu4 yue1"
+      ],
+      "why": "预定 heißt „vorab festlegen“, etwa einen Termin oder Plan (预定的时间). 预订 bucht Zimmer oder Tickets, 预约 einen Termin bei Arzt oder Amt."
+    },
+    {
+      "words": [
+        "繁忙|fan2 mang2",
+        "忙碌|mang2 lu4"
+      ],
+      "why": "繁忙 heißt „geschäftig“ bei Zeiten, Orten und Arbeit (繁忙的季节), eher schriftlich. 忙碌 beschreibt Menschen, die viel zu tun haben."
+    },
+    {
+      "words": [
+        "延续|yan2 xu4",
+        "继续|ji4 xu4",
+        "持续|chi2 xu4"
+      ],
+      "why": "延续 heißt „sich fortsetzen“, über lange Zeit, bei Bräuchen oder Zuständen. 继续 heißt „weitermachen“ nach einer Pause, 持续 „ununterbrochen andauern“."
+    },
+    {
+      "words": [
+        "传达|chuan2 da2",
+        "传|chuan2",
+        "传递|chuan2 di4",
+        "转告|zhuan3 gao4",
+        "传承|chuan2 cheng2"
+      ],
+      "why": "传达 gibt eine Anweisung oder Nachricht offiziell weiter (传达指示). 转告 richtet etwas aus, 传递 reicht weiter, 传承 überliefert Kultur, 传 allgemein."
+    },
+    {
+      "words": [
+        "汇报|hui4 bao4",
+        "报告|bao4 gao4",
+        "报道|bao4 dao4",
+        "反映|fan3 ying4",
+        "记载|ji4 zai3"
+      ],
+      "why": "汇报 heißt „Bericht erstatten“ an Vorgesetzte (向上级汇报). 报告 ist ein Bericht oder Vortrag, 报道 berichtet in Medien, 反映 meldet Probleme, 记载 hält schriftlich fest."
+    },
+    {
+      "words": [
+        "协调|xie2 tiao2",
+        "配合|pei4 he2",
+        "投票|tou2 piao4"
+      ],
+      "why": "协调 heißt „abstimmen, koordinieren“, damit Teile zusammenpassen (协调关系). 配合 heißt „zusammenarbeiten“, 投票 „per Stimme abstimmen“."
+    },
+    {
+      "words": [
+        "征求|zheng1 qiu2",
+        "赶|gan3",
+        "赶上|gan3 shang4"
+      ],
+      "why": "征求 heißt „einholen“ bei Meinungen und Vorschlägen (征求意见). 赶 und 赶上 holen jemanden ein, der vorne ist, oder erreichen Zug und Bus."
+    },
+    {
+      "words": [
+        "赞同|zan4 tong2",
+        "同意|tong2 yi4",
+        "赞成|zan4 cheng2"
+      ],
+      "why": "赞同 heißt „beipflichten“ und steht bei Ansichten und Ideen, eher schriftlich. 同意 ist das Alltagswort, auch „erlauben“. 赞成 heißt „dafür sein“."
+    },
+    {
+      "words": [
+        "采纳|cai3 na4",
+        "接受|jie1 shou4",
+        "接|jie1",
+        "收|shou1",
+        "接收|jie1 shou1",
+        "假设|jia3 she4"
+      ],
+      "why": "采纳 heißt „annehmen“ nur bei Vorschlägen und Meinungen (采纳建议). 接受 nimmt Geschenke, Kritik oder Einladungen an, 接 und 收 bekommen etwas, 假设 nimmt an „vorausgesetzt“."
+    },
+    {
+      "words": [
+        "主张|zhu3 zhang1",
+        "代表|dai4 biao3",
+        "观点|guan1 dian3",
+        "立场|li4 chang3"
+      ],
+      "why": "主张 heißt „für etwas eintreten“, auch der Standpunkt selbst (他主张…). 代表 vertritt andere, 观点 ist die Meinung, 立场 die Position, von der man urteilt."
+    },
+    {
+      "words": [
+        "空闲|kong4 xian2",
+        "空|kong4",
+        "闲|xian2",
+        "休闲|xiu1 xian2",
+        "自由|zi4 you2",
+        "畅通|chang4 tong1"
+      ],
+      "why": "空闲 ist freie Zeit ohne Arbeit (空闲的时候). 空 und 闲 heißen „frei, unbeschäftigt“, 休闲 ist Erholung, 自由 „frei“ als Freiheit, 畅通 „frei“ bei Straßen."
+    },
+    {
+      "words": [
+        "充实|chong1 shi2",
+        "丰富|feng1 fu4"
+      ],
+      "why": "充实 heißt „ausgefüllt, inhaltsreich“, oft bei Zeit und Leben (过得很充实). 丰富 heißt „reich, vielfältig“ bei Erfahrung, Essen oder Angebot."
+    },
+    {
+      "words": [
+        "调动|diao4 dong4",
+        "调|diao4"
+      ],
+      "why": "调动 ist die Versetzung an eine andere Stelle, auch „mobilisieren“ (调动工作). 调 allein heißt „versetzen“ und steht oft mit Ort: 调到北京."
+    },
+    {
+      "words": [
+        "专科|zhuan1 ke1",
+        "学科|xue2 ke1"
+      ],
+      "why": "专科 ist eine Fachrichtung, auch die Fachhochschule oder Fachklinik (专科医院). 学科 ist ein wissenschaftliches Fach."
+    },
+    {
+      "words": [
+        "死亡|si3 wang2",
+        "死|si3",
+        "去世|qu4 shi4"
+      ],
+      "why": "死亡 ist „Tod, sterben“ in Nachrichten, Medizin und Statistik. 死 ist das Alltagswort, 去世 sagt man höflich über Menschen."
+    },
+    {
+      "words": [
+        "极端|ji2 duan1",
+        "死|si3",
+        "超级|chao1 ji2"
+      ],
+      "why": "极端 heißt „extrem“ als Eigenschaft: 极端天气, 极端的想法. 死 steht hinter Adjektiven für „extrem“ (热死了), 超级 davor im Alltag (超级热)."
+    },
+    {
+      "words": [
+        "罕见|han3 jian4",
+        "少见|shao3 jian4",
+        "难得|nan2 de2"
+      ],
+      "why": "罕见 heißt „äußerst selten“, eher schriftlich (罕见的高温). 少见 ist „selten zu sehen“ im Alltag, 难得 „selten und darum kostbar“ (难得的机会)."
+    },
+    {
+      "words": [
+        "潮湿|chao2 shi1",
+        "湿|shi1"
+      ],
+      "why": "潮湿 beschreibt feuchte Luft, Wände oder Wetter (天气潮湿). 湿 heißt „nass, feucht“ bei Kleidung und Dingen (衣服湿了)."
+    },
+    {
+      "words": [
+        "避|bi4",
+        "避免|bi4 mian3",
+        "躲|duo3",
+        "躲避|duo3 bi4",
+        "闪|shan3"
+      ],
+      "why": "避 heißt „meiden, sich schützen vor“ (避雨, 避开太阳). 避免 vermeidet Fehler und Folgen, 躲 und 躲避 weichen aus oder verstecken sich, 闪 springt blitzschnell zur Seite."
+    },
+    {
+      "words": [
+        "电力|dian4 li4",
+        "电|dian4",
+        "江|jiang1"
+      ],
+      "why": "电力 ist die elektrische Energie im Netz, eher schriftlich (电力供应). 电 ist „Strom“ im Alltag (没电了). 江 ist ein großer Strom im Sinn von Fluss (长江)."
+    },
+    {
+      "words": [
+        "供应|gong1 ying4",
+        "配送|pei4 song4"
+      ],
+      "why": "供应 heißt „versorgen“ mit Strom, Wasser oder Waren über längere Zeit (供应热水). 配送 liefert bestellte Waren aus."
+    },
+    {
+      "words": [
+        "高峰|gao1 feng1",
+        "山顶|shan1 ding3"
+      ],
+      "why": "高峰 ist die Spitzenzeit oder der Höchststand (用电高峰), wörtlich ein hoher Gipfel. 山顶 ist der Gipfel eines Berges als Ort, an den man steigt."
+    },
+    {
+      "words": [
+        "消耗|xiao1 hao4",
+        "费|fei4"
+      ],
+      "why": "消耗 heißt „verbrauchen“ bei Energie, Kraft und Material (消耗电力). 费 heißt „viel brauchen, kosten“ im Alltag (费电, 费时间)."
+    },
+    {
+      "words": [
+        "调节|tiao2 jie2",
+        "调整|tiao2 zheng3"
+      ],
+      "why": "调节 heißt „regulieren“ und stellt Werte ein: Temperatur, Licht, Stimmung (调节温度). 调整 passt Pläne, Zeiten oder Preise an."
+    },
+    {
+      "words": [
+        "循环|xun2 huan2",
+        "流通|liu2 tong1"
+      ],
+      "why": "循环 ist ein Kreislauf, der immer wieder von vorn beginnt (空气循环). 流通 heißt „im Umlauf sein“ bei Luft, Geld und Waren."
+    },
+    {
+      "words": [
+        "中断|zhong1 duan4",
+        "打断|da3 duan4",
+        "断|duan4"
+      ],
+      "why": "中断 heißt „abbrechen“ bei Verbindung, Verkehr oder Versorgung (网络中断). 打断 unterbricht jemanden beim Reden, 断 heißt „brechen, reißen“."
+    },
+    {
+      "words": [
+        "疲劳|pi2 lao2",
+        "累|lei4"
+      ],
+      "why": "疲劳 ist Erschöpfung nach langer Belastung, eher schriftlich (疲劳驾驶). 累 ist das Alltagswort „müde, erschöpft“ (我累了)."
+    },
+    {
+      "words": [
+        "歇|xie1",
+        "休息|xiu1 xi5"
+      ],
+      "why": "歇 heißt „kurz verschnaufen“ und ist umgangssprachlich (歇一会儿). 休息 ist das allgemeine Wort für „sich ausruhen, Pause machen“."
+    },
+    {
+      "words": [
+        "烫|tang4",
+        "热|re4"
+      ],
+      "why": "烫 heißt „brennend heiß“ beim Anfassen oder Essen (汤很烫), auch „verbrühen“. 热 ist „heiß, warm“ bei Wetter und allem anderen."
+    },
+    {
+      "words": [
+        "嫌|xian2",
+        "讨厌|tao3 yan4"
+      ],
+      "why": "嫌 heißt „sich an etwas stören“, meist mit Grund: 嫌它太冷 „findet es zu kalt“. 讨厌 heißt „nicht leiden können“ ganz allgemein."
+    },
+    {
+      "words": [
+        "严|yan2",
+        "严格|yan2 ge2",
+        "严肃|yan2 su4"
+      ],
+      "why": "严 heißt „streng“ bei Regeln und Leuten (要求很严). 严格 ist „streng, genau“ bei Regeln und Kontrollen, 严肃 „ernst, streng“ im Auftreten."
+    },
+    {
+      "words": [
+        "密集|mi4 ji2",
+        "严|yan2",
+        "密|mi4",
+        "紧密|jin3 mi4",
+        "浓|nong2",
+        "浓厚|nong2 hou4",
+        "专心|zhuan1 xin1"
+      ],
+      "why": "密集 heißt „dicht gedrängt“ (人口密集). 密 ist „dicht“ allgemein, 紧密 „eng verbunden“, 浓 und 浓厚 „dicht, stark“ bei Nebel, 严 „dicht verschlossen“, 专心 „konzentriert“."
+    },
+    {
+      "words": [
+        "借助|jie4 zhu4",
+        "凭借|ping2 jie4"
+      ],
+      "why": "借助 heißt „etwas zu Hilfe nehmen“ bei Werkzeugen und Mitteln (借助手机). 凭借 heißt „sich stützen auf“ Können oder Erfahrung, eher schriftlich."
+    },
+    {
+      "words": [
+        "撑|cheng1",
+        "扶|fu2",
+        "支|zhi1",
+        "支撑|zhi1 cheng1"
+      ],
+      "why": "撑 heißt „aufspannen“ (撑伞) und „sich abstützen“ (用手撑着). 扶 stützt jemanden mit der Hand, 支 und 支撑 tragen ein Gewicht von unten."
+    },
+    {
+      "words": [
+        "噪声|zao4 sheng1",
+        "响声|xiang3 sheng1"
+      ],
+      "why": "噪声 ist störender Lärm, etwa von Maschinen und Verkehr (噪声很大). 响声 ist jedes laute Geräusch, auch ohne Störung."
+    },
+    {
+      "words": [
+        "遭到|zao1 dao4",
+        "受|shou4"
+      ],
+      "why": "遭到 heißt „zu spüren bekommen“ bei Unangenehmem: Kritik, Widerstand, Schaden (遭到反对). 受 heißt „erleiden, bekommen“ allgemein (受伤)."
+    },
+    {
+      "words": [
+        "归|gui1",
+        "属于|shu3 yu2",
+        "属|shu3",
+        "回|hui2",
+        "回来|hui2 lai2",
+        "返回|fan3 hui2"
+      ],
+      "why": "归 heißt „jemandem zufallen“ (冠军归她), 归…管 „zuständig sein“. 属于 und 属 heißen „gehören zu“ einer Gruppe, 属 auch beim Tierkreis (我属牛). 回, 回来, 返回: „zurückkehren“."
+    },
+    {
+      "words": [
+        "水流|shui3 liu2",
+        "潮流|chao2 liu2"
+      ],
+      "why": "水流 ist die Strömung des Wassers im Fluss (水流很急). 潮流 ist meist ein Trend in Mode oder Gesellschaft, seltener eine Strömung im Meer."
+    },
+    {
+      "words": [
+        "地形|di4 xing2",
+        "场|chang3",
+        "场地|chang3 di4"
+      ],
+      "why": "地形 ist die Form der Landschaft mit Bergen, Tälern und Flüssen (地形复杂). 场地 und 场 sind ein Platz oder Gelände für einen Zweck, etwa Sport (比赛场地)."
+    },
+    {
+      "words": [
+        "灾害|zai1 hai4",
+        "灾|zai1",
+        "灾难|zai1 nan4"
+      ],
+      "why": "灾害 sind Schäden durch die Natur: Hochwasser, Dürre (自然灾害). 灾难 ist ein schweres Unglück jeder Art, 灾 das kurze Wort für das Unglück, das einen trifft (受灾)."
+    },
+    {
+      "words": [
+        "旱灾|han4 zai1",
+        "干旱|gan1 han4"
+      ],
+      "why": "旱灾 ist die Dürre als Katastrophe mit Schäden (发生旱灾). 干旱 beschreibt das trockene Wetter oder Klima selbst (气候干旱)."
+    },
+    {
+      "words": [
+        "温和|wen1 he2",
+        "轻|qing1",
+        "温柔|wen1 rou2"
+      ],
+      "why": "温和 heißt „mild“ beim Klima und „sanft, ruhig“ im Wesen (脾气温和). 温柔 ist „zärtlich, liebevoll“, 轻 „leicht, sanft“ bei Bewegungen (轻轻地)."
+    },
+    {
+      "words": [
+        "救命|jiu4 ming4",
+        "救助|jiu4 zhu4",
+        "帮助|bang1 zhu4"
+      ],
+      "why": "救命 rettet ein Leben und ist der Ruf „Hilfe!“ in Lebensgefahr. 救助 leistet Hilfe für Menschen in Not, 帮助 ist „helfen, Hilfe“ ganz allgemein."
+    },
+    {
+      "words": [
+        "救援|jiu4 yuan2",
+        "救|jiu4",
+        "抢救|qiang3 jiu4"
+      ],
+      "why": "救援 ist ein Rettungseinsatz, oft mit einem Team (救援队). 救 ist das allgemeine „retten“, 抢救 die Rettung in letzter Minute, etwa im Krankenhaus."
+    },
+    {
+      "words": [
+        "遭遇|zao1 yu4",
+        "经历|jing1 li4",
+        "体验|ti3 yan4"
+      ],
+      "why": "遭遇 heißt „in etwas Schlimmes geraten“ (遭遇洪水). 经历 ist alles, was man erlebt hat, 体验 heißt „selbst ausprobieren, am eigenen Leib erfahren“."
+    },
+    {
+      "words": [
+        "户|hu4",
+        "门|men2",
+        "家庭|jia1 ting2"
+      ],
+      "why": "户 zählt Haushalte (二十户) und steht in festen Wörtern für die Tür (窗户). 门 ist die Tür im Alltag, 家庭 die Familie als Haushalt."
+    },
+    {
+      "words": [
+        "除非|chu2 fei1",
+        "只有|zhi3 you3"
+      ],
+      "why": "除非 heißt „nur wenn, es sei denn“ und klingt strenger, mit 才 oder 否则. 只有 … 才 heißt „nur wenn“ und ist neutral im Alltag."
+    },
+    {
+      "words": [
+        "遭受|zao1 shou4",
+        "受|shou4",
+        "遭到|zao1 dao4"
+      ],
+      "why": "遭受 heißt „heimgesucht werden“ von Katastrophen und großem Schaden, eher schriftlich. 遭到 bekommt Kritik oder Widerstand zu spüren, 受 heißt „erleiden“ allgemein."
+    },
+    {
+      "words": [
+        "短缺|duan3 que1",
+        "缺少|que1 shao3",
+        "不足|bu4 zu2",
+        "缺乏|que1 fa2",
+        "缺陷|que1 xian4"
+      ],
+      "why": "短缺 ist Knappheit an Waren oder Wasser (饮用水短缺). 缺少 und 缺乏 heißen „fehlen“, 不足 „nicht genug“, 缺陷 ist ein Fehler oder Mangel an einer Sache."
+    },
+    {
+      "words": [
+        "供给|gong1 ji3",
+        "供应|gong1 ying4"
+      ],
+      "why": "供给 heißt „versorgen“ mit dem Nötigen, eher schriftlich (物资的供给). 供应 liefert Strom, Wasser oder Waren über längere Zeit (供应热水)."
+    },
+    {
+      "words": [
+        "发放|fa1 fang4",
+        "发|fa1",
+        "分配|fen1 pei4"
+      ],
+      "why": "发放 teilt Geld oder Güter offiziell an viele aus (发放物资). 发 ist das Alltagswort, 分配 teilt nach Plan zu."
+    },
+    {
+      "words": [
+        "捐赠|juan1 zeng4",
+        "捐|juan1"
+      ],
+      "why": "捐赠 heißt „stiften“, eher schriftlich, für Geld oder Sachen (捐赠图书). 捐 ist das kurze Alltagswort „spenden“ (捐钱)."
+    },
+    {
+      "words": [
+        "团体|tuan2 ti3",
+        "组织|zu3 zhi1",
+        "机构|ji1 gou4",
+        "协会|xie2 hui4"
+      ],
+      "why": "团体 ist eine organisierte Gruppe von Leuten (学生团体). 组织 ist eine Organisation, auch „organisieren“, 机构 eine Einrichtung oder Behörde, 协会 ein Verband."
+    },
+    {
+      "words": [
+        "搜集|sou1 ji2",
+        "集|ji2",
+        "收集|shou1 ji2",
+        "收藏|shou1 cang2"
+      ],
+      "why": "搜集 heißt „zusammentragen“, oft suchend (搜集资料). 收集 ist „sammeln“ allgemein, 收藏 sammeln und aufbewahren (收藏邮票), 集 ist kurz und schriftlich."
+    },
+    {
+      "words": [
+        "出力|chu1 li4",
+        "奋斗|fen4 dou4"
+      ],
+      "why": "出力 heißt „mit anpacken, seine Kraft geben“ bei einer gemeinsamen Arbeit. 奋斗 ist langes Kämpfen für ein Ziel (为理想奋斗)."
+    },
+    {
+      "words": [
+        "家园|jia1 yuan2",
+        "家|jia1",
+        "故乡|gu4 xiang1",
+        "乡|xiang1"
+      ],
+      "why": "家园 ist das Zuhause mit Haus und Hof, oft nach einer Katastrophe (重建家园). 故乡 und 乡 sind die Heimat, aus der man stammt, 家 das Zuhause im Alltag."
+    },
+    {
+      "words": [
+        "严厉|yan2 li4",
+        "严格|yan2 ge2",
+        "严肃|yan2 su4",
+        "严|yan2"
+      ],
+      "why": "严厉 ist „streng, scharf im Ton“ bei Worten und Blicken (严厉地说). 严格 ist streng bei Regeln, 严肃 „ernst“ im Auftreten, 严 kurz für „streng“."
+    },
+    {
+      "words": [
+        "协助|xie2 zhu4",
+        "帮|bang1",
+        "支持|zhi1 chi2",
+        "辅助|fu3 zhu4"
+      ],
+      "why": "协助 heißt „mithelfen“ bei der Arbeit eines anderen (协助警察). 帮 ist „helfen“ im Alltag, 支持 „unterstützen“ mit Meinung oder Geld, 辅助 „ergänzend helfen“."
+    },
+    {
+      "words": [
+        "托运|tuo1 yun4",
+        "放弃|fang4 qi4"
+      ],
+      "why": "托运 heißt „als Gepäck aufgeben“ am Schalter (托运行李). 放弃 heißt „aufgeben, verzichten“: einen Plan, eine Hoffnung oder einen Versuch."
+    },
+    {
+      "words": [
+        "限|xian4",
+        "限制|xian4 zhi4"
+      ],
+      "why": "限 steht kurz vor einer Zahl: „höchstens“ (每人限两件). 限制 ist das ganze Verb oder Nomen „begrenzen, Beschränkung“ (限制速度)."
+    },
+    {
+      "words": [
+        "拥挤|yong1 ji3",
+        "人山人海|ren2 shan1 ren2 hai3"
+      ],
+      "why": "拥挤 heißt „überfüllt, gedrängt“ von einem Ort (地铁很拥挤). 人山人海 ist bildhaft „Menschenberge und Menschenmeere“: eine riesige Menge."
+    },
+    {
+      "words": [
+        "误|wu4",
+        "错过|cuo4 guo4"
+      ],
+      "why": "误 heißt „durch Verspätung verpassen“, oft mit Schaden (误了飞机). 错过 verpasst Zug, Termin oder Gelegenheit ganz allgemein (错过机会)."
+    },
+    {
+      "words": [
+        "旅行|lv3 xing2",
+        "旅程|lv3 cheng2",
+        "旅途|lv3 tu2",
+        "一路|yi2 lu4"
+      ],
+      "why": "旅行 ist das Reisen als Tun. 旅程 ist die Reise als Strecke und Dauer (三千公里的旅程), 旅途 die Zeit unterwegs (旅途愉快), 一路 der ganze Weg (一路平安)."
+    },
+    {
+      "words": [
+        "落地|luo4 di4",
+        "降落|jiang4 luo4"
+      ],
+      "why": "落地 heißt „aufsetzen, auf dem Boden ankommen“, beim Flugzeug alltagssprachlich (飞机落地以后). 降落 ist das Landen als Vorgang (飞机开始降落)."
+    },
+    {
+      "words": [
+        "抵达|di3 da2",
+        "到达|dao4 da2",
+        "到|dao4"
+      ],
+      "why": "抵达 heißt „am Ziel eintreffen“, schriftlich und förmlich (代表团抵达北京). 到达 ist neutral „ankommen“, 到 das Alltagswort."
+    },
+    {
+      "words": [
+        "划分|hua4 fen1",
+        "划|hua4",
+        "分类|fen1 lei4"
+      ],
+      "why": "划分 und 划 teilen ein Ganzes in Teile oder Gebiete (划分为十六个州). 分类 ordnet Dinge nach ihrer Art (垃圾分类)."
+    },
+    {
+      "words": [
+        "划|hua4",
+        "汇|hui4"
+      ],
+      "why": "划 bucht Geld von Konto zu Konto (划到卡上). 汇 schickt Geld als Überweisung an einen anderen Ort, etwa ins Ausland (汇款)."
+    },
+    {
+      "words": [
+        "遥远|yao2 yuan3",
+        "远|yuan3"
+      ],
+      "why": "远 heißt „weit, fern“ im Alltag (离家很远). 遥远 ist „sehr fern“ in Raum oder Zeit und klingt gehoben (遥远的地方)."
+    },
+    {
+      "words": [
+        "出游|chu1 you2",
+        "游览|you2 lan3"
+      ],
+      "why": "出游 heißt „verreisen, einen Ausflug machen“: von zu Hause weg (全家出游). 游览 besichtigt einen Ort und schaut ihn sich an (游览长城)."
+    },
+    {
+      "words": [
+        "归还|gui1 huan2",
+        "还|huan2",
+        "退还|tui4 huan2",
+        "退|tui4"
+      ],
+      "why": "归还 gibt Geliehenes förmlich zurück (按时归还). 还 ist das Alltagswort, 退还 gibt Geld oder Ware zurück, die man nicht behält, 退 ist kurz dafür."
+    },
+    {
+      "words": [
+        "呆|dai1",
+        "待|dai1",
+        "留|liu2",
+        "留下|liu2 xia5"
+      ],
+      "why": "呆 und 待, beide dāi, heißen „sich aufhalten“ an einem Ort (在家呆着). 留 und 留下 heißen „dableiben“, wenn andere gehen, oder „zurücklassen“."
+    },
+    {
+      "words": [
+        "素质|su4 zhi4",
+        "质量|zhi4 liang4",
+        "品|pin3",
+        "品质|pin3 zhi4"
+      ],
+      "why": "素质 ist die Qualität eines Menschen: Bildung, Benehmen, Können (素质高). 质量 ist die Qualität einer Sache, 品质 der Charakter oder die Güte, 品 kurz dafür."
+    },
+    {
+      "words": [
+        "当今|dang1 jin1",
+        "目前|mu4 qian2",
+        "当前|dang1 qian2"
+      ],
+      "why": "当今 meint die heutige Zeit allgemein und klingt gehoben (当今社会). 目前 und 当前 heißen „zurzeit, im Moment“ (目前还不清楚)."
+    },
+    {
+      "words": [
+        "赋予|fu4 yu3",
+        "借|jie4"
+      ],
+      "why": "赋予 verleiht Bedeutung, Rechte oder Aufgaben (赋予意义). 借 verleiht Dinge für eine Weile oder leiht sie sich (借书)."
+    },
+    {
+      "words": [
+        "持久|chi2 jiu3",
+        "持续|chi2 xu4",
+        "长久|chang2 jiu3"
+      ],
+      "why": "持久 heißt „lange anhaltend“ von Wirkung oder Gefühl (效果持久). 持续 heißt „ohne Pause weitergehen“ (持续下雨), 长久 „für lange Zeit“."
+    },
+    {
+      "words": [
+        "专注|zhuan1 zhu4",
+        "专心|zhuan1 xin1"
+      ],
+      "why": "专注 ist „ganz vertieft“, auch lange in eine Sache (专注地拍照). 专心 heißt „bei der Sache sein“, oft als Mahnung (专心听讲)."
+    },
+    {
+      "words": [
+        "轮船|lun2 chuan2",
+        "船|chuan2"
+      ],
+      "why": "轮船 ist ein großes Schiff mit Motor, früher ein Dampfer, vor allem im Verkehr (坐轮船). 船 ist jedes Schiff oder Boot, groß oder klein."
+    },
+    {
+      "words": [
+        "海岸|hai3 an4",
+        "岸|an4"
+      ],
+      "why": "海岸 ist die Küste am Meer (海岸上). 岸 ist jedes Ufer, auch an Fluss oder See (河岸, 上岸)."
+    },
+    {
+      "words": [
+        "风光|feng1 guang1",
+        "景色|jing3 se4"
+      ],
+      "why": "风光 ist die schöne Landschaft, die man vor sich hat, oft mit 美 (风光很美). 景色 ist der Anblick einer Gegend allgemein, auch im Lauf der Jahreszeiten."
+    },
+    {
+      "words": [
+        "渡|du4",
+        "过|guo4"
+      ],
+      "why": "渡 heißt über Wasser setzen, mit Schiff oder Fähre (渡河), bildlich auch eine schwere Zeit überstehen. 过 ist das Alltagswort für jedes Überqueren (过马路)."
+    },
+    {
+      "words": [
+        "环|huan2",
+        "圈|quan1",
+        "戒指|jie4 zhi5"
+      ],
+      "why": "环 ist ein fester Ring als Ding, etwa ein Glied oder Schlüsselring. 圈 ist ein Kreis oder eine Runde, auch zum Zählen (跑三圈). 戒指 ist nur der Ring am Finger."
+    },
+    {
+      "words": [
+        "方位|fang1 wei4",
+        "方向|fang1 xiang4",
+        "方|fang1"
+      ],
+      "why": "方位 ist die Lage nach den Himmelsrichtungen, wo etwas liegt (找不到方位). 方向 ist die Richtung, in die man geht, 方 kurz für Seite oder Richtung (东方)."
+    },
+    {
+      "words": [
+        "旋转|xuan2 zhuan3",
+        "转动|zhuan4 dong4"
+      ],
+      "why": "旋转 ist das Kreisen um sich selbst oder um eine Mitte, auch beim Tanzen. 转动 ist die Drehung eines Teils wie Rad, Arm oder Kopf, oft absichtlich (转动钥匙)."
+    },
+    {
+      "words": [
+        "机械|ji1 xie4",
+        "机器|ji1 qi4"
+      ],
+      "why": "机械 ist die Technik der Maschinen, auch als Fach, und heißt bildlich „stur“. 机器 ist eine einzelne Maschine (这台机器)."
+    },
+    {
+      "words": [
+        "装备|zhuang1 bei4",
+        "设备|she4 bei4"
+      ],
+      "why": "装备 ist die Ausrüstung, die man mitnimmt oder trägt, für Reise, Sport oder Einsatz. 设备 sind fest eingebaute Geräte und Anlagen in Haus oder Fabrik."
+    },
+    {
+      "words": [
+        "输送|shu1 song4",
+        "提升|ti2 sheng1"
+      ],
+      "why": "输送 befördert Dinge, Wasser oder Strom laufend an einen Ort (输送到楼上). 提升 bringt jemanden auf eine höhere Stelle oder hebt eine Qualität (提升水平)."
+    },
+    {
+      "words": [
+        "运送|yun4 song4",
+        "运|yun4",
+        "运输|yun4 shu1"
+      ],
+      "why": "运送 bringt Waren oder Fahrgäste an einen bestimmten Ort (运送到北京). 运输 ist der Transport als Bereich (交通运输), 运 das kurze Alltagswort."
+    },
+    {
+      "words": [
+        "崭新|zhan3 xin1",
+        "全新|quan2 xin1"
+      ],
+      "why": "崭新 ist nagelneu und glänzend, man sieht, dass es neu ist (崭新的鞋). 全新 heißt „völlig neu“, oft bei Produkten oder Ideen (全新的设计)."
+    },
+    {
+      "words": [
+        "代价|dai4 jia4",
+        "价格|jia4 ge2",
+        "价钱|jia4 qian2",
+        "定价|ding4 jia4",
+        "奖|jiang3",
+        "奖品|jiang3 pin3"
+      ],
+      "why": "代价 ist der Preis, den man mit Opfern bezahlt (付出代价). 价格, 价钱 und 定价 sind Geldpreise von Waren, 奖 und 奖品 ein Preis als Auszeichnung."
+    },
+    {
+      "words": [
+        "加倍|jia1 bei4",
+        "双|shuang1"
+      ],
+      "why": "加倍 heißt „verdoppeln“ oder „doppelt so sehr“ (加倍努力). 双 zählt ein Paar und heißt „doppelt“ als Eigenschaft (双人房)."
+    },
+    {
+      "words": [
+        "吸取|xi1 qu3",
+        "拉|la1",
+        "拖|tuo1",
+        "引|yin3",
+        "抽|chou1"
+      ],
+      "why": "吸取 heißt Lehren oder Nährstoffe aufnehmen (吸取教训). 拉, 拖 und 引 ziehen etwas mit Kraft zu sich, 抽 zieht etwas heraus."
+    },
+    {
+      "words": [
+        "看待|kan4 dai4",
+        "观赏|guan1 shang3"
+      ],
+      "why": "看待 heißt, wie man jemanden oder eine Sache sieht und behandelt (怎么看待这件事). 观赏 ist das Betrachten von etwas Schönem, etwa Blumen oder Landschaft."
+    },
+    {
+      "words": [
+        "坚定|jian1 ding4",
+        "坚强|jian1 qiang2"
+      ],
+      "why": "坚定 ist fest entschlossen in Willen oder Standpunkt (态度坚定). 坚强 ist stark und standhaft gegenüber Schmerz und Not."
+    },
+    {
+      "words": [
+        "恰当|qia4 dang4",
+        "合理|he2 li3",
+        "适当|shi4 dang4"
+      ],
+      "why": "恰当 heißt „genau treffend“, bei Worten, Beispielen oder Lösungen. 合理 ist vernünftig und gerecht, 适当 „im passenden Maß“ (适当休息)."
+    },
+    {
+      "words": [
+        "易于|yi4 yu2",
+        "便于|bian4 yu2"
+      ],
+      "why": "易于 heißt „leicht zu“, die Sache selbst ist einfach (易于理解). 便于 heißt „bequem für einen Zweck“, etwas erleichtert eine Tätigkeit."
+    },
+    {
+      "words": [
+        "近来|jin4 lai2",
+        "最近|zui4 jin4"
+      ],
+      "why": "近来 heißt „in letzter Zeit“ bis heute und ist eher schriftlich. 最近 ist das Alltagswort und kann auch die nahe Zukunft meinen."
+    },
+    {
+      "words": [
+        "算是|suan4 shi4",
+        "算|suan4",
+        "终于|zhong1 yu2",
+        "总算|zong3 suan4"
+      ],
+      "why": "算是 heißt „kann als … gelten“ oder „endlich doch“ mit Erleichterung. 算 heißt auch „rechnen“, 终于 und 总算 heißen „endlich“ nach langem Warten."
+    },
+    {
+      "words": [
+        "免|mian3",
+        "避免|bi4 mian3",
+        "避|bi4"
+      ],
+      "why": "免 heißt „erlassen, befreien von“ (免票) und „sich ersparen“ (免了). 避免 ist „vermeiden“ mit Absicht, 避 „ausweichen“ vor Regen oder Gefahr."
+    },
+    {
+      "words": [
+        "冲|chong4",
+        "往|wang3",
+        "向|xiang4",
+        "朝|chao2"
+      ],
+      "why": "冲 (chòng) nennt, wem etwas gilt, beim Sprechen oder Schreien (冲着他喊), und heißt „schroff“. 往, 向 und 朝 geben die Richtung einer Bewegung an."
+    },
+    {
+      "words": [
+        "捕|bu3",
+        "抓|zhua1",
+        "捉|zhuo1"
+      ],
+      "why": "捕 heißt Tiere oder Fische einfangen, eher schriftlich (捕鱼). 抓 und 捉 heißen „fangen, packen“ im Alltag (抓小偷)."
+    },
+    {
+      "words": [
+        "刺|ci4",
+        "扎|zha1"
+      ],
+      "why": "刺 ist ein Dorn oder eine Gräte und heißt auch „stechen“ (鱼刺). 扎 ist das Stechen selbst, etwa mit einer Nadel (扎了一下)."
+    },
+    {
+      "words": [
+        "棍|gun4",
+        "棒|bang4"
+      ],
+      "why": "棍 ist ein dünner, langer Stock (木棍). 棒 ist ein dickerer Stock oder Schläger und heißt auch „toll“ (真棒)."
+    },
+    {
+      "words": [
+        "望|wang4",
+        "瞧|qiao2",
+        "收看|shou1 kan4"
+      ],
+      "why": "望 ist das Schauen in die Ferne (望着海面). 瞧 ist das Alltagswort „gucken“, 收看 heißt eine Sendung im Fernsehen ansehen."
     }
   ],
   "examples": {}

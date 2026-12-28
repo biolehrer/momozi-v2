@@ -2,7 +2,7 @@
   "level": 6,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "words": {
     "求职|qiu2 zhi2": {
@@ -696,6 +696,118 @@
         "观点|guan1 dian3",
         "阳光|yang2 guang1",
         "光明|guang1 ming2"
+      ]
+    },
+    "职员|zhi2 yuan2": {
+      "wrong": [
+        "职业|zhi2 ye4",
+        "演员|yan3 yuan2",
+        "员工|yuan2 gong1"
+      ]
+    },
+    "分工|fen1 gong1": {
+      "wrong": [
+        "分钟|fen1 zhong1",
+        "工作|gong1 zuo4",
+        "分开|fen1 kai1"
+      ]
+    },
+    "文具|wen2 ju4": {
+      "wrong": [
+        "工具|gong1 ju4",
+        "文化|wen2 hua4",
+        "家具|jia1 ju4"
+      ]
+    },
+    "优先|you1 xian1": {
+      "wrong": [
+        "优秀|you1 xiu4",
+        "首先|shou3 xian1",
+        "先生|xian1 sheng5"
+      ]
+    },
+    "发电|fa1 dian4": {
+      "wrong": [
+        "发现|fa1 xian4",
+        "电视|dian4 shi4",
+        "发烧|fa1 shao1"
+      ]
+    },
+    "湿度|shi1 du4": {
+      "wrong": [
+        "温度|wen1 du4",
+        "速度|su4 du4",
+        "程度|cheng2 du4"
+      ]
+    },
+    "电源|dian4 yuan2": {
+      "wrong": [
+        "电脑|dian4 nao3",
+        "来源|lai2 yuan2",
+        "电梯|dian4 ti1"
+      ]
+    },
+    "路面|lu4 mian4": {
+      "wrong": [
+        "路口|lu4 kou3",
+        "面包|mian4 bao1",
+        "见面|jian4 mian4"
+      ]
+    },
+    "伤员|shang1 yuan2": {
+      "wrong": [
+        "受伤|shou4 shang1",
+        "员工|yuan2 gong1",
+        "演员|yan3 yuan2"
+      ]
+    },
+    "互助|hu4 zhu4": {
+      "wrong": [
+        "互相|hu4 xiang1",
+        "帮助|bang1 zhu4",
+        "互联网|hu4 lian2 wang3"
+      ]
+    },
+    "日夜|ri4 ye4": {
+      "wrong": [
+        "日记|ri4 ji4",
+        "半夜|ban4 ye4",
+        "生日|sheng1 ri4"
+      ]
+    },
+    "外来|wai4 lai2": {
+      "wrong": [
+        "外面|wai4 mian4",
+        "未来|wei4 lai2",
+        "后来|hou4 lai2"
+      ]
+    },
+    "次数|ci4 shu4": {
+      "wrong": [
+        "数字|shu4 zi4",
+        "数学|shu4 xue2",
+        "速度|su4 du4"
+      ]
+    },
+    "海面|hai3 mian4": {
+      "wrong": [
+        "海洋|hai3 yang2",
+        "面包|mian4 bao1",
+        "见面|jian4 mian4"
+      ]
+    },
+    "近来|jin4 lai2": {
+      "wrong": [
+        "将来|jiang1 lai2",
+        "后来|hou4 lai2",
+        "附近|fu4 jin4"
+      ]
+    },
+    "转动|zhuan4 dong4": {
+      "wrong": [
+        "运动|yun4 dong4",
+        "转变|zhuan3 bian4",
+        "动物|dong4 wu4"
       ]
     }
   }
