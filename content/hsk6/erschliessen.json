@@ -501,6 +501,34 @@
         "头发|tou2 fa5",
         "分钟|fen1 zhong1"
       ]
+    },
+    "跳水|tiao4 shui3": {
+      "wrong": [
+        "跳舞|tiao4 wu3",
+        "水平|shui3 ping2",
+        "开水|kai1 shui3"
+      ]
+    },
+    "国歌|guo2 ge1": {
+      "wrong": [
+        "国家|guo2 jia1",
+        "歌曲|ge1 qu3",
+        "歌手|ge1 shou3"
+      ]
+    },
+    "排名|pai2 ming2": {
+      "wrong": [
+        "排队|pai2 dui4",
+        "名字|ming2 zi5",
+        "有名|you3 ming2"
+      ]
+    },
+    "起点|qi3 dian3": {
+      "wrong": [
+        "起床|qi3 chuang2",
+        "点心|dian3 xin5",
+        "重点|zhong4 dian3"
+      ]
     }
   }
 }

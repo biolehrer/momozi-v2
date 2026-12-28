@@ -15889,6 +15889,1384 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv13",
+      "title": "Drei Meter",
+      "scene": "Trainingspause in der Schwimmhalle. Pauls Tochter setzt sich zu Lena an den Beckenrand.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "nver": {
+          "name": "女儿",
+          "de": "Pauls Tochter",
+          "voice": "f"
+        },
+        "jiaolian": {
+          "name": "教练",
+          "de": "die Trainerin",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv13-01",
+          "who": "nver",
+          "zh": "丽娜姐姐，你看见我刚才那一跳了吗？教练说，我还得再使劲一点儿。",
+          "words": [
+            "丽娜|li4 na4",
+            "姐姐|jie3 jie5",
+            "你|ni3",
+            "看见|kan4 jian4",
+            "我|wo3",
+            "刚才|gang1 cai2",
+            "那|na4",
+            "一|yi1",
+            "跳|tiao4",
+            "了|le5",
+            "吗|ma5",
+            "教练|jiao4 lian4",
+            "说|shuo1",
+            "我|wo3",
+            "还|hai2",
+            "得|dei3",
+            "再|zai4",
+            "使劲|shi3 jin4",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "li4 na4/jie3 jie5 , ni3/kan4 jian4/wo3/gang1 cai2/na4/yi2/tiao4/le5/ma5 ? jiao4 lian4/shuo1 , wo3/hai2/dei3/zai4/shi3 jin4/yi4 dian3 r5 .",
+          "de": "Lena, hast du meinen Sprung eben gesehen? Die Trainerin sagt, ich muss mich noch kräftiger abdrücken.",
+          "lit": "Große Schwester Lena, hast du meinen Sprung von eben gesehen? Die Trainerin sagt, ich muss noch ein bisschen mehr Kraft einsetzen."
+        },
+        {
+          "id": "h6-cv13-02",
+          "who": "lena",
+          "zh": "看见了！你从那么高的地方跳下来，一点儿都不犹豫，真有你的！",
+          "words": [
+            "看见|kan4 jian4",
+            "了|le5",
+            "你|ni3",
+            "从|cong2",
+            "那么|na4 me5",
+            "高|gao1",
+            "的|de5",
+            "地方|di4 fang5",
+            "跳|tiao4",
+            "下来|xia4 lai2",
+            "一点儿|yi4 dian3 r5",
+            "都|dou1",
+            "不|bu4",
+            "犹豫|you2 yu4",
+            "真|zhen1",
+            "有|you3",
+            "你|ni3",
+            "的|de5"
+          ],
+          "spoken": "kan4 jian4/le5 ! ni3/cong2/na4 me5/gao1/de5/di4 fang5/tiao4/xia4 lai5 , yi4 dian3 r5/dou1/bu4/you2 yu4 , zhen1/you2/ni3/de5 !",
+          "de": "Hab ich! Du springst von so weit oben und zögerst keinen Augenblick, alle Achtung!",
+          "lit": "Gesehen! Du springst von so einer hohen Stelle herunter und zögerst kein bisschen, du bist wirklich eine!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没看见，我一直在看手机。",
+                "words": [
+                  "没|mei2",
+                  "看见|kan4 jian4",
+                  "我|wo3",
+                  "一直|yi4 zhi2",
+                  "在|zai4",
+                  "看|kan4",
+                  "手机|shou3 ji1"
+                ],
+                "spoken": "mei2/kan4 jian4 , wo3/yi4 zhi2/zai4/kan4/shou3 ji1 .",
+                "de": "Nein, ich habe die ganze Zeit aufs Handy geschaut.",
+                "why": "Lena hat zugeschaut und will ihr Mut machen."
+              },
+              {
+                "zh": "你跳得太差了，我们还是回家吧。",
+                "words": [
+                  "你|ni3",
+                  "跳|tiao4",
+                  "得|de5",
+                  "太|tai4",
+                  "差|cha4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "还是|hai2 shi5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/tiao4/de5/tai4/cha4/le5 , wo3 men5/hai2 shi5/hui2/jia1/ba5 .",
+                "de": "Du springst zu schlecht, lass uns lieber nach Hause gehen.",
+                "why": "Das entmutigt sie, und das Training ist noch nicht vorbei."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-03",
+          "who": "nver",
+          "zh": "其实我每次站在上面，心里都有点儿怕。丽娜姐姐，你从三米的跳板上跳过吗？",
+          "words": [
+            "其实|qi2 shi2",
+            "我|wo3",
+            "每|mei3",
+            "次|ci4",
+            "站|zhan4",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "心里|xin1 li3",
+            "都|dou1",
+            "有点儿|you3 dian3 r5",
+            "怕|pa4",
+            "丽娜|li4 na4",
+            "姐姐|jie3 jie5",
+            "你|ni3",
+            "从|cong2",
+            "三|san1",
+            "米|mi3",
+            "的|de5",
+            "跳板|tiao4 ban3",
+            "上|shang4",
+            "跳|tiao4",
+            "过|guo5",
+            "吗|ma5"
+          ],
+          "spoken": "qi2 shi2/wo2/mei3/ci4/zhan4/zai4/shang4 mian5 , xin1 li3/dou1/you2 dian3 r5/pa4 . li4 na4/jie3 jie5 , ni3/cong2/san1/mi3/de5/tiao4 ban3/shang4/tiao4/guo5/ma5 ?",
+          "de": "Ehrlich gesagt habe ich jedes Mal ein bisschen Angst, wenn ich oben stehe. Lena, bist du schon mal vom Dreimeterbrett gesprungen?",
+          "lit": "Eigentlich habe ich jedes Mal, wenn ich oben stehe, im Herzen ein bisschen Angst. Große Schwester Lena, bist du schon einmal vom Drei-Meter-Sprungbrett gesprungen?"
+        },
+        {
+          "id": "h6-cv13-04",
+          "who": "lena",
+          "zh": "跳过，可是只跳过一次。那年我十三岁，在汉堡的一个游泳池。",
+          "words": [
+            "跳|tiao4",
+            "过|guo5",
+            "可是|ke3 shi4",
+            "只|zhi3",
+            "跳|tiao4",
+            "过|guo5",
+            "一|yi1",
+            "次|ci4",
+            "那|na4",
+            "年|nian2",
+            "我|wo3",
+            "十|shi2",
+            "三|san1",
+            "岁|sui4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "游泳|you2 yong3",
+            "池|chi2"
+          ],
+          "spoken": "tiao4/guo5 , ke3 shi4/zhi3/tiao4/guo5/yi2/ci4 . na4/nian2/wo3/shi2/san1/sui4 , zai4/han4 bao3/de5/yi2/ge5/you2 yong3/chi2 .",
+          "de": "Ja, aber nur ein einziges Mal. Ich war dreizehn, in einem Schwimmbad in Hamburg.",
+          "lit": "Gesprungen schon, aber nur einmal. In dem Jahr war ich dreizehn, in einem Schwimmbecken in Hamburg.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我每天都跳，一点儿也不难。",
+                "words": [
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "跳|tiao4",
+                  "一点儿|yi4 dian3 r5",
+                  "也|ye3",
+                  "不|bu4",
+                  "难|nan2"
+                ],
+                "spoken": "wo2/mei3/tian1/dou1/tiao4 , yi4 dian2 r5/ye3/bu4/nan2 .",
+                "de": "Ich springe jeden Tag, das ist überhaupt nicht schwer.",
+                "why": "Lena ist nur ein einziges Mal gesprungen."
+              },
+              {
+                "zh": "三米？我连游泳都不会。",
+                "words": [
+                  "三|san1",
+                  "米|mi3",
+                  "我|wo3",
+                  "连|lian2",
+                  "游泳|you2 yong3",
+                  "都|dou1",
+                  "不|bu4",
+                  "会|hui4"
+                ],
+                "spoken": "san1/mi3 ? wo3/lian2/you2 yong3/dou1/bu2/hui4 .",
+                "de": "Drei Meter? Ich kann nicht mal schwimmen.",
+                "why": "Lena kann schwimmen, nur nicht besonders schnell."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-05",
+          "who": "nver",
+          "zh": "才一次？那后来为什么不跳了？",
+          "words": [
+            "才|cai2",
+            "一|yi1",
+            "次|ci4",
+            "那|na4",
+            "后来|hou4 lai2",
+            "为什么|wei4 shen2 me5",
+            "不|bu4",
+            "跳|tiao4",
+            "了|le5"
+          ],
+          "spoken": "cai2/yi2/ci4 ? na4/hou4 lai2/wei4 shen2 me5/bu2/tiao4/le5 ?",
+          "de": "Nur einmal? Und warum bist du danach nicht mehr gesprungen?",
+          "lit": "Nur einmal? Warum bist du dann später nicht mehr gesprungen?"
+        },
+        {
+          "id": "h6-cv13-06",
+          "who": "lena",
+          "zh": "因为那一次太可怕了。同学们让我跳，我上去以后，在跳板上站了十分钟。",
+          "words": [
+            "因为|yin1 wei4",
+            "那|na4",
+            "一|yi1",
+            "次|ci4",
+            "太|tai4",
+            "可怕|ke3 pa4",
+            "了|le5",
+            "同学|tong2 xue2",
+            "们|men5",
+            "让|rang4",
+            "我|wo3",
+            "跳|tiao4",
+            "我|wo3",
+            "上去|shang4 qu4",
+            "以后|yi3 hou4",
+            "在|zai4",
+            "跳板|tiao4 ban3",
+            "上|shang4",
+            "站|zhan4",
+            "了|le5",
+            "十|shi2",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "yin1 wei4/na4/yi2/ci4/tai4/ke3 pa4/le5 . tong2 xue2/men5/rang4/wo3/tiao4 , wo3/shang4 qu5/yi3 hou4 , zai4/tiao4 ban3/shang4/zhan4/le5/shi2/fen1 zhong1 .",
+          "de": "Weil dieses eine Mal so schrecklich war. Meine Mitschüler wollten, dass ich springe, und als ich oben war, stand ich zehn Minuten auf dem Brett.",
+          "lit": "Weil dieses eine Mal zu furchtbar war. Die Mitschüler ließen mich springen, nachdem ich hinaufgegangen war, stand ich zehn Minuten auf dem Sprungbrett.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为跳板坏了，后来一直没修好。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "跳板|tiao4 ban3",
+                  "坏|huai4",
+                  "了|le5",
+                  "后来|hou4 lai2",
+                  "一直|yi4 zhi2",
+                  "没|mei2",
+                  "修|xiu1",
+                  "好|hao3"
+                ],
+                "spoken": "yin1 wei4/tiao4 ban3/huai4/le5 , hou4 lai2/yi4 zhi2/mei2/xiu1/hao3 .",
+                "de": "Weil das Brett kaputt war und nie repariert wurde.",
+                "why": "Der Grund war Lenas Angst, nicht das Brett."
+              },
+              {
+                "zh": "因为我得了第一名，就不用再跳了。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "得|de2",
+                  "了|le5",
+                  "第|di4",
+                  "一|yi1",
+                  "名|ming2",
+                  "就|jiu4",
+                  "不用|bu2 yong4",
+                  "再|zai4",
+                  "跳|tiao4",
+                  "了|le5"
+                ],
+                "spoken": "yin1 wei4/wo3/de2/le5/di4/yi1/ming2 , jiu4/bu2 yong4/zai4/tiao4/le5 .",
+                "de": "Weil ich Erste geworden bin und nicht mehr springen musste.",
+                "why": "Es war kein Wettkampf, und Lena hatte große Angst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-07",
+          "who": "nver",
+          "zh": "十分钟？那后面的人怎么办？",
+          "words": [
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "那|na4",
+            "后面|hou4 mian4",
+            "的|de5",
+            "人|ren2",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "shi2/fen1 zhong1 ? na4/hou4 mian5/de5/ren2/zen3 me5 ban4 ?",
+          "de": "Zehn Minuten? Und was haben die Leute hinter dir gemacht?",
+          "lit": "Zehn Minuten? Und wie haben es die Leute hinten gemacht?"
+        },
+        {
+          "id": "h6-cv13-08",
+          "who": "lena",
+          "zh": "他们等得不耐烦了，都在下面喊：快跳啊！我紧张得腿都软了。",
+          "words": [
+            "他们|ta1 men5",
+            "等|deng3",
+            "得|de5",
+            "不耐烦|bu2 nai4 fan2",
+            "了|le5",
+            "都|dou1",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "喊|han3",
+            "快|kuai4",
+            "跳|tiao4",
+            "啊|a5",
+            "我|wo3",
+            "紧张|jin3 zhang1",
+            "得|de5",
+            "腿|tui3",
+            "都|dou1",
+            "软|ruan3",
+            "了|le5"
+          ],
+          "spoken": "ta1 men5/deng3/de5/bu2 nai4 fan2/le5 , dou1/zai4/xia4 mian5/han3 : kuai4/tiao4/a5 ! wo2/jin3 zhang1/de5/tui3/dou1/ruan3/le5 .",
+          "de": "Sie wurden ungeduldig und riefen alle von unten: Spring doch endlich! Ich war so nervös, dass mir die Knie weich wurden.",
+          "lit": "Sie warteten, bis sie ungeduldig wurden, und riefen alle unten: Spring schnell! Ich war so nervös, dass sogar meine Beine weich wurden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他们都很有耐心，一直安静地等着我。",
+                "words": [
+                  "他们|ta1 men5",
+                  "都|dou1",
+                  "很|hen3",
+                  "有|you3",
+                  "耐心|nai4 xin1",
+                  "一直|yi4 zhi2",
+                  "安静|an1 jing4",
+                  "地|de5",
+                  "等|deng3",
+                  "着|zhe5",
+                  "我|wo3"
+                ],
+                "spoken": "ta1 men5/dou1/hen2/you3/nai4 xin1 , yi4 zhi2/an1 jing4/de5/deng3/zhe5/wo3 .",
+                "de": "Sie waren alle sehr geduldig und haben still auf mich gewartet.",
+                "why": "Zehn Minuten sind auch für Geduldige zu lang."
+              },
+              {
+                "zh": "后面没有人，整个游泳池只有我一个。",
+                "words": [
+                  "后面|hou4 mian4",
+                  "没有|mei2 you3",
+                  "人|ren2",
+                  "整个|zheng3 ge4",
+                  "游泳|you2 yong3",
+                  "池|chi2",
+                  "只有|zhi3 you3",
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4"
+                ],
+                "spoken": "hou4 mian5/mei2 you3/ren2 , zheng3 ge4/you2 yong3/chi2/zhi2 you2/wo3/yi2/ge5 .",
+                "de": "Hinter mir war niemand, ich war allein im Bad.",
+                "why": "Lena erzählt ja gerade von den Leuten hinter ihr."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-09",
+          "who": "nver",
+          "zh": "那最后你跳下去了吗？",
+          "words": [
+            "那|na4",
+            "最后|zui4 hou4",
+            "你|ni3",
+            "跳|tiao4",
+            "下去|xia4 qu4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "na4/zui4 hou4/ni3/tiao4/xia4 qu5/le5/ma5 ?",
+          "de": "Und bist du am Ende gesprungen?",
+          "lit": "Bist du dann am Ende hinuntergesprungen?"
+        },
+        {
+          "id": "h6-cv13-10",
+          "who": "lena",
+          "zh": "跳了。我一只手抓着鼻子，眼睛也不敢往下看，就这样掉了下去。",
+          "words": [
+            "跳|tiao4",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "只|zhi1",
+            "手|shou3",
+            "抓|zhua1",
+            "着|zhe5",
+            "鼻子|bi2 zi5",
+            "眼睛|yan3 jing5",
+            "也|ye3",
+            "不|bu4",
+            "敢|gan3",
+            "往|wang3",
+            "下|xia4",
+            "看|kan4",
+            "就|jiu4",
+            "这样|zhe4 yang4",
+            "掉|diao4",
+            "了|le5",
+            "下去|xia4 qu4"
+          ],
+          "spoken": "tiao4/le5 . wo3/yi4/zhi1/shou3/zhua1/zhe5/bi2 zi5 , yan3 jing5/ye3/bu4/gan2/wang3/xia4/kan4 , jiu4/zhe4 yang4/diao4/le5/xia4 qu5 .",
+          "de": "Ja. Ich habe mir mit einer Hand die Nase zugehalten, mich nicht getraut, nach unten zu schauen, und mich einfach fallen lassen.",
+          "lit": "Gesprungen. Ich hielt mit einer Hand die Nase, die Augen wagten auch nicht, nach unten zu sehen, und so bin ich hinuntergefallen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没有，最后我是从楼梯走下来的。",
+                "words": [
+                  "没有|mei2 you3",
+                  "最后|zui4 hou4",
+                  "我|wo3",
+                  "是|shi4",
+                  "从|cong2",
+                  "楼梯|lou2 ti1",
+                  "走|zou3",
+                  "下来|xia4 lai2",
+                  "的|de5"
+                ],
+                "spoken": "mei2 you3 , zui4 hou4/wo3/shi4/cong2/lou2 ti1/zou3/xia4 lai5/de5 .",
+                "de": "Nein, am Ende bin ich die Treppe wieder hinuntergegangen.",
+                "why": "Sie ist doch gesprungen, ein einziges Mal."
+              },
+              {
+                "zh": "跳了，而且跳得比运动员还漂亮。",
+                "words": [
+                  "跳|tiao4",
+                  "了|le5",
+                  "而且|er2 qie3",
+                  "跳|tiao4",
+                  "得|de5",
+                  "比|bi3",
+                  "运动员|yun4 dong4 yuan2",
+                  "还|hai2",
+                  "漂亮|piao4 liang5"
+                ],
+                "spoken": "tiao4/le5 , er2 qie3/tiao4/de5/bi3/yun4 dong4 yuan2/hai2/piao4 liang5 .",
+                "de": "Ja, und zwar schöner als eine Sportlerin.",
+                "why": "Lena hatte große Angst, der Sprung war alles andere als schön."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-11",
+          "who": "nver",
+          "zh": "掉下去？跳水不是掉下去！要先想好动作，然后使劲跳。",
+          "words": [
+            "掉|diao4",
+            "下去|xia4 qu4",
+            "跳水|tiao4 shui3",
+            "不|bu4",
+            "是|shi4",
+            "掉|diao4",
+            "下去|xia4 qu4",
+            "要|yao4",
+            "先|xian1",
+            "想|xiang3",
+            "好|hao3",
+            "动作|dong4 zuo4",
+            "然后|ran2 hou4",
+            "使劲|shi3 jin4",
+            "跳|tiao4"
+          ],
+          "spoken": "diao4/xia4 qu5 ? tiao4 shui3/bu2/shi4/diao4/xia4 qu5 ! yao4/xian1/xiang2/hao3/dong4 zuo4 , ran2 hou4/shi3 jin4/tiao4 .",
+          "de": "Fallen lassen? Springen heißt doch nicht fallen! Man überlegt sich zuerst die Bewegung und springt dann kräftig ab.",
+          "lit": "Hinunterfallen? Wasserspringen ist nicht hinunterfallen! Man muss zuerst die Bewegung gut durchdenken und dann kräftig springen."
+        },
+        {
+          "id": "h6-cv13-12",
+          "who": "lena",
+          "zh": "我哪儿有什么动作啊。结果肚子先到了水里，疼得我眼泪都出来了，肚子红了一个星期。",
+          "words": [
+            "我|wo3",
+            "哪儿|na3 r5",
+            "有|you3",
+            "什么|shen2 me5",
+            "动作|dong4 zuo4",
+            "啊|a5",
+            "结果|jie2 guo3",
+            "肚子|du4 zi5",
+            "先|xian1",
+            "到|dao4",
+            "了|le5",
+            "水|shui3",
+            "里|li3",
+            "疼|teng2",
+            "得|de5",
+            "我|wo3",
+            "眼泪|yan3 lei4",
+            "都|dou1",
+            "出来|chu1 lai2",
+            "了|le5",
+            "肚子|du4 zi5",
+            "红|hong2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1"
+          ],
+          "spoken": "wo2/na2 r5/you3/shen2 me5/dong4 zuo4/a5 . jie2 guo3/du4 zi5/xian1/dao4/le5/shui3/li5 , teng2/de5/wo2/yan3 lei4/dou1/chu1 lai5/le5 , du4 zi5/hong2/le5/yi2/ge5/xing1 qi1 .",
+          "de": "Von wegen Bewegung. Ich bin mit dem Bauch zuerst aufgeklatscht, es tat so weh, dass mir die Tränen kamen, und der Bauch war eine Woche lang rot.",
+          "lit": "Wo hatte ich denn eine Bewegung. Das Ergebnis war, dass der Bauch zuerst ins Wasser kam, es tat so weh, dass sogar die Tränen herauskamen, der Bauch war eine Woche rot.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我在空中做了好几个漂亮的动作，大家都给我鼓掌。",
+                "words": [
+                  "我|wo3",
+                  "在|zai4",
+                  "空中|kong1 zhong1",
+                  "做|zuo4",
+                  "了|le5",
+                  "好|hao3",
+                  "几|ji3",
+                  "个|ge4",
+                  "漂亮|piao4 liang5",
+                  "的|de5",
+                  "动作|dong4 zuo4",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "给|gei3",
+                  "我|wo3",
+                  "鼓掌|gu3 zhang3"
+                ],
+                "spoken": "wo3/zai4/kong1 zhong1/zuo4/le5/hao2/ji3/ge5/piao4 liang5/de5/dong4 zuo4 , da4 jia1/dou1/gei2/wo2/gu2 zhang3 .",
+                "de": "Ich habe in der Luft mehrere schöne Figuren gemacht, und alle haben geklatscht.",
+                "why": "Lena konnte keinen Sprung, sie hat sich einfach fallen lassen."
+              },
+              {
+                "zh": "我一点儿都不疼，马上又上去跳了一次。",
+                "words": [
+                  "我|wo3",
+                  "一点儿|yi4 dian3 r5",
+                  "都|dou1",
+                  "不|bu4",
+                  "疼|teng2",
+                  "马上|ma3 shang4",
+                  "又|you4",
+                  "上去|shang4 qu4",
+                  "跳|tiao4",
+                  "了|le5",
+                  "一|yi1",
+                  "次|ci4"
+                ],
+                "spoken": "wo3/yi4 dian3 r5/dou1/bu4/teng2 , ma3 shang4/you4/shang4 qu5/tiao4/le5/yi2/ci4 .",
+                "de": "Es tat überhaupt nicht weh, und ich bin gleich noch einmal gesprungen.",
+                "why": "Lena ist nur ein einziges Mal gesprungen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-13",
+          "who": "nver",
+          "zh": "哈哈！所以你后来再也没上去过？",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "所以|suo3 yi3",
+            "你|ni3",
+            "后来|hou4 lai2",
+            "再|zai4",
+            "也|ye3",
+            "没|mei2",
+            "上去|shang4 qu4",
+            "过|guo5"
+          ],
+          "spoken": "ha1/ha1 ! suo2 yi2/ni3/hou4 lai2/zai4/ye3/mei2/shang4 qu5/guo5 ?",
+          "de": "Haha! Und deshalb bist du nie wieder hinaufgestiegen?",
+          "lit": "Haha! Deshalb bist du später nie wieder hinaufgegangen?"
+        },
+        {
+          "id": "h6-cv13-14",
+          "who": "lena",
+          "zh": "对。所以我觉得你比我勇敢多了。你从四月开始就跳三米，每次都跳得很好。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "你|ni3",
+            "比|bi3",
+            "我|wo3",
+            "勇敢|yong3 gan3",
+            "多|duo1",
+            "了|le5",
+            "你|ni3",
+            "从|cong2",
+            "四|si4",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "就|jiu4",
+            "跳|tiao4",
+            "三|san1",
+            "米|mi3",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "跳|tiao4",
+            "得|de5",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "dui4 . suo2 yi2/wo3/jue2 de5/ni2/bi2/wo2/yong2 gan3/duo1/le5 . ni3/cong2/si4/yue4/kai1 shi3/jiu4/tiao4/san1/mi3 , mei3/ci4/dou1/tiao4/de5/hen2/hao3 .",
+          "de": "Genau. Deshalb finde ich, dass du viel mutiger bist als ich. Seit April springst du vom Dreimeterbrett, und jedes Mal gut.",
+          "lit": "Richtig. Deshalb finde ich, dass du viel mutiger bist als ich. Du springst seit April drei Meter, jedes Mal springst du sehr gut.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，因为跳水对身体没有好处。",
+                "words": [
+                  "对|dui4",
+                  "因为|yin1 wei4",
+                  "跳水|tiao4 shui3",
+                  "对|dui4",
+                  "身体|shen1 ti3",
+                  "没有|mei2 you3",
+                  "好处|hao3 chu4"
+                ],
+                "spoken": "dui4 , yin1 wei4/tiao4 shui3/dui4/shen1 ti3/mei2 you2/hao3 chu4 .",
+                "de": "Genau, weil Springen nicht gesund ist.",
+                "why": "Lena hat nichts gegen das Springen, sie hatte nur Angst."
+              },
+              {
+                "zh": "对，我觉得你也别跳了。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "你|ni3",
+                  "也|ye3",
+                  "别|bie2",
+                  "跳|tiao4",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , wo3/jue2 de5/ni2/ye3/bie2/tiao4/le5 .",
+                "de": "Genau, ich finde, du solltest auch aufhören.",
+                "why": "Lena will ihr Mut machen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-15",
+          "who": "nver",
+          "zh": "可是我还是怕。我近视，不戴眼镜，从上面往下看，水好像特别远。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "怕|pa4",
+            "我|wo3",
+            "近视|jin4 shi4",
+            "不|bu4",
+            "戴|dai4",
+            "眼镜|yan3 jing4",
+            "从|cong2",
+            "上面|shang4 mian4",
+            "往|wang3",
+            "下|xia4",
+            "看|kan4",
+            "水|shui3",
+            "好像|hao3 xiang4",
+            "特别|te4 bie2",
+            "远|yuan3"
+          ],
+          "spoken": "ke3 shi4/wo3/hai2 shi5/pa4 . wo3/jin4 shi4 , bu2/dai4/yan3 jing4 , cong2/shang4 mian5/wang3/xia4/kan4 , shui2/hao3 xiang4/te4 bie2/yuan3 .",
+          "de": "Aber ich habe trotzdem Angst. Ich bin kurzsichtig und springe ohne Brille; wenn ich von oben hinunterschaue, wirkt das Wasser ganz weit weg.",
+          "lit": "Aber ich habe immer noch Angst. Ich bin kurzsichtig, trage keine Brille, wenn ich von oben nach unten schaue, scheint das Wasser besonders weit."
+        },
+        {
+          "id": "h6-cv13-16",
+          "who": "lena",
+          "zh": "怕是很正常的。你爸爸说，他每次跑马拉松以前，都紧张得吃不下饭。",
+          "words": [
+            "怕|pa4",
+            "是|shi4",
+            "很|hen3",
+            "正常|zheng4 chang2",
+            "的|de5",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "他|ta1",
+            "每|mei3",
+            "次|ci4",
+            "跑|pao3",
+            "马拉松|ma3 la1 song1",
+            "以前|yi3 qian2",
+            "都|dou1",
+            "紧张|jin3 zhang1",
+            "得|de5",
+            "吃|chi1",
+            "不|bu4",
+            "下|xia4",
+            "饭|fan4"
+          ],
+          "spoken": "pa4/shi4/hen3/zheng4 chang2/de5 . ni3/ba4 ba5/shuo1 , ta1/mei3/ci4/pao2/ma3 la1 song1/yi3 qian2 , dou1/jin3 zhang1/de5/chi1/bu2/xia4/fan4 .",
+          "de": "Angst zu haben ist ganz normal. Dein Papa hat erzählt, dass er vor jedem Marathon so nervös ist, dass er keinen Bissen herunterbekommt.",
+          "lit": "Angst haben ist sehr normal. Dein Papa sagt, jedes Mal, bevor er einen Marathon läuft, ist er so nervös, dass er nichts essen kann.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "怕什么？三米一点儿都不高。",
+                "words": [
+                  "怕|pa4",
+                  "什么|shen2 me5",
+                  "三|san1",
+                  "米|mi3",
+                  "一点儿|yi4 dian3 r5",
+                  "都|dou1",
+                  "不|bu4",
+                  "高|gao1"
+                ],
+                "spoken": "pa4/shen2 me5 ? san1/mi3/yi4 dian3 r5/dou1/bu4/gao1 .",
+                "de": "Wovor denn? Drei Meter sind doch überhaupt nicht hoch.",
+                "why": "Lena selbst stand zehn Minuten oben, sie weiß, wie hoch das ist."
+              },
+              {
+                "zh": "怕的人不能参加比赛。",
+                "words": [
+                  "怕|pa4",
+                  "的|de5",
+                  "人|ren2",
+                  "不|bu4",
+                  "能|neng2",
+                  "参加|can1 jia1",
+                  "比赛|bi3 sai4"
+                ],
+                "spoken": "pa4/de5/ren2/bu4/neng2/can1 jia1/bi3 sai4 .",
+                "de": "Wer Angst hat, darf nicht am Wettkampf teilnehmen.",
+                "why": "Das stimmt nicht und macht ihr nur noch mehr Angst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-17",
+          "who": "nver",
+          "zh": "真的吗？我爸爸也会紧张？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "也|ye3",
+            "会|hui4",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "zhen1/de5/ma5 ? wo3/ba4 ba5/ye3/hui4/jin3 zhang1 ?",
+          "de": "Wirklich? Mein Papa wird auch nervös?",
+          "lit": "Wirklich? Mein Papa kann auch nervös werden?"
+        },
+        {
+          "id": "h6-cv13-18",
+          "who": "lena",
+          "zh": "当然。他说，紧张不但没有坏处，反而让人更认真。",
+          "words": [
+            "当然|dang1 ran2",
+            "他|ta1",
+            "说|shuo1",
+            "紧张|jin3 zhang1",
+            "不但|bu2 dan4",
+            "没有|mei2 you3",
+            "坏处|huai4 chu4",
+            "反而|fan3 er2",
+            "让|rang4",
+            "人|ren2",
+            "更|geng4",
+            "认真|ren4 zhen1"
+          ],
+          "spoken": "dang1 ran2 . ta1/shuo1 , jin3 zhang1/bu2 dan4/mei2 you3/huai4 chu4 , fan3 er2/rang4/ren2/geng4/ren4 zhen1 .",
+          "de": "Natürlich. Er sagt, Nervosität schade nicht, im Gegenteil, sie mache einen aufmerksamer.",
+          "lit": "Natürlich. Er sagt, Nervosität hat nicht nur keinen Nachteil, sondern lässt einen im Gegenteil gewissenhafter sein.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "当然，所以他每天都不去上班。",
+                "words": [
+                  "当然|dang1 ran2",
+                  "所以|suo3 yi3",
+                  "他|ta1",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "不|bu4",
+                  "去|qu4",
+                  "上班|shang4 ban1"
+                ],
+                "spoken": "dang1 ran2 , suo2 yi3/ta1/mei3/tian1/dou1/bu2/qu4/shang4 ban1 .",
+                "de": "Natürlich, deshalb geht er jeden Tag nicht zur Arbeit.",
+                "why": "Paul arbeitet, auch wenn er manchmal nervös ist."
+              },
+              {
+                "zh": "不会，你爸爸什么都不怕。",
+                "words": [
+                  "不|bu4",
+                  "会|hui4",
+                  "你|ni3",
+                  "爸爸|ba4 ba5",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "不|bu4",
+                  "怕|pa4"
+                ],
+                "spoken": "bu2/hui4 , ni3/ba4 ba5/shen2 me5/dou1/bu2/pa4 .",
+                "de": "Nein, dein Papa hat vor nichts Angst.",
+                "why": "Lena hat gerade erzählt, dass Paul nervös war."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-19",
+          "who": "jiaolian",
+          "zh": "休息够了吗？下一个就是你。记住：看前面，跳的时候脚下要有劲！",
+          "words": [
+            "休息|xiu1 xi5",
+            "够|gou4",
+            "了|le5",
+            "吗|ma5",
+            "下|xia4",
+            "一|yi1",
+            "个|ge4",
+            "就是|jiu4 shi4",
+            "你|ni3",
+            "记|ji4",
+            "住|zhu4",
+            "看|kan4",
+            "前面|qian2 mian4",
+            "跳|tiao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "脚|jiao3",
+            "下|xia4",
+            "要|yao4",
+            "有劲|you3 jin4"
+          ],
+          "spoken": "xiu1 xi5/gou4/le5/ma5 ? xia4/yi2/ge5/jiu4 shi4/ni3 . ji4/zhu4 : kan4/qian2 mian5 , tiao4/de5/shi2 hou5/jiao3/xia4/yao4/you3 jin4 !",
+          "de": "Genug ausgeruht? Du bist die Nächste. Denk dran: nach vorn schauen, und beim Absprung kräftig aus den Beinen!",
+          "lit": "Hast du dich genug ausgeruht? Die Nächste bist du. Merk dir: nach vorn schauen, beim Springen muss unter den Füßen Kraft sein!"
+        },
+        {
+          "id": "h6-cv13-20",
+          "who": "nver",
+          "zh": "丽娜姐姐，你能帮我拍视频吗？晚上我要给爸爸看。",
+          "words": [
+            "丽娜|li4 na4",
+            "姐姐|jie3 jie5",
+            "你|ni3",
+            "能|neng2",
+            "帮|bang1",
+            "我|wo3",
+            "拍|pai1",
+            "视频|shi4 pin2",
+            "吗|ma5",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "要|yao4",
+            "给|gei3",
+            "爸爸|ba4 ba5",
+            "看|kan4"
+          ],
+          "spoken": "li4 na4/jie3 jie5 , ni3/neng2/bang1/wo3/pai1/shi4 pin2/ma5 ? wan3 shang5/wo3/yao4/gei3/ba4 ba5/kan4 .",
+          "de": "Lena, kannst du mich filmen? Heute Abend will ich es Papa zeigen.",
+          "lit": "Große Schwester Lena, kannst du mir helfen, ein Video zu machen? Abends will ich es Papa zeigen."
+        },
+        {
+          "id": "h6-cv13-21",
+          "who": "lena",
+          "zh": "没问题。这次我不怕，眼睛一直看着你，从你上去一直拍到你从水里出来。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "不|bu4",
+            "怕|pa4",
+            "眼睛|yan3 jing5",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "着|zhe5",
+            "你|ni3",
+            "从|cong2",
+            "你|ni3",
+            "上去|shang4 qu4",
+            "一直|yi4 zhi2",
+            "拍|pai1",
+            "到|dao4",
+            "你|ni3",
+            "从|cong2",
+            "水|shui3",
+            "里|li3",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "mei2/wen4 ti2 . zhe4/ci4/wo3/bu2/pa4 , yan3 jing5/yi4 zhi2/kan4/zhe5/ni3 , cong2/ni3/shang4 qu5/yi4 zhi2/pai1/dao4/ni3/cong2/shui3/li5/chu1 lai5 .",
+          "de": "Klar. Diesmal habe ich keine Angst und lasse dich keine Sekunde aus den Augen, vom Hinaufsteigen bis du wieder aus dem Wasser kommst.",
+          "lit": "Kein Problem. Diesmal habe ich keine Angst, die Augen schauen dich die ganze Zeit an, ich filme die ganze Zeit, von deinem Hinaufgehen, bis du aus dem Wasser herauskommst.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我只拍你上去，不拍你跳。",
+                "words": [
+                  "我|wo3",
+                  "只|zhi3",
+                  "拍|pai1",
+                  "你|ni3",
+                  "上去|shang4 qu4",
+                  "不|bu4",
+                  "拍|pai1",
+                  "你|ni3",
+                  "跳|tiao4"
+                ],
+                "spoken": "wo2/zhi3/pai1/ni3/shang4 qu5 , bu4/pai1/ni3/tiao4 .",
+                "de": "Ich filme nur, wie du hinaufsteigst, nicht den Sprung.",
+                "why": "Paul soll ja den Sprung sehen."
+              },
+              {
+                "zh": "我太紧张了，你还是让别人拍吧。",
+                "words": [
+                  "我|wo3",
+                  "太|tai4",
+                  "紧张|jin3 zhang1",
+                  "了|le5",
+                  "你|ni3",
+                  "还是|hai2 shi5",
+                  "让|rang4",
+                  "别人|bie2 ren2",
+                  "拍|pai1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/tai4/jin3 zhang1/le5 , ni3/hai2 shi5/rang4/bie2 ren2/pai1/ba5 .",
+                "de": "Ich bin zu nervös, lass lieber jemand anders filmen.",
+                "why": "Lena steht nicht auf dem Brett, filmen kann sie gut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv13-22",
+          "who": "nver",
+          "zh": "你放心，我不会在上面站十分钟的！",
+          "words": [
+            "你|ni3",
+            "放心|fang4 xin1",
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "站|zhan4",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "的|de5"
+          ],
+          "spoken": "ni3/fang4 xin1 , wo3/bu2/hui4/zai4/shang4 mian5/zhan4/shi2/fen1 zhong1/de5 !",
+          "de": "Keine Sorge, ich stehe da oben keine zehn Minuten!",
+          "lit": "Sei beruhigt, ich werde nicht zehn Minuten oben stehen!"
+        },
+        {
+          "id": "h6-cv13-23",
+          "who": "jiaolian",
+          "zh": "不错！这次比上次有劲多了，入水也很干净。",
+          "words": [
+            "不错|bu2 cuo4",
+            "这|zhe4",
+            "次|ci4",
+            "比|bi3",
+            "上|shang4",
+            "次|ci4",
+            "有劲|you3 jin4",
+            "多|duo1",
+            "了|le5",
+            "入|ru4",
+            "水|shui3",
+            "也|ye3",
+            "很|hen3",
+            "干净|gan1 jing4"
+          ],
+          "spoken": "bu2 cuo4 ! zhe4/ci4/bi3/shang4/ci4/you3 jin4/duo1/le5 , ru4/shui2/ye2/hen3/gan1 jing4 .",
+          "de": "Gut so! Viel kräftiger als beim letzten Mal, und auch sauber eingetaucht.",
+          "lit": "Nicht schlecht! Dieses Mal war viel kräftiger als letztes Mal, das Eintauchen ins Wasser war auch sehr sauber."
+        },
+        {
+          "id": "h6-cv13-24",
+          "who": "nver",
+          "zh": "丽娜姐姐，你看见了吗？这次我在上面一秒都没站！",
+          "words": [
+            "丽娜|li4 na4",
+            "姐姐|jie3 jie5",
+            "你|ni3",
+            "看见|kan4 jian4",
+            "了|le5",
+            "吗|ma5",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "一|yi1",
+            "秒|miao3",
+            "都|dou1",
+            "没|mei2",
+            "站|zhan4"
+          ],
+          "spoken": "li4 na4/jie3 jie5 , ni3/kan4 jian4/le5/ma5 ? zhe4/ci4/wo3/zai4/shang4 mian5/yi4/miao3/dou1/mei2/zhan4 !",
+          "de": "Lena, hast du gesehen? Diesmal habe ich oben keine Sekunde gestanden!",
+          "lit": "Große Schwester Lena, hast du gesehen? Dieses Mal habe ich oben nicht einmal eine Sekunde gestanden!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was soll Pauls Tochter laut der Trainerin besser machen?",
+          "options": [
+            "Sich kräftiger abdrücken.",
+            "Langsamer anlaufen.",
+            "Öfter Pause machen."
+          ],
+          "answer": 0,
+          "at": "h6-cv13-01"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv13-03",
+          "at": "h6-cv13-04",
+          "q": {
+            "id": "h6-cv13-q1",
+            "zh": "丽娜从三米的跳板上跳过几次？",
+            "words": [
+              "丽娜|li4 na4",
+              "从|cong2",
+              "三|san1",
+              "米|mi3",
+              "的|de5",
+              "跳板|tiao4 ban3",
+              "上|shang4",
+              "跳|tiao4",
+              "过|guo5",
+              "几|ji3",
+              "次|ci4"
+            ],
+            "spoken": "li4 na4/cong2/san1/mi3/de5/tiao4 ban3/shang4/tiao4/guo5/ji3/ci4 ?",
+            "de": "Wie oft ist Lena schon vom Dreimeterbrett gesprungen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv13-q1a",
+              "zh": "只跳过一次。",
+              "words": [
+                "只|zhi3",
+                "跳|tiao4",
+                "过|guo5",
+                "一|yi1",
+                "次|ci4"
+              ],
+              "spoken": "zhi3/tiao4/guo5/yi2/ci4 .",
+              "de": "Nur ein einziges Mal."
+            },
+            {
+              "id": "h6-cv13-q1b",
+              "zh": "从来没跳过。",
+              "words": [
+                "从来|cong2 lai2",
+                "没|mei2",
+                "跳|tiao4",
+                "过|guo5"
+              ],
+              "spoken": "cong2 lai2/mei2/tiao4/guo5 .",
+              "de": "Noch nie."
+            },
+            {
+              "id": "h6-cv13-q1c",
+              "zh": "每个星期都跳。",
+              "words": [
+                "每|mei3",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "都|dou1",
+                "跳|tiao4"
+              ],
+              "spoken": "mei3/ge5/xing1 qi1/dou1/tiao4 .",
+              "de": "Jede Woche."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv13-08"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv13-07",
+          "at": "h6-cv13-08",
+          "q": {
+            "id": "h6-cv13-q2",
+            "zh": "后面的人为什么让丽娜快跳？",
+            "words": [
+              "后面|hou4 mian4",
+              "的|de5",
+              "人|ren2",
+              "为什么|wei4 shen2 me5",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "快|kuai4",
+              "跳|tiao4"
+            ],
+            "spoken": "hou4 mian5/de5/ren2/wei4 shen2 me5/rang4/li4 na4/kuai4/tiao4 ?",
+            "de": "Warum riefen die Leute hinter Lena, sie solle endlich springen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv13-q2a",
+              "zh": "他们等得不耐烦了。",
+              "words": [
+                "他们|ta1 men5",
+                "等|deng3",
+                "得|de5",
+                "不耐烦|bu2 nai4 fan2",
+                "了|le5"
+              ],
+              "spoken": "ta1 men5/deng3/de5/bu2 nai4 fan2/le5 .",
+              "de": "Sie wurden beim Warten ungeduldig."
+            },
+            {
+              "id": "h6-cv13-q2b",
+              "zh": "丽娜跳得太好了。",
+              "words": [
+                "丽娜|li4 na4",
+                "跳|tiao4",
+                "得|de5",
+                "太|tai4",
+                "好|hao3",
+                "了|le5"
+              ],
+              "spoken": "li4 na4/tiao4/de5/tai4/hao3/le5 .",
+              "de": "Lena sprang zu gut."
+            },
+            {
+              "id": "h6-cv13-q2c",
+              "zh": "游泳池要关门了。",
+              "words": [
+                "游泳|you2 yong3",
+                "池|chi2",
+                "要|yao4",
+                "关|guan1",
+                "门|men2",
+                "了|le5"
+              ],
+              "spoken": "you2 yong3/chi2/yao4/guan1/men2/le5 .",
+              "de": "Das Bad machte gleich zu."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist bei Lenas Sprung passiert?",
+          "options": [
+            "Sie ist mit dem Bauch zuerst ins Wasser gefallen.",
+            "Sie ist auf der Treppe ausgerutscht.",
+            "Sie hat sich in der Luft gedreht."
+          ],
+          "answer": 0,
+          "at": "h6-cv13-12"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv13-15",
+          "gap": 5,
+          "wrong": [
+            "强壮|qiang2 zhuang4",
+            "有劲|you3 jin4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv13-16",
+          "at": "h6-cv13-18",
+          "q": {
+            "id": "h6-cv13-q3",
+            "zh": "保罗觉得紧张有什么好处？",
+            "words": [
+              "保罗|bao3 luo2",
+              "觉得|jue2 de5",
+              "紧张|jin3 zhang1",
+              "有|you3",
+              "什么|shen2 me5",
+              "好处|hao3 chu4"
+            ],
+            "spoken": "bao3 luo2/jue2 de5/jin3 zhang1/you3/shen2 me5/hao3 chu4 ?",
+            "de": "Was ist laut Paul das Gute an Nervosität?"
+          },
+          "options": [
+            {
+              "id": "h6-cv13-q3a",
+              "zh": "它让人更认真。",
+              "words": [
+                "它|ta1",
+                "让|rang4",
+                "人|ren2",
+                "更|geng4",
+                "认真|ren4 zhen1"
+              ],
+              "spoken": "ta1/rang4/ren2/geng4/ren4 zhen1 .",
+              "de": "Sie macht einen aufmerksamer."
+            },
+            {
+              "id": "h6-cv13-q3b",
+              "zh": "它让人跳得更高。",
+              "words": [
+                "它|ta1",
+                "让|rang4",
+                "人|ren2",
+                "跳|tiao4",
+                "得|de5",
+                "更|geng4",
+                "高|gao1"
+              ],
+              "spoken": "ta1/rang4/ren2/tiao4/de5/geng4/gao1 .",
+              "de": "Man springt dadurch höher."
+            },
+            {
+              "id": "h6-cv13-q3c",
+              "zh": "它让人晚上睡得更好。",
+              "words": [
+                "它|ta1",
+                "让|rang4",
+                "人|ren2",
+                "晚上|wan3 shang5",
+                "睡|shui4",
+                "得|de5",
+                "更|geng4",
+                "好|hao3"
+              ],
+              "spoken": "ta1/rang4/ren2/wan3 shang5/shui4/de5/geng4/hao3 .",
+              "de": "Man schläft dadurch nachts besser."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was rät die Trainerin vor dem nächsten Sprung?",
+          "options": [
+            "Nach vorn schauen und kräftig abspringen.",
+            "Sich die Nase zuhalten.",
+            "Nach unten ins Wasser schauen."
+          ],
+          "answer": 0,
+          "at": "h6-cv13-19"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv13-19",
+          "at": "h6-cv13-20",
+          "q": {
+            "id": "h6-cv13-q4",
+            "zh": "女儿为什么让丽娜拍视频？",
+            "words": [
+              "女儿|nv3 er2",
+              "为什么|wei4 shen2 me5",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "拍|pai1",
+              "视频|shi4 pin2"
+            ],
+            "spoken": "nv3 er2/wei4 shen2 me5/rang4/li4 na4/pai1/shi4 pin2 ?",
+            "de": "Warum soll Lena den Sprung filmen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv13-q4a",
+              "zh": "她晚上要给爸爸看。",
+              "words": [
+                "她|ta1",
+                "晚上|wan3 shang5",
+                "要|yao4",
+                "给|gei3",
+                "爸爸|ba4 ba5",
+                "看|kan4"
+              ],
+              "spoken": "ta1/wan3 shang5/yao4/gei3/ba4 ba5/kan4 .",
+              "de": "Sie will ihn abends Papa zeigen."
+            },
+            {
+              "id": "h6-cv13-q4b",
+              "zh": "教练要看视频。",
+              "words": [
+                "教练|jiao4 lian4",
+                "要|yao4",
+                "看|kan4",
+                "视频|shi4 pin2"
+              ],
+              "spoken": "jiao4 lian4/yao4/kan4/shi4 pin2 .",
+              "de": "Die Trainerin will das Video sehen."
+            },
+            {
+              "id": "h6-cv13-q4c",
+              "zh": "她要发给同学。",
+              "words": [
+                "她|ta1",
+                "要|yao4",
+                "发|fa1",
+                "给|gei3",
+                "同学|tong2 xue2"
+              ],
+              "spoken": "ta1/yao4/fa1/gei3/tong2 xue2 .",
+              "de": "Sie will es ihren Mitschülern schicken."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv13-06",
+            "h6-cv13-15",
+            "h6-cv13-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "跳水|tiao4 shui3",
+            "使劲|shi3 jin4",
+            "有劲|you3 jin4",
+            "近视|jin4 shi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
