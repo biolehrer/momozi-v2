@@ -279,6 +279,103 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g060",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 436",
+      "title": "Von allen Seiten: 你一句，我一句",
+      "summary": "Mit A 一 + Zählwort, B 一 + Zählwort sagt man, dass etwas von mehreren Seiten oder immer wieder kommt, eins nach dem anderen. 大家你一句，我一句 (dàjiā nǐ yí jù wǒ yí jù) heißt: Alle reden durcheinander, jeder sagt etwas. 大家你一句，我一句地问浩然 (dàjiā nǐ yí jù wǒ yí jù de wèn Hàorán). Alle fragen Haoran durcheinander aus.",
+      "explain": [
+        "A und B sind zwei Wörter, die zusammengehören: 你 und 我 (jeder von uns), 左 (zuǒ) und 右 (yòu) (von links und rechts, immer wieder). Dahinter steht jeweils 一 und ein Zählwort, beide Male dasselbe: 一句 (yí jù) für Sätze, 一口 (yì kǒu) für Bissen, 一个 (yí ge) für fast alles.",
+        "Die ganze Form steht oft vor 地 (de) und dem Verb: 你一句，我一句地说 (nǐ yí jù wǒ yí jù de shuō). Sie kann auch allein als Satzteil stehen: 左一个电话，右一个电话 (zuǒ yí ge diànhuà yòu yí ge diànhuà) „ein Anruf nach dem anderen“. Eine feste Form aus der Schriftsprache ist 你一言，我一语 (nǐ yì yán wǒ yì yǔ): „jeder sagt etwas dazu“."
+      ],
+      "patterns": [
+        {
+          "form": "你一 + Zählwort，我一 + Zählwort",
+          "de": "jeder (von uns) eins, alle durcheinander"
+        },
+        {
+          "form": "左一 + Zählwort + Nomen，右一 + Zählwort + Nomen",
+          "de": "eins nach dem anderen, immer wieder"
+        }
+      ],
+      "examples": [
+        "h6-l16-s31",
+        "h6-l16-s32",
+        "h6-l16-s33"
+      ],
+      "pitfalls": [
+        "Beide Hälften brauchen dasselbe Zählwort: 你一句，我一句, nicht 你一句，我一个."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g061",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 437",
+      "title": "Kreuz und quer: 东一件，西一件",
+      "summary": "Mit 东一 + Zählwort, 西一 + Zählwort sagt man, dass Dinge ohne Ordnung hier und da verteilt sind oder dass jemand ohne Plan mal dies, mal das tut. 东 (dōng) und 西 (xī) heißen hier nicht „Osten“ und „Westen“, sondern „hier“ und „da“. 衣服东一件，西一件。 Die Kleider liegen kreuz und quer herum.",
+      "explain": [
+        "Beide Hälften haben dasselbe Zählwort: 东一件，西一件 (dōng yí jiàn xī yí jiàn) für Kleider, 东一本，西一本 (dōng yì běn xī yì běn) für Bücher, 东一句，西一句 (dōng yí jù xī yí jù) für Sätze. Das Nomen steht davor oder ist schon klar: 他的书东一本，西一本.",
+        "Vor einem Verb mit 地 (de) heißt die Form „mal hier, mal da, ohne Plan“: 东一句，西一句地说 (dōng yí jù xī yí jù de shuō) „mal von diesem, mal von jenem erzählen“, 东一个，西一个地扔 (dōng yí ge xī yí ge de rēng) „kreuz und quer hinwerfen“. Das klingt oft etwas kritisch, kann aber auch freundlich sein."
+      ],
+      "patterns": [
+        {
+          "form": "Nomen + 东一 + Zählwort，西一 + Zählwort",
+          "de": "kreuz und quer, überall verstreut"
+        },
+        {
+          "form": "东一 + Zählwort，西一 + Zählwort + 地 (de) + Verb",
+          "de": "mal hier, mal da, ohne Plan"
+        }
+      ],
+      "examples": [
+        "h6-l17-s28",
+        "h6-l17-s29",
+        "h6-l17-s30"
+      ],
+      "pitfalls": [
+        "Mit 东一…，西一… zählt man nicht genau: Es heißt nicht „eins im Osten, eins im Westen“, sondern „viele, überall verstreut“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g069",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Neujahrsbesuche, 拜年 (bàinián)",
+      "summary": "In den ersten Tagen des neuen Jahres besucht man Verwandte, Freunde und Nachbarn und wünscht ihnen ein gutes Jahr. Das heißt 拜年 (bàinián). Die Jüngeren gehen zuerst zu den Älteren.",
+      "explain": [
+        "Man bringt Geschenke mit und sagt 过年好 (guònián hǎo) oder 新年好 (xīnnián hǎo). Kinder bekommen von den Älteren einen roten Umschlag, 红包 (hóngbāo). Viele grüßen heute auch per Telefon, Nachricht oder Video; zu den engsten Verwandten geht man aber, wenn es geht, selbst.",
+        "An vielen Orten ist der zweite Tag des Jahres, 初二 (chū'èr), der Tag, an dem verheiratete Töchter mit ihrem Mann zu ihren Eltern fahren: 回娘家 (huí niángjia). Er heißt darum auch 迎婿日 (yíngxùrì), „Tag, an dem man den Schwiegersohn empfängt“, oder 姑爷节 (gūyejié). Ein Sprichwort sagt: 一个姑爷半个儿 (yí ge gūye bàn ge ér), ein Schwiegersohn ist ein halber Sohn.",
+        "Die Geschenke zählt man in geraden Zahlen, etwa vier, sechs oder acht Sorten Gebäck oder Obst: 好事成双 (hǎoshì chéngshuāng), Gutes kommt paarweise. Wein, 酒 (jiǔ), passt gut, weil er wie 久 (jiǔ) „lange“ klingt."
+      ],
+      "patterns": [
+        {
+          "form": "给…拜年",
+          "de": "jemandem ein gutes neues Jahr wünschen (oft mit Besuch)"
+        },
+        {
+          "form": "过年好！ (guònián hǎo)",
+          "de": "Frohes neues Jahr!"
+        },
+        {
+          "form": "回娘家 (huí niángjia)",
+          "de": "als verheiratete Tochter die eigenen Eltern besuchen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
