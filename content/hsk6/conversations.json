@@ -18472,6 +18472,1391 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv15",
+      "title": "Die Rechnung",
+      "scene": "Abends am Küchentisch legt Xiaoyu Haoran eine Rechnung vor; Lena kommt mit einem Geschenk.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv15-01",
+          "who": "haoran",
+          "zh": "丽娜，快进来！你怎么还带了东西？",
+          "words": [
+            "丽娜|li4 na4",
+            "快|kuai4",
+            "进来|jin4 lai2",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "还|hai2",
+            "带|dai4",
+            "了|le5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "li4 na4 , kuai4/jin4 lai5 ! ni2/zen3 me5/hai2/dai4/le5/dong1 xi5 ?",
+          "de": "Lena, komm rein! Wieso hast du denn etwas mitgebracht?",
+          "lit": "Lena, schnell herein! Wieso hast du noch Sachen mitgebracht?"
+        },
+        {
+          "id": "h6-cv15-02",
+          "who": "lena",
+          "zh": "一个小灯，是送给你们的结婚礼物。你们的阳台上正好缺一个灯。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "灯|deng1",
+            "是|shi4",
+            "送|song4",
+            "给|gei3",
+            "你们|ni3 men5",
+            "的|de5",
+            "结婚|jie2 hun1",
+            "礼物|li3 wu4",
+            "你们|ni3 men5",
+            "的|de5",
+            "阳台|yang2 tai2",
+            "上|shang4",
+            "正好|zheng4 hao3",
+            "缺|que1",
+            "一|yi1",
+            "个|ge4",
+            "灯|deng1"
+          ],
+          "spoken": "yi2/ge5/xiao3/deng1 , shi4/song4/gei2/ni3 men5/de5/jie2 hun1/li3 wu4 . ni3 men5/de5/yang2 tai2/shang5/zheng4 hao3/que1/yi2/ge5/deng1 .",
+          "de": "Eine kleine Lampe, als Hochzeitsgeschenk. Auf eurem Balkon fehlt doch gerade eine.",
+          "lit": "Eine kleine Lampe, sie ist das Hochzeitsgeschenk für euch. Auf eurem Balkon fehlt gerade eine Lampe.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一个小灯，是我自己不要的。",
+                "words": [
+                  "一|yi1",
+                  "个|ge4",
+                  "小|xiao3",
+                  "灯|deng1",
+                  "是|shi4",
+                  "我|wo3",
+                  "自己|zi4 ji3",
+                  "不要|bu2 yao4",
+                  "的|de5"
+                ],
+                "spoken": "yi2/ge5/xiao3/deng1 , shi4/wo3/zi4 ji3/bu2 yao4/de5 .",
+                "de": "Eine kleine Lampe, die ich selbst nicht mehr will.",
+                "why": "Ein Geschenk zur Hochzeit, das man selbst loswerden will, wäre unhöflich."
+              },
+              {
+                "zh": "一个小灯，你们得给我钱。",
+                "words": [
+                  "一|yi1",
+                  "个|ge4",
+                  "小|xiao3",
+                  "灯|deng1",
+                  "你们|ni3 men5",
+                  "得|dei3",
+                  "给|gei3",
+                  "我|wo3",
+                  "钱|qian2"
+                ],
+                "spoken": "yi2/ge5/xiao3/deng1 , ni3 men5/dei2/gei2/wo3/qian2 .",
+                "de": "Eine kleine Lampe, dafür müsst ihr mich bezahlen.",
+                "why": "Lena bringt ein Geschenk mit, sie verkauft nichts."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-03",
+          "who": "xiaoyu",
+          "zh": "谢谢！你来得正好，我们正在算房子的事。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "来|lai2",
+            "得|de5",
+            "正好|zheng4 hao3",
+            "我们|wo3 men5",
+            "正在|zheng4 zai4",
+            "算|suan4",
+            "房子|fang2 zi5",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "xie4 xie5 ! ni3/lai2/de5/zheng4 hao3 , wo3 men5/zheng4 zai4/suan4/fang2 zi5/de5/shi4 .",
+          "de": "Danke! Du kommst gerade richtig, wir rechnen gerade wegen der Wohnung.",
+          "lit": "Danke! Du bist gerade richtig gekommen, wir rechnen gerade die Sache mit der Wohnung."
+        },
+        {
+          "id": "h6-cv15-04",
+          "who": "lena",
+          "zh": "算房子？你们要买房子了吗？",
+          "words": [
+            "算|suan4",
+            "房子|fang2 zi5",
+            "你们|ni3 men5",
+            "要|yao4",
+            "买|mai3",
+            "房子|fang2 zi5",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "suan4/fang2 zi5 ? ni3 men5/yao4/mai3/fang2 zi5/le5/ma5 ?",
+          "de": "Ihr rechnet wegen einer Wohnung? Wollt ihr eine kaufen?",
+          "lit": "Wohnung rechnen? Werdet ihr eine Wohnung kaufen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "算房子？你们要搬回老家了吗？",
+                "words": [
+                  "算|suan4",
+                  "房子|fang2 zi5",
+                  "你们|ni3 men5",
+                  "要|yao4",
+                  "搬|ban1",
+                  "回|hui2",
+                  "老家|lao3 jia1",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "suan4/fang2 zi5 ? ni3 men5/yao4/ban1/hui2/lao3 jia1/le5/ma5 ?",
+                "de": "Ihr rechnet wegen einer Wohnung? Zieht ihr zurück in die Heimat?",
+                "why": "Von einem Umzug in die Heimat war nie die Rede."
+              },
+              {
+                "zh": "算房子？我数学不好。",
+                "words": [
+                  "算|suan4",
+                  "房子|fang2 zi5",
+                  "我|wo3",
+                  "数学|shu4 xue2",
+                  "不|bu4",
+                  "好|hao3"
+                ],
+                "spoken": "suan4/fang2 zi5 ? wo3/shu4 xue2/bu4/hao3 .",
+                "de": "Wohnung rechnen? Ich bin schlecht in Mathe.",
+                "why": "Lena will wissen, worum es geht; über sich selbst zu reden, passt nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-05",
+          "who": "haoran",
+          "zh": "今天在银行，我看中了一套新房子：九十平方，还有两个阳台！",
+          "words": [
+            "今天|jin1 tian1",
+            "在|zai4",
+            "银行|yin2 hang2",
+            "我|wo3",
+            "看中|kan4 zhong4",
+            "了|le5",
+            "一|yi1",
+            "套|tao4",
+            "新|xin1",
+            "房子|fang2 zi5",
+            "九|jiu3",
+            "十|shi2",
+            "平方|ping2 fang1",
+            "还|hai2",
+            "有|you3",
+            "两|liang3",
+            "个|ge4",
+            "阳台|yang2 tai2"
+          ],
+          "spoken": "jin1 tian1/zai4/yin2 hang2 , wo3/kan4 zhong4/le5/yi2/tao4/xin1/fang2 zi5 : jiu3/shi2/ping2 fang1 , hai2/you2/liang3/ge5/yang2 tai2 !",
+          "de": "Heute in der Bank hat mir eine neue Wohnung gefallen: neunzig Quadratmeter, und zwei Balkone!",
+          "lit": "Heute in der Bank habe ich an einer neuen Wohnung Gefallen gefunden: neunzig Quadratmeter, und es gibt noch zwei Balkone!"
+        },
+        {
+          "id": "h6-cv15-06",
+          "who": "xiaoyu",
+          "zh": "可是那个小区位于城外，他早上开车去店里，要一个多小时。路上还常常堵车。",
+          "words": [
+            "可是|ke3 shi4",
+            "那个|na4 ge5",
+            "小区|xiao3 qu1",
+            "位于|wei4 yu2",
+            "城|cheng2",
+            "外|wai4",
+            "他|ta1",
+            "早上|zao3 shang5",
+            "开车|kai1 che1",
+            "去|qu4",
+            "店|dian4",
+            "里|li3",
+            "要|yao4",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "路上|lu4 shang5",
+            "还|hai2",
+            "常常|chang2 chang2",
+            "堵车|du3 che1"
+          ],
+          "spoken": "ke3 shi4/na4 ge5/xiao3 qu1/wei4 yu2/cheng2/wai4 , ta1/zao3 shang5/kai1 che1/qu4/dian4/li5 , yao4/yi2/ge5/duo1/xiao3 shi2 . lu4 shang5/hai2/chang2 chang2/du3 che1 .",
+          "de": "Aber die Anlage liegt außerhalb der Stadt; morgens bräuchte er mit dem Auto über eine Stunde zum Laden. Und unterwegs gibt es oft Stau.",
+          "lit": "Aber jene Wohnanlage liegt außerhalb der Stadt, wenn er morgens mit dem Auto zum Laden fährt, braucht er über eine Stunde. Auf dem Weg gibt es außerdem oft Stau."
+        },
+        {
+          "id": "h6-cv15-07",
+          "who": "lena",
+          "zh": "九十平方？那得多少钱啊？",
+          "words": [
+            "九|jiu3",
+            "十|shi2",
+            "平方|ping2 fang1",
+            "那|na4",
+            "得|dei3",
+            "多少|duo1 shao5",
+            "钱|qian2",
+            "啊|a5"
+          ],
+          "spoken": "jiu3/shi2/ping2 fang1 ? na4/dei3/duo1 shao5/qian2/a5 ?",
+          "de": "Neunzig Quadratmeter? Was kostet das denn?",
+          "lit": "Neunzig Quadratmeter? Wie viel Geld braucht das denn?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "九十平方？那太小了吧。",
+                "words": [
+                  "九|jiu3",
+                  "十|shi2",
+                  "平方|ping2 fang1",
+                  "那|na4",
+                  "太|tai4",
+                  "小|xiao3",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "jiu3/shi2/ping2 fang1 ? na4/tai4/xiao3/le5/ba5 .",
+                "de": "Neunzig Quadratmeter? Das ist aber klein.",
+                "why": "Neunzig Quadratmeter sind viel größer als ihre jetzige Wohnung."
+              },
+              {
+                "zh": "九十平方？那我也搬过去住。",
+                "words": [
+                  "九|jiu3",
+                  "十|shi2",
+                  "平方|ping2 fang1",
+                  "那|na4",
+                  "我|wo3",
+                  "也|ye3",
+                  "搬|ban1",
+                  "过去|guo4 qu4",
+                  "住|zhu4"
+                ],
+                "spoken": "jiu3/shi2/ping2 fang1 ? na4/wo2/ye3/ban1/guo4 qu5/zhu4 .",
+                "de": "Neunzig Quadratmeter? Dann ziehe ich auch mit ein.",
+                "why": "Lena will nicht bei dem frisch verheirateten Paar einziehen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-08",
+          "who": "xiaoyu",
+          "zh": "你看这张纸：首付要一百多万，剩下的向银行贷款，三十年，每个月还一万多。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "这|zhe4",
+            "张|zhang1",
+            "纸|zhi3",
+            "首付|shou3 fu4",
+            "要|yao4",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "万|wan4",
+            "剩|sheng4",
+            "下|xia4",
+            "的|de5",
+            "向|xiang4",
+            "银行|yin2 hang2",
+            "贷款|dai4 kuan3",
+            "三|san1",
+            "十|shi2",
+            "年|nian2",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "还|huan2",
+            "一|yi1",
+            "万|wan4",
+            "多|duo1"
+          ],
+          "spoken": "ni3/kan4/zhe4/zhang1/zhi3 : shou3 fu4/yao4/yi4/bai3/duo1/wan4 , sheng4/xia4/de5/xiang4/yin2 hang2/dai4 kuan3 , san1/shi2/nian2 , mei3/ge5/yue4/huan2/yi2/wan4/duo1 .",
+          "de": "Schau auf diesen Zettel: Die Anzahlung beträgt über eine Million, den Rest leihen wir bei der Bank, dreißig Jahre lang, jeden Monat über zehntausend zurück.",
+          "lit": "Schau dieses Papier an: Die Anzahlung braucht über eine Million, das Übrige nimmt man bei der Bank als Kredit auf, dreißig Jahre, jeden Monat zahlt man über zehntausend zurück."
+        },
+        {
+          "id": "h6-cv15-09",
+          "who": "haoran",
+          "zh": "我们两个人的储蓄加在一起，才五十五万，连首付都不够。",
+          "words": [
+            "我们|wo3 men5",
+            "两|liang3",
+            "个人|ge4 ren2",
+            "的|de5",
+            "储蓄|chu3 xu4",
+            "加|jia1",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "才|cai2",
+            "五|wu3",
+            "十|shi2",
+            "五|wu3",
+            "万|wan4",
+            "连|lian2",
+            "首付|shou3 fu4",
+            "都|dou1",
+            "不够|bu2 gou4"
+          ],
+          "spoken": "wo3 men5/liang3/ge4 ren2/de5/chu3 xu4/jia1/zai4/yi4 qi3 , cai2/wu3/shi2/wu3/wan4 , lian2/shou3 fu4/dou1/bu2 gou4 .",
+          "de": "Unsere Ersparnisse zusammen sind nur fünfhundertfünfzigtausend, das reicht nicht einmal für die Anzahlung.",
+          "lit": "Die Ersparnisse von uns zwei zusammengezählt sind nur fünfhundertfünfzigtausend, sogar für die Anzahlung reicht es nicht."
+        },
+        {
+          "id": "h6-cv15-10",
+          "who": "lena",
+          "zh": "那你们的父母不能帮一点儿吗？",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "的|de5",
+            "父母|fu4 mu3",
+            "不|bu4",
+            "能|neng2",
+            "帮|bang1",
+            "一点儿|yi4 dian3 r5",
+            "吗|ma5"
+          ],
+          "spoken": "na4/ni3 men5/de5/fu4 mu3/bu4/neng2/bang1/yi4 dian3 r5/ma5 ?",
+          "de": "Und können eure Eltern nicht ein bisschen helfen?",
+          "lit": "Können dann eure Eltern nicht ein bisschen helfen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你们去借我的钱吧，我有很多。",
+                "words": [
+                  "那|na4",
+                  "你们|ni3 men5",
+                  "去|qu4",
+                  "借|jie4",
+                  "我|wo3",
+                  "的|de5",
+                  "钱|qian2",
+                  "吧|ba5",
+                  "我|wo3",
+                  "有|you3",
+                  "很|hen3",
+                  "多|duo1"
+                ],
+                "spoken": "na4/ni3 men5/qu4/jie4/wo3/de5/qian2/ba5 , wo2/you2/hen3/duo1 .",
+                "de": "Dann leiht euch doch mein Geld, ich habe viel.",
+                "why": "Lena hat selbst kein großes Vermögen; das wäre ein leeres Versprechen."
+              },
+              {
+                "zh": "那你们别吃饭了，把钱存起来。",
+                "words": [
+                  "那|na4",
+                  "你们|ni3 men5",
+                  "别|bie2",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "了|le5",
+                  "把|ba3",
+                  "钱|qian2",
+                  "存|cun2",
+                  "起来|qi3 lai2"
+                ],
+                "spoken": "na4/ni3 men5/bie2/chi1/fan4/le5 , ba3/qian2/cun2/qi3 lai5 .",
+                "de": "Dann esst eben nichts mehr und spart das Geld.",
+                "why": "Das klingt spöttisch und hilft nicht weiter."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-11",
+          "who": "haoran",
+          "zh": "我今天刚给父母汇了两万块，给姥爷交医院的钱，怎么还能要他们的钱？",
+          "words": [
+            "我|wo3",
+            "今天|jin1 tian1",
+            "刚|gang1",
+            "给|gei3",
+            "父母|fu4 mu3",
+            "汇|hui4",
+            "了|le5",
+            "两|liang3",
+            "万|wan4",
+            "块|kuai4",
+            "给|gei3",
+            "姥爷|lao3 ye5",
+            "交|jiao1",
+            "医院|yi1 yuan4",
+            "的|de5",
+            "钱|qian2",
+            "怎么|zen3 me5",
+            "还|hai2",
+            "能|neng2",
+            "要|yao4",
+            "他们|ta1 men5",
+            "的|de5",
+            "钱|qian2"
+          ],
+          "spoken": "wo3/jin1 tian1/gang1/gei3/fu4 mu3/hui4/le5/liang3/wan4/kuai4 , gei2/lao3 ye5/jiao1/yi1 yuan4/de5/qian2 , zen3 me5/hai2/neng2/yao4/ta1 men5/de5/qian2 ?",
+          "de": "Ich habe meinen Eltern heute gerade zwanzigtausend für Opas Krankenhaus überwiesen, wie könnte ich da Geld von ihnen nehmen?",
+          "lit": "Ich habe heute gerade den Eltern zwanzigtausend Kuai überwiesen, um für Opa das Krankenhausgeld zu zahlen, wie kann ich noch ihr Geld wollen?"
+        },
+        {
+          "id": "h6-cv15-12",
+          "who": "xiaoyu",
+          "zh": "还有利息呢。三十年下来，一共要多还一百多万。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "利息|li4 xi1",
+            "呢|ne5",
+            "三|san1",
+            "十|shi2",
+            "年|nian2",
+            "下来|xia4 lai2",
+            "一共|yi2 gong4",
+            "要|yao4",
+            "多|duo1",
+            "还|huan2",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "万|wan4"
+          ],
+          "spoken": "hai2/you3/li4 xi1/ne5 . san1/shi2/nian2/xia4 lai5 , yi2 gong4/yao4/duo1/huan2/yi4/bai3/duo1/wan4 .",
+          "de": "Und dann die Zinsen. Über dreißig Jahre zahlt man insgesamt über eine Million mehr zurück.",
+          "lit": "Es gibt noch Zinsen. Dreißig Jahre zusammen, insgesamt muss man über eine Million mehr zurückzahlen."
+        },
+        {
+          "id": "h6-cv15-13",
+          "who": "lena",
+          "zh": "一百多万的利息？这也太多了吧！",
+          "words": [
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "万|wan4",
+            "的|de5",
+            "利息|li4 xi1",
+            "这|zhe4",
+            "也|ye3",
+            "太|tai4",
+            "多|duo1",
+            "了|le5",
+            "吧|ba5"
+          ],
+          "spoken": "yi4/bai3/duo1/wan4/de5/li4 xi1 ? zhe4/ye3/tai4/duo1/le5/ba5 !",
+          "de": "Über eine Million Zinsen? Das ist ja viel zu viel!",
+          "lit": "Zinsen von über einer Million? Das ist auch zu viel!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一百多万的利息？那很便宜啊。",
+                "words": [
+                  "一|yi1",
+                  "百|bai3",
+                  "多|duo1",
+                  "万|wan4",
+                  "的|de5",
+                  "利息|li4 xi1",
+                  "那|na4",
+                  "很|hen3",
+                  "便宜|pian2 yi5",
+                  "啊|a5"
+                ],
+                "spoken": "yi4/bai3/duo1/wan4/de5/li4 xi1 ? na4/hen3/pian2 yi5/a5 .",
+                "de": "Über eine Million Zinsen? Das ist doch billig.",
+                "why": "Über eine Million ist eine riesige Summe, billig ist das nicht."
+              },
+              {
+                "zh": "一百多万的利息？银行真好。",
+                "words": [
+                  "一|yi1",
+                  "百|bai3",
+                  "多|duo1",
+                  "万|wan4",
+                  "的|de5",
+                  "利息|li4 xi1",
+                  "银行|yin2 hang2",
+                  "真|zhen1",
+                  "好|hao3"
+                ],
+                "spoken": "yi4/bai3/duo1/wan4/de5/li4 xi1 ? yin2 hang2/zhen1/hao3 .",
+                "de": "Über eine Million Zinsen? Die Bank ist wirklich nett.",
+                "why": "Die Zinsen zahlt das Paar an die Bank; das ist kein Geschenk."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-14",
+          "who": "haoran",
+          "zh": "而且每天开一个多小时车，我早上四点就得出门。",
+          "words": [
+            "而且|er2 qie3",
+            "每|mei3",
+            "天|tian1",
+            "开|kai1",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "车|che1",
+            "我|wo3",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "得|dei3",
+            "出门|chu1 men2"
+          ],
+          "spoken": "er2 qie2/mei3/tian1/kai1/yi2/ge5/duo1/xiao3 shi2/che1 , wo2/zao3 shang5/si4/dian3/jiu4/dei3/chu1 men2 .",
+          "de": "Und dann jeden Tag über eine Stunde Auto fahren, da müsste ich um vier Uhr morgens aus dem Haus.",
+          "lit": "Außerdem jeden Tag über eine Stunde Auto fahren, ich müsste morgens um vier schon aus dem Haus."
+        },
+        {
+          "id": "h6-cv15-15",
+          "who": "xiaoyu",
+          "zh": "马师傅说，他儿子买了房子以后，工资一半都被银行给拿走了。他们连周末都不敢出去吃饭。",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "说|shuo1",
+            "他|ta1",
+            "儿子|er2 zi5",
+            "买|mai3",
+            "了|le5",
+            "房子|fang2 zi5",
+            "以后|yi3 hou4",
+            "工资|gong1 zi1",
+            "一半|yi2 ban4",
+            "都|dou1",
+            "被|bei4",
+            "银行|yin2 hang2",
+            "给|gei3",
+            "拿|na2",
+            "走|zou3",
+            "了|le5",
+            "他们|ta1 men5",
+            "连|lian2",
+            "周末|zhou1 mo4",
+            "都|dou1",
+            "不|bu4",
+            "敢|gan3",
+            "出去|chu1 qu4",
+            "吃|chi1",
+            "饭|fan4"
+          ],
+          "spoken": "ma3/shi1 fu5/shuo1 , ta1/er2 zi5/mai3/le5/fang2 zi5/yi3 hou4 , gong1 zi1/yi2 ban4/dou1/bei4/yin2 hang2/gei3/na2/zou3/le5 . ta1 men5/lian2/zhou1 mo4/dou1/bu4/gan3/chu1 qu5/chi1/fan4 .",
+          "de": "Meister Ma sagt, seit sein Sohn eine Wohnung gekauft hat, geht sein halber Lohn an die Bank. Sie trauen sich nicht einmal am Wochenende, essen zu gehen.",
+          "lit": "Meister Ma sagt, nachdem sein Sohn eine Wohnung gekauft hat, wird die Hälfte des Lohns von der Bank weggenommen. Sie wagen nicht einmal am Wochenende, auswärts essen zu gehen."
+        },
+        {
+          "id": "h6-cv15-16",
+          "who": "lena",
+          "zh": "那你们现在住的房子呢？你们喜欢吗？",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "现在|xian4 zai4",
+            "住|zhu4",
+            "的|de5",
+            "房子|fang2 zi5",
+            "呢|ne5",
+            "你们|ni3 men5",
+            "喜欢|xi3 huan5",
+            "吗|ma5"
+          ],
+          "spoken": "na4/ni3 men5/xian4 zai4/zhu4/de5/fang2 zi5/ne5 ? ni3 men5/xi3 huan5/ma5 ?",
+          "de": "Und eure jetzige Wohnung? Gefällt sie euch?",
+          "lit": "Und die Wohnung, in der ihr jetzt wohnt? Mögt ihr sie?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你们现在住的房子呢？卖了吧。",
+                "words": [
+                  "那|na4",
+                  "你们|ni3 men5",
+                  "现在|xian4 zai4",
+                  "住|zhu4",
+                  "的|de5",
+                  "房子|fang2 zi5",
+                  "呢|ne5",
+                  "卖|mai4",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3 men5/xian4 zai4/zhu4/de5/fang2 zi5/ne5 ? mai4/le5/ba5 .",
+                "de": "Und eure jetzige Wohnung? Verkauft sie doch.",
+                "why": "Die Wohnung ist gemietet, sie können sie nicht verkaufen."
+              },
+              {
+                "zh": "那你们现在住的房子呢？我早就不喜欢了。",
+                "words": [
+                  "那|na4",
+                  "你们|ni3 men5",
+                  "现在|xian4 zai4",
+                  "住|zhu4",
+                  "的|de5",
+                  "房子|fang2 zi5",
+                  "呢|ne5",
+                  "我|wo3",
+                  "早|zao3",
+                  "就|jiu4",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3 men5/xian4 zai4/zhu4/de5/fang2 zi5/ne5 ? wo2/zao3/jiu4/bu4/xi3 huan5/le5 .",
+                "de": "Und eure jetzige Wohnung? Die mag ich schon lange nicht mehr.",
+                "why": "Es geht darum, ob den beiden ihre Wohnung gefällt, nicht Lena."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-17",
+          "who": "xiaoyu",
+          "zh": "喜欢倒是喜欢，就是小了一点儿。",
+          "words": [
+            "喜欢|xi3 huan5",
+            "倒是|dao4 shi4",
+            "喜欢|xi3 huan5",
+            "就是|jiu4 shi4",
+            "小|xiao3",
+            "了|le5",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "xi3 huan5/dao4 shi4/xi3 huan5 , jiu4 shi4/xiao3/le5/yi4 dian3 r5 .",
+          "de": "Gefallen tut sie uns schon, sie ist nur ein bisschen klein.",
+          "lit": "Mögen, das mögen wir zwar, sie ist nur ein bisschen klein."
+        },
+        {
+          "id": "h6-cv15-18",
+          "who": "haoran",
+          "zh": "小是小，可是离店近，离你的银行也近，阳台还向南。",
+          "words": [
+            "小|xiao3",
+            "是|shi4",
+            "小|xiao3",
+            "可是|ke3 shi4",
+            "离|li2",
+            "店|dian4",
+            "近|jin4",
+            "离|li2",
+            "你|ni3",
+            "的|de5",
+            "银行|yin2 hang2",
+            "也|ye3",
+            "近|jin4",
+            "阳台|yang2 tai2",
+            "还|hai2",
+            "向|xiang4",
+            "南|nan2"
+          ],
+          "spoken": "xiao3/shi4/xiao3 , ke3 shi4/li2/dian4/jin4 , li2/ni3/de5/yin2 hang2/ye3/jin4 , yang2 tai2/hai2/xiang4/nan2 .",
+          "de": "Klein ist sie, aber nah am Laden und nah an deiner Bank, und der Balkon geht nach Süden.",
+          "lit": "Klein ist sie zwar, aber nah am Laden, auch nah an deiner Bank, der Balkon zeigt außerdem nach Süden."
+        },
+        {
+          "id": "h6-cv15-19",
+          "who": "lena",
+          "zh": "我觉得，房子小一点儿没关系，住得舒服最重要。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "房子|fang2 zi5",
+            "小|xiao3",
+            "一点儿|yi4 dian3 r5",
+            "没关系|mei2 guan1 xi5",
+            "住|zhu4",
+            "得|de5",
+            "舒服|shu1 fu5",
+            "最|zui4",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "wo3/jue2 de5 , fang2 zi5/xiao3/yi4 dian3 r5/mei2 guan1 xi5 , zhu4/de5/shu1 fu5/zui4/zhong4 yao4 .",
+          "de": "Ich finde, eine etwas kleinere Wohnung ist nicht schlimm. Hauptsache, man wohnt gern darin.",
+          "lit": "Ich finde, wenn die Wohnung ein bisschen kleiner ist, macht das nichts, bequem zu wohnen ist am wichtigsten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我觉得，房子越大越好，钱不重要。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "房子|fang2 zi5",
+                  "越|yue4",
+                  "大|da4",
+                  "越|yue4",
+                  "好|hao3",
+                  "钱|qian2",
+                  "不|bu4",
+                  "重要|zhong4 yao4"
+                ],
+                "spoken": "wo3/jue2 de5 , fang2 zi5/yue4/da4/yue4/hao3 , qian2/bu2/zhong4 yao4 .",
+                "de": "Ich finde, je größer, desto besser, Geld ist egal.",
+                "why": "Genau das Geld ist das Problem der beiden."
+              },
+              {
+                "zh": "我觉得，你们应该马上买。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "你们|ni3 men5",
+                  "应该|ying1 gai1",
+                  "马上|ma3 shang4",
+                  "买|mai3"
+                ],
+                "spoken": "wo3/jue2 de5 , ni3 men5/ying1 gai1/ma3 shang4/mai3 .",
+                "de": "Ich finde, ihr solltet sofort kaufen.",
+                "why": "Nach all den Zahlen wäre das ein seltsamer Rat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-20",
+          "who": "haoran",
+          "zh": "算了，我们还是租吧。住得近，我早上也能多睡一会儿。",
+          "words": [
+            "算了|suan4 le5",
+            "我们|wo3 men5",
+            "还是|hai2 shi5",
+            "租|zu1",
+            "吧|ba5",
+            "住|zhu4",
+            "得|de5",
+            "近|jin4",
+            "我|wo3",
+            "早上|zao3 shang5",
+            "也|ye3",
+            "能|neng2",
+            "多|duo1",
+            "睡|shui4",
+            "一会儿|yi2 hui4 r5"
+          ],
+          "spoken": "suan4 le5 , wo3 men5/hai2 shi5/zu1/ba5 . zhu4/de5/jin4 , wo2/zao3 shang5/ye3/neng2/duo1/shui4/yi2 hui4 r5 .",
+          "de": "Lassen wir das, wir mieten lieber weiter. Wenn wir nah wohnen, kann ich morgens auch länger schlafen.",
+          "lit": "Lass es, wir mieten doch lieber. Wenn man nah wohnt, kann ich morgens auch ein bisschen länger schlafen."
+        },
+        {
+          "id": "h6-cv15-21",
+          "who": "xiaoyu",
+          "zh": "我就等着你说这个呢！",
+          "words": [
+            "我|wo3",
+            "就|jiu4",
+            "等|deng3",
+            "着|zhe5",
+            "你|ni3",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "呢|ne5"
+          ],
+          "spoken": "wo3/jiu4/deng3/zhe5/ni3/shuo1/zhe4 ge5/ne5 !",
+          "de": "Genau das wollte ich hören!",
+          "lit": "Ich habe genau darauf gewartet, dass du das sagst!"
+        },
+        {
+          "id": "h6-cv15-22",
+          "who": "lena",
+          "zh": "原来你早就想好了！那这张纸是做什么的？",
+          "words": [
+            "原来|yuan2 lai2",
+            "你|ni3",
+            "早|zao3",
+            "就|jiu4",
+            "想|xiang3",
+            "好|hao3",
+            "了|le5",
+            "那|na4",
+            "这|zhe4",
+            "张|zhang1",
+            "纸|zhi3",
+            "是|shi4",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "的|de5"
+          ],
+          "spoken": "yuan2 lai2/ni2/zao3/jiu4/xiang2/hao3/le5 ! na4/zhe4/zhang1/zhi3/shi4/zuo4/shen2 me5/de5 ?",
+          "de": "Du hattest es also längst entschieden! Wozu dann der Zettel?",
+          "lit": "Also hast du es schon lange gut überlegt! Wofür ist dann dieses Papier?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "原来你早就想好了！那我走了。",
+                "words": [
+                  "原来|yuan2 lai2",
+                  "你|ni3",
+                  "早|zao3",
+                  "就|jiu4",
+                  "想|xiang3",
+                  "好|hao3",
+                  "了|le5",
+                  "那|na4",
+                  "我|wo3",
+                  "走|zou3",
+                  "了|le5"
+                ],
+                "spoken": "yuan2 lai2/ni2/zao3/jiu4/xiang2/hao3/le5 ! na4/wo2/zou3/le5 .",
+                "de": "Du hattest es also längst entschieden! Dann gehe ich.",
+                "why": "Lena ist gerade erst gekommen und neugierig, sie geht nicht einfach."
+              },
+              {
+                "zh": "原来你早就想好了！那我们去买吧。",
+                "words": [
+                  "原来|yuan2 lai2",
+                  "你|ni3",
+                  "早|zao3",
+                  "就|jiu4",
+                  "想|xiang3",
+                  "好|hao3",
+                  "了|le5",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "去|qu4",
+                  "买|mai3",
+                  "吧|ba5"
+                ],
+                "spoken": "yuan2 lai2/ni2/zao3/jiu4/xiang2/hao3/le5 ! na4/wo3 men5/qu4/mai3/ba5 .",
+                "de": "Du hattest es also längst entschieden! Dann lasst uns kaufen gehen.",
+                "why": "Entschieden haben sie sich fürs Mieten, nicht fürs Kaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-23",
+          "who": "xiaoyu",
+          "zh": "我想让他自己算清楚。他自己说出来的，以后就不会后悔。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "让|rang4",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "算|suan4",
+            "清楚|qing1 chu5",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "说|shuo1",
+            "出来|chu1 lai2",
+            "的|de5",
+            "以后|yi3 hou4",
+            "就|jiu4",
+            "不|bu4",
+            "会|hui4",
+            "后悔|hou4 hui3"
+          ],
+          "spoken": "wo2/xiang3/rang4/ta1/zi4 ji3/suan4/qing1 chu5 . ta1/zi4 ji3/shuo1/chu1 lai5/de5 , yi3 hou4/jiu4/bu2/hui4/hou4 hui3 .",
+          "de": "Ich wollte, dass er es selbst durchrechnet. Was er selbst sagt, bereut er später nicht.",
+          "lit": "Ich wollte ihn selbst klar rechnen lassen. Was er selbst ausgesprochen hat, wird er später nicht bereuen."
+        },
+        {
+          "id": "h6-cv15-24",
+          "who": "haoran",
+          "zh": "好啊，原来我被你给骗了！",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "原来|yuan2 lai2",
+            "我|wo3",
+            "被|bei4",
+            "你|ni3",
+            "给|gei3",
+            "骗|pian4",
+            "了|le5"
+          ],
+          "spoken": "hao3/a5 , yuan2 lai2/wo3/bei4/ni2/gei3/pian4/le5 !",
+          "de": "Na toll, da hast du mich also hereingelegt!",
+          "lit": "Gut, also bin ich von dir betrogen worden!"
+        },
+        {
+          "id": "h6-cv15-25",
+          "who": "xiaoyu",
+          "zh": "不是骗，是理财。我们每个月多存一点儿钱，三年以后再算一次。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "骗|pian4",
+            "是|shi4",
+            "理财|li3 cai2",
+            "我们|wo3 men5",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "多|duo1",
+            "存|cun2",
+            "一点儿|yi4 dian3 r5",
+            "钱|qian2",
+            "三|san1",
+            "年|nian2",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "算|suan4",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "bu2/shi4/pian4 , shi4/li3 cai2 . wo3 men5/mei3/ge5/yue4/duo1/cun2/yi4 dian3 r5/qian2 , san1/nian2/yi3 hou4/zai4/suan4/yi2/ci4 .",
+          "de": "Nicht hereingelegt, das ist Finanzplanung. Wir sparen jeden Monat etwas mehr und rechnen in drei Jahren noch einmal.",
+          "lit": "Nicht betrügen, das ist Geld verwalten. Wir sparen jeden Monat ein bisschen mehr Geld, nach drei Jahren rechnen wir noch einmal."
+        },
+        {
+          "id": "h6-cv15-26",
+          "who": "lena",
+          "zh": "那今天先把我的灯挂在阳台上吧！",
+          "words": [
+            "那|na4",
+            "今天|jin1 tian1",
+            "先|xian1",
+            "把|ba3",
+            "我|wo3",
+            "的|de5",
+            "灯|deng1",
+            "挂|gua4",
+            "在|zai4",
+            "阳台|yang2 tai2",
+            "上|shang4",
+            "吧|ba5"
+          ],
+          "spoken": "na4/jin1 tian1/xian1/ba2/wo3/de5/deng1/gua4/zai4/yang2 tai2/shang5/ba5 !",
+          "de": "Dann hängen wir heute erst mal meine Lampe auf den Balkon!",
+          "lit": "Dann hängen wir heute zuerst meine Lampe auf dem Balkon auf!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那今天先把我的灯拿回去吧！",
+                "words": [
+                  "那|na4",
+                  "今天|jin1 tian1",
+                  "先|xian1",
+                  "把|ba3",
+                  "我|wo3",
+                  "的|de5",
+                  "灯|deng1",
+                  "拿|na2",
+                  "回去|hui2 qu4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/jin1 tian1/xian1/ba2/wo3/de5/deng1/na2/hui2 qu5/ba5 !",
+                "de": "Dann nehme ich meine Lampe heute erst mal wieder mit!",
+                "why": "Die Lampe ist ein Geschenk, Lena nimmt sie nicht zurück."
+              },
+              {
+                "zh": "那今天先去看那套新房子吧！",
+                "words": [
+                  "那|na4",
+                  "今天|jin1 tian1",
+                  "先|xian1",
+                  "去|qu4",
+                  "看|kan4",
+                  "那|na4",
+                  "套|tao4",
+                  "新|xin1",
+                  "房子|fang2 zi5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/jin1 tian1/xian1/qu4/kan4/na4/tao4/xin1/fang2 zi5/ba5 !",
+                "de": "Dann schauen wir uns heute erst mal die neue Wohnung an!",
+                "why": "Sie haben sich gerade gegen den Kauf entschieden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv15-27",
+          "who": "haoran",
+          "zh": "没问题，明天我就去买工具！",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "就|jiu4",
+            "去|qu4",
+            "买|mai3",
+            "工具|gong1 ju4"
+          ],
+          "spoken": "mei2/wen4 ti2 , ming2 tian1/wo3/jiu4/qu4/mai3/gong1 ju4 !",
+          "de": "Kein Problem, morgen kaufe ich gleich das Werkzeug!",
+          "lit": "Kein Problem, morgen gehe ich gleich Werkzeug kaufen!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h6-cv15-05",
+          "q": {
+            "id": "h6-cv15-q1",
+            "zh": "浩然今天看中的房子怎么样？",
+            "words": [
+              "浩然|hao4 ran2",
+              "今天|jin1 tian1",
+              "看中|kan4 zhong4",
+              "的|de5",
+              "房子|fang2 zi5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "hao4 ran2/jin1 tian1/kan4 zhong4/de5/fang2 zi5/zen3 me5 yang4 ?",
+            "de": "Wie ist die Wohnung, die Haoran heute gefallen hat?"
+          },
+          "options": [
+            {
+              "id": "h6-cv15-q1a",
+              "zh": "九十平方，有两个阳台。",
+              "words": [
+                "九|jiu3",
+                "十|shi2",
+                "平方|ping2 fang1",
+                "有|you3",
+                "两|liang3",
+                "个|ge4",
+                "阳台|yang2 tai2"
+              ],
+              "spoken": "jiu3/shi2/ping2 fang1 , you2/liang3/ge5/yang2 tai2 .",
+              "de": "Neunzig Quadratmeter, mit zwei Balkonen."
+            },
+            {
+              "id": "h6-cv15-q1b",
+              "zh": "六十平方，阳台向南。",
+              "words": [
+                "六|liu4",
+                "十|shi2",
+                "平方|ping2 fang1",
+                "阳台|yang2 tai2",
+                "向|xiang4",
+                "南|nan2"
+              ],
+              "spoken": "liu4/shi2/ping2 fang1 , yang2 tai2/xiang4/nan2 .",
+              "de": "Sechzig Quadratmeter, Balkon nach Süden."
+            },
+            {
+              "id": "h6-cv15-q1c",
+              "zh": "一百二十平方，在城里。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "二|er4",
+                "十|shi2",
+                "平方|ping2 fang1",
+                "在|zai4",
+                "城|cheng2",
+                "里|li3"
+              ],
+              "spoken": "yi4/bai3/er4/shi2/ping2 fang1 , zai4/cheng2/li3 .",
+              "de": "Hundertzwanzig Quadratmeter, in der Stadt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was spricht laut Xiaoyu gegen die neue Wohnung?",
+          "options": [
+            "Sie liegt außerhalb, Haoran bräuchte über eine Stunde zum Laden.",
+            "Sie hat keinen Balkon.",
+            "Sie ist zu klein für zwei."
+          ],
+          "answer": 0,
+          "at": "h6-cv15-06"
+        },
+        {
+          "q": "Wie viel haben die beiden zusammen gespart?",
+          "options": [
+            "Fünfhundertfünfzigtausend Yuan.",
+            "Über eine Million.",
+            "Zwanzigtausend Yuan."
+          ],
+          "answer": 0,
+          "at": "h6-cv15-09"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv15-10",
+          "at": "h6-cv15-11",
+          "q": {
+            "id": "h6-cv15-q2",
+            "zh": "浩然为什么不想要父母的钱？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "想|xiang3",
+              "要|yao4",
+              "父母|fu4 mu3",
+              "的|de5",
+              "钱|qian2"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/bu4/xiang3/yao4/fu4 mu3/de5/qian2 ?",
+            "de": "Warum will Haoran kein Geld von seinen Eltern?"
+          },
+          "options": [
+            {
+              "id": "h6-cv15-q2a",
+              "zh": "他刚给父母汇了钱，给姥爷交医院的钱。",
+              "words": [
+                "他|ta1",
+                "刚|gang1",
+                "给|gei3",
+                "父母|fu4 mu3",
+                "汇|hui4",
+                "了|le5",
+                "钱|qian2",
+                "给|gei3",
+                "姥爷|lao3 ye5",
+                "交|jiao1",
+                "医院|yi1 yuan4",
+                "的|de5",
+                "钱|qian2"
+              ],
+              "spoken": "ta1/gang1/gei3/fu4 mu3/hui4/le5/qian2 , gei2/lao3 ye5/jiao1/yi1 yuan4/de5/qian2 .",
+              "de": "Er hat den Eltern gerade Geld für Opas Krankenhaus überwiesen."
+            },
+            {
+              "id": "h6-cv15-q2b",
+              "zh": "他的父母没有储蓄。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "父母|fu4 mu3",
+                "没有|mei2 you3",
+                "储蓄|chu3 xu4"
+              ],
+              "spoken": "ta1/de5/fu4 mu3/mei2 you2/chu3 xu4 .",
+              "de": "Seine Eltern haben keine Ersparnisse."
+            },
+            {
+              "id": "h6-cv15-q2c",
+              "zh": "他的父母不喜欢那套房子。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "父母|fu4 mu3",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "那|na4",
+                "套|tao4",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "ta1/de5/fu4 mu3/bu4/xi3 huan5/na4/tao4/fang2 zi5 .",
+              "de": "Seinen Eltern gefällt die Wohnung nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv15-12",
+          "gap": 2,
+          "wrong": [
+            "储蓄|chu3 xu4",
+            "汇款|hui4 kuan3"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h6-cv15-15"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv15-16",
+          "at": "h6-cv15-18",
+          "q": {
+            "id": "h6-cv15-q3",
+            "zh": "他们现在的房子怎么样？",
+            "words": [
+              "他们|ta1 men5",
+              "现在|xian4 zai4",
+              "的|de5",
+              "房子|fang2 zi5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "ta1 men5/xian4 zai4/de5/fang2 zi5/zen3 me5 yang4 ?",
+            "de": "Wie ist ihre jetzige Wohnung?"
+          },
+          "options": [
+            {
+              "id": "h6-cv15-q3a",
+              "zh": "有一点儿小，可是离店和银行都近，阳台向南。",
+              "words": [
+                "有|you3",
+                "一点儿|yi4 dian3 r5",
+                "小|xiao3",
+                "可是|ke3 shi4",
+                "离|li2",
+                "店|dian4",
+                "和|he2",
+                "银行|yin2 hang2",
+                "都|dou1",
+                "近|jin4",
+                "阳台|yang2 tai2",
+                "向|xiang4",
+                "南|nan2"
+              ],
+              "spoken": "you3/yi4 dian2 r5/xiao3 , ke3 shi4/li2/dian4/he2/yin2 hang2/dou1/jin4 , yang2 tai2/xiang4/nan2 .",
+              "de": "Etwas klein, aber nah an Laden und Bank, Balkon nach Süden."
+            },
+            {
+              "id": "h6-cv15-q3b",
+              "zh": "很大，可是离店太远。",
+              "words": [
+                "很|hen3",
+                "大|da4",
+                "可是|ke3 shi4",
+                "离|li2",
+                "店|dian4",
+                "太|tai4",
+                "远|yuan3"
+              ],
+              "spoken": "hen3/da4 , ke3 shi4/li2/dian4/tai4/yuan3 .",
+              "de": "Sehr groß, aber zu weit vom Laden."
+            },
+            {
+              "id": "h6-cv15-q3c",
+              "zh": "又小又旧，他们不喜欢。",
+              "words": [
+                "又|you4",
+                "小|xiao3",
+                "又|you4",
+                "旧|jiu4",
+                "他们|ta1 men5",
+                "不|bu4",
+                "喜欢|xi3 huan5"
+              ],
+              "spoken": "you4/xiao3/you4/jiu4 , ta1 men5/bu4/xi3 huan5 .",
+              "de": "Klein und alt, sie mögen sie nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie reagiert Xiaoyu auf Haorans Entscheidung?",
+          "options": [
+            "Sie hat genau darauf gewartet.",
+            "Sie ist enttäuscht.",
+            "Sie will noch einmal rechnen."
+          ],
+          "answer": 0,
+          "at": "h6-cv15-21"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv15-23",
+          "at": "h6-cv15-25",
+          "q": {
+            "id": "h6-cv15-q4",
+            "zh": "晓雨为什么让浩然自己算？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "为什么|wei4 shen2 me5",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "自己|zi4 ji3",
+              "算|suan4"
+            ],
+            "spoken": "xiao2 yu3/wei4 shen2 me5/rang4/hao4 ran2/zi4 ji3/suan4 ?",
+            "de": "Warum lässt Xiaoyu Haoran selbst rechnen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv15-q4a",
+              "zh": "他自己说出来的，以后就不会后悔。",
+              "words": [
+                "他|ta1",
+                "自己|zi4 ji3",
+                "说|shuo1",
+                "出来|chu1 lai2",
+                "的|de5",
+                "以后|yi3 hou4",
+                "就|jiu4",
+                "不|bu4",
+                "会|hui4",
+                "后悔|hou4 hui3"
+              ],
+              "spoken": "ta1/zi4 ji3/shuo1/chu1 lai5/de5 , yi3 hou4/jiu4/bu2/hui4/hou4 hui3 .",
+              "de": "Was er selbst sagt, bereut er später nicht."
+            },
+            {
+              "id": "h6-cv15-q4b",
+              "zh": "她自己不会算。",
+              "words": [
+                "她|ta1",
+                "自己|zi4 ji3",
+                "不|bu4",
+                "会|hui4",
+                "算|suan4"
+              ],
+              "spoken": "ta1/zi4 ji3/bu2/hui4/suan4 .",
+              "de": "Sie kann selbst nicht rechnen."
+            },
+            {
+              "id": "h6-cv15-q4c",
+              "zh": "她想买那套新房子。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "买|mai3",
+                "那|na4",
+                "套|tao4",
+                "新|xin1",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "ta1/xiang2/mai3/na4/tao4/xin1/fang2 zi5 .",
+              "de": "Sie will die neue Wohnung kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv15-08",
+            "h6-cv15-14",
+            "h6-cv15-20"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "看中|kan4 zhong4",
+            "贷款|dai4 kuan3",
+            "利息|li4 xi1",
+            "储蓄|chu3 xu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

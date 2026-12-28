@@ -2222,6 +2222,172 @@
     ],
     "心灵|xin1 ling2": [
       {"zh": "音乐能让人的心灵安静下来。", "de": "Musik kann die Seele zur Ruhe bringen.", "words": ["音乐|yin1 yue4", "能|neng2", "让|rang4", "人|ren2", "的|de5", "心灵|xin1 ling2", "安静|an1 jing4", "下来|xia4 lai2"]}
+    ],
+    "住宅|zhu4 zhai2": [
+      {"zh": "这里新建了很多住宅。", "de": "Hier sind viele neue Wohnhäuser gebaut worden.", "words": ["这里|zhe4 li3", "新|xin1", "建|jian4", "了|le5", "很|hen3", "多|duo1", "住宅|zhu4 zhai2"]}
+    ],
+    "高层|gao1 ceng2": [
+      {"zh": "城市里的高层越来越多。", "de": "In der Stadt gibt es immer mehr Hochhäuser.", "words": ["城市|cheng2 shi4", "里|li3", "的|de5", "高层|gao1 ceng2", "越|yue4", "来|lai2", "越|yue4", "多|duo1"]},
+      {"sense": "Führungsebene", "zh": "这件事要等公司高层决定。", "de": "Das muss die Führungsebene der Firma entscheiden.", "words": ["这|zhe4", "件|jian4", "事|shi4", "要|yao4", "等|deng3", "公司|gong1 si1", "高层|gao1 ceng2", "决定|jue2 ding4"]}
+    ],
+    "栋|dong4": [
+      {"zh": "这栋楼有三十层。", "de": "Dieses Gebäude hat dreißig Stockwerke.", "words": ["这|zhe4", "栋|dong4", "楼|lou2", "有|you3", "三|san1", "十|shi2", "层|ceng2"]}
+    ],
+    "通风|tong1 feng1": [
+      {"zh": "做饭的时候要开窗通风。", "de": "Beim Kochen sollte man das Fenster öffnen und lüften.", "words": ["做饭|zuo4 fan4", "的|de5", "时候|shi2 hou5", "要|yao4", "开|kai1", "窗|chuang1", "通风|tong1 feng1"]}
+    ],
+    "楼道|lou2 dao4": [
+      {"zh": "楼道里不能放自行车。", "de": "Im Treppenhaus darf man keine Fahrräder abstellen.", "words": ["楼道|lou2 dao4", "里|li3", "不|bu4", "能|neng2", "放|fang4", "自行车|zi4 xing2 che1"]}
+    ],
+    "照明|zhao4 ming2": [
+      {"zh": "这个房间的照明不太好。", "de": "Die Beleuchtung in diesem Zimmer ist nicht besonders gut.", "words": ["这个|zhe4 ge5", "房间|fang2 jian1", "的|de5", "照明|zhao4 ming2", "不|bu4", "太|tai4", "好|hao3"]}
+    ],
+    "平方|ping2 fang1": [
+      {"zh": "我的房间只有十二平方。", "de": "Mein Zimmer hat nur zwölf Quadratmeter.", "words": ["我|wo3", "的|de5", "房间|fang2 jian1", "只有|zhi3 you3", "十|shi2", "二|er4", "平方|ping2 fang1"]}
+    ],
+    "尺寸|chi3 cun4": [
+      {"zh": "买床以前，先量一下尺寸。", "de": "Bevor du ein Bett kaufst, miss erst die Maße.", "words": ["买|mai3", "床|chuang2", "以前|yi3 qian2", "先|xian1", "量|liang2", "一下|yi2 xia4", "尺寸|chi3 cun4"]}
+    ],
+    "尺|chi3": [
+      {"zh": "三尺就是一米。", "de": "Drei Chi sind ein Meter.", "words": ["三|san1", "尺|chi3", "就是|jiu4 shi4", "一|yi1", "米|mi3"]}
+    ],
+    "寸|cun4": [
+      {"zh": "十寸是一尺。", "de": "Zehn Cun sind ein Chi.", "words": ["十|shi2", "寸|cun4", "是|shi4", "一|yi1", "尺|chi3"]}
+    ],
+    "房价|fang2 jia4": [
+      {"zh": "大城市的房价都很高。", "de": "In den Großstädten sind die Wohnungspreise überall hoch.", "words": ["大|da4", "城市|cheng2 shi4", "的|de5", "房价|fang2 jia4", "都|dou1", "很|hen3", "高|gao1"]}
+    ],
+    "贷款|dai4 kuan3": [
+      {"zh": "他们向银行贷款买了车。", "de": "Sie haben bei der Bank einen Kredit aufgenommen und ein Auto gekauft.", "words": ["他们|ta1 men5", "向|xiang4", "银行|yin2 hang2", "贷款|dai4 kuan3", "买|mai3", "了|le5", "车|che1"]}
+    ],
+    "首付|shou3 fu4": [
+      {"zh": "买房子以前，他们存了好几年首付。", "de": "Bevor sie die Wohnung kauften, haben sie mehrere Jahre für die Anzahlung gespart.", "words": ["买|mai3", "房子|fang2 zi5", "以前|yi3 qian2", "他们|ta1 men5", "存|cun2", "了|le5", "好|hao3", "几|ji3", "年|nian2", "首付|shou3 fu4"]}
+    ],
+    "利息|li4 xi1": [
+      {"zh": "这笔钱一年的利息是多少？", "de": "Wie viel Zinsen bringt dieses Geld im Jahr?", "words": ["这|zhe4", "笔|bi3", "钱|qian2", "一|yi1", "年|nian2", "的|de5", "利息|li4 xi1", "是|shi4", "多少|duo1 shao5"]}
+    ],
+    "分期|fen1 qi1": [
+      {"zh": "买车可以分期，一个月还两千。", "de": "Ein Auto kann man in Raten kaufen und zahlt zweitausend im Monat zurück.", "words": ["买|mai3", "车|che1", "可以|ke3 yi3", "分期|fen1 qi1", "一|yi1", "个|ge4", "月|yue4", "还|huan2", "两|liang3", "千|qian1"]}
+    ],
+    "储蓄|chu3 xu4": [
+      {"zh": "他从小就有储蓄的习惯。", "de": "Er spart schon seit seiner Kindheit regelmäßig.", "words": ["他|ta1", "从小|cong2 xiao3", "就|jiu4", "有|you3", "储蓄|chu3 xu4", "的|de5", "习惯|xi2 guan4"]}
+    ],
+    "理财|li3 cai2": [
+      {"zh": "年轻人也应该学一点儿理财。", "de": "Auch junge Leute sollten ein bisschen lernen, mit Geld umzugehen.", "words": ["年轻|nian2 qing1", "人|ren2", "也|ye3", "应该|ying1 gai1", "学|xue2", "一点儿|yi4 dian3 r5", "理财|li3 cai2"]}
+    ],
+    "基金|ji1 jin1": [
+      {"zh": "她每个月买一点儿基金。", "de": "Sie legt jeden Monat ein wenig Geld in Fonds an.", "words": ["她|ta1", "每|mei3", "个|ge4", "月|yue4", "买|mai3", "一点儿|yi4 dian3 r5", "基金|ji1 jin1"]}
+    ],
+    "金额|jin1 e2": [
+      {"zh": "请再看一下金额对不对。", "de": "Bitte schau noch einmal nach, ob der Betrag stimmt.", "words": ["请|qing3", "再|zai4", "看|kan4", "一下|yi2 xia4", "金额|jin1 e2", "对|dui4", "不|bu4", "对|dui4"]}
+    ],
+    "余额|yu2 e2": [
+      {"zh": "卡里的余额不够了。", "de": "Das Guthaben auf der Karte reicht nicht mehr.", "words": ["卡|ka3", "里|li3", "的|de5", "余额|yu2 e2", "不够|bu2 gou4", "了|le5"]}
+    ],
+    "账单|zhang4 dan1": [
+      {"zh": "这个月的电话账单来了。", "de": "Die Telefonrechnung für diesen Monat ist gekommen.", "words": ["这个|zhe4 ge5", "月|yue4", "的|de5", "电话|dian4 hua4", "账单|zhang4 dan1", "来|lai2", "了|le5"]}
+    ],
+    "算了|suan4 le5": [
+      {"zh": "算了，我们明天再说吧。", "de": "Lass gut sein, reden wir morgen weiter.", "words": ["算了|suan4 le5", "我们|wo3 men5", "明天|ming2 tian1", "再说|zai4 shuo1", "吧|ba5"]}
+    ],
+    "汇|hui4": [
+      {"zh": "我每个月给父母汇一点儿钱。", "de": "Ich überweise meinen Eltern jeden Monat ein bisschen Geld.", "words": ["我|wo3", "每|mei3", "个|ge4", "月|yue4", "给|gei3", "父母|fu4 mu3", "汇|hui4", "一点儿|yi4 dian3 r5", "钱|qian2"]}
+    ],
+    "汇款|hui4 kuan3": [
+      {"zh": "汇款要等两天才能到。", "de": "Eine Überweisung braucht zwei Tage, bis sie ankommt.", "words": ["汇款|hui4 kuan3", "要|yao4", "等|deng3", "两|liang3", "天|tian1", "才能|cai2 neng2", "到|dao4"]}
+    ],
+    "提取|ti2 qu3": [
+      {"zh": "他从银行提取了一万块钱。", "de": "Er hat zehntausend Yuan von der Bank abgehoben.", "words": ["他|ta1", "从|cong2", "银行|yin2 hang2", "提取|ti2 qu3", "了|le5", "一|yi1", "万|wan4", "块|kuai4", "钱|qian2"]}
+    ],
+    "补贴|bu3 tie1": [
+      {"zh": "公司每个月给我们交通补贴。", "de": "Die Firma zahlt uns jeden Monat einen Fahrtkostenzuschuss.", "words": ["公司|gong1 si1", "每|mei3", "个|ge4", "月|yue4", "给|gei3", "我们|wo3 men5", "交通|jiao1 tong1", "补贴|bu3 tie1"]}
+    ],
+    "公积金|gong1 ji1 jin1": [
+      {"zh": "在中国，很多人用公积金买房子。", "de": "In China kaufen viele Menschen ihre Wohnung mit Geld aus dem Wohnungsbaufonds.", "words": ["在|zai4", "中国|zhong1 guo2", "很|hen3", "多|duo1", "人|ren2", "用|yong4", "公积金|gong1 ji1 jin1", "买|mai3", "房子|fang2 zi5"]}
+    ],
+    "看中|kan4 zhong4": [
+      {"zh": "她看中了一件红大衣。", "de": "Sie hat ein Auge auf einen roten Mantel geworfen.", "words": ["她|ta1", "看中|kan4 zhong4", "了|le5", "一|yi1", "件|jian4", "红|hong2", "大衣|da4 yi1"]}
+    ],
+    "配套|pei4 tao4": [
+      {"zh": "这张桌子和这些椅子是配套的。", "de": "Dieser Tisch und diese Stühle gehören zusammen.", "words": ["这|zhe4", "张|zhang1", "桌子|zhuo1 zi5", "和|he2", "这些|zhe4 xie1", "椅子|yi3 zi5", "是|shi4", "配套|pei4 tao4", "的|de5"]}
+    ],
+    "源于|yuan2 yu2": [
+      {"zh": "这个节日源于一个老故事。", "de": "Dieses Fest geht auf eine alte Geschichte zurück.", "words": ["这个|zhe4 ge5", "节日|jie2 ri4", "源于|yuan2 yu2", "一|yi1", "个|ge4", "老|lao3", "故事|gu4 shi5"]}
+    ],
+    "重心|zhong4 xin1": [
+      {"zh": "孩子是她生活的重心。", "de": "Ihr Kind steht im Mittelpunkt ihres Lebens.", "words": ["孩子|hai2 zi5", "是|shi4", "她|ta1", "生活|sheng1 huo2", "的|de5", "重心|zhong4 xin1"]}
+    ],
+    "净|jing4": [
+      {"zh": "你别净吃肉，也吃一些菜。", "de": "Iss nicht nur Fleisch, iss auch etwas Gemüse.", "words": ["你|ni3", "别|bie2", "净|jing4", "吃|chi1", "肉|rou4", "也|ye3", "吃|chi1", "一些|yi4 xie1", "菜|cai4"]}
+    ],
+    "一同|yi4 tong2": [
+      {"zh": "明天我们一同去机场。", "de": "Morgen fahren wir zusammen zum Flughafen.", "words": ["明天|ming2 tian1", "我们|wo3 men5", "一同|yi4 tong2", "去|qu4", "机场|ji1 chang3"]}
+    ],
+    "大都|da4 du1": [
+      {"zh": "我的同学大都在北京工作。", "de": "Meine Mitschüler arbeiten größtenteils in Peking.", "words": ["我|wo3", "的|de5", "同学|tong2 xue2", "大都|da4 du1", "在|zai4", "北京|bei3 jing1", "工作|gong1 zuo4"]}
+    ],
+    "家居|jia1 ju1": [
+      {"zh": "周末我们去家居店买椅子。", "de": "Am Wochenende kaufen wir in einem Einrichtungshaus Stühle.", "words": ["周末|zhou1 mo4", "我们|wo3 men5", "去|qu4", "家居|jia1 ju1", "店|dian4", "买|mai3", "椅子|yi3 zi5"]}
+    ],
+    "电饭锅|dian4 fan4 guo1": [
+      {"zh": "用电饭锅做饭很方便。", "de": "Mit dem Reiskocher ist Reiskochen ganz einfach.", "words": ["用|yong4", "电饭锅|dian4 fan4 guo1", "做饭|zuo4 fan4", "很|hen3", "方便|fang1 bian4"]}
+    ],
+    "热水器|re4 shui3 qi4": [
+      {"zh": "热水器坏了，今天不能洗澡。", "de": "Der Boiler ist kaputt, heute kann man nicht duschen.", "words": ["热水器|re4 shui3 qi4", "坏|huai4", "了|le5", "今天|jin1 tian1", "不|bu4", "能|neng2", "洗澡|xi3 zao3"]}
+    ],
+    "浴室|yu4 shi4": [
+      {"zh": "浴室里的灯不亮了。", "de": "Das Licht im Bad geht nicht mehr.", "words": ["浴室|yu4 shi4", "里|li3", "的|de5", "灯|deng1", "不|bu4", "亮|liang4", "了|le5"]}
+    ],
+    "保修|bao3 xiu1": [
+      {"zh": "这台电视保修两年。", "de": "Auf diesen Fernseher gibt es zwei Jahre Garantie.", "words": ["这|zhe4", "台|tai2", "电视|dian4 shi4", "保修|bao3 xiu1", "两|liang3", "年|nian2"]}
+    ],
+    "插座|cha1 zuo4": [
+      {"zh": "床边没有插座，手机不能充电。", "de": "Neben dem Bett gibt es keine Steckdose, man kann das Handy nicht laden.", "words": ["床|chuang2", "边|bian1", "没有|mei2 you3", "插座|cha1 zuo4", "手机|shou3 ji1", "不|bu4", "能|neng2", "充电|chong1 dian4"]}
+    ],
+    "开关|kai1 guan1": [
+      {"zh": "灯的开关在门旁边。", "de": "Der Lichtschalter ist neben der Tür.", "words": ["灯|deng1", "的|de5", "开关|kai1 guan1", "在|zai4", "门|men2", "旁边|pang2 bian1"]}
+    ],
+    "吊|diao4": [
+      {"zh": "屋子中间吊着一个大灯。", "de": "In der Mitte des Zimmers hängt eine große Lampe.", "words": ["屋子|wu1 zi5", "中间|zhong1 jian1", "吊|diao4", "着|zhe5", "一|yi1", "个|ge4", "大|da4", "灯|deng1"]}
+    ],
+    "胶带|jiao1 dai4": [
+      {"zh": "我找不到胶带了。", "de": "Ich finde das Klebeband nicht mehr.", "words": ["我|wo3", "找|zhao3", "不|bu4", "到|dao4", "胶带|jiao1 dai4", "了|le5"]}
+    ],
+    "粘|zhan1": [
+      {"zh": "这个胶带粘不住。", "de": "Dieses Klebeband hält nicht.", "words": ["这个|zhe4 ge5", "胶带|jiao1 dai4", "粘|zhan1", "不|bu4", "住|zhu4"]}
+    ],
+    "清洁|qing1 jie2": [
+      {"zh": "要保持房间清洁。", "de": "Man muss das Zimmer sauber halten.", "words": ["要|yao4", "保持|bao3 chi2", "房间|fang2 jian1", "清洁|qing1 jie2"]}
+    ],
+    "清理|qing1 li3": [
+      {"zh": "他把旧东西都清理了。", "de": "Er hat alle alten Sachen weggeräumt.", "words": ["他|ta1", "把|ba3", "旧|jiu4", "东西|dong1 xi5", "都|dou1", "清理|qing1 li3", "了|le5"]}
+    ],
+    "清洗|qing1 xi3": [
+      {"zh": "水果吃以前要清洗干净。", "de": "Obst muss man vor dem Essen gründlich waschen.", "words": ["水果|shui3 guo3", "吃|chi1", "以前|yi3 qian2", "要|yao4", "清洗|qing1 xi3", "干净|gan1 jing4"]}
+    ],
+    "端午节|duan1 wu3 jie2": [
+      {"zh": "端午节一般在六月。", "de": "Das Drachenbootfest ist meistens im Juni.", "words": ["端午节|duan1 wu3 jie2", "一般|yi4 ban1", "在|zai4", "六|liu4", "月|yue4"]}
+    ],
+    "墙壁|qiang2 bi4": [
+      {"zh": "墙壁上挂着一张地图。", "de": "An der Wand hängt eine Landkarte.", "words": ["墙壁|qiang2 bi4", "上|shang4", "挂|gua4", "着|zhe5", "一|yi1", "张|zhang1", "地图|di4 tu2"]}
+    ],
+    "竖|shu4": [
+      {"zh": "把雨伞竖在门边吧。", "de": "Stell den Schirm aufrecht neben die Tür.", "words": ["把|ba3", "雨|yu3", "伞|san3", "竖|shu4", "在|zai4", "门|men2", "边|bian1", "吧|ba5"]}
+    ],
+    "歪|wai1": [
+      {"zh": "你的帽子戴歪了。", "de": "Deine Mütze sitzt schief.", "words": ["你|ni3", "的|de5", "帽子|mao4 zi5", "戴|dai4", "歪|wai1", "了|le5"]}
+    ],
+    "钻|zuan1": [
+      {"zh": "他在木头上钻了一个洞。", "de": "Er hat ein Loch ins Holz gebohrt.", "words": ["他|ta1", "在|zai4", "木头|mu4 tou5", "上|shang4", "钻|zuan1", "了|le5", "一|yi1", "个|ge4", "洞|dong4"]}
+    ],
+    "粽子|zong4 zi5": [
+      {"zh": "你喜欢吃甜的粽子吗？", "de": "Magst du süße Zongzi?", "words": ["你|ni3", "喜欢|xi3 huan5", "吃|chi1", "甜|tian2", "的|de5", "粽子|zong4 zi5", "吗|ma5"]}
+    ],
+    "铺|pu1": [
+      {"zh": "他在桌子上铺了一张白纸。", "de": "Er legt ein weißes Blatt Papier auf den Tisch.", "words": ["他|ta1", "在|zai4", "桌子|zhuo1 zi5", "上|shang4", "铺|pu1", "了|le5", "一|yi1", "张|zhang1", "白|bai2", "纸|zhi3"]}
+    ],
+    "红枣|hong2 zao3": [
+      {"zh": "红枣很甜，很多人喜欢吃。", "de": "Rote Datteln sind süß, viele essen sie gern.", "words": ["红枣|hong2 zao3", "很|hen3", "甜|tian2", "很|hen3", "多|duo1", "人|ren2", "喜欢|xi3 huan5", "吃|chi1"]}
     ]
   }
 }

@@ -1460,6 +1460,125 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g281",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 434",
+      "title": "Lassen wir das: … 算了",
+      "summary": "算了 (suànle) heißt „lass gut sein, vergiss es“. Allein beendet es ein Thema; am Satzende macht es aus dem Satz eine Entscheidung aus Verzicht: „dann eben …“. 我们还是租房子算了。 Dann mieten wir eben weiter.",
+      "explain": [
+        "Allein oder doppelt steht 算了 am Anfang einer Antwort und bricht ab, was gerade läuft: 算了，别说了 (suànle, bié shuō le) „lass gut sein, hör auf“. 算了吧 (suànle ba) klingt weicher und rät jemandem von etwas ab: 算了吧，太晚了 „lass es, es ist zu spät“.",
+        "Am Satzende steht 算了 hinter dem, wofür man sich nach einigem Hin und Her entscheidet, oft mit 还是, 干脆 oder 就: 不去就不去算了 „wenn wir nicht gehen, dann eben nicht“. Mit 就算了 nach einem Bedingungssatz lässt man etwas ohne Groll gelten: 他不来就算了 „wenn er nicht kommt, auch gut“."
+      ],
+      "patterns": [
+        {
+          "form": "算了 (，…)",
+          "de": "lass gut sein, vergiss es"
+        },
+        {
+          "form": "算了吧，…",
+          "de": "lass es lieber, …"
+        },
+        {
+          "form": "(还是 / 干脆) + Entscheidung + 算了",
+          "de": "dann eben …"
+        },
+        {
+          "form": "Bedingung + 就算了",
+          "de": "wenn …, dann auch gut"
+        }
+      ],
+      "examples": [
+        "h6-l71-s37",
+        "h6-l71-s39",
+        "h6-l71-s41"
+      ],
+      "pitfalls": [
+        "算了 am Satzende ist nicht „hat gerechnet“. In 我算了一下 „ich habe kurz nachgerechnet“ ist 算 das Verb „rechnen“, und 了 zeigt, dass es geschehen ist. Ebenso heißt 我不算了 „ich rechne nicht mehr“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g280",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 416",
+      "title": "Nur, gemeinsam, meistens: 净, 一同, 大都",
+      "summary": "Drei Adverbien, die vor dem Verb stehen. 净 (jìng) heißt „nur, lauter, ständig“, oft mit einem Unterton von Klage. 一同 (yìtóng) heißt „zusammen, gemeinsam“ und klingt förmlicher als 一起. 大都 (dàdōu) heißt „größtenteils, meistens“. 来银行的大都是老人。 Wer zur Bank kommt, sind meist ältere Leute.",
+      "explain": [
+        "净 gehört zur gesprochenen Sprache. Vor einem Verb heißt es „nichts anderes als …, immer nur …“: 他净买奶茶 (tā jìng mǎi nǎichá) „er kauft nichts als Milchtee“. Mit 是 heißt es „lauter“: 桌子上净是账单 „auf dem Tisch liegen lauter Rechnungen“.",
+        "一同 steht wie 一起 vor dem Verb, oft mit 和 oder 跟 davor: 他和父母一同去银行 „er geht mit seinen Eltern zusammen zur Bank“. Es klingt höflicher und schriftlicher, darum steht es gern in Einladungen und Berichten. 大都 fasst eine Gruppe zusammen, die vorher genannt ist: 这些房子大都是二十年前盖的 „diese Häuser sind größtenteils vor zwanzig Jahren gebaut“."
+      ],
+      "patterns": [
+        {
+          "form": "净 + Verb",
+          "de": "nur …, nichts als …"
+        },
+        {
+          "form": "净是 + Nomen",
+          "de": "lauter …"
+        },
+        {
+          "form": "(和 / 跟 …) 一同 + Verb",
+          "de": "zusammen …"
+        },
+        {
+          "form": "Gruppe + 大都 + Verb / Adjektiv",
+          "de": "größtenteils …, meistens …"
+        }
+      ],
+      "examples": [
+        "h6-l72-s37",
+        "h6-l72-s38",
+        "h6-l72-s39",
+        "h6-l72-s41"
+      ],
+      "pitfalls": [
+        "大都 ist ein Adverb und steht vor dem Verb, nicht vor einem Nomen: 他们大都是学生 „sie sind meist Studenten“, aber „die meisten Menschen“ heißt 大多数人 (dàduōshù rén), nicht 大都人.",
+        "Als Adverb „meistens“ liest man 大都 dàdōu. Gesprochen dàdū ist 大都 eine große Stadt, eine Hauptstadt, etwa in 大都市 (dàdūshì) „Großstadt“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g289",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Das Drachenbootfest und die Zongzi (粽子)",
+      "summary": "Das Drachenbootfest, 端午节 (Duānwǔjié), fällt auf den 5. Tag des 5. Mondmonats, 2028 auf Sonntag, den 28. Mai. Man isst 粽子 (zòngzi): Klebreis mit Füllung, in Blätter gewickelt, verschnürt und gekocht. Seit 2008 ist das Fest in China ein gesetzlicher Feiertag, seit 2009 steht es auf der UNESCO-Liste des immateriellen Kulturerbes.",
+      "explain": [
+        "Am bekanntesten ist die Geschichte vom Dichter Qu Yuan, 屈原: Er soll sich vor über zweitausend Jahren aus Kummer über sein Land in einen Fluss gestürzt haben; die Leute ruderten mit Booten hinaus, um ihn zu suchen, und warfen Reis ins Wasser. Daraus, so erzählt man, wurden die Drachenbootrennen, 赛龙舟 (sài lóngzhōu), und die Zongzi. Nicht überall ehrt man ihn: Im Süden gedenkt man zum Beispiel auch Wu Zixu, 伍子胥 (Wǔ Zǐxū).",
+        "Zum Fest gehören auch Bräuche gegen Krankheit und Unglück, denn der fünfte Monat bringt Hitze: Man steckt Beifuß, 艾草 (àicǎo), und Kalmus an die Tür, und Kinder tragen fünffarbige Seidenfäden ums Handgelenk.",
+        "Über die Füllung streitet man gern: Grob gesagt isst man im Norden eher süße Zongzi, mit roten Datteln, 红枣 (hóngzǎo), oder Bohnenpaste, im Süden eher salzige, mit Fleisch oder Eigelb. Die Frage 甜粽子还是咸粽子? (tián zòngzi háishi xián zòngzi?) „süß oder salzig?“ ist jedes Jahr ein kleiner Streit im Netz."
+      ],
+      "patterns": [
+        {
+          "form": "端午节 (Duānwǔjié)",
+          "de": "Drachenbootfest"
+        },
+        {
+          "form": "粽子 (zòngzi)",
+          "de": "Klebreis in Blättern"
+        },
+        {
+          "form": "包粽子 (bāo zòngzi)",
+          "de": "Zongzi wickeln"
+        },
+        {
+          "form": "赛龙舟 (sài lóngzhōu)",
+          "de": "Drachenbootrennen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

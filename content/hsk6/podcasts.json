@@ -19127,6 +19127,1293 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc15",
+      "title": "Ein Hörer fragt",
+      "scene": "Ein Hörer will mit seiner Freundin kaufen, ihre Eltern drängen. Haoran und Xinyi sind uneins.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc15-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc15-02",
+          "who": "haoran",
+          "zh": "我是浩然。这个星期我和晓雨一直在收拾家，所以今天有一点儿累。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "收拾|shou1 shi5",
+            "家|jia1",
+            "所以|suo3 yi3",
+            "今天|jin1 tian1",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "累|lei4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . zhe4 ge5/xing1 qi1/wo3/he2/xiao2 yu3/yi4 zhi2/zai4/shou1 shi5/jia1 , suo2 yi3/jin1 tian1/you3/yi4 dian3 r5/lei4 .",
+          "de": "Ich bin Haoran. Xiaoyu und ich haben die ganze Woche die Wohnung eingerichtet, darum bin ich heute ein bisschen müde.",
+          "lit": "Ich bin Haoran. Diese Woche haben Xiaoyu und ich die ganze Zeit das Zuhause hergerichtet, darum bin ich heute ein bisschen müde."
+        },
+        {
+          "id": "h6-pc15-03",
+          "who": "xinyi",
+          "zh": "我听说，你用胶带把镜子粘在门上，半夜它掉下来了？晓雨还以为有人进来了。",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "用|yong4",
+            "胶带|jiao1 dai4",
+            "把|ba3",
+            "镜子|jing4 zi5",
+            "粘|zhan1",
+            "在|zai4",
+            "门|men2",
+            "上|shang4",
+            "半夜|ban4 ye4",
+            "它|ta1",
+            "掉|diao4",
+            "下来|xia4 lai2",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "有|you3",
+            "人|ren2",
+            "进来|jin4 lai2",
+            "了|le5"
+          ],
+          "spoken": "wo3/ting1 shuo1 , ni3/yong4/jiao1 dai4/ba3/jing4 zi5/zhan1/zai4/men2/shang5 , ban4 ye4/ta1/diao4/xia4 lai5/le5 ? xiao2 yu3/hai2/yi3 wei2/you3/ren2/jin4 lai5/le5 .",
+          "de": "Ich habe gehört, du hast einen Spiegel mit Klebeband an die Tür geklebt, und mitten in der Nacht ist er heruntergefallen? Xiaoyu dachte schon, es sei jemand eingebrochen.",
+          "lit": "Ich habe gehört, du hast mit Klebeband den Spiegel an die Tür geklebt, und mitten in der Nacht ist er heruntergefallen? Xiaoyu dachte sogar, es sei jemand hereingekommen."
+        },
+        {
+          "id": "h6-pc15-04",
+          "who": "haoran",
+          "zh": "这个就别说了！房东不让在墙上打洞，我只好什么都用胶带粘。",
+          "words": [
+            "这个|zhe4 ge5",
+            "就|jiu4",
+            "别|bie2",
+            "说|shuo1",
+            "了|le5",
+            "房东|fang2 dong1",
+            "不|bu4",
+            "让|rang4",
+            "在|zai4",
+            "墙|qiang2",
+            "上|shang4",
+            "打|da3",
+            "洞|dong4",
+            "我|wo3",
+            "只好|zhi3 hao3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "用|yong4",
+            "胶带|jiao1 dai4",
+            "粘|zhan1"
+          ],
+          "spoken": "zhe4 ge5/jiu4/bie2/shuo1/le5 ! fang2 dong1/bu2/rang4/zai4/qiang2/shang5/da3/dong4 , wo2/zhi2 hao3/shen2 me5/dou1/yong4/jiao1 dai4/zhan1 .",
+          "de": "Darüber reden wir lieber nicht! Der Vermieter erlaubt keine Löcher in der Wand, also musste ich alles mit Klebeband festkleben.",
+          "lit": "Das sag lieber nicht! Der Vermieter lässt einen keine Löcher in die Wand machen, ich konnte nur alles mit Klebeband kleben."
+        },
+        {
+          "id": "h6-pc15-05",
+          "who": "xinyi",
+          "zh": "好，那我们说正事。这次有一位听众给我们写信，问的恰好是房子的问题。",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "我们|wo3 men5",
+            "说|shuo1",
+            "正|zheng4",
+            "事|shi4",
+            "这|zhe4",
+            "次|ci4",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "写|xie3",
+            "信|xin4",
+            "问|wen4",
+            "的|de5",
+            "恰好|qia4 hao3",
+            "是|shi4",
+            "房子|fang2 zi5",
+            "的|de5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "hao3 , na4/wo3 men5/shuo1/zheng4/shi4 . zhe4/ci4/you3/yi2/wei4/ting1 zhong4/gei2/wo3 men5/xie3/xin4 , wen4/de5/qia4 hao3/shi4/fang2 zi5/de5/wen4 ti2 .",
+          "de": "Gut, dann zur Sache. Diesmal hat uns ein Hörer geschrieben, und er fragt ausgerechnet nach Wohnungen.",
+          "lit": "Gut, dann sprechen wir über die ernste Sache. Diesmal hat ein Hörer uns einen Brief geschrieben, was er fragt, ist genau die Frage der Wohnung."
+        },
+        {
+          "id": "h6-pc15-06",
+          "who": "haoran",
+          "zh": "他今年二十八岁，在北京工作了五年，跟女朋友在一起三年了。",
+          "words": [
+            "他|ta1",
+            "今年|jin1 nian2",
+            "二|er4",
+            "十|shi2",
+            "八|ba1",
+            "岁|sui4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "工作|gong1 zuo4",
+            "了|le5",
+            "五|wu3",
+            "年|nian2",
+            "跟|gen1",
+            "女朋友|nv3 peng2 you5",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "三|san1",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "ta1/jin1 nian2/er4/shi2/ba1/sui4 , zai4/bei3 jing1/gong1 zuo4/le5/wu3/nian2 , gen1/nv3 peng2 you5/zai4/yi4 qi3/san1/nian2/le5 .",
+          "de": "Er ist achtundzwanzig, arbeitet seit fünf Jahren in Peking und ist seit drei Jahren mit seiner Freundin zusammen.",
+          "lit": "Er ist dieses Jahr achtundzwanzig, hat in Peking fünf Jahre gearbeitet, mit seiner Freundin ist er drei Jahre zusammen."
+        },
+        {
+          "id": "h6-pc15-07",
+          "who": "xinyi",
+          "zh": "他们打算明年结婚。可是女朋友的父母说，没有房子，就不能结婚。",
+          "words": [
+            "他们|ta1 men5",
+            "打算|da3 suan4",
+            "明年|ming2 nian2",
+            "结婚|jie2 hun1",
+            "可是|ke3 shi4",
+            "女朋友|nv3 peng2 you5",
+            "的|de5",
+            "父母|fu4 mu3",
+            "说|shuo1",
+            "没有|mei2 you3",
+            "房子|fang2 zi5",
+            "就|jiu4",
+            "不|bu4",
+            "能|neng2",
+            "结婚|jie2 hun1"
+          ],
+          "spoken": "ta1 men5/da3 suan4/ming2 nian2/jie2 hun1 . ke3 shi4/nv3 peng2 you5/de5/fu4 mu3/shuo1 , mei2 you3/fang2 zi5 , jiu4/bu4/neng2/jie2 hun1 .",
+          "de": "Sie wollen nächstes Jahr heiraten. Aber die Eltern der Freundin sagen: ohne Wohnung keine Hochzeit.",
+          "lit": "Sie planen, nächstes Jahr zu heiraten. Aber die Eltern der Freundin sagen, ohne Wohnung kann man nicht heiraten."
+        },
+        {
+          "id": "h6-pc15-08",
+          "who": "haoran",
+          "zh": "两个人的储蓄加在一起，只有三十万，连首付的一半都不够。",
+          "words": [
+            "两|liang3",
+            "个人|ge4 ren2",
+            "的|de5",
+            "储蓄|chu3 xu4",
+            "加|jia1",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "只有|zhi3 you3",
+            "三|san1",
+            "十|shi2",
+            "万|wan4",
+            "连|lian2",
+            "首付|shou3 fu4",
+            "的|de5",
+            "一半|yi2 ban4",
+            "都|dou1",
+            "不够|bu2 gou4"
+          ],
+          "spoken": "liang3/ge4 ren2/de5/chu3 xu4/jia1/zai4/yi4 qi3 , zhi2 you3/san1/shi2/wan4 , lian2/shou3 fu4/de5/yi2 ban4/dou1/bu2 gou4 .",
+          "de": "Die Ersparnisse der beiden zusammen sind nur dreihunderttausend, das ist nicht einmal die halbe Anzahlung.",
+          "lit": "Die Ersparnisse der zwei Personen zusammengezählt sind nur dreihunderttausend, sogar für die Hälfte der Anzahlung reicht es nicht."
+        },
+        {
+          "id": "h6-pc15-09",
+          "who": "xinyi",
+          "zh": "女朋友的父母愿意帮一部分钱，可是希望房子写上女儿的名字。",
+          "words": [
+            "女朋友|nv3 peng2 you5",
+            "的|de5",
+            "父母|fu4 mu3",
+            "愿意|yuan4 yi4",
+            "帮|bang1",
+            "一|yi1",
+            "部分|bu4 fen5",
+            "钱|qian2",
+            "可是|ke3 shi4",
+            "希望|xi1 wang4",
+            "房子|fang2 zi5",
+            "写|xie3",
+            "上|shang4",
+            "女儿|nv3 er2",
+            "的|de5",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "nv3 peng2 you5/de5/fu4 mu3/yuan4 yi4/bang1/yi2/bu4 fen5/qian2 , ke3 shi4/xi1 wang4/fang2 zi5/xie3/shang4/nv3 er2/de5/ming2 zi5 .",
+          "de": "Die Eltern der Freundin wollen einen Teil des Geldes geben, möchten aber, dass der Name der Tochter auf der Wohnung steht.",
+          "lit": "Die Eltern der Freundin sind bereit, mit einem Teil des Geldes zu helfen, aber sie hoffen, dass man auf die Wohnung den Namen der Tochter schreibt."
+        },
+        {
+          "id": "h6-pc15-10",
+          "who": "haoran",
+          "zh": "他自己的父母住在外地，收入不高，帮不了多少。",
+          "words": [
+            "他|ta1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "父母|fu4 mu3",
+            "住|zhu4",
+            "在|zai4",
+            "外地|wai4 di4",
+            "收入|shou1 ru4",
+            "不|bu4",
+            "高|gao1",
+            "帮|bang1",
+            "不|bu4",
+            "了|liao3",
+            "多少|duo1 shao5"
+          ],
+          "spoken": "ta1/zi4 ji3/de5/fu4 mu3/zhu4/zai4/wai4 di4 , shou1 ru4/bu4/gao1 , bang1/bu4/liao3/duo1 shao5 .",
+          "de": "Seine eigenen Eltern wohnen woanders und verdienen nicht viel, sie können kaum helfen.",
+          "lit": "Seine eigenen Eltern wohnen auswärts, das Einkommen ist nicht hoch, sie können nicht viel helfen."
+        },
+        {
+          "id": "h6-pc15-11",
+          "who": "xinyi",
+          "zh": "所以他问我们：是买，还是先租房子，等两个人的钱多了再说？",
+          "words": [
+            "所以|suo3 yi3",
+            "他|ta1",
+            "问|wen4",
+            "我们|wo3 men5",
+            "是|shi4",
+            "买|mai3",
+            "还是|hai2 shi5",
+            "先|xian1",
+            "租|zu1",
+            "房子|fang2 zi5",
+            "等|deng3",
+            "两|liang3",
+            "个人|ge4 ren2",
+            "的|de5",
+            "钱|qian2",
+            "多|duo1",
+            "了|le5",
+            "再说|zai4 shuo1"
+          ],
+          "spoken": "suo2 yi3/ta1/wen4/wo3 men5 : shi4/mai3 , hai2 shi5/xian1/zu1/fang2 zi5 , deng2/liang3/ge4 ren2/de5/qian2/duo1/le5/zai4 shuo1 ?",
+          "de": "Deshalb fragt er uns: kaufen oder erst einmal mieten, bis die beiden mehr Geld haben?",
+          "lit": "Darum fragt er uns: Kaufen oder zuerst eine Wohnung mieten und es besprechen, wenn das Geld der zwei mehr geworden ist?"
+        },
+        {
+          "id": "h6-pc15-12",
+          "who": "haoran",
+          "zh": "我的看法很简单：先租。我们家就是这么决定的。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "看法|kan4 fa3",
+            "很|hen3",
+            "简单|jian3 dan1",
+            "先|xian1",
+            "租|zu1",
+            "我们|wo3 men5",
+            "家|jia1",
+            "就是|jiu4 shi4",
+            "这么|zhe4 me5",
+            "决定|jue2 ding4",
+            "的|de5"
+          ],
+          "spoken": "wo3/de5/kan4 fa2/hen2/jian3 dan1 : xian1/zu1 . wo3 men5/jia1/jiu4 shi4/zhe4 me5/jue2 ding4/de5 .",
+          "de": "Meine Meinung ist ganz einfach: erst mieten. So haben wir es bei uns auch entschieden.",
+          "lit": "Meine Ansicht ist sehr einfach: zuerst mieten. Bei uns zu Hause hat man genau so entschieden."
+        },
+        {
+          "id": "h6-pc15-13",
+          "who": "xinyi",
+          "zh": "你们算了多长时间？我听说用了好几张纸。",
+          "words": [
+            "你们|ni3 men5",
+            "算了|suan4 le5",
+            "多|duo1",
+            "长|chang2",
+            "时间|shi2 jian1",
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "用|yong4",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "张|zhang1",
+            "纸|zhi3"
+          ],
+          "spoken": "ni3 men5/suan4 le5/duo1/chang2/shi2 jian1 ? wo3/ting1 shuo1/yong4/le5/hao2/ji3/zhang1/zhi3 .",
+          "de": "Wie lange habt ihr gerechnet? Ich habe gehört, es waren mehrere Blätter.",
+          "lit": "Wie lange habt ihr gerechnet? Ich habe gehört, ihr habt ziemlich viele Blätter Papier gebraucht."
+        },
+        {
+          "id": "h6-pc15-14",
+          "who": "haoran",
+          "zh": "晓雨算了一个晚上。我算了一个小时，就说：算了，还是租吧。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "算了|suan4 le5",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "算了|suan4 le5",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "就|jiu4",
+            "说|shuo1",
+            "算了|suan4 le5",
+            "还是|hai2 shi5",
+            "租|zu1",
+            "吧|ba5"
+          ],
+          "spoken": "xiao2 yu3/suan4 le5/yi2/ge5/wan3 shang5 . wo3/suan4 le5/yi2/ge5/xiao3 shi2 , jiu4/shuo1 : suan4 le5 , hai2 shi5/zu1/ba5 .",
+          "de": "Xiaoyu hat einen ganzen Abend gerechnet. Ich habe eine Stunde gerechnet und dann gesagt: Lassen wir das, wir mieten weiter.",
+          "lit": "Xiaoyu hat einen Abend gerechnet. Ich habe eine Stunde gerechnet und gleich gesagt: Lass es, mieten wir doch lieber."
+        },
+        {
+          "id": "h6-pc15-15",
+          "who": "xinyi",
+          "zh": "我觉得不能这么简单。对于很多中国父母来说，房子不只是房子，也是一个家。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "不|bu4",
+            "能|neng2",
+            "这么|zhe4 me5",
+            "简单|jian3 dan1",
+            "对于|dui4 yu2",
+            "很|hen3",
+            "多|duo1",
+            "中国|zhong1 guo2",
+            "父母|fu4 mu3",
+            "来|lai2",
+            "说|shuo1",
+            "房子|fang2 zi5",
+            "不|bu4",
+            "只是|zhi3 shi4",
+            "房子|fang2 zi5",
+            "也|ye3",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "家|jia1"
+          ],
+          "spoken": "wo3/jue2 de5/bu4/neng2/zhe4 me5/jian3 dan1 . dui4 yu2/hen3/duo1/zhong1 guo2/fu4 mu3/lai2/shuo1 , fang2 zi5/bu4/zhi3 shi4/fang2 zi5 , ye3/shi4/yi2/ge5/jia1 .",
+          "de": "Ich finde, so einfach ist es nicht. Für viele chinesische Eltern ist eine Wohnung nicht nur eine Wohnung, sondern ein Zuhause.",
+          "lit": "Ich finde, es kann nicht so einfach sein. Für viele chinesische Eltern ist eine Wohnung nicht nur eine Wohnung, sie ist auch ein Zuhause."
+        },
+        {
+          "id": "h6-pc15-16",
+          "who": "haoran",
+          "zh": "这个我懂。可是由于房价太高，很多年轻人买了房子以后，工资一半都给了银行。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "懂|dong3",
+            "可是|ke3 shi4",
+            "由于|you2 yu2",
+            "房价|fang2 jia4",
+            "太|tai4",
+            "高|gao1",
+            "很|hen3",
+            "多|duo1",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "买|mai3",
+            "了|le5",
+            "房子|fang2 zi5",
+            "以后|yi3 hou4",
+            "工资|gong1 zi1",
+            "一半|yi2 ban4",
+            "都|dou1",
+            "给|gei3",
+            "了|le5",
+            "银行|yin2 hang2"
+          ],
+          "spoken": "zhe4 ge5/wo2/dong3 . ke3 shi4/you2 yu2/fang2 jia4/tai4/gao1 , hen3/duo1/nian2 qing1/ren2/mai3/le5/fang2 zi5/yi3 hou4 , gong1 zi1/yi2 ban4/dou1/gei3/le5/yin2 hang2 .",
+          "de": "Das verstehe ich. Aber weil die Preise so hoch sind, geht bei vielen jungen Leuten nach dem Kauf der halbe Lohn an die Bank.",
+          "lit": "Das verstehe ich. Aber weil die Wohnungspreise zu hoch sind, haben viele junge Leute, nachdem sie eine Wohnung gekauft haben, die Hälfte des Lohns der Bank gegeben."
+        },
+        {
+          "id": "h6-pc15-17",
+          "who": "xinyi",
+          "zh": "然而，租房子也有问题。房东不让打洞，你连一个灯都吊不起来。",
+          "words": [
+            "然而|ran2 er2",
+            "租|zu1",
+            "房子|fang2 zi5",
+            "也|ye3",
+            "有|you3",
+            "问题|wen4 ti2",
+            "房东|fang2 dong1",
+            "不|bu4",
+            "让|rang4",
+            "打|da3",
+            "洞|dong4",
+            "你|ni3",
+            "连|lian2",
+            "一|yi1",
+            "个|ge4",
+            "灯|deng1",
+            "都|dou1",
+            "吊|diao4",
+            "不|bu4",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "ran2 er2 , zu1/fang2 zi5/ye2/you3/wen4 ti2 . fang2 dong1/bu2/rang4/da3/dong4 , ni3/lian2/yi2/ge5/deng1/dou1/diao4/bu4/qi3 lai5 .",
+          "de": "Mieten hat aber auch seine Probleme. Der Vermieter erlaubt keine Löcher, du kannst nicht mal eine Lampe aufhängen.",
+          "lit": "Jedoch hat Mieten auch Probleme. Der Vermieter lässt einen keine Löcher machen, du kannst nicht einmal eine Lampe aufhängen."
+        },
+        {
+          "id": "h6-pc15-18",
+          "who": "haoran",
+          "zh": "这倒是。不过我发现，胶带也能吊灯，就是会掉下来。现在我们的灯放在桌子上。",
+          "words": [
+            "这|zhe4",
+            "倒是|dao4 shi4",
+            "不过|bu2 guo4",
+            "我|wo3",
+            "发现|fa1 xian4",
+            "胶带|jiao1 dai4",
+            "也|ye3",
+            "能|neng2",
+            "吊|diao4",
+            "灯|deng1",
+            "就是|jiu4 shi4",
+            "会|hui4",
+            "掉|diao4",
+            "下来|xia4 lai2",
+            "现在|xian4 zai4",
+            "我们|wo3 men5",
+            "的|de5",
+            "灯|deng1",
+            "放|fang4",
+            "在|zai4",
+            "桌子|zhuo1 zi5",
+            "上|shang4"
+          ],
+          "spoken": "zhe4/dao4 shi4 . bu2 guo4/wo3/fa1 xian4 , jiao1 dai4/ye3/neng2/diao4/deng1 , jiu4 shi4/hui4/diao4/xia4 lai5 . xian4 zai4/wo3 men5/de5/deng1/fang4/zai4/zhuo1 zi5/shang5 .",
+          "de": "Das stimmt allerdings. Aber ich habe herausgefunden, dass man Lampen auch mit Klebeband aufhängen kann, sie fallen nur herunter. Jetzt steht unsere Lampe auf dem Tisch.",
+          "lit": "Das schon. Aber ich habe entdeckt, mit Klebeband kann man auch eine Lampe aufhängen, nur fällt sie herunter. Jetzt steht unsere Lampe auf dem Tisch."
+        },
+        {
+          "id": "h6-pc15-19",
+          "who": "xinyi",
+          "zh": "我们再说回这位听众。我觉得，最重要的不是买不买，而是两个人怎么想。",
+          "words": [
+            "我们|wo3 men5",
+            "再说|zai4 shuo1",
+            "回|hui2",
+            "这|zhe4",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "买|mai3",
+            "不|bu4",
+            "买|mai3",
+            "而|er2",
+            "是|shi4",
+            "两|liang3",
+            "个人|ge4 ren2",
+            "怎么|zen3 me5",
+            "想|xiang3"
+          ],
+          "spoken": "wo3 men5/zai4 shuo1/hui2/zhe4/wei4/ting1 zhong4 . wo3/jue2 de5 , zui4/zhong4 yao4/de5/bu2/shi4/mai3/bu5/mai3 , er2/shi4/liang3/ge4 ren2/zen3 me5/xiang3 .",
+          "de": "Zurück zu unserem Hörer. Ich finde, das Wichtigste ist nicht, ob man kauft, sondern was die beiden selbst denken.",
+          "lit": "Wir sprechen wieder über diesen Hörer. Ich finde, das Wichtigste ist nicht kaufen oder nicht kaufen, sondern wie die zwei denken."
+        },
+        {
+          "id": "h6-pc15-20",
+          "who": "haoran",
+          "zh": "对。他女朋友自己想不想买？还是只是她父母想买？",
+          "words": [
+            "对|dui4",
+            "他|ta1",
+            "女朋友|nv3 peng2 you5",
+            "自己|zi4 ji3",
+            "想|xiang3",
+            "不|bu4",
+            "想|xiang3",
+            "买|mai3",
+            "还是|hai2 shi5",
+            "只是|zhi3 shi4",
+            "她|ta1",
+            "父母|fu4 mu3",
+            "想|xiang3",
+            "买|mai3"
+          ],
+          "spoken": "dui4 . ta1/nv3 peng2 you5/zi4 ji2/xiang3/bu5/xiang2/mai3 ? hai2 shi5/zhi3 shi4/ta1/fu4 mu2/xiang2/mai3 ?",
+          "de": "Genau. Will seine Freundin selbst kaufen? Oder wollen das nur ihre Eltern?",
+          "lit": "Richtig. Will seine Freundin selbst kaufen oder nicht? Oder wollen nur ihre Eltern kaufen?"
+        },
+        {
+          "id": "h6-pc15-21",
+          "who": "xinyi",
+          "zh": "他在信里没有写。这说明，他们两个人可能还没有好好沟通过。",
+          "words": [
+            "他|ta1",
+            "在|zai4",
+            "信|xin4",
+            "里|li3",
+            "没有|mei2 you3",
+            "写|xie3",
+            "这|zhe4",
+            "说明|shuo1 ming2",
+            "他们|ta1 men5",
+            "两|liang3",
+            "个人|ge4 ren2",
+            "可能|ke3 neng2",
+            "还|hai2",
+            "没有|mei2 you3",
+            "好好|hao3 hao3",
+            "沟通|gou1 tong1",
+            "过|guo5"
+          ],
+          "spoken": "ta1/zai4/xin4/li3/mei2 you2/xie3 . zhe4/shuo1 ming2 , ta1 men5/liang3/ge4 ren2/ke3 neng2/hai2/mei2 you2/hao2 hao3/gou1 tong1/guo5 .",
+          "de": "Davon schreibt er im Brief nichts. Das zeigt, dass die beiden wohl noch nicht richtig miteinander geredet haben.",
+          "lit": "Er hat im Brief nichts geschrieben. Das zeigt, die zwei haben vielleicht noch nicht gut miteinander kommuniziert."
+        },
+        {
+          "id": "h6-pc15-22",
+          "who": "haoran",
+          "zh": "所以我的建议是：先别急着回答父母，两个人坐下来，把钱的事算清楚。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "的|de5",
+            "建议|jian4 yi4",
+            "是|shi4",
+            "先|xian1",
+            "别|bie2",
+            "急|ji2",
+            "着|zhe5",
+            "回答|hui2 da2",
+            "父母|fu4 mu3",
+            "两|liang3",
+            "个人|ge4 ren2",
+            "坐|zuo4",
+            "下来|xia4 lai2",
+            "把|ba3",
+            "钱|qian2",
+            "的|de5",
+            "事|shi4",
+            "算|suan4",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "suo2 yi2/wo3/de5/jian4 yi4/shi4 : xian1/bie2/ji2/zhe5/hui2 da2/fu4 mu3 , liang3/ge4 ren2/zuo4/xia4 lai5 , ba3/qian2/de5/shi4/suan4/qing1 chu5 .",
+          "de": "Mein Rat ist also: Antwortet den Eltern nicht gleich, setzt euch zu zweit hin und rechnet die Geldfrage genau durch.",
+          "lit": "Darum ist mein Vorschlag: Zuerst nicht eilig den Eltern antworten, ihr zwei setzt euch hin und rechnet die Geldsache klar aus."
+        },
+        {
+          "id": "h6-pc15-23",
+          "who": "xinyi",
+          "zh": "每个月能存多少，贷款要还多少年，利息一共多少，都写在纸上。",
+          "words": [
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "能|neng2",
+            "存|cun2",
+            "多少|duo1 shao5",
+            "贷款|dai4 kuan3",
+            "要|yao4",
+            "还|huan2",
+            "多少|duo1 shao5",
+            "年|nian2",
+            "利息|li4 xi1",
+            "一共|yi2 gong4",
+            "多少|duo1 shao5",
+            "都|dou1",
+            "写|xie3",
+            "在|zai4",
+            "纸|zhi3",
+            "上|shang4"
+          ],
+          "spoken": "mei3/ge5/yue4/neng2/cun2/duo1 shao5 , dai4 kuan3/yao4/huan2/duo1 shao5/nian2 , li4 xi1/yi2 gong4/duo1 shao5 , dou1/xie3/zai4/zhi3/shang4 .",
+          "de": "Wie viel man jeden Monat sparen kann, wie viele Jahre man den Kredit abbezahlt, wie viel Zinsen es insgesamt sind, alles schreibt man auf.",
+          "lit": "Wie viel man jeden Monat sparen kann, wie viele Jahre man den Kredit zurückzahlen muss, wie viel die Zinsen insgesamt sind, alles auf Papier schreiben."
+        },
+        {
+          "id": "h6-pc15-24",
+          "who": "haoran",
+          "zh": "晓雨就是这么做的。纸上的数字一出来，我马上就冷静了。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "就是|jiu4 shi4",
+            "这么|zhe4 me5",
+            "做|zuo4",
+            "的|de5",
+            "纸|zhi3",
+            "上|shang4",
+            "的|de5",
+            "数字|shu4 zi4",
+            "一|yi1",
+            "出来|chu1 lai2",
+            "我|wo3",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "冷静|leng3 jing4",
+            "了|le5"
+          ],
+          "spoken": "xiao2 yu3/jiu4 shi4/zhe4 me5/zuo4/de5 . zhi3/shang4/de5/shu4 zi4/yi4/chu1 lai5 , wo2/ma3 shang4/jiu4/leng3 jing4/le5 .",
+          "de": "Genau so hat Xiaoyu es gemacht. Sobald die Zahlen auf dem Papier standen, war ich sofort ernüchtert.",
+          "lit": "Xiaoyu hat es genau so gemacht. Sobald die Zahlen auf dem Papier herauskamen, bin ich sofort ruhig geworden."
+        },
+        {
+          "id": "h6-pc15-25",
+          "who": "xinyi",
+          "zh": "此外，也可以请父母一起来看。尽管父母都是为了你们好，可是贷款要你们自己来还。",
+          "words": [
+            "此外|ci3 wai4",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "请|qing3",
+            "父母|fu4 mu3",
+            "一起|yi4 qi3",
+            "来|lai2",
+            "看|kan4",
+            "尽管|jin3 guan3",
+            "父母|fu4 mu3",
+            "都|dou1",
+            "是|shi4",
+            "为了|wei4 le5",
+            "你们|ni3 men5",
+            "好|hao3",
+            "可是|ke3 shi4",
+            "贷款|dai4 kuan3",
+            "要|yao4",
+            "你们|ni3 men5",
+            "自己|zi4 ji3",
+            "来|lai2",
+            "还|huan2"
+          ],
+          "spoken": "ci3 wai4 , ye2/ke2 yi2/qing3/fu4 mu3/yi4 qi3/lai2/kan4 . jin2 guan3/fu4 mu3/dou1/shi4/wei4 le5/ni3 men5/hao3 , ke3 shi4/dai4 kuan3/yao4/ni3 men5/zi4 ji3/lai2/huan2 .",
+          "de": "Außerdem kann man die Eltern dazuholen. Auch wenn die Eltern es nur gut meinen, den Kredit müsst ihr selbst abzahlen.",
+          "lit": "Außerdem kann man auch die Eltern bitten, zusammen anzuschauen. Obwohl die Eltern alles für euer Wohl tun, den Kredit müsst ihr selbst zurückzahlen."
+        },
+        {
+          "id": "h6-pc15-26",
+          "who": "haoran",
+          "zh": "要是买了以后，每个月都很紧张，结婚以后的日子也不会快乐。两个人会常常为了钱吵架。",
+          "words": [
+            "要是|yao4 shi5",
+            "买|mai3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "都|dou1",
+            "很|hen3",
+            "紧张|jin3 zhang1",
+            "结婚|jie2 hun1",
+            "以后|yi3 hou4",
+            "的|de5",
+            "日子|ri4 zi5",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "快乐|kuai4 le4",
+            "两|liang3",
+            "个人|ge4 ren2",
+            "会|hui4",
+            "常常|chang2 chang2",
+            "为了|wei4 le5",
+            "钱|qian2",
+            "吵架|chao3 jia4"
+          ],
+          "spoken": "yao4 shi5/mai3/le5/yi3 hou4 , mei3/ge5/yue4/dou1/hen2/jin3 zhang1 , jie2 hun1/yi3 hou4/de5/ri4 zi5/ye3/bu2/hui4/kuai4 le4 . liang3/ge4 ren2/hui4/chang2 chang2/wei4 le5/qian2/chao3 jia4 .",
+          "de": "Wenn nach dem Kauf jeder Monat knapp ist, wird auch das Eheleben nicht glücklich. Dann streitet man sich ständig ums Geld.",
+          "lit": "Wenn nach dem Kaufen jeder Monat sehr knapp ist, werden die Tage nach der Hochzeit auch nicht glücklich sein. Die beiden werden oft wegen Geld streiten."
+        },
+        {
+          "id": "h6-pc15-27",
+          "who": "xinyi",
+          "zh": "可是如果双方父母都愿意帮忙，你们自己的工作也不错，买房子也不是坏事。",
+          "words": [
+            "可是|ke3 shi4",
+            "如果|ru2 guo3",
+            "双方|shuang1 fang1",
+            "父母|fu4 mu3",
+            "都|dou1",
+            "愿意|yuan4 yi4",
+            "帮忙|bang1 mang2",
+            "你们|ni3 men5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "也|ye3",
+            "不错|bu2 cuo4",
+            "买|mai3",
+            "房子|fang2 zi5",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4",
+            "坏|huai4",
+            "事|shi4"
+          ],
+          "spoken": "ke3 shi4/ru2 guo3/shuang1 fang1/fu4 mu3/dou1/yuan4 yi4/bang1 mang2 , ni3 men5/zi4 ji3/de5/gong1 zuo4/ye3/bu2 cuo4 , mai3/fang2 zi5/ye3/bu2/shi4/huai4/shi4 .",
+          "de": "Aber wenn beide Elternpaare helfen wollen und ihr selbst gute Arbeit habt, ist Kaufen auch nichts Schlechtes.",
+          "lit": "Aber wenn die Eltern beider Seiten helfen wollen und eure eigene Arbeit auch nicht schlecht ist, ist Wohnungskauf auch keine schlechte Sache."
+        },
+        {
+          "id": "h6-pc15-28",
+          "who": "haoran",
+          "zh": "这个我同意。买还是租，没有一个对所有人都合适的答案。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "同意|tong2 yi4",
+            "买|mai3",
+            "还是|hai2 shi5",
+            "租|zu1",
+            "没有|mei2 you3",
+            "一|yi1",
+            "个|ge4",
+            "对|dui4",
+            "所有|suo3 you3",
+            "人|ren2",
+            "都|dou1",
+            "合适|he2 shi4",
+            "的|de5",
+            "答案|da2 an4"
+          ],
+          "spoken": "zhe4 ge5/wo3/tong2 yi4 . mai3/hai2 shi5/zu1 , mei2 you3/yi2/ge5/dui4/suo2 you3/ren2/dou1/he2 shi4/de5/da2 an4 .",
+          "de": "Da stimme ich zu. Kaufen oder mieten, eine Antwort, die für alle passt, gibt es nicht.",
+          "lit": "Dem stimme ich zu. Kaufen oder mieten, es gibt keine Antwort, die für alle passt."
+        },
+        {
+          "id": "h6-pc15-29",
+          "who": "xinyi",
+          "zh": "那我们两个人今天总算有一样的看法了！",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "两|liang3",
+            "个人|ge4 ren2",
+            "今天|jin1 tian1",
+            "总算|zong3 suan4",
+            "有|you3",
+            "一样|yi2 yang4",
+            "的|de5",
+            "看法|kan4 fa3",
+            "了|le5"
+          ],
+          "spoken": "na4/wo3 men5/liang3/ge4 ren2/jin1 tian1/zong3 suan4/you3/yi2 yang4/de5/kan4 fa3/le5 !",
+          "de": "Dann sind wir beide heute endlich mal einer Meinung!",
+          "lit": "Dann haben wir zwei heute endlich die gleiche Ansicht!"
+        },
+        {
+          "id": "h6-pc15-30",
+          "who": "haoran",
+          "zh": "真是难得！今天晚上我得告诉晓雨。",
+          "words": [
+            "真|zhen1",
+            "是|shi4",
+            "难得|nan2 de2",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "得|dei3",
+            "告诉|gao4 su5",
+            "晓雨|xiao3 yu3"
+          ],
+          "spoken": "zhen1/shi4/nan2 de2 ! jin1 tian1/wan3 shang5/wo2/dei3/gao4 su5/xiao2 yu3 .",
+          "de": "Das kommt selten vor! Das muss ich heute Abend Xiaoyu erzählen.",
+          "lit": "Wirklich selten! Heute Abend muss ich es Xiaoyu sagen."
+        },
+        {
+          "id": "h6-pc15-31",
+          "who": "xinyi",
+          "zh": "最后，祝这位听众和他的女朋友，早一点儿找到他们自己的答案。",
+          "words": [
+            "最后|zui4 hou4",
+            "祝|zhu4",
+            "这|zhe4",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "和|he2",
+            "他|ta1",
+            "的|de5",
+            "女朋友|nv3 peng2 you5",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "找|zhao3",
+            "到|dao4",
+            "他们|ta1 men5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "答案|da2 an4"
+          ],
+          "spoken": "zui4 hou4 , zhu4/zhe4/wei4/ting1 zhong4/he2/ta1/de5/nv3 peng2 you5 , zao3/yi4 dian2 r5/zhao3/dao4/ta1 men5/zi4 ji3/de5/da2 an4 .",
+          "de": "Zum Schluss wünschen wir dem Hörer und seiner Freundin, dass sie bald ihre eigene Antwort finden.",
+          "lit": "Zuletzt wünschen wir diesem Hörer und seiner Freundin, ein bisschen früher ihre eigene Antwort zu finden."
+        },
+        {
+          "id": "h6-pc15-32",
+          "who": "haoran",
+          "zh": "也欢迎大家给我们写信。我们下次见！",
+          "words": [
+            "也|ye3",
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "给|gei3",
+            "我们|wo3 men5",
+            "写|xie3",
+            "信|xin4",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "ye3/huan1 ying2/da4 jia1/gei2/wo3 men5/xie3/xin4 . wo3 men5/xia4/ci4/jian4 !",
+          "de": "Und schreibt uns gern. Bis zum nächsten Mal!",
+          "lit": "Auch willkommen, dass alle uns Briefe schreiben. Wir sehen uns das nächste Mal!"
+        },
+        {
+          "id": "h6-pc15-33",
+          "who": "xinyi",
+          "zh": "对了，浩然，明天去你父母家，别再带胶带了！",
+          "words": [
+            "对|dui4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "明天|ming2 tian1",
+            "去|qu4",
+            "你|ni3",
+            "父母|fu4 mu3",
+            "家|jia1",
+            "别|bie2",
+            "再|zai4",
+            "带|dai4",
+            "胶带|jiao1 dai4",
+            "了|le5"
+          ],
+          "spoken": "dui4/le5 , hao4 ran2 , ming2 tian1/qu4/ni3/fu4 mu3/jia1 , bie2/zai4/dai4/jiao1 dai4/le5 !",
+          "de": "Ach ja, Haoran: Wenn du morgen zu deinen Eltern gehst, nimm bloß kein Klebeband mehr mit!",
+          "lit": "Ach richtig, Haoran, wenn du morgen zum Haus deiner Eltern gehst, bring nicht wieder Klebeband mit!"
+        },
+        {
+          "id": "h6-pc15-34",
+          "who": "haoran",
+          "zh": "放心，这次我带工具！",
+          "words": [
+            "放心|fang4 xin1",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "带|dai4",
+            "工具|gong1 ju4"
+          ],
+          "spoken": "fang4 xin1 , zhe4/ci4/wo3/dai4/gong1 ju4 !",
+          "de": "Keine Sorge, diesmal bringe ich Werkzeug mit!",
+          "lit": "Beruhige dich, diesmal bringe ich Werkzeug mit!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist mit dem Spiegel passiert, den Haoran an die Tür geklebt hat?",
+          "options": [
+            "Er ist mitten in der Nacht heruntergefallen.",
+            "Er ist zerbrochen, als Xiaoyu die Tür öffnete.",
+            "Er hängt bis heute fest."
+          ],
+          "answer": 0,
+          "at": "h6-pc15-03"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc15-07",
+          "at": "h6-pc15-09",
+          "q": {
+            "id": "h6-pc15-q1",
+            "zh": "女朋友的父母是什么态度？",
+            "words": [
+              "女朋友|nv3 peng2 you5",
+              "的|de5",
+              "父母|fu4 mu3",
+              "是|shi4",
+              "什么|shen2 me5",
+              "态度|tai4 du4"
+            ],
+            "spoken": "nv3 peng2 you5/de5/fu4 mu3/shi4/shen2 me5/tai4 du4 ?",
+            "de": "Wie stehen die Eltern der Freundin dazu?"
+          },
+          "options": [
+            {
+              "id": "h6-pc15-q1a",
+              "zh": "没有房子不能结婚，可是愿意帮一部分钱。",
+              "words": [
+                "没有|mei2 you3",
+                "房子|fang2 zi5",
+                "不|bu4",
+                "能|neng2",
+                "结婚|jie2 hun1",
+                "可是|ke3 shi4",
+                "愿意|yuan4 yi4",
+                "帮|bang1",
+                "一|yi1",
+                "部分|bu4 fen5",
+                "钱|qian2"
+              ],
+              "spoken": "mei2 you3/fang2 zi5/bu4/neng2/jie2 hun1 , ke3 shi4/yuan4 yi4/bang1/yi2/bu4 fen5/qian2 .",
+              "de": "Ohne Wohnung keine Hochzeit, aber sie würden einen Teil des Geldes geben."
+            },
+            {
+              "id": "h6-pc15-q1b",
+              "zh": "他们觉得租房子就很好。",
+              "words": [
+                "他们|ta1 men5",
+                "觉得|jue2 de5",
+                "租|zu1",
+                "房子|fang2 zi5",
+                "就|jiu4",
+                "很|hen3",
+                "好|hao3"
+              ],
+              "spoken": "ta1 men5/jue2 de5/zu1/fang2 zi5/jiu4/hen2/hao3 .",
+              "de": "Sie finden Mieten völlig in Ordnung."
+            },
+            {
+              "id": "h6-pc15-q1c",
+              "zh": "他们不让女儿结婚。",
+              "words": [
+                "他们|ta1 men5",
+                "不|bu4",
+                "让|rang4",
+                "女儿|nv3 er2",
+                "结婚|jie2 hun1"
+              ],
+              "spoken": "ta1 men5/bu2/rang4/nv3 er2/jie2 hun1 .",
+              "de": "Sie lassen die Tochter nicht heiraten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Können die Eltern des Hörers helfen?",
+          "options": [
+            "Kaum, sie wohnen woanders und verdienen wenig.",
+            "Ja, sie zahlen die ganze Anzahlung.",
+            "Ja, sie geben ihm ihre Wohnung."
+          ],
+          "answer": 0,
+          "at": "h6-pc15-10"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc15-12",
+          "at": "h6-pc15-14",
+          "q": {
+            "id": "h6-pc15-q2",
+            "zh": "浩然建议这位听众怎么做？",
+            "words": [
+              "浩然|hao4 ran2",
+              "建议|jian4 yi4",
+              "这|zhe4",
+              "位|wei4",
+              "听众|ting1 zhong4",
+              "怎么|zen3 me5",
+              "做|zuo4"
+            ],
+            "spoken": "hao4 ran2/jian4 yi4/zhe4/wei4/ting1 zhong4/zen3 me5/zuo4 ?",
+            "de": "Was rät Haoran dem Hörer?"
+          },
+          "options": [
+            {
+              "id": "h6-pc15-q2a",
+              "zh": "先租房子，他们家也是这么决定的。",
+              "words": [
+                "先|xian1",
+                "租|zu1",
+                "房子|fang2 zi5",
+                "他们|ta1 men5",
+                "家|jia1",
+                "也|ye3",
+                "是|shi4",
+                "这么|zhe4 me5",
+                "决定|jue2 ding4",
+                "的|de5"
+              ],
+              "spoken": "xian1/zu1/fang2 zi5 , ta1 men5/jia1/ye3/shi4/zhe4 me5/jue2 ding4/de5 .",
+              "de": "Erst mieten, so haben sie es zu Hause auch entschieden."
+            },
+            {
+              "id": "h6-pc15-q2b",
+              "zh": "马上向银行贷款买房子。",
+              "words": [
+                "马上|ma3 shang4",
+                "向|xiang4",
+                "银行|yin2 hang2",
+                "贷款|dai4 kuan3",
+                "买|mai3",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "ma3 shang4/xiang4/yin2 hang2/dai4 kuan2/mai3/fang2 zi5 .",
+              "de": "Sofort einen Kredit aufnehmen und kaufen."
+            },
+            {
+              "id": "h6-pc15-q2c",
+              "zh": "先结婚，以后再说房子。",
+              "words": [
+                "先|xian1",
+                "结婚|jie2 hun1",
+                "以后|yi3 hou4",
+                "再说|zai4 shuo1",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "xian1/jie2 hun1 , yi3 hou4/zai4 shuo1/fang2 zi5 .",
+              "de": "Erst heiraten, die Wohnung später."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-pc15-15"
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc15-17",
+          "gap": 17,
+          "wrong": [
+            "插|cha1",
+            "保修|bao3 xiu1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc15-19",
+          "at": "h6-pc15-21",
+          "q": {
+            "id": "h6-pc15-q3",
+            "zh": "欣怡觉得最重要的是什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "觉得|jue2 de5",
+              "最|zui4",
+              "重要|zhong4 yao4",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/jue2 de5/zui4/zhong4 yao4/de5/shi4/shen2 me5 ?",
+            "de": "Was ist für Xinyi das Wichtigste?"
+          },
+          "options": [
+            {
+              "id": "h6-pc15-q3a",
+              "zh": "两个人怎么想，他们要好好沟通。",
+              "words": [
+                "两|liang3",
+                "个人|ge4 ren2",
+                "怎么|zen3 me5",
+                "想|xiang3",
+                "他们|ta1 men5",
+                "要|yao4",
+                "好好|hao3 hao3",
+                "沟通|gou1 tong1"
+              ],
+              "spoken": "liang3/ge4 ren2/zen3 me5/xiang3 , ta1 men5/yao4/hao2 hao3/gou1 tong1 .",
+              "de": "Was die beiden denken; sie müssen gut miteinander reden."
+            },
+            {
+              "id": "h6-pc15-q3b",
+              "zh": "房子的价格。",
+              "words": [
+                "房子|fang2 zi5",
+                "的|de5",
+                "价格|jia4 ge2"
+              ],
+              "spoken": "fang2 zi5/de5/jia4 ge2 .",
+              "de": "Der Preis der Wohnung."
+            },
+            {
+              "id": "h6-pc15-q3c",
+              "zh": "父母的意见。",
+              "words": [
+                "父母|fu4 mu3",
+                "的|de5",
+                "意见|yi4 jian4"
+              ],
+              "spoken": "fu4 mu3/de5/yi4 jian4 .",
+              "de": "Die Meinung der Eltern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll das Paar aufschreiben?",
+          "options": [
+            "Sparbetrag, Laufzeit des Kredits und Zinsen.",
+            "Die Namen aller Verwandten.",
+            "Die Adressen der Wohnungen."
+          ],
+          "answer": 0,
+          "at": "h6-pc15-23"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc15-25",
+          "at": "h6-pc15-27",
+          "q": {
+            "id": "h6-pc15-q4",
+            "zh": "欣怡说，在什么情况下买房子也不是坏事？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "说|shuo1",
+              "在|zai4",
+              "什么|shen2 me5",
+              "情况|qing2 kuang4",
+              "下|xia4",
+              "买|mai3",
+              "房子|fang2 zi5",
+              "也|ye3",
+              "不|bu4",
+              "是|shi4",
+              "坏|huai4",
+              "事|shi4"
+            ],
+            "spoken": "xin1 yi2/shuo1 , zai4/shen2 me5/qing2 kuang4/xia4/mai3/fang2 zi5/ye3/bu2/shi4/huai4/shi4 ?",
+            "de": "Wann ist ein Wohnungskauf laut Xinyi nichts Schlechtes?"
+          },
+          "options": [
+            {
+              "id": "h6-pc15-q4a",
+              "zh": "双方父母都愿意帮忙，自己的工作也不错。",
+              "words": [
+                "双方|shuang1 fang1",
+                "父母|fu4 mu3",
+                "都|dou1",
+                "愿意|yuan4 yi4",
+                "帮忙|bang1 mang2",
+                "自己|zi4 ji3",
+                "的|de5",
+                "工作|gong1 zuo4",
+                "也|ye3",
+                "不错|bu2 cuo4"
+              ],
+              "spoken": "shuang1 fang1/fu4 mu3/dou1/yuan4 yi4/bang1 mang2 , zi4 ji3/de5/gong1 zuo4/ye3/bu2 cuo4 .",
+              "de": "Wenn beide Elternpaare helfen wollen und die eigene Arbeit gut ist."
+            },
+            {
+              "id": "h6-pc15-q4b",
+              "zh": "房价很低的时候。",
+              "words": [
+                "房价|fang2 jia4",
+                "很|hen3",
+                "低|di1",
+                "的|de5",
+                "时候|shi2 hou5"
+              ],
+              "spoken": "fang2 jia4/hen3/di1/de5/shi2 hou5 .",
+              "de": "Wenn die Preise sehr niedrig sind."
+            },
+            {
+              "id": "h6-pc15-q4c",
+              "zh": "房东不让打洞的时候。",
+              "words": [
+                "房东|fang2 dong1",
+                "不|bu4",
+                "让|rang4",
+                "打|da3",
+                "洞|dong4",
+                "的|de5",
+                "时候|shi2 hou5"
+              ],
+              "spoken": "fang2 dong1/bu2/rang4/da3/dong4/de5/shi2 hou5 .",
+              "de": "Wenn der Vermieter keine Löcher erlaubt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Worin sind sich Haoran und Xinyi am Ende einig?",
+          "options": [
+            "Es gibt keine Antwort, die für alle passt.",
+            "Kaufen ist immer besser.",
+            "Mieten ist immer besser."
+          ],
+          "answer": 0,
+          "at": "h6-pc15-28"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc15-08",
+            "h6-pc15-16",
+            "h6-pc15-24"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "胶带|jiao1 dai4",
+            "吊|diao4",
+            "贷款|dai4 kuan3",
+            "沟通|gou1 tong1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

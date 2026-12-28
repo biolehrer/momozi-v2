@@ -571,6 +571,48 @@
         "决定|jue2 ding4",
         "时间|shi2 jian1"
       ]
+    },
+    "房价|fang2 jia4": {
+      "wrong": [
+        "房间|fang2 jian1",
+        "价格|jia4 ge2",
+        "房东|fang2 dong1"
+      ]
+    },
+    "楼道|lou2 dao4": {
+      "wrong": [
+        "楼梯|lou2 ti1",
+        "道路|dao4 lu4",
+        "电梯|dian4 ti1"
+      ]
+    },
+    "通风|tong1 feng1": {
+      "wrong": [
+        "交通|jiao1 tong1",
+        "风景|feng1 jing3",
+        "通知|tong1 zhi1"
+      ]
+    },
+    "一同|yi4 tong2": {
+      "wrong": [
+        "同意|tong2 yi4",
+        "同学|tong2 xue2",
+        "一般|yi4 ban1"
+      ]
+    },
+    "热水器|re4 shui3 qi4": {
+      "wrong": [
+        "热闹|re4 nao5",
+        "机器|ji1 qi4",
+        "水平|shui3 ping2"
+      ]
+    },
+    "电饭锅|dian4 fan4 guo1": {
+      "wrong": [
+        "电视|dian4 shi4",
+        "米饭|mi3 fan4",
+        "电脑|dian4 nao3"
+      ]
     }
   }
 }
