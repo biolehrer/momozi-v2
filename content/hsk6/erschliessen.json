@@ -60,6 +60,48 @@
         "等待|deng3 dai4",
         "提高|ti2 gao1"
       ]
+    },
+    "时速|shi2 su4": {
+      "wrong": [
+        "速度|su4 du4",
+        "小时|xiao3 shi2",
+        "时代|shi2 dai4"
+      ]
+    },
+    "客车|ke4 che1": {
+      "wrong": [
+        "客人|ke4 ren2",
+        "汽车|qi4 che1",
+        "客厅|ke4 ting1"
+      ]
+    },
+    "民宿|min2 su4": {
+      "wrong": [
+        "宿舍|su4 she4",
+        "人民|ren2 min2",
+        "农民|nong2 min2"
+      ]
+    },
+    "透明|tou4 ming2": {
+      "wrong": [
+        "透过|tou4 guo4",
+        "明白|ming2 bai5",
+        "光明|guang1 ming2"
+      ]
+    },
+    "滑雪|hua2 xue3": {
+      "wrong": [
+        "滑冰|hua2 bing1",
+        "雪|xue3",
+        "雪糕|xue3 gao1"
+      ]
+    },
+    "脚印|jiao3 yin4": {
+      "wrong": [
+        "脚步|jiao3 bu4",
+        "打印|da3 yin4",
+        "印象|yin4 xiang4"
+      ]
     }
   }
 }
