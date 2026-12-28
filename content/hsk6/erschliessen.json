@@ -1033,6 +1033,34 @@
         "不行|bu4 xing2",
         "可爱|ke3 ai4"
       ]
+    },
+    "月光|yue4 guang1": {
+      "wrong": [
+        "月亮|yue4 liang5",
+        "阳光|yang2 guang1",
+        "光明|guang1 ming2"
+      ]
+    },
+    "通话|tong1 hua4": {
+      "wrong": [
+        "通知|tong1 zhi1",
+        "电话|dian4 hua4",
+        "通过|tong1 guo4"
+      ]
+    },
+    "母语|mu3 yu3": {
+      "wrong": [
+        "母亲|mu3 qin1",
+        "外语|wai4 yu3",
+        "汉语|han4 yu3"
+      ]
+    },
+    "身心|shen1 xin1": {
+      "wrong": [
+        "身体|shen1 ti3",
+        "心情|xin1 qing2",
+        "关心|guan1 xin1"
+      ]
     }
   }
 }

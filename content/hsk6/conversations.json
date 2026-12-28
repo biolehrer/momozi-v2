@@ -43381,6 +43381,1502 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv33",
+      "title": "Ein Uhr nachts",
+      "scene": "In Hamburg ist es sechs Uhr abends, in Peking ein Uhr nachts. Xinyi hat große Neuigkeiten.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv33-01",
+          "who": "xinyi",
+          "zh": "丽娜！你终于接了！我还以为你不在家呢。我刚从学校回来。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "终于|zhong1 yu2",
+            "接|jie1",
+            "了|le5",
+            "我|wo3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "你|ni3",
+            "不|bu4",
+            "在|zai4",
+            "家|jia1",
+            "呢|ne5",
+            "我|wo3",
+            "刚|gang1",
+            "从|cong2",
+            "学校|xue2 xiao4",
+            "回来|hui2 lai2"
+          ],
+          "spoken": "li4 na4 ! ni3/zhong1 yu2/jie1/le5 ! wo3/hai2/yi3 wei2/ni3/bu2/zai4/jia1/ne5 . wo3/gang1/cong2/xue2 xiao4/hui2 lai5 .",
+          "de": "Lena! Endlich gehst du ran! Ich dachte schon, du bist nicht zu Hause. Ich komme gerade von der Uni.",
+          "lit": "Lena! Du hast endlich abgenommen! Ich dachte noch, du bist nicht zu Hause. Ich bin gerade aus der Schule zurückgekommen."
+        },
+        {
+          "id": "h6-cv33-02",
+          "who": "lena",
+          "zh": "嗯……欣怡？我在床上呢。你那边怎么这么亮？",
+          "words": [
+            "嗯|ng4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "在|zai4",
+            "床|chuang2",
+            "上|shang4",
+            "呢|ne5",
+            "你|ni3",
+            "那边|na4 bian1",
+            "怎么|zen3 me5",
+            "这么|zhe4 me5",
+            "亮|liang4"
+          ],
+          "spoken": "ng4/xin1 yi2 ? wo3/zai4/chuang2/shang5/ne5 . ni3/na4 bian1/zen3 me5/zhe4 me5/liang4 ?",
+          "de": "Hm … Xinyi? Ich liege im Bett. Warum ist es bei dir so hell?",
+          "lit": "Hm … Xinyi? Ich bin im Bett. Wieso ist es bei dir so hell?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "欣怡，我正在上班，等一下再说吧。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "我|wo3",
+                  "正在|zheng4 zai4",
+                  "上班|shang4 ban1",
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "再说|zai4 shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "xin1 yi2 , wo3/zheng4 zai4/shang4 ban1 , deng3/yi2 xia4/zai4 shuo1/ba5 .",
+                "de": "Xinyi, ich bin gerade bei der Arbeit, lass uns später reden.",
+                "why": "In Peking ist es ein Uhr nachts; Lena hat schon geschlafen."
+              },
+              {
+                "zh": "欣怡，你好！我刚起床，准备去跑步。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "你好|ni3 hao3",
+                  "我|wo3",
+                  "刚|gang1",
+                  "起床|qi3 chuang2",
+                  "准备|zhun3 bei4",
+                  "去|qu4",
+                  "跑步|pao3 bu4"
+                ],
+                "spoken": "xin1 yi2 , ni2 hao3 ! wo3/gang1/qi3 chuang2 , zhun3 bei4/qu4/pao3 bu4 .",
+                "de": "Hallo Xinyi! Ich bin gerade aufgestanden und will joggen gehen.",
+                "why": "Um ein Uhr nachts steht Lena nicht zum Joggen auf, sie wurde geweckt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-03",
+          "who": "xinyi",
+          "zh": "我开着灯呢！你猜猜，今天发生了什么？我第一次用德语做了报告！下面坐着二十多个同学。",
+          "words": [
+            "我|wo3",
+            "开|kai1",
+            "着|zhe5",
+            "灯|deng1",
+            "呢|ne5",
+            "你|ni3",
+            "猜|cai1",
+            "猜|cai1",
+            "今天|jin1 tian1",
+            "发生|fa1 sheng1",
+            "了|le5",
+            "什么|shen2 me5",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "用|yong4",
+            "德语|de2 yu3",
+            "做|zuo4",
+            "了|le5",
+            "报告|bao4 gao4",
+            "下面|xia4 mian4",
+            "坐|zuo4",
+            "着|zhe5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "个|ge4",
+            "同学|tong2 xue2"
+          ],
+          "spoken": "wo3/kai1/zhe5/deng1/ne5 ! ni3/cai1/cai1 , jin1 tian1/fa1 sheng1/le5/shen2 me5 ? wo3/di4/yi1/ci4/yong4/de2 yu3/zuo4/le5/bao4 gao4 ! xia4 mian5/zuo4/zhe5/er4/shi2/duo1/ge5/tong2 xue2 .",
+          "de": "Bei mir brennt Licht! Rate mal, was heute passiert ist! Ich habe zum ersten Mal ein Referat auf Deutsch gehalten! Vor über zwanzig Leuten.",
+          "lit": "Ich habe das Licht an! Rate mal, was heute geschehen ist? Ich habe zum ersten Mal auf Deutsch ein Referat gemacht! Unten saßen über zwanzig Mitstudierende."
+        },
+        {
+          "id": "h6-cv33-04",
+          "who": "lena",
+          "zh": "真的？我的眼睛睁不开，可是耳朵在听。你说吧。",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "我|wo3",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "睁|zheng1",
+            "不|bu4",
+            "开|kai1",
+            "可是|ke3 shi4",
+            "耳朵|er3 duo5",
+            "在|zai4",
+            "听|ting1",
+            "你|ni3",
+            "说|shuo1",
+            "吧|ba5"
+          ],
+          "spoken": "zhen1/de5 ? wo3/de5/yan3 jing5/zheng1/bu4/kai1 , ke3 shi4/er3 duo5/zai4/ting1 . ni3/shuo1/ba5 .",
+          "de": "Wirklich? Meine Augen gehen nicht auf, aber meine Ohren hören zu. Erzähl.",
+          "lit": "Wirklich? Meine Augen öffnen sich nicht, aber die Ohren hören zu. Sprich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "真的？那你明天再告诉我吧，我要睡了。",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "那|na4",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "告诉|gao4 su5",
+                  "我|wo3",
+                  "吧|ba5",
+                  "我|wo3",
+                  "要|yao4",
+                  "睡|shui4",
+                  "了|le5"
+                ],
+                "spoken": "zhen1/de5 ? na4/ni3/ming2 tian1/zai4/gao4 su5/wo3/ba5 , wo3/yao4/shui4/le5 .",
+                "de": "Wirklich? Dann erzähl es mir morgen, ich schlafe jetzt.",
+                "why": "Lena ist müde, will Xinyis große Neuigkeit aber trotzdem hören."
+              },
+              {
+                "zh": "真的？你的报告是用汉语做的吧？",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "你|ni3",
+                  "的|de5",
+                  "报告|bao4 gao4",
+                  "是|shi4",
+                  "用|yong4",
+                  "汉语|han4 yu3",
+                  "做|zuo4",
+                  "的|de5",
+                  "吧|ba5"
+                ],
+                "spoken": "zhen1/de5 ? ni3/de5/bao4 gao4/shi4/yong4/han4 yu3/zuo4/de5/ba5 ?",
+                "de": "Wirklich? Dein Referat war doch auf Chinesisch, oder?",
+                "why": "Xinyi hat gerade gesagt, dass es auf Deutsch war."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-05",
+          "who": "xinyi",
+          "zh": "讲了整整十分钟，讲的是北京的胡同。我一点儿也不紧张，你信吗？我讲了胡同的门、院子，还有冬天的煤炉子。",
+          "words": [
+            "讲|jiang3",
+            "了|le5",
+            "整整|zheng3 zheng3",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "讲|jiang3",
+            "的|de5",
+            "是|shi4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "胡同|hu2 tong4",
+            "我|wo3",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "紧张|jin3 zhang1",
+            "你|ni3",
+            "信|xin4",
+            "吗|ma5",
+            "我|wo3",
+            "讲|jiang3",
+            "了|le5",
+            "胡同|hu2 tong4",
+            "的|de5",
+            "门|men2",
+            "院子|yuan4 zi5",
+            "还|hai2",
+            "有|you3",
+            "冬天|dong1 tian1",
+            "的|de5",
+            "煤|mei2",
+            "炉子|lu2 zi5"
+          ],
+          "spoken": "jiang3/le5/zheng2 zheng3/shi2/fen1 zhong1 , jiang3/de5/shi4/bei3 jing1/de5/hu2 tong4 . wo3/yi4 dian2 r5/ye3/bu4/jin3 zhang1 , ni3/xin4/ma5 ? wo2/jiang3/le5/hu2 tong4/de5/men2 , yuan4 zi5 , hai2/you3/dong1 tian1/de5/mei2/lu2 zi5 .",
+          "de": "Ganze zehn Minuten, über die Hutongs in Peking. Ich war überhaupt nicht nervös, glaubst du das? Ich habe von den Toren, den Höfen und den Kohleöfen im Winter erzählt.",
+          "lit": "Ich habe ganze zehn Minuten gesprochen, worüber ich sprach, waren die Hutongs von Peking. Ich war kein bisschen nervös, glaubst du es? Ich habe über die Tore der Hutongs, die Höfe und auch die Kohleöfen im Winter gesprochen."
+        },
+        {
+          "id": "h6-cv33-06",
+          "who": "lena",
+          "zh": "我信。你在节目里说了四年，早就不怕在大家面前说话了。",
+          "words": [
+            "我|wo3",
+            "信|xin4",
+            "你|ni3",
+            "在|zai4",
+            "节目|jie2 mu4",
+            "里|li3",
+            "说|shuo1",
+            "了|le5",
+            "四|si4",
+            "年|nian2",
+            "早|zao3",
+            "就|jiu4",
+            "不|bu4",
+            "怕|pa4",
+            "在|zai4",
+            "大家|da4 jia1",
+            "面前|mian4 qian2",
+            "说话|shuo1 hua4",
+            "了|le5"
+          ],
+          "spoken": "wo3/xin4 . ni3/zai4/jie2 mu4/li3/shuo1/le5/si4/nian2 , zao3/jiu4/bu2/pa4/zai4/da4 jia1/mian4 qian2/shuo1 hua4/le5 .",
+          "de": "Glaub ich. Du redest seit vier Jahren in der Sendung, du hast längst keine Angst mehr, vor Leuten zu sprechen.",
+          "lit": "Ich glaube es. Du hast in der Sendung vier Jahre gesprochen und hast längst keine Angst mehr, vor allen zu sprechen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我信，因为你的德语比我的还好。",
+                "words": [
+                  "我|wo3",
+                  "信|xin4",
+                  "因为|yin1 wei4",
+                  "你|ni3",
+                  "的|de5",
+                  "德语|de2 yu3",
+                  "比|bi3",
+                  "我|wo3",
+                  "的|de5",
+                  "还|hai2",
+                  "好|hao3"
+                ],
+                "spoken": "wo3/xin4 , yin1 wei4/ni3/de5/de2 yu2/bi2/wo3/de5/hai2/hao3 .",
+                "de": "Glaub ich, dein Deutsch ist ja noch besser als meins.",
+                "why": "Lena ist Deutsche; Xinyis Deutsch ist noch auf Anfängerniveau."
+              },
+              {
+                "zh": "我不信，你从来没有在大家面前讲过。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "信|xin4",
+                  "你|ni3",
+                  "从来|cong2 lai2",
+                  "没有|mei2 you3",
+                  "在|zai4",
+                  "大家|da4 jia1",
+                  "面前|mian4 qian2",
+                  "讲|jiang3",
+                  "过|guo5"
+                ],
+                "spoken": "wo3/bu2/xin4 , ni3/cong2 lai2/mei2 you3/zai4/da4 jia1/mian4 qian2/jiang3/guo5 .",
+                "de": "Glaub ich nicht, du hast noch nie vor Leuten gesprochen.",
+                "why": "Xinyi spricht seit Jahren im Podcast; Lena will sie bestärken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-07",
+          "who": "xinyi",
+          "zh": "最后教授说，我的报告结构非常清晰。他还让我把材料发给他。",
+          "words": [
+            "最后|zui4 hou4",
+            "教授|jiao4 shou4",
+            "说|shuo1",
+            "我|wo3",
+            "的|de5",
+            "报告|bao4 gao4",
+            "结构|jie2 gou4",
+            "非常|fei1 chang2",
+            "清晰|qing1 xi1",
+            "他|ta1",
+            "还|hai2",
+            "让|rang4",
+            "我|wo3",
+            "把|ba3",
+            "材料|cai2 liao4",
+            "发|fa1",
+            "给|gei3",
+            "他|ta1"
+          ],
+          "spoken": "zui4 hou4/jiao4 shou4/shuo1 , wo3/de5/bao4 gao4/jie2 gou4/fei1 chang2/qing1 xi1 . ta1/hai2/rang4/wo2/ba3/cai2 liao4/fa1/gei3/ta1 .",
+          "de": "Am Ende hat der Professor gesagt, mein Referat sei sehr klar gegliedert. Er will sogar, dass ich ihm meine Unterlagen schicke.",
+          "lit": "Am Ende sagte der Professor, die Struktur meines Referats sei sehr klar. Er ließ mich außerdem die Materialien an ihn schicken."
+        },
+        {
+          "id": "h6-cv33-08",
+          "who": "lena",
+          "zh": "太好了！讲得清晰，是最不容易的。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "讲|jiang3",
+            "得|de5",
+            "清晰|qing1 xi1",
+            "是|shi4",
+            "最|zui4",
+            "不|bu4",
+            "容易|rong2 yi4",
+            "的|de5"
+          ],
+          "spoken": "tai4/hao3/le5 ! jiang3/de5/qing1 xi1 , shi4/zui4/bu4/rong2 yi4/de5 .",
+          "de": "Super! Klar zu sprechen ist das Schwierigste.",
+          "lit": "Sehr gut! Klar zu sprechen ist am wenigsten leicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了！那下次你替我去做报告吧。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "那|na4",
+                  "下|xia4",
+                  "次|ci4",
+                  "你|ni3",
+                  "替|ti4",
+                  "我|wo3",
+                  "去|qu4",
+                  "做|zuo4",
+                  "报告|bao4 gao4",
+                  "吧|ba5"
+                ],
+                "spoken": "tai4/hao3/le5 ! na4/xia4/ci4/ni3/ti4/wo3/qu4/zuo4/bao4 gao4/ba5 .",
+                "de": "Super! Dann hältst du nächstes Mal mein Referat.",
+                "why": "Lena arbeitet im Verlag und hält keine Seminarreferate."
+              },
+              {
+                "zh": "是不是教授没听懂你说什么？",
+                "words": [
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "教授|jiao4 shou4",
+                  "没|mei2",
+                  "听|ting1",
+                  "懂|dong3",
+                  "你|ni3",
+                  "说|shuo1",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "shi4/bu5/shi4/jiao4 shou4/mei2/ting1/dong2/ni3/shuo1/shen2 me5 ?",
+                "de": "Hat der Professor vielleicht gar nicht verstanden, was du sagst?",
+                "why": "Das wäre gemein; Lena freut sich mit Xinyi."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-09",
+          "who": "xinyi",
+          "zh": "还有呢！一个同学问我，以前胡同里的人冬天怎么洗澡。我是用德语回答的！虽然说得很慢。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "呢|ne5",
+            "一|yi1",
+            "个|ge4",
+            "同学|tong2 xue2",
+            "问|wen4",
+            "我|wo3",
+            "以前|yi3 qian2",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "冬天|dong1 tian1",
+            "怎么|zen3 me5",
+            "洗澡|xi3 zao3",
+            "我|wo3",
+            "是|shi4",
+            "用|yong4",
+            "德语|de2 yu3",
+            "回答|hui2 da2",
+            "的|de5",
+            "虽然|sui1 ran2",
+            "说|shuo1",
+            "得|de5",
+            "很|hen3",
+            "慢|man4"
+          ],
+          "spoken": "hai2/you3/ne5 ! yi2/ge5/tong2 xue2/wen4/wo3 , yi3 qian2/hu2 tong4/li3/de5/ren2/dong1 tian1/zen3 me5/xi2 zao3 . wo3/shi4/yong4/de2 yu3/hui2 da2/de5 ! sui1 ran2/shuo1/de5/hen3/man4 .",
+          "de": "Und das ist noch nicht alles! Eine Kommilitonin hat gefragt, wie die Leute im Hutong früher im Winter gebadet haben. Ich habe auf Deutsch geantwortet! Wenn auch langsam.",
+          "lit": "Es gibt noch mehr! Eine Mitstudentin fragte mich, wie die Leute im Hutong früher im Winter badeten. Ich habe auf Deutsch geantwortet! Obwohl ich sehr langsam gesprochen habe."
+        },
+        {
+          "id": "h6-cv33-10",
+          "who": "lena",
+          "zh": "你怎么回答的？说慢一点儿，我的脑袋还没醒。",
+          "words": [
+            "你|ni3",
+            "怎么|zen3 me5",
+            "回答|hui2 da2",
+            "的|de5",
+            "说|shuo1",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "我|wo3",
+            "的|de5",
+            "脑袋|nao3 dai5",
+            "还|hai2",
+            "没|mei2",
+            "醒|xing3"
+          ],
+          "spoken": "ni2/zen3 me5/hui2 da2/de5 ? shuo1/man4/yi4 dian3 r5 , wo3/de5/nao3 dai5/hai2/mei2/xing3 .",
+          "de": "Was hast du geantwortet? Sprich ein bisschen langsamer, mein Kopf ist noch nicht wach.",
+          "lit": "Wie hast du geantwortet? Sprich etwas langsamer, mein Kopf ist noch nicht aufgewacht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这个问题太简单了，你不用回答。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "问题|wen4 ti2",
+                  "太|tai4",
+                  "简单|jian3 dan1",
+                  "了|le5",
+                  "你|ni3",
+                  "不用|bu2 yong4",
+                  "回答|hui2 da2"
+                ],
+                "spoken": "zhe4 ge5/wen4 ti2/tai4/jian3 dan1/le5 , ni3/bu2 yong4/hui2 da2 .",
+                "de": "Die Frage ist zu leicht, die musst du nicht beantworten.",
+                "why": "Xinyi hat schon geantwortet und ist stolz darauf."
+              },
+              {
+                "zh": "你应该说，你不知道。",
+                "words": [
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "说|shuo1",
+                  "你|ni3",
+                  "不|bu4",
+                  "知道|zhi1 dao4"
+                ],
+                "spoken": "ni3/ying1 gai1/shuo1 , ni3/bu4/zhi1 dao4 .",
+                "de": "Du hättest sagen sollen, dass du es nicht weißt.",
+                "why": "Xinyi kannte die Antwort; Lena würde sie nicht kleinmachen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-11",
+          "who": "xinyi",
+          "zh": "我说，以前很多人要去外面洗，现在大部分人家里都能洗了。大家听得特别认真。还有一个同学说，她奶奶小时候在汉堡也是这样。",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "以前|yi3 qian2",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "要|yao4",
+            "去|qu4",
+            "外面|wai4 mian4",
+            "洗|xi3",
+            "现在|xian4 zai4",
+            "大|da4",
+            "部分|bu4 fen5",
+            "人|ren2",
+            "家|jia1",
+            "里|li3",
+            "都|dou1",
+            "能|neng2",
+            "洗|xi3",
+            "了|le5",
+            "大家|da4 jia1",
+            "听|ting1",
+            "得|de5",
+            "特别|te4 bie2",
+            "认真|ren4 zhen1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "同学|tong2 xue2",
+            "说|shuo1",
+            "她|ta1",
+            "奶奶|nai3 nai5",
+            "小时候|xiao3 shi2 hou5",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "也|ye3",
+            "是|shi4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "wo3/shuo1 , yi3 qian2/hen3/duo1/ren2/yao4/qu4/wai4 mian5/xi3 , xian4 zai4/da4/bu4 fen5/ren2/jia1/li5/dou1/neng2/xi3/le5 . da4 jia1/ting1/de5/te4 bie2/ren4 zhen1 . hai2/you3/yi2/ge5/tong2 xue2/shuo1 , ta1/nai3 nai5/xiao3 shi2 hou5/zai4/han4 bao2/ye3/shi4/zhe4 yang4 .",
+          "de": "Ich habe gesagt, früher mussten viele zum Baden aus dem Haus, heute geht das meistens zu Hause. Alle haben ganz aufmerksam zugehört. Und eine Kommilitonin hat erzählt, bei ihrer Oma in Hamburg sei es als Kind genauso gewesen.",
+          "lit": "Ich sagte, früher mussten viele Menschen draußen waschen, jetzt können die meisten zu Hause waschen. Alle hörten besonders aufmerksam zu. Noch ein Mitstudent sagte, ihre Oma sei als Kind in Hamburg auch so gewesen."
+        },
+        {
+          "id": "h6-cv33-12",
+          "who": "xinyi",
+          "zh": "一个德国同学还问我，胡同里现在还有没有人住。我说，有，我的好朋友浩然的爸爸妈妈就住在胡同里。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "德国|de2 guo2",
+            "同学|tong2 xue2",
+            "还|hai2",
+            "问|wen4",
+            "我|wo3",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "有|you3",
+            "没有|mei2 you3",
+            "人|ren2",
+            "住|zhu4",
+            "我|wo3",
+            "说|shuo1",
+            "有|you3",
+            "我|wo3",
+            "的|de5",
+            "好|hao3",
+            "朋友|peng2 you5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "就|jiu4",
+            "住|zhu4",
+            "在|zai4",
+            "胡同|hu2 tong4",
+            "里|li3"
+          ],
+          "spoken": "yi2/ge5/de2 guo2/tong2 xue2/hai2/wen4/wo3 , hu2 tong4/li3/xian4 zai4/hai2/you3/mei2 you3/ren2/zhu4 . wo3/shuo1 , you3 , wo3/de5/hao3/peng2 you5/hao4 ran2/de5/ba4 ba5/ma1 ma5/jiu4/zhu4/zai4/hu2 tong4/li3 .",
+          "de": "Ein deutscher Kommilitone wollte noch wissen, ob heute noch Leute in den Hutongs wohnen. Ich habe gesagt: Ja, zum Beispiel die Eltern meines guten Freundes Haoran.",
+          "lit": "Ein deutscher Mitstudent fragte mich noch, ob jetzt in den Hutongs noch Leute wohnen. Ich sagte, ja, der Papa und die Mama meines guten Freundes Haoran wohnen im Hutong."
+        },
+        {
+          "id": "h6-cv33-13",
+          "who": "lena",
+          "zh": "你看，你跟德国同学已经有往来了。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "你|ni3",
+            "跟|gen1",
+            "德国|de2 guo2",
+            "同学|tong2 xue2",
+            "已经|yi3 jing1",
+            "有|you3",
+            "往来|wang3 lai2",
+            "了|le5"
+          ],
+          "spoken": "ni3/kan4 , ni3/gen1/de2 guo2/tong2 xue2/yi3 jing1/you2/wang3 lai2/le5 .",
+          "de": "Siehst du, du hast schon Kontakt zu deinen deutschen Kommilitonen.",
+          "lit": "Sieh mal, du hast mit den deutschen Mitstudenten schon Umgang.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你看，还是别跟同学说话比较好。",
+                "words": [
+                  "你|ni3",
+                  "看|kan4",
+                  "还是|hai2 shi5",
+                  "别|bie2",
+                  "跟|gen1",
+                  "同学|tong2 xue2",
+                  "说话|shuo1 hua4",
+                  "比较|bi3 jiao4",
+                  "好|hao3"
+                ],
+                "spoken": "ni3/kan4 , hai2 shi5/bie2/gen1/tong2 xue2/shuo1 hua4/bi3 jiao4/hao3 .",
+                "de": "Siehst du, es ist doch besser, nicht mit den anderen zu reden.",
+                "why": "Lena will, dass Xinyi mehr Kontakt zu anderen hat, nicht weniger."
+              },
+              {
+                "zh": "你看，德国同学都不喜欢问问题。",
+                "words": [
+                  "你|ni3",
+                  "看|kan4",
+                  "德国|de2 guo2",
+                  "同学|tong2 xue2",
+                  "都|dou1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "问问|wen4 wen5",
+                  "题|ti2"
+                ],
+                "spoken": "ni3/kan4 , de2 guo2/tong2 xue2/dou1/bu4/xi3 huan5/wen4 wen5/ti2 .",
+                "de": "Siehst du, die deutschen Kommilitonen stellen nicht gern Fragen.",
+                "why": "Eine Kommilitonin hat gerade eine Frage gestellt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-14",
+          "who": "xinyi",
+          "zh": "对啊！我高兴得不得了，想马上告诉一个人。第一个想到的就是你。本来想打给我妈妈，可是她那边也是半夜。",
+          "words": [
+            "对|dui4",
+            "啊|a5",
+            "我|wo3",
+            "高兴|gao1 xing4",
+            "得|de5",
+            "不得了|bu4 de2 liao3",
+            "想|xiang3",
+            "马上|ma3 shang4",
+            "告诉|gao4 su5",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "想|xiang3",
+            "到|dao4",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "你|ni3",
+            "本来|ben3 lai2",
+            "想|xiang3",
+            "打|da3",
+            "给|gei3",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "那边|na4 bian1",
+            "也|ye3",
+            "是|shi4",
+            "半夜|ban4 ye4"
+          ],
+          "spoken": "dui4/a5 ! wo3/gao1 xing4/de5/bu4 de2 liao3 , xiang2/ma3 shang4/gao4 su5/yi2/ge4 ren2 . di4/yi1/ge5/xiang3/dao4/de5/jiu4 shi4/ni3 . ben3 lai2/xiang2/da2/gei2/wo3/ma1 ma5 , ke3 shi4/ta1/na4 bian1/ye3/shi4/ban4 ye4 .",
+          "de": "Genau! Ich bin so froh, ich musste es sofort jemandem erzählen. Und als Erstes habe ich an dich gedacht. Eigentlich wollte ich meine Mutter anrufen, aber bei ihr ist ja auch mitten in der Nacht.",
+          "lit": "Ja! Ich bin unglaublich froh und wollte es sofort einem Menschen sagen. Die Erste, an die ich dachte, warst du. Ursprünglich wollte ich meine Mama anrufen, aber bei ihr dort ist auch Mitternacht."
+        },
+        {
+          "id": "h6-cv33-15",
+          "who": "lena",
+          "zh": "我很高兴你第一个想到我。……你吃饭了吗？",
+          "words": [
+            "我|wo3",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "你|ni3",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "想|xiang3",
+            "到|dao4",
+            "我|wo3",
+            "你|ni3",
+            "吃|chi1",
+            "饭|fan4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "wo2/hen3/gao1 xing4/ni3/di4/yi1/ge5/xiang3/dao4/wo3 . ni3/chi1/fan4/le5/ma5 ?",
+          "de": "Ich freue mich, dass du zuerst an mich gedacht hast. … Hast du schon gegessen?",
+          "lit": "Ich bin froh, dass du als Erste an mich denkst. … Hast du gegessen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你应该先告诉你的教授。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "先|xian1",
+                  "告诉|gao4 su5",
+                  "你|ni3",
+                  "的|de5",
+                  "教授|jiao4 shou4"
+                ],
+                "spoken": "na4/ni3/ying1 gai1/xian1/gao4 su5/ni3/de5/jiao4 shou4 .",
+                "de": "Dann hättest du es zuerst deinem Professor erzählen sollen.",
+                "why": "Der Professor war ja dabei und hat sie gelobt."
+              },
+              {
+                "zh": "你为什么不先告诉浩然？",
+                "words": [
+                  "你|ni3",
+                  "为什么|wei4 shen2 me5",
+                  "不|bu4",
+                  "先|xian1",
+                  "告诉|gao4 su5",
+                  "浩然|hao4 ran2"
+                ],
+                "spoken": "ni3/wei4 shen2 me5/bu4/xian1/gao4 su5/hao4 ran2 ?",
+                "de": "Warum hast du es nicht zuerst Haoran erzählt?",
+                "why": "Das klänge gekränkt; Lena freut sich, dass Xinyi sie zuerst anruft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-16",
+          "who": "xinyi",
+          "zh": "还没有呢。太兴奋了，一点儿也不饿。等一下我去厨房煮面条。面条是上个星期在亚洲超市买的，再放两个鸡蛋。",
+          "words": [
+            "还|hai2",
+            "没有|mei2 you3",
+            "呢|ne5",
+            "太|tai4",
+            "兴奋|xing1 fen4",
+            "了|le5",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "饿|e4",
+            "等|deng3",
+            "一下|yi2 xia4",
+            "我|wo3",
+            "去|qu4",
+            "厨房|chu2 fang2",
+            "煮|zhu3",
+            "面|mian4",
+            "条|tiao2",
+            "面|mian4",
+            "条|tiao2",
+            "是|shi4",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "在|zai4",
+            "亚洲|ya4 zhou1",
+            "超市|chao1 shi4",
+            "买|mai3",
+            "的|de5",
+            "再|zai4",
+            "放|fang4",
+            "两|liang3",
+            "个|ge4",
+            "鸡蛋|ji1 dan4"
+          ],
+          "spoken": "hai2/mei2 you3/ne5 . tai4/xing1 fen4/le5 , yi4 dian2 r5/ye3/bu2/e4 . deng3/yi2 xia4/wo3/qu4/chu2 fang2/zhu3/mian4/tiao2 . mian4/tiao2/shi4/shang4/ge5/xing1 qi1/zai4/ya4 zhou1/chao1 shi4/mai3/de5 , zai4/fang4/liang3/ge5/ji1 dan4 .",
+          "de": "Noch nicht. Ich bin so aufgeregt, dass ich gar keinen Hunger habe. Gleich gehe ich in die Küche und koche Nudeln. Die Nudeln habe ich letzte Woche im Asia-Laden gekauft, dazu zwei Eier.",
+          "lit": "Noch nicht. Zu aufgeregt, überhaupt nicht hungrig. Gleich gehe ich in die Küche und koche Nudeln. Die Nudeln habe ich letzte Woche im asiatischen Supermarkt gekauft, dazu tue ich noch zwei Eier."
+        },
+        {
+          "id": "h6-cv33-17",
+          "who": "lena",
+          "zh": "一定要吃……我的脑袋……好重……",
+          "words": [
+            "一定|yi2 ding4",
+            "要|yao4",
+            "吃|chi1",
+            "我|wo3",
+            "的|de5",
+            "脑袋|nao3 dai5",
+            "好|hao3",
+            "重|zhong4"
+          ],
+          "spoken": "yi2 ding4/yao4/chi1/wo3/de5/nao3 dai5/hao3/zhong4",
+          "de": "Unbedingt essen … mein Kopf … ist so schwer …",
+          "lit": "Du musst unbedingt essen … mein Kopf … sehr schwer …",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "别吃了，晚上吃饭对身体不好。",
+                "words": [
+                  "别|bie2",
+                  "吃|chi1",
+                  "了|le5",
+                  "晚上|wan3 shang5",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "对|dui4",
+                  "身体|shen1 ti3",
+                  "不|bu4",
+                  "好|hao3"
+                ],
+                "spoken": "bie2/chi1/le5 , wan3 shang5/chi1/fan4/dui4/shen1 ti3/bu4/hao3 .",
+                "de": "Lass das Essen, abends essen ist ungesund.",
+                "why": "Xinyi hat den ganzen Tag nichts gegessen; Lena sorgt sich um sie."
+              },
+              {
+                "zh": "我也饿了，我现在去做饭。",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "饿|e4",
+                  "了|le5",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "去|qu4",
+                  "做饭|zuo4 fan4"
+                ],
+                "spoken": "wo2/ye3/e4/le5 , wo3/xian4 zai4/qu4/zuo4 fan4 .",
+                "de": "Ich habe auch Hunger, ich koche jetzt.",
+                "why": "Es ist ein Uhr nachts, und Lena schläft fast wieder ein."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-18",
+          "who": "xinyi",
+          "zh": "丽娜？你怎么不说了？……哎呀，北京现在几点？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "不|bu4",
+            "说|shuo1",
+            "了|le5",
+            "哎呀|ai1 ya1",
+            "北京|bei3 jing1",
+            "现在|xian4 zai4",
+            "几|ji3",
+            "点|dian3"
+          ],
+          "spoken": "li4 na4 ? ni2/zen3 me5/bu4/shuo1/le5 ? ai1 ya1 , bei3 jing1/xian4 zai4/ji2/dian3 ?",
+          "de": "Lena? Warum sagst du nichts mehr? … Oje, wie spät ist es jetzt in Peking?",
+          "lit": "Lena? Wieso sprichst du nicht mehr? … Oje, wie spät ist es jetzt in Peking?"
+        },
+        {
+          "id": "h6-cv33-19",
+          "who": "lena",
+          "zh": "一点……凌晨一点二十。",
+          "words": [
+            "一|yi1",
+            "点|dian3",
+            "凌晨|ling2 chen2",
+            "一|yi1",
+            "点|dian3",
+            "二|er4",
+            "十|shi2"
+          ],
+          "spoken": "yi1/dian3/ling2 chen2/yi1/dian3/er4/shi2 .",
+          "de": "Eins … zwanzig nach eins in der Nacht.",
+          "lit": "Eins … ein Uhr zwanzig am frühen Morgen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "晚上七点，我刚下班。",
+                "words": [
+                  "晚上|wan3 shang5",
+                  "七|qi1",
+                  "点|dian3",
+                  "我|wo3",
+                  "刚|gang1",
+                  "下班|xia4 ban1"
+                ],
+                "spoken": "wan3 shang5/qi1/dian3 , wo3/gang1/xia4 ban1 .",
+                "de": "Sieben Uhr abends, ich habe gerade Feierabend.",
+                "why": "Zwischen Hamburg und Peking liegen im Winter sieben Stunden; in Peking ist tiefe Nacht."
+              },
+              {
+                "zh": "下午一点，我在吃午饭。",
+                "words": [
+                  "下午|xia4 wu3",
+                  "一|yi1",
+                  "点|dian3",
+                  "我|wo3",
+                  "在|zai4",
+                  "吃|chi1",
+                  "午饭|wu3 fan4"
+                ],
+                "spoken": "xia4 wu3/yi1/dian3 , wo3/zai4/chi1/wu3 fan4 .",
+                "de": "Ein Uhr mittags, ich esse gerade zu Mittag.",
+                "why": "Lena liegt im Bett; es ist mitten in der Nacht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-20",
+          "who": "xinyi",
+          "zh": "糟糕，对不起，对不起！我太高兴了，把时差完全忘了。你明天还要上班吧？我真是太不应该了。",
+          "words": [
+            "糟糕|zao1 gao1",
+            "对不起|dui4 bu5 qi3",
+            "对不起|dui4 bu5 qi3",
+            "我|wo3",
+            "太|tai4",
+            "高兴|gao1 xing4",
+            "了|le5",
+            "把|ba3",
+            "时差|shi2 cha1",
+            "完全|wan2 quan2",
+            "忘|wang4",
+            "了|le5",
+            "你|ni3",
+            "明天|ming2 tian1",
+            "还|hai2",
+            "要|yao4",
+            "上班|shang4 ban1",
+            "吧|ba5",
+            "我|wo3",
+            "真|zhen1",
+            "是|shi4",
+            "太|tai4",
+            "不|bu4",
+            "应该|ying1 gai1",
+            "了|le5"
+          ],
+          "spoken": "zao1 gao1 , dui4 bu5 qi3 , dui4 bu5 qi3 ! wo3/tai4/gao1 xing4/le5 , ba3/shi2 cha1/wan2 quan2/wang4/le5 . ni3/ming2 tian1/hai2/yao4/shang4 ban1/ba5 ? wo3/zhen1/shi4/tai4/bu4/ying1 gai1/le5 .",
+          "de": "Mist, entschuldige, entschuldige! Ich habe mich so gefreut, dass ich die Zeitverschiebung völlig vergessen habe. Du musst morgen doch arbeiten? Das hätte ich wirklich nicht tun dürfen.",
+          "lit": "Schlimm, Entschuldigung, Entschuldigung! Ich war zu froh und habe den Zeitunterschied ganz vergessen. Du musst morgen noch zur Arbeit, oder? Ich bin wirklich zu sehr im Unrecht."
+        },
+        {
+          "id": "h6-cv33-21",
+          "who": "lena",
+          "zh": "没关系。你讲得清晰就好……我现在……睡了。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "你|ni3",
+            "讲|jiang3",
+            "得|de5",
+            "清晰|qing1 xi1",
+            "就|jiu4",
+            "好|hao3",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "睡|shui4",
+            "了|le5"
+          ],
+          "spoken": "mei2 guan1 xi5 . ni2/jiang3/de5/qing1 xi1/jiu4/hao2/wo3/xian4 zai4/shui4/le5 .",
+          "de": "Macht nichts. Hauptsache, du hast klar gesprochen … ich schlaf jetzt … weiter.",
+          "lit": "Macht nichts. Wenn du klar gesprochen hast, ist es gut … ich jetzt … schlafe.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没关系，我明天不上班，我们再聊两个小时吧。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "不|bu4",
+                  "上班|shang4 ban1",
+                  "我们|wo3 men5",
+                  "再|zai4",
+                  "聊|liao2",
+                  "两|liang3",
+                  "个|ge4",
+                  "小时|xiao3 shi2",
+                  "吧|ba5"
+                ],
+                "spoken": "mei2 guan1 xi5 , wo3/ming2 tian1/bu2/shang4 ban1 , wo3 men5/zai4/liao2/liang3/ge5/xiao3 shi2/ba5 .",
+                "de": "Macht nichts, ich muss morgen nicht arbeiten, lass uns noch zwei Stunden reden.",
+                "why": "Morgen ist Mittwoch, Lena muss in den Verlag, und sie bekommt die Augen nicht auf."
+              },
+              {
+                "zh": "你以后别再给我打电话了。",
+                "words": [
+                  "你|ni3",
+                  "以后|yi3 hou4",
+                  "别|bie2",
+                  "再|zai4",
+                  "给|gei3",
+                  "我|wo3",
+                  "打电话|da3 dian4 hua4",
+                  "了|le5"
+                ],
+                "spoken": "ni2/yi3 hou4/bie2/zai4/gei2/wo2/da3 dian4 hua4/le5 .",
+                "de": "Ruf mich nie wieder an.",
+                "why": "So hart würde Lena nie reagieren; sie ist nur müde."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-22",
+          "who": "xinyi",
+          "zh": "好，好，快睡吧。下次我先看时间再打。晚安！我给你发一条消息，你醒了再看。",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "快|kuai4",
+            "睡|shui4",
+            "吧|ba5",
+            "下|xia4",
+            "次|ci4",
+            "我|wo3",
+            "先|xian1",
+            "看|kan4",
+            "时间|shi2 jian1",
+            "再|zai4",
+            "打|da3",
+            "晚安|wan3 an1",
+            "我|wo3",
+            "给|gei3",
+            "你|ni3",
+            "发|fa1",
+            "一|yi1",
+            "条|tiao2",
+            "消息|xiao1 xi5",
+            "你|ni3",
+            "醒|xing3",
+            "了|le5",
+            "再|zai4",
+            "看|kan4"
+          ],
+          "spoken": "hao3 , hao3 , kuai4/shui4/ba5 . xia4/ci4/wo3/xian1/kan4/shi2 jian1/zai4/da3 . wan3 an1 ! wo2/gei2/ni3/fa1/yi4/tiao2/xiao1 xi5 , ni2/xing3/le5/zai4/kan4 .",
+          "de": "Gut, gut, schlaf schnell. Nächstes Mal schaue ich erst auf die Uhr. Gute Nacht! Ich schicke dir eine Nachricht, lies sie, wenn du wach bist.",
+          "lit": "Gut, gut, schlaf schnell. Nächstes Mal sehe ich zuerst auf die Zeit und rufe dann an. Gute Nacht! Ich schicke dir eine Nachricht, du liest sie, wenn du aufgewacht bist."
+        },
+        {
+          "id": "h6-cv33-23",
+          "who": "lena",
+          "zh": "嗯……星期天……告诉外婆……她会……很骄傲……",
+          "words": [
+            "嗯|ng4",
+            "星期天|xing1 qi1 tian1",
+            "告诉|gao4 su5",
+            "外婆|wai4 po2",
+            "她|ta1",
+            "会|hui4",
+            "很|hen3",
+            "骄傲|jiao1 ao4"
+          ],
+          "spoken": "ng4/xing1 qi1 tian1/gao4 su5/wai4 po2/ta1/hui4/hen3/jiao1 ao4",
+          "de": "Hm … Sonntag … erzähl es Oma … sie wird … so stolz sein …",
+          "lit": "Hm … Sonntag … sag es Oma … sie wird … sehr stolz sein …",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "晚安！明天早上六点你再打给我。",
+                "words": [
+                  "晚安|wan3 an1",
+                  "明天|ming2 tian1",
+                  "早上|zao3 shang5",
+                  "六|liu4",
+                  "点|dian3",
+                  "你|ni3",
+                  "再|zai4",
+                  "打|da3",
+                  "给|gei3",
+                  "我|wo3"
+                ],
+                "spoken": "wan3 an1 ! ming2 tian1/zao3 shang5/liu4/dian2/ni3/zai4/da2/gei2/wo3 .",
+                "de": "Gute Nacht! Ruf mich morgen früh um sechs wieder an.",
+                "why": "Um sechs Uhr früh in Peking ist es in Hamburg elf Uhr abends; Lena will jetzt nur schlafen."
+              },
+              {
+                "zh": "不行，你先把报告发给我看。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "你|ni3",
+                  "先|xian1",
+                  "把|ba3",
+                  "报告|bao4 gao4",
+                  "发|fa1",
+                  "给|gei3",
+                  "我|wo3",
+                  "看|kan4"
+                ],
+                "spoken": "bu4 xing2 , ni3/xian1/ba3/bao4 gao4/fa1/gei2/wo3/kan4 .",
+                "de": "Nein, schick mir erst dein Referat zum Lesen.",
+                "why": "Lena ist schon fast eingeschlafen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv33-24",
+          "who": "xinyi",
+          "zh": "丽娜？……睡着了。好，星期天我一定告诉外婆。晚安，北京。",
+          "words": [
+            "丽娜|li4 na4",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5",
+            "好|hao3",
+            "星期天|xing1 qi1 tian1",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "告诉|gao4 su5",
+            "外婆|wai4 po2",
+            "晚安|wan3 an1",
+            "北京|bei3 jing1"
+          ],
+          "spoken": "li4 na4 ? shui4/zhao2/le5 . hao3 , xing1 qi1 tian1/wo3/yi2 ding4/gao4 su5/wai4 po2 . wan3 an1 , bei3 jing1 .",
+          "de": "Lena? … Sie ist eingeschlafen. Gut, am Sonntag erzähle ich es Oma ganz bestimmt. Gute Nacht, Peking.",
+          "lit": "Lena? … Eingeschlafen. Gut, am Sonntag sage ich es Oma bestimmt. Gute Nacht, Peking."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum dauert es so lange, bis Lena rangeht?",
+          "options": [
+            "Sie hat schon geschlafen.",
+            "Sie war noch im Verlag.",
+            "Ihr Handy war im Wohnzimmer."
+          ],
+          "answer": 0,
+          "at": "h6-cv33-02"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv33-03",
+          "q": {
+            "id": "h6-cv33-q1",
+            "zh": "欣怡今天做了什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "今天|jin1 tian1",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/jin1 tian1/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat Xinyi heute gemacht?"
+          },
+          "options": [
+            {
+              "id": "h6-cv33-q1a",
+              "zh": "第一次用德语做了报告。",
+              "words": [
+                "第|di4",
+                "一|yi1",
+                "次|ci4",
+                "用|yong4",
+                "德语|de2 yu3",
+                "做|zuo4",
+                "了|le5",
+                "报告|bao4 gao4"
+              ],
+              "spoken": "di4/yi1/ci4/yong4/de2 yu3/zuo4/le5/bao4 gao4 .",
+              "de": "Zum ersten Mal ein Referat auf Deutsch gehalten."
+            },
+            {
+              "id": "h6-cv33-q1b",
+              "zh": "第一次去外婆家。",
+              "words": [
+                "第|di4",
+                "一|yi1",
+                "次|ci4",
+                "去|qu4",
+                "外婆|wai4 po2",
+                "家|jia1"
+              ],
+              "spoken": "di4/yi1/ci4/qu4/wai4 po2/jia1 .",
+              "de": "Zum ersten Mal Oma besucht."
+            },
+            {
+              "id": "h6-cv33-q1c",
+              "zh": "第一次在汉堡录节目。",
+              "words": [
+                "第|di4",
+                "一|yi1",
+                "次|ci4",
+                "在|zai4",
+                "汉堡|han4 bao3",
+                "录|lu4",
+                "节目|jie2 mu4"
+              ],
+              "spoken": "di4/yi1/ci4/zai4/han4 bao3/lu4/jie2 mu4 .",
+              "de": "Zum ersten Mal in Hamburg eine Sendung aufgenommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv33-06"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv33-07",
+          "q": {
+            "id": "h6-cv33-q2",
+            "zh": "教授觉得欣怡的报告怎么样？",
+            "words": [
+              "教授|jiao4 shou4",
+              "觉得|jue2 de5",
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "报告|bao4 gao4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "jiao4 shou4/jue2 de5/xin1 yi2/de5/bao4 gao4/zen3 me5 yang4 ?",
+            "de": "Was hält der Professor von Xinyis Referat?"
+          },
+          "options": [
+            {
+              "id": "h6-cv33-q2a",
+              "zh": "结构非常清晰。",
+              "words": [
+                "结构|jie2 gou4",
+                "非常|fei1 chang2",
+                "清晰|qing1 xi1"
+              ],
+              "spoken": "jie2 gou4/fei1 chang2/qing1 xi1 .",
+              "de": "Es ist sehr klar gegliedert."
+            },
+            {
+              "id": "h6-cv33-q2b",
+              "zh": "时间太长了。",
+              "words": [
+                "时间|shi2 jian1",
+                "太|tai4",
+                "长|chang2",
+                "了|le5"
+              ],
+              "spoken": "shi2 jian1/tai4/chang2/le5 .",
+              "de": "Es ist zu lang."
+            },
+            {
+              "id": "h6-cv33-q2c",
+              "zh": "他没有听懂。",
+              "words": [
+                "他|ta1",
+                "没有|mei2 you3",
+                "听|ting1",
+                "懂|dong3"
+              ],
+              "spoken": "ta1/mei2 you3/ting1/dong3 .",
+              "de": "Er hat es nicht verstanden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv33-07",
+          "gap": 8,
+          "wrong": [
+            "凌晨|ling2 chen2",
+            "远程|yuan3 cheng2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv33-09",
+          "at": "h6-cv33-11",
+          "q": {
+            "id": "h6-cv33-q3",
+            "zh": "那个同学问了欣怡什么问题？她是怎么回答的？",
+            "words": [
+              "那个|na4 ge5",
+              "同学|tong2 xue2",
+              "问|wen4",
+              "了|le5",
+              "欣怡|xin1 yi2",
+              "什么|shen2 me5",
+              "问题|wen4 ti2",
+              "她|ta1",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "回答|hui2 da2",
+              "的|de5"
+            ],
+            "spoken": "na4 ge5/tong2 xue2/wen4/le5/xin1 yi2/shen2 me5/wen4 ti2 ? ta1/shi4/zen3 me5/hui2 da2/de5 ?",
+            "de": "Was hat die Kommilitonin gefragt, und wie hat Xinyi geantwortet?"
+          },
+          "options": [
+            {
+              "id": "h6-cv33-q3a",
+              "zh": "问以前胡同里的人冬天怎么洗澡；欣怡说以前要去外面洗，现在大部分在家里洗。",
+              "words": [
+                "问|wen4",
+                "以前|yi3 qian2",
+                "胡同|hu2 tong4",
+                "里|li3",
+                "的|de5",
+                "人|ren2",
+                "冬天|dong1 tian1",
+                "怎么|zen3 me5",
+                "洗澡|xi3 zao3",
+                "欣怡|xin1 yi2",
+                "说|shuo1",
+                "以前|yi3 qian2",
+                "要|yao4",
+                "去|qu4",
+                "外面|wai4 mian4",
+                "洗|xi3",
+                "现在|xian4 zai4",
+                "大|da4",
+                "部分|bu4 fen5",
+                "在|zai4",
+                "家|jia1",
+                "里|li3",
+                "洗|xi3"
+              ],
+              "spoken": "wen4/yi3 qian2/hu2 tong4/li3/de5/ren2/dong1 tian1/zen3 me5/xi2 zao3 ; xin1 yi2/shuo1/yi3 qian2/yao4/qu4/wai4 mian5/xi3 , xian4 zai4/da4/bu4 fen5/zai4/jia1/li5/xi3 .",
+              "de": "Wie man früher im Hutong im Winter gebadet hat; früher draußen, heute meist zu Hause."
+            },
+            {
+              "id": "h6-cv33-q3b",
+              "zh": "问胡同里住着多少人；欣怡说她不知道。",
+              "words": [
+                "问|wen4",
+                "胡同|hu2 tong4",
+                "里|li3",
+                "住|zhu4",
+                "着|zhe5",
+                "多少|duo1 shao5",
+                "人|ren2",
+                "欣怡|xin1 yi2",
+                "说|shuo1",
+                "她|ta1",
+                "不|bu4",
+                "知道|zhi1 dao4"
+              ],
+              "spoken": "wen4/hu2 tong4/li3/zhu4/zhe5/duo1 shao5/ren2 ; xin1 yi2/shuo1/ta1/bu4/zhi1 dao4 .",
+              "de": "Wie viele Menschen im Hutong wohnen; Xinyi wusste es nicht."
+            },
+            {
+              "id": "h6-cv33-q3c",
+              "zh": "问欣怡为什么来汉堡；欣怡是用汉语回答的。",
+              "words": [
+                "问|wen4",
+                "欣怡|xin1 yi2",
+                "为什么|wei4 shen2 me5",
+                "来|lai2",
+                "汉堡|han4 bao3",
+                "欣怡|xin1 yi2",
+                "是|shi4",
+                "用|yong4",
+                "汉语|han4 yu3",
+                "回答|hui2 da2",
+                "的|de5"
+              ],
+              "spoken": "wen4/xin1 yi2/wei4 shen2 me5/lai2/han4 bao3 ; xin1 yi2/shi4/yong4/han4 yu3/hui2 da2/de5 .",
+              "de": "Warum Xinyi nach Hamburg gekommen ist; Xinyi hat auf Chinesisch geantwortet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv33-15",
+          "at": "h6-cv33-16",
+          "q": {
+            "id": "h6-cv33-q4",
+            "zh": "欣怡为什么还没吃饭？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "还|hai2",
+              "没|mei2",
+              "吃|chi1",
+              "饭|fan4"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/hai2/mei2/chi1/fan4 ?",
+            "de": "Warum hat Xinyi noch nicht gegessen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv33-q4a",
+              "zh": "她太兴奋了，一点儿也不饿。",
+              "words": [
+                "她|ta1",
+                "太|tai4",
+                "兴奋|xing1 fen4",
+                "了|le5",
+                "一点儿|yi4 dian3 r5",
+                "也|ye3",
+                "不|bu4",
+                "饿|e4"
+              ],
+              "spoken": "ta1/tai4/xing1 fen4/le5 , yi4 dian2 r5/ye3/bu2/e4 .",
+              "de": "Sie ist zu aufgeregt und hat keinen Hunger."
+            },
+            {
+              "id": "h6-cv33-q4b",
+              "zh": "宿舍的厨房关门了。",
+              "words": [
+                "宿舍|su4 she4",
+                "的|de5",
+                "厨房|chu2 fang2",
+                "关|guan1",
+                "门|men2",
+                "了|le5"
+              ],
+              "spoken": "su4 she4/de5/chu2 fang2/guan1/men2/le5 .",
+              "de": "Die Küche im Wohnheim ist geschlossen."
+            },
+            {
+              "id": "h6-cv33-q4c",
+              "zh": "她在等丽娜一起吃。",
+              "words": [
+                "她|ta1",
+                "在|zai4",
+                "等|deng3",
+                "丽娜|li4 na4",
+                "一起|yi4 qi3",
+                "吃|chi1"
+              ],
+              "spoken": "ta1/zai4/deng3/li4 na4/yi4 qi3/chi1 .",
+              "de": "Sie wartet darauf, mit Lena zu essen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv33-10",
+            "h6-cv33-14",
+            "h6-cv33-22"
+          ]
+        },
+        {
+          "q": "Wie spät ist es in Peking, als Xinyi auf die Uhr schaut?",
+          "options": [
+            "Zwanzig nach eins in der Nacht.",
+            "Sieben Uhr abends.",
+            "Ein Uhr mittags."
+          ],
+          "answer": 0,
+          "at": "h6-cv33-19",
+          "from": "h6-cv33-18"
+        },
+        {
+          "q": "Was soll Xinyi am Sonntag tun?",
+          "options": [
+            "Oma von dem Referat erzählen.",
+            "Lena um sechs Uhr früh anrufen.",
+            "Dem Professor die Unterlagen schicken."
+          ],
+          "answer": 0,
+          "at": "h6-cv33-23",
+          "from": "h6-cv33-22"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "清晰|qing1 xi1",
+            "凌晨|ling2 chen2",
+            "脑袋|nao3 dai5",
+            "往来|wang3 lai2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

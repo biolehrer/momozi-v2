@@ -3170,6 +3170,72 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g640",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 450",
+      "title": "Wenn Dinge etwas bewirken: 阳光把 …",
+      "summary": "In diesen 把-Sätzen handelt kein Mensch. Vorn steht eine Sache oder eine Kraft der Natur wie Sonne, Wind, Regen oder Licht, nach 把 das Ding, das sich verändert, und am Ende, was daraus wird. 大风把窗户吹开了 (dà fēng bǎ chuānghu chuī kāi le)。 Der starke Wind hat das Fenster aufgedrückt.",
+      "explain": [
+        "Vorn steht die Ursache: 阳光 (yángguāng), 月光, 大风, 大雨, 雪, 灯光, 暖气. Das Verb sagt, wie sie wirkt: 照 (zhào) „scheinen“, 吹 (chuī) „wehen“, 淋 (lín) „nass regnen“, 晒 (shài) „in der Sonne brennen“. 下午的大雨把他的衣服淋湿了 (xiàwǔ de dàyǔ bǎ tā de yīfu lín shī le)。 Der Regen am Nachmittag hat seine Kleidung durchnässt.",
+        "Wie in jedem 把-Satz steht hinter dem Verb ein Ergebnis: 开, 湿, 亮, eine Richtung wie 下来 (xiàlái) oder 得 (de) mit einer Beschreibung. 阳光把房间照亮了 (yángguāng bǎ fángjiān zhào liàng le) „die Sonne hat das Zimmer hell gemacht“, 月光把地上照得像霜一样 (yuèguāng bǎ dìshang zhào de xiàng shuāng yíyàng) „das Mondlicht lässt den Boden wie Reif aussehen“.",
+        "Im Deutschen wird die Sache einfach zum Subjekt: „Der Wind hat das Fenster aufgedrückt.“ Steht nach 把 eine Person, die danach etwas fühlt oder tut, ist es die Form aus Lektion {lektion:h6-g460}: 那个消息把她高兴得跳了起来 (nàge xiāoxi bǎ tā gāoxìng de tiào le qǐlái)."
+      ],
+      "patterns": [
+        {
+          "form": "Sache + 把 + Ding + Verb + Ergebnis",
+          "de": "die Sache verändert das Ding: 风把门吹开了"
+        },
+        {
+          "form": "Sache + 把 + Ding + Verb + 得 (de) + Beschreibung",
+          "de": "macht das Ding so, dass …: 照得很亮 (zhào de hěn liàng)"
+        }
+      ],
+      "examples": [
+        "h6-l159-s20",
+        "h6-l159-s21",
+        "h6-l159-s23"
+      ],
+      "pitfalls": [
+        "Ohne Ergebnis geht es nicht: 风把窗户吹 ist falsch, richtig ist 风把窗户吹开了.",
+        "Nach 把 steht ein bestimmtes Ding, das man kennt: 风把我的帽子吹走了 „mein Hut“, nicht irgendein Hut."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g649",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Der Mond der Heimat",
+      "summary": "In China steht der Mond für die Heimat und für Menschen, die weit weg sind: Alle sehen denselben Mond. Wer in der Fremde zum Mond schaut, denkt an zu Hause. Dieses Heimweh heißt 思乡 (sīxiāng), und viele alte Gedichte erzählen davon.",
+      "explain": [
+        "李白 schrieb „Gedanken in einer stillen Nacht“, 静夜思 (Jìng yè sī): 床前明月光，疑是地上霜。举头望明月，低头思故乡 (chuáng qián míng yuèguāng yí shì dì shàng shuāng jǔ tóu wàng míng yuè dītóu sī gùxiāng)。 „Vor dem Bett das helle Mondlicht, ist es Reif auf dem Boden? Ich hebe den Kopf und sehe den hellen Mond, ich senke den Kopf und denke an die Heimat.“ Fast jedes Kind in China kann es auswendig. Die bekannte Fassung steht in späteren Sammlungen; ältere Drucke haben an zwei Stellen andere Wörter.",
+        "杜甫 (Dù Fǔ) schrieb in einer Herbstnacht im Krieg, weit weg von seinen jüngeren Brüdern: 露从今夜白，月是故乡明 (lù cóng jīn yè bái yuè shì gùxiāng míng) „Der Tau ist von heute Nacht an weiß, der Mond ist in der Heimat am hellsten.“ 月是故乡明 (yuè shì gùxiāng míng) sagt man bis heute, wenn einem in der Fremde nichts so gut vorkommt wie zu Hause.",
+        "王维 (Wáng Wéi) schrieb als junger Mann fern von der Familie: 独在异乡为异客，每逢佳节倍思亲 (dú zài yìxiāng wéi yìkè měi féng jiājié bèi sī qīn) „Allein in der Fremde, ein Fremder unter Fremden: An jedem Festtag vermisse ich die Meinen doppelt.“ Den zweiten Teil sagt man an Festen, wenn jemand nicht nach Hause kann."
+      ],
+      "patterns": [
+        {
+          "form": "举头望明月，低头思故乡 (jǔ tóu wàng míng yuè dītóu sī gùxiāng)",
+          "de": "Kopf hoch zum Mond, Gedanken an die Heimat (Li Bai)"
+        },
+        {
+          "form": "月是故乡明 (yuè shì gùxiāng míng)",
+          "de": "der Mond ist in der Heimat am hellsten (Du Fu)"
+        },
+        {
+          "form": "每逢佳节倍思亲 (měi féng jiājié bèi sī qīn)",
+          "de": "an Festtagen vermisst man die Familie doppelt (Wang Wei)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
