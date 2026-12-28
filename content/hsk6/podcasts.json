@@ -36807,6 +36807,1386 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-pc28",
+      "title": "Die erste Folge über die Entfernung",
+      "scene": "Zum ersten Mal sitzen Xinyi und Haoran in zwei Städten: In Peking ist es acht Uhr, in Hamburg zwei.",
+      "speakers": {
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc28-01",
+          "who": "haoran",
+          "zh": "大家好，欢迎收听我们的播客！我是浩然，我在北京，这里是晚上八点。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "这里|zhe4 li3",
+            "是|shi4",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/hao4 ran2 , wo3/zai4/bei3 jing1 , zhe4 li5/shi4/wan3 shang5/ba1/dian3 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Haoran, ich bin in Peking, hier ist es acht Uhr abends.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Haoran, ich bin in Peking, hier ist es abends acht Uhr."
+        },
+        {
+          "id": "h6-pc28-02",
+          "who": "xinyi",
+          "zh": "我是欣怡，我在汉堡，这里是下午两点。今天是我们第一次在两个城市录节目。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "这里|zhe4 li3",
+            "是|shi4",
+            "下午|xia4 wu3",
+            "两|liang3",
+            "点|dian3",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "我们|wo3 men5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "在|zai4",
+            "两|liang3",
+            "个|ge4",
+            "城市|cheng2 shi4",
+            "录|lu4",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "wo3/shi4/xin1 yi2 , wo3/zai4/han4 bao3 , zhe4 li5/shi4/xia4 wu2/liang2/dian3 . jin1 tian1/shi4/wo3 men5/di4/yi1/ci4/zai4/liang3/ge5/cheng2 shi4/lu4/jie2 mu4 .",
+          "de": "Ich bin Xinyi, ich bin in Hamburg, hier ist es zwei Uhr nachmittags. Heute nehmen wir zum ersten Mal in zwei Städten auf.",
+          "lit": "Ich bin Xinyi, ich bin in Hamburg, hier ist es nachmittags zwei Uhr. Heute ist das erste Mal, dass wir in zwei Städten die Sendung aufnehmen."
+        },
+        {
+          "id": "h6-pc28-03",
+          "who": "haoran",
+          "zh": "我刚吃完晚饭，你呢？",
+          "words": [
+            "我|wo3",
+            "刚|gang1",
+            "吃|chi1",
+            "完|wan2",
+            "晚饭|wan3 fan4",
+            "你|ni3",
+            "呢|ne5"
+          ],
+          "spoken": "wo3/gang1/chi1/wan2/wan3 fan4 , ni3/ne5 ?",
+          "de": "Ich habe gerade zu Abend gegessen, und du?",
+          "lit": "Ich habe gerade das Abendessen fertig gegessen, und du?"
+        },
+        {
+          "id": "h6-pc28-04",
+          "who": "xinyi",
+          "zh": "我刚吃完午饭。想想真奇怪，我们过的是同一个星期六，可是你那边天已经黑了。",
+          "words": [
+            "我|wo3",
+            "刚|gang1",
+            "吃|chi1",
+            "完|wan2",
+            "午饭|wu3 fan4",
+            "想想|xiang3 xiang5",
+            "真|zhen1",
+            "奇怪|qi2 guai4",
+            "我们|wo3 men5",
+            "过|guo4",
+            "的|de5",
+            "是|shi4",
+            "同一|tong2 yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "可是|ke3 shi4",
+            "你|ni3",
+            "那边|na4 bian1",
+            "天|tian1",
+            "已经|yi3 jing1",
+            "黑|hei1",
+            "了|le5"
+          ],
+          "spoken": "wo3/gang1/chi1/wan2/wu3 fan4 . xiang3 xiang5/zhen1/qi2 guai4 , wo3 men5/guo4/de5/shi4/tong2 yi1/ge4/xing1 qi1/liu4 , ke3 shi4/ni3/na4 bian1/tian1/yi3 jing1/hei1/le5 .",
+          "de": "Ich habe gerade zu Mittag gegessen. Komisch, wenn man darüber nachdenkt: Wir haben denselben Samstag, aber bei dir ist es schon dunkel.",
+          "lit": "Ich habe gerade das Mittagessen fertig gegessen. Wenn man nachdenkt, wirklich seltsam, wir verbringen denselben Samstag, aber auf deiner Seite ist der Himmel schon dunkel."
+        },
+        {
+          "id": "h6-pc28-05",
+          "who": "haoran",
+          "zh": "网有点儿慢，你的声音总是晚一秒才到。大家要是听到我们抢着说话，别笑我们。",
+          "words": [
+            "网|wang3",
+            "有点儿|you3 dian3 r5",
+            "慢|man4",
+            "你|ni3",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "总是|zong3 shi4",
+            "晚|wan3",
+            "一|yi1",
+            "秒|miao3",
+            "才|cai2",
+            "到|dao4",
+            "大家|da4 jia1",
+            "要是|yao4 shi5",
+            "听|ting1",
+            "到|dao4",
+            "我们|wo3 men5",
+            "抢|qiang3",
+            "着|zhe5",
+            "说话|shuo1 hua4",
+            "别|bie2",
+            "笑|xiao4",
+            "我们|wo3 men5"
+          ],
+          "spoken": "wang2/you2 dian3 r5/man4 , ni3/de5/sheng1 yin1/zong3 shi4/wan3/yi4/miao3/cai2/dao4 . da4 jia1/yao4 shi5/ting1/dao4/wo3 men5/qiang3/zhe5/shuo1 hua4 , bie2/xiao4/wo3 men5 .",
+          "de": "Das Netz ist etwas langsam, deine Stimme kommt immer eine Sekunde später an. Wenn ihr hört, dass wir uns ins Wort fallen, lacht nicht über uns.",
+          "lit": "Das Netz ist etwas langsam, deine Stimme kommt immer erst eine Sekunde später an. Wenn alle hören, dass wir uns ums Reden reißen, lacht nicht über uns."
+        },
+        {
+          "id": "h6-pc28-06",
+          "who": "xinyi",
+          "zh": "没关系，慢一秒就慢一秒。我们先说说法兰克福吧。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "慢|man4",
+            "一|yi1",
+            "秒|miao3",
+            "就|jiu4",
+            "慢|man4",
+            "一|yi1",
+            "秒|miao3",
+            "我们|wo3 men5",
+            "先|xian1",
+            "说说|shuo1 shuo5",
+            "法兰克福|fa3 lan2 ke4 fu2",
+            "吧|ba5"
+          ],
+          "spoken": "mei2 guan1 xi5 , man4/yi4/miao3/jiu4/man4/yi4/miao3 . wo3 men5/xian1/shuo1 shuo5/fa3 lan2 ke4 fu2/ba5 .",
+          "de": "Macht nichts, dann eben eine Sekunde später. Reden wir zuerst über Frankfurt.",
+          "lit": "Macht nichts, eine Sekunde langsamer ist eben eine Sekunde langsamer. Lass uns zuerst über Frankfurt sprechen."
+        },
+        {
+          "id": "h6-pc28-07",
+          "who": "haoran",
+          "zh": "对，你到汉堡以前，先去了一趟图书博览会。",
+          "words": [
+            "对|dui4",
+            "你|ni3",
+            "到|dao4",
+            "汉堡|han4 bao3",
+            "以前|yi3 qian2",
+            "先|xian1",
+            "去|qu4",
+            "了|le5",
+            "一|yi1",
+            "趟|tang4",
+            "图书|tu2 shu1",
+            "博览会|bo2 lan3 hui4"
+          ],
+          "spoken": "dui4 , ni3/dao4/han4 bao2/yi3 qian2 , xian1/qu4/le5/yi2/tang4/tu2 shu1/bo2 lan3 hui4 .",
+          "de": "Genau, bevor du nach Hamburg gekommen bist, warst du ja noch auf der Buchmesse.",
+          "lit": "Richtig, bevor du in Hamburg angekommen bist, bist du zuerst einmal zur Buchmesse gegangen."
+        },
+        {
+          "id": "h6-pc28-08",
+          "who": "xinyi",
+          "zh": "我上个星期六晚上落地，星期天跟丽娜在博览会上待了一天。",
+          "words": [
+            "我|wo3",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "晚上|wan3 shang5",
+            "落地|luo4 di4",
+            "星期天|xing1 qi1 tian1",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "博览会|bo2 lan3 hui4",
+            "上|shang4",
+            "待|dai1",
+            "了|le5",
+            "一|yi1",
+            "天|tian1"
+          ],
+          "spoken": "wo3/shang4/ge5/xing1 qi1/liu4/wan3 shang5/luo4 di4 , xing1 qi1 tian1/gen1/li4 na4/zai4/bo2 lan3 hui4/shang4/dai1/le5/yi4/tian1 .",
+          "de": "Ich bin letzten Samstagabend gelandet und war am Sonntag den ganzen Tag mit Lena auf der Messe.",
+          "lit": "Ich bin letzten Samstagabend gelandet, am Sonntag war ich mit Lena einen Tag auf der Messe."
+        },
+        {
+          "id": "h6-pc28-09",
+          "who": "xinyi",
+          "zh": "星期天是读者的日子，人特别多。最让我惊讶的是，到处都是穿着漫画人物服装的年轻人。",
+          "words": [
+            "星期天|xing1 qi1 tian1",
+            "是|shi4",
+            "读者|du2 zhe3",
+            "的|de5",
+            "日子|ri4 zi5",
+            "人|ren2",
+            "特别|te4 bie2",
+            "多|duo1",
+            "最|zui4",
+            "让|rang4",
+            "我|wo3",
+            "惊讶|jing1 ya4",
+            "的|de5",
+            "是|shi4",
+            "到处|dao4 chu4",
+            "都|dou1",
+            "是|shi4",
+            "穿|chuan1",
+            "着|zhe5",
+            "漫画|man4 hua4",
+            "人物|ren2 wu4",
+            "服装|fu2 zhuang1",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2"
+          ],
+          "spoken": "xing1 qi1 tian1/shi4/du2 zhe3/de5/ri4 zi5 , ren2/te4 bie2/duo1 . zui4/rang4/wo3/jing1 ya4/de5/shi4 , dao4 chu4/dou1/shi4/chuan1/zhe5/man4 hua4/ren2 wu4/fu2 zhuang1/de5/nian2 qing1/ren2 .",
+          "de": "Sonntag ist Publikumstag, es war unglaublich voll. Am meisten gestaunt habe ich über die vielen jungen Leute in Comickostümen.",
+          "lit": "Sonntag ist der Tag der Leser, die Leute sind besonders viele. Was mich am meisten erstaunt hat: Überall sind junge Leute, die die Kleidung von Comicfiguren tragen."
+        },
+        {
+          "id": "h6-pc28-10",
+          "who": "haoran",
+          "zh": "我在你发的照片上看到了，有一只特别肥的猫。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "你|ni3",
+            "发|fa1",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "看|kan4",
+            "到|dao4",
+            "了|le5",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "特别|te4 bie2",
+            "肥|fei2",
+            "的|de5",
+            "猫|mao1"
+          ],
+          "spoken": "wo3/zai4/ni3/fa1/de5/zhao4 pian4/shang5/kan4/dao4/le5 , you3/yi4/zhi1/te4 bie2/fei2/de5/mao1 .",
+          "de": "Ich habe es auf deinen Fotos gesehen, da war eine besonders dicke Katze.",
+          "lit": "Ich habe es auf den Fotos gesehen, die du geschickt hast, es gibt eine besonders fette Katze."
+        },
+        {
+          "id": "h6-pc28-11",
+          "who": "xinyi",
+          "zh": "那只肥猫对我可好了。可是由于人太多，我跟它拍照的时候，有人从后面掏我的手机。",
+          "words": [
+            "那|na4",
+            "只|zhi1",
+            "肥|fei2",
+            "猫|mao1",
+            "对|dui4",
+            "我|wo3",
+            "可|ke3",
+            "好|hao3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "由于|you2 yu2",
+            "人|ren2",
+            "太|tai4",
+            "多|duo1",
+            "我|wo3",
+            "跟|gen1",
+            "它|ta1",
+            "拍照|pai1 zhao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "有|you3",
+            "人|ren2",
+            "从|cong2",
+            "后面|hou4 mian4",
+            "掏|tao1",
+            "我|wo3",
+            "的|de5",
+            "手机|shou3 ji1"
+          ],
+          "spoken": "na4/zhi1/fei2/mao1/dui4/wo2/ke2/hao3/le5 . ke3 shi4/you2 yu2/ren2/tai4/duo1 , wo3/gen1/ta1/pai1 zhao4/de5/shi2 hou5 , you3/ren2/cong2/hou4 mian5/tao1/wo3/de5/shou3 ji1 .",
+          "de": "Die dicke Katze war richtig nett zu mir. Aber weil so viele Leute da waren, hat mir jemand, als ich mit ihr ein Foto machte, von hinten das Handy aus der Tasche gezogen.",
+          "lit": "Die fette Katze war wirklich gut zu mir. Aber weil zu viele Leute da waren, als ich mit ihr Fotos machte, holte jemand von hinten mein Handy heraus."
+        },
+        {
+          "id": "h6-pc28-12",
+          "who": "haoran",
+          "zh": "什么？手机被偷了？",
+          "words": [
+            "什么|shen2 me5",
+            "手机|shou3 ji1",
+            "被|bei4",
+            "偷|tou1",
+            "了|le5"
+          ],
+          "spoken": "shen2 me5 ? shou3 ji1/bei4/tou1/le5 ?",
+          "de": "Was? Dein Handy wurde gestohlen?",
+          "lit": "Was? Das Handy ist gestohlen worden?"
+        },
+        {
+          "id": "h6-pc28-13",
+          "who": "xinyi",
+          "zh": "没有。我当场就发现了。小偷儿想逃跑，没跑几步，就被一个保安抓住了。",
+          "words": [
+            "没有|mei2 you3",
+            "我|wo3",
+            "当场|dang1 chang3",
+            "就|jiu4",
+            "发现|fa1 xian4",
+            "了|le5",
+            "小偷儿|xiao3 tou1 r5",
+            "想|xiang3",
+            "逃跑|tao2 pao3",
+            "没|mei2",
+            "跑|pao3",
+            "几|ji3",
+            "步|bu4",
+            "就|jiu4",
+            "被|bei4",
+            "一|yi1",
+            "个|ge4",
+            "保安|bao3 an1",
+            "抓|zhua1",
+            "住|zhu4",
+            "了|le5"
+          ],
+          "spoken": "mei2 you3 . wo3/dang1 chang3/jiu4/fa1 xian4/le5 . xiao3 tou1 r5/xiang3/tao2 pao3 , mei2/pao2/ji3/bu4 , jiu4/bei4/yi2/ge5/bao3 an1/zhua1/zhu4/le5 .",
+          "de": "Nein. Ich habe es sofort gemerkt. Der Dieb wollte weglaufen, aber nach ein paar Schritten hat ihn ein Wachmann gepackt.",
+          "lit": "Nein. Ich habe es auf der Stelle bemerkt. Der Dieb wollte fliehen, er ist keine paar Schritte gelaufen, da ist er von einem Wachmann gepackt worden."
+        },
+        {
+          "id": "h6-pc28-14",
+          "who": "haoran",
+          "zh": "好你个欣怡，到德国第一天就帮保安捉了一个小偷儿！",
+          "words": [
+            "好|hao3",
+            "你|ni3",
+            "个|ge4",
+            "欣怡|xin1 yi2",
+            "到|dao4",
+            "德国|de2 guo2",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "就|jiu4",
+            "帮|bang1",
+            "保安|bao3 an1",
+            "捉|zhuo1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "小偷儿|xiao3 tou1 r5"
+          ],
+          "spoken": "hao2/ni3/ge4/xin1 yi2 , dao4/de2 guo2/di4/yi1/tian1/jiu4/bang1/bao3 an1/zhuo1/le5/yi2/ge5/xiao3 tou1 r5 !",
+          "de": "Na so was, Xinyi! Kaum in Deutschland, hilfst du schon dem Wachmann, einen Dieb zu fangen!",
+          "lit": "Na du, Xinyi, am ersten Tag in Deutschland hilfst du schon dem Wachmann, einen Dieb zu fangen!"
+        },
+        {
+          "id": "h6-pc28-15",
+          "who": "xinyi",
+          "zh": "是保安捉的，不是我。然而那天也有好事：我在一个出版社的抽奖里中了一本图画书。",
+          "words": [
+            "是|shi4",
+            "保安|bao3 an1",
+            "捉|zhuo1",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "然而|ran2 er2",
+            "那|na4",
+            "天|tian1",
+            "也|ye3",
+            "有|you3",
+            "好|hao3",
+            "事|shi4",
+            "我|wo3",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "出版社|chu1 ban3 she4",
+            "的|de5",
+            "抽奖|chou1 jiang3",
+            "里|li3",
+            "中|zhong4",
+            "了|le5",
+            "一|yi1",
+            "本|ben3",
+            "图画|tu2 hua4",
+            "书|shu1"
+          ],
+          "spoken": "shi4/bao3 an1/zhuo1/de5 , bu2/shi4/wo3 . ran2 er2/na4/tian1/ye2/you2/hao3/shi4 : wo3/zai4/yi2/ge5/chu1 ban3 she4/de5/chou1 jiang2/li3/zhong4/le5/yi4/ben3/tu2 hua4/shu1 .",
+          "de": "Gefangen hat ihn der Wachmann, nicht ich. Es gab an dem Tag aber auch etwas Schönes: Bei der Verlosung eines Verlags habe ich ein Bilderbuch gewonnen.",
+          "lit": "Es war der Wachmann, der ihn gefangen hat, nicht ich. Doch an jenem Tag gab es auch eine gute Sache: Bei der Verlosung eines Verlags habe ich ein Bilderbuch gewonnen."
+        },
+        {
+          "id": "h6-pc28-16",
+          "who": "haoran",
+          "zh": "什么书？",
+          "words": [
+            "什么|shen2 me5",
+            "书|shu1"
+          ],
+          "spoken": "shen2 me5/shu1 ?",
+          "de": "Was für ein Buch?",
+          "lit": "Was für ein Buch?"
+        },
+        {
+          "id": "h6-pc28-17",
+          "who": "xinyi",
+          "zh": "一本讲猫去旅行的大书。我已经让丽娜带回北京了，是送给你的。",
+          "words": [
+            "一|yi1",
+            "本|ben3",
+            "讲|jiang3",
+            "猫|mao1",
+            "去|qu4",
+            "旅行|lv3 xing2",
+            "的|de5",
+            "大|da4",
+            "书|shu1",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "让|rang4",
+            "丽娜|li4 na4",
+            "带|dai4",
+            "回|hui2",
+            "北京|bei3 jing1",
+            "了|le5",
+            "是|shi4",
+            "送|song4",
+            "给|gei3",
+            "你|ni3",
+            "的|de5"
+          ],
+          "spoken": "yi4/ben2/jiang3/mao1/qu4/lv3 xing2/de5/da4/shu1 . wo2/yi3 jing1/rang4/li4 na4/dai4/hui2/bei3 jing1/le5 , shi4/song4/gei2/ni3/de5 .",
+          "de": "Ein großes Buch über eine Katze, die auf Reisen geht. Lena hat es schon mit nach Peking genommen, es ist ein Geschenk für dich.",
+          "lit": "Ein großes Buch, das von einer Katze erzählt, die reisen geht. Ich habe Lena schon gebeten, es nach Peking mitzunehmen, es ist für dich als Geschenk."
+        },
+        {
+          "id": "h6-pc28-18",
+          "who": "haoran",
+          "zh": "送给我？谢谢！可是我又不是孩子。",
+          "words": [
+            "送|song4",
+            "给|gei3",
+            "我|wo3",
+            "谢谢|xie4 xie5",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "又|you4",
+            "不|bu4",
+            "是|shi4",
+            "孩子|hai2 zi5"
+          ],
+          "spoken": "song4/gei2/wo3 ? xie4 xie5 ! ke3 shi4/wo3/you4/bu2/shi4/hai2 zi5 .",
+          "de": "Für mich? Danke! Aber ich bin doch kein Kind.",
+          "lit": "Mir schenken? Danke! Aber ich bin ja kein Kind."
+        },
+        {
+          "id": "h6-pc28-19",
+          "who": "xinyi",
+          "zh": "你店里不是有很多小顾客吗？放在店里，让孩子们一边等包子，一边看书。",
+          "words": [
+            "你|ni3",
+            "店|dian4",
+            "里|li3",
+            "不|bu4",
+            "是|shi4",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "小|xiao3",
+            "顾客|gu4 ke4",
+            "吗|ma5",
+            "放|fang4",
+            "在|zai4",
+            "店|dian4",
+            "里|li3",
+            "让|rang4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "一边|yi4 bian1",
+            "等|deng3",
+            "包子|bao1 zi5",
+            "一边|yi4 bian1",
+            "看|kan4",
+            "书|shu1"
+          ],
+          "spoken": "ni3/dian4/li5/bu2/shi4/you2/hen3/duo1/xiao3/gu4 ke4/ma5 ? fang4/zai4/dian4/li5 , rang4/hai2 zi5/men5/yi4 bian1/deng3/bao1 zi5 , yi4 bian1/kan4/shu1 .",
+          "de": "Du hast doch so viele kleine Kunden im Laden. Leg es in den Laden, dann können die Kinder lesen, während sie auf ihre Baozi warten.",
+          "lit": "Gibt es in deinem Laden nicht viele kleine Kunden? Leg es in den Laden, lass die Kinder auf die Baozi warten und dabei Bücher ansehen."
+        },
+        {
+          "id": "h6-pc28-20",
+          "who": "haoran",
+          "zh": "这个主意好。说到丽娜，她今天也在。丽娜，你好！",
+          "words": [
+            "这个|zhe4 ge5",
+            "主意|zhu3 yi5",
+            "好|hao3",
+            "说|shuo1",
+            "到|dao4",
+            "丽娜|li4 na4",
+            "她|ta1",
+            "今天|jin1 tian1",
+            "也|ye3",
+            "在|zai4",
+            "丽娜|li4 na4",
+            "你好|ni3 hao3"
+          ],
+          "spoken": "zhe4 ge5/zhu3 yi5/hao3 . shuo1/dao4/li4 na4 , ta1/jin1 tian1/ye3/zai4 . li4 na4 , ni2 hao3 !",
+          "de": "Gute Idee. Apropos Lena, sie ist heute auch dabei. Hallo, Lena!",
+          "lit": "Diese Idee ist gut. Wo wir von Lena sprechen, sie ist heute auch da. Lena, hallo!"
+        },
+        {
+          "id": "h6-pc28-21",
+          "who": "lena",
+          "zh": "大家好！我星期四刚从汉堡回来，现在还在倒时差。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "星期|xing1 qi1",
+            "四|si4",
+            "刚|gang1",
+            "从|cong2",
+            "汉堡|han4 bao3",
+            "回来|hui2 lai2",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "在|zai4",
+            "倒|dao3",
+            "时差|shi2 cha1"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/xing1 qi1/si4/gang1/cong2/han4 bao3/hui2 lai5 , xian4 zai4/hai2/zai4/dao3/shi2 cha1 .",
+          "de": "Hallo zusammen! Ich bin erst am Donnerstag aus Hamburg zurückgekommen und habe noch Jetlag.",
+          "lit": "Hallo alle! Ich bin am Donnerstag gerade aus Hamburg zurückgekommen, jetzt passe ich mich noch an die Zeitverschiebung an."
+        },
+        {
+          "id": "h6-pc28-22",
+          "who": "haoran",
+          "zh": "听说你们在博览会上签了一个合同？",
+          "words": [
+            "听说|ting1 shuo1",
+            "你们|ni3 men5",
+            "在|zai4",
+            "博览会|bo2 lan3 hui4",
+            "上|shang4",
+            "签|qian1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "合同|he2 tong2"
+          ],
+          "spoken": "ting1 shuo1/ni3 men5/zai4/bo2 lan3 hui4/shang4/qian1/le5/yi2/ge5/he2 tong2 ?",
+          "de": "Ich habe gehört, ihr habt auf der Messe einen Vertrag unterschrieben?",
+          "lit": "Ich habe gehört, ihr habt auf der Messe einen Vertrag unterschrieben?"
+        },
+        {
+          "id": "h6-pc28-23",
+          "who": "lena",
+          "zh": "对，一家意大利的小出版社要出这套书。除意大利外，还有几个国家的出版社也来问过。",
+          "words": [
+            "对|dui4",
+            "一|yi1",
+            "家|jia1",
+            "意大利|yi4 da4 li4",
+            "的|de5",
+            "小|xiao3",
+            "出版社|chu1 ban3 she4",
+            "要|yao4",
+            "出|chu1",
+            "这|zhe4",
+            "套|tao4",
+            "书|shu1",
+            "除|chu2",
+            "意大利|yi4 da4 li4",
+            "外|wai4",
+            "还|hai2",
+            "有|you3",
+            "几|ji3",
+            "个|ge4",
+            "国家|guo2 jia1",
+            "的|de5",
+            "出版社|chu1 ban3 she4",
+            "也|ye3",
+            "来|lai2",
+            "问|wen4",
+            "过|guo4"
+          ],
+          "spoken": "dui4 , yi4/jia1/yi4 da4 li4/de5/xiao3/chu1 ban3 she4/yao4/chu1/zhe4/tao4/shu1 . chu2/yi4 da4 li4/wai4 , hai2/you2/ji3/ge5/guo2 jia1/de5/chu1 ban3 she4/ye3/lai2/wen4/guo4 .",
+          "de": "Ja, ein kleiner italienischer Verlag bringt die Reihe heraus. Außer aus Italien haben auch Verlage aus einigen anderen Ländern nachgefragt.",
+          "lit": "Ja, ein kleiner italienischer Verlag will diese Reihe herausbringen. Außer Italien sind auch Verlage aus einigen Ländern zum Fragen gekommen."
+        },
+        {
+          "id": "h6-pc28-24",
+          "who": "xinyi",
+          "zh": "白老师知道了吗？",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "bai2/lao3 shi1/zhi1 dao4/le5/ma5 ?",
+          "de": "Weiß Herr Bai es schon?",
+          "lit": "Weiß Lehrer Bai es schon?"
+        },
+        {
+          "id": "h6-pc28-25",
+          "who": "lena",
+          "zh": "知道了，江主任第二天一早就告诉他了。他听完只说了一句：那只猫终于出国了。",
+          "words": [
+            "知道|zhi1 dao4",
+            "了|le5",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "一|yi1",
+            "早|zao3",
+            "就|jiu4",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "了|le5",
+            "他|ta1",
+            "听|ting1",
+            "完|wan2",
+            "只|zhi3",
+            "说|shuo1",
+            "了|le5",
+            "一|yi1",
+            "句|ju4",
+            "那|na4",
+            "只|zhi3",
+            "猫|mao1",
+            "终于|zhong1 yu2",
+            "出国|chu1 guo2",
+            "了|le5"
+          ],
+          "spoken": "zhi1 dao4/le5 , jiang1/zhu3 ren4/di4/er4/tian1/yi4/zao3/jiu4/gao4 su5/ta1/le5 . ta1/ting1/wan2/zhi3/shuo1/le5/yi2/ju4 : na4/zhi3/mao1/zhong1 yu2/chu1 guo2/le5 .",
+          "de": "Ja, Frau Jiang hat es ihm am nächsten Morgen gleich gesagt. Er hat nur einen Satz gesagt: Jetzt kommt die Katze endlich ins Ausland.",
+          "lit": "Er weiß es, Direktorin Jiang hat es ihm am nächsten Tag ganz früh gesagt. Nachdem er es gehört hatte, sagte er nur einen Satz: Diese Katze geht endlich ins Ausland."
+        },
+        {
+          "id": "h6-pc28-26",
+          "who": "haoran",
+          "zh": "白老师真有意思。那本图画书呢？",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "真|zhen1",
+            "有意思|you3 yi4 si5",
+            "那|na4",
+            "本|ben3",
+            "图画|tu2 hua4",
+            "书|shu1",
+            "呢|ne5"
+          ],
+          "spoken": "bai2/lao3 shi1/zhen1/you3 yi4 si5 . na4/ben3/tu2 hua4/shu1/ne5 ?",
+          "de": "Herr Bai ist wirklich witzig. Und das Bilderbuch?",
+          "lit": "Lehrer Bai ist wirklich interessant. Und jenes Bilderbuch?"
+        },
+        {
+          "id": "h6-pc28-27",
+          "who": "lena",
+          "zh": "在我这儿，明天给你送到店里去。我得先去睡一会儿，你们接着录吧。",
+          "words": [
+            "在|zai4",
+            "我|wo3",
+            "这儿|zhe4 r5",
+            "明天|ming2 tian1",
+            "给|gei3",
+            "你|ni3",
+            "送|song4",
+            "到|dao4",
+            "店|dian4",
+            "里|li3",
+            "去|qu4",
+            "我|wo3",
+            "得|dei3",
+            "先|xian1",
+            "去|qu4",
+            "睡|shui4",
+            "一会儿|yi2 hui4 r5",
+            "你们|ni3 men5",
+            "接着|jie1 zhe5",
+            "录|lu4",
+            "吧|ba5"
+          ],
+          "spoken": "zai4/wo3/zhe4 r5 , ming2 tian1/gei2/ni3/song4/dao4/dian4/li5/qu4 . wo2/dei3/xian1/qu4/shui4/yi2 hui4 r5 , ni3 men5/jie1 zhe5/lu4/ba5 .",
+          "de": "Ist bei mir, ich bringe es dir morgen in den Laden. Ich muss mich erst ein bisschen hinlegen, macht ihr ruhig weiter.",
+          "lit": "Bei mir hier, morgen bringe ich es dir in den Laden. Ich muss zuerst eine Weile schlafen gehen, nehmt ihr weiter auf."
+        },
+        {
+          "id": "h6-pc28-28",
+          "who": "xinyi",
+          "zh": "好，丽娜快去睡吧！浩然，我再说说我的宿舍。",
+          "words": [
+            "好|hao3",
+            "丽娜|li4 na4",
+            "快|kuai4",
+            "去|qu4",
+            "睡|shui4",
+            "吧|ba5",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "再说|zai4 shuo1",
+            "说|shuo1",
+            "我|wo3",
+            "的|de5",
+            "宿舍|su4 she4"
+          ],
+          "spoken": "hao3 , li4 na4/kuai4/qu4/shui4/ba5 ! hao4 ran2 , wo3/zai4 shuo1/shuo1/wo3/de5/su4 she4 .",
+          "de": "Gut, Lena, geh schnell schlafen! Haoran, ich erzähle noch ein bisschen von meinem Wohnheim.",
+          "lit": "Gut, Lena, geh schnell schlafen! Haoran, ich spreche noch über mein Wohnheim."
+        },
+        {
+          "id": "h6-pc28-29",
+          "who": "xinyi",
+          "zh": "我的房间很小，可是很安静。厨房是大家一起用的，楼里住着十几个国家的学生。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "房间|fang2 jian1",
+            "很|hen3",
+            "小|xiao3",
+            "可是|ke3 shi4",
+            "很|hen3",
+            "安静|an1 jing4",
+            "厨房|chu2 fang2",
+            "是|shi4",
+            "大家|da4 jia1",
+            "一起|yi4 qi3",
+            "用|yong4",
+            "的|de5",
+            "楼|lou2",
+            "里|li3",
+            "住|zhu4",
+            "着|zhe5",
+            "十|shi2",
+            "几|ji3",
+            "个|ge4",
+            "国家|guo2 jia1",
+            "的|de5",
+            "学生|xue2 sheng1"
+          ],
+          "spoken": "wo3/de5/fang2 jian1/hen2/xiao3 , ke3 shi4/hen3/an1 jing4 . chu2 fang2/shi4/da4 jia1/yi4 qi3/yong4/de5 , lou2/li5/zhu4/zhe5/shi2/ji3/ge5/guo2 jia1/de5/xue2 sheng1 .",
+          "de": "Mein Zimmer ist klein, aber ruhig. Die Küche teilen wir uns, im Haus wohnen Studierende aus über zehn Ländern.",
+          "lit": "Mein Zimmer ist sehr klein, aber sehr ruhig. Die Küche benutzen alle zusammen, im Gebäude wohnen Studenten aus über zehn Ländern."
+        },
+        {
+          "id": "h6-pc28-30",
+          "who": "xinyi",
+          "zh": "大家做饭的时候，各种味道和各种语言混合在一起，特别热闹。",
+          "words": [
+            "大家|da4 jia1",
+            "做饭|zuo4 fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "各种|ge4 zhong3",
+            "味道|wei4 dao4",
+            "和|he2",
+            "各种|ge4 zhong3",
+            "语言|yu3 yan2",
+            "混合|hun4 he2",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "特别|te4 bie2",
+            "热闹|re4 nao5"
+          ],
+          "spoken": "da4 jia1/zuo4 fan4/de5/shi2 hou5 , ge4 zhong3/wei4 dao4/he2/ge4 zhong2/yu3 yan2/hun4 he2/zai4/yi4 qi3 , te4 bie2/re4 nao5 .",
+          "de": "Wenn alle kochen, mischen sich alle möglichen Gerüche und Sprachen, da ist richtig was los.",
+          "lit": "Wenn alle kochen, mischen sich verschiedene Gerüche und verschiedene Sprachen zusammen, es ist besonders lebhaft."
+        },
+        {
+          "id": "h6-pc28-31",
+          "who": "xinyi",
+          "zh": "此外，洗衣服的机器都是自助的，我第一次用的时候，按错了好几次。",
+          "words": [
+            "此外|ci3 wai4",
+            "洗|xi3",
+            "衣服|yi1 fu5",
+            "的|de5",
+            "机器|ji1 qi4",
+            "都|dou1",
+            "是|shi4",
+            "自助|zi4 zhu4",
+            "的|de5",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "用|yong4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "按|an4",
+            "错|cuo4",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "次|ci4"
+          ],
+          "spoken": "ci3 wai4 , xi3/yi1 fu5/de5/ji1 qi4/dou1/shi4/zi4 zhu4/de5 , wo3/di4/yi1/ci4/yong4/de5/shi2 hou5 , an4/cuo4/le5/hao2/ji3/ci4 .",
+          "de": "Außerdem sind die Waschmaschinen zum Selbstbedienen; beim ersten Mal habe ich mehrmals falsch gedrückt.",
+          "lit": "Außerdem sind die Maschinen zum Wäschewaschen alle Selbstbedienung, als ich sie zum ersten Mal benutzt habe, habe ich etliche Male falsch gedrückt."
+        },
+        {
+          "id": "h6-pc28-32",
+          "who": "haoran",
+          "zh": "你的德语怎么样了？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "德语|de2 yu3",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "ni3/de5/de2 yu2/zen3 me5 yang4/le5 ?",
+          "de": "Wie steht es mit deinem Deutsch?",
+          "lit": "Wie ist dein Deutsch geworden?"
+        },
+        {
+          "id": "h6-pc28-33",
+          "who": "xinyi",
+          "zh": "我每天学一个小时，进步还不太显著，不过买东西已经没问题了。",
+          "words": [
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "学|xue2",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "进步|jin4 bu4",
+            "还|hai2",
+            "不|bu4",
+            "太|tai4",
+            "显著|xian3 zhu4",
+            "不过|bu2 guo4",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "已经|yi3 jing1",
+            "没|mei2",
+            "问题|wen4 ti2",
+            "了|le5"
+          ],
+          "spoken": "wo2/mei3/tian1/xue2/yi2/ge5/xiao3 shi2 , jin4 bu4/hai2/bu2/tai4/xian3 zhu4 , bu2 guo4/mai3/dong1 xi5/yi3 jing1/mei2/wen4 ti2/le5 .",
+          "de": "Ich lerne jeden Tag eine Stunde. Die Fortschritte sind noch nicht gewaltig, aber Einkaufen klappt schon.",
+          "lit": "Ich lerne jeden Tag eine Stunde, der Fortschritt ist noch nicht sehr deutlich, aber Sachen kaufen ist schon kein Problem."
+        },
+        {
+          "id": "h6-pc28-34",
+          "who": "xinyi",
+          "zh": "明天中午，我第一次去丽娜的外婆家吃饭。",
+          "words": [
+            "明天|ming2 tian1",
+            "中午|zhong1 wu3",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "去|qu4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "外婆|wai4 po2",
+            "家|jia1",
+            "吃|chi1",
+            "饭|fan4"
+          ],
+          "spoken": "ming2 tian1/zhong1 wu3 , wo3/di4/yi1/ci4/qu4/li4 na4/de5/wai4 po2/jia1/chi1/fan4 .",
+          "de": "Morgen Mittag esse ich zum ersten Mal bei Lenas Oma.",
+          "lit": "Morgen Mittag gehe ich zum ersten Mal zu Lenas Oma nach Hause essen."
+        },
+        {
+          "id": "h6-pc28-35",
+          "who": "haoran",
+          "zh": "替我们问外婆好！对了，有欧洲的听众写信说，汉堡的下午两点比北京的晚上八点更适合听节目。",
+          "words": [
+            "替|ti4",
+            "我们|wo3 men5",
+            "问|wen4",
+            "外婆|wai4 po2",
+            "好|hao3",
+            "对|dui4",
+            "了|le5",
+            "有|you3",
+            "欧洲|ou1 zhou1",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "写|xie3",
+            "信|xin4",
+            "说|shuo1",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "下午|xia4 wu3",
+            "两|liang3",
+            "点|dian3",
+            "比|bi3",
+            "北京|bei3 jing1",
+            "的|de5",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "更|geng4",
+            "适合|shi4 he2",
+            "听|ting1",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "ti4/wo3 men5/wen4/wai4 po2/hao3 ! dui4/le5 , you3/ou1 zhou1/de5/ting1 zhong4/xie3/xin4/shuo1 , han4 bao3/de5/xia4 wu2/liang2/dian2/bi2/bei3 jing1/de5/wan3 shang5/ba1/dian3/geng4/shi4 he2/ting1/jie2 mu4 .",
+          "de": "Grüß Oma von uns! Übrigens, Hörer aus Europa haben geschrieben, zwei Uhr nachmittags in Hamburg passe zum Zuhören besser als acht Uhr abends in Peking.",
+          "lit": "Grüß Oma an unserer Stelle! Übrigens, Hörer aus Europa haben einen Brief geschrieben und gesagt, Hamburgs zwei Uhr nachmittags passt besser zum Sendung-Hören als Pekings acht Uhr abends."
+        },
+        {
+          "id": "h6-pc28-36",
+          "who": "xinyi",
+          "zh": "不过从下下个星期六开始，德国换了时间，汉堡就是中午一点了。",
+          "words": [
+            "不过|bu2 guo4",
+            "从|cong2",
+            "下|xia4",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "开始|kai1 shi3",
+            "德国|de2 guo2",
+            "换|huan4",
+            "了|le5",
+            "时间|shi2 jian1",
+            "汉堡|han4 bao3",
+            "就是|jiu4 shi4",
+            "中午|zhong1 wu3",
+            "一|yi1",
+            "点|dian3",
+            "了|le5"
+          ],
+          "spoken": "bu2 guo4/cong2/xia4/xia4/ge5/xing1 qi1/liu4/kai1 shi3 , de2 guo2/huan4/le5/shi2 jian1 , han4 bao3/jiu4 shi4/zhong1 wu3/yi1/dian3/le5 .",
+          "de": "Aber ab dem übernächsten Samstag hat Deutschland die Uhren umgestellt, dann ist es in Hamburg ein Uhr mittags.",
+          "lit": "Aber ab dem Samstag der übernächsten Woche hat Deutschland die Zeit gewechselt, Hamburg ist dann mittags ein Uhr."
+        },
+        {
+          "id": "h6-pc28-37",
+          "who": "haoran",
+          "zh": "好，那我们下下个星期六北京晚上八点见！",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "我们|wo3 men5",
+            "下|xia4",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "北京|bei3 jing1",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , na4/wo3 men5/xia4/xia4/ge5/xing1 qi1/liu4/bei3 jing1/wan3 shang5/ba1/dian3/jian4 !",
+          "de": "Gut, dann hören wir uns übernächsten Samstag um acht Uhr abends Pekinger Zeit!",
+          "lit": "Gut, dann sehen wir uns am übernächsten Samstag um acht Uhr abends in Peking!"
+        },
+        {
+          "id": "h6-pc28-38",
+          "who": "xinyi",
+          "zh": "汉堡中午一点见！大家再见！",
+          "words": [
+            "汉堡|han4 bao3",
+            "中午|zhong1 wu3",
+            "一|yi1",
+            "点|dian3",
+            "见|jian4",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "han4 bao3/zhong1 wu3/yi1/dian3/jian4 ! da4 jia1/zai4 jian4 !",
+          "de": "Um ein Uhr mittags in Hamburg! Tschüs, alle zusammen!",
+          "lit": "Wir sehen uns um ein Uhr mittags in Hamburg! Auf Wiedersehen, alle!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie spät ist es in Hamburg, als die Folge beginnt?",
+          "options": [
+            "Zwei Uhr nachmittags.",
+            "Acht Uhr abends.",
+            "Ein Uhr mittags."
+          ],
+          "answer": 0,
+          "at": "h6-pc28-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc28-03",
+          "at": "h6-pc28-06",
+          "q": {
+            "id": "h6-pc28-q1",
+            "zh": "为什么浩然说别笑他们？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "浩然|hao4 ran2",
+              "说|shuo1",
+              "别|bie2",
+              "笑|xiao4",
+              "他们|ta1 men5"
+            ],
+            "spoken": "wei4 shen2 me5/hao4 ran2/shuo1/bie2/xiao4/ta1 men5 ?",
+            "de": "Warum sagt Haoran, man solle nicht über sie lachen?"
+          },
+          "options": [
+            {
+              "id": "h6-pc28-q1a",
+              "zh": "网有点儿慢，他们可能会抢着说话。",
+              "words": [
+                "网|wang3",
+                "有点儿|you3 dian3 r5",
+                "慢|man4",
+                "他们|ta1 men5",
+                "可能|ke3 neng2",
+                "会|hui4",
+                "抢|qiang3",
+                "着|zhe5",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "wang2/you2 dian3 r5/man4 , ta1 men5/ke3 neng2/hui4/qiang3/zhe5/shuo1 hua4 .",
+              "de": "Das Netz ist etwas langsam, sie könnten sich ins Wort fallen."
+            },
+            {
+              "id": "h6-pc28-q1b",
+              "zh": "他们都刚睡醒。",
+              "words": [
+                "他们|ta1 men5",
+                "都|dou1",
+                "刚|gang1",
+                "睡|shui4",
+                "醒|xing3"
+              ],
+              "spoken": "ta1 men5/dou1/gang1/shui4/xing3 .",
+              "de": "Sie sind beide gerade aufgewacht."
+            },
+            {
+              "id": "h6-pc28-q1c",
+              "zh": "欣怡的中文变差了。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "的|de5",
+                "中文|zhong1 wen2",
+                "变|bian4",
+                "差|cha4",
+                "了|le5"
+              ],
+              "spoken": "xin1 yi2/de5/zhong1 wen2/bian4/cha4/le5 .",
+              "de": "Xinyis Chinesisch ist schlechter geworden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Worüber hat Xinyi auf der Messe am meisten gestaunt?",
+          "options": [
+            "Über die vielen jungen Leute in Comickostümen.",
+            "Über die Preise der Bücher.",
+            "Über die Größe der Hallen."
+          ],
+          "answer": 0,
+          "at": "h6-pc28-09"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc28-10"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc28-11",
+          "at": "h6-pc28-14",
+          "q": {
+            "id": "h6-pc28-q2",
+            "zh": "小偷儿后来怎么样了？",
+            "words": [
+              "小偷儿|xiao3 tou1 r5",
+              "后来|hou4 lai2",
+              "怎么样|zen3 me5 yang4",
+              "了|le5"
+            ],
+            "spoken": "xiao3 tou1 r5/hou4 lai2/zen3 me5 yang4/le5 ?",
+            "de": "Was ist dann mit dem Dieb passiert?"
+          },
+          "options": [
+            {
+              "id": "h6-pc28-q2a",
+              "zh": "他想逃跑，没跑几步就被保安抓住了。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "逃跑|tao2 pao3",
+                "没|mei2",
+                "跑|pao3",
+                "几|ji3",
+                "步|bu4",
+                "就|jiu4",
+                "被|bei4",
+                "保安|bao3 an1",
+                "抓|zhua1",
+                "住|zhu4",
+                "了|le5"
+              ],
+              "spoken": "ta1/xiang3/tao2 pao3 , mei2/pao2/ji3/bu4/jiu4/bei4/bao3 an1/zhua1/zhu4/le5 .",
+              "de": "Er wollte fliehen, wurde aber nach ein paar Schritten vom Wachmann gepackt."
+            },
+            {
+              "id": "h6-pc28-q2b",
+              "zh": "他拿着手机跑了。",
+              "words": [
+                "他|ta1",
+                "拿|na2",
+                "着|zhe5",
+                "手机|shou3 ji1",
+                "跑|pao3",
+                "了|le5"
+              ],
+              "spoken": "ta1/na2/zhe5/shou3 ji1/pao3/le5 .",
+              "de": "Er ist mit dem Handy weggelaufen."
+            },
+            {
+              "id": "h6-pc28-q2c",
+              "zh": "欣怡自己捉住了他。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "自己|zi4 ji3",
+                "捉|zhuo1",
+                "住|zhu4",
+                "了|le5",
+                "他|ta1"
+              ],
+              "spoken": "xin1 yi2/zi4 ji3/zhuo1/zhu4/le5/ta1 .",
+              "de": "Xinyi hat ihn selbst gefangen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc28-13",
+          "gap": 2,
+          "wrong": [
+            "自助|zi4 zhu4",
+            "混合|hun4 he2"
+          ]
+        },
+        {
+          "q": "Wofür soll das Bilderbuch in Haorans Laden sein?",
+          "options": [
+            "Für die Kinder, die auf ihre Baozi warten.",
+            "Zum Verkaufen.",
+            "Für Xiaoyu."
+          ],
+          "answer": 0,
+          "at": "h6-pc28-19"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc28-21",
+            "h6-pc28-25",
+            "h6-pc28-27"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc28-22",
+          "at": "h6-pc28-25",
+          "q": {
+            "id": "h6-pc28-q3",
+            "zh": "白老师听了合同的事，说了什么？",
+            "words": [
+              "白|bai2",
+              "老师|lao3 shi1",
+              "听|ting1",
+              "了|le5",
+              "合同|he2 tong2",
+              "的|de5",
+              "事|shi4",
+              "说|shuo1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bai2/lao3 shi1/ting1/le5/he2 tong2/de5/shi4 , shuo1/le5/shen2 me5 ?",
+            "de": "Was hat Herr Bai gesagt, als er vom Vertrag hörte?"
+          },
+          "options": [
+            {
+              "id": "h6-pc28-q3a",
+              "zh": "那只猫终于出国了。",
+              "words": [
+                "那|na4",
+                "只|zhi1",
+                "猫|mao1",
+                "终于|zhong1 yu2",
+                "出国|chu1 guo2",
+                "了|le5"
+              ],
+              "spoken": "na4/zhi1/mao1/zhong1 yu2/chu1 guo2/le5 .",
+              "de": "Jetzt geht die Katze endlich ins Ausland."
+            },
+            {
+              "id": "h6-pc28-q3b",
+              "zh": "合同签得太快了。",
+              "words": [
+                "合同|he2 tong2",
+                "签|qian1",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "了|le5"
+              ],
+              "spoken": "he2 tong2/qian1/de5/tai4/kuai4/le5 .",
+              "de": "Der Vertrag wurde zu schnell unterschrieben."
+            },
+            {
+              "id": "h6-pc28-q3c",
+              "zh": "他要再画一套书。",
+              "words": [
+                "他|ta1",
+                "要|yao4",
+                "再|zai4",
+                "画|hua4",
+                "一|yi1",
+                "套|tao4",
+                "书|shu1"
+              ],
+              "spoken": "ta1/yao4/zai4/hua4/yi2/tao4/shu1 .",
+              "de": "Er will noch eine Reihe malen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was war beim ersten Waschen schwierig?",
+          "options": [
+            "Xinyi hat an der Maschine mehrmals falsch gedrückt.",
+            "Die Maschine war kaputt.",
+            "Es gab keine Waschmaschine."
+          ],
+          "answer": 0,
+          "at": "h6-pc28-31"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc28-29",
+          "at": "h6-pc28-34",
+          "q": {
+            "id": "h6-pc28-q4",
+            "zh": "明天中午欣怡要去哪儿？",
+            "words": [
+              "明天|ming2 tian1",
+              "中午|zhong1 wu3",
+              "欣怡|xin1 yi2",
+              "要|yao4",
+              "去|qu4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "ming2 tian1/zhong1 wu3/xin1 yi2/yao4/qu4/na3 r5 ?",
+            "de": "Wohin geht Xinyi morgen Mittag?"
+          },
+          "options": [
+            {
+              "id": "h6-pc28-q4a",
+              "zh": "去丽娜的外婆家吃饭。",
+              "words": [
+                "去|qu4",
+                "丽娜|li4 na4",
+                "的|de5",
+                "外婆|wai4 po2",
+                "家|jia1",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "qu4/li4 na4/de5/wai4 po2/jia1/chi1/fan4 .",
+              "de": "Zu Lenas Oma zum Mittagessen."
+            },
+            {
+              "id": "h6-pc28-q4b",
+              "zh": "去法兰克福。",
+              "words": [
+                "去|qu4",
+                "法兰克福|fa3 lan2 ke4 fu2"
+              ],
+              "spoken": "qu4/fa3 lan2 ke4 fu2 .",
+              "de": "Nach Frankfurt."
+            },
+            {
+              "id": "h6-pc28-q4c",
+              "zh": "去浩然的店里。",
+              "words": [
+                "去|qu4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "店|dian4",
+                "里|li3"
+              ],
+              "spoken": "qu4/hao4 ran2/de5/dian4/li5 .",
+              "de": "In Haorans Laden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "当场|dang1 chang3",
+            "惊讶|jing1 ya4",
+            "混合|hun4 he2",
+            "显著|xian3 zhu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

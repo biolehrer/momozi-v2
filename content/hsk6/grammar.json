@@ -2724,6 +2724,73 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g549",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Bilderbücher in China",
+      "summary": "Ein 绘本 (huìběn), auch 图画书 (túhuàshū), ist ein Bilderbuch, in dem Bild und Text gemeinsam erzählen: Oft trägt das Bild mehr von der Geschichte als die wenigen Zeilen darunter. Früher lasen chinesische Kinder vor allem 连环画 (liánhuánhuà), kleine Bildbändchen mit einem Bild und ein paar Zeilen auf jeder Seite. Viele Bilderbücher in den Läden waren lange übersetzt, aus Japan, Europa oder Amerika.",
+      "explain": [
+        "Um eigene chinesische Bilderbücher zu fördern, wurde in Hongkong der Feng-Zikai-Preis für chinesische Bilderbücher, 丰子恺儿童图画书奖 (Fēng Zǐkǎi értóng túhuàshū jiǎng), gestiftet, benannt nach dem Maler Feng Zikai (1898–1975). Er wird alle zwei Jahre vergeben, zum ersten Mal im Juli 2009.",
+        "Der erste Hauptpreis ging an 团圆 (Tuányuán) „Wiedersehen“ von Yu Liqiong, 余丽琼 (Yú Lìqióng), mit Bildern von Zhu Chengliang, 朱成梁 (Zhū Chéngliáng). Ein Mädchen wartet auf seinen Vater, der weit weg Häuser baut und nur einmal im Jahr, zum Frühlingsfest, nach Hause kommt; er schenkt ihr eine Glücksmünze, die sie verliert und wiederfindet. Auf Englisch erschienen, kam das Buch 2011 unter die zehn besten illustrierten Kinderbücher der New York Times."
+      ],
+      "patterns": [
+        {
+          "form": "绘本 (huìběn)",
+          "de": "Bilderbuch"
+        },
+        {
+          "form": "图画书 (túhuàshū)",
+          "de": "Bilderbuch"
+        },
+        {
+          "form": "连环画 (liánhuánhuà)",
+          "de": "Bildbändchen (ein Bild und ein paar Zeilen je Seite)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g540",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 425",
+      "title": "Außer (schriftlich): 除 (chú) … 外",
+      "summary": "In der Schriftsprache und in förmlicher Rede sagt man „außer …“ kürzer als im Alltag: 除 (chú) + Wort oder Satzteil + 外 (wài). 除 steht für 除了, 外 für 以外. 除星期日外，博览会每天九点开门。 Außer sonntags öffnet die Messe jeden Tag um neun.",
+      "explain": [
+        "Wie bei 除了 … 以外 entscheidet der zweite Satzteil: Mit 都 (dōu) oder 不/没 ist das Genannte ausgenommen, mit 还 (hái) oder 也 kommt es dazu. 除第一册外，大家还想知道后面三册 (chú dì-yī cè wài dàjiā hái xiǎng zhīdào hòumiàn sān cè)。 Außer nach Band 1 wollen alle noch etwas über die drei Bände danach wissen. 除小常外，大家都知道。 Alle wissen es, nur Xiao Chang nicht.",
+        "Statt 外 steht auch 以外 (yǐwài) oder 之外 (zhīwài): 除 … 以外, 除 … 之外. Ganz fest ist 除此之外 (chú cǐ zhī wài) „außerdem, darüber hinaus“ am Satzanfang, wie 此外. In Aushängen, Verträgen und Nachrichten steht fast immer die kurze Form mit 除."
+      ],
+      "patterns": [
+        {
+          "form": "除 (chú) + X + 外，… 都 / 不 …",
+          "de": "außer X (X ausgenommen)"
+        },
+        {
+          "form": "除 (chú) + X + 外，… 还 (hái) / 也 …",
+          "de": "außer X auch noch …"
+        },
+        {
+          "form": "除此之外 (chú cǐ zhī wài)，…",
+          "de": "außerdem, darüber hinaus"
+        }
+      ],
+      "examples": [
+        "h6-l135-s28",
+        "h6-l135-s29",
+        "h6-l135-s31"
+      ],
+      "pitfalls": [
+        "Nach 除 steht kein 了: 除了 … 外 hört man zwar, aber in der kurzen Form schreibt man 除 … 外. Ohne 外 am Ende klingt 除 + Wort allein unfertig."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

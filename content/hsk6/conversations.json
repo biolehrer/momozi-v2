@@ -36490,6 +36490,1330 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv28",
+      "title": "Was kommt danach?",
+      "scene": "Am Nachmittag kommt die Agentin aus England noch einmal an den Stand und will mehr wissen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "ag": {
+          "name": "英国的代理",
+          "de": "die Agentin aus England",
+          "voice": "f"
+        },
+        "re": {
+          "name": "编辑",
+          "de": "die Redakteurin",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv28-01",
+          "who": "ag",
+          "zh": "丽娜，你好！我上午来过，现在又回来了，还有几个问题想问问你。",
+          "words": [
+            "丽娜|li4 na4",
+            "你好|ni3 hao3",
+            "我|wo3",
+            "上午|shang4 wu3",
+            "来|lai2",
+            "过|guo4",
+            "现在|xian4 zai4",
+            "又|you4",
+            "回来|hui2 lai2",
+            "了|le5",
+            "还|hai2",
+            "有|you3",
+            "几|ji3",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "想|xiang3",
+            "问问|wen4 wen5",
+            "你|ni3"
+          ],
+          "spoken": "li4 na4 , ni2 hao3 ! wo3/shang4 wu3/lai2/guo4 , xian4 zai4/you4/hui2 lai5/le5 , hai2/you2/ji3/ge5/wen4 ti2/xiang3/wen4 wen5/ni3 .",
+          "de": "Hallo, Lena! Ich war heute Vormittag schon da und bin noch einmal gekommen, ich habe noch ein paar Fragen.",
+          "lit": "Lena, hallo! Ich bin am Vormittag gekommen, jetzt bin ich wieder zurückgekommen, ich habe noch ein paar Fragen, die ich dich fragen will."
+        },
+        {
+          "id": "h6-cv28-02",
+          "who": "lena",
+          "zh": "欢迎欢迎，请坐。您想问什么？",
+          "words": [
+            "欢迎|huan1 ying2",
+            "欢迎|huan1 ying2",
+            "请|qing3",
+            "坐|zuo4",
+            "您|nin2",
+            "想|xiang3",
+            "问|wen4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "huan1 ying2/huan1 ying2 , qing3/zuo4 . nin2/xiang3/wen4/shen2 me5 ?",
+          "de": "Herzlich willkommen, setzen Sie sich. Was möchten Sie wissen?",
+          "lit": "Willkommen, willkommen, bitte setzen Sie sich. Was wollen Sie fragen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对不起，我们的展台已经闭了。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我们|wo3 men5",
+                  "的|de5",
+                  "展台|zhan3 tai2",
+                  "已经|yi3 jing1",
+                  "闭|bi4",
+                  "了|le5"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3 men5/de5/zhan3 tai2/yi3 jing1/bi4/le5 .",
+                "de": "Tut mir leid, unser Stand hat schon geschlossen.",
+                "why": "Es ist Nachmittag, die Messe ist noch offen, und Lena freut sich über den Besuch."
+              },
+              {
+                "zh": "您上午问的问题，我都忘了。",
+                "words": [
+                  "您|nin2",
+                  "上午|shang4 wu3",
+                  "问|wen4",
+                  "的|de5",
+                  "问题|wen4 ti2",
+                  "我|wo3",
+                  "都|dou1",
+                  "忘|wang4",
+                  "了|le5"
+                ],
+                "spoken": "nin2/shang4 wu3/wen4/de5/wen4 ti2 , wo3/dou1/wang4/le5 .",
+                "de": "Ihre Fragen von heute Vormittag habe ich alle vergessen.",
+                "why": "Das wäre unhöflich; Lena begrüßt die Agentin freundlich."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-03",
+          "who": "ag",
+          "zh": "第一册我又看了一遍，内容很新颖。后面三册会是什么样的？",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "册|ce4",
+            "我|wo3",
+            "又|you4",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "内容|nei4 rong2",
+            "很|hen3",
+            "新颖|xin1 ying3",
+            "后面|hou4 mian4",
+            "三|san1",
+            "册|ce4",
+            "会|hui4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "样|yang4",
+            "的|de5"
+          ],
+          "spoken": "di4/yi1/ce4/wo3/you4/kan4/le5/yi2/bian4 , nei4 rong2/hen3/xin1 ying3 . hou4 mian5/san1/ce4/hui4/shi4/shen2 me5/yang4/de5 ?",
+          "de": "Ich habe mir Band 1 noch einmal angesehen, der Inhalt ist sehr originell. Wie werden die drei weiteren Bände aussehen?",
+          "lit": "Den ersten Band habe ich noch einmal ganz angeschaut, der Inhalt ist sehr originell. Wie werden die hinteren drei Bände sein?"
+        },
+        {
+          "id": "h6-cv28-04",
+          "who": "lena",
+          "zh": "现在还不能说太多。我只能告诉您，第二册明年春天出。",
+          "words": [
+            "现在|xian4 zai4",
+            "还|hai2",
+            "不|bu4",
+            "能|neng2",
+            "说|shuo1",
+            "太|tai4",
+            "多|duo1",
+            "我|wo3",
+            "只能|zhi3 neng2",
+            "告诉|gao4 su5",
+            "您|nin2",
+            "第|di4",
+            "二|er4",
+            "册|ce4",
+            "明年|ming2 nian2",
+            "春天|chun1 tian1",
+            "出|chu1"
+          ],
+          "spoken": "xian4 zai4/hai2/bu4/neng2/shuo1/tai4/duo1 . wo2/zhi3 neng2/gao4 su5/nin2 , di4/er4/ce4/ming2 nian2/chun1 tian1/chu1 .",
+          "de": "Viel kann ich noch nicht verraten. Ich kann Ihnen nur sagen, dass Band 2 nächstes Frühjahr erscheint.",
+          "lit": "Jetzt kann ich noch nicht zu viel sagen. Ich kann Ihnen nur sagen, der zweite Band kommt nächsten Frühling heraus.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "后面三册已经都写好了，今天就可以给您看。",
+                "words": [
+                  "后面|hou4 mian4",
+                  "三|san1",
+                  "册|ce4",
+                  "已经|yi3 jing1",
+                  "都|dou1",
+                  "写|xie3",
+                  "好|hao3",
+                  "了|le5",
+                  "今天|jin1 tian1",
+                  "就|jiu4",
+                  "可以|ke3 yi3",
+                  "给|gei3",
+                  "您|nin2",
+                  "看|kan4"
+                ],
+                "spoken": "hou4 mian5/san1/ce4/yi3 jing1/dou1/xie2/hao3/le5 , jin1 tian1/jiu4/ke2 yi2/gei3/nin2/kan4 .",
+                "de": "Die drei weiteren Bände sind schon fertig, ich kann sie Ihnen heute zeigen.",
+                "why": "Band 2 erscheint erst im Frühjahr, und Lena will vor einem Vertrag nichts verraten."
+              },
+              {
+                "zh": "后面没有了，这套书只有一册。",
+                "words": [
+                  "后面|hou4 mian4",
+                  "没有|mei2 you3",
+                  "了|le5",
+                  "这|zhe4",
+                  "套|tao4",
+                  "书|shu1",
+                  "只有|zhi3 you3",
+                  "一|yi1",
+                  "册|ce4"
+                ],
+                "spoken": "hou4 mian5/mei2 you3/le5 , zhe4/tao4/shu1/zhi2 you3/yi2/ce4 .",
+                "de": "Danach kommt nichts mehr, die Reihe hat nur einen Band.",
+                "why": "Die Reihe hat vier Bände."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-05",
+          "who": "ag",
+          "zh": "那版权呢？英语的版权，现在有人代理吗？",
+          "words": [
+            "那|na4",
+            "版权|ban3 quan2",
+            "呢|ne5",
+            "英语|ying1 yu3",
+            "的|de5",
+            "版权|ban3 quan2",
+            "现在|xian4 zai4",
+            "有|you3",
+            "人|ren2",
+            "代理|dai4 li3",
+            "吗|ma5"
+          ],
+          "spoken": "na4/ban3 quan2/ne5 ? ying1 yu3/de5/ban3 quan2 , xian4 zai4/you3/ren2/dai4 li3/ma5 ?",
+          "de": "Und die Rechte? Vertritt schon jemand die englischen Rechte?",
+          "lit": "Und das Urheberrecht? Das englische Urheberrecht, vertritt das jetzt jemand?"
+        },
+        {
+          "id": "h6-cv28-06",
+          "who": "lena",
+          "zh": "这个问题我不能马上回答，得先问北京的领导。",
+          "words": [
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "不|bu4",
+            "能|neng2",
+            "马上|ma3 shang4",
+            "回答|hui2 da2",
+            "得|dei3",
+            "先|xian1",
+            "问|wen4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "领导|ling3 dao3"
+          ],
+          "spoken": "zhe4 ge5/wen4 ti2/wo3/bu4/neng2/ma3 shang4/hui2 da2 , dei3/xian1/wen4/bei3 jing1/de5/ling2 dao3 .",
+          "de": "Das kann ich Ihnen nicht sofort beantworten, da muss ich erst meine Vorgesetzten in Peking fragen.",
+          "lit": "Diese Frage kann ich nicht sofort beantworten, ich muss zuerst die Führung in Peking fragen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没有人代理，您明天就可以签合同。",
+                "words": [
+                  "没有|mei2 you3",
+                  "人|ren2",
+                  "代理|dai4 li3",
+                  "您|nin2",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "可以|ke3 yi3",
+                  "签|qian1",
+                  "合同|he2 tong2"
+                ],
+                "spoken": "mei2 you3/ren2/dai4 li3 , nin2/ming2 tian1/jiu4/ke2 yi3/qian1/he2 tong2 .",
+                "de": "Niemand vertritt sie, Sie können morgen unterschreiben.",
+                "why": "Ohne Peking und Hamburg kann Lena keinen Vertrag versprechen."
+              },
+              {
+                "zh": "版权的事，我一个人就能决定。",
+                "words": [
+                  "版权|ban3 quan2",
+                  "的|de5",
+                  "事|shi4",
+                  "我|wo3",
+                  "一|yi1",
+                  "个人|ge4 ren2",
+                  "就|jiu4",
+                  "能|neng2",
+                  "决定|jue2 ding4"
+                ],
+                "spoken": "ban3 quan2/de5/shi4 , wo3/yi2/ge4 ren2/jiu4/neng2/jue2 ding4 .",
+                "de": "Über die Rechte kann ich allein entscheiden.",
+                "why": "Lena entscheidet nicht allein; Peking und der Hamburger Verlag reden mit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-07",
+          "who": "re",
+          "zh": "我来说两句吧。德语的版权在我们出版社，别的语言，北京和我们一起决定。",
+          "words": [
+            "我|wo3",
+            "来|lai2",
+            "说|shuo1",
+            "两|liang3",
+            "句|ju4",
+            "吧|ba5",
+            "德语|de2 yu3",
+            "的|de5",
+            "版权|ban3 quan2",
+            "在|zai4",
+            "我们|wo3 men5",
+            "出版社|chu1 ban3 she4",
+            "别的|bie2 de5",
+            "语言|yu3 yan2",
+            "北京|bei3 jing1",
+            "和|he2",
+            "我们|wo3 men5",
+            "一起|yi4 qi3",
+            "决定|jue2 ding4"
+          ],
+          "spoken": "wo3/lai2/shuo1/liang3/ju4/ba5 . de2 yu3/de5/ban3 quan2/zai4/wo3 men5/chu1 ban3 she4 , bie2 de5/yu3 yan2 , bei3 jing1/he2/wo3 men5/yi4 qi3/jue2 ding4 .",
+          "de": "Lassen Sie mich kurz etwas dazu sagen. Die deutschen Rechte liegen bei unserem Verlag; über andere Sprachen entscheiden Peking und wir gemeinsam.",
+          "lit": "Ich sage zwei Sätze. Das deutsche Urheberrecht ist in unserem Verlag, andere Sprachen entscheiden Peking und wir zusammen."
+        },
+        {
+          "id": "h6-cv28-08",
+          "who": "ag",
+          "zh": "明白了。那除德语外，还没有别的版本吗？",
+          "words": [
+            "明白|ming2 bai5",
+            "了|le5",
+            "那|na4",
+            "除|chu2",
+            "德语|de2 yu3",
+            "外|wai4",
+            "还|hai2",
+            "没有|mei2 you3",
+            "别的|bie2 de5",
+            "版本|ban3 ben3",
+            "吗|ma5"
+          ],
+          "spoken": "ming2 bai5/le5 . na4/chu2/de2 yu3/wai4 , hai2/mei2 you3/bie2 de5/ban2 ben3/ma5 ?",
+          "de": "Verstehe. Dann gibt es außer der deutschen noch keine andere Ausgabe?",
+          "lit": "Verstanden. Dann gibt es außer dem Deutschen noch keine andere Version?"
+        },
+        {
+          "id": "h6-cv28-09",
+          "who": "lena",
+          "zh": "对，除德语外，还没有别的版本。您是第一个来问英语的。",
+          "words": [
+            "对|dui4",
+            "除|chu2",
+            "德语|de2 yu3",
+            "外|wai4",
+            "还|hai2",
+            "没有|mei2 you3",
+            "别的|bie2 de5",
+            "版本|ban3 ben3",
+            "您|nin2",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "来|lai2",
+            "问|wen4",
+            "英语|ying1 yu3",
+            "的|de5"
+          ],
+          "spoken": "dui4 , chu2/de2 yu3/wai4 , hai2/mei2 you3/bie2 de5/ban2 ben3 . nin2/shi4/di4/yi1/ge5/lai2/wen4/ying1 yu3/de5 .",
+          "de": "Richtig, außer der deutschen gibt es noch keine. Sie sind die Erste, die nach Englisch fragt.",
+          "lit": "Richtig, außer Deutsch gibt es noch keine andere Version. Sie sind die Erste, die kommt, um nach Englisch zu fragen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，除德语外，英语的也已经出了。",
+                "words": [
+                  "对|dui4",
+                  "除|chu2",
+                  "德语|de2 yu3",
+                  "外|wai4",
+                  "英语|ying1 yu3",
+                  "的|de5",
+                  "也|ye3",
+                  "已经|yi3 jing1",
+                  "出|chu1",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , chu2/de2 yu3/wai4 , ying1 yu3/de5/ye2/yi3 jing1/chu1/le5 .",
+                "de": "Ja, außer der deutschen gibt es auch schon die englische.",
+                "why": "Bis jetzt gibt es nur die deutsche Ausgabe."
+              },
+              {
+                "zh": "不对，书里只有中文，没有德语。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "书|shu1",
+                  "里|li3",
+                  "只有|zhi3 you3",
+                  "中文|zhong1 wen2",
+                  "没有|mei2 you3",
+                  "德语|de2 yu3"
+                ],
+                "spoken": "bu2/dui4 , shu1/li5/zhi2 you3/zhong1 wen2 , mei2 you3/de2 yu3 .",
+                "de": "Nein, im Buch steht nur Chinesisch, kein Deutsch.",
+                "why": "Unter dem Chinesisch steht auf jeder Seite das passende Deutsch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-10",
+          "who": "ag",
+          "zh": "那太好了。英国学中文的孩子还不多，可是这几年越来越多了。",
+          "words": [
+            "那|na4",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "英国|ying1 guo2",
+            "学|xue2",
+            "中文|zhong1 wen2",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "还|hai2",
+            "不|bu4",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "na4/tai4/hao3/le5 . ying1 guo2/xue2/zhong1 wen2/de5/hai2 zi5/hai2/bu4/duo1 , ke3 shi4/zhe4/ji3/nian2/yue4/lai2/yue4/duo1/le5 .",
+          "de": "Das ist schön. In England lernen noch nicht viele Kinder Chinesisch, aber in den letzten Jahren werden es immer mehr.",
+          "lit": "Das ist zu gut. Die Kinder in England, die Chinesisch lernen, sind noch nicht viele, aber in diesen paar Jahren sind es immer mehr geworden."
+        },
+        {
+          "id": "h6-cv28-11",
+          "who": "re",
+          "zh": "白老师的画是这套书最大的特色。不管出什么版本，画都不能改。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "的|de5",
+            "画|hua4",
+            "是|shi4",
+            "这|zhe4",
+            "套|tao4",
+            "书|shu1",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "特色|te4 se4",
+            "不管|bu4 guan3",
+            "出|chu1",
+            "什么|shen2 me5",
+            "版本|ban3 ben3",
+            "画|hua4",
+            "都|dou1",
+            "不|bu4",
+            "能|neng2",
+            "改|gai3"
+          ],
+          "spoken": "bai2/lao3 shi1/de5/hua4/shi4/zhe4/tao4/shu1/zui4/da4/de5/te4 se4 . bu4 guan3/chu1/shen2 me5/ban2 ben3 , hua4/dou1/bu4/neng2/gai3 .",
+          "de": "Herrn Bais Bilder sind das Besondere an dieser Reihe. Egal, welche Ausgabe erscheint, an den Bildern wird nichts geändert.",
+          "lit": "Lehrer Bais Bilder sind die größte Besonderheit dieser Reihe. Egal, welche Version man herausbringt, die Bilder darf man nicht ändern."
+        },
+        {
+          "id": "h6-cv28-12",
+          "who": "ag",
+          "zh": "当然。我也不喜欢改画的出版社。我只是想问，书里的笑话怎么办？",
+          "words": [
+            "当然|dang1 ran2",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "改|gai3",
+            "画|hua4",
+            "的|de5",
+            "出版社|chu1 ban3 she4",
+            "我|wo3",
+            "只是|zhi3 shi4",
+            "想|xiang3",
+            "问|wen4",
+            "书|shu1",
+            "里|li3",
+            "的|de5",
+            "笑话|xiao4 hua5",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "dang1 ran2 . wo2/ye3/bu4/xi3 huan5/gai3/hua4/de5/chu1 ban3 she4 . wo2/zhi3 shi4/xiang3/wen4 , shu1/li5/de5/xiao4 hua5/zen3 me5 ban4 ?",
+          "de": "Selbstverständlich. Ich mag auch keine Verlage, die Bilder ändern. Ich frage mich nur, was mit den Witzen im Buch passiert.",
+          "lit": "Natürlich. Ich mag auch keine Verlage, die Bilder ändern. Ich will nur fragen, was macht man mit den Witzen im Buch?"
+        },
+        {
+          "id": "h6-cv28-13",
+          "who": "lena",
+          "zh": "有的笑话在英语里没有对应的说法，得重新写。我们可以一起想办法。",
+          "words": [
+            "有的|you3 de5",
+            "笑话|xiao4 hua5",
+            "在|zai4",
+            "英语|ying1 yu3",
+            "里|li3",
+            "没有|mei2 you3",
+            "对应|dui4 ying4",
+            "的|de5",
+            "说法|shuo1 fa3",
+            "得|dei3",
+            "重新|chong2 xin1",
+            "写|xie3",
+            "我们|wo3 men5",
+            "可以|ke3 yi3",
+            "一起|yi4 qi3",
+            "想|xiang3",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "you3 de5/xiao4 hua5/zai4/ying1 yu2/li3/mei2 you3/dui4 ying4/de5/shuo1 fa3 , dei3/chong2 xin1/xie3 . wo3 men5/ke2 yi3/yi4 qi2/xiang3/ban4 fa3 .",
+          "de": "Für manche Witze gibt es im Englischen keine Entsprechung, die müsste man neu schreiben. Da können wir gemeinsam eine Lösung finden.",
+          "lit": "Manche Witze haben im Englischen keine entsprechende Ausdrucksweise, man muss sie neu schreiben. Wir können zusammen einen Weg überlegen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "笑话不用改，英国孩子都看得懂中文。",
+                "words": [
+                  "笑话|xiao4 hua5",
+                  "不用|bu2 yong4",
+                  "改|gai3",
+                  "英国|ying1 guo2",
+                  "孩子|hai2 zi5",
+                  "都|dou1",
+                  "看|kan4",
+                  "得|de5",
+                  "懂|dong3",
+                  "中文|zhong1 wen2"
+                ],
+                "spoken": "xiao4 hua5/bu2 yong4/gai3 , ying1 guo2/hai2 zi5/dou1/kan4/de5/dong3/zhong1 wen2 .",
+                "de": "Die Witze muss man nicht ändern, englische Kinder verstehen alle Chinesisch.",
+                "why": "Die Kinder lernen Chinesisch erst; der Text darunter muss passen."
+              },
+              {
+                "zh": "我们把笑话都删掉吧，这样最简单。",
+                "words": [
+                  "我们|wo3 men5",
+                  "把|ba3",
+                  "笑话|xiao4 hua5",
+                  "都|dou1",
+                  "删|shan1",
+                  "掉|diao4",
+                  "吧|ba5",
+                  "这样|zhe4 yang4",
+                  "最|zui4",
+                  "简单|jian3 dan1"
+                ],
+                "spoken": "wo3 men5/ba3/xiao4 hua5/dou1/shan1/diao4/ba5 , zhe4 yang4/zui4/jian3 dan1 .",
+                "de": "Streichen wir einfach alle Witze, das ist am einfachsten.",
+                "why": "Lena will die Witze retten, nicht streichen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-14",
+          "who": "ag",
+          "zh": "你的德语和中文都这么好，英语也可以吗？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "德语|de2 yu3",
+            "和|he2",
+            "中文|zhong1 wen2",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "好|hao3",
+            "英语|ying1 yu3",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/de5/de2 yu3/he2/zhong1 wen2/dou1/zhe4 me5/hao3 , ying1 yu2/ye2/ke2 yi3/ma5 ?",
+          "de": "Dein Deutsch und dein Chinesisch sind so gut, kannst du auch Englisch?",
+          "lit": "Dein Deutsch und Chinesisch sind beide so gut, geht Englisch auch?"
+        },
+        {
+          "id": "h6-cv28-15",
+          "who": "lena",
+          "zh": "英语还可以。不过写笑话，还是请英国的作家写比较好。",
+          "words": [
+            "英语|ying1 yu3",
+            "还|hai2",
+            "可以|ke3 yi3",
+            "不过|bu2 guo4",
+            "写|xie3",
+            "笑话|xiao4 hua5",
+            "还是|hai2 shi5",
+            "请|qing3",
+            "英国|ying1 guo2",
+            "的|de5",
+            "作家|zuo4 jia1",
+            "写|xie3",
+            "比较|bi3 jiao4",
+            "好|hao3"
+          ],
+          "spoken": "ying1 yu3/hai2/ke2 yi3 . bu2 guo4/xie3/xiao4 hua5 , hai2 shi5/qing3/ying1 guo2/de5/zuo4 jia1/xie2/bi3 jiao4/hao3 .",
+          "de": "Englisch geht schon. Aber Witze schreibt besser jemand, der in England selbst schreibt.",
+          "lit": "Englisch geht noch. Aber Witze schreiben, das lässt man doch besser einen englischen Schriftsteller schreiben.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "英语我一句也不会说，我们现在说的是德语。",
+                "words": [
+                  "英语|ying1 yu3",
+                  "我|wo3",
+                  "一|yi1",
+                  "句|ju4",
+                  "也|ye3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "我们|wo3 men5",
+                  "现在|xian4 zai4",
+                  "说|shuo1",
+                  "的|de5",
+                  "是|shi4",
+                  "德语|de2 yu3"
+                ],
+                "spoken": "ying1 yu2/wo3/yi2/ju4/ye3/bu2/hui4/shuo1 , wo3 men5/xian4 zai4/shuo1/de5/shi4/de2 yu3 .",
+                "de": "Ich kann kein Wort Englisch, wir sprechen gerade Deutsch.",
+                "why": "Lena spricht Englisch; sie meint nur, Witze schreibt besser jemand aus England."
+              },
+              {
+                "zh": "英语我说得最好，笑话我自己写就行了。",
+                "words": [
+                  "英语|ying1 yu3",
+                  "我|wo3",
+                  "说|shuo1",
+                  "得|de5",
+                  "最好|zui4 hao3",
+                  "笑话|xiao4 hua5",
+                  "我|wo3",
+                  "自己|zi4 ji3",
+                  "写|xie3",
+                  "就|jiu4",
+                  "行|xing2",
+                  "了|le5"
+                ],
+                "spoken": "ying1 yu2/wo3/shuo1/de5/zui4 hao3 , xiao4 hua5/wo3/zi4 ji2/xie3/jiu4/xing2/le5 .",
+                "de": "Englisch spreche ich am besten, die Witze schreibe ich einfach selbst.",
+                "why": "Lena ist vorsichtig und will die Witze lieber jemandem aus England überlassen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-16",
+          "who": "ag",
+          "zh": "你很老实。很多人第一次参展，问什么都说可以。",
+          "words": [
+            "你|ni3",
+            "很|hen3",
+            "老实|lao3 shi5",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "参展|can1 zhan3",
+            "问|wen4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "说|shuo1",
+            "可以|ke3 yi3"
+          ],
+          "spoken": "ni2/hen2/lao3 shi5 . hen3/duo1/ren2/di4/yi1/ci4/can1 zhan3 , wen4/shen2 me5/dou1/shuo1/ke2 yi3 .",
+          "de": "Du bist ehrlich. Viele, die zum ersten Mal ausstellen, sagen zu allem Ja.",
+          "lit": "Du bist sehr ehrlich. Viele Leute, die zum ersten Mal ausstellen, sagen bei allem, was man fragt, es geht."
+        },
+        {
+          "id": "h6-cv28-17",
+          "who": "re",
+          "zh": "丽娜是第一次参展，可是她很会推销。刚才大使会见出版人士的时候，还把她叫了过去。",
+          "words": [
+            "丽娜|li4 na4",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "参展|can1 zhan3",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "很|hen3",
+            "会|hui4",
+            "推销|tui1 xiao1",
+            "刚才|gang1 cai2",
+            "大使|da4 shi3",
+            "会见|hui4 jian4",
+            "出版|chu1 ban3",
+            "人士|ren2 shi4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "还|hai2",
+            "把|ba3",
+            "她|ta1",
+            "叫|jiao4",
+            "了|le5",
+            "过去|guo4 qu4"
+          ],
+          "spoken": "li4 na4/shi4/di4/yi1/ci4/can1 zhan3 , ke3 shi4/ta1/hen3/hui4/tui1 xiao1 . gang1 cai2/da4 shi3/hui4 jian4/chu1 ban3/ren2 shi4/de5/shi2 hou5 , hai2/ba3/ta1/jiao4/le5/guo4 qu5 .",
+          "de": "Lena stellt zum ersten Mal aus, aber sie versteht sich aufs Werben. Eben, als der Botschafter die Verlagsleute empfangen hat, hat er sie sogar zu sich geholt.",
+          "lit": "Lena stellt zum ersten Mal aus, aber sie kann sehr gut vermarkten. Eben, als der Botschafter die Verlagspersönlichkeiten empfing, hat man sie noch hinübergerufen."
+        },
+        {
+          "id": "h6-cv28-18",
+          "who": "lena",
+          "zh": "别听她的，我就是站在旁边，说了几句。",
+          "words": [
+            "别|bie2",
+            "听|ting1",
+            "她|ta1",
+            "的|de5",
+            "我|wo3",
+            "就是|jiu4 shi4",
+            "站|zhan4",
+            "在|zai4",
+            "旁边|pang2 bian1",
+            "说|shuo1",
+            "了|le5",
+            "几|ji3",
+            "句|ju4"
+          ],
+          "spoken": "bie2/ting1/ta1/de5 , wo3/jiu4 shi4/zhan4/zai4/pang2 bian1 , shuo1/le5/ji3/ju4 .",
+          "de": "Hören Sie nicht auf sie, ich stand nur daneben und habe ein paar Sätze gesagt.",
+          "lit": "Hören Sie nicht auf sie, ich stand nur daneben und habe ein paar Sätze gesagt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，大使说我是最杰出的出版人士。",
+                "words": [
+                  "对|dui4",
+                  "大使|da4 shi3",
+                  "说|shuo1",
+                  "我|wo3",
+                  "是|shi4",
+                  "最|zui4",
+                  "杰出|jie2 chu1",
+                  "的|de5",
+                  "出版|chu1 ban3",
+                  "人士|ren2 shi4"
+                ],
+                "spoken": "dui4 , da4 shi3/shuo1/wo3/shi4/zui4/jie2 chu1/de5/chu1 ban3/ren2 shi4 .",
+                "de": "Ja, der Botschafter hat gesagt, ich sei die herausragendste Verlagsfrau.",
+                "why": "Lena prahlt nicht; sie spielt das Lob herunter."
+              },
+              {
+                "zh": "大使是我的老朋友，我们常常见面。",
+                "words": [
+                  "大使|da4 shi3",
+                  "是|shi4",
+                  "我|wo3",
+                  "的|de5",
+                  "老|lao3",
+                  "朋友|peng2 you5",
+                  "我们|wo3 men5",
+                  "常常|chang2 chang2",
+                  "见面|jian4 mian4"
+                ],
+                "spoken": "da4 shi3/shi4/wo3/de5/lao3/peng2 you5 , wo3 men5/chang2 chang2/jian4 mian4 .",
+                "de": "Der Botschafter ist ein alter Freund, wir sehen uns oft.",
+                "why": "Lena hat den Botschafter heute zum ersten Mal getroffen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-19",
+          "who": "ag",
+          "zh": "好。那以后我们怎么对接？跟你联系，还是跟她联系？",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "以后|yi3 hou4",
+            "我们|wo3 men5",
+            "怎么|zen3 me5",
+            "对接|dui4 jie1",
+            "跟|gen1",
+            "你|ni3",
+            "联系|lian2 xi4",
+            "还是|hai2 shi5",
+            "跟|gen1",
+            "她|ta1",
+            "联系|lian2 xi4"
+          ],
+          "spoken": "hao3 . na4/yi3 hou4/wo3 men5/zen3 me5/dui4 jie1 ? gen1/ni3/lian2 xi4 , hai2 shi5/gen1/ta1/lian2 xi4 ?",
+          "de": "Gut. Wie stimmen wir uns künftig ab? Melde ich mich bei dir oder bei ihr?",
+          "lit": "Gut. Wie stimmen wir uns später ab? Mit dir Kontakt aufnehmen oder mit ihr Kontakt aufnehmen?"
+        },
+        {
+          "id": "h6-cv28-20",
+          "who": "lena",
+          "zh": "中文的事跟我对接，德语和合同的事跟她对接。这是我的名片。",
+          "words": [
+            "中文|zhong1 wen2",
+            "的|de5",
+            "事|shi4",
+            "跟|gen1",
+            "我|wo3",
+            "对接|dui4 jie1",
+            "德语|de2 yu3",
+            "和|he2",
+            "合同|he2 tong2",
+            "的|de5",
+            "事|shi4",
+            "跟|gen1",
+            "她|ta1",
+            "对接|dui4 jie1",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "名片|ming2 pian4"
+          ],
+          "spoken": "zhong1 wen2/de5/shi4/gen1/wo3/dui4 jie1 , de2 yu3/he2/he2 tong2/de5/shi4/gen1/ta1/dui4 jie1 . zhe4/shi4/wo3/de5/ming2 pian4 .",
+          "de": "Für alles Chinesische bin ich zuständig, für Deutsches und Verträge sie. Hier ist meine Karte.",
+          "lit": "Chinesische Angelegenheiten stimmt man mit mir ab, deutsche und Vertragsangelegenheiten mit ihr. Das ist meine Visitenkarte.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "什么事都跟北京的领导对接吧，我们不管。",
+                "words": [
+                  "什么|shen2 me5",
+                  "事|shi4",
+                  "都|dou1",
+                  "跟|gen1",
+                  "北京|bei3 jing1",
+                  "的|de5",
+                  "领导|ling3 dao3",
+                  "对接|dui4 jie1",
+                  "吧|ba5",
+                  "我们|wo3 men5",
+                  "不管|bu4 guan3"
+                ],
+                "spoken": "shen2 me5/shi4/dou1/gen1/bei3 jing1/de5/ling2 dao3/dui4 jie1/ba5 , wo3 men5/bu4 guan3 .",
+                "de": "Wenden Sie sich mit allem an die Leitung in Peking, wir kümmern uns nicht darum.",
+                "why": "Lena und die Redakteurin sind die Ansprechpartnerinnen."
+              },
+              {
+                "zh": "我们没有名片，您记住我的名字就行。",
+                "words": [
+                  "我们|wo3 men5",
+                  "没有|mei2 you3",
+                  "名片|ming2 pian4",
+                  "您|nin2",
+                  "记|ji4",
+                  "住|zhu4",
+                  "我|wo3",
+                  "的|de5",
+                  "名字|ming2 zi5",
+                  "就|jiu4",
+                  "行|xing2"
+                ],
+                "spoken": "wo3 men5/mei2 you3/ming2 pian4 , nin2/ji4/zhu4/wo3/de5/ming2 zi5/jiu4/xing2 .",
+                "de": "Wir haben keine Karten, merken Sie sich einfach meinen Namen.",
+                "why": "Am Ende tauschen sie Visitenkarten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-21",
+          "who": "ag",
+          "zh": "谢谢，这是我的。第二册出来以后，请一定给我寄一本。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "第|di4",
+            "二|er4",
+            "册|ce4",
+            "出来|chu1 lai2",
+            "以后|yi3 hou4",
+            "请|qing3",
+            "一定|yi2 ding4",
+            "给|gei3",
+            "我|wo3",
+            "寄|ji4",
+            "一|yi1",
+            "本|ben3"
+          ],
+          "spoken": "xie4 xie5 , zhe4/shi4/wo3/de5 . di4/er4/ce4/chu1 lai5/yi3 hou4 , qing3/yi2 ding4/gei2/wo3/ji4/yi4/ben3 .",
+          "de": "Danke, hier ist meine. Wenn Band 2 erscheint, schicken Sie mir bitte unbedingt ein Exemplar.",
+          "lit": "Danke, das ist meine. Nachdem der zweite Band herausgekommen ist, schick mir bitte unbedingt ein Exemplar."
+        },
+        {
+          "id": "h6-cv28-22",
+          "who": "lena",
+          "zh": "一定。第二册一出来，我就先寄给您。",
+          "words": [
+            "一定|yi2 ding4",
+            "第|di4",
+            "二|er4",
+            "册|ce4",
+            "一|yi1",
+            "出来|chu1 lai2",
+            "我|wo3",
+            "就|jiu4",
+            "先|xian1",
+            "寄|ji4",
+            "给|gei3",
+            "您|nin2"
+          ],
+          "spoken": "yi2 ding4 . di4/er4/ce4/yi4/chu1 lai5 , wo3/jiu4/xian1/ji4/gei3/nin2 .",
+          "de": "Auf jeden Fall. Sobald Band 2 da ist, schicke ich Ihnen als Erster eins.",
+          "lit": "Bestimmt. Sobald der zweite Band herauskommt, schicke ich ihn zuerst Ihnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "第二册不能寄，您得自己来北京买。",
+                "words": [
+                  "第|di4",
+                  "二|er4",
+                  "册|ce4",
+                  "不|bu4",
+                  "能|neng2",
+                  "寄|ji4",
+                  "您|nin2",
+                  "得|dei3",
+                  "自己|zi4 ji3",
+                  "来|lai2",
+                  "北京|bei3 jing1",
+                  "买|mai3"
+                ],
+                "spoken": "di4/er4/ce4/bu4/neng2/ji4 , nin2/dei3/zi4 ji3/lai2/bei3 jing1/mai3 .",
+                "de": "Band 2 kann ich nicht schicken, Sie müssen selbst nach Peking kommen und ihn kaufen.",
+                "why": "Lena will die Agentin gewinnen und schickt das Buch gern."
+              },
+              {
+                "zh": "第二册太贵了，只能寄简介。",
+                "words": [
+                  "第|di4",
+                  "二|er4",
+                  "册|ce4",
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5",
+                  "只能|zhi3 neng2",
+                  "寄|ji4",
+                  "简介|jian3 jie4"
+                ],
+                "spoken": "di4/er4/ce4/tai4/gui4/le5 , zhi3 neng2/ji4/jian3 jie4 .",
+                "de": "Band 2 ist zu teuer, ich kann nur eine Kurzbeschreibung schicken.",
+                "why": "Ein Leseexemplar für eine Agentin ist selbstverständlich."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv28-23",
+          "who": "re",
+          "zh": "明年这个时候，我们的书架上就有两本了。",
+          "words": [
+            "明年|ming2 nian2",
+            "这个|zhe4 ge5",
+            "时候|shi2 hou5",
+            "我们|wo3 men5",
+            "的|de5",
+            "书架|shu1 jia4",
+            "上|shang4",
+            "就|jiu4",
+            "有|you3",
+            "两|liang3",
+            "本|ben3",
+            "了|le5"
+          ],
+          "spoken": "ming2 nian2/zhe4 ge5/shi2 hou5 , wo3 men5/de5/shu1 jia4/shang4/jiu4/you2/liang2/ben3/le5 .",
+          "de": "Nächstes Jahr um diese Zeit stehen in unserem Regal dann schon zwei Bände.",
+          "lit": "Nächstes Jahr um diese Zeit gibt es auf unserem Bücherregal schon zwei Bücher."
+        },
+        {
+          "id": "h6-cv28-24",
+          "who": "ag",
+          "zh": "那我明年还来。祝你们一切顺利！",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "明年|ming2 nian2",
+            "还|hai2",
+            "来|lai2",
+            "祝|zhu4",
+            "你们|ni3 men5",
+            "一切|yi2 qie4",
+            "顺利|shun4 li4"
+          ],
+          "spoken": "na4/wo3/ming2 nian2/hai2/lai2 . zhu4/ni3 men5/yi2 qie4/shun4 li4 !",
+          "de": "Dann komme ich nächstes Jahr wieder. Alles Gute für Sie beide!",
+          "lit": "Dann komme ich nächstes Jahr wieder. Ich wünsche euch, dass alles reibungslos geht!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum kommt die Agentin noch einmal an den Stand?",
+          "options": [
+            "Sie hat noch ein paar Fragen zur Reihe.",
+            "Sie hat am Vormittag ihre Tasche vergessen.",
+            "Sie will ein Buch kaufen."
+          ],
+          "answer": 0,
+          "at": "h6-cv28-01"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv28-04",
+          "q": {
+            "id": "h6-cv28-q1",
+            "zh": "丽娜说第二册什么时候出？",
+            "words": [
+              "丽娜|li4 na4",
+              "说|shuo1",
+              "第|di4",
+              "二|er4",
+              "册|ce4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "出|chu1"
+            ],
+            "spoken": "li4 na4/shuo1/di4/er4/ce4/shen2 me5/shi2 hou5/chu1 ?",
+            "de": "Wann erscheint Band 2, sagt Lena?"
+          },
+          "options": [
+            {
+              "id": "h6-cv28-q1a",
+              "zh": "明年春天。",
+              "words": [
+                "明年|ming2 nian2",
+                "春天|chun1 tian1"
+              ],
+              "spoken": "ming2 nian2/chun1 tian1 .",
+              "de": "Nächstes Frühjahr."
+            },
+            {
+              "id": "h6-cv28-q1b",
+              "zh": "今年冬天。",
+              "words": [
+                "今年|jin1 nian2",
+                "冬天|dong1 tian1"
+              ],
+              "spoken": "jin1 nian2/dong1 tian1 .",
+              "de": "Diesen Winter."
+            },
+            {
+              "id": "h6-cv28-q1c",
+              "zh": "后年。",
+              "words": [
+                "后年|hou4 nian2"
+              ],
+              "spoken": "hou4 nian2 .",
+              "de": "Übernächstes Jahr."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv28-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv28-08",
+          "at": "h6-cv28-09",
+          "q": {
+            "id": "h6-cv28-q2",
+            "zh": "除德语外，这套书还有别的版本吗？",
+            "words": [
+              "除|chu2",
+              "德语|de2 yu3",
+              "外|wai4",
+              "这|zhe4",
+              "套|tao4",
+              "书|shu1",
+              "还|hai2",
+              "有|you3",
+              "别的|bie2 de5",
+              "版本|ban3 ben3",
+              "吗|ma5"
+            ],
+            "spoken": "chu2/de2 yu3/wai4 , zhe4/tao4/shu1/hai2/you3/bie2 de5/ban2 ben3/ma5 ?",
+            "de": "Gibt es außer der deutschen noch andere Ausgaben der Reihe?"
+          },
+          "options": [
+            {
+              "id": "h6-cv28-q2a",
+              "zh": "还没有，英国的代理是第一个来问英语的。",
+              "words": [
+                "还|hai2",
+                "没有|mei2 you3",
+                "英国|ying1 guo2",
+                "的|de5",
+                "代理|dai4 li3",
+                "是|shi4",
+                "第|di4",
+                "一|yi1",
+                "个|ge4",
+                "来|lai2",
+                "问|wen4",
+                "英语|ying1 yu3",
+                "的|de5"
+              ],
+              "spoken": "hai2/mei2 you3 , ying1 guo2/de5/dai4 li3/shi4/di4/yi1/ge5/lai2/wen4/ying1 yu3/de5 .",
+              "de": "Noch nicht, die Agentin aus England fragt als Erste nach Englisch."
+            },
+            {
+              "id": "h6-cv28-q2b",
+              "zh": "有，英语的已经出了。",
+              "words": [
+                "有|you3",
+                "英语|ying1 yu3",
+                "的|de5",
+                "已经|yi3 jing1",
+                "出|chu1",
+                "了|le5"
+              ],
+              "spoken": "you3 , ying1 yu3/de5/yi3 jing1/chu1/le5 .",
+              "de": "Ja, die englische ist schon erschienen."
+            },
+            {
+              "id": "h6-cv28-q2c",
+              "zh": "有，北京出了很多版本。",
+              "words": [
+                "有|you3",
+                "北京|bei3 jing1",
+                "出|chu1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "版本|ban3 ben3"
+              ],
+              "spoken": "you3 , bei3 jing1/chu1/le5/hen3/duo1/ban2 ben3 .",
+              "de": "Ja, Peking hat viele Ausgaben herausgebracht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv28-13",
+          "gap": 6,
+          "wrong": [
+            "杰出|jie2 chu1",
+            "一流|yi1 liu2"
+          ]
+        },
+        {
+          "q": "Was darf in keiner Ausgabe geändert werden?",
+          "options": [
+            "Herrn Bais Bilder.",
+            "Die Witze.",
+            "Der chinesische Text."
+          ],
+          "answer": 0,
+          "at": "h6-cv28-11"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv28-13",
+          "at": "h6-cv28-16",
+          "q": {
+            "id": "h6-cv28-q3",
+            "zh": "英国的代理为什么说丽娜很老实？",
+            "words": [
+              "英国|ying1 guo2",
+              "的|de5",
+              "代理|dai4 li3",
+              "为什么|wei4 shen2 me5",
+              "说|shuo1",
+              "丽娜|li4 na4",
+              "很|hen3",
+              "老实|lao3 shi5"
+            ],
+            "spoken": "ying1 guo2/de5/dai4 li3/wei4 shen2 me5/shuo1/li4 na4/hen2/lao3 shi5 ?",
+            "de": "Warum sagt die Agentin, Lena sei ehrlich?"
+          },
+          "options": [
+            {
+              "id": "h6-cv28-q3a",
+              "zh": "丽娜不说什么都可以，笑话想请英国的作家写。",
+              "words": [
+                "丽娜|li4 na4",
+                "不|bu4",
+                "说|shuo1",
+                "什么|shen2 me5",
+                "都|dou1",
+                "可以|ke3 yi3",
+                "笑话|xiao4 hua5",
+                "想|xiang3",
+                "请|qing3",
+                "英国|ying1 guo2",
+                "的|de5",
+                "作家|zuo4 jia1",
+                "写|xie3"
+              ],
+              "spoken": "li4 na4/bu4/shuo1/shen2 me5/dou1/ke2 yi3 , xiao4 hua5/xiang2/qing3/ying1 guo2/de5/zuo4 jia1/xie3 .",
+              "de": "Lena sagt nicht zu allem Ja; die Witze soll lieber jemand aus England schreiben."
+            },
+            {
+              "id": "h6-cv28-q3b",
+              "zh": "丽娜什么都说可以。",
+              "words": [
+                "丽娜|li4 na4",
+                "什么|shen2 me5",
+                "都|dou1",
+                "说|shuo1",
+                "可以|ke3 yi3"
+              ],
+              "spoken": "li4 na4/shen2 me5/dou1/shuo1/ke2 yi3 .",
+              "de": "Lena sagt zu allem Ja."
+            },
+            {
+              "id": "h6-cv28-q3c",
+              "zh": "丽娜说她一句英语也不会。",
+              "words": [
+                "丽娜|li4 na4",
+                "说|shuo1",
+                "她|ta1",
+                "一|yi1",
+                "句|ju4",
+                "英语|ying1 yu3",
+                "也|ye3",
+                "不|bu4",
+                "会|hui4"
+              ],
+              "spoken": "li4 na4/shuo1/ta1/yi2/ju4/ying1 yu2/ye3/bu2/hui4 .",
+              "de": "Lena sagt, sie könne kein Wort Englisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv28-06",
+            "h6-cv28-15",
+            "h6-cv28-20"
+          ]
+        },
+        {
+          "q": "Was hat der Botschafter am Nachmittag getan?",
+          "options": [
+            "Er hat beim Treffen mit den Verlagsleuten auch Lena zu sich geholt.",
+            "Er hat am Stand Bücher gekauft.",
+            "Er hat einen Vertrag unterschrieben."
+          ],
+          "answer": 0,
+          "at": "h6-cv28-17"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv28-20",
+          "q": {
+            "id": "h6-cv28-q4",
+            "zh": "以后合同的事跟谁对接？",
+            "words": [
+              "以后|yi3 hou4",
+              "合同|he2 tong2",
+              "的|de5",
+              "事|shi4",
+              "跟|gen1",
+              "谁|shei2",
+              "对接|dui4 jie1"
+            ],
+            "spoken": "yi3 hou4/he2 tong2/de5/shi4/gen1/shei2/dui4 jie1 ?",
+            "de": "Mit wem stimmt man sich künftig über Verträge ab?"
+          },
+          "options": [
+            {
+              "id": "h6-cv28-q4a",
+              "zh": "跟编辑对接。",
+              "words": [
+                "跟|gen1",
+                "编辑|bian1 ji2",
+                "对接|dui4 jie1"
+              ],
+              "spoken": "gen1/bian1 ji2/dui4 jie1 .",
+              "de": "Mit der Redakteurin."
+            },
+            {
+              "id": "h6-cv28-q4b",
+              "zh": "跟丽娜对接。",
+              "words": [
+                "跟|gen1",
+                "丽娜|li4 na4",
+                "对接|dui4 jie1"
+              ],
+              "spoken": "gen1/li4 na4/dui4 jie1 .",
+              "de": "Mit Lena."
+            },
+            {
+              "id": "h6-cv28-q4c",
+              "zh": "跟大使对接。",
+              "words": [
+                "跟|gen1",
+                "大使|da4 shi3",
+                "对接|dui4 jie1"
+              ],
+              "spoken": "gen1/da4 shi3/dui4 jie1 .",
+              "de": "Mit dem Botschafter."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "代理|dai4 li3",
+            "版权|ban3 quan2",
+            "对接|dui4 jie1",
+            "新颖|xin1 ying3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
