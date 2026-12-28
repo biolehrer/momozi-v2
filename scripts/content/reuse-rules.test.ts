@@ -222,6 +222,14 @@ describe('checkReuse', () => {
       expect(checkReuse([level(4), lv]).problems).not.toContain(card)
     })
 
+    it('misst die ganze Stufe noch nicht, solange es nur Teil 1 mit dem Zwischentest gibt', () => {
+      const lv = without把()
+      lv.units = lv.units.map((u) => ({ ...u, teil: 1 }))
+      expect(checkReuse([level(4), lv]).problems).not.toContain(card)
+      lv.units.push({ id: 'h5-u3', teil: 2, lessons: [{ id: 'h5-l9', kind: 'neu', words: [] }, { id: 'h5-l10', kind: 'test' }] })
+      expect(checkReuse([level(4), lv]).problems).toContain(card)
+    })
+
     it('verlangt, dass die Regelkarten von Teil 1 in Teil 2 wiederkommen', () => {
       expect(checkReuse([split({ ba2: '将' })]).problems).toContain(
         'HSK 5, Teil 2, Regelkarte von Teil 1 in weniger als 3 Lektionen von Teil 2: h5-g1 Der 把-Satz (把: 0)',

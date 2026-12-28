@@ -1814,6 +1814,73 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g340",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 418",
+      "title": "Immer wieder: 一再, 再三",
+      "summary": "Beide Wörter heißen „immer wieder, wiederholt“ und stehen vor dem Verb: 一再 (yízài) und 再三 (zàisān). 妈妈再三检查自己的相机。 Die Mutter prüft immer wieder ihre Kamera.",
+      "explain": [
+        "一再 betont, dass etwas schon mehrmals geschehen ist, oft gegen einen Wunsch oder mit Ärger: 他一再迟到 „er kommt immer wieder zu spät“, 会议一再推迟 „die Sitzung wird wieder und wieder verschoben“. Gern steht es vor 说, 表示, 强调, 要求, 提醒.",
+        "再三 heißt „mehrmals, nach und nach immer wieder“ und klingt nach Sorgfalt: man fragt, bittet oder prüft wieder und wieder. Anders als 一再 kann 再三 auch hinter einigen Verben stehen: 考虑再三 (kǎolǜ zàisān) „nach langem Überlegen“, 犹豫再三 „nach langem Zögern“."
+      ],
+      "patterns": [
+        {
+          "form": "一再 + Verb",
+          "de": "immer wieder, wiederholt …"
+        },
+        {
+          "form": "再三 + Verb",
+          "de": "mehrmals, wieder und wieder …"
+        },
+        {
+          "form": "考虑再三",
+          "de": "nach langem Überlegen"
+        }
+      ],
+      "examples": [
+        "h6-l85-s10",
+        "h6-l85-s11",
+        "h6-l85-s14"
+      ],
+      "pitfalls": [
+        "Hinter dem Verb steht nur 再三, nicht 一再: 考虑再三, aber nicht 考虑一再. Für ein einziges weiteres Mal sagt man 再 (zài) oder 又 (yòu), nicht 一再: 请再说一遍 „bitte sag es noch einmal“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g349",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Der Kaiserpalast (故宫)",
+      "summary": "Der Kaiserpalast, 故宫 (Gùgōng), früher „Verbotene Stadt“, 紫禁城 (Zǐjìnchéng), liegt mitten in Peking. Hier lebten und regierten die Kaiser der letzten beiden Dynastien, der Ming, 明朝 (Míngcháo), und der Qing, 清朝 (Qīngcháo).",
+      "explain": [
+        "Im elften Monat des Jahres 1420 erklärte Kaiser Yongle den Palast für fertig. 491 Jahre lang regierten von hier aus 24 Kaiser: 14 der Ming und 10 der Qing. Am 10. Oktober 1925 wurde der Palast zum Palastmuseum, 故宫博物院 (Gùgōng Bówùyuàn).",
+        "Er ist der größte und am besten erhaltene Palast aus Holz auf der Welt. Die großen Hallen stehen hintereinander auf einer Linie in der Mitte, die übrigen Bauten links und rechts davon wie im Spiegel. Das Museum besitzt heute über 1,86 Millionen Stücke, vor allem aus dem Kaiserhaus."
+      ],
+      "patterns": [
+        {
+          "form": "故宫 (Gùgōng)",
+          "de": "Kaiserpalast"
+        },
+        {
+          "form": "故宫博物院 (Gùgōng Bówùyuàn)",
+          "de": "Palastmuseum"
+        },
+        {
+          "form": "紫禁城 (Zǐjìnchéng)",
+          "de": "Verbotene Stadt"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

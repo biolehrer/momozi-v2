@@ -344,6 +344,8 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
   for (const lv of sorted) {
     const parts = stagesOf(lv)
     if (!parts.every((x) => x.units.some((u) => u.lessons.some((l) => l.kind === 'test')))) continue
+    // Eine Stufe in zwei Teilen ist erst mit Teil 2 fertig: Teil 1 mit seinem Zwischentest misst die Schleife oben
+    if (parts.some((x) => x.teil) && !parts.some((x) => x.teil === 2)) continue
     const name = `HSK ${lv.level}`
     const report = (rule: string, bad: string[]) => {
       if (!bad.length) return
