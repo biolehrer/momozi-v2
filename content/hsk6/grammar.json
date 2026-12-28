@@ -2595,6 +2595,36 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g509",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Mit Wasser auf den Boden schreiben (地书)",
+      "summary": "Morgens sieht man in vielen Pekinger Parks vor allem ältere Menschen, die mit Wasser Zeichen auf die Steine schreiben. Das heißt 地书 (dìshū), „Bodenschrift“: Der Boden ist das Papier, das Wasser die Tusche.",
+      "explain": [
+        "Man braucht nur einen Eimer Wasser und einen langen Pinsel, oft selbst gebaut, mit einem Kopf aus Schwamm oder Haar an einem Stock. Geschrieben wird im Stehen, mit dem ganzen Körper: Arme, Hüfte und Beine müssen zusammenarbeiten. Viele sagen darum, es sei Übung für die Schrift und für den Körper zugleich, ähnlich wie Taijiquan (太极拳).",
+        "Nach kurzer Zeit trocknen die Zeichen und verschwinden. Für viele gehört genau das dazu: Man schreibt nicht, um etwas zu behalten, sondern um zu üben. Passanten bleiben oft stehen, und manche Schreiber reichen ihnen den Pinsel, damit sie es selbst versuchen."
+      ],
+      "patterns": [
+        {
+          "form": "地书 (dìshū)",
+          "de": "Wasserschrift, Bodenschrift"
+        },
+        {
+          "form": "用水写字 (yòng shuǐ xiě zì)",
+          "de": "mit Wasser Zeichen schreiben"
+        },
+        {
+          "form": "写书法 (xiě shūfǎ)",
+          "de": "Kalligrafie schreiben"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

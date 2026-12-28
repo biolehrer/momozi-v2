@@ -33816,6 +33816,1422 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv26",
+      "title": "Zwei Großmütter",
+      "scene": "Spät am Festabend sitzen Oma und Haorans Laolao im Hof. Lena übersetzt.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "laolao": {
+          "name": "姥姥",
+          "de": "Laolao",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv26-01",
+          "who": "laolao",
+          "zh": "丽娜，你外婆的牙还疼不疼？都怪我，买了那么硬的月饼。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "外婆|wai4 po2",
+            "的|de5",
+            "牙|ya2",
+            "还|hai2",
+            "疼|teng2",
+            "不|bu4",
+            "疼|teng2",
+            "都|dou1",
+            "怪|guai4",
+            "我|wo3",
+            "买|mai3",
+            "了|le5",
+            "那么|na4 me5",
+            "硬|ying4",
+            "的|de5",
+            "月饼|yue4 bing5"
+          ],
+          "spoken": "li4 na4 , ni3/wai4 po2/de5/ya2/hai2/teng2/bu5/teng2 ? dou1/guai4/wo3 , mai3/le5/na4 me5/ying4/de5/yue4 bing5 .",
+          "de": "Lena, tut deiner Oma der Zahn noch weh? Das ist alles meine Schuld, ich habe so harte Mondkuchen gekauft.",
+          "lit": "Lena, tut der Zahn deiner Oma noch weh oder nicht? Alles ist meine Schuld, ich habe so harte Mondkuchen gekauft."
+        },
+        {
+          "id": "h6-cv26-02",
+          "who": "lena",
+          "zh": "她说已经不疼了，请您别说是自己的错了。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "已经|yi3 jing1",
+            "不|bu4",
+            "疼|teng2",
+            "了|le5",
+            "请|qing3",
+            "您|nin2",
+            "别|bie2",
+            "说|shuo1",
+            "是|shi4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "错|cuo4",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1/yi3 jing1/bu4/teng2/le5 , qing3/nin2/bie2/shuo1/shi4/zi4 ji3/de5/cuo4/le5 .",
+          "de": "Sie sagt, es tut nicht mehr weh, und Sie sollen bitte nicht mehr sagen, es sei Ihre Schuld.",
+          "lit": "Sie sagt, es tut schon nicht mehr weh, bitte sagen Sie nicht mehr, dass es Ihr eigener Fehler ist.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她说牙很疼，明天不想去医院。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "牙|ya2",
+                  "很|hen3",
+                  "疼|teng2",
+                  "明天|ming2 tian1",
+                  "不|bu4",
+                  "想|xiang3",
+                  "去|qu4",
+                  "医院|yi1 yuan4"
+                ],
+                "spoken": "ta1/shuo1/ya2/hen3/teng2 , ming2 tian1/bu4/xiang3/qu4/yi1 yuan4 .",
+                "de": "Sie sagt, der Zahn tut sehr weh, und sie will morgen nicht ins Krankenhaus.",
+                "why": "Oma winkt ab; morgen geht sie ganz ruhig in die Zahnklinik."
+              },
+              {
+                "zh": "她说月饼太好吃了，想再要一块。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "月饼|yue4 bing5",
+                  "太|tai4",
+                  "好吃|hao3 chi1",
+                  "了|le5",
+                  "想|xiang3",
+                  "再|zai4",
+                  "要|yao4",
+                  "一|yi1",
+                  "块|kuai4"
+                ],
+                "spoken": "ta1/shuo1/yue4 bing5/tai4/hao3 chi1/le5 , xiang3/zai4/yao4/yi2/kuai4 .",
+                "de": "Sie sagt, der Mondkuchen sei so lecker, sie hätte gern noch ein Stück.",
+                "why": "Laolao fragt nach dem Zahn; Lena gibt Omas Antwort darauf weiter."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-03",
+          "who": "laolao",
+          "zh": "你外婆这个人真好。你问问她，她年轻的时候是做什么的？",
+          "words": [
+            "你|ni3",
+            "外婆|wai4 po2",
+            "这个|zhe4 ge5",
+            "人|ren2",
+            "真|zhen1",
+            "好|hao3",
+            "你|ni3",
+            "问问|wen4 wen5",
+            "她|ta1",
+            "她|ta1",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "是|shi4",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "的|de5"
+          ],
+          "spoken": "ni3/wai4 po2/zhe4 ge5/ren2/zhen1/hao3 . ni3/wen4 wen5/ta1 , ta1/nian2 qing1/de5/shi2 hou5/shi4/zuo4/shen2 me5/de5 ?",
+          "de": "Deine Oma ist wirklich ein guter Mensch. Frag sie doch mal, was sie gemacht hat, als sie jung war.",
+          "lit": "Deine Oma, dieser Mensch ist wirklich gut. Frag sie mal, was hat sie gemacht, als sie jung war?"
+        },
+        {
+          "id": "h6-cv26-04",
+          "who": "lena",
+          "zh": "她说她年轻的时候在一家面包店工作，每天早上四点就起床了。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "她|ta1",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "在|zai4",
+            "一|yi1",
+            "家|jia1",
+            "面包|mian4 bao1",
+            "店|dian4",
+            "工作|gong1 zuo4",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "起床|qi3 chuang2",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1/ta1/nian2 qing1/de5/shi2 hou5/zai4/yi4/jia1/mian4 bao1/dian4/gong1 zuo4 , mei3/tian1/zao3 shang5/si4/dian3/jiu4/qi3 chuang2/le5 .",
+          "de": "Sie sagt, als junge Frau hat sie in einer Bäckerei gearbeitet und ist jeden Morgen schon um vier aufgestanden.",
+          "lit": "Sie sagt, als sie jung war, hat sie in einem Brotladen gearbeitet, jeden Morgen ist sie schon um vier Uhr aufgestanden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她说她年轻的时候在船上修机器。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "她|ta1",
+                  "年轻|nian2 qing1",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "在|zai4",
+                  "船|chuan2",
+                  "上|shang4",
+                  "修|xiu1",
+                  "机器|ji1 qi4"
+                ],
+                "spoken": "ta1/shuo1/ta1/nian2 qing1/de5/shi2 hou5/zai4/chuan2/shang4/xiu1/ji1 qi4 .",
+                "de": "Sie sagt, als junge Frau habe sie auf Schiffen Maschinen repariert.",
+                "why": "Das war Opa; Oma hat in einer Bäckerei gearbeitet."
+              },
+              {
+                "zh": "她说她年轻的时候每天睡到中午。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "她|ta1",
+                  "年轻|nian2 qing1",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "每|mei3",
+                  "天|tian1",
+                  "睡|shui4",
+                  "到|dao4",
+                  "中午|zhong1 wu3"
+                ],
+                "spoken": "ta1/shuo1/ta1/nian2 qing1/de5/shi2 hou5/mei3/tian1/shui4/dao4/zhong1 wu3 .",
+                "de": "Sie sagt, als junge Frau habe sie jeden Tag bis mittags geschlafen.",
+                "why": "In einer Bäckerei steht man sehr früh auf."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-05",
+          "who": "laolao",
+          "zh": "四点？比我还早！我的青春是在工厂里过的，每天五点起床。",
+          "words": [
+            "四|si4",
+            "点|dian3",
+            "比|bi3",
+            "我|wo3",
+            "还|hai2",
+            "早|zao3",
+            "我|wo3",
+            "的|de5",
+            "青春|qing1 chun1",
+            "是|shi4",
+            "在|zai4",
+            "工厂|gong1 chang3",
+            "里|li3",
+            "过|guo4",
+            "的|de5",
+            "每|mei3",
+            "天|tian1",
+            "五|wu3",
+            "点|dian3",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "si4/dian3 ? bi2/wo3/hai2/zao3 ! wo3/de5/qing1 chun1/shi4/zai4/gong1 chang2/li3/guo4/de5 , mei3/tian1/wu2/dian2/qi3 chuang2 .",
+          "de": "Um vier? Noch früher als ich! Meine Jugend habe ich in einer Fabrik verbracht, jeden Tag um fünf aufgestanden.",
+          "lit": "Vier Uhr? Noch früher als ich! Meine Jugend wurde in der Fabrik verbracht, jeden Tag um fünf Uhr aufgestanden."
+        },
+        {
+          "id": "h6-cv26-06",
+          "who": "laolao",
+          "zh": "那时候日子很平凡，吃的东西也少，一年吃不上几次肉。",
+          "words": [
+            "那|na4",
+            "时候|shi2 hou5",
+            "日子|ri4 zi5",
+            "很|hen3",
+            "平凡|ping2 fan2",
+            "吃|chi1",
+            "的|de5",
+            "东西|dong1 xi5",
+            "也|ye3",
+            "少|shao3",
+            "一|yi1",
+            "年|nian2",
+            "吃|chi1",
+            "不|bu4",
+            "上|shang4",
+            "几|ji3",
+            "次|ci4",
+            "肉|rou4"
+          ],
+          "spoken": "na4/shi2 hou5/ri4 zi5/hen3/ping2 fan2 , chi1/de5/dong1 xi5/ye2/shao3 , yi4/nian2/chi1/bu2/shang4/ji3/ci4/rou4 .",
+          "de": "Damals war das Leben ganz einfach, es gab wenig zu essen, Fleisch nur ein paarmal im Jahr.",
+          "lit": "Damals waren die Tage sehr gewöhnlich, Essen gab es auch wenig, in einem Jahr bekam man nicht ein paarmal Fleisch zu essen."
+        },
+        {
+          "id": "h6-cv26-07",
+          "who": "lena",
+          "zh": "外婆说，她小时候的汉堡也一样，很多人常常吃不饱。",
+          "words": [
+            "外婆|wai4 po2",
+            "说|shuo1",
+            "她|ta1",
+            "小时候|xiao3 shi2 hou5",
+            "的|de5",
+            "汉堡|han4 bao3",
+            "也|ye3",
+            "一样|yi2 yang4",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "常常|chang2 chang2",
+            "吃|chi1",
+            "不|bu4",
+            "饱|bao3"
+          ],
+          "spoken": "wai4 po2/shuo1 , ta1/xiao3 shi2 hou5/de5/han4 bao2/ye3/yi2 yang4 , hen3/duo1/ren2/chang2 chang2/chi1/bu4/bao3 .",
+          "de": "Oma sagt, im Hamburg ihrer Kindheit war es genauso, viele Leute wurden oft nicht satt.",
+          "lit": "Oma sagt, das Hamburg ihrer Kindheit war auch genauso, viele Menschen aßen sich oft nicht satt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "外婆说，汉堡的肉比北京的好吃。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "说|shuo1",
+                  "汉堡|han4 bao3",
+                  "的|de5",
+                  "肉|rou4",
+                  "比|bi3",
+                  "北京|bei3 jing1",
+                  "的|de5",
+                  "好吃|hao3 chi1"
+                ],
+                "spoken": "wai4 po2/shuo1 , han4 bao3/de5/rou4/bi2/bei3 jing1/de5/hao3 chi1 .",
+                "de": "Oma sagt, das Fleisch in Hamburg schmecke besser als in Peking.",
+                "why": "Es geht um die schweren Jahre damals, nicht um den Geschmack."
+              },
+              {
+                "zh": "外婆说，她小时候天天吃肉。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "说|shuo1",
+                  "她|ta1",
+                  "小时候|xiao3 shi2 hou5",
+                  "天|tian1",
+                  "天|tian1",
+                  "吃|chi1",
+                  "肉|rou4"
+                ],
+                "spoken": "wai4 po2/shuo1 , ta1/xiao3 shi2 hou5/tian1/tian1/chi1/rou4 .",
+                "de": "Oma sagt, als Kind habe sie jeden Tag Fleisch gegessen.",
+                "why": "Oma erzählt, dass es in Hamburg damals genauso knapp war."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-08",
+          "who": "laolao",
+          "zh": "所以我们这一代人，什么东西都舍不得扔。",
+          "words": [
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "这|zhe4",
+            "一代|yi2 dai4",
+            "人|ren2",
+            "什么|shen2 me5",
+            "东西|dong1 xi5",
+            "都|dou1",
+            "舍不得|she3 bu5 de5",
+            "扔|reng1"
+          ],
+          "spoken": "suo2 yi2/wo3 men5/zhe4/yi2 dai4/ren2 , shen2 me5/dong1 xi5/dou1/she3 bu5 de5/reng1 .",
+          "de": "Darum bringen wir aus dieser Generation es nicht übers Herz, irgendetwas wegzuwerfen.",
+          "lit": "Darum, wir Menschen dieser Generation, bei allen Dingen bringen wir es nicht übers Herz, sie wegzuwerfen."
+        },
+        {
+          "id": "h6-cv26-09",
+          "who": "lena",
+          "zh": "外婆也是这样。她说，家里的东西坏了，先修，修不好再说。",
+          "words": [
+            "外婆|wai4 po2",
+            "也|ye3",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "她|ta1",
+            "说|shuo1",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "坏|huai4",
+            "了|le5",
+            "先|xian1",
+            "修|xiu1",
+            "修|xiu1",
+            "不|bu4",
+            "好|hao3",
+            "再说|zai4 shuo1"
+          ],
+          "spoken": "wai4 po2/ye3/shi4/zhe4 yang4 . ta1/shuo1 , jia1/li5/de5/dong1 xi5/huai4/le5 , xian1/xiu1 , xiu1/bu4/hao3/zai4 shuo1 .",
+          "de": "Oma ist genauso. Sie sagt, wenn zu Hause etwas kaputtgeht, wird es erst repariert; was danach kommt, sieht man dann.",
+          "lit": "Oma ist auch so. Sie sagt, wenn Sachen zu Hause kaputt sind, zuerst reparieren, wenn es sich nicht reparieren lässt, sprechen wir weiter.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "外婆不一样。她说，坏了就买新的。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "不|bu4",
+                  "一样|yi2 yang4",
+                  "她|ta1",
+                  "说|shuo1",
+                  "坏|huai4",
+                  "了|le5",
+                  "就|jiu4",
+                  "买|mai3",
+                  "新|xin1",
+                  "的|de5"
+                ],
+                "spoken": "wai4 po2/bu4/yi2 yang4 . ta1/shuo1 , huai4/le5/jiu4/mai3/xin1/de5 .",
+                "de": "Oma ist anders. Sie sagt, was kaputt ist, wird neu gekauft.",
+                "why": "Oma hat die Regel: erst reparieren, nicht gleich wegwerfen."
+              },
+              {
+                "zh": "外婆说，她家里什么都没有。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "说|shuo1",
+                  "她|ta1",
+                  "家|jia1",
+                  "里|li3",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "没有|mei2 you3"
+                ],
+                "spoken": "wai4 po2/shuo1 , ta1/jia1/li5/shen2 me5/dou1/mei2 you3 .",
+                "de": "Oma sagt, bei ihr zu Hause gebe es gar nichts.",
+                "why": "Es geht darum, wie man mit kaputten Dingen umgeht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-10",
+          "who": "laolao",
+          "zh": "你们家有几个孩子？你外婆一定盼望你们常回去看她。",
+          "words": [
+            "你们|ni3 men5",
+            "家|jia1",
+            "有|you3",
+            "几|ji3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "你|ni3",
+            "外婆|wai4 po2",
+            "一定|yi2 ding4",
+            "盼望|pan4 wang4",
+            "你们|ni3 men5",
+            "常|chang2",
+            "回去|hui2 qu4",
+            "看|kan4",
+            "她|ta1"
+          ],
+          "spoken": "ni3 men5/jia1/you2/ji3/ge5/hai2 zi5 ? ni3/wai4 po2/yi2 ding4/pan4 wang4/ni3 men5/chang2/hui2 qu5/kan4/ta1 .",
+          "de": "Wie viele Kinder seid ihr zu Hause? Deine Oma wünscht sich bestimmt, dass ihr sie oft besucht.",
+          "lit": "Wie viele Kinder hat eure Familie? Deine Oma hofft bestimmt, dass ihr oft zurückgeht, um sie zu sehen."
+        },
+        {
+          "id": "h6-cv26-11",
+          "who": "lena",
+          "zh": "我们家三个孩子：哥哥在柏林，妹妹在汉堡，我在中间，可是住得最远。",
+          "words": [
+            "我们|wo3 men5",
+            "家|jia1",
+            "三|san1",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "哥哥|ge1 ge5",
+            "在|zai4",
+            "柏林|bo2 lin2",
+            "妹妹|mei4 mei5",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "我|wo3",
+            "在|zai4",
+            "中间|zhong1 jian1",
+            "可是|ke3 shi4",
+            "住|zhu4",
+            "得|de5",
+            "最|zui4",
+            "远|yuan3"
+          ],
+          "spoken": "wo3 men5/jia1/san1/ge5/hai2 zi5 : ge1 ge5/zai4/bo2 lin2 , mei4 mei5/zai4/han4 bao3 , wo3/zai4/zhong1 jian1 , ke3 shi4/zhu4/de5/zui4/yuan3 .",
+          "de": "Wir sind drei: mein Bruder ist in Berlin, meine Schwester in Hamburg, ich bin die mittlere, wohne aber am weitesten weg.",
+          "lit": "Unsere Familie hat drei Kinder: der ältere Bruder ist in Berlin, die jüngere Schwester in Hamburg, ich bin in der Mitte, aber ich wohne am weitesten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我们家只有我一个孩子，所以外婆很想我。",
+                "words": [
+                  "我们|wo3 men5",
+                  "家|jia1",
+                  "只有|zhi3 you3",
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4",
+                  "孩子|hai2 zi5",
+                  "所以|suo3 yi3",
+                  "外婆|wai4 po2",
+                  "很|hen3",
+                  "想|xiang3",
+                  "我|wo3"
+                ],
+                "spoken": "wo3 men5/jia1/zhi2 you2/wo3/yi2/ge5/hai2 zi5 , suo2 yi3/wai4 po2/hen2/xiang2/wo3 .",
+                "de": "Ich bin das einzige Kind, darum vermisst mich Oma sehr.",
+                "why": "Lena hat einen älteren Bruder und eine jüngere Schwester."
+              },
+              {
+                "zh": "我们家三个孩子，都住在汉堡。",
+                "words": [
+                  "我们|wo3 men5",
+                  "家|jia1",
+                  "三|san1",
+                  "个|ge4",
+                  "孩子|hai2 zi5",
+                  "都|dou1",
+                  "住|zhu4",
+                  "在|zai4",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "wo3 men5/jia1/san1/ge5/hai2 zi5 , dou1/zhu4/zai4/han4 bao3 .",
+                "de": "Wir sind drei Kinder und wohnen alle in Hamburg.",
+                "why": "Lena lebt in Peking und ihr Bruder in Berlin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-12",
+          "who": "laolao",
+          "zh": "浩然是我带大的。他爸爸妈妈那时候工作忙，他天天跟着我。现在他结婚了，我真怀念那些日子。",
+          "words": [
+            "浩然|hao4 ran2",
+            "是|shi4",
+            "我|wo3",
+            "带|dai4",
+            "大|da4",
+            "的|de5",
+            "他|ta1",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "那|na4",
+            "时候|shi2 hou5",
+            "工作|gong1 zuo4",
+            "忙|mang2",
+            "他|ta1",
+            "天|tian1",
+            "天|tian1",
+            "跟|gen1",
+            "着|zhe5",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "结婚|jie2 hun1",
+            "了|le5",
+            "我|wo3",
+            "真|zhen1",
+            "怀念|huai2 nian4",
+            "那些|na4 xie1",
+            "日子|ri4 zi5"
+          ],
+          "spoken": "hao4 ran2/shi4/wo3/dai4/da4/de5 . ta1/ba4 ba5/ma1 ma5/na4/shi2 hou5/gong1 zuo4/mang2 , ta1/tian1/tian1/gen1/zhe5/wo3 . xian4 zai4/ta1/jie2 hun1/le5 , wo3/zhen1/huai2 nian4/na4 xie1/ri4 zi5 .",
+          "de": "Haoran habe ich großgezogen. Seine Eltern hatten damals viel zu tun, er war jeden Tag bei mir. Jetzt ist er verheiratet, und ich denke wehmütig an diese Zeit zurück.",
+          "lit": "Haoran ist von mir großgezogen. Sein Papa und seine Mama waren damals mit der Arbeit beschäftigt, er folgte mir jeden Tag. Jetzt hat er geheiratet, ich vermisse jene Tage wirklich."
+        },
+        {
+          "id": "h6-cv26-13",
+          "who": "laolao",
+          "zh": "他小时候特别调皮，一时要这个，一时要那个，我在院子里追着他跑。",
+          "words": [
+            "他|ta1",
+            "小时候|xiao3 shi2 hou5",
+            "特别|te4 bie2",
+            "调皮|tiao2 pi2",
+            "一时|yi4 shi2",
+            "要|yao4",
+            "这个|zhe4 ge5",
+            "一时|yi4 shi2",
+            "要|yao4",
+            "那个|na4 ge5",
+            "我|wo3",
+            "在|zai4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "追|zhui1",
+            "着|zhe5",
+            "他|ta1",
+            "跑|pao3"
+          ],
+          "spoken": "ta1/xiao3 shi2 hou5/te4 bie2/tiao2 pi2 , yi4 shi2/yao4/zhe4 ge5 , yi4 shi2/yao4/na4 ge5 , wo3/zai4/yuan4 zi5/li5/zhui1/zhe5/ta1/pao3 .",
+          "de": "Als Kind war er furchtbar frech, mal wollte er dies, mal das, und ich bin ihm im Hof hinterhergelaufen.",
+          "lit": "Als er klein war, war er besonders frech, mal wollte er dies, mal wollte er das, ich bin im Hof ihm nachgelaufen."
+        },
+        {
+          "id": "h6-cv26-14",
+          "who": "lena",
+          "zh": "外婆笑了。她说我小时候也一样，在她的院子里跑来跑去，把花都踩坏了。",
+          "words": [
+            "外婆|wai4 po2",
+            "笑|xiao4",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "也|ye3",
+            "一样|yi2 yang4",
+            "在|zai4",
+            "她|ta1",
+            "的|de5",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "跑|pao3",
+            "来|lai2",
+            "跑|pao3",
+            "去|qu4",
+            "把|ba3",
+            "花|hua1",
+            "都|dou1",
+            "踩|cai3",
+            "坏|huai4",
+            "了|le5"
+          ],
+          "spoken": "wai4 po2/xiao4/le5 . ta1/shuo1/wo2/xiao3 shi2 hou5/ye3/yi2 yang4 , zai4/ta1/de5/yuan4 zi5/li5/pao3/lai2/pao3/qu4 , ba3/hua1/dou1/cai3/huai4/le5 .",
+          "de": "Oma lacht. Sie sagt, ich sei als Kind genauso gewesen, sei in ihrem Garten herumgerannt und habe alle Blumen zertrampelt.",
+          "lit": "Oma hat gelacht. Sie sagt, als ich klein war, war es auch genauso, in ihrem Hof rannte ich hin und her und habe die Blumen alle kaputtgetreten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "外婆说，我小时候很安静，一天不说话。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "说|shuo1",
+                  "我|wo3",
+                  "小时候|xiao3 shi2 hou5",
+                  "很|hen3",
+                  "安静|an1 jing4",
+                  "一|yi1",
+                  "天|tian1",
+                  "不|bu4",
+                  "说话|shuo1 hua4"
+                ],
+                "spoken": "wai4 po2/shuo1 , wo2/xiao3 shi2 hou5/hen3/an1 jing4 , yi4/tian1/bu4/shuo1 hua4 .",
+                "de": "Oma sagt, ich sei als Kind sehr still gewesen und hätte den ganzen Tag nichts gesagt.",
+                "why": "Oma lacht, weil Lena genauso wild war wie Haoran."
+              },
+              {
+                "zh": "外婆说，浩然应该去汉堡种花。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "说|shuo1",
+                  "浩然|hao4 ran2",
+                  "应该|ying1 gai1",
+                  "去|qu4",
+                  "汉堡|han4 bao3",
+                  "种|zhong4",
+                  "花|hua1"
+                ],
+                "spoken": "wai4 po2/shuo1 , hao4 ran2/ying1 gai1/qu4/han4 bao3/zhong4/hua1 .",
+                "de": "Oma sagt, Haoran solle in Hamburg Blumen pflanzen.",
+                "why": "Oma vergleicht Lena mit dem kleinen Haoran."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-15",
+          "who": "laolao",
+          "zh": "那你外婆的院子里种了什么花？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "外婆|wai4 po2",
+            "的|de5",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "种|zhong4",
+            "了|le5",
+            "什么|shen2 me5",
+            "花|hua1"
+          ],
+          "spoken": "na4/ni3/wai4 po2/de5/yuan4 zi5/li5/zhong4/le5/shen2 me5/hua1 ?",
+          "de": "Und was für Blumen wachsen im Garten deiner Oma?",
+          "lit": "Dann, was für Blumen sind im Hof deiner Oma gepflanzt?"
+        },
+        {
+          "id": "h6-cv26-16",
+          "who": "lena",
+          "zh": "有很多玫瑰，还有一棵苹果树，是外公种的。",
+          "words": [
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "玫瑰|mei2 gui5",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "棵|ke1",
+            "苹果|ping2 guo3",
+            "树|shu4",
+            "是|shi4",
+            "外公|wai4 gong1",
+            "种|zhong4",
+            "的|de5"
+          ],
+          "spoken": "you2/hen3/duo1/mei2 gui5 , hai2/you3/yi4/ke1/ping2 guo3/shu4 , shi4/wai4 gong1/zhong4/de5 .",
+          "de": "Viele Rosen und ein Apfelbaum, den Opa gepflanzt hat.",
+          "lit": "Es gibt viele Rosen und noch einen Apfelbaum, den hat Opa gepflanzt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她的院子里也全是菊花。",
+                "words": [
+                  "她|ta1",
+                  "的|de5",
+                  "院子|yuan4 zi5",
+                  "里|li3",
+                  "也|ye3",
+                  "全|quan2",
+                  "是|shi4",
+                  "菊花|ju2 hua1"
+                ],
+                "spoken": "ta1/de5/yuan4 zi5/li5/ye3/quan2/shi4/ju2 hua1 .",
+                "de": "In ihrem Garten stehen auch lauter Chrysanthemen.",
+                "why": "Bei Oma wachsen Rosen und Opas Apfelbaum."
+              },
+              {
+                "zh": "她没有院子，住在很高的楼上。",
+                "words": [
+                  "她|ta1",
+                  "没有|mei2 you3",
+                  "院子|yuan4 zi5",
+                  "住|zhu4",
+                  "在|zai4",
+                  "很|hen3",
+                  "高|gao1",
+                  "的|de5",
+                  "楼|lou2",
+                  "上|shang4"
+                ],
+                "spoken": "ta1/mei2 you3/yuan4 zi5 , zhu4/zai4/hen3/gao1/de5/lou2/shang5 .",
+                "de": "Sie hat keinen Garten und wohnt oben in einem Hochhaus.",
+                "why": "Oma wohnt in einem alten Haus am Stadtrand mit Garten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-17",
+          "who": "laolao",
+          "zh": "我还是喜欢菊花。别的花都没了，它才开，跟我们这些老人一样。",
+          "words": [
+            "我|wo3",
+            "还是|hai2 shi5",
+            "喜欢|xi3 huan5",
+            "菊花|ju2 hua1",
+            "别的|bie2 de5",
+            "花|hua1",
+            "都|dou1",
+            "没|mei2",
+            "了|le5",
+            "它|ta1",
+            "才|cai2",
+            "开|kai1",
+            "跟|gen1",
+            "我们|wo3 men5",
+            "这些|zhe4 xie1",
+            "老人|lao3 ren2",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "wo3/hai2 shi5/xi3 huan5/ju2 hua1 . bie2 de5/hua1/dou1/mei2/le5 , ta1/cai2/kai1 , gen1/wo3 men5/zhe4 xie1/lao3 ren2/yi2 yang4 .",
+          "de": "Ich mag trotzdem Chrysanthemen am liebsten. Wenn alle anderen Blumen vorbei sind, blühen sie erst, genau wie wir Alten.",
+          "lit": "Ich mag doch die Chrysanthemen. Andere Blumen sind alle weg, erst dann blüht sie, gleich wie wir alten Leute."
+        },
+        {
+          "id": "h6-cv26-18",
+          "who": "lena",
+          "zh": "外婆说您说得对。她还说，现在让人心疼的是年轻人，天天熬夜，睡得太少。",
+          "words": [
+            "外婆|wai4 po2",
+            "说|shuo1",
+            "您|nin2",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "她|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "现在|xian4 zai4",
+            "让|rang4",
+            "人|ren2",
+            "心疼|xin1 teng2",
+            "的|de5",
+            "是|shi4",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "天|tian1",
+            "天|tian1",
+            "熬夜|ao2 ye4",
+            "睡|shui4",
+            "得|de5",
+            "太|tai4",
+            "少|shao3"
+          ],
+          "spoken": "wai4 po2/shuo1/nin2/shuo1/de5/dui4 . ta1/hai2/shuo1 , xian4 zai4/rang4/ren2/xin1 teng2/de5/shi4/nian2 qing1/ren2 , tian1/tian1/ao2 ye4 , shui4/de5/tai4/shao3 .",
+          "de": "Oma gibt ihr recht. Sie sagt außerdem, um die jungen Leute müsse man sich heute Sorgen machen: Sie bleiben jede Nacht lange auf und schlafen viel zu wenig.",
+          "lit": "Oma sagt, Sie sprechen richtig. Sie sagt noch, wer einem heute wehtut, sind die jungen Leute, jeden Tag bleiben sie lange auf, sie schlafen zu wenig.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "外婆说，年轻人睡得太多了。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "说|shuo1",
+                  "年轻|nian2 qing1",
+                  "人|ren2",
+                  "睡|shui4",
+                  "得|de5",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5"
+                ],
+                "spoken": "wai4 po2/shuo1 , nian2 qing1/ren2/shui4/de5/tai4/duo1/le5 .",
+                "de": "Oma sagt, die jungen Leute schlafen viel zu viel.",
+                "why": "Beide Großmütter sorgen sich, dass die Jungen zu wenig schlafen."
+              },
+              {
+                "zh": "外婆说，她自己每天只睡两个小时。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "说|shuo1",
+                  "她|ta1",
+                  "自己|zi4 ji3",
+                  "每|mei3",
+                  "天|tian1",
+                  "只|zhi3",
+                  "睡|shui4",
+                  "两|liang3",
+                  "个|ge4",
+                  "小时|xiao3 shi2"
+                ],
+                "spoken": "wai4 po2/shuo1 , ta1/zi4 ji2/mei3/tian1/zhi3/shui4/liang3/ge5/xiao3 shi2 .",
+                "de": "Oma sagt, sie selbst schlafe nur zwei Stunden am Tag.",
+                "why": "Es geht um die jungen Leute, nicht um Oma."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-19",
+          "who": "laolao",
+          "zh": "对！浩然一大早就去店里，晚上十一点还不睡，晓雨也一样。",
+          "words": [
+            "对|dui4",
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "大|da4",
+            "早|zao3",
+            "就|jiu4",
+            "去|qu4",
+            "店|dian4",
+            "里|li3",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "一|yi1",
+            "点|dian3",
+            "还|hai2",
+            "不|bu4",
+            "睡|shui4",
+            "晓雨|xiao3 yu3",
+            "也|ye3",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "dui4 ! hao4 ran2/yi2/da4/zao3/jiu4/qu4/dian4/li5 , wan3 shang5/shi2/yi1/dian3/hai2/bu2/shui4 , xiao2 yu2/ye3/yi2 yang4 .",
+          "de": "Genau! Haoran geht in aller Frühe in den Laden und ist abends um elf noch nicht im Bett, Xiaoyu auch.",
+          "lit": "Richtig! Haoran geht schon ganz früh in den Laden, abends um elf schläft er noch nicht, Xiaoyu ist auch genauso."
+        },
+        {
+          "id": "h6-cv26-20",
+          "who": "laolao",
+          "zh": "你也是。你明明累了一天，还坐在这儿给我们翻译。",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "是|shi4",
+            "你|ni3",
+            "明明|ming2 ming2",
+            "累|lei4",
+            "了|le5",
+            "一|yi1",
+            "天|tian1",
+            "还|hai2",
+            "坐|zuo4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "给|gei3",
+            "我们|wo3 men5",
+            "翻译|fan1 yi4"
+          ],
+          "spoken": "ni2/ye3/shi4 . ni3/ming2 ming2/lei4/le5/yi4/tian1 , hai2/zuo4/zai4/zhe4 r5/gei2/wo3 men5/fan1 yi4 .",
+          "de": "Du auch. Du bist doch den ganzen Tag schon müde und sitzt immer noch hier und übersetzt für uns.",
+          "lit": "Du auch. Du bist eindeutig einen Tag lang müde geworden und sitzt noch hier und übersetzt für uns."
+        },
+        {
+          "id": "h6-cv26-21",
+          "who": "lena",
+          "zh": "我不累，听你们聊天很有意思。",
+          "words": [
+            "我|wo3",
+            "不|bu4",
+            "累|lei4",
+            "听|ting1",
+            "你们|ni3 men5",
+            "聊|liao2",
+            "天|tian1",
+            "很|hen3",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "wo3/bu2/lei4 , ting1/ni3 men5/liao2/tian1/hen2/you3 yi4 si5 .",
+          "de": "Ich bin nicht müde, es ist sehr spannend, euch zuzuhören.",
+          "lit": "Ich bin nicht müde, euch beim Plaudern zuzuhören ist sehr interessant.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，我累死了，你们别说了。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "累|lei4",
+                  "死|si3",
+                  "了|le5",
+                  "你们|ni3 men5",
+                  "别|bie2",
+                  "说|shuo1",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , wo3/lei4/si3/le5 , ni3 men5/bie2/shuo1/le5 .",
+                "de": "Ja, ich bin todmüde, hört auf zu reden.",
+                "why": "Lena ist höflich und hört den beiden gern zu."
+              },
+              {
+                "zh": "我不累，因为我下午睡了五个小时。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "累|lei4",
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "下午|xia4 wu3",
+                  "睡|shui4",
+                  "了|le5",
+                  "五|wu3",
+                  "个|ge4",
+                  "小时|xiao3 shi2"
+                ],
+                "spoken": "wo3/bu2/lei4 , yin1 wei4/wo3/xia4 wu3/shui4/le5/wu3/ge5/xiao3 shi2 .",
+                "de": "Ich bin nicht müde, weil ich nachmittags fünf Stunden geschlafen habe.",
+                "why": "Lena war den ganzen Tag beim Fest dabei."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-22",
+          "who": "laolao",
+          "zh": "快去睡吧。我跟你外婆，不用翻译也能聊。",
+          "words": [
+            "快|kuai4",
+            "去|qu4",
+            "睡|shui4",
+            "吧|ba5",
+            "我|wo3",
+            "跟|gen1",
+            "你|ni3",
+            "外婆|wai4 po2",
+            "不用|bu2 yong4",
+            "翻译|fan1 yi4",
+            "也|ye3",
+            "能|neng2",
+            "聊|liao2"
+          ],
+          "spoken": "kuai4/qu4/shui4/ba5 . wo3/gen1/ni3/wai4 po2 , bu2 yong4/fan1 yi4/ye3/neng2/liao2 .",
+          "de": "Geh schnell schlafen. Deine Oma und ich können uns auch ohne Übersetzung unterhalten.",
+          "lit": "Geh schnell schlafen. Ich und deine Oma, auch ohne Übersetzen können wir plaudern."
+        },
+        {
+          "id": "h6-cv26-23",
+          "who": "lena",
+          "zh": "外婆刚才说的跟您一模一样：让我快去睡觉。看来你们真的不需要我了。",
+          "words": [
+            "外婆|wai4 po2",
+            "刚才|gang1 cai2",
+            "说|shuo1",
+            "的|de5",
+            "跟|gen1",
+            "您|nin2",
+            "一模一样|yi4 mu2 yi2 yang4",
+            "让|rang4",
+            "我|wo3",
+            "快|kuai4",
+            "去|qu4",
+            "睡觉|shui4 jiao4",
+            "看来|kan4 lai2",
+            "你们|ni3 men5",
+            "真|zhen1",
+            "的|de5",
+            "不|bu4",
+            "需要|xu1 yao4",
+            "我|wo3",
+            "了|le5"
+          ],
+          "spoken": "wai4 po2/gang1 cai2/shuo1/de5/gen1/nin2/yi4 mu2 yi2 yang4 : rang4/wo3/kuai4/qu4/shui4 jiao4 . kan4 lai2/ni3 men5/zhen1/de5/bu4/xu1 yao4/wo3/le5 .",
+          "de": "Oma hat gerade genau dasselbe gesagt wie Sie: Ich soll schnell schlafen gehen. Ihr braucht mich wohl wirklich nicht mehr.",
+          "lit": "Was Oma eben gesagt hat, ist mit Ihnen völlig gleich: Lass mich schnell schlafen gehen. Es sieht so aus, ihr braucht mich wirklich nicht mehr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "外婆刚才说，她想一个人回家。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "刚才|gang1 cai2",
+                  "说|shuo1",
+                  "她|ta1",
+                  "想|xiang3",
+                  "一|yi1",
+                  "个人|ge4 ren2",
+                  "回|hui2",
+                  "家|jia1"
+                ],
+                "spoken": "wai4 po2/gang1 cai2/shuo1 , ta1/xiang3/yi2/ge4 ren2/hui2/jia1 .",
+                "de": "Oma hat eben gesagt, sie wolle allein nach Hause.",
+                "why": "Oma sagt dasselbe wie Laolao: Lena soll schlafen gehen."
+              },
+              {
+                "zh": "外婆刚才说，她们明天不想见面了。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "刚才|gang1 cai2",
+                  "说|shuo1",
+                  "她们|ta1 men5",
+                  "明天|ming2 tian1",
+                  "不|bu4",
+                  "想|xiang3",
+                  "见面|jian4 mian4",
+                  "了|le5"
+                ],
+                "spoken": "wai4 po2/gang1 cai2/shuo1 , ta1 men5/ming2 tian1/bu4/xiang3/jian4 mian4/le5 .",
+                "de": "Oma hat eben gesagt, sie wollten sich morgen nicht mehr sehen.",
+                "why": "Die beiden verstehen sich gut und wollen weiterreden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv26-24",
+          "who": "laolao",
+          "zh": "需要！明天早上，你还得陪她去看牙呢。",
+          "words": [
+            "需要|xu1 yao4",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "你|ni3",
+            "还|hai2",
+            "得|dei3",
+            "陪|pei2",
+            "她|ta1",
+            "去|qu4",
+            "看|kan4",
+            "牙|ya2",
+            "呢|ne5"
+          ],
+          "spoken": "xu1 yao4 ! ming2 tian1/zao3 shang5 , ni3/hai2/dei3/pei2/ta1/qu4/kan4/ya2/ne5 .",
+          "de": "Doch, brauchen wir! Morgen früh musst du sie noch zum Zahnarzt begleiten.",
+          "lit": "Brauchen! Morgen früh musst du sie noch begleiten, den Zahn ansehen zu lassen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum macht sich Laolao Vorwürfe?",
+          "options": [
+            "Sie hat zu harte Mondkuchen gekauft.",
+            "Sie hat Oma nicht vom Flughafen abgeholt.",
+            "Sie hat das Essen zu scharf gekocht."
+          ],
+          "answer": 0,
+          "at": "h6-cv26-01"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv26-04",
+          "at": "h6-cv26-05",
+          "q": {
+            "id": "h6-cv26-q1",
+            "zh": "外婆和姥姥年轻的时候是做什么的？",
+            "words": [
+              "外婆|wai4 po2",
+              "和|he2",
+              "姥姥|lao3 lao5",
+              "年轻|nian2 qing1",
+              "的|de5",
+              "时候|shi2 hou5",
+              "是|shi4",
+              "做|zuo4",
+              "什么|shen2 me5",
+              "的|de5"
+            ],
+            "spoken": "wai4 po2/he2/lao3 lao5/nian2 qing1/de5/shi2 hou5/shi4/zuo4/shen2 me5/de5 ?",
+            "de": "Was haben Oma und Laolao gemacht, als sie jung waren?"
+          },
+          "options": [
+            {
+              "id": "h6-cv26-q1a",
+              "zh": "外婆在面包店工作，姥姥在工厂工作。",
+              "words": [
+                "外婆|wai4 po2",
+                "在|zai4",
+                "面包|mian4 bao1",
+                "店|dian4",
+                "工作|gong1 zuo4",
+                "姥姥|lao3 lao5",
+                "在|zai4",
+                "工厂|gong1 chang3",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "wai4 po2/zai4/mian4 bao1/dian4/gong1 zuo4 , lao3 lao5/zai4/gong1 chang3/gong1 zuo4 .",
+              "de": "Oma hat in einer Bäckerei gearbeitet, Laolao in einer Fabrik."
+            },
+            {
+              "id": "h6-cv26-q1b",
+              "zh": "她们都在船上工作。",
+              "words": [
+                "她们|ta1 men5",
+                "都|dou1",
+                "在|zai4",
+                "船|chuan2",
+                "上|shang4",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "ta1 men5/dou1/zai4/chuan2/shang4/gong1 zuo4 .",
+              "de": "Beide haben auf Schiffen gearbeitet."
+            },
+            {
+              "id": "h6-cv26-q1c",
+              "zh": "外婆在工厂工作，姥姥是老师。",
+              "words": [
+                "外婆|wai4 po2",
+                "在|zai4",
+                "工厂|gong1 chang3",
+                "工作|gong1 zuo4",
+                "姥姥|lao3 lao5",
+                "是|shi4",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "wai4 po2/zai4/gong1 chang3/gong1 zuo4 , lao3 lao5/shi4/lao3 shi1 .",
+              "de": "Oma hat in einer Fabrik gearbeitet, Laolao war Lehrerin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv26-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv26-06",
+          "at": "h6-cv26-08",
+          "q": {
+            "id": "h6-cv26-q2",
+            "zh": "她们这一代人为什么舍不得扔东西？",
+            "words": [
+              "她们|ta1 men5",
+              "这|zhe4",
+              "一代|yi2 dai4",
+              "人为|ren2 wei2",
+              "什么|shen2 me5",
+              "舍不得|she3 bu5 de5",
+              "扔|reng1",
+              "东西|dong1 xi5"
+            ],
+            "spoken": "ta1 men5/zhe4/yi2 dai4/ren2 wei2/shen2 me5/she3 bu5 de5/reng1/dong1 xi5 ?",
+            "de": "Warum bringt es diese Generation nicht übers Herz, Dinge wegzuwerfen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv26-q2a",
+              "zh": "因为年轻的时候东西很少，常常吃不饱。",
+              "words": [
+                "因为|yin1 wei4",
+                "年轻|nian2 qing1",
+                "的|de5",
+                "时候|shi2 hou5",
+                "东西|dong1 xi5",
+                "很|hen3",
+                "少|shao3",
+                "常常|chang2 chang2",
+                "吃|chi1",
+                "不|bu4",
+                "饱|bao3"
+              ],
+              "spoken": "yin1 wei4/nian2 qing1/de5/shi2 hou5/dong1 xi5/hen2/shao3 , chang2 chang2/chi1/bu4/bao3 .",
+              "de": "Weil es in ihrer Jugend wenig gab und sie oft nicht satt wurden."
+            },
+            {
+              "id": "h6-cv26-q2b",
+              "zh": "因为她们不知道怎么扔。",
+              "words": [
+                "因为|yin1 wei4",
+                "她们|ta1 men5",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "怎么|zen3 me5",
+                "扔|reng1"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/bu4/zhi1 dao4/zen3 me5/reng1 .",
+              "de": "Weil sie nicht wissen, wie man etwas wegwirft."
+            },
+            {
+              "id": "h6-cv26-q2c",
+              "zh": "因为新东西太贵了。",
+              "words": [
+                "因为|yin1 wei4",
+                "新|xin1",
+                "东西|dong1 xi5",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/xin1/dong1 xi5/tai4/gui4/le5 .",
+              "de": "Weil neue Sachen zu teuer sind."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv26-10",
+          "gap": 9,
+          "wrong": [
+            "口腔|kou3 qiang1",
+            "往年|wang3 nian2"
+          ]
+        },
+        {
+          "q": "Wo wohnen Lenas Geschwister?",
+          "options": [
+            "Der Bruder in Berlin, die Schwester in Hamburg.",
+            "Beide in Peking.",
+            "Beide in Berlin."
+          ],
+          "answer": 0,
+          "at": "h6-cv26-11"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv26-12",
+          "at": "h6-cv26-13",
+          "q": {
+            "id": "h6-cv26-q3",
+            "zh": "浩然小时候是谁带大的？他是什么样的孩子？",
+            "words": [
+              "浩然|hao4 ran2",
+              "小时候|xiao3 shi2 hou5",
+              "是|shi4",
+              "谁|shei2",
+              "带|dai4",
+              "大|da4",
+              "的|de5",
+              "他|ta1",
+              "是|shi4",
+              "什么|shen2 me5",
+              "样|yang4",
+              "的|de5",
+              "孩子|hai2 zi5"
+            ],
+            "spoken": "hao4 ran2/xiao3 shi2 hou5/shi4/shei2/dai4/da4/de5 ? ta1/shi4/shen2 me5/yang4/de5/hai2 zi5 ?",
+            "de": "Wer hat Haoran großgezogen, und was für ein Kind war er?"
+          },
+          "options": [
+            {
+              "id": "h6-cv26-q3a",
+              "zh": "姥姥带大的，他特别调皮。",
+              "words": [
+                "姥姥|lao3 lao5",
+                "带|dai4",
+                "大|da4",
+                "的|de5",
+                "他|ta1",
+                "特别|te4 bie2",
+                "调皮|tiao2 pi2"
+              ],
+              "spoken": "lao3 lao5/dai4/da4/de5 , ta1/te4 bie2/tiao2 pi2 .",
+              "de": "Laolao hat ihn großgezogen, er war sehr frech."
+            },
+            {
+              "id": "h6-cv26-q3b",
+              "zh": "他爸爸带大的，他很安静。",
+              "words": [
+                "他|ta1",
+                "爸爸|ba4 ba5",
+                "带|dai4",
+                "大|da4",
+                "的|de5",
+                "他|ta1",
+                "很|hen3",
+                "安静|an1 jing4"
+              ],
+              "spoken": "ta1/ba4 ba5/dai4/da4/de5 , ta1/hen3/an1 jing4 .",
+              "de": "Sein Vater hat ihn großgezogen, er war sehr still."
+            },
+            {
+              "id": "h6-cv26-q3c",
+              "zh": "丽娜的外婆带大的，他喜欢种花。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "外婆|wai4 po2",
+                "带|dai4",
+                "大|da4",
+                "的|de5",
+                "他|ta1",
+                "喜欢|xi3 huan5",
+                "种|zhong4",
+                "花|hua1"
+              ],
+              "spoken": "li4 na4/de5/wai4 po2/dai4/da4/de5 , ta1/xi3 huan5/zhong4/hua1 .",
+              "de": "Lenas Oma hat ihn großgezogen, er pflanzte gern Blumen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv26-14",
+            "h6-cv26-16",
+            "h6-cv26-17"
+          ]
+        },
+        {
+          "q": "Warum mag Laolao Chrysanthemen am liebsten?",
+          "options": [
+            "Sie blühen erst, wenn die anderen Blumen vorbei sind, wie die Alten.",
+            "Sie duften am stärksten.",
+            "Haoran hat sie ihr geschenkt."
+          ],
+          "answer": 0,
+          "at": "h6-cv26-17"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv26-18",
+          "at": "h6-cv26-19",
+          "q": {
+            "id": "h6-cv26-q4",
+            "zh": "两个老人觉得现在的年轻人怎么样？",
+            "words": [
+              "两|liang3",
+              "个|ge4",
+              "老人|lao3 ren2",
+              "觉得|jue2 de5",
+              "现在|xian4 zai4",
+              "的|de5",
+              "年轻|nian2 qing1",
+              "人|ren2",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "liang3/ge5/lao3 ren2/jue2 de5/xian4 zai4/de5/nian2 qing1/ren2/zen3 me5 yang4 ?",
+            "de": "Was denken die beiden über die jungen Leute von heute?"
+          },
+          "options": [
+            {
+              "id": "h6-cv26-q4a",
+              "zh": "他们天天熬夜，睡得太少。",
+              "words": [
+                "他们|ta1 men5",
+                "天|tian1",
+                "天|tian1",
+                "熬夜|ao2 ye4",
+                "睡|shui4",
+                "得|de5",
+                "太|tai4",
+                "少|shao3"
+              ],
+              "spoken": "ta1 men5/tian1/tian1/ao2 ye4 , shui4/de5/tai4/shao3 .",
+              "de": "Sie bleiben jede Nacht lange auf und schlafen zu wenig."
+            },
+            {
+              "id": "h6-cv26-q4b",
+              "zh": "他们吃得太多。",
+              "words": [
+                "他们|ta1 men5",
+                "吃|chi1",
+                "得|de5",
+                "太|tai4",
+                "多|duo1"
+              ],
+              "spoken": "ta1 men5/chi1/de5/tai4/duo1 .",
+              "de": "Sie essen zu viel."
+            },
+            {
+              "id": "h6-cv26-q4c",
+              "zh": "他们不愿意工作。",
+              "words": [
+                "他们|ta1 men5",
+                "不|bu4",
+                "愿意|yuan4 yi4",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "ta1 men5/bu2/yuan4 yi4/gong1 zuo4 .",
+              "de": "Sie wollen nicht arbeiten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "青春|qing1 chun1",
+            "菊花|ju2 hua1",
+            "盼望|pan4 wang4",
+            "怀念|huai2 nian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
