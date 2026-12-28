@@ -38187,6 +38187,1284 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-pc29",
+      "title": "Zwei Läden, ein Rezept",
+      "scene": "Vier Tage vor der Eröffnung erzählt Haoran im Podcast von der Filiale; Xinyi hört in Hamburg zu.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc29-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡，我在汉堡，这里现在是中午一点。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "这里|zhe4 li3",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "中午|zhong1 wu3",
+            "一|yi1",
+            "点|dian3"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 , wo3/zai4/han4 bao3 , zhe4 li5/xian4 zai4/shi4/zhong1 wu3/yi1/dian3 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi, ich bin in Hamburg, hier ist es gerade ein Uhr mittags.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi, ich bin in Hamburg, hier ist es jetzt mittags ein Uhr."
+        },
+        {
+          "id": "h6-pc29-02",
+          "who": "haoran",
+          "zh": "我是浩然，我在北京，这边已经是晚上八点了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "这边|zhe4 bian1",
+            "已经|yi3 jing1",
+            "是|shi4",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 , wo3/zai4/bei3 jing1 , zhe4 bian1/yi3 jing1/shi4/wan3 shang5/ba1/dian3/le5 .",
+          "de": "Ich bin Haoran, ich bin in Peking, hier ist es schon acht Uhr abends.",
+          "lit": "Ich bin Haoran, ich bin in Peking, hier ist es schon abends acht Uhr."
+        },
+        {
+          "id": "h6-pc29-03",
+          "who": "xinyi",
+          "zh": "自从换了时间，我们差七个小时。我吃午饭的时候，你都快睡觉了。",
+          "words": [
+            "自从|zi4 cong2",
+            "换|huan4",
+            "了|le5",
+            "时间|shi2 jian1",
+            "我们|wo3 men5",
+            "差|cha4",
+            "七|qi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "我|wo3",
+            "吃|chi1",
+            "午饭|wu3 fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "你|ni3",
+            "都|dou1",
+            "快|kuai4",
+            "睡觉|shui4 jiao4",
+            "了|le5"
+          ],
+          "spoken": "zi4 cong2/huan4/le5/shi2 jian1 , wo3 men5/cha4/qi1/ge5/xiao3 shi2 . wo3/chi1/wu3 fan4/de5/shi2 hou5 , ni3/dou1/kuai4/shui4 jiao4/le5 .",
+          "de": "Seit der Zeitumstellung sind es sieben Stunden Unterschied. Wenn ich zu Mittag esse, gehst du schon fast schlafen.",
+          "lit": "Seit die Zeit gewechselt hat, unterscheiden wir uns um sieben Stunden. Wenn ich zu Mittag esse, schläfst du schon fast."
+        },
+        {
+          "id": "h6-pc29-04",
+          "who": "haoran",
+          "zh": "今天我有一个大消息：下个星期三，窗台包子的分店就要开业了！",
+          "words": [
+            "今天|jin1 tian1",
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "消息|xiao1 xi5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "的|de5",
+            "分店|fen1 dian4",
+            "就|jiu4",
+            "要|yao4",
+            "开业|kai1 ye4",
+            "了|le5"
+          ],
+          "spoken": "jin1 tian1/wo2/you3/yi2/ge5/da4/xiao1 xi5 : xia4/ge5/xing1 qi1/san1 , chuang1 tai2/bao1 zi5/de5/fen1 dian4/jiu4/yao4/kai1 ye4/le5 !",
+          "de": "Heute habe ich eine große Neuigkeit: Nächsten Mittwoch eröffnet die Filiale von Chuangtai Baozi!",
+          "lit": "Heute habe ich eine große Nachricht: Nächsten Mittwoch wird die Filiale von Chuangtai Baozi eröffnen!"
+        },
+        {
+          "id": "h6-pc29-05",
+          "who": "xinyi",
+          "zh": "真的？我走的时候，还没听你说过这件事。为什么要开第二家？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "我|wo3",
+            "走|zou3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "还|hai2",
+            "没|mei2",
+            "听|ting1",
+            "你|ni3",
+            "说|shuo1",
+            "过|guo5",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "为什么|wei4 shen2 me5",
+            "要|yao4",
+            "开|kai1",
+            "第|di4",
+            "二|er4",
+            "家|jia1"
+          ],
+          "spoken": "zhen1/de5 ? wo2/zou3/de5/shi2 hou5 , hai2/mei2/ting1/ni3/shuo1/guo5/zhe4/jian4/shi4 . wei4 shen2 me5/yao4/kai1/di4/er4/jia1 ?",
+          "de": "Wirklich? Als ich abgeflogen bin, hast du davon noch nichts gesagt. Warum ein zweiter Laden?",
+          "lit": "Wirklich? Als ich gegangen bin, habe ich dich über diese Sache noch nicht reden hören. Warum muss man einen zweiten eröffnen?"
+        },
+        {
+          "id": "h6-pc29-06",
+          "who": "haoran",
+          "zh": "由于老店每天早上都排着很长的队，很多客人等不了就走了。此外，新店在晓雨的银行对面，周边有很多公司。",
+          "words": [
+            "由于|you2 yu2",
+            "老|lao3",
+            "店|dian4",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "排|pai2",
+            "着|zhe5",
+            "很|hen3",
+            "长|chang2",
+            "的|de5",
+            "队|dui4",
+            "很|hen3",
+            "多|duo1",
+            "客人|ke4 ren2",
+            "等|deng3",
+            "不|bu4",
+            "了|liao3",
+            "就|jiu4",
+            "走|zou3",
+            "了|le5",
+            "此外|ci3 wai4",
+            "新|xin1",
+            "店|dian4",
+            "在|zai4",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "银行|yin2 hang2",
+            "对面|dui4 mian4",
+            "周边|zhou1 bian1",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "公司|gong1 si1"
+          ],
+          "spoken": "you2 yu2/lao3/dian4/mei3/tian1/zao3 shang5/dou1/pai2/zhe5/hen3/chang2/de5/dui4 , hen3/duo1/ke4 ren2/deng3/bu4/liao3/jiu4/zou3/le5 . ci3 wai4 , xin1/dian4/zai4/xiao2 yu3/de5/yin2 hang2/dui4 mian4 , zhou1 bian1/you2/hen3/duo1/gong1 si1 .",
+          "de": "Weil vor dem alten Laden jeden Morgen eine lange Schlange steht, gehen viele Kunden, ohne zu warten. Außerdem liegt der neue Laden gegenüber von Xiaoyus Bank, und drumherum gibt es viele Firmen.",
+          "lit": "Weil am alten Laden jeden Morgen eine sehr lange Schlange steht, können viele Kunden nicht warten und gehen. Außerdem ist der neue Laden gegenüber von Xiaoyus Bank, in der Umgebung gibt es viele Firmen."
+        },
+        {
+          "id": "h6-pc29-07",
+          "who": "xinyi",
+          "zh": "那钱呢？开一家店要花很多钱。",
+          "words": [
+            "那|na4",
+            "钱|qian2",
+            "呢|ne5",
+            "开|kai1",
+            "一|yi1",
+            "家|jia1",
+            "店|dian4",
+            "要|yao4",
+            "花|hua1",
+            "很|hen3",
+            "多|duo1",
+            "钱|qian2"
+          ],
+          "spoken": "na4/qian2/ne5 ? kai1/yi4/jia1/dian4/yao4/hua1/hen3/duo1/qian2 .",
+          "de": "Und das Geld? Ein Laden kostet ja eine Menge.",
+          "lit": "Und das Geld? Einen Laden eröffnen kostet viel Geld."
+        },
+        {
+          "id": "h6-pc29-08",
+          "who": "haoran",
+          "zh": "这个要问晓雨。她用了一个周末，把到年底为止的支出一项一项都算了出来，精确到每一块钱。",
+          "words": [
+            "这个|zhe4 ge5",
+            "要|yao4",
+            "问|wen4",
+            "晓雨|xiao3 yu3",
+            "她|ta1",
+            "用|yong4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "周末|zhou1 mo4",
+            "把|ba3",
+            "到|dao4",
+            "年底|nian2 di3",
+            "为止|wei2 zhi3",
+            "的|de5",
+            "支出|zhi1 chu1",
+            "一|yi1",
+            "项|xiang4",
+            "一|yi1",
+            "项|xiang4",
+            "都|dou1",
+            "算了|suan4 le5",
+            "出来|chu1 lai2",
+            "精确|jing1 que4",
+            "到|dao4",
+            "每|mei3",
+            "一|yi1",
+            "块|kuai4",
+            "钱|qian2"
+          ],
+          "spoken": "zhe4 ge5/yao4/wen4/xiao2 yu3 . ta1/yong4/le5/yi2/ge5/zhou1 mo4 , ba3/dao4/nian2 di3/wei2 zhi3/de5/zhi1 chu1/yi2/xiang4/yi2/xiang4/dou1/suan4 le5/chu1 lai5 , jing1 que4/dao4/mei3/yi2/kuai4/qian2 .",
+          "de": "Da musst du Xiaoyu fragen. Sie hat ein Wochenende lang alle Ausgaben bis Jahresende Posten für Posten durchgerechnet, auf den Yuan genau.",
+          "lit": "Das muss man Xiaoyu fragen. Sie hat ein Wochenende gebraucht und die Ausgaben bis zum Jahresende Posten für Posten ausgerechnet, genau bis auf jeden Yuan."
+        },
+        {
+          "id": "h6-pc29-09",
+          "who": "xinyi",
+          "zh": "我就知道！你们家的钱，还是晓雨管。",
+          "words": [
+            "我|wo3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "你们|ni3 men5",
+            "家|jia1",
+            "的|de5",
+            "钱|qian2",
+            "还是|hai2 shi5",
+            "晓雨|xiao3 yu3",
+            "管|guan3"
+          ],
+          "spoken": "wo3/jiu4/zhi1 dao4 ! ni3 men5/jia1/de5/qian2 , hai2 shi5/xiao2 yu2/guan3 .",
+          "de": "Wusste ich es doch! Bei euch verwaltet Xiaoyu das Geld.",
+          "lit": "Ich wusste es! Das Geld eurer Familie verwaltet immer noch Xiaoyu."
+        },
+        {
+          "id": "h6-pc29-10",
+          "who": "haoran",
+          "zh": "得了，你别笑我。她说，钱只用老店的利润和我们的存款，一分钱也不借。",
+          "words": [
+            "得了|de2 le5",
+            "你|ni3",
+            "别|bie2",
+            "笑|xiao4",
+            "我|wo3",
+            "她|ta1",
+            "说|shuo1",
+            "钱|qian2",
+            "只|zhi3",
+            "用|yong4",
+            "老|lao3",
+            "店|dian4",
+            "的|de5",
+            "利润|li4 run4",
+            "和|he2",
+            "我们|wo3 men5",
+            "的|de5",
+            "存款|cun2 kuan3",
+            "一|yi1",
+            "分|fen1",
+            "钱|qian2",
+            "也|ye3",
+            "不|bu4",
+            "借|jie4"
+          ],
+          "spoken": "de2 le5 , ni3/bie2/xiao4/wo3 . ta1/shuo1 , qian2/zhi3/yong4/lao3/dian4/de5/li4 run4/he2/wo3 men5/de5/cun2 kuan3 , yi4/fen1/qian2/ye3/bu2/jie4 .",
+          "de": "Schon gut, lach mich nicht aus. Sie sagt, wir nehmen nur den Gewinn des alten Ladens und unsere Ersparnisse und leihen keinen Fen.",
+          "lit": "Schon gut, lach nicht über mich. Sie sagt, beim Geld nehmen wir nur den Gewinn des alten Ladens und unsere Ersparnisse, keinen Fen leihen wir."
+        },
+        {
+          "id": "h6-pc29-11",
+          "who": "xinyi",
+          "zh": "那包子会不会涨价？我们的听众最关心这个。",
+          "words": [
+            "那|na4",
+            "包子|bao1 zi5",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "涨价|zhang3 jia4",
+            "我们|wo3 men5",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "最|zui4",
+            "关心|guan1 xin1",
+            "这个|zhe4 ge5"
+          ],
+          "spoken": "na4/bao1 zi5/hui4/bu5/hui4/zhang3 jia4 ? wo3 men5/de5/ting1 zhong4/zui4/guan1 xin1/zhe4 ge5 .",
+          "de": "Werden die Baozi dann teurer? Das interessiert unsere Hörer am meisten.",
+          "lit": "Werden die Baozi dann teurer? Unsere Zuhörer kümmert das am meisten."
+        },
+        {
+          "id": "h6-pc29-12",
+          "who": "haoran",
+          "zh": "不会。两个店都收取三块钱一个，跟以前一样。",
+          "words": [
+            "不|bu4",
+            "会|hui4",
+            "两|liang3",
+            "个|ge4",
+            "店|dian4",
+            "都|dou1",
+            "收取|shou1 qu3",
+            "三|san1",
+            "块|kuai4",
+            "钱|qian2",
+            "一|yi1",
+            "个|ge4",
+            "跟|gen1",
+            "以前|yi3 qian2",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "bu2/hui4 . liang3/ge5/dian4/dou1/shou1 qu3/san1/kuai4/qian2/yi2/ge5 , gen1/yi3 qian2/yi2 yang4 .",
+          "de": "Nein. In beiden Läden kostet ein Baozi drei Yuan, wie früher.",
+          "lit": "Nein. Beide Läden nehmen drei Yuan pro Stück, genauso wie früher."
+        },
+        {
+          "id": "h6-pc29-13",
+          "who": "xinyi",
+          "zh": "新店的包子是谁包的？你自己跑两个店吗？",
+          "words": [
+            "新|xin1",
+            "店|dian4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "谁|shei2",
+            "包|bao1",
+            "的|de5",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "跑|pao3",
+            "两|liang3",
+            "个|ge4",
+            "店|dian4",
+            "吗|ma5"
+          ],
+          "spoken": "xin1/dian4/de5/bao1 zi5/shi4/shei2/bao1/de5 ? ni3/zi4 ji2/pao2/liang3/ge5/dian4/ma5 ?",
+          "de": "Und wer faltet im neuen Laden die Baozi? Rennst du selbst zwischen zwei Läden hin und her?",
+          "lit": "Wer faltet die Baozi des neuen Ladens? Läufst du selbst zwei Läden ab?"
+        },
+        {
+          "id": "h6-pc29-14",
+          "who": "haoran",
+          "zh": "是马师傅的徒弟小石。我考验了他一个星期，他包的包子跟马师傅的一模一样。",
+          "words": [
+            "是|shi4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "的|de5",
+            "徒弟|tu2 di4",
+            "小|xiao3",
+            "石|shi2",
+            "我|wo3",
+            "考验|kao3 yan4",
+            "了|le5",
+            "他|ta1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "他|ta1",
+            "包|bao1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "跟|gen1",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "的|de5",
+            "一模一样|yi4 mu2 yi2 yang4"
+          ],
+          "spoken": "shi4/ma3/shi1 fu5/de5/tu2 di4/xiao3/shi2 . wo2/kao3 yan4/le5/ta1/yi2/ge5/xing1 qi1 , ta1/bao1/de5/bao1 zi5/gen1/ma3/shi1 fu5/de5/yi4 mu2 yi2 yang4 .",
+          "de": "Meister Mas Lehrling Xiao Shi. Ich habe ihn eine Woche auf die Probe gestellt, seine Baozi sind genau wie die von Meister Ma.",
+          "lit": "Es ist Meister Mas Lehrling Xiao Shi. Ich habe ihn eine Woche geprüft, die Baozi, die er faltet, sind genau gleich wie die von Meister Ma."
+        },
+        {
+          "id": "h6-pc29-15",
+          "who": "xinyi",
+          "zh": "那味道呢？我在一篇文章里看到过：店一多，味道就容易变。",
+          "words": [
+            "那|na4",
+            "味道|wei4 dao4",
+            "呢|ne5",
+            "我|wo3",
+            "在|zai4",
+            "一|yi1",
+            "篇|pian1",
+            "文章|wen2 zhang1",
+            "里|li3",
+            "看|kan4",
+            "到|dao4",
+            "过|guo5",
+            "店|dian4",
+            "一|yi1",
+            "多|duo1",
+            "味道|wei4 dao4",
+            "就|jiu4",
+            "容易|rong2 yi4",
+            "变|bian4"
+          ],
+          "spoken": "na4/wei4 dao4/ne5 ? wo3/zai4/yi4/pian1/wen2 zhang1/li3/kan4/dao4/guo5 : dian4/yi4/duo1 , wei4 dao4/jiu4/rong2 yi4/bian4 .",
+          "de": "Und der Geschmack? Ich habe in einem Artikel gelesen: Sobald es mehr Läden werden, verändert sich leicht der Geschmack.",
+          "lit": "Und der Geschmack? Ich habe in einem Artikel gesehen: Sobald es mehr Läden sind, ändert sich der Geschmack leicht."
+        },
+        {
+          "id": "h6-pc29-16",
+          "who": "haoran",
+          "zh": "这正是马师傅最担心的。所以面还是只在老店做，每天早上四点送过去。",
+          "words": [
+            "这|zhe4",
+            "正|zheng4",
+            "是|shi4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "最|zui4",
+            "担心|dan1 xin1",
+            "的|de5",
+            "所以|suo3 yi3",
+            "面|mian4",
+            "还是|hai2 shi5",
+            "只|zhi3",
+            "在|zai4",
+            "老|lao3",
+            "店|dian4",
+            "做|zuo4",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "送|song4",
+            "过去|guo4 qu4"
+          ],
+          "spoken": "zhe4/zheng4/shi4/ma3/shi1 fu5/zui4/dan1 xin1/de5 . suo2 yi3/mian4/hai2 shi5/zhi3/zai4/lao3/dian4/zuo4 , mei3/tian1/zao3 shang5/si4/dian3/song4/guo4 qu5 .",
+          "de": "Genau das macht Meister Ma die größten Sorgen. Deshalb wird der Teig weiter nur im alten Laden gemacht und jeden Morgen um vier hinübergebracht.",
+          "lit": "Das ist genau, worüber Meister Ma sich am meisten sorgt. Darum wird der Teig weiterhin nur im alten Laden gemacht und jeden Morgen um vier Uhr hingebracht."
+        },
+        {
+          "id": "h6-pc29-17",
+          "who": "xinyi",
+          "zh": "面里放了什么特别的东西吗？",
+          "words": [
+            "面|mian4",
+            "里|li3",
+            "放|fang4",
+            "了|le5",
+            "什么|shen2 me5",
+            "特别|te4 bie2",
+            "的|de5",
+            "东西|dong1 xi5",
+            "吗|ma5"
+          ],
+          "spoken": "mian4/li3/fang4/le5/shen2 me5/te4 bie2/de5/dong1 xi5/ma5 ?",
+          "de": "Kommt etwas Besonderes in den Teig?",
+          "lit": "Hat man in den Teig etwas Besonderes getan?"
+        },
+        {
+          "id": "h6-pc29-18",
+          "who": "haoran",
+          "zh": "没有。马师傅一贯不在面里添加任何东西，只用面粉、水和一块老面。",
+          "words": [
+            "没有|mei2 you3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "一贯|yi2 guan4",
+            "不|bu4",
+            "在|zai4",
+            "面|mian4",
+            "里|li3",
+            "添加|tian1 jia1",
+            "任何|ren4 he2",
+            "东西|dong1 xi5",
+            "只|zhi3",
+            "用|yong4",
+            "面粉|mian4 fen3",
+            "水|shui3",
+            "和|he2",
+            "一|yi1",
+            "块|kuai4",
+            "老面|lao3 mian4"
+          ],
+          "spoken": "mei2 you3 . ma3/shi1 fu5/yi2 guan4/bu2/zai4/mian4/li3/tian1 jia1/ren4 he2/dong1 xi5 , zhi3/yong4/mian4 fen3 , shui3/he2/yi2/kuai4/lao3 mian4 .",
+          "de": "Nein. Meister Ma gibt grundsätzlich nichts in den Teig, nur Mehl, Wasser und ein Stück Sauerteig.",
+          "lit": "Nein. Meister Ma fügt dem Teig stets nichts hinzu, er nimmt nur Mehl, Wasser und ein Stück Sauerteig."
+        },
+        {
+          "id": "h6-pc29-19",
+          "who": "xinyi",
+          "zh": "老面是什么？",
+          "words": [
+            "老面|lao3 mian4",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "lao3 mian4/shi4/shen2 me5 ?",
+          "de": "Was ist „alter Teig“?",
+          "lit": "Was ist alter Teig?"
+        },
+        {
+          "id": "h6-pc29-20",
+          "who": "haoran",
+          "zh": "就是昨天留下的一块面。把它放进新的面里，包子才发得好，也有原来的味道。",
+          "words": [
+            "就是|jiu4 shi4",
+            "昨天|zuo2 tian1",
+            "留下|liu2 xia5",
+            "的|de5",
+            "一|yi1",
+            "块|kuai4",
+            "面|mian4",
+            "把|ba3",
+            "它|ta1",
+            "放|fang4",
+            "进|jin4",
+            "新|xin1",
+            "的|de5",
+            "面|mian4",
+            "里|li3",
+            "包子|bao1 zi5",
+            "才|cai2",
+            "发|fa1",
+            "得|de5",
+            "好|hao3",
+            "也|ye3",
+            "有|you3",
+            "原来|yuan2 lai2",
+            "的|de5",
+            "味道|wei4 dao4"
+          ],
+          "spoken": "jiu4 shi4/zuo2 tian1/liu2 xia5/de5/yi2/kuai4/mian4 . ba3/ta1/fang4/jin4/xin1/de5/mian4/li3 , bao1 zi5/cai2/fa1/de5/hao3 , ye2/you3/yuan2 lai2/de5/wei4 dao4 .",
+          "de": "Ein Stück Teig, das vom Vortag übrig bleibt. Gibt man es in den neuen Teig, gehen die Baozi gut auf und schmecken wie immer.",
+          "lit": "Das ist ein Stück Teig, das gestern übrig geblieben ist. Wenn man es in den neuen Teig tut, gehen die Baozi erst gut auf und haben auch den ursprünglichen Geschmack."
+        },
+        {
+          "id": "h6-pc29-21",
+          "who": "xinyi",
+          "zh": "说到老面，我得告诉大家一件好笑的事。",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "老面|lao3 mian4",
+            "我|wo3",
+            "得|dei3",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "一|yi1",
+            "件|jian4",
+            "好笑|hao3 xiao4",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "shuo1/dao4/lao3 mian4 , wo2/dei3/gao4 su5/da4 jia1/yi2/jian4/hao3 xiao4/de5/shi4 .",
+          "de": "Apropos Sauerteig, da muss ich euch etwas Lustiges erzählen.",
+          "lit": "Wenn wir vom alten Teig sprechen, muss ich allen eine lustige Sache erzählen."
+        },
+        {
+          "id": "h6-pc29-22",
+          "who": "haoran",
+          "zh": "什么事？",
+          "words": [
+            "什么|shen2 me5",
+            "事|shi4"
+          ],
+          "spoken": "shen2 me5/shi4 ?",
+          "de": "Was denn?",
+          "lit": "Was für eine Sache?"
+        },
+        {
+          "id": "h6-pc29-23",
+          "who": "xinyi",
+          "zh": "我太想吃包子了，就在汉堡找。中国超市里有冻的包子，然而热好了一尝，跟北京的根本不一样。",
+          "words": [
+            "我|wo3",
+            "太|tai4",
+            "想|xiang3",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "了|le5",
+            "就|jiu4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "找|zhao3",
+            "中国|zhong1 guo2",
+            "超市|chao1 shi4",
+            "里|li3",
+            "有|you3",
+            "冻|dong4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "然而|ran2 er2",
+            "热|re4",
+            "好|hao3",
+            "了|le5",
+            "一|yi1",
+            "尝|chang2",
+            "跟|gen1",
+            "北京|bei3 jing1",
+            "的|de5",
+            "根本|gen1 ben3",
+            "不|bu4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "wo3/tai4/xiang3/chi1/bao1 zi5/le5 , jiu4/zai4/han4 bao2/zhao3 . zhong1 guo2/chao1 shi4/li5/you3/dong4/de5/bao1 zi5 , ran2 er2/re4/hao3/le5/yi4/chang2 , gen1/bei3 jing1/de5/gen1 ben3/bu4/yi2 yang4 .",
+          "de": "Ich hatte solche Lust auf Baozi, dass ich in Hamburg gesucht habe. Im chinesischen Supermarkt gibt es gefrorene, aber als ich sie aufgewärmt und probiert habe, schmeckten sie überhaupt nicht wie in Peking.",
+          "lit": "Ich wollte zu sehr Baozi essen und habe in Hamburg gesucht. Im chinesischen Supermarkt gibt es gefrorene Baozi, jedoch als ich sie warm gemacht und gekostet habe, waren sie grundsätzlich anders als die in Peking."
+        },
+        {
+          "id": "h6-pc29-24",
+          "who": "haoran",
+          "zh": "冻的当然不行。",
+          "words": [
+            "冻|dong4",
+            "的|de5",
+            "当然|dang1 ran2",
+            "不行|bu4 xing2"
+          ],
+          "spoken": "dong4/de5/dang1 ran2/bu4 xing2 .",
+          "de": "Gefrorene gehen natürlich gar nicht.",
+          "lit": "Gefrorene gehen natürlich nicht."
+        },
+        {
+          "id": "h6-pc29-25",
+          "who": "xinyi",
+          "zh": "于是上个星期天，我跟丽娜的外婆在她家自己做。外婆什么都准备得很齐全，可是面一直不发。",
+          "words": [
+            "于是|yu2 shi4",
+            "上|shang4",
+            "个|ge4",
+            "星期天|xing1 qi1 tian1",
+            "我|wo3",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "的|de5",
+            "外婆|wai4 po2",
+            "在|zai4",
+            "她|ta1",
+            "家|jia1",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "外婆|wai4 po2",
+            "什么|shen2 me5",
+            "都|dou1",
+            "准备|zhun3 bei4",
+            "得|de5",
+            "很|hen3",
+            "齐全|qi2 quan2",
+            "可是|ke3 shi4",
+            "面|mian4",
+            "一直|yi4 zhi2",
+            "不|bu4",
+            "发|fa1"
+          ],
+          "spoken": "yu2 shi4/shang4/ge5/xing1 qi1 tian1 , wo3/gen1/li4 na4/de5/wai4 po2/zai4/ta1/jia1/zi4 ji3/zuo4 . wai4 po2/shen2 me5/dou1/zhun3 bei4/de5/hen3/qi2 quan2 , ke3 shi4/mian4/yi4 zhi2/bu4/fa1 .",
+          "de": "Also haben Lenas Oma und ich letzten Sonntag bei ihr selbst welche gemacht. Oma hatte alles bereitgelegt, aber der Teig ging einfach nicht auf.",
+          "lit": "Darauf haben ich und Lenas Oma letzten Sonntag in ihrem Haus selbst welche gemacht. Oma hat alles sehr vollständig vorbereitet, aber der Teig ging die ganze Zeit nicht auf."
+        },
+        {
+          "id": "h6-pc29-26",
+          "who": "haoran",
+          "zh": "你们什么都没放吧？没有老面，面当然发不起来。",
+          "words": [
+            "你们|ni3 men5",
+            "什么|shen2 me5",
+            "都|dou1",
+            "没|mei2",
+            "放|fang4",
+            "吧|ba5",
+            "没有|mei2 you3",
+            "老面|lao3 mian4",
+            "面|mian4",
+            "当然|dang1 ran2",
+            "发|fa1",
+            "不|bu4",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "ni3 men5/shen2 me5/dou1/mei2/fang4/ba5 ? mei2 you2/lao3 mian4 , mian4/dang1 ran2/fa1/bu4/qi3 lai5 .",
+          "de": "Ihr habt nichts hineingetan, oder? Ohne Sauerteig geht der Teig natürlich nicht auf.",
+          "lit": "Ihr habt nichts hineingetan, oder? Ohne alten Teig kann der Teig natürlich nicht aufgehen."
+        },
+        {
+          "id": "h6-pc29-27",
+          "who": "xinyi",
+          "zh": "外婆最后说，没关系，包子硬是硬，味道还不错。",
+          "words": [
+            "外婆|wai4 po2",
+            "最后|zui4 hou4",
+            "说|shuo1",
+            "没关系|mei2 guan1 xi5",
+            "包子|bao1 zi5",
+            "硬|ying4",
+            "是|shi4",
+            "硬|ying4",
+            "味道|wei4 dao4",
+            "还|hai2",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "wai4 po2/zui4 hou4/shuo1 , mei2 guan1 xi5 , bao1 zi5/ying4/shi4/ying4 , wei4 dao4/hai2/bu2 cuo4 .",
+          "de": "Oma meinte am Ende, das mache nichts: Hart sind sie schon, aber sie schmecken nicht schlecht.",
+          "lit": "Oma hat zuletzt gesagt, macht nichts, die Baozi sind zwar hart, der Geschmack ist trotzdem nicht schlecht."
+        },
+        {
+          "id": "h6-pc29-28",
+          "who": "haoran",
+          "zh": "外婆真会安慰人。至于老面，我没办法从北京寄给你。",
+          "words": [
+            "外婆|wai4 po2",
+            "真|zhen1",
+            "会|hui4",
+            "安慰|an1 wei4",
+            "人|ren2",
+            "至于|zhi4 yu2",
+            "老面|lao3 mian4",
+            "我|wo3",
+            "没|mei2",
+            "办法|ban4 fa3",
+            "从|cong2",
+            "北京|bei3 jing1",
+            "寄|ji4",
+            "给|gei3",
+            "你|ni3"
+          ],
+          "spoken": "wai4 po2/zhen1/hui4/an1 wei4/ren2 . zhi4 yu2/lao3 mian4 , wo3/mei2/ban4 fa3/cong2/bei3 jing1/ji4/gei2/ni3 .",
+          "de": "Oma weiß wirklich, wie man jemanden tröstet. Was den Sauerteig angeht: Aus Peking kann ich ihn dir nicht schicken.",
+          "lit": "Oma kann wirklich Menschen trösten. Was den alten Teig angeht, ich habe keine Möglichkeit, ihn dir aus Peking zu schicken."
+        },
+        {
+          "id": "h6-pc29-29",
+          "who": "xinyi",
+          "zh": "那你把怎么做老面写下来发给我吧，明天我再去外婆家试一次。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "把|ba3",
+            "怎么|zen3 me5",
+            "做|zuo4",
+            "老面|lao3 mian4",
+            "写|xie3",
+            "下来|xia4 lai2",
+            "发|fa1",
+            "给|gei3",
+            "我|wo3",
+            "吧|ba5",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "再|zai4",
+            "去|qu4",
+            "外婆|wai4 po2",
+            "家|jia1",
+            "试|shi4",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "na4/ni2/ba2/zen3 me5/zuo4/lao3 mian4/xie3/xia4 lai5/fa1/gei2/wo3/ba5 , ming2 tian1/wo3/zai4/qu4/wai4 po2/jia1/shi4/yi2/ci4 .",
+          "de": "Dann schreib mir auf, wie man Sauerteig macht, und schick es mir. Morgen probiere ich es bei Oma noch einmal.",
+          "lit": "Dann schreib auf, wie man alten Teig macht, und schick es mir, morgen gehe ich noch einmal zu Oma und versuche es."
+        },
+        {
+          "id": "h6-pc29-30",
+          "who": "haoran",
+          "zh": "行。不过我得先问马师傅，这可是他的秘密。",
+          "words": [
+            "行|xing2",
+            "不过|bu2 guo4",
+            "我|wo3",
+            "得|dei3",
+            "先|xian1",
+            "问|wen4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "这|zhe4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "的|de5",
+            "秘密|mi4 mi4"
+          ],
+          "spoken": "xing2 . bu2 guo4/wo2/dei3/xian1/wen4/ma3/shi1 fu5 , zhe4/ke3 shi4/ta1/de5/mi4 mi4 .",
+          "de": "Gut. Aber erst muss ich Meister Ma fragen, das ist schließlich sein Geheimnis.",
+          "lit": "Gut. Aber ich muss zuerst Meister Ma fragen, das ist doch sein Geheimnis."
+        },
+        {
+          "id": "h6-pc29-31",
+          "who": "xinyi",
+          "zh": "好。最后，北京的听众们，下个星期三早上六点，别忘了去浩然的新店。",
+          "words": [
+            "好|hao3",
+            "最后|zui4 hou4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "们|men5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "别|bie2",
+            "忘|wang4",
+            "了|le5",
+            "去|qu4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "新|xin1",
+            "店|dian4"
+          ],
+          "spoken": "hao3 . zui4 hou4 , bei3 jing1/de5/ting1 zhong4/men5 , xia4/ge5/xing1 qi1/san1/zao3 shang5/liu4/dian3 , bie2/wang4/le5/qu4/hao4 ran2/de5/xin1/dian4 .",
+          "de": "Gut. Zum Schluss, liebe Hörer in Peking: Vergesst nicht, nächsten Mittwoch um sechs Uhr morgens in Haorans neuen Laden zu gehen.",
+          "lit": "Gut. Zuletzt, Zuhörer in Peking, nächsten Mittwoch um sechs Uhr früh, vergesst nicht, in Haorans neuen Laden zu gehen."
+        },
+        {
+          "id": "h6-pc29-32",
+          "who": "haoran",
+          "zh": "新店就在银行对面，旁边有一座老桥，很容易找到。",
+          "words": [
+            "新|xin1",
+            "店|dian4",
+            "就|jiu4",
+            "在|zai4",
+            "银行|yin2 hang2",
+            "对面|dui4 mian4",
+            "旁边|pang2 bian1",
+            "有|you3",
+            "一|yi1",
+            "座|zuo4",
+            "老|lao3",
+            "桥|qiao2",
+            "很|hen3",
+            "容易|rong2 yi4",
+            "找|zhao3",
+            "到|dao4"
+          ],
+          "spoken": "xin1/dian4/jiu4/zai4/yin2 hang2/dui4 mian4 , pang2 bian1/you3/yi2/zuo4/lao3/qiao2 , hen3/rong2 yi4/zhao3/dao4 .",
+          "de": "Der neue Laden ist direkt gegenüber der Bank, daneben ist eine alte Brücke, man findet ihn leicht.",
+          "lit": "Der neue Laden ist gleich gegenüber der Bank, daneben gibt es eine alte Brücke, sehr leicht zu finden."
+        },
+        {
+          "id": "h6-pc29-33",
+          "who": "xinyi",
+          "zh": "帮我多吃一个！我们下个星期六见。",
+          "words": [
+            "帮|bang1",
+            "我|wo3",
+            "多|duo1",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "我们|wo3 men5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "见|jian4"
+          ],
+          "spoken": "bang1/wo3/duo1/chi1/yi2/ge5 ! wo3 men5/xia4/ge5/xing1 qi1/liu4/jian4 .",
+          "de": "Esst einen für mich mit! Bis nächsten Samstag.",
+          "lit": "Helft mir, einen mehr zu essen! Wir sehen uns nächsten Samstag."
+        },
+        {
+          "id": "h6-pc29-34",
+          "who": "haoran",
+          "zh": "下个星期六见！",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "见|jian4"
+          ],
+          "spoken": "xia4/ge5/xing1 qi1/liu4/jian4 !",
+          "de": "Bis nächsten Samstag!",
+          "lit": "Nächsten Samstag sehen wir uns!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Stunden Zeitunterschied sind es jetzt zwischen Peking und Hamburg?",
+          "options": [
+            "Sieben.",
+            "Sechs.",
+            "Acht."
+          ],
+          "answer": 0,
+          "at": "h6-pc29-03"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc29-05",
+          "at": "h6-pc29-06",
+          "q": {
+            "id": "h6-pc29-q1",
+            "zh": "浩然为什么要开第二家店？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "要|yao4",
+              "开|kai1",
+              "第|di4",
+              "二|er4",
+              "家|jia1",
+              "店|dian4"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/yao4/kai1/di4/er4/jia1/dian4 ?",
+            "de": "Warum eröffnet Haoran einen zweiten Laden?"
+          },
+          "options": [
+            {
+              "id": "h6-pc29-q1a",
+              "zh": "老店排很长的队，新店周边有很多公司。",
+              "words": [
+                "老|lao3",
+                "店|dian4",
+                "排|pai2",
+                "很|hen3",
+                "长|chang2",
+                "的|de5",
+                "队|dui4",
+                "新|xin1",
+                "店|dian4",
+                "周边|zhou1 bian1",
+                "有|you3",
+                "很|hen3",
+                "多|duo1",
+                "公司|gong1 si1"
+              ],
+              "spoken": "lao3/dian4/pai2/hen3/chang2/de5/dui4 , xin1/dian4/zhou1 bian1/you2/hen3/duo1/gong1 si1 .",
+              "de": "Vor dem alten Laden ist die Schlange lang, und um den neuen herum gibt es viele Firmen."
+            },
+            {
+              "id": "h6-pc29-q1b",
+              "zh": "老店的房租太贵了。",
+              "words": [
+                "老|lao3",
+                "店|dian4",
+                "的|de5",
+                "房租|fang2 zu1",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "lao3/dian4/de5/fang2 zu1/tai4/gui4/le5 .",
+              "de": "Die Miete des alten Ladens ist zu hoch."
+            },
+            {
+              "id": "h6-pc29-q1c",
+              "zh": "马师傅想自己开一家店。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "想|xiang3",
+                "自己|zi4 ji3",
+                "开|kai1",
+                "一|yi1",
+                "家|jia1",
+                "店|dian4"
+              ],
+              "spoken": "ma3/shi1 fu5/xiang3/zi4 ji3/kai1/yi4/jia1/dian4 .",
+              "de": "Meister Ma will einen eigenen Laden aufmachen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Xiaoyu an einem Wochenende getan?",
+          "options": [
+            "Alle Ausgaben bis Jahresende auf den Yuan genau berechnet.",
+            "Bei ihrer Bank einen Kredit beantragt.",
+            "Den neuen Laden eingerichtet."
+          ],
+          "answer": 0,
+          "at": "h6-pc29-08"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc29-09"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc29-11",
+          "at": "h6-pc29-12",
+          "q": {
+            "id": "h6-pc29-q2",
+            "zh": "新店的包子多少钱一个？",
+            "words": [
+              "新|xin1",
+              "店|dian4",
+              "的|de5",
+              "包子|bao1 zi5",
+              "多少|duo1 shao5",
+              "钱|qian2",
+              "一|yi1",
+              "个|ge4"
+            ],
+            "spoken": "xin1/dian4/de5/bao1 zi5/duo1 shao5/qian2/yi2/ge5 ?",
+            "de": "Was kostet ein Baozi im neuen Laden?"
+          },
+          "options": [
+            {
+              "id": "h6-pc29-q2a",
+              "zh": "三块钱，跟以前一样。",
+              "words": [
+                "三|san1",
+                "块|kuai4",
+                "钱|qian2",
+                "跟|gen1",
+                "以前|yi3 qian2",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "san1/kuai4/qian2 , gen1/yi3 qian2/yi2 yang4 .",
+              "de": "Drei Yuan, wie früher."
+            },
+            {
+              "id": "h6-pc29-q2b",
+              "zh": "四块钱。",
+              "words": [
+                "四|si4",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "si4/kuai4/qian2 .",
+              "de": "Vier Yuan."
+            },
+            {
+              "id": "h6-pc29-q2c",
+              "zh": "比老店便宜一块钱。",
+              "words": [
+                "比|bi3",
+                "老|lao3",
+                "店|dian4",
+                "便宜|pian2 yi5",
+                "一|yi1",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "bi2/lao3/dian4/pian2 yi5/yi2/kuai4/qian2 .",
+              "de": "Einen Yuan weniger als im alten Laden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc29-18",
+          "gap": 8,
+          "wrong": [
+            "配备|pei4 bei4",
+            "采购|cai3 gou4"
+          ]
+        },
+        {
+          "q": "Was ist 老面?",
+          "options": [
+            "Ein Stück Teig vom Vortag, das man in den neuen gibt.",
+            "Eine besondere Mehlsorte aus Hebei.",
+            "Ein altes Rezeptbuch von Meister Ma."
+          ],
+          "answer": 0,
+          "at": "h6-pc29-20",
+          "from": "h6-pc29-19"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc29-16",
+            "h6-pc29-23",
+            "h6-pc29-27"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc29-21",
+          "at": "h6-pc29-24",
+          "q": {
+            "id": "h6-pc29-q3",
+            "zh": "欣怡在汉堡找到的包子怎么样？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "在|zai4",
+              "汉堡|han4 bao3",
+              "找|zhao3",
+              "到|dao4",
+              "的|de5",
+              "包子|bao1 zi5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "xin1 yi2/zai4/han4 bao2/zhao3/dao4/de5/bao1 zi5/zen3 me5 yang4 ?",
+            "de": "Wie waren die Baozi, die Xinyi in Hamburg gefunden hat?"
+          },
+          "options": [
+            {
+              "id": "h6-pc29-q3a",
+              "zh": "是冻的，跟北京的根本不一样。",
+              "words": [
+                "是|shi4",
+                "冻|dong4",
+                "的|de5",
+                "跟|gen1",
+                "北京|bei3 jing1",
+                "的|de5",
+                "根本|gen1 ben3",
+                "不|bu4",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "shi4/dong4/de5 , gen1/bei3 jing1/de5/gen1 ben3/bu4/yi2 yang4 .",
+              "de": "Gefroren, und ganz anders als in Peking."
+            },
+            {
+              "id": "h6-pc29-q3b",
+              "zh": "跟浩然的一模一样。",
+              "words": [
+                "跟|gen1",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "一模一样|yi4 mu2 yi2 yang4"
+              ],
+              "spoken": "gen1/hao4 ran2/de5/yi4 mu2 yi2 yang4 .",
+              "de": "Genau wie Haorans."
+            },
+            {
+              "id": "h6-pc29-q3c",
+              "zh": "太贵了，她没有买。",
+              "words": [
+                "太|tai4",
+                "贵|gui4",
+                "了|le5",
+                "她|ta1",
+                "没有|mei2 you3",
+                "买|mai3"
+              ],
+              "spoken": "tai4/gui4/le5 , ta1/mei2 you2/mai3 .",
+              "de": "Zu teuer, sie hat keine gekauft."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist der Teig bei Oma nicht aufgegangen?",
+          "options": [
+            "Sie hatten keinen Sauerteig.",
+            "Der Ofen war kaputt.",
+            "Oma hatte kein Mehl im Haus."
+          ],
+          "answer": 0,
+          "at": "h6-pc29-26",
+          "from": "h6-pc29-25"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc29-29",
+          "at": "h6-pc29-30",
+          "q": {
+            "id": "h6-pc29-q4",
+            "zh": "欣怡请浩然做什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "请|qing3",
+              "浩然|hao4 ran2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/qing3/hao4 ran2/zuo4/shen2 me5 ?",
+            "de": "Worum bittet Xinyi Haoran?"
+          },
+          "options": [
+            {
+              "id": "h6-pc29-q4a",
+              "zh": "把怎么做老面写下来，发给她。",
+              "words": [
+                "把|ba3",
+                "怎么|zen3 me5",
+                "做|zuo4",
+                "老面|lao3 mian4",
+                "写|xie3",
+                "下来|xia4 lai2",
+                "发|fa1",
+                "给|gei3",
+                "她|ta1"
+              ],
+              "spoken": "ba2/zen3 me5/zuo4/lao3 mian4/xie3/xia4 lai5 , fa1/gei3/ta1 .",
+              "de": "Aufzuschreiben, wie man Sauerteig macht, und es ihr zu schicken."
+            },
+            {
+              "id": "h6-pc29-q4b",
+              "zh": "从北京给她寄一块老面。",
+              "words": [
+                "从|cong2",
+                "北京|bei3 jing1",
+                "给|gei3",
+                "她|ta1",
+                "寄|ji4",
+                "一|yi1",
+                "块|kuai4",
+                "老面|lao3 mian4"
+              ],
+              "spoken": "cong2/bei3 jing1/gei3/ta1/ji4/yi2/kuai4/lao3 mian4 .",
+              "de": "Ihr ein Stück Sauerteig aus Peking zu schicken."
+            },
+            {
+              "id": "h6-pc29-q4c",
+              "zh": "来汉堡开一家包子店。",
+              "words": [
+                "来|lai2",
+                "汉堡|han4 bao3",
+                "开|kai1",
+                "一|yi1",
+                "家|jia1",
+                "包子|bao1 zi5",
+                "店|dian4"
+              ],
+              "spoken": "lai2/han4 bao3/kai1/yi4/jia1/bao1 zi5/dian4 .",
+              "de": "Nach Hamburg zu kommen und einen Baozi-Laden zu eröffnen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "添加|tian1 jia1",
+            "徒弟|tu2 di4",
+            "精确|jing1 que4",
+            "收取|shou1 qu3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

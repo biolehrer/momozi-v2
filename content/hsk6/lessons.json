@@ -40398,6 +40398,1450 @@
           "after": "h6-pc28"
         }
       ]
+    },
+    {
+      "id": "h6-u29",
+      "title": "Ein zweiter Laden",
+      "icon": "shop",
+      "goal": "Du lernst, über die Gründung eines Geschäfts, Kosten und Rechnungen, Personal, Einkauf und Lager zu sprechen und Grenzen mit 到 … 为止 zu setzen.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h6-l138",
+          "title": "Ein Laden reicht nicht",
+          "goal": "Du kannst über Pläne für ein neues Geschäft, seine Umgebung und Erwartungen sprechen und sagen, was ein Laden bieten soll.",
+          "scene": "Haoran will nahe der Bank einen zweiten Laden eröffnen. Xiaoyu fragt: Wozu, und bitte nicht teurer.",
+          "kind": "neu",
+          "words": [
+            "扩展|kuo4 zhan3",
+            "开设|kai1 she4",
+            "店铺|dian4 pu4",
+            "规划|gui1 hua4",
+            "周边|zhou1 bian1",
+            "预期|yu4 qi1",
+            "经商|jing1 shang1",
+            "一贯|yi2 guan4",
+            "打造|da3 zao4",
+            "高端|gao1 duan1",
+            "实惠|shi2 hui4"
+          ],
+          "extra": [
+            "分店|fen1 dian4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l138-s01",
+            "h6-l138-s02",
+            "h6-l138-s03",
+            "h6-l138-s04",
+            "h6-l138-s05",
+            "h6-l138-s06",
+            "h6-l138-s10",
+            "h6-l138-s11",
+            "h6-l138-s12",
+            "h6-l138-s13",
+            "h6-l138-s14",
+            "h6-l138-s15",
+            "h6-l138-s20",
+            "h6-l138-s21",
+            "h6-l138-s22",
+            "h6-l138-s23",
+            "h6-l138-s24",
+            "h6-l138-s28",
+            "h6-l138-s29",
+            "h6-l138-s30",
+            "h6-l138-s31",
+            "h6-l138-s32",
+            "h6-l138-s36",
+            "h6-l138-s37",
+            "h6-l138-s38",
+            "h6-l138-s39",
+            "h6-l138-s40",
+            "h6-l138-s41",
+            "h6-l138-s42",
+            "h6-l138-s43",
+            "h6-l138-s44"
+          ],
+          "practice": [
+            "h6-l138-s07",
+            "h6-l138-s08",
+            "h6-l138-s09",
+            "h6-l138-s16",
+            "h6-l138-s17",
+            "h6-l138-s18",
+            "h6-l138-s25",
+            "h6-l138-s26",
+            "h6-l138-s27",
+            "h6-l138-s19",
+            "h6-l138-s33",
+            "h6-l138-s34",
+            "h6-l138-s35"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l138-b01",
+            "h6-l138-b02",
+            "h6-l138-b03",
+            "h6-l138-b04",
+            "h6-l138-b05",
+            "h6-l138-b06",
+            "h6-l138-b07",
+            "h6-l138-b08",
+            "h6-l138-b09",
+            "h6-l138-b10",
+            "h6-l138-b11",
+            "h6-l138-b12",
+            "h6-l138-b13",
+            "h6-l138-b14",
+            "h6-l138-b15",
+            "h6-l138-b16",
+            "h6-l138-b17",
+            "h6-l138-b18",
+            "h6-l138-b19",
+            "h6-l138-b20",
+            "h6-l138-b21",
+            "h6-l138-b22",
+            "h6-l138-b23",
+            "h6-l138-b24",
+            "h6-l138-b25",
+            "h6-l138-b26",
+            "h6-l138-b27",
+            "h6-l138-b28"
+          ],
+          "write": [
+            "一贯|yi2 guan4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l138-s02",
+              "gap": 15,
+              "wrong": [
+                "扩展|kuo4 zhan3",
+                "店铺|dian4 pu4"
+              ]
+            },
+            {
+              "s": "h6-l138-s29",
+              "gap": 12,
+              "wrong": [
+                "高端|gao1 duan1",
+                "一贯|yi2 guan4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "扩展|kuo4 zhan3",
+                "开设|kai1 she4",
+                "店铺|dian4 pu4"
+              ],
+              "extra": [
+                "分店|fen1 dian4"
+              ],
+              "sentences": [
+                "h6-l138-s01",
+                "h6-l138-s02",
+                "h6-l138-s03",
+                "h6-l138-s04",
+                "h6-l138-s05",
+                "h6-l138-s06"
+              ],
+              "practice": [
+                "h6-l138-s07",
+                "h6-l138-s08",
+                "h6-l138-s09"
+              ]
+            },
+            {
+              "words": [
+                "规划|gui1 hua4",
+                "周边|zhou1 bian1",
+                "预期|yu4 qi1"
+              ],
+              "sentences": [
+                "h6-l138-s10",
+                "h6-l138-s11",
+                "h6-l138-s12",
+                "h6-l138-s13",
+                "h6-l138-s14",
+                "h6-l138-s15"
+              ],
+              "practice": [
+                "h6-l138-s16",
+                "h6-l138-s17",
+                "h6-l138-s18"
+              ]
+            },
+            {
+              "words": [
+                "经商|jing1 shang1",
+                "一贯|yi2 guan4"
+              ],
+              "sentences": [
+                "h6-l138-s20",
+                "h6-l138-s21",
+                "h6-l138-s22",
+                "h6-l138-s23",
+                "h6-l138-s24"
+              ],
+              "practice": [
+                "h6-l138-s25",
+                "h6-l138-s26",
+                "h6-l138-s27",
+                "h6-l138-s19"
+              ]
+            },
+            {
+              "words": [
+                "打造|da3 zao4",
+                "高端|gao1 duan1",
+                "实惠|shi2 hui4"
+              ],
+              "sentences": [
+                "h6-l138-s28",
+                "h6-l138-s29",
+                "h6-l138-s30",
+                "h6-l138-s31",
+                "h6-l138-s32"
+              ],
+              "practice": [
+                "h6-l138-s33",
+                "h6-l138-s34",
+                "h6-l138-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l138-s36",
+                "h6-l138-s37",
+                "h6-l138-s38",
+                "h6-l138-s39"
+              ],
+              "fresh": [
+                "h6-l138-b01",
+                "h6-l138-b02",
+                "h6-l138-b03",
+                "h6-l138-b04",
+                "h6-l138-b05",
+                "h6-l138-b06",
+                "h6-l138-b07",
+                "h6-l138-b08",
+                "h6-l138-b09",
+                "h6-l138-b10",
+                "h6-l138-b11",
+                "h6-l138-b12",
+                "h6-l138-b13",
+                "h6-l138-b14",
+                "h6-l138-b15"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l138-s40",
+                "h6-l138-s41",
+                "h6-l138-s42",
+                "h6-l138-s43",
+                "h6-l138-s44"
+              ],
+              "fresh": [
+                "h6-l138-b16",
+                "h6-l138-b17",
+                "h6-l138-b18",
+                "h6-l138-b19",
+                "h6-l138-b20",
+                "h6-l138-b21",
+                "h6-l138-b22",
+                "h6-l138-b23",
+                "h6-l138-b24",
+                "h6-l138-b25",
+                "h6-l138-b26",
+                "h6-l138-b27",
+                "h6-l138-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-st65",
+          "title": "Vom Fenster zur Kette?",
+          "goal": "Du liest einen Zeitungsartikel über kleine Frühstücksläden, die wachsen, und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l139",
+          "title": "Xiaoyu rechnet",
+          "goal": "Du kannst Kosten, Rechnungen und Ausgaben besprechen, mit 到 … 为止 einen Zeitraum begrenzen und 恰好, 正好 und 刚好 unterscheiden.",
+          "scene": "Am Küchentisch rechnet Xiaoyu Miete, Löhne und Steuern bis Jahresende durch, genau auf den Yuan.",
+          "kind": "neu",
+          "words": [
+            "财务|cai2 wu4",
+            "会计|kuai4 ji4",
+            "支出|zhi1 chu1",
+            "总计|zong3 ji4",
+            "收取|shou1 qu3",
+            "发票|fa1 piao4",
+            "精确|jing1 que4",
+            "艰难|jian1 nan2",
+            "为止|wei2 zhi3",
+            "险|xian3"
+          ],
+          "grammar": [
+            "h6-g560",
+            "h6-g565"
+          ],
+          "sentences": [
+            "h6-l139-s01",
+            "h6-l139-s02",
+            "h6-l139-s03",
+            "h6-l139-s04",
+            "h6-l139-s05",
+            "h6-l139-s09",
+            "h6-l139-s10",
+            "h6-l139-s11",
+            "h6-l139-s12",
+            "h6-l139-s13",
+            "h6-l139-s14",
+            "h6-l139-s18",
+            "h6-l139-s19",
+            "h6-l139-s20",
+            "h6-l139-s21",
+            "h6-l139-s22",
+            "h6-l139-s23",
+            "h6-l139-s27",
+            "h6-l139-s28",
+            "h6-l139-s29",
+            "h6-l139-s30",
+            "h6-l139-s31",
+            "h6-l139-s32",
+            "h6-l139-s36",
+            "h6-l139-s37",
+            "h6-l139-s38",
+            "h6-l139-s39",
+            "h6-l139-s40",
+            "h6-l139-s41",
+            "h6-l139-s42",
+            "h6-l139-s43",
+            "h6-l139-s44",
+            "h6-l139-s45",
+            "h6-l139-s46",
+            "h6-l139-s47"
+          ],
+          "practice": [
+            "h6-l139-s06",
+            "h6-l139-s07",
+            "h6-l139-s08",
+            "h6-l139-s15",
+            "h6-l139-s16",
+            "h6-l139-s17",
+            "h6-l139-s24",
+            "h6-l139-s25",
+            "h6-l139-s26",
+            "h6-l139-s33",
+            "h6-l139-s34",
+            "h6-l139-s35"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l139-b01",
+            "h6-l139-b02",
+            "h6-l139-b03",
+            "h6-l139-b09",
+            "h6-l139-b10",
+            "h6-l139-b11",
+            "h6-l139-b12",
+            "h6-l139-b13",
+            "h6-l139-b14",
+            "h6-l139-b15",
+            "h6-l139-b16",
+            "h6-l139-b17",
+            "h6-l139-b18",
+            "h6-l139-b19",
+            "h6-l139-b20",
+            "h6-l139-b21"
+          ],
+          "drills": [
+            {
+              "s": "h6-l139-s13",
+              "gap": 10,
+              "wrong": [
+                "支出|zhi1 chu1",
+                "收取|shou1 qu3"
+              ]
+            },
+            {
+              "s": "h6-l139-s20",
+              "gap": 13,
+              "wrong": [
+                "艰难|jian1 nan2",
+                "财务|cai2 wu4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "财务|cai2 wu4",
+                "会计|kuai4 ji4"
+              ],
+              "sentences": [
+                "h6-l139-s01",
+                "h6-l139-s02",
+                "h6-l139-s03",
+                "h6-l139-s04",
+                "h6-l139-s05"
+              ],
+              "practice": [
+                "h6-l139-s06",
+                "h6-l139-s07",
+                "h6-l139-s08"
+              ]
+            },
+            {
+              "words": [
+                "支出|zhi1 chu1",
+                "总计|zong3 ji4",
+                "收取|shou1 qu3"
+              ],
+              "sentences": [
+                "h6-l139-s09",
+                "h6-l139-s10",
+                "h6-l139-s11",
+                "h6-l139-s12",
+                "h6-l139-s13",
+                "h6-l139-s14"
+              ],
+              "practice": [
+                "h6-l139-s15",
+                "h6-l139-s16",
+                "h6-l139-s17"
+              ]
+            },
+            {
+              "words": [
+                "发票|fa1 piao4",
+                "精确|jing1 que4",
+                "艰难|jian1 nan2"
+              ],
+              "sentences": [
+                "h6-l139-s18",
+                "h6-l139-s19",
+                "h6-l139-s20",
+                "h6-l139-s21",
+                "h6-l139-s22",
+                "h6-l139-s23"
+              ],
+              "practice": [
+                "h6-l139-s24",
+                "h6-l139-s25",
+                "h6-l139-s26"
+              ]
+            },
+            {
+              "words": [
+                "为止|wei2 zhi3",
+                "险|xian3"
+              ],
+              "grammar": [
+                "h6-g560"
+              ],
+              "sentences": [
+                "h6-l139-s27",
+                "h6-l139-s28",
+                "h6-l139-s29",
+                "h6-l139-s30",
+                "h6-l139-s31",
+                "h6-l139-s32"
+              ],
+              "practice": [
+                "h6-l139-s33",
+                "h6-l139-s34",
+                "h6-l139-s35"
+              ]
+            },
+            {
+              "grammar": [
+                "h6-g565"
+              ],
+              "sentences": [
+                "h6-l139-s36",
+                "h6-l139-s37",
+                "h6-l139-s38",
+                "h6-l139-s39",
+                "h6-l139-s40",
+                "h6-l139-s41",
+                "h6-l139-s42"
+              ],
+              "fresh": [
+                "h6-l139-b01",
+                "h6-l139-b02",
+                "h6-l139-b03"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l139-s43",
+                "h6-l139-s44",
+                "h6-l139-s45",
+                "h6-l139-s46",
+                "h6-l139-s47"
+              ],
+              "fresh": [
+                "h6-l139-b09",
+                "h6-l139-b10",
+                "h6-l139-b11",
+                "h6-l139-b12",
+                "h6-l139-b13",
+                "h6-l139-b14",
+                "h6-l139-b15",
+                "h6-l139-b16",
+                "h6-l139-b17",
+                "h6-l139-b18",
+                "h6-l139-b19",
+                "h6-l139-b20",
+                "h6-l139-b21"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l140",
+          "title": "Wer wird Chef?",
+          "goal": "Du kannst über Meister und Lehrling, das Einstellen von Personal und eine Probezeit sprechen und Ausnahmen nennen.",
+          "scene": "Meister Ma schlägt seinen Lehrling als Chef vor. Haoran stellt ihn eine Woche lang auf die Probe.",
+          "kind": "neu",
+          "words": [
+            "师父|shi1 fu5",
+            "徒弟|tu2 di4",
+            "用人|yong4 ren2",
+            "招收|zhao1 shou1",
+            "劳动力|lao2 dong4 li4",
+            "从业|cong2 ye4",
+            "模样|mu2 yang4",
+            "考验|kao3 yan4",
+            "丧失|sang4 shi1",
+            "例外|li4 wai4"
+          ],
+          "extra": [
+            "石|shi2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l140-s01",
+            "h6-l140-s02",
+            "h6-l140-s03",
+            "h6-l140-s04",
+            "h6-l140-s05",
+            "h6-l140-s06",
+            "h6-l140-s10",
+            "h6-l140-s11",
+            "h6-l140-s12",
+            "h6-l140-s13",
+            "h6-l140-s14",
+            "h6-l140-s15",
+            "h6-l140-s19",
+            "h6-l140-s20",
+            "h6-l140-s21",
+            "h6-l140-s22",
+            "h6-l140-s23",
+            "h6-l140-s27",
+            "h6-l140-s28",
+            "h6-l140-s29",
+            "h6-l140-s30",
+            "h6-l140-s31",
+            "h6-l140-s32",
+            "h6-l140-s36",
+            "h6-l140-s37",
+            "h6-l140-s38",
+            "h6-l140-s39",
+            "h6-l140-s40",
+            "h6-l140-s41",
+            "h6-l140-s42",
+            "h6-l140-s43",
+            "h6-l140-s44",
+            "h6-l140-s45",
+            "h6-l140-s46"
+          ],
+          "practice": [
+            "h6-l140-s07",
+            "h6-l140-s08",
+            "h6-l140-s09",
+            "h6-l140-s16",
+            "h6-l140-s17",
+            "h6-l140-s18",
+            "h6-l140-s24",
+            "h6-l140-s25",
+            "h6-l140-s26",
+            "h6-l140-s33",
+            "h6-l140-s34",
+            "h6-l140-s35",
+            "h6-l140-s47"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l140-b01",
+            "h6-l140-b02",
+            "h6-l140-b03",
+            "h6-l140-b04",
+            "h6-l140-b05",
+            "h6-l140-b06",
+            "h6-l140-b07",
+            "h6-l140-b08",
+            "h6-l140-b09",
+            "h6-l140-b10",
+            "h6-l140-b11",
+            "h6-l140-b12",
+            "h6-l140-b13",
+            "h6-l140-b14",
+            "h6-l140-b15",
+            "h6-l140-b16",
+            "h6-l140-b17",
+            "h6-l140-b18",
+            "h6-l140-b19",
+            "h6-l140-b20",
+            "h6-l140-b21"
+          ],
+          "write": [
+            "丧失|sang4 shi1",
+            "均匀|jun1 yun2"
+          ],
+          "drills": [
+            {
+              "s": "h6-l140-s12",
+              "gap": 4,
+              "wrong": [
+                "用人|yong4 ren2",
+                "劳动力|lao2 dong4 li4"
+              ]
+            },
+            {
+              "s": "h6-l140-s30",
+              "gap": 21,
+              "wrong": [
+                "考验|kao3 yan4",
+                "模样|mu2 yang4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "师父|shi1 fu5",
+                "徒弟|tu2 di4"
+              ],
+              "extra": [
+                "石|shi2"
+              ],
+              "sentences": [
+                "h6-l140-s01",
+                "h6-l140-s02",
+                "h6-l140-s03",
+                "h6-l140-s04",
+                "h6-l140-s05",
+                "h6-l140-s06"
+              ],
+              "practice": [
+                "h6-l140-s07",
+                "h6-l140-s08",
+                "h6-l140-s09"
+              ]
+            },
+            {
+              "words": [
+                "用人|yong4 ren2",
+                "招收|zhao1 shou1",
+                "劳动力|lao2 dong4 li4"
+              ],
+              "sentences": [
+                "h6-l140-s10",
+                "h6-l140-s11",
+                "h6-l140-s12",
+                "h6-l140-s13",
+                "h6-l140-s14",
+                "h6-l140-s15"
+              ],
+              "practice": [
+                "h6-l140-s16",
+                "h6-l140-s17",
+                "h6-l140-s18"
+              ]
+            },
+            {
+              "words": [
+                "从业|cong2 ye4",
+                "模样|mu2 yang4"
+              ],
+              "sentences": [
+                "h6-l140-s19",
+                "h6-l140-s20",
+                "h6-l140-s21",
+                "h6-l140-s22",
+                "h6-l140-s23"
+              ],
+              "practice": [
+                "h6-l140-s24",
+                "h6-l140-s25",
+                "h6-l140-s26"
+              ]
+            },
+            {
+              "words": [
+                "考验|kao3 yan4",
+                "丧失|sang4 shi1",
+                "例外|li4 wai4"
+              ],
+              "sentences": [
+                "h6-l140-s27",
+                "h6-l140-s28",
+                "h6-l140-s29",
+                "h6-l140-s30",
+                "h6-l140-s31",
+                "h6-l140-s32"
+              ],
+              "practice": [
+                "h6-l140-s33",
+                "h6-l140-s34",
+                "h6-l140-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l140-s36",
+                "h6-l140-s37",
+                "h6-l140-s38",
+                "h6-l140-s39"
+              ],
+              "fresh": [
+                "h6-l140-b01",
+                "h6-l140-b02",
+                "h6-l140-b03",
+                "h6-l140-b04",
+                "h6-l140-b05",
+                "h6-l140-b06",
+                "h6-l140-b07",
+                "h6-l140-b08",
+                "h6-l140-b09",
+                "h6-l140-b10",
+                "h6-l140-b11",
+                "h6-l140-b12",
+                "h6-l140-b13",
+                "h6-l140-b14",
+                "h6-l140-b15"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l140-s40",
+                "h6-l140-s41",
+                "h6-l140-s42",
+                "h6-l140-s43",
+                "h6-l140-s44",
+                "h6-l140-s45",
+                "h6-l140-s46"
+              ],
+              "practice": [
+                "h6-l140-s47"
+              ],
+              "fresh": [
+                "h6-l140-b16",
+                "h6-l140-b17",
+                "h6-l140-b18",
+                "h6-l140-b19",
+                "h6-l140-b20",
+                "h6-l140-b21"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-cv29",
+          "title": "Kann er das?",
+          "goal": "Du spielst Haoran und sprichst mit Meister Ma darüber, ob sein Lehrling den neuen Laden führen kann.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-tr29",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ein Laden reicht nicht“, „Xiaoyu rechnet“ und „Wer wird Chef?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l141",
+          "title": "Mehl und Lager",
+          "goal": "Du kannst über Einkauf, Rohstoffe, Lager und Bestellungen sprechen und sagen, was in ein Lebensmittel kommt und was nicht.",
+          "scene": "Für zwei Läden braucht man ein Lager und mehr Mehl. Meister Ma will nichts in den Teig mischen.",
+          "kind": "neu",
+          "words": [
+            "采购|cai3 gou4",
+            "原材料|yuan2 cai2 liao4",
+            "原料|yuan2 liao4",
+            "仓库|cang1 ku4",
+            "现货|xian4 huo4",
+            "下单|xia4 dan1",
+            "齐全|qi2 quan2",
+            "配备|pei4 bei4",
+            "工序|gong1 xu4",
+            "添加|tian1 jia1"
+          ],
+          "extra": [
+            "老面|lao3 mian4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l141-s01",
+            "h6-l141-s02",
+            "h6-l141-s03",
+            "h6-l141-s04",
+            "h6-l141-s05",
+            "h6-l141-s06",
+            "h6-l141-s10",
+            "h6-l141-s11",
+            "h6-l141-s12",
+            "h6-l141-s13",
+            "h6-l141-s14",
+            "h6-l141-s15",
+            "h6-l141-s19",
+            "h6-l141-s20",
+            "h6-l141-s21",
+            "h6-l141-s22",
+            "h6-l141-s23",
+            "h6-l141-s24",
+            "h6-l141-s28",
+            "h6-l141-s29",
+            "h6-l141-s30",
+            "h6-l141-s31",
+            "h6-l141-s32",
+            "h6-l141-s33",
+            "h6-l141-s37",
+            "h6-l141-s38",
+            "h6-l141-s39",
+            "h6-l141-s40",
+            "h6-l141-s41",
+            "h6-l141-s42",
+            "h6-l141-s43",
+            "h6-l141-s44",
+            "h6-l141-s45",
+            "h6-l141-s46",
+            "h6-l141-s47"
+          ],
+          "practice": [
+            "h6-l141-s07",
+            "h6-l141-s08",
+            "h6-l141-s09",
+            "h6-l141-s16",
+            "h6-l141-s17",
+            "h6-l141-s18",
+            "h6-l141-s25",
+            "h6-l141-s26",
+            "h6-l141-s27",
+            "h6-l141-s34",
+            "h6-l141-s35",
+            "h6-l141-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l141-b01",
+            "h6-l141-b02",
+            "h6-l141-b03",
+            "h6-l141-b04",
+            "h6-l141-b05",
+            "h6-l141-b06",
+            "h6-l141-b07",
+            "h6-l141-b08",
+            "h6-l141-b09",
+            "h6-l141-b10",
+            "h6-l141-b11",
+            "h6-l141-b12",
+            "h6-l141-b13",
+            "h6-l141-b14",
+            "h6-l141-b15",
+            "h6-l141-b16",
+            "h6-l141-b17",
+            "h6-l141-b18",
+            "h6-l141-b19",
+            "h6-l141-b20",
+            "h6-l141-b21",
+            "h6-l141-b22",
+            "h6-l141-b23",
+            "h6-l141-b24"
+          ],
+          "write": [
+            "仓库|cang1 ku4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l141-s13",
+              "gap": 10,
+              "wrong": [
+                "仓库|cang1 ku4",
+                "下单|xia4 dan1"
+              ]
+            },
+            {
+              "s": "h6-l141-s30",
+              "gap": 12,
+              "wrong": [
+                "配备|pei4 bei4",
+                "采购|cai3 gou4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "采购|cai3 gou4",
+                "原材料|yuan2 cai2 liao4",
+                "原料|yuan2 liao4"
+              ],
+              "sentences": [
+                "h6-l141-s01",
+                "h6-l141-s02",
+                "h6-l141-s03",
+                "h6-l141-s04",
+                "h6-l141-s05",
+                "h6-l141-s06"
+              ],
+              "practice": [
+                "h6-l141-s07",
+                "h6-l141-s08",
+                "h6-l141-s09"
+              ]
+            },
+            {
+              "words": [
+                "仓库|cang1 ku4",
+                "现货|xian4 huo4",
+                "下单|xia4 dan1"
+              ],
+              "sentences": [
+                "h6-l141-s10",
+                "h6-l141-s11",
+                "h6-l141-s12",
+                "h6-l141-s13",
+                "h6-l141-s14",
+                "h6-l141-s15"
+              ],
+              "practice": [
+                "h6-l141-s16",
+                "h6-l141-s17",
+                "h6-l141-s18"
+              ]
+            },
+            {
+              "words": [
+                "齐全|qi2 quan2",
+                "配备|pei4 bei4"
+              ],
+              "sentences": [
+                "h6-l141-s19",
+                "h6-l141-s20",
+                "h6-l141-s21",
+                "h6-l141-s22",
+                "h6-l141-s23",
+                "h6-l141-s24"
+              ],
+              "practice": [
+                "h6-l141-s25",
+                "h6-l141-s26",
+                "h6-l141-s27"
+              ]
+            },
+            {
+              "words": [
+                "工序|gong1 xu4",
+                "添加|tian1 jia1"
+              ],
+              "extra": [
+                "老面|lao3 mian4"
+              ],
+              "sentences": [
+                "h6-l141-s28",
+                "h6-l141-s29",
+                "h6-l141-s30",
+                "h6-l141-s31",
+                "h6-l141-s32",
+                "h6-l141-s33"
+              ],
+              "practice": [
+                "h6-l141-s34",
+                "h6-l141-s35",
+                "h6-l141-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l141-s37",
+                "h6-l141-s38",
+                "h6-l141-s39",
+                "h6-l141-s40"
+              ],
+              "fresh": [
+                "h6-l141-b01",
+                "h6-l141-b02",
+                "h6-l141-b03",
+                "h6-l141-b04",
+                "h6-l141-b05",
+                "h6-l141-b06",
+                "h6-l141-b07",
+                "h6-l141-b08",
+                "h6-l141-b09",
+                "h6-l141-b10",
+                "h6-l141-b11",
+                "h6-l141-b12",
+                "h6-l141-b13",
+                "h6-l141-b14",
+                "h6-l141-b15"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l141-s41",
+                "h6-l141-s42",
+                "h6-l141-s43",
+                "h6-l141-s44",
+                "h6-l141-s45",
+                "h6-l141-s46",
+                "h6-l141-s47"
+              ],
+              "fresh": [
+                "h6-l141-b16",
+                "h6-l141-b17",
+                "h6-l141-b18",
+                "h6-l141-b19",
+                "h6-l141-b20",
+                "h6-l141-b21",
+                "h6-l141-b22",
+                "h6-l141-b23",
+                "h6-l141-b24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-pc29",
+          "title": "Zwei Läden, ein Rezept",
+          "goal": "Du hörst eine Folge über den zweiten Laden und Baozi in Hamburg und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l142",
+          "title": "Eröffnung",
+          "goal": "Du kannst über Gründung und Betrieb eines Ladens, Chaos und Beschwerden sprechen und kennst das Frühstück in Nord und Süd.",
+          "scene": "Erster Tag: Chaos, eine Kundin beschwert sich. Über der Tür hängt ein braunes Schild.",
+          "kind": "neu",
+          "words": [
+            "创建|chuang4 jian4",
+            "创立|chuang4 li4",
+            "运营|yun4 ying2",
+            "推行|tui1 xing2",
+            "混乱|hun4 luan4",
+            "投诉|tou2 su4",
+            "桥梁|qiao2 liang2",
+            "转|zhuan4",
+            "棕色|zong1 se4"
+          ],
+          "extra": [
+            "豆腐脑|dou4 fu5 nao3"
+          ],
+          "grammar": [
+            "h6-g569"
+          ],
+          "sentences": [
+            "h6-l142-s01",
+            "h6-l142-s02",
+            "h6-l142-s03",
+            "h6-l142-s04",
+            "h6-l142-s05",
+            "h6-l142-s06",
+            "h6-l142-s10",
+            "h6-l142-s11",
+            "h6-l142-s12",
+            "h6-l142-s13",
+            "h6-l142-s14",
+            "h6-l142-s15",
+            "h6-l142-s19",
+            "h6-l142-s20",
+            "h6-l142-s21",
+            "h6-l142-s22",
+            "h6-l142-s23",
+            "h6-l142-s24",
+            "h6-l142-s25",
+            "h6-l142-s28",
+            "h6-l142-s29",
+            "h6-l142-s30",
+            "h6-l142-s31",
+            "h6-l142-s32",
+            "h6-l142-s33",
+            "h6-l142-s37",
+            "h6-l142-s38",
+            "h6-l142-s39",
+            "h6-l142-s40",
+            "h6-l142-s41",
+            "h6-l142-s42",
+            "h6-l142-s43",
+            "h6-l142-s44",
+            "h6-l142-s45",
+            "h6-l142-s46",
+            "h6-l142-s47",
+            "h6-l142-s48",
+            "h6-l142-s49",
+            "h6-l142-s50"
+          ],
+          "practice": [
+            "h6-l142-s07",
+            "h6-l142-s08",
+            "h6-l142-s09",
+            "h6-l142-s16",
+            "h6-l142-s17",
+            "h6-l142-s18",
+            "h6-l142-s26",
+            "h6-l142-s27",
+            "h6-l142-s34",
+            "h6-l142-s35",
+            "h6-l142-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l142-b01",
+            "h6-l142-b02",
+            "h6-l142-b03",
+            "h6-l142-b04",
+            "h6-l142-b05",
+            "h6-l142-b07",
+            "h6-l142-b08",
+            "h6-l142-b09",
+            "h6-l142-b10",
+            "h6-l142-b11",
+            "h6-l142-b12",
+            "h6-l142-b13",
+            "h6-l142-b14",
+            "h6-l142-b15"
+          ],
+          "drills": [
+            {
+              "s": "h6-l142-s20",
+              "gap": 26,
+              "wrong": [
+                "运营|yun4 ying2",
+                "推行|tui1 xing2"
+              ]
+            },
+            {
+              "s": "h6-l142-s29",
+              "gap": 2,
+              "wrong": [
+                "混乱|hun4 luan4",
+                "投诉|tou2 su4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "创建|chuang4 jian4",
+                "创立|chuang4 li4"
+              ],
+              "sentences": [
+                "h6-l142-s01",
+                "h6-l142-s02",
+                "h6-l142-s03",
+                "h6-l142-s04",
+                "h6-l142-s05",
+                "h6-l142-s06"
+              ],
+              "practice": [
+                "h6-l142-s07",
+                "h6-l142-s08",
+                "h6-l142-s09"
+              ]
+            },
+            {
+              "words": [
+                "运营|yun4 ying2",
+                "推行|tui1 xing2"
+              ],
+              "sentences": [
+                "h6-l142-s10",
+                "h6-l142-s11",
+                "h6-l142-s12",
+                "h6-l142-s13",
+                "h6-l142-s14",
+                "h6-l142-s15"
+              ],
+              "practice": [
+                "h6-l142-s16",
+                "h6-l142-s17",
+                "h6-l142-s18"
+              ]
+            },
+            {
+              "words": [
+                "混乱|hun4 luan4",
+                "投诉|tou2 su4"
+              ],
+              "sentences": [
+                "h6-l142-s19",
+                "h6-l142-s20",
+                "h6-l142-s21",
+                "h6-l142-s22",
+                "h6-l142-s23",
+                "h6-l142-s24",
+                "h6-l142-s25"
+              ],
+              "practice": [
+                "h6-l142-s26",
+                "h6-l142-s27"
+              ]
+            },
+            {
+              "words": [
+                "桥梁|qiao2 liang2",
+                "转|zhuan4",
+                "棕色|zong1 se4"
+              ],
+              "sentences": [
+                "h6-l142-s28",
+                "h6-l142-s29",
+                "h6-l142-s30",
+                "h6-l142-s31",
+                "h6-l142-s32",
+                "h6-l142-s33"
+              ],
+              "practice": [
+                "h6-l142-s34",
+                "h6-l142-s35",
+                "h6-l142-s36"
+              ]
+            },
+            {
+              "extra": [
+                "豆腐脑|dou4 fu5 nao3"
+              ],
+              "grammar": [
+                "h6-g569"
+              ],
+              "sentences": [
+                "h6-l142-s37",
+                "h6-l142-s38",
+                "h6-l142-s39",
+                "h6-l142-s40",
+                "h6-l142-s41",
+                "h6-l142-s42",
+                "h6-l142-s43"
+              ],
+              "fresh": [
+                "h6-l142-b01",
+                "h6-l142-b02",
+                "h6-l142-b03",
+                "h6-l142-b04",
+                "h6-l142-b05"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l142-s44",
+                "h6-l142-s45",
+                "h6-l142-s46",
+                "h6-l142-s47",
+                "h6-l142-s48",
+                "h6-l142-s49",
+                "h6-l142-s50"
+              ],
+              "fresh": [
+                "h6-l142-b07",
+                "h6-l142-b08",
+                "h6-l142-b09",
+                "h6-l142-b10",
+                "h6-l142-b11",
+                "h6-l142-b12",
+                "h6-l142-b13",
+                "h6-l142-b14",
+                "h6-l142-b15"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-st29",
+          "title": "Der erste Morgen",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-t29",
+          "title": "Test: Ein zweiter Laden",
+          "goal": "Du sprichst über Gründung, Kosten, Personal, Einkauf und den ersten Tag eines Ladens und setzt Grenzen mit 到 … 为止.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l138-s03",
+            "h6-l138-s04",
+            "h6-l138-s06",
+            "h6-l138-s11",
+            "h6-l138-s13",
+            "h6-l138-s23",
+            "h6-l138-s24",
+            "h6-l138-s37",
+            "h6-l139-s03",
+            "h6-l139-s05",
+            "h6-l139-s10",
+            "h6-l139-s12",
+            "h6-l139-s14",
+            "h6-l139-s18",
+            "h6-l139-s22",
+            "h6-l139-s27",
+            "h6-l140-s03",
+            "h6-l140-s04",
+            "h6-l140-s11",
+            "h6-l140-s13",
+            "h6-l140-s21",
+            "h6-l140-s22",
+            "h6-l140-s27",
+            "h6-l140-s44",
+            "h6-l141-s01",
+            "h6-l141-s05",
+            "h6-l141-s11",
+            "h6-l141-s13",
+            "h6-l141-s20",
+            "h6-l141-s22",
+            "h6-l141-s38",
+            "h6-l141-s41",
+            "h6-l142-s03",
+            "h6-l142-s12",
+            "h6-l142-s15",
+            "h6-l142-s24",
+            "h6-l142-s25",
+            "h6-l142-s32",
+            "h6-l142-s33",
+            "h6-l142-s46"
+          ],
+          "write": [
+            "一贯|yi2 guan4",
+            "丧失|sang4 shi1",
+            "均匀|jun1 yun2",
+            "仓库|cang1 ku4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l138-s03",
+                "h6-l138-s04",
+                "h6-l138-s06",
+                "h6-l138-s11",
+                "h6-l138-s13",
+                "h6-l138-s23",
+                "h6-l138-s24",
+                "h6-l138-s37"
+              ]
+            },
+            {
+              "review": [
+                "h6-l139-s03",
+                "h6-l139-s05",
+                "h6-l139-s10",
+                "h6-l139-s12",
+                "h6-l139-s14",
+                "h6-l139-s18",
+                "h6-l139-s22",
+                "h6-l139-s27"
+              ]
+            },
+            {
+              "review": [
+                "h6-l140-s03",
+                "h6-l140-s04",
+                "h6-l140-s11",
+                "h6-l140-s13",
+                "h6-l140-s21",
+                "h6-l140-s22",
+                "h6-l140-s27",
+                "h6-l140-s44"
+              ]
+            },
+            {
+              "review": [
+                "h6-l141-s01",
+                "h6-l141-s05",
+                "h6-l141-s11",
+                "h6-l141-s13",
+                "h6-l141-s20",
+                "h6-l141-s22",
+                "h6-l141-s38",
+                "h6-l141-s41"
+              ]
+            },
+            {
+              "review": [
+                "h6-l142-s03",
+                "h6-l142-s12",
+                "h6-l142-s15",
+                "h6-l142-s24",
+                "h6-l142-s25",
+                "h6-l142-s32",
+                "h6-l142-s33",
+                "h6-l142-s46"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv29-zeichen",
+          "after": "h6-cv29"
+        },
+        {
+          "id": "h6-u29-zeichen",
+          "after": "h6-st29"
+        }
+      ]
     }
   ]
 }

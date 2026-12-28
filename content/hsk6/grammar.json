@@ -2791,6 +2791,157 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g560",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 438",
+      "title": "Bis: 到 … 为止",
+      "summary": "到 … 为止 (dào … wéizhǐ) setzt eine Grenze: bis zu einem Zeitpunkt, einer Stelle oder einem Ergebnis, und nicht weiter. 我们先算到年底为止。 Wir rechnen erst einmal bis zum Jahresende.",
+      "explain": [
+        "为止 steht am Ende, vorn steht 到: 到 + Zeit, Ort oder Ereignis + 为止. Oft steht der Ausdruck am Satzanfang und sagt, bis wann etwas gilt oder gezählt ist: 到年底为止 (dào niándǐ wéizhǐ) „bis Jahresende“, 到目前为止 (dào mùqián wéizhǐ) „bis jetzt“.",
+        "Hinter einem Verb sagt 到 … 为止, wie lange man etwas tut: bis ein Ziel erreicht ist. 练到满意为止 (liàn dào mǎnyì wéizhǐ) „üben, bis man zufrieden ist“, 干到半夜为止 (gàn dào bànyè wéizhǐ) „bis Mitternacht arbeiten“.",
+        "到这儿为止 (dào zhèr wéizhǐ) beendet etwas: „bis hierher, dann ist Schluss“. 今天就讨论到这儿为止。 „Für heute beenden wir die Diskussion hier.“"
+      ],
+      "patterns": [
+        {
+          "form": "到 + Zeit + 为止，…",
+          "de": "bis (zu) … (mit diesem Zeitpunkt)"
+        },
+        {
+          "form": "Verb + 到 + Ziel + 为止",
+          "de": "… tun, bis …"
+        },
+        {
+          "form": "到目前为止",
+          "de": "bis jetzt"
+        }
+      ],
+      "examples": [
+        "h6-l139-s27",
+        "h6-l139-s28",
+        "h6-l139-s30"
+      ],
+      "pitfalls": [
+        "为止 braucht vorn 到: nicht 年底为止, sondern 到年底为止.",
+        "到年底为止 schließt das Jahresende mit ein. 年底以前 (niándǐ yǐqián) heißt „vor Jahresende“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g565",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 421",
+      "title": "Gegenüberstellung: 恰好, 正好, 刚好",
+      "summary": "Alle drei heißen „genau, gerade richtig“ oder „zufällig gerade“. 正好 ist das Wort des Alltags, 刚好 steht besonders gern bei einer knappen Menge (gerade so viel, nicht mehr), 恰好 klingt geschrieben und steht oft in Berichten und Zeitungen.",
+      "explain": [
+        "正好 (zhènghǎo, Lektion {lektion:h4-g273}) passt im Gespräch fast überall: hinter dem Verb mit 得 (de): 来得正好 (lái de zhènghǎo) „kommt genau richtig“, allein als Prädikat (时间正好 „die Zeit passt“) und vor dem Verb für einen günstigen Zufall: 我正好在银行附近 (wǒ zhènghǎo zài yínháng fùjìn) „ich bin gerade in der Nähe der Bank“.",
+        "刚好 (gānghǎo, Lektion {lektion:h5-g870}) kann dasselbe wie 正好, steht aber besonders gern bei Zahlen und Mengen, die gerade eben reichen: 钱刚好够 (qián gānghǎo gòu) „das Geld reicht gerade so“, 刚好一百块 „genau hundert Yuan“. 恰好 (qiàhǎo, Lektion {lektion:h6-g240}) ist schriftlicher und steht meist vor dem Verb oder einer Zahl: 那天恰好是星期一 (nà tiān qiàhǎo shì xīngqīyī) „der Tag war zufällig ein Montag“. Im Gespräch sagt man dafür meist 正好."
+      ],
+      "patterns": [
+        {
+          "form": "正好 + Verb / Verb + 得 (de) + 正好",
+          "de": "zufällig gerade; genau richtig (im Gespräch)"
+        },
+        {
+          "form": "刚好 + Zahl / 刚好够",
+          "de": "genau, gerade so viel"
+        },
+        {
+          "form": "恰好 + Verb / Zahl",
+          "de": "genau, zufällig gerade (geschrieben)"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Keines der drei heißt „gerade eben, vor kurzem“. Dafür steht 刚 (gāng) allein: 他刚走 „er ist gerade gegangen“."
+      ],
+      "contrast": {
+        "sides": [
+          {
+            "label": "正好",
+            "text": "Im Gespräch: kommt genau richtig, passt zufällig gut.",
+            "sentence": "h6-l139-s39"
+          },
+          {
+            "label": "刚好",
+            "text": "Eine Menge reicht gerade so, nicht mehr.",
+            "sentence": "h6-l139-s37"
+          },
+          {
+            "label": "恰好",
+            "text": "Geschrieben, etwa in einem Bericht: genau, zufällig gerade.",
+            "sentence": "h6-l139-s40"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Xiaoyu zählt alles zusammen: Das Geld reicht, aber es bleibt kein Yuan übrig.",
+            "answer": "h6-l139-s37",
+            "wrong": [
+              "h6-l139-s39"
+            ],
+            "why": "Eine knappe Menge, die gerade reicht: 刚好够. 来得正好 sagt dagegen, dass jemand im richtigen Moment kommt."
+          },
+          {
+            "situation": "Haoran braucht jemanden zum Messen, und genau da meldet sich Xiao Zhou.",
+            "answer": "h6-l139-s39",
+            "wrong": [
+              "h6-l139-s40"
+            ],
+            "why": "Im Gespräch sagt man 来得正好 „du kommst genau richtig“. Der Satz mit 恰好 stammt aus einem Bericht."
+          },
+          {
+            "situation": "Ein Bericht im Netz schreibt, dass der Schreibwarenladen genau an seinem dreißigsten Jahrestag schloss.",
+            "answer": "h6-l139-s40",
+            "wrong": [
+              "h6-l139-s42"
+            ],
+            "why": "Berichte und Zeitungen schreiben gern 恰好. Der Satz mit 刚好 rechnet dagegen nach, ob eine Zahl gerade so reicht."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g569",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Frühstück in Nord und Süd (南北早餐)",
+      "summary": "Zum Frühstück, 早饭 (zǎofàn) oder 早餐 (zǎocān), isst man in China selten Brot. Im Norden gibt es oft Sojamilch, 豆浆 (dòujiāng), mit frittierten Teigstangen, 油条 (yóutiáo), dazu Baozi oder einen gefüllten Crêpe, 煎饼 (jiānbing). Viele kaufen das Frühstück auf dem Weg zur Arbeit an einem kleinen Laden oder Stand; darum öffnen Baozi-Läden so früh.",
+      "explain": [
+        "Im Süden sieht das Frühstück oft anders aus. In Guangdong geht man zum Morgentee, 早茶 (zǎochá): In einem Teehaus stehen Tee und viele kleine Gerichte, 点心 (diǎnxin), auf dem Tisch, und gerade ältere Leute sitzen dort gern lange. Man sagt dafür 一盅两件 (yì zhōng liǎng jiàn) „eine Kanne Tee, zwei Häppchen“. In Wuhan heißt frühstücken sogar 过早 (guòzǎo), und am bekanntesten sind dort heiße, trockene Nudeln mit Sesampaste, 热干面 (règānmiàn).",
+        "Ein beliebter Streit im Netz dreht sich um Tofupudding, 豆腐脑 (dòufunǎo): Im Norden isst man ihn meist salzig, mit einer würzigen Soße, in vielen Gegenden des Südens süß, mit Zuckersirup. Man nennt das spöttisch den Streit zwischen süß und salzig, 甜咸之争 (tián xián zhī zhēng). Ernst nimmt ihn kaum jemand, aber fast jeder hat eine Meinung."
+      ],
+      "patterns": [
+        {
+          "form": "豆浆油条 (dòujiāng yóutiáo)",
+          "de": "Sojamilch und Teigstangen, das klassische Frühstück im Norden"
+        },
+        {
+          "form": "早茶 (zǎochá)",
+          "de": "Morgentee mit kleinen Gerichten, vor allem in Guangdong"
+        },
+        {
+          "form": "过早 (guòzǎo)",
+          "de": "frühstücken (so sagt man in Wuhan)"
+        },
+        {
+          "form": "甜咸之争 (tián xián zhī zhēng)",
+          "de": "der Streit, ob Tofupudding süß oder salzig gehört"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

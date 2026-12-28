@@ -37814,6 +37814,1312 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv29",
+      "title": "Kann er das?",
+      "scene": "Haoran zweifelt, ob Meister Mas junger Lehrling den neuen Laden schafft. Lena kommt zum Frühstück.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "ma": {
+          "name": "马师傅",
+          "de": "Meister Ma",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv29-01",
+          "who": "haoran",
+          "zh": "丽娜，你来得正好，帮我想一件事。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "来|lai2",
+            "得|de5",
+            "正好|zheng4 hao3",
+            "帮|bang1",
+            "我|wo3",
+            "想|xiang3",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "li4 na4 , ni3/lai2/de5/zheng4 hao3 , bang1/wo2/xiang3/yi2/jian4/shi4 .",
+          "de": "Lena, du kommst genau richtig. Hilf mir mal, über etwas nachzudenken.",
+          "lit": "Lena, du bist genau richtig gekommen, hilf mir, über eine Sache nachzudenken."
+        },
+        {
+          "id": "h6-cv29-02",
+          "who": "lena",
+          "zh": "怎么了？是新店的事吗？我听晓雨说，二十二号开业。",
+          "words": [
+            "怎么|zen3 me5",
+            "了|le5",
+            "是|shi4",
+            "新|xin1",
+            "店|dian4",
+            "的|de5",
+            "事|shi4",
+            "吗|ma5",
+            "我|wo3",
+            "听|ting1",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "二|er4",
+            "十|shi2",
+            "二|er4",
+            "号|hao4",
+            "开业|kai1 ye4"
+          ],
+          "spoken": "zen3 me5/le5 ? shi4/xin1/dian4/de5/shi4/ma5 ? wo3/ting1/xiao2 yu3/shuo1 , er4/shi2/er4/hao4/kai1 ye4 .",
+          "de": "Was ist los? Geht es um den neuen Laden? Xiaoyu hat gesagt, am Zweiundzwanzigsten ist Eröffnung.",
+          "lit": "Was ist los? Ist es die Sache mit dem neuen Laden? Ich habe von Xiaoyu gehört, am 22. wird eröffnet.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "怎么了？你要把老店卖了吗？",
+                "words": [
+                  "怎么|zen3 me5",
+                  "了|le5",
+                  "你|ni3",
+                  "要|yao4",
+                  "把|ba3",
+                  "老|lao3",
+                  "店|dian4",
+                  "卖|mai4",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "zen3 me5/le5 ? ni3/yao4/ba2/lao3/dian4/mai4/le5/ma5 ?",
+                "de": "Was ist los? Willst du den alten Laden verkaufen?",
+                "why": "Haoran eröffnet einen zweiten Laden, den alten behält er."
+              },
+              {
+                "zh": "不好意思，我今天很忙，没有时间。",
+                "words": [
+                  "不好意思|bu4 hao3 yi4 si5",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "很|hen3",
+                  "忙|mang2",
+                  "没有|mei2 you3",
+                  "时间|shi2 jian1"
+                ],
+                "spoken": "bu4 hao3 yi4 si5 , wo3/jin1 tian1/hen3/mang2 , mei2 you3/shi2 jian1 .",
+                "de": "Tut mir leid, ich habe heute viel zu tun und keine Zeit.",
+                "why": "Lena ist gerade zum Frühstück gekommen und hilft gern."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv29-03",
+          "who": "haoran",
+          "zh": "对。马师傅想让他的徒弟小石管新店的厨房。我考验了他一个星期，他做得一点儿也不差。",
+          "words": [
+            "对|dui4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "想|xiang3",
+            "让|rang4",
+            "他|ta1",
+            "的|de5",
+            "徒弟|tu2 di4",
+            "小|xiao3",
+            "石|shi2",
+            "管|guan3",
+            "新|xin1",
+            "店|dian4",
+            "的|de5",
+            "厨房|chu2 fang2",
+            "我|wo3",
+            "考验|kao3 yan4",
+            "了|le5",
+            "他|ta1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "他|ta1",
+            "做|zuo4",
+            "得|de5",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "差|cha4"
+          ],
+          "spoken": "dui4 . ma3/shi1 fu5/xiang3/rang4/ta1/de5/tu2 di4/xiao3/shi2/guan3/xin1/dian4/de5/chu2 fang2 . wo2/kao3 yan4/le5/ta1/yi2/ge5/xing1 qi1 , ta1/zuo4/de5/yi4 dian2 r5/ye3/bu2/cha4 .",
+          "de": "Ja. Meister Ma will, dass sein Lehrling Xiao Shi die Küche im neuen Laden führt. Ich habe ihn eine Woche lang auf die Probe gestellt, und er war kein bisschen schlecht.",
+          "lit": "Ja. Meister Ma will seinen Lehrling Xiao Shi die Küche des neuen Ladens führen lassen. Ich habe ihn eine Woche geprüft, er hat es kein bisschen schlecht gemacht."
+        },
+        {
+          "id": "h6-cv29-04",
+          "who": "lena",
+          "zh": "那不是很好吗？你还担心什么？",
+          "words": [
+            "那|na4",
+            "不|bu4",
+            "是|shi4",
+            "很|hen3",
+            "好|hao3",
+            "吗|ma5",
+            "你|ni3",
+            "还|hai2",
+            "担心|dan1 xin1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/bu2/shi4/hen2/hao3/ma5 ? ni3/hai2/dan1 xin1/shen2 me5 ?",
+          "de": "Das ist doch gut, oder? Was macht dir dann noch Sorgen?",
+          "lit": "Ist das nicht sehr gut? Worüber machst du dir noch Sorgen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你为什么还让他走？",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "为什么|wei4 shen2 me5",
+                  "还|hai2",
+                  "让|rang4",
+                  "他|ta1",
+                  "走|zou3"
+                ],
+                "spoken": "na4/ni3/wei4 shen2 me5/hai2/rang4/ta1/zou3 ?",
+                "de": "Warum lässt du ihn dann gehen?",
+                "why": "Niemand will Xiao Shi wegschicken; es geht darum, ob er den neuen Laden schafft."
+              },
+              {
+                "zh": "一个星期太长了，你应该只考验他一天。",
+                "words": [
+                  "一|yi1",
+                  "个|ge4",
+                  "星期|xing1 qi1",
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "只|zhi3",
+                  "考验|kao3 yan4",
+                  "他|ta1",
+                  "一|yi1",
+                  "天|tian1"
+                ],
+                "spoken": "yi2/ge5/xing1 qi1/tai4/chang2/le5 , ni3/ying1 gai1/zhi2/kao3 yan4/ta1/yi4/tian1 .",
+                "de": "Eine Woche ist zu lang, du hättest ihn nur einen Tag prüfen sollen.",
+                "why": "Haoran zweifelt an Xiao Shi, nicht an der Länge der Probe."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv29-05",
+          "who": "haoran",
+          "zh": "他才二十二岁，平时一天也不说几句。新店要是来了不好说话的客人，他怎么办？",
+          "words": [
+            "他|ta1",
+            "才|cai2",
+            "二|er4",
+            "十|shi2",
+            "二|er4",
+            "岁|sui4",
+            "平时|ping2 shi2",
+            "一|yi1",
+            "天|tian1",
+            "也|ye3",
+            "不|bu4",
+            "说|shuo1",
+            "几|ji3",
+            "句|ju4",
+            "新|xin1",
+            "店|dian4",
+            "要是|yao4 shi5",
+            "来|lai2",
+            "了|le5",
+            "不|bu4",
+            "好|hao3",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "客人|ke4 ren2",
+            "他|ta1",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "ta1/cai2/er4/shi2/er4/sui4 , ping2 shi2/yi4/tian1/ye3/bu4/shuo1/ji3/ju4 . xin1/dian4/yao4 shi5/lai2/le5/bu4/hao3/shuo1 hua4/de5/ke4 ren2 , ta1/zen3 me5 ban4 ?",
+          "de": "Er ist erst zweiundzwanzig und sagt am Tag kaum ein paar Sätze. Was macht er, wenn im neuen Laden ein schwieriger Kunde kommt?",
+          "lit": "Er ist erst zweiundzwanzig, normalerweise sagt er an einem Tag auch keine paar Sätze. Wenn in den neuen Laden ein Kunde kommt, mit dem schwer zu reden ist, was macht er dann?"
+        },
+        {
+          "id": "h6-cv29-06",
+          "who": "ma",
+          "zh": "包包子靠的是手，不是嘴。至于客人，前面有人收钱，他在后面包包子。",
+          "words": [
+            "包|bao1",
+            "包子|bao1 zi5",
+            "靠|kao4",
+            "的|de5",
+            "是|shi4",
+            "手|shou3",
+            "不|bu4",
+            "是|shi4",
+            "嘴|zui3",
+            "至于|zhi4 yu2",
+            "客人|ke4 ren2",
+            "前面|qian2 mian4",
+            "有|you3",
+            "人|ren2",
+            "收|shou1",
+            "钱|qian2",
+            "他|ta1",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "包|bao1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "bao1/bao1 zi5/kao4/de5/shi4/shou3 , bu2/shi4/zui3 . zhi4 yu2/ke4 ren2 , qian2 mian5/you3/ren2/shou1/qian2 , ta1/zai4/hou4 mian5/bao1/bao1 zi5 .",
+          "de": "Baozi faltet man mit den Händen, nicht mit dem Mund. Und was die Kunden angeht: Vorn kassiert jemand, er faltet hinten.",
+          "lit": "Beim Baozi-Falten verlässt man sich auf die Hände, nicht auf den Mund. Was die Kunden betrifft, vorn ist jemand, der Geld nimmt, er faltet hinten Baozi."
+        },
+        {
+          "id": "h6-cv29-07",
+          "who": "lena",
+          "zh": "而且头两个星期小周也在新店，对吧？有她在，石头不用自己面对客人。",
+          "words": [
+            "而且|er2 qie3",
+            "头|tou2",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "小|xiao3",
+            "周|zhou1",
+            "也|ye3",
+            "在|zai4",
+            "新|xin1",
+            "店|dian4",
+            "对|dui4",
+            "吧|ba5",
+            "有|you3",
+            "她|ta1",
+            "在|zai4",
+            "石头|shi2 tou5",
+            "不用|bu2 yong4",
+            "自己|zi4 ji3",
+            "面对|mian4 dui4",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "er2 qie3/tou2/liang3/ge5/xing1 qi1/xiao3/zhou1/ye3/zai4/xin1/dian4 , dui4/ba5 ? you3/ta1/zai4 , shi2 tou5/bu2 yong4/zi4 ji3/mian4 dui4/ke4 ren2 .",
+          "de": "Und in den ersten zwei Wochen ist doch auch Xiao Zhou im neuen Laden, oder? Mit ihr muss Stein den Kunden nicht allein gegenübertreten.",
+          "lit": "Außerdem ist in den ersten zwei Wochen Xiao Zhou auch im neuen Laden, richtig? Wenn sie da ist, muss Stein nicht selbst den Kunden gegenüberstehen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "可是小周下个月就不在北京了。",
+                "words": [
+                  "可是|ke3 shi4",
+                  "小|xiao3",
+                  "周|zhou1",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "就|jiu4",
+                  "不|bu4",
+                  "在|zai4",
+                  "北京|bei3 jing1",
+                  "了|le5"
+                ],
+                "spoken": "ke3 shi4/xiao3/zhou1/xia4/ge5/yue4/jiu4/bu2/zai4/bei3 jing1/le5 .",
+                "de": "Aber Xiao Zhou ist nächsten Monat nicht mehr in Peking.",
+                "why": "Davon war nie die Rede; Xiao Zhou hilft in den ersten zwei Wochen im neuen Laden."
+              },
+              {
+                "zh": "那让石头去收钱，小周去包包子吧。",
+                "words": [
+                  "那|na4",
+                  "让|rang4",
+                  "石头|shi2 tou5",
+                  "去|qu4",
+                  "收|shou1",
+                  "钱|qian2",
+                  "小|xiao3",
+                  "周|zhou1",
+                  "去|qu4",
+                  "包|bao1",
+                  "包子|bao1 zi5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/rang4/shi2 tou5/qu4/shou1/qian2 , xiao3/zhou1/qu4/bao1/bao1 zi5/ba5 .",
+                "de": "Dann soll Stein kassieren und Xiao Zhou Baozi falten.",
+                "why": "Xiao Shi ist der Koch; die Rollen zu tauschen löst Haorans Sorge nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv29-08",
+          "who": "haoran",
+          "zh": "道理我都懂。可是他从业才四年，我怕他自己管不好一个厨房。",
+          "words": [
+            "道理|dao4 li3",
+            "我|wo3",
+            "都|dou1",
+            "懂|dong3",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "从业|cong2 ye4",
+            "才|cai2",
+            "四|si4",
+            "年|nian2",
+            "我|wo3",
+            "怕|pa4",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "管|guan3",
+            "不|bu4",
+            "好|hao3",
+            "一|yi1",
+            "个|ge4",
+            "厨房|chu2 fang2"
+          ],
+          "spoken": "dao4 li2/wo3/dou1/dong3 . ke3 shi4/ta1/cong2 ye4/cai2/si4/nian2 , wo3/pa4/ta1/zi4 ji2/guan3/bu4/hao3/yi2/ge5/chu2 fang2 .",
+          "de": "Das verstehe ich ja alles. Aber er ist erst vier Jahre im Beruf, ich fürchte, er kann eine Küche allein nicht führen.",
+          "lit": "Die Begründung verstehe ich ganz. Aber er ist erst vier Jahre im Beruf, ich fürchte, er selbst kann eine Küche nicht gut führen."
+        },
+        {
+          "id": "h6-cv29-09",
+          "who": "ma",
+          "zh": "四年还少？我十九岁就管了一个厨房，那时候我才学了三年。",
+          "words": [
+            "四|si4",
+            "年|nian2",
+            "还|hai2",
+            "少|shao3",
+            "我|wo3",
+            "十|shi2",
+            "九|jiu3",
+            "岁|sui4",
+            "就|jiu4",
+            "管|guan3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "厨房|chu2 fang2",
+            "那|na4",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "才|cai2",
+            "学|xue2",
+            "了|le5",
+            "三|san1",
+            "年|nian2"
+          ],
+          "spoken": "si4/nian2/hai2/shao3 ? wo3/shi2/jiu3/sui4/jiu4/guan3/le5/yi2/ge5/chu2 fang2 , na4/shi2 hou5/wo3/cai2/xue2/le5/san1/nian2 .",
+          "de": "Vier Jahre sind dir zu wenig? Ich habe mit neunzehn eine Küche geführt, da hatte ich gerade drei Jahre gelernt.",
+          "lit": "Vier Jahre sind noch wenig? Ich habe mit neunzehn schon eine Küche geführt, damals hatte ich erst drei Jahre gelernt."
+        },
+        {
+          "id": "h6-cv29-10",
+          "who": "lena",
+          "zh": "十九岁？比石头还小！马师傅，那是一个什么样的厨房？",
+          "words": [
+            "十|shi2",
+            "九|jiu3",
+            "岁|sui4",
+            "比|bi3",
+            "石头|shi2 tou5",
+            "还|hai2",
+            "小|xiao3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "那|na4",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "什么|shen2 me5",
+            "样|yang4",
+            "的|de5",
+            "厨房|chu2 fang2"
+          ],
+          "spoken": "shi2/jiu3/sui4 ? bi3/shi2 tou5/hai2/xiao3 ! ma3/shi1 fu5 , na4/shi4/yi2/ge5/shen2 me5/yang4/de5/chu2 fang2 ?",
+          "de": "Mit neunzehn? Jünger als Stein! Meister Ma, was war das für eine Küche?",
+          "lit": "Neunzehn? Noch jünger als Stein! Meister Ma, was für eine Küche war das?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "十九岁？那您一定很早就不想干了吧。",
+                "words": [
+                  "十|shi2",
+                  "九|jiu3",
+                  "岁|sui4",
+                  "那|na4",
+                  "您|nin2",
+                  "一定|yi2 ding4",
+                  "很|hen3",
+                  "早|zao3",
+                  "就|jiu4",
+                  "不|bu4",
+                  "想|xiang3",
+                  "干|gan4",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "shi2/jiu3/sui4 ? na4/nin2/yi2 ding4/hen2/zao3/jiu4/bu4/xiang3/gan4/le5/ba5 .",
+                "de": "Mit neunzehn? Dann hatten Sie bestimmt bald keine Lust mehr.",
+                "why": "Meister Ma macht seit über dreißig Jahren Baozi."
+              },
+              {
+                "zh": "您十九岁的时候还在上大学吧？",
+                "words": [
+                  "您|nin2",
+                  "十|shi2",
+                  "九|jiu3",
+                  "岁|sui4",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "还|hai2",
+                  "在|zai4",
+                  "上|shang4",
+                  "大学|da4 xue2",
+                  "吧|ba5"
+                ],
+                "spoken": "nin2/shi2/jiu3/sui4/de5/shi2 hou5/hai2/zai4/shang4/da4 xue2/ba5 ?",
+                "de": "Mit neunzehn waren Sie doch noch an der Uni?",
+                "why": "Er sagt gerade, dass er da schon drei Jahre gelernt hatte."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv29-11",
+          "who": "ma",
+          "zh": "一个工厂的食堂，每天中午三百多个工人吃饭。我师父突然病了，厂里没有别人，就让我管厨房。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "工厂|gong1 chang3",
+            "的|de5",
+            "食堂|shi2 tang2",
+            "每|mei3",
+            "天|tian1",
+            "中午|zhong1 wu3",
+            "三|san1",
+            "百|bai3",
+            "多|duo1",
+            "个|ge4",
+            "工人|gong1 ren2",
+            "吃|chi1",
+            "饭|fan4",
+            "我|wo3",
+            "师父|shi1 fu5",
+            "突然|tu1 ran2",
+            "病|bing4",
+            "了|le5",
+            "厂|chang3",
+            "里|li3",
+            "没有|mei2 you3",
+            "别人|bie2 ren2",
+            "就|jiu4",
+            "让|rang4",
+            "我|wo3",
+            "管|guan3",
+            "厨房|chu2 fang2"
+          ],
+          "spoken": "yi2/ge5/gong1 chang3/de5/shi2 tang2 , mei3/tian1/zhong1 wu3/san1/bai3/duo1/ge5/gong1 ren2/chi1/fan4 . wo3/shi1 fu5/tu1 ran2/bing4/le5 , chang2/li3/mei2 you3/bie2 ren2 , jiu4/rang4/wo2/guan3/chu2 fang2 .",
+          "de": "Die Kantine einer Fabrik, jeden Mittag aßen dort über dreihundert Arbeiter. Mein Lehrmeister wurde plötzlich krank, in der Fabrik gab es sonst niemanden, also sollte ich die Küche führen.",
+          "lit": "Die Kantine einer Fabrik, jeden Mittag aßen über dreihundert Arbeiter. Mein Lehrmeister ist plötzlich krank geworden, in der Fabrik gab es keinen anderen, da ließen sie mich die Küche führen."
+        },
+        {
+          "id": "h6-cv29-12",
+          "who": "haoran",
+          "zh": "这个您以前从来没说过。",
+          "words": [
+            "这个|zhe4 ge5",
+            "您|nin2",
+            "以前|yi3 qian2",
+            "从来|cong2 lai2",
+            "没|mei2",
+            "说|shuo1",
+            "过|guo5"
+          ],
+          "spoken": "zhe4 ge5/nin2/yi3 qian2/cong2 lai2/mei2/shuo1/guo5 .",
+          "de": "Das haben Sie nie erzählt.",
+          "lit": "Das haben Sie früher nie gesagt."
+        },
+        {
+          "id": "h6-cv29-13",
+          "who": "ma",
+          "zh": "没什么好说的。第一个星期，有一天我忘了往肉里放盐，三百多个包子一点儿味道也没有。",
+          "words": [
+            "没|mei2",
+            "什么|shen2 me5",
+            "好|hao3",
+            "说|shuo1",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "有|you3",
+            "一|yi1",
+            "天|tian1",
+            "我|wo3",
+            "忘|wang4",
+            "了|le5",
+            "往|wang3",
+            "肉|rou4",
+            "里|li3",
+            "放|fang4",
+            "盐|yan2",
+            "三|san1",
+            "百|bai3",
+            "多|duo1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "一点儿|yi4 dian3 r5",
+            "味道|wei4 dao4",
+            "也|ye3",
+            "没有|mei2 you3"
+          ],
+          "spoken": "mei2/shen2 me5/hao3/shuo1/de5 . di4/yi1/ge5/xing1 qi1 , you3/yi4/tian1/wo3/wang4/le5/wang3/rou4/li3/fang4/yan2 , san1/bai3/duo1/ge5/bao1 zi5/yi4 dian3 r5/wei4 dao4/ye3/mei2 you3 .",
+          "de": "Da gibt es nicht viel zu erzählen. In der ersten Woche habe ich eines Tages vergessen, das Fleisch zu salzen, über dreihundert Baozi schmeckten nach gar nichts.",
+          "lit": "Es gibt nichts, was gut zu erzählen wäre. In der ersten Woche habe ich an einem Tag vergessen, Salz ins Fleisch zu tun, über dreihundert Baozi hatten kein bisschen Geschmack."
+        },
+        {
+          "id": "h6-cv29-14",
+          "who": "lena",
+          "zh": "那工人们一定很生气吧？",
+          "words": [
+            "那|na4",
+            "工人|gong1 ren2",
+            "们|men5",
+            "一定|yi2 ding4",
+            "很|hen3",
+            "生气|sheng1 qi4",
+            "吧|ba5"
+          ],
+          "spoken": "na4/gong1 ren2/men5/yi2 ding4/hen3/sheng1 qi4/ba5 ?",
+          "de": "Dann waren die Arbeiter bestimmt ziemlich sauer, oder?",
+          "lit": "Dann waren die Arbeiter bestimmt sehr wütend, oder?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那工人们一定很喜欢吧？",
+                "words": [
+                  "那|na4",
+                  "工人|gong1 ren2",
+                  "们|men5",
+                  "一定|yi2 ding4",
+                  "很|hen3",
+                  "喜欢|xi3 huan5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/gong1 ren2/men5/yi2 ding4/hen2/xi3 huan5/ba5 ?",
+                "de": "Das hat den Arbeitern bestimmt gefallen?",
+                "why": "Baozi ohne Salz schmecken nach nichts; das gefällt niemandem."
+              },
+              {
+                "zh": "那您后来再也没包过包子吧？",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "后来|hou4 lai2",
+                  "再|zai4",
+                  "也|ye3",
+                  "没|mei2",
+                  "包|bao1",
+                  "过|guo5",
+                  "包子|bao1 zi5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/hou4 lai2/zai4/ye3/mei2/bao1/guo5/bao1 zi5/ba5 ?",
+                "de": "Danach haben Sie bestimmt nie wieder Baozi gemacht?",
+                "why": "Er macht seit über dreißig Jahren Baozi."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv29-15",
+          "who": "ma",
+          "zh": "有人骂，也有人笑。我师父在医院听说了，就让人带来一句：错了就错了，明天改过来。",
+          "words": [
+            "有|you3",
+            "人|ren2",
+            "骂|ma4",
+            "也|ye3",
+            "有|you3",
+            "人|ren2",
+            "笑|xiao4",
+            "我|wo3",
+            "师父|shi1 fu5",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "听说|ting1 shuo1",
+            "了|le5",
+            "就|jiu4",
+            "让|rang4",
+            "人|ren2",
+            "带|dai4",
+            "来|lai2",
+            "一|yi1",
+            "句|ju4",
+            "错|cuo4",
+            "了|le5",
+            "就|jiu4",
+            "错|cuo4",
+            "了|le5",
+            "明天|ming2 tian1",
+            "改|gai3",
+            "过来|guo4 lai2"
+          ],
+          "spoken": "you3/ren2/ma4 , ye2/you3/ren2/xiao4 . wo3/shi1 fu5/zai4/yi1 yuan4/ting1 shuo1/le5 , jiu4/rang4/ren2/dai4/lai2/yi2/ju4 : cuo4/le5/jiu4/cuo4/le5 , ming2 tian1/gai3/guo4 lai5 .",
+          "de": "Manche schimpften, manche lachten. Mein Lehrmeister hörte im Krankenhaus davon und ließ mir ausrichten: Ein Fehler ist eben ein Fehler, morgen machst du es richtig.",
+          "lit": "Manche schimpften, manche lachten auch. Mein Lehrmeister hat im Krankenhaus davon gehört und jemanden einen Satz bringen lassen: Falsch ist eben falsch, morgen korrigierst du es."
+        },
+        {
+          "id": "h6-cv29-16",
+          "who": "haoran",
+          "zh": "后来呢？",
+          "words": [
+            "后来|hou4 lai2",
+            "呢|ne5"
+          ],
+          "spoken": "hou4 lai2/ne5 ?",
+          "de": "Und dann?",
+          "lit": "Und später?"
+        },
+        {
+          "id": "h6-cv29-17",
+          "who": "ma",
+          "zh": "后来我在那儿干了六年。所以我说，石头是个例外：他跟我当年一样，做错了从来不找理由。",
+          "words": [
+            "后来|hou4 lai2",
+            "我|wo3",
+            "在|zai4",
+            "那儿|na4 r5",
+            "干|gan4",
+            "了|le5",
+            "六|liu4",
+            "年|nian2",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "说|shuo1",
+            "石头|shi2 tou5",
+            "是|shi4",
+            "个|ge4",
+            "例外|li4 wai4",
+            "他|ta1",
+            "跟|gen1",
+            "我|wo3",
+            "当年|dang1 nian2",
+            "一样|yi2 yang4",
+            "做|zuo4",
+            "错|cuo4",
+            "了|le5",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "找|zhao3",
+            "理由|li3 you2"
+          ],
+          "spoken": "hou4 lai2/wo3/zai4/na4 r5/gan4/le5/liu4/nian2 . suo2 yi2/wo3/shuo1 , shi2 tou5/shi4/ge4/li4 wai4 : ta1/gen1/wo3/dang1 nian2/yi2 yang4 , zuo4/cuo4/le5/cong2 lai2/bu4/zhao2/li3 you2 .",
+          "de": "Danach war ich sechs Jahre dort. Darum sage ich, Stein ist eine Ausnahme: Er ist wie ich damals, wenn er etwas falsch macht, sucht er nie nach Ausreden.",
+          "lit": "Später habe ich dort sechs Jahre gearbeitet. Darum sage ich, Stein ist eine Ausnahme: Er ist genauso wie ich damals, wenn er etwas falsch gemacht hat, sucht er nie einen Grund."
+        },
+        {
+          "id": "h6-cv29-18",
+          "who": "lena",
+          "zh": "我也想起来了：我七月刚到出版社，就负责一套书，很多事也是一边做一边学的。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "想|xiang3",
+            "起来|qi3 lai2",
+            "了|le5",
+            "我|wo3",
+            "七|qi1",
+            "月|yue4",
+            "刚|gang1",
+            "到|dao4",
+            "出版社|chu1 ban3 she4",
+            "就|jiu4",
+            "负责|fu4 ze2",
+            "一|yi1",
+            "套|tao4",
+            "书|shu1",
+            "很|hen3",
+            "多|duo1",
+            "事|shi4",
+            "也|ye3",
+            "是|shi4",
+            "一边|yi4 bian1",
+            "做|zuo4",
+            "一边|yi4 bian1",
+            "学|xue2",
+            "的|de5"
+          ],
+          "spoken": "wo2/ye2/xiang2/qi3 lai5/le5 : wo3/qi1/yue4/gang1/dao4/chu1 ban3 she4 , jiu4/fu4 ze2/yi2/tao4/shu1 , hen3/duo1/shi4/ye3/shi4/yi4 bian1/zuo4/yi4 bian1/xue2/de5 .",
+          "de": "Mir fällt auch etwas ein: Ich war im Juli gerade im Verlag angefangen und hatte gleich eine ganze Buchreihe zu verantworten; vieles habe ich auch erst beim Machen gelernt.",
+          "lit": "Mir ist auch etwas eingefallen: Ich bin im Juli gerade in den Verlag gekommen und war gleich für eine Buchreihe verantwortlich, viele Dinge habe ich auch gleichzeitig gemacht und gelernt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我觉得年轻人还是应该先在家里多休息几年。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "年轻|nian2 qing1",
+                  "人|ren2",
+                  "还是|hai2 shi5",
+                  "应该|ying1 gai1",
+                  "先|xian1",
+                  "在|zai4",
+                  "家|jia1",
+                  "里|li3",
+                  "多|duo1",
+                  "休息|xiu1 xi5",
+                  "几|ji3",
+                  "年|nian2"
+                ],
+                "spoken": "wo3/jue2 de5/nian2 qing1/ren2/hai2 shi5/ying1 gai1/xian1/zai4/jia1/li5/duo1/xiu1 xi5/ji3/nian2 .",
+                "de": "Ich finde, junge Leute sollten sich erst einmal ein paar Jahre zu Hause ausruhen.",
+                "why": "Lena hat selbst jung Verantwortung übernommen und will Haoran Mut machen."
+              },
+              {
+                "zh": "我七月就离开出版社了。",
+                "words": [
+                  "我|wo3",
+                  "七|qi1",
+                  "月|yue4",
+                  "就|jiu4",
+                  "离开|li2 kai1",
+                  "出版社|chu1 ban3 she4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/qi1/yue4/jiu4/li2 kai1/chu1 ban3 she4/le5 .",
+                "de": "Ich habe den Verlag im Juli verlassen.",
+                "why": "Lena arbeitet seit Juli fest im Verlag."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv29-19",
+          "who": "haoran",
+          "zh": "你们两个一说，我心里就踏实多了。",
+          "words": [
+            "你们|ni3 men5",
+            "两|liang3",
+            "个|ge4",
+            "一|yi1",
+            "说|shuo1",
+            "我|wo3",
+            "心里|xin1 li3",
+            "就|jiu4",
+            "踏实|ta1 shi5",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "ni3 men5/liang3/ge5/yi4/shuo1 , wo3/xin1 li3/jiu4/ta1 shi5/duo1/le5 .",
+          "de": "Wenn ihr beide das so sagt, bin ich gleich viel ruhiger.",
+          "lit": "Sobald ihr beide redet, ist mir im Herzen gleich viel ruhiger."
+        },
+        {
+          "id": "h6-cv29-20",
+          "who": "ma",
+          "zh": "得了，别想那么多了。要么让他试，要么你自己每天两个店跑，你选吧。",
+          "words": [
+            "得了|de2 le5",
+            "别|bie2",
+            "想|xiang3",
+            "那么|na4 me5",
+            "多|duo1",
+            "了|le5",
+            "要么|yao4 me5",
+            "让|rang4",
+            "他|ta1",
+            "试|shi4",
+            "要么|yao4 me5",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "每|mei3",
+            "天|tian1",
+            "两|liang3",
+            "个|ge4",
+            "店|dian4",
+            "跑|pao3",
+            "你|ni3",
+            "选|xuan3",
+            "吧|ba5"
+          ],
+          "spoken": "de2 le5 , bie2/xiang3/na4 me5/duo1/le5 . yao4 me5/rang4/ta1/shi4 , yao4 me5/ni3/zi4 ji2/mei3/tian1/liang3/ge5/dian4/pao3 , ni2/xuan3/ba5 .",
+          "de": "Na also, denk nicht so viel nach. Entweder lässt du ihn es versuchen, oder du rennst selbst jeden Tag zwischen zwei Läden hin und her. Such es dir aus.",
+          "lit": "Schon gut, denk nicht so viel. Entweder lässt du ihn versuchen, oder du läufst selbst jeden Tag zwei Läden ab, wähle."
+        },
+        {
+          "id": "h6-cv29-21",
+          "who": "haoran",
+          "zh": "我选让他试。不过，到开业为止，您每天都得去新店看一眼。",
+          "words": [
+            "我|wo3",
+            "选|xuan3",
+            "让|rang4",
+            "他|ta1",
+            "试|shi4",
+            "不过|bu2 guo4",
+            "到|dao4",
+            "开业|kai1 ye4",
+            "为止|wei2 zhi3",
+            "您|nin2",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "得|dei3",
+            "去|qu4",
+            "新|xin1",
+            "店|dian4",
+            "看|kan4",
+            "一|yi1",
+            "眼|yan3"
+          ],
+          "spoken": "wo2/xuan3/rang4/ta1/shi4 . bu2 guo4 , dao4/kai1 ye4/wei2 zhi3 , nin2/mei3/tian1/dou1/dei3/qu4/xin1/dian4/kan4/yi4/yan3 .",
+          "de": "Ich lasse ihn es versuchen. Aber bis zur Eröffnung schauen Sie bitte jeden Tag einmal im neuen Laden vorbei.",
+          "lit": "Ich wähle, ihn versuchen zu lassen. Aber bis zur Eröffnung müssen Sie jeden Tag in den neuen Laden gehen und einen Blick darauf werfen."
+        },
+        {
+          "id": "h6-cv29-22",
+          "who": "lena",
+          "zh": "开业那天早上，我上班以前也去买包子。",
+          "words": [
+            "开业|kai1 ye4",
+            "那|na4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "我|wo3",
+            "上班|shang4 ban1",
+            "以前|yi3 qian2",
+            "也|ye3",
+            "去|qu4",
+            "买|mai3",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "kai1 ye4/na4/tian1/zao3 shang5 , wo3/shang4 ban1/yi3 qian2/ye3/qu4/mai3/bao1 zi5 .",
+          "de": "Am Eröffnungsmorgen komme ich vor der Arbeit auch Baozi kaufen.",
+          "lit": "Am Morgen des Eröffnungstages gehe ich vor der Arbeit auch Baozi kaufen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "开业那天我要去汉堡，不能来了。",
+                "words": [
+                  "开业|kai1 ye4",
+                  "那|na4",
+                  "天|tian1",
+                  "我|wo3",
+                  "要|yao4",
+                  "去|qu4",
+                  "汉堡|han4 bao3",
+                  "不|bu4",
+                  "能|neng2",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "kai1 ye4/na4/tian1/wo3/yao4/qu4/han4 bao3 , bu4/neng2/lai2/le5 .",
+                "de": "Am Eröffnungstag fliege ich nach Hamburg, ich kann nicht kommen.",
+                "why": "Lena ist seit dem 18. Oktober wieder in Peking und hat keine Reise vor."
+              },
+              {
+                "zh": "开业那天你们别开门，先休息一天吧。",
+                "words": [
+                  "开业|kai1 ye4",
+                  "那|na4",
+                  "天|tian1",
+                  "你们|ni3 men5",
+                  "别|bie2",
+                  "开|kai1",
+                  "门|men2",
+                  "先|xian1",
+                  "休息|xiu1 xi5",
+                  "一|yi1",
+                  "天|tian1",
+                  "吧|ba5"
+                ],
+                "spoken": "kai1 ye4/na4/tian1/ni3 men5/bie2/kai1/men2 , xian1/xiu1 xi5/yi4/tian1/ba5 .",
+                "de": "Macht am Eröffnungstag nicht auf, ruht euch erst einen Tag aus.",
+                "why": "Am Eröffnungstag soll der Laden ja gerade aufmachen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv29-23",
+          "who": "ma",
+          "zh": "那我得跟石头说，那天的包子要包得特别好看。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "得|dei3",
+            "跟|gen1",
+            "石头|shi2 tou5",
+            "说|shuo1",
+            "那|na4",
+            "天|tian1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "要|yao4",
+            "包|bao1",
+            "得|de5",
+            "特别|te4 bie2",
+            "好看|hao3 kan4"
+          ],
+          "spoken": "na4/wo2/dei3/gen1/shi2 tou5/shuo1 , na4/tian1/de5/bao1 zi5/yao4/bao1/de5/te4 bie2/hao3 kan4 .",
+          "de": "Dann muss ich Stein sagen, dass die Baozi an dem Tag besonders schön werden müssen.",
+          "lit": "Dann muss ich Stein sagen, die Baozi an diesem Tag müssen besonders schön gefaltet sein."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was will Meister Ma?",
+          "options": [
+            "Dass Xiao Shi im neuen Laden die Küche führt.",
+            "Dass Haoran den alten Laden schließt.",
+            "Dass Xiao Zhou die Küche übernimmt."
+          ],
+          "answer": 0,
+          "at": "h6-cv29-03"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv29-05",
+          "q": {
+            "id": "h6-cv29-q1",
+            "zh": "浩然担心什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "担心|dan1 xin1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/dan1 xin1/shen2 me5 ?",
+            "de": "Was macht Haoran Sorgen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv29-q1a",
+              "zh": "小石太年轻，不爱说话。",
+              "words": [
+                "小|xiao3",
+                "石|shi2",
+                "太|tai4",
+                "年轻|nian2 qing1",
+                "不|bu4",
+                "爱|ai4",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "xiao3/shi2/tai4/nian2 qing1 , bu2/ai4/shuo1 hua4 .",
+              "de": "Xiao Shi ist zu jung und redet nicht gern."
+            },
+            {
+              "id": "h6-cv29-q1b",
+              "zh": "小石包的包子不好吃。",
+              "words": [
+                "小|xiao3",
+                "石|shi2",
+                "包|bao1",
+                "的|de5",
+                "包子|bao1 zi5",
+                "不|bu4",
+                "好吃|hao3 chi1"
+              ],
+              "spoken": "xiao3/shi2/bao1/de5/bao1 zi5/bu4/hao3 chi1 .",
+              "de": "Xiao Shis Baozi schmecken nicht."
+            },
+            {
+              "id": "h6-cv29-q1c",
+              "zh": "小石想回老家。",
+              "words": [
+                "小|xiao3",
+                "石|shi2",
+                "想|xiang3",
+                "回|hui2",
+                "老家|lao3 jia1"
+              ],
+              "spoken": "xiao3/shi2/xiang3/hui2/lao3 jia1 .",
+              "de": "Xiao Shi will in seine Heimat zurück."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv29-06"
+        },
+        {
+          "q": "Wie alt war Meister Ma, als er zum ersten Mal eine Küche führte?",
+          "options": [
+            "Neunzehn.",
+            "Zweiundzwanzig.",
+            "Sechzehn."
+          ],
+          "answer": 0,
+          "at": "h6-cv29-09"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv29-11",
+          "q": {
+            "id": "h6-cv29-q2",
+            "zh": "马师傅十九岁的时候在哪儿做饭？",
+            "words": [
+              "马|ma3",
+              "师傅|shi1 fu5",
+              "十|shi2",
+              "九|jiu3",
+              "岁|sui4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "做饭|zuo4 fan4"
+            ],
+            "spoken": "ma3/shi1 fu5/shi2/jiu3/sui4/de5/shi2 hou5/zai4/na3 r5/zuo4 fan4 ?",
+            "de": "Wo kochte Meister Ma mit neunzehn?"
+          },
+          "options": [
+            {
+              "id": "h6-cv29-q2a",
+              "zh": "一个工厂的食堂。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "工厂|gong1 chang3",
+                "的|de5",
+                "食堂|shi2 tang2"
+              ],
+              "spoken": "yi2/ge5/gong1 chang3/de5/shi2 tang2 .",
+              "de": "In der Kantine einer Fabrik."
+            },
+            {
+              "id": "h6-cv29-q2b",
+              "zh": "一家很大的饭店。",
+              "words": [
+                "一|yi1",
+                "家|jia1",
+                "很|hen3",
+                "大|da4",
+                "的|de5",
+                "饭店|fan4 dian4"
+              ],
+              "spoken": "yi4/jia1/hen3/da4/de5/fan4 dian4 .",
+              "de": "In einem großen Restaurant."
+            },
+            {
+              "id": "h6-cv29-q2c",
+              "zh": "他自己的包子店。",
+              "words": [
+                "他|ta1",
+                "自己|zi4 ji3",
+                "的|de5",
+                "包子|bao1 zi5",
+                "店|dian4"
+              ],
+              "spoken": "ta1/zi4 ji3/de5/bao1 zi5/dian4 .",
+              "de": "In seinem eigenen Baozi-Laden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv29-13",
+          "at": "h6-cv29-15",
+          "q": {
+            "id": "h6-cv29-q3",
+            "zh": "马师傅的师父听说以后，让人带来了一句什么？",
+            "words": [
+              "马|ma3",
+              "师傅|shi1 fu5",
+              "的|de5",
+              "师父|shi1 fu5",
+              "听说|ting1 shuo1",
+              "以后|yi3 hou4",
+              "让|rang4",
+              "人|ren2",
+              "带|dai4",
+              "来|lai2",
+              "了|le5",
+              "一|yi1",
+              "句|ju4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ma3/shi1 fu5/de5/shi1 fu5/ting1 shuo1/yi3 hou4 , rang4/ren2/dai4/lai2/le5/yi2/ju4/shen2 me5 ?",
+            "de": "Was ließ Meister Mas Lehrmeister ausrichten, als er davon hörte?"
+          },
+          "options": [
+            {
+              "id": "h6-cv29-q3a",
+              "zh": "错了就错了，明天改过来。",
+              "words": [
+                "错|cuo4",
+                "了|le5",
+                "就|jiu4",
+                "错|cuo4",
+                "了|le5",
+                "明天|ming2 tian1",
+                "改|gai3",
+                "过来|guo4 lai2"
+              ],
+              "spoken": "cuo4/le5/jiu4/cuo4/le5 , ming2 tian1/gai3/guo4 lai5 .",
+              "de": "Ein Fehler ist eben ein Fehler, morgen machst du es richtig."
+            },
+            {
+              "id": "h6-cv29-q3b",
+              "zh": "你以后别做包子了。",
+              "words": [
+                "你|ni3",
+                "以后|yi3 hou4",
+                "别|bie2",
+                "做|zuo4",
+                "包子|bao1 zi5",
+                "了|le5"
+              ],
+              "spoken": "ni2/yi3 hou4/bie2/zuo4/bao1 zi5/le5 .",
+              "de": "Mach künftig keine Baozi mehr."
+            },
+            {
+              "id": "h6-cv29-q3c",
+              "zh": "工人们都很生气。",
+              "words": [
+                "工人|gong1 ren2",
+                "们|men5",
+                "都|dou1",
+                "很|hen3",
+                "生气|sheng1 qi4"
+              ],
+              "spoken": "gong1 ren2/men5/dou1/hen3/sheng1 qi4 .",
+              "de": "Die Arbeiter sind alle sauer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv29-17",
+          "gap": 14,
+          "wrong": [
+            "模样|mu2 yang4",
+            "从业|cong2 ye4"
+          ]
+        },
+        {
+          "q": "Warum ist Stein für Meister Ma eine Ausnahme?",
+          "options": [
+            "Weil er für Fehler nie Ausreden sucht.",
+            "Weil er schon zehn Jahre Baozi macht.",
+            "Weil er Meister Mas Sohn ist."
+          ],
+          "answer": 0,
+          "at": "h6-cv29-17"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv29-09",
+            "h6-cv29-13",
+            "h6-cv29-20"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv29-20",
+          "at": "h6-cv29-21",
+          "q": {
+            "id": "h6-cv29-q4",
+            "zh": "浩然最后怎么决定？",
+            "words": [
+              "浩然|hao4 ran2",
+              "最后|zui4 hou4",
+              "怎么|zen3 me5",
+              "决定|jue2 ding4"
+            ],
+            "spoken": "hao4 ran2/zui4 hou4/zen3 me5/jue2 ding4 ?",
+            "de": "Wie entscheidet Haoran am Ende?"
+          },
+          "options": [
+            {
+              "id": "h6-cv29-q4a",
+              "zh": "让小石试，开业以前马师傅每天去看一眼。",
+              "words": [
+                "让|rang4",
+                "小|xiao3",
+                "石|shi2",
+                "试|shi4",
+                "开业|kai1 ye4",
+                "以前|yi3 qian2",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "每|mei3",
+                "天|tian1",
+                "去|qu4",
+                "看|kan4",
+                "一|yi1",
+                "眼|yan3"
+              ],
+              "spoken": "rang4/xiao3/shi2/shi4 , kai1 ye4/yi3 qian2/ma3/shi1 fu5/mei3/tian1/qu4/kan4/yi4/yan3 .",
+              "de": "Xiao Shi darf es versuchen, bis zur Eröffnung schaut Meister Ma jeden Tag vorbei."
+            },
+            {
+              "id": "h6-cv29-q4b",
+              "zh": "他自己每天两个店跑。",
+              "words": [
+                "他|ta1",
+                "自己|zi4 ji3",
+                "每|mei3",
+                "天|tian1",
+                "两|liang3",
+                "个|ge4",
+                "店|dian4",
+                "跑|pao3"
+              ],
+              "spoken": "ta1/zi4 ji2/mei3/tian1/liang3/ge5/dian4/pao3 .",
+              "de": "Er rennt selbst jeden Tag zwischen beiden Läden hin und her."
+            },
+            {
+              "id": "h6-cv29-q4c",
+              "zh": "先不开新店了。",
+              "words": [
+                "先|xian1",
+                "不|bu4",
+                "开|kai1",
+                "新|xin1",
+                "店|dian4",
+                "了|le5"
+              ],
+              "spoken": "xian1/bu4/kai1/xin1/dian4/le5 .",
+              "de": "Den neuen Laden macht er vorerst nicht auf."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "徒弟|tu2 di4",
+            "考验|kao3 yan4",
+            "例外|li4 wai4",
+            "从业|cong2 ye4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
