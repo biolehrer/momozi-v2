@@ -2363,6 +2363,158 @@
         "任务|ren4 wu5"
       ],
       "why": "订单 ist ein Auftrag von Kunden, eine Bestellung (接订单). 任务 ist eine Aufgabe, die man erledigen soll."
+    },
+    {
+      "words": [
+        "村庄|cun1 zhuang1",
+        "村|cun1",
+        "农村|nong2 cun1",
+        "乡|xiang1",
+        "乡村|xiang1 cun1"
+      ],
+      "why": "村庄 ist ein Dorf als Siedlung, eher schriftlich (山里的小村庄). 村 ist das kurze Alltagswort (村里). 农村 und 乡村 meinen das Land im Gegensatz zur Stadt, 乡 auch die Heimat."
+    },
+    {
+      "words": [
+        "城镇|cheng2 zhen4",
+        "镇|zhen4"
+      ],
+      "why": "城镇 sind Städte und kleinere Orte zusammen, das Gegenteil vom Land (去城镇工作). 镇 ist ein einzelner kleiner Ort, ein Marktflecken (镇上的超市)."
+    },
+    {
+      "words": [
+        "不时|bu4 shi2",
+        "有时|you3 shi2",
+        "偶尔|ou3 er3"
+      ],
+      "why": "不时 heißt „immer wieder“: in kurzen Abständen, oft während etwas anderem (他不时看看手表). 有时 heißt „manchmal“, 偶尔 „gelegentlich, selten“."
+    },
+    {
+      "words": [
+        "一时|yi4 shi2",
+        "暂时|zan4 shi2",
+        "临时|lin2 shi2"
+      ],
+      "why": "一时 heißt „für einen Moment“, oft bei Gedanken und Gefühlen (一时想不起来). 暂时 heißt „vorläufig, für jetzt“, 临时 „kurzfristig, aushilfsweise“ (临时工)."
+    },
+    {
+      "words": [
+        "仍旧|reng2 jiu4",
+        "依旧|yi1 jiu4",
+        "仍然|reng2 ran2",
+        "依然|yi1 ran2",
+        "仍|reng2",
+        "还是|hai2 shi5"
+      ],
+      "why": "仍然, 依然, 仍旧, 依旧 und 仍 heißen „noch immer“ und klingen schriftlicher als 还是. 仍旧 und 依旧 betonen „wie früher“; 依旧 kann allein am Satzende stehen (风景依旧)."
+    },
+    {
+      "words": [
+        "一向|yi2 xiang4",
+        "从来|cong2 lai2",
+        "始终|shi3 zhong1"
+      ],
+      "why": "一向 heißt „schon immer“ bei Gewohnheiten und Eigenschaften (他一向很客气). 从来 steht meist verneint (从来没去过). 始终 heißt „von Anfang bis Ende, die ganze Zeit“."
+    },
+    {
+      "words": [
+        "兴起|xing1 qi3",
+        "产生|chan3 sheng1",
+        "形成|xing2 cheng2"
+      ],
+      "why": "兴起 heißt „aufkommen, in Mode kommen“ bei Bewegungen und neuen Dingen (乡村旅游兴起了). 产生 heißt „entstehen, hervorrufen“ (问题、感情), 形成 „sich bilden, Gestalt annehmen“."
+    },
+    {
+      "words": [
+        "传承|chuan2 cheng2",
+        "传|chuan2",
+        "传递|chuan2 di4",
+        "转告|zhuan3 gao4"
+      ],
+      "why": "传承 heißt Bräuche, Können und Kultur über Generationen weitergeben (传承文化). 传 und 传递 geben Dinge oder Nachrichten weiter, 转告 richtet jemandem etwas aus."
+    },
+    {
+      "words": [
+        "勤劳|qin2 lao2",
+        "努力|nu3 li4",
+        "勤奋|qin2 fen4",
+        "用功|yong4 gong1"
+      ],
+      "why": "勤劳 heißt „fleißig“ bei körperlicher Arbeit, oft als Lob für Bauern und Eltern (勤劳的农民). 勤奋 und 用功 heißen fleißig beim Lernen, 努力 „sich anstrengen“."
+    },
+    {
+      "words": [
+        "用心|yong4 xin1",
+        "细心|xi4 xin1"
+      ],
+      "why": "用心 heißt „mit Hingabe, mit ganzem Herzen“ bei der Sache sein (用心学). 细心 heißt „sorgfältig, achtsam“ auf Kleinigkeiten (细心的护士)."
+    },
+    {
+      "words": [
+        "结|jie1",
+        "结果|jie1 guo3"
+      ],
+      "why": "结 (jiē) heißt „ansetzen“ und nennt, was wächst (树上结了很多梨). 结果 (jiēguǒ) heißt „Früchte tragen“ und steht ohne Objekt (还没结果). 结果 (jiéguǒ) ist das Ergebnis."
+    },
+    {
+      "words": [
+        "培育|pei2 yu4",
+        "培养|pei2 yang3"
+      ],
+      "why": "培育 heißt Pflanzen oder Tiere züchten und großziehen (培育新品种). 培养 heißt vor allem Menschen ausbilden und fördern (培养人才), auch Gewohnheiten."
+    },
+    {
+      "words": [
+        "野|ye3",
+        "田|tian2",
+        "农田|nong2 tian2",
+        "疯狂|feng1 kuang2"
+      ],
+      "why": "野 heißt „wild“ bei Pflanzen und Tieren (野花, 野鸭); „Feld“ nur in 田野 und 野外. Das Feld zum Anbauen ist 田, Ackerland 农田. 疯狂 heißt „wild, verrückt“ bei Menschen."
+    },
+    {
+      "words": [
+        "庄稼|zhuang1 jia5",
+        "粮食|liang2 shi5"
+      ],
+      "why": "庄稼 sind die Pflanzen auf dem Feld, solange sie wachsen (庄稼长得很好). 粮食 ist das geerntete Getreide als Nahrung (买粮食)."
+    },
+    {
+      "words": [
+        "水稻|shui3 dao4",
+        "米|mi3",
+        "大米|da4 mi3"
+      ],
+      "why": "水稻 ist Reis als Pflanze auf dem nassen Feld (种水稻). 大米 und 米 sind der geschälte, rohe Reis zum Kochen; gekochter Reis heißt 米饭."
+    },
+    {
+      "words": [
+        "沟|gou1",
+        "挖|wa1"
+      ],
+      "why": "沟 ist ein Graben, eine Rinne (水沟). 挖 ist das Verb „graben“ (挖沟 = einen Graben ausheben)."
+    },
+    {
+      "words": [
+        "山坡|shan1 po1",
+        "坡|po1"
+      ],
+      "why": "山坡 ist der Hang eines Bergs (山坡上的坟). 坡 ist jeder Hang und jede Steigung, auch auf Straßen (上坡, 下坡)."
+    },
+    {
+      "words": [
+        "割|ge1",
+        "剪|jian3",
+        "切|qie1"
+      ],
+      "why": "割 heißt „schneiden, mähen“ mit Sichel oder Messer, vor allem Gras und Getreide (割草). 剪 schneidet mit der Schere, 切 mit dem Messer auf dem Brett (切菜)."
+    },
+    {
+      "words": [
+        "治理|zhi4 li3",
+        "治|zhi4"
+      ],
+      "why": "治理 heißt „in den Griff bekommen, in Ordnung bringen“: Fluss, Umwelt, Verkehr (治理河流). 治 heißt kurz „behandeln, heilen“, in festen Wörtern auch „regieren“."
     }
   ],
   "examples": {}

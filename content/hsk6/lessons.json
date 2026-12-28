@@ -6060,7 +6060,10 @@
             "h6-l22-b30"
           ],
           "write": [
-            "灯笼|deng1 long5"
+            "摆|bai3",
+            "轮子|lun2 zi5",
+            "氛围|fen1 wei2",
+            "夹|jia1"
           ],
           "drills": [
             {
@@ -6821,7 +6824,8 @@
             "h6-l25-b25"
           ],
           "write": [
-            "元宵|yuan2 xiao1"
+            "元宵|yuan2 xiao1",
+            "灯笼|deng1 long5"
           ],
           "drills": [
             {
@@ -7031,9 +7035,11 @@
             "h6-l25-s31"
           ],
           "write": [
-            "创意|chuang4 yi4",
+            "摆|bai3",
+            "轮子|lun2 zi5",
+            "氛围|fen1 wei2",
+            "夹|jia1",
             "灯笼|deng1 long5",
-            "面粉|mian4 fen3",
             "辣椒|la4 jiao1",
             "元宵|yuan2 xiao1"
           ],
@@ -8745,7 +8751,8 @@
             "h6-l31-b21"
           ],
           "write": [
-            "灰尘|hui1 chen2"
+            "灰尘|hui1 chen2",
+            "干旱|gan1 han4"
           ],
           "drills": [
             {
@@ -8991,7 +8998,8 @@
             "h6-l32-b22"
           ],
           "write": [
-            "兰花|lan2 hua1"
+            "兰花|lan2 hua1",
+            "抛|pao1"
           ],
           "drills": [
             {
@@ -9945,7 +9953,9 @@
           ],
           "write": [
             "灰尘|hui1 chen2",
+            "干旱|gan1 han4",
             "兰花|lan2 hua1",
+            "抛|pao1",
             "亚军|ya4 jun1",
             "土壤|tu3 rang3",
             "能源|neng2 yuan2"
@@ -10646,7 +10656,9 @@
             "h6-l38-b31"
           ],
           "write": [
-            "股票|gu3 piao4"
+            "股票|gu3 piao4",
+            "财富|cai2 fu4",
+            "皇帝|huang2 di4"
           ],
           "drills": [
             {
@@ -10912,9 +10924,6 @@
             "h6-l39-b28",
             "h6-l39-b29",
             "h6-l39-b30"
-          ],
-          "write": [
-            "专利|zhuan1 li4"
           ],
           "drills": [
             {
@@ -11182,7 +11191,7 @@
             "h6-l40-b31"
           ],
           "write": [
-            "谈判|tan2 pan4"
+            "策略|ce4 lve4"
           ],
           "drills": [
             {
@@ -11413,8 +11422,9 @@
             "商标|shang1 biao1",
             "资产|zi1 chan3",
             "股票|gu3 piao4",
-            "专利|zhuan1 li4",
-            "谈判|tan2 pan4"
+            "财富|cai2 fu4",
+            "皇帝|huang2 di4",
+            "策略|ce4 lve4"
           ],
           "parts": [
             {
@@ -11487,6 +11497,1467 @@
         {
           "id": "h6-u08-zeichen",
           "after": "h6-st44"
+        }
+      ]
+    },
+    {
+      "id": "h6-u09",
+      "title": "Qingming im Dorf",
+      "icon": "willow",
+      "goal": "Du lernst, über ein Dorf in den Bergen, Felder und Ernte, Vorfahren und Qingming zu sprechen und zu sagen, was geblieben ist.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h6-l41",
+          "title": "Zurück in die Berge",
+          "goal": "Du kannst über eine Reise aufs Land sprechen und sagen, was nur kurz, immer wieder oder schon immer so ist.",
+          "scene": "Xinyis Opa will zu Qingming in sein Dorf. Lena, Xinyi und Haoran fahren mit.",
+          "kind": "neu",
+          "words": [
+            "村庄|cun1 zhuang1",
+            "城镇|cheng2 zhen4",
+            "镇|zhen4",
+            "山峰|shan1 feng1",
+            "哇|wa1",
+            "不时|bu4 shi2",
+            "一时|yi4 shi2",
+            "仍旧|reng2 jiu4",
+            "依旧|yi1 jiu4",
+            "一向|yi2 xiang4",
+            "兴起|xing1 qi3"
+          ],
+          "extra": [
+            "清明节|qing1 ming2 jie2",
+            "扫墓|sao3 mu4"
+          ],
+          "grammar": [
+            "h6-g160"
+          ],
+          "sentences": [
+            "h6-l41-s01",
+            "h6-l41-s02",
+            "h6-l41-s03",
+            "h6-l41-s04",
+            "h6-l41-s05",
+            "h6-l41-s06",
+            "h6-l41-s09",
+            "h6-l41-s10",
+            "h6-l41-s11",
+            "h6-l41-s12",
+            "h6-l41-s13",
+            "h6-l41-s14",
+            "h6-l41-s17",
+            "h6-l41-s18",
+            "h6-l41-s19",
+            "h6-l41-s20",
+            "h6-l41-s21",
+            "h6-l41-s22",
+            "h6-l41-s25",
+            "h6-l41-s26",
+            "h6-l41-s27",
+            "h6-l41-s28",
+            "h6-l41-s29",
+            "h6-l41-s30",
+            "h6-l41-s33",
+            "h6-l41-s34",
+            "h6-l41-s35",
+            "h6-l41-s36",
+            "h6-l41-s37",
+            "h6-l41-s38",
+            "h6-l41-s39",
+            "h6-l41-s43",
+            "h6-l41-s44",
+            "h6-l41-s45",
+            "h6-l41-s46",
+            "h6-l41-s47"
+          ],
+          "practice": [
+            "h6-l41-s07",
+            "h6-l41-s08",
+            "h6-l41-s15",
+            "h6-l41-s16",
+            "h6-l41-s50",
+            "h6-l41-s23",
+            "h6-l41-s24",
+            "h6-l41-s51",
+            "h6-l41-s31",
+            "h6-l41-s32",
+            "h6-l41-s52",
+            "h6-l41-s40",
+            "h6-l41-s41",
+            "h6-l41-s48",
+            "h6-l41-s49"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l41-b01",
+            "h6-l41-b02",
+            "h6-l41-b14",
+            "h6-l41-b15",
+            "h6-l41-b16",
+            "h6-l41-b17",
+            "h6-l41-b24",
+            "h6-l41-b25",
+            "h6-l41-b23",
+            "h6-l41-b03"
+          ],
+          "write": [
+            "村庄|cun1 zhuang1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l41-s36",
+              "gap": 2,
+              "wrong": [
+                "一时|yi4 shi2",
+                "不时|bu4 shi2"
+              ]
+            },
+            {
+              "s": "h6-l41-s17",
+              "gap": 8,
+              "wrong": [
+                "城镇|cheng2 zhen4",
+                "村庄|cun1 zhuang1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "村庄|cun1 zhuang1"
+              ],
+              "extra": [
+                "清明节|qing1 ming2 jie2",
+                "扫墓|sao3 mu4"
+              ],
+              "sentences": [
+                "h6-l41-s01",
+                "h6-l41-s02",
+                "h6-l41-s03",
+                "h6-l41-s04",
+                "h6-l41-s05",
+                "h6-l41-s06"
+              ],
+              "practice": [
+                "h6-l41-s07",
+                "h6-l41-s08"
+              ],
+              "fresh": [
+                "h6-l41-b01",
+                "h6-l41-b02"
+              ]
+            },
+            {
+              "words": [
+                "城镇|cheng2 zhen4",
+                "镇|zhen4"
+              ],
+              "sentences": [
+                "h6-l41-s09",
+                "h6-l41-s10",
+                "h6-l41-s11",
+                "h6-l41-s12",
+                "h6-l41-s13",
+                "h6-l41-s14"
+              ],
+              "practice": [
+                "h6-l41-s15",
+                "h6-l41-s16",
+                "h6-l41-s50"
+              ]
+            },
+            {
+              "words": [
+                "山峰|shan1 feng1",
+                "哇|wa1"
+              ],
+              "sentences": [
+                "h6-l41-s17",
+                "h6-l41-s18",
+                "h6-l41-s19",
+                "h6-l41-s20",
+                "h6-l41-s21",
+                "h6-l41-s22"
+              ],
+              "practice": [
+                "h6-l41-s23",
+                "h6-l41-s24",
+                "h6-l41-s51"
+              ]
+            },
+            {
+              "words": [
+                "不时|bu4 shi2",
+                "一时|yi4 shi2"
+              ],
+              "sentences": [
+                "h6-l41-s25",
+                "h6-l41-s26",
+                "h6-l41-s27",
+                "h6-l41-s28",
+                "h6-l41-s29",
+                "h6-l41-s30"
+              ],
+              "practice": [
+                "h6-l41-s31",
+                "h6-l41-s32",
+                "h6-l41-s52"
+              ]
+            },
+            {
+              "words": [
+                "仍旧|reng2 jiu4",
+                "依旧|yi1 jiu4",
+                "一向|yi2 xiang4"
+              ],
+              "grammar": [
+                "h6-g160"
+              ],
+              "sentences": [
+                "h6-l41-s33",
+                "h6-l41-s34",
+                "h6-l41-s35",
+                "h6-l41-s36",
+                "h6-l41-s37",
+                "h6-l41-s38",
+                "h6-l41-s39"
+              ],
+              "practice": [
+                "h6-l41-s40",
+                "h6-l41-s41"
+              ]
+            },
+            {
+              "words": [
+                "兴起|xing1 qi3"
+              ],
+              "sentences": [
+                "h6-l41-s43",
+                "h6-l41-s44",
+                "h6-l41-s45",
+                "h6-l41-s46",
+                "h6-l41-s47"
+              ],
+              "practice": [
+                "h6-l41-s48",
+                "h6-l41-s49"
+              ],
+              "fresh": [
+                "h6-l41-b14",
+                "h6-l41-b15",
+                "h6-l41-b16",
+                "h6-l41-b17",
+                "h6-l41-b24",
+                "h6-l41-b25",
+                "h6-l41-b23",
+                "h6-l41-b03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l42",
+          "title": "Das Familienbuch",
+          "goal": "Du kannst über Vorfahren und Nachkommen sprechen und erzählen, was eine Familie weitergibt.",
+          "scene": "二爷爷 holt das alte Familienbuch hervor. Opas Name steht darin, Xinyis noch nicht.",
+          "kind": "neu",
+          "words": [
+            "祖先|zu3 xian1",
+            "后代|hou4 dai4",
+            "后人|hou4 ren2",
+            "传承|chuan2 cheng2",
+            "勤劳|qin2 lao2",
+            "用心|yong4 xin1",
+            "结|jie1",
+            "结果|jie1 guo3",
+            "培育|pei2 yu4",
+            "井|jing3",
+            "粒|li4"
+          ],
+          "extra": [
+            "家谱|jia1 pu3",
+            "饮水思源|yin3 shui3 si1 yuan2"
+          ],
+          "grammar": [
+            "h6-g170"
+          ],
+          "sentences": [
+            "h6-l42-s01",
+            "h6-l42-s02",
+            "h6-l42-s03",
+            "h6-l42-s04",
+            "h6-l42-s05",
+            "h6-l42-s06",
+            "h6-l42-s07",
+            "h6-l42-s10",
+            "h6-l42-s11",
+            "h6-l42-s12",
+            "h6-l42-s13",
+            "h6-l42-s14",
+            "h6-l42-s15",
+            "h6-l42-s16",
+            "h6-l42-s19",
+            "h6-l42-s20",
+            "h6-l42-s21",
+            "h6-l42-s22",
+            "h6-l42-s23",
+            "h6-l42-s24",
+            "h6-l42-s25",
+            "h6-l42-s28",
+            "h6-l42-s29",
+            "h6-l42-s30",
+            "h6-l42-s31",
+            "h6-l42-s32",
+            "h6-l42-s33",
+            "h6-l42-s34",
+            "h6-l42-s37",
+            "h6-l42-s38",
+            "h6-l42-s39",
+            "h6-l42-s40",
+            "h6-l42-s41",
+            "h6-l42-s42",
+            "h6-l42-s43",
+            "h6-l42-s46"
+          ],
+          "practice": [
+            "h6-l42-s08",
+            "h6-l42-s09",
+            "h6-l42-s17",
+            "h6-l42-s18",
+            "h6-l42-s26",
+            "h6-l42-s27",
+            "h6-l42-s35",
+            "h6-l42-s36",
+            "h6-l42-s44",
+            "h6-l42-s45"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l42-b21",
+            "h6-l42-b22",
+            "h6-l41-b11",
+            "h6-l41-b22",
+            "h6-l42-b23",
+            "h6-l42-b24",
+            "h6-l42-b25",
+            "h6-l41-b20",
+            "h6-l41-b12",
+            "h6-l41-b04",
+            "h6-l41-b05",
+            "h6-l41-b19",
+            "h6-l41-b06",
+            "h6-l41-b07",
+            "h6-l41-b08",
+            "h6-l41-b09",
+            "h6-l41-b10",
+            "h6-l41-b21"
+          ],
+          "write": [
+            "井|jing3",
+            "祖先|zu3 xian1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l42-s13",
+              "gap": 3,
+              "wrong": [
+                "祖先|zu3 xian1",
+                "后代|hou4 dai4"
+              ]
+            },
+            {
+              "s": "h6-l42-s32",
+              "gap": 7,
+              "wrong": [
+                "传承|chuan2 cheng2",
+                "后代|hou4 dai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "祖先|zu3 xian1",
+                "后代|hou4 dai4"
+              ],
+              "extra": [
+                "家谱|jia1 pu3"
+              ],
+              "sentences": [
+                "h6-l42-s01",
+                "h6-l42-s02",
+                "h6-l42-s03",
+                "h6-l42-s04",
+                "h6-l42-s05",
+                "h6-l42-s06",
+                "h6-l42-s07"
+              ],
+              "practice": [
+                "h6-l42-s08",
+                "h6-l42-s09"
+              ]
+            },
+            {
+              "words": [
+                "后人|hou4 ren2",
+                "传承|chuan2 cheng2"
+              ],
+              "sentences": [
+                "h6-l42-s10",
+                "h6-l42-s11",
+                "h6-l42-s12",
+                "h6-l42-s13",
+                "h6-l42-s14",
+                "h6-l42-s15",
+                "h6-l42-s16"
+              ],
+              "practice": [
+                "h6-l42-s17",
+                "h6-l42-s18"
+              ]
+            },
+            {
+              "words": [
+                "勤劳|qin2 lao2",
+                "用心|yong4 xin1"
+              ],
+              "sentences": [
+                "h6-l42-s19",
+                "h6-l42-s20",
+                "h6-l42-s21",
+                "h6-l42-s22",
+                "h6-l42-s23",
+                "h6-l42-s24",
+                "h6-l42-s25"
+              ],
+              "practice": [
+                "h6-l42-s26",
+                "h6-l42-s27"
+              ]
+            },
+            {
+              "words": [
+                "结|jie1",
+                "结果|jie1 guo3",
+                "培育|pei2 yu4"
+              ],
+              "sentences": [
+                "h6-l42-s28",
+                "h6-l42-s29",
+                "h6-l42-s30",
+                "h6-l42-s31",
+                "h6-l42-s32",
+                "h6-l42-s33",
+                "h6-l42-s34"
+              ],
+              "practice": [
+                "h6-l42-s35",
+                "h6-l42-s36"
+              ]
+            },
+            {
+              "words": [
+                "井|jing3"
+              ],
+              "extra": [
+                "饮水思源|yin3 shui3 si1 yuan2"
+              ],
+              "grammar": [
+                "h6-g170"
+              ],
+              "sentences": [
+                "h6-l42-s37",
+                "h6-l42-s38",
+                "h6-l42-s39",
+                "h6-l42-s40",
+                "h6-l42-s41",
+                "h6-l42-s42"
+              ],
+              "fresh": [
+                "h6-l42-b21",
+                "h6-l42-b22",
+                "h6-l41-b11",
+                "h6-l41-b22"
+              ]
+            },
+            {
+              "words": [
+                "粒|li4"
+              ],
+              "sentences": [
+                "h6-l42-s43",
+                "h6-l42-s46"
+              ],
+              "practice": [
+                "h6-l42-s44",
+                "h6-l42-s45"
+              ],
+              "fresh": [
+                "h6-l42-b23",
+                "h6-l42-b24",
+                "h6-l42-b25",
+                "h6-l41-b20",
+                "h6-l41-b12",
+                "h6-l41-b04",
+                "h6-l41-b05",
+                "h6-l41-b19",
+                "h6-l41-b06",
+                "h6-l41-b07",
+                "h6-l41-b08",
+                "h6-l41-b09",
+                "h6-l41-b10",
+                "h6-l41-b21"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-cv09",
+          "title": "Ein Name im Buch",
+          "goal": "Du spielst Lena, fragst nach dem alten und dem neuen Familienbuch und findest heraus, was hinzukommt.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l43",
+          "title": "Auf dem Feld",
+          "goal": "Du kannst über Felder, Getreide und Ernte sprechen und 仍然, 依然, 仍旧 und 依旧 unterscheiden.",
+          "scene": "二爷爷 zeigt die Felder am Fluss. Haoran hilft beim Säen und landet im Graben.",
+          "kind": "neu",
+          "words": [
+            "种地|zhong4 di4",
+            "农田|nong2 tian2",
+            "田|tian2",
+            "肥沃|fei2 wo4",
+            "庄稼|zhuang1 jia5",
+            "小麦|xiao3 mai4",
+            "水稻|shui3 dao4",
+            "播种|bo1 zhong3",
+            "沟|gou1",
+            "丰收|feng1 shou1",
+            "农产品|nong2 chan3 pin3"
+          ],
+          "grammar": [
+            "h6-g165"
+          ],
+          "sentences": [
+            "h6-l43-s01",
+            "h6-l43-s02",
+            "h6-l43-s03",
+            "h6-l43-s04",
+            "h6-l43-s05",
+            "h6-l43-s06",
+            "h6-l43-s10",
+            "h6-l43-s11",
+            "h6-l43-s12",
+            "h6-l43-s13",
+            "h6-l43-s14",
+            "h6-l43-s15",
+            "h6-l43-s16",
+            "h6-l43-s19",
+            "h6-l43-s20",
+            "h6-l43-s21",
+            "h6-l43-s22",
+            "h6-l43-s23",
+            "h6-l43-s24",
+            "h6-l43-s25",
+            "h6-l43-s26",
+            "h6-l43-s28",
+            "h6-l43-s29",
+            "h6-l43-s30",
+            "h6-l43-s31",
+            "h6-l43-s32",
+            "h6-l43-s33",
+            "h6-l43-s34",
+            "h6-l43-s35",
+            "h6-l43-s37",
+            "h6-l43-s38",
+            "h6-l43-s39",
+            "h6-l43-s40",
+            "h6-l43-s41",
+            "h6-l43-s42",
+            "h6-l43-s43",
+            "h6-l43-s46",
+            "h6-l43-s47",
+            "h6-l43-s48",
+            "h6-l43-s49",
+            "h6-l43-s52",
+            "h6-l43-s53",
+            "h6-l43-s54"
+          ],
+          "practice": [
+            "h6-l43-s07",
+            "h6-l43-s08",
+            "h6-l43-s09",
+            "h6-l43-s17",
+            "h6-l43-s18",
+            "h6-l43-s27",
+            "h6-l43-s36",
+            "h6-l43-s44",
+            "h6-l43-s45",
+            "h6-l43-s50",
+            "h6-l43-s51"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l43-b35",
+            "h6-l43-b34",
+            "h6-l43-b16"
+          ],
+          "write": [
+            "小麦|xiao3 mai4",
+            "肥沃|fei2 wo4",
+            "庄稼|zhuang1 jia5"
+          ],
+          "drills": [
+            {
+              "s": "h6-l43-s26",
+              "gap": 4,
+              "wrong": [
+                "肥沃|fei2 wo4",
+                "庄稼|zhuang1 jia5"
+              ]
+            },
+            {
+              "s": "h6-l43-s42",
+              "gap": 12,
+              "wrong": [
+                "沟|gou1",
+                "肥沃|fei2 wo4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "种地|zhong4 di4",
+                "农田|nong2 tian2",
+                "田|tian2"
+              ],
+              "sentences": [
+                "h6-l43-s01",
+                "h6-l43-s02",
+                "h6-l43-s03",
+                "h6-l43-s04",
+                "h6-l43-s05",
+                "h6-l43-s06"
+              ],
+              "practice": [
+                "h6-l43-s07",
+                "h6-l43-s08",
+                "h6-l43-s09"
+              ]
+            },
+            {
+              "words": [
+                "肥沃|fei2 wo4",
+                "庄稼|zhuang1 jia5"
+              ],
+              "sentences": [
+                "h6-l43-s10",
+                "h6-l43-s11",
+                "h6-l43-s12",
+                "h6-l43-s13",
+                "h6-l43-s14",
+                "h6-l43-s15",
+                "h6-l43-s16"
+              ],
+              "practice": [
+                "h6-l43-s17",
+                "h6-l43-s18"
+              ]
+            },
+            {
+              "words": [
+                "小麦|xiao3 mai4",
+                "水稻|shui3 dao4",
+                "播种|bo1 zhong3"
+              ],
+              "sentences": [
+                "h6-l43-s19",
+                "h6-l43-s20",
+                "h6-l43-s21",
+                "h6-l43-s22",
+                "h6-l43-s23",
+                "h6-l43-s24",
+                "h6-l43-s25",
+                "h6-l43-s26"
+              ],
+              "practice": [
+                "h6-l43-s27"
+              ]
+            },
+            {
+              "words": [
+                "沟|gou1"
+              ],
+              "sentences": [
+                "h6-l43-s28",
+                "h6-l43-s29",
+                "h6-l43-s30",
+                "h6-l43-s31",
+                "h6-l43-s32",
+                "h6-l43-s33",
+                "h6-l43-s34",
+                "h6-l43-s35"
+              ],
+              "practice": [
+                "h6-l43-s36"
+              ],
+              "fresh": [
+                "h6-l43-b35",
+                "h6-l43-b34",
+                "h6-l43-b16"
+              ]
+            },
+            {
+              "words": [
+                "丰收|feng1 shou1",
+                "农产品|nong2 chan3 pin3"
+              ],
+              "sentences": [
+                "h6-l43-s37",
+                "h6-l43-s38",
+                "h6-l43-s39",
+                "h6-l43-s40",
+                "h6-l43-s41",
+                "h6-l43-s42",
+                "h6-l43-s43"
+              ],
+              "practice": [
+                "h6-l43-s44",
+                "h6-l43-s45"
+              ]
+            },
+            {
+              "grammar": [
+                "h6-g165"
+              ],
+              "sentences": [
+                "h6-l43-s46",
+                "h6-l43-s47",
+                "h6-l43-s48",
+                "h6-l43-s49",
+                "h6-l43-s52",
+                "h6-l43-s53",
+                "h6-l43-s54"
+              ],
+              "practice": [
+                "h6-l43-s50",
+                "h6-l43-s51"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st45",
+          "title": "Zurück ins Bergdorf",
+          "goal": "Du liest einen Zeitungsartikel über junge Leute, die Produkte ihres Dorfs im Netz verkaufen, und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-tr09",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Zurück in die Berge“, „Das Familienbuch“ und „Auf dem Feld“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l44",
+          "title": "Qingming",
+          "goal": "Du kannst über Qingming, Gräber und Bräuche sprechen und sagen, was am Berg erlaubt ist und was nicht.",
+          "scene": "Am frühen Morgen gehen alle auf den Hang hinter dem Dorf zu den Gräbern der Familie.",
+          "kind": "neu",
+          "words": [
+            "清晨|qing1 chen2",
+            "山坡|shan1 po1",
+            "坡|po1",
+            "野|ye3",
+            "割|ge1",
+            "治理|zhi4 li3",
+            "山顶|shan1 ding3",
+            "晾|liang4"
+          ],
+          "extra": [
+            "坟|fen2"
+          ],
+          "grammar": [
+            "h6-g169"
+          ],
+          "sentences": [
+            "h6-l44-s01",
+            "h6-l44-s02",
+            "h6-l44-s03",
+            "h6-l44-s04",
+            "h6-l44-s05",
+            "h6-l44-s06",
+            "h6-l44-s59",
+            "h6-l44-s09",
+            "h6-l44-s10",
+            "h6-l44-s11",
+            "h6-l44-s12",
+            "h6-l44-s13",
+            "h6-l44-s14",
+            "h6-l44-s15",
+            "h6-l44-s16",
+            "h6-l44-s18",
+            "h6-l44-s19",
+            "h6-l44-s20",
+            "h6-l44-s21",
+            "h6-l44-s22",
+            "h6-l44-s23",
+            "h6-l44-s24",
+            "h6-l44-s27",
+            "h6-l44-s28",
+            "h6-l44-s29",
+            "h6-l44-s30",
+            "h6-l44-s31",
+            "h6-l44-s32",
+            "h6-l44-s33",
+            "h6-l44-s37",
+            "h6-l44-s38",
+            "h6-l44-s39",
+            "h6-l44-s40",
+            "h6-l44-s41",
+            "h6-l44-s42",
+            "h6-l44-s60",
+            "h6-l44-s45",
+            "h6-l44-s46",
+            "h6-l44-s47",
+            "h6-l44-s48",
+            "h6-l44-s49",
+            "h6-l44-s50"
+          ],
+          "practice": [
+            "h6-l44-s07",
+            "h6-l44-s08",
+            "h6-l44-s17",
+            "h6-l44-s25",
+            "h6-l44-s26",
+            "h6-l44-s34",
+            "h6-l44-s35",
+            "h6-l44-s43",
+            "h6-l44-s44",
+            "h6-l44-s51",
+            "h6-l44-s52"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l44-b21",
+            "h6-l44-b12",
+            "h6-l44-b13",
+            "h6-l44-b14",
+            "h6-l44-b15",
+            "h6-l44-b16",
+            "h6-l44-b17",
+            "h6-l44-b18",
+            "h6-l44-b19",
+            "h6-l44-b20",
+            "h6-l44-b27",
+            "h6-l42-b17",
+            "h6-l42-b26"
+          ],
+          "write": [
+            "山坡|shan1 po1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l44-s13",
+              "gap": 1,
+              "wrong": [
+                "坡|po1",
+                "清晨|qing1 chen2"
+              ]
+            },
+            {
+              "s": "h6-l44-s35",
+              "gap": 0,
+              "wrong": [
+                "割|ge1",
+                "野|ye3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "清晨|qing1 chen2"
+              ],
+              "extra": [
+                "坟|fen2"
+              ],
+              "sentences": [
+                "h6-l44-s01",
+                "h6-l44-s02",
+                "h6-l44-s03",
+                "h6-l44-s04",
+                "h6-l44-s05",
+                "h6-l44-s06",
+                "h6-l44-s59"
+              ],
+              "practice": [
+                "h6-l44-s07",
+                "h6-l44-s08"
+              ]
+            },
+            {
+              "words": [
+                "山坡|shan1 po1",
+                "坡|po1",
+                "野|ye3"
+              ],
+              "sentences": [
+                "h6-l44-s09",
+                "h6-l44-s10",
+                "h6-l44-s11",
+                "h6-l44-s12",
+                "h6-l44-s13",
+                "h6-l44-s14",
+                "h6-l44-s15",
+                "h6-l44-s16"
+              ],
+              "practice": [
+                "h6-l44-s17"
+              ]
+            },
+            {
+              "words": [
+                "割|ge1"
+              ],
+              "grammar": [
+                "h6-g169"
+              ],
+              "sentences": [
+                "h6-l44-s18",
+                "h6-l44-s19",
+                "h6-l44-s20",
+                "h6-l44-s21",
+                "h6-l44-s22",
+                "h6-l44-s23",
+                "h6-l44-s24"
+              ],
+              "practice": [
+                "h6-l44-s25",
+                "h6-l44-s26"
+              ]
+            },
+            {
+              "words": [
+                "治理|zhi4 li3"
+              ],
+              "sentences": [
+                "h6-l44-s27",
+                "h6-l44-s28",
+                "h6-l44-s29",
+                "h6-l44-s30",
+                "h6-l44-s31",
+                "h6-l44-s32",
+                "h6-l44-s33"
+              ],
+              "practice": [
+                "h6-l44-s34",
+                "h6-l44-s35"
+              ],
+              "fresh": [
+                "h6-l44-b21",
+                "h6-l44-b12",
+                "h6-l44-b13",
+                "h6-l44-b14"
+              ]
+            },
+            {
+              "words": [
+                "山顶|shan1 ding3"
+              ],
+              "sentences": [
+                "h6-l44-s37",
+                "h6-l44-s38",
+                "h6-l44-s39",
+                "h6-l44-s40",
+                "h6-l44-s41",
+                "h6-l44-s42",
+                "h6-l44-s60"
+              ],
+              "practice": [
+                "h6-l44-s43",
+                "h6-l44-s44"
+              ],
+              "fresh": [
+                "h6-l44-b15",
+                "h6-l44-b16",
+                "h6-l44-b17"
+              ]
+            },
+            {
+              "words": [
+                "晾|liang4"
+              ],
+              "sentences": [
+                "h6-l44-s45",
+                "h6-l44-s46",
+                "h6-l44-s47",
+                "h6-l44-s48",
+                "h6-l44-s49",
+                "h6-l44-s50"
+              ],
+              "practice": [
+                "h6-l44-s51",
+                "h6-l44-s52"
+              ],
+              "fresh": [
+                "h6-l44-b18",
+                "h6-l44-b19",
+                "h6-l44-b20",
+                "h6-l44-b27",
+                "h6-l42-b17",
+                "h6-l42-b26"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st09",
+          "title": "Das falsche Grab",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-pc09",
+          "title": "Qingming heute",
+          "goal": "Du hörst eine Folge über Qingming früher und heute und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l44a",
+          "title": "Im Zug zurück",
+          "goal": "Du erzählst, was seit Januar passiert ist, und wiederholst die Wörter und Satzmuster der Rollen 1 bis 9.",
+          "scene": "Im Schnellzug zurück nach Peking fragt Opa Lena, was sie seit Januar erlebt hat.",
+          "kind": "neu",
+          "words": [],
+          "grammar": [],
+          "sentences": [
+            "h6-l44a-s01",
+            "h6-l44a-s47",
+            "h6-l44a-s02",
+            "h6-l44a-s03",
+            "h6-l44a-s04",
+            "h6-l44a-s05",
+            "h6-l44a-s06",
+            "h6-l44a-s08",
+            "h6-l44a-s48",
+            "h6-l44a-s09",
+            "h6-l44a-s10",
+            "h6-l44a-s11",
+            "h6-l44a-s12",
+            "h6-l44a-s13",
+            "h6-l44a-s15",
+            "h6-l44a-s16",
+            "h6-l44a-s17",
+            "h6-l44a-s18",
+            "h6-l44a-s19",
+            "h6-l44a-s20",
+            "h6-l44a-s21",
+            "h6-l44a-s23",
+            "h6-l44a-s24",
+            "h6-l44a-s25",
+            "h6-l44a-s26",
+            "h6-l44a-s27",
+            "h6-l44a-s28",
+            "h6-l44a-s29",
+            "h6-l44a-s31",
+            "h6-l44a-s32",
+            "h6-l44a-s33",
+            "h6-l44a-s34",
+            "h6-l44a-s35",
+            "h6-l44a-s36",
+            "h6-l44a-s38",
+            "h6-l44a-s39",
+            "h6-l44a-s40",
+            "h6-l44a-s41",
+            "h6-l44a-s42",
+            "h6-l44a-s43",
+            "h6-l44a-s44",
+            "h6-l44a-s45"
+          ],
+          "practice": [
+            "h6-l44a-s07",
+            "h6-l44a-s14",
+            "h6-l44a-s22",
+            "h6-l44a-s30",
+            "h6-l44a-s37",
+            "h6-l44a-s46"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l44a-b01",
+            "h6-l44a-b03",
+            "h6-l44a-b04",
+            "h6-l42-b15",
+            "h6-l42-b16",
+            "h6-l42-b05",
+            "h6-l44a-b06",
+            "h6-l44a-b07",
+            "h6-l44a-b08",
+            "h6-l44a-b09",
+            "h6-l42-b12",
+            "h6-l42-b03",
+            "h6-l44a-b12",
+            "h6-l41-b18",
+            "h6-l42-b04",
+            "h6-l42-b10",
+            "h6-l44-b07",
+            "h6-l44-b26",
+            "h6-l44a-b14",
+            "h6-l44a-b15",
+            "h6-l43-b09",
+            "h6-l43-b14",
+            "h6-l44-b24",
+            "h6-l43-b21",
+            "h6-l44a-b16",
+            "h6-l44a-b17",
+            "h6-l44a-b18",
+            "h6-l43-b26",
+            "h6-l44-b33",
+            "h6-l41-b13",
+            "h6-l44-b04",
+            "h6-l43-b10",
+            "h6-l43-b13",
+            "h6-l44a-b19",
+            "h6-l43-b06",
+            "h6-l43-b05",
+            "h6-l43-b23"
+          ],
+          "drills": [
+            {
+              "s": "h6-l44a-s03",
+              "gap": 2,
+              "wrong": [
+                "薪水|xin1 shui5",
+                "职位|zhi2 wei4"
+              ]
+            },
+            {
+              "s": "h6-l44a-s10",
+              "gap": 10,
+              "wrong": [
+                "薪水|xin1 shui5",
+                "羽绒服|yu3 rong2 fu2"
+              ]
+            },
+            {
+              "s": "h6-l44a-s34",
+              "gap": 7,
+              "wrong": [
+                "创办|chuang4 ban4",
+                "编写|bian1 xie3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "sentences": [
+                "h6-l44a-s01",
+                "h6-l44a-s47",
+                "h6-l44a-s02",
+                "h6-l44a-s03",
+                "h6-l44a-s04",
+                "h6-l44a-s05",
+                "h6-l44a-s06"
+              ],
+              "practice": [
+                "h6-l44a-s07"
+              ],
+              "fresh": [
+                "h6-l44a-b01",
+                "h6-l44a-b03",
+                "h6-l44a-b04",
+                "h6-l42-b15",
+                "h6-l42-b16",
+                "h6-l42-b05"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l44a-s08",
+                "h6-l44a-s48",
+                "h6-l44a-s09",
+                "h6-l44a-s10",
+                "h6-l44a-s11",
+                "h6-l44a-s12",
+                "h6-l44a-s13"
+              ],
+              "practice": [
+                "h6-l44a-s14"
+              ],
+              "fresh": [
+                "h6-l44a-b06",
+                "h6-l44a-b07",
+                "h6-l44a-b08",
+                "h6-l44a-b09",
+                "h6-l42-b12",
+                "h6-l42-b03"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l44a-s15",
+                "h6-l44a-s16",
+                "h6-l44a-s17",
+                "h6-l44a-s18",
+                "h6-l44a-s19",
+                "h6-l44a-s20",
+                "h6-l44a-s21"
+              ],
+              "practice": [
+                "h6-l44a-s22"
+              ],
+              "fresh": [
+                "h6-l44a-b12",
+                "h6-l41-b18",
+                "h6-l42-b04",
+                "h6-l42-b10",
+                "h6-l44-b07",
+                "h6-l44-b26"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l44a-s23",
+                "h6-l44a-s24",
+                "h6-l44a-s25",
+                "h6-l44a-s26",
+                "h6-l44a-s27",
+                "h6-l44a-s28",
+                "h6-l44a-s29"
+              ],
+              "practice": [
+                "h6-l44a-s30"
+              ],
+              "fresh": [
+                "h6-l44a-b14",
+                "h6-l44a-b15",
+                "h6-l43-b09",
+                "h6-l43-b14",
+                "h6-l44-b24",
+                "h6-l43-b21"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l44a-s31",
+                "h6-l44a-s32",
+                "h6-l44a-s33",
+                "h6-l44a-s34",
+                "h6-l44a-s35",
+                "h6-l44a-s36"
+              ],
+              "practice": [
+                "h6-l44a-s37"
+              ],
+              "fresh": [
+                "h6-l44a-b16",
+                "h6-l44a-b17",
+                "h6-l44a-b18",
+                "h6-l43-b26",
+                "h6-l44-b33",
+                "h6-l41-b13",
+                "h6-l44-b04",
+                "h6-l43-b10",
+                "h6-l43-b13"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l44a-s38",
+                "h6-l44a-s39",
+                "h6-l44a-s40",
+                "h6-l44a-s41",
+                "h6-l44a-s42",
+                "h6-l44a-s43",
+                "h6-l44a-s44",
+                "h6-l44a-s45"
+              ],
+              "practice": [
+                "h6-l44a-s46"
+              ],
+              "fresh": [
+                "h6-l44a-b19",
+                "h6-l43-b06",
+                "h6-l43-b05",
+                "h6-l43-b23"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-t09",
+          "title": "Test: Qingming im Dorf",
+          "goal": "Du zeigst, dass du über Dorf, Familie, Felder und Qingming sprechen und 仍然, 依然, 仍旧 und 依旧 unterscheiden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l41-s04",
+            "h6-l41-s12",
+            "h6-l41-s14",
+            "h6-l41-s18",
+            "h6-l41-s26",
+            "h6-l41-s29",
+            "h6-l41-s34",
+            "h6-l41-s35",
+            "h6-l41-s43",
+            "h6-l42-s03",
+            "h6-l42-s04",
+            "h6-l42-s12",
+            "h6-l42-s13",
+            "h6-l42-s21",
+            "h6-l42-s24",
+            "h6-l42-s31",
+            "h6-l42-s33",
+            "h6-l42-s38",
+            "h6-l42-s43",
+            "h6-l43-s02",
+            "h6-l43-s03",
+            "h6-l43-s10",
+            "h6-l43-s14",
+            "h6-l43-s19",
+            "h6-l43-s23",
+            "h6-l43-s28",
+            "h6-l43-s37",
+            "h6-l43-s41",
+            "h6-l43-s48",
+            "h6-l44-s01",
+            "h6-l44-s09",
+            "h6-l44-s12",
+            "h6-l44-s14",
+            "h6-l44-s18",
+            "h6-l44-s31",
+            "h6-l44-s39",
+            "h6-l44-s49"
+          ],
+          "write": [
+            "村庄|cun1 zhuang1",
+            "井|jing3",
+            "祖先|zu3 xian1",
+            "小麦|xiao3 mai4",
+            "肥沃|fei2 wo4",
+            "庄稼|zhuang1 jia5",
+            "山坡|shan1 po1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l41-s04",
+                "h6-l41-s12",
+                "h6-l41-s14",
+                "h6-l41-s18",
+                "h6-l41-s26",
+                "h6-l41-s29",
+                "h6-l41-s34",
+                "h6-l41-s35"
+              ]
+            },
+            {
+              "review": [
+                "h6-l41-s43",
+                "h6-l42-s03",
+                "h6-l42-s04",
+                "h6-l42-s12",
+                "h6-l42-s13",
+                "h6-l42-s21",
+                "h6-l42-s24",
+                "h6-l42-s31"
+              ]
+            },
+            {
+              "review": [
+                "h6-l42-s33",
+                "h6-l42-s38",
+                "h6-l42-s43",
+                "h6-l43-s02",
+                "h6-l43-s03",
+                "h6-l43-s10",
+                "h6-l43-s14",
+                "h6-l43-s19"
+              ]
+            },
+            {
+              "review": [
+                "h6-l43-s23",
+                "h6-l43-s28",
+                "h6-l43-s37",
+                "h6-l43-s41",
+                "h6-l43-s48",
+                "h6-l44-s01",
+                "h6-l44-s09",
+                "h6-l44-s12"
+              ]
+            },
+            {
+              "review": [
+                "h6-l44-s14",
+                "h6-l44-s18",
+                "h6-l44-s31",
+                "h6-l44-s39",
+                "h6-l44-s49"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv09-zeichen",
+          "after": "h6-cv09"
+        },
+        {
+          "id": "h6-u09-zeichen",
+          "after": "h6-l44a"
         }
       ]
     }

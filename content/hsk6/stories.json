@@ -8393,6 +8393,1080 @@
       }
     },
     {
+      "id": "h6-st09",
+      "title": "Das falsche Grab",
+      "scene": "Am Qingming-Morgen pflegt Haoran mit großem Eifer ein Grab am Hang.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st09-01",
+          "zh": "清明节这天清晨，大家跟着二爷爷来到村后的山坡上扫墓。",
+          "words": [
+            "清明节|qing1 ming2 jie2",
+            "这|zhe4",
+            "天|tian1",
+            "清晨|qing1 chen2",
+            "大家|da4 jia1",
+            "跟|gen1",
+            "着|zhe5",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "来|lai2",
+            "到|dao4",
+            "村|cun1",
+            "后|hou4",
+            "的|de5",
+            "山坡|shan1 po1",
+            "上|shang4",
+            "扫墓|sao3 mu4"
+          ],
+          "spoken": "qing1 ming2 jie2/zhe4/tian1/qing1 chen2 , da4 jia1/gen1/zhe5/er4/ye2 ye5/lai2/dao4/cun1/hou4/de5/shan1 po1/shang4/sao3 mu4 .",
+          "de": "Am Morgen des Qingming-Tags gingen alle mit dem Großonkel auf den Hang hinter dem Dorf, um die Gräber zu pflegen.",
+          "lit": "An diesem Tag des Qingming-Festes, am frühen Morgen, kamen alle dem Großonkel folgend auf den Hang hinter dem Dorf, um die Gräber zu fegen."
+        },
+        {
+          "id": "h6-st09-02",
+          "zh": "陈家祖先的坟都在这片山坡上。二爷爷一到就开始割草，二奶奶把带来的菜摆在坟前。",
+          "words": [
+            "陈|chen2",
+            "家|jia1",
+            "祖先|zu3 xian1",
+            "的|de5",
+            "坟|fen2",
+            "都|dou1",
+            "在|zai4",
+            "这|zhe4",
+            "片|pian4",
+            "山坡|shan1 po1",
+            "上|shang4",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "一|yi1",
+            "到|dao4",
+            "就|jiu4",
+            "开始|kai1 shi3",
+            "割|ge1",
+            "草|cao3",
+            "二|er4",
+            "奶奶|nai3 nai5",
+            "把|ba3",
+            "带|dai4",
+            "来|lai2",
+            "的|de5",
+            "菜|cai4",
+            "摆|bai3",
+            "在|zai4",
+            "坟|fen2",
+            "前|qian2"
+          ],
+          "spoken": "chen2/jia1/zu3 xian1/de5/fen2/dou1/zai4/zhe4/pian4/shan1 po1/shang4 . er4/ye2 ye5/yi2/dao4/jiu4/kai1 shi3/ge1/cao3 , er4/nai3 nai5/ba3/dai4/lai2/de5/cai4/bai3/zai4/fen2/qian2 .",
+          "de": "Die Gräber der Vorfahren der Familie Chen lagen alle an diesem Hang. Der Großonkel fing gleich an, das Gras zu schneiden, und die Großtante stellte das mitgebrachte Essen vor die Gräber.",
+          "lit": "Die Gräber der Vorfahren der Familie Chen sind alle an diesem Hang. Sobald der Großonkel ankam, fing er an, Gras zu schneiden, die Großtante stellte die mitgebrachten Gerichte vor das Grab."
+        },
+        {
+          "id": "h6-st09-03",
+          "zh": "浩然站在旁边，什么忙也帮不上。他想，闲着也是闲着，总得做一点儿事。",
+          "words": [
+            "浩然|hao4 ran2",
+            "站|zhan4",
+            "在|zai4",
+            "旁边|pang2 bian1",
+            "什么|shen2 me5",
+            "忙|mang2",
+            "也|ye3",
+            "帮|bang1",
+            "不|bu4",
+            "上|shang4",
+            "他|ta1",
+            "想|xiang3",
+            "闲|xian2",
+            "着|zhe5",
+            "也|ye3",
+            "是|shi4",
+            "闲|xian2",
+            "着|zhe5",
+            "总|zong3",
+            "得|dei3",
+            "做|zuo4",
+            "一点儿|yi4 dian3 r5",
+            "事|shi4"
+          ],
+          "spoken": "hao4 ran2/zhan4/zai4/pang2 bian1 , shen2 me5/mang2/ye3/bang1/bu2/shang4 . ta1/xiang3 , xian2/zhe5/ye3/shi4/xian2/zhe5 , zong2/dei3/zuo4/yi4 dian3 r5/shi4 .",
+          "de": "Haoran stand daneben und konnte nirgends helfen. Ich stehe hier sowieso nur herum, dachte er, irgendetwas muss ich doch tun.",
+          "lit": "Haoran stand daneben, bei nichts konnte er helfen. Er dachte, untätig ist sowieso untätig, man muss doch ein bisschen etwas tun."
+        },
+        {
+          "id": "h6-st09-04",
+          "para": true,
+          "zh": "他往上走了几十米，看见了一个很小的坟。坟上的草又高又乱，一看就很多年没人管了。",
+          "words": [
+            "他|ta1",
+            "往|wang3",
+            "上|shang4",
+            "走|zou3",
+            "了|le5",
+            "几|ji3",
+            "十|shi2",
+            "米|mi3",
+            "看见|kan4 jian4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "小|xiao3",
+            "的|de5",
+            "坟|fen2",
+            "坟|fen2",
+            "上|shang4",
+            "的|de5",
+            "草|cao3",
+            "又|you4",
+            "高|gao1",
+            "又|you4",
+            "乱|luan4",
+            "一|yi1",
+            "看|kan4",
+            "就|jiu4",
+            "很|hen3",
+            "多|duo1",
+            "年|nian2",
+            "没|mei2",
+            "人|ren2",
+            "管|guan3",
+            "了|le5"
+          ],
+          "spoken": "ta1/wang3/shang4/zou3/le5/ji3/shi2/mi3 , kan4 jian4/le5/yi2/ge5/hen2/xiao3/de5/fen2 . fen2/shang4/de5/cao3/you4/gao1/you4/luan4 , yi2/kan4/jiu4/hen3/duo1/nian2/mei2/ren2/guan3/le5 .",
+          "de": "Er stieg ein paar Dutzend Meter weiter hinauf und entdeckte ein ganz kleines Grab. Das Gras darauf war hoch und wild, man sah sofort, dass sich seit vielen Jahren niemand darum gekümmert hatte.",
+          "lit": "Er ging ein paar Dutzend Meter nach oben und sah ein sehr kleines Grab. Das Gras auf dem Grab war hoch und durcheinander, auf einen Blick sah man, dass sich viele Jahre niemand gekümmert hatte."
+        },
+        {
+          "id": "h6-st09-05",
+          "zh": "浩然以为这也是陈家的坟，马上就干了起来。",
+          "words": [
+            "浩然|hao4 ran2",
+            "以为|yi3 wei2",
+            "这|zhe4",
+            "也|ye3",
+            "是|shi4",
+            "陈|chen2",
+            "家|jia1",
+            "的|de5",
+            "坟|fen2",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "干|gan4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "hao4 ran2/yi3 wei2/zhe4/ye3/shi4/chen2/jia1/de5/fen2 , ma3 shang4/jiu4/gan4/le5/qi3 lai5 .",
+          "de": "Haoran hielt es für ein Grab der Chens und machte sich sofort an die Arbeit.",
+          "lit": "Haoran glaubte, das sei auch ein Grab der Familie Chen, und legte sofort los."
+        },
+        {
+          "id": "h6-st09-06",
+          "zh": "他先把坟上的草仔细地割干净，又从坡下搬来新土，把坟加高了一些。",
+          "words": [
+            "他|ta1",
+            "先|xian1",
+            "把|ba3",
+            "坟|fen2",
+            "上|shang4",
+            "的|de5",
+            "草|cao3",
+            "仔细|zi3 xi4",
+            "地|de5",
+            "割|ge1",
+            "干净|gan1 jing4",
+            "又|you4",
+            "从|cong2",
+            "坡|po1",
+            "下|xia4",
+            "搬|ban1",
+            "来|lai2",
+            "新|xin1",
+            "土|tu3",
+            "把|ba3",
+            "坟|fen2",
+            "加|jia1",
+            "高|gao1",
+            "了|le5",
+            "一些|yi4 xie1"
+          ],
+          "spoken": "ta1/xian1/ba3/fen2/shang4/de5/cao2/zi3 xi4/de5/ge1/gan1 jing4 , you4/cong2/po1/xia4/ban1/lai2/xin1/tu3 , ba3/fen2/jia1/gao1/le5/yi4 xie1 .",
+          "de": "Zuerst schnitt er sorgfältig das Gras auf dem Grab weg, dann holte er von weiter unten frische Erde und häufte das Grab ein wenig höher.",
+          "lit": "Zuerst schnitt er das Gras auf dem Grab sorgfältig sauber ab, dann trug er von unterhalb des Hangs neue Erde herbei und machte das Grab etwas höher."
+        },
+        {
+          "id": "h6-st09-07",
+          "zh": "坟前有一块小石头，上面都是土。他用手擦了半天，才把石头擦干净。",
+          "words": [
+            "坟|fen2",
+            "前|qian2",
+            "有|you3",
+            "一|yi1",
+            "块|kuai4",
+            "小|xiao3",
+            "石头|shi2 tou5",
+            "上面|shang4 mian4",
+            "都|dou1",
+            "是|shi4",
+            "土|tu3",
+            "他|ta1",
+            "用|yong4",
+            "手|shou3",
+            "擦|ca1",
+            "了|le5",
+            "半天|ban4 tian1",
+            "才|cai2",
+            "把|ba3",
+            "石头|shi2 tou5",
+            "擦|ca1",
+            "干净|gan1 jing4"
+          ],
+          "spoken": "fen2/qian2/you3/yi2/kuai4/xiao3/shi2 tou5 , shang4 mian5/dou1/shi4/tu3 . ta1/yong4/shou3/ca1/le5/ban4 tian1 , cai2/ba3/shi2 tou5/ca1/gan1 jing4 .",
+          "de": "Vor dem Grab lag ein kleiner Stein, über und über mit Erde bedeckt. Er wischte lange mit der Hand darüber, bis er sauber war.",
+          "lit": "Vor dem Grab gab es einen kleinen Stein, darauf war überall Erde. Er wischte mit der Hand eine halbe Ewigkeit, erst dann hatte er den Stein sauber gewischt."
+        },
+        {
+          "id": "h6-st09-08",
+          "zh": "最后，他在山坡上摘了一大把野花，放在了坟前。",
+          "words": [
+            "最后|zui4 hou4",
+            "他|ta1",
+            "在|zai4",
+            "山坡|shan1 po1",
+            "上|shang4",
+            "摘|zhai1",
+            "了|le5",
+            "一|yi1",
+            "大|da4",
+            "把|ba3",
+            "野|ye3",
+            "花|hua1",
+            "放|fang4",
+            "在|zai4",
+            "了|le5",
+            "坟|fen2",
+            "前|qian2"
+          ],
+          "spoken": "zui4 hou4 , ta1/zai4/shan1 po1/shang4/zhai1/le5/yi2/da4/ba2/ye3/hua1 , fang4/zai4/le5/fen2/qian2 .",
+          "de": "Zum Schluss pflückte er am Hang einen großen Strauß Wildblumen und legte ihn vor das Grab.",
+          "lit": "Zuletzt pflückte er am Hang eine große Handvoll wilde Blumen und legte sie vor das Grab."
+        },
+        {
+          "id": "h6-st09-09",
+          "zh": "干完以后，他满头是汗，很得意地叫大家过来看。",
+          "words": [
+            "干|gan4",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "他|ta1",
+            "满|man3",
+            "头|tou2",
+            "是|shi4",
+            "汗|han4",
+            "很|hen3",
+            "得意|de2 yi4",
+            "地|de5",
+            "叫|jiao4",
+            "大家|da4 jia1",
+            "过来|guo4 lai2",
+            "看|kan4"
+          ],
+          "spoken": "gan4/wan2/yi3 hou4 , ta1/man3/tou2/shi4/han4 , hen3/de2 yi4/de5/jiao4/da4 jia1/guo4 lai5/kan4 .",
+          "de": "Als er fertig war, war er schweißgebadet und rief stolz alle herbei, damit sie es sich ansahen.",
+          "lit": "Nachdem er fertig gearbeitet hatte, war sein ganzer Kopf voller Schweiß, sehr selbstzufrieden rief er alle herbei, um es anzusehen."
+        },
+        {
+          "id": "h6-st09-10",
+          "para": true,
+          "zh": "二爷爷走过来，看了看石头上的字，笑了起来。",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "走|zou3",
+            "过来|guo4 lai2",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "石头|shi2 tou5",
+            "上|shang4",
+            "的|de5",
+            "字|zi4",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "er4/ye2 ye5/zou3/guo4 lai5 , kan4/le5/kan4/shi2 tou5/shang4/de5/zi4 , xiao4/le5/qi3 lai5 .",
+          "de": "Der Großonkel kam herüber, warf einen Blick auf die Schrift auf dem Stein und fing an zu lachen.",
+          "lit": "Der Großonkel kam herüber, sah sich die Zeichen auf dem Stein an und fing an zu lachen."
+        },
+        {
+          "id": "h6-st09-11",
+          "zh": "原来，这不是陈家的坟。石头上写的是一个“王”字，这是王奶奶的丈夫老王的坟。",
+          "words": [
+            "原来|yuan2 lai2",
+            "这|zhe4",
+            "不|bu4",
+            "是|shi4",
+            "陈|chen2",
+            "家|jia1",
+            "的|de5",
+            "坟|fen2",
+            "石头|shi2 tou5",
+            "上|shang4",
+            "写|xie3",
+            "的|de5",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "王|wang2",
+            "字|zi4",
+            "这|zhe4",
+            "是|shi4",
+            "王|wang2",
+            "奶奶|nai3 nai5",
+            "的|de5",
+            "丈夫|zhang4 fu5",
+            "老|lao3",
+            "王|wang2",
+            "的|de5",
+            "坟|fen2"
+          ],
+          "spoken": "yuan2 lai2 , zhe4/bu2/shi4/chen2/jia1/de5/fen2 . shi2 tou5/shang4/xie3/de5/shi4/yi2/ge5/wang2/zi4 , zhe4/shi4/wang2/nai3 nai5/de5/zhang4 fu5/lao3/wang2/de5/fen2 .",
+          "de": "Es war gar kein Grab der Chens. Auf dem Stein stand das Zeichen „Wang“: Es war das Grab von Frau Wangs Mann.",
+          "lit": "Eigentlich war das kein Grab der Familie Chen. Auf dem Stein war das Zeichen „Wang“ geschrieben, das war das Grab des alten Wang, des Mannes von Oma Wang."
+        },
+        {
+          "id": "h6-st09-12",
+          "zh": "浩然的脸马上就红了：忙了半天，原来扫错了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "脸|lian3",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "红|hong2",
+            "了|le5",
+            "忙|mang2",
+            "了|le5",
+            "半天|ban4 tian1",
+            "原来|yuan2 lai2",
+            "扫|sao3",
+            "错|cuo4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/de5/lian2/ma3 shang4/jiu4/hong2/le5 : mang2/le5/ban4 tian1 , yuan2 lai2/sao3/cuo4/le5 .",
+          "de": "Haoran wurde sofort rot: Da hatte er sich so abgemüht und das falsche Grab gepflegt.",
+          "lit": "Haorans Gesicht wurde sofort rot: Er war eine halbe Ewigkeit beschäftigt gewesen, und eigentlich hatte er falsch gefegt."
+        },
+        {
+          "id": "h6-st09-13",
+          "para": true,
+          "zh": "爷爷却没有笑。他告诉大家，王奶奶今年九十多岁了，无儿无女，一个人住在村东边。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "却|que4",
+            "没有|mei2 you3",
+            "笑|xiao4",
+            "他|ta1",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "王|wang2",
+            "奶奶|nai3 nai5",
+            "今年|jin1 nian2",
+            "九|jiu3",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "了|le5",
+            "无儿无女|wu2 er2 wu2 nv3",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "住|zhu4",
+            "在|zai4",
+            "村|cun1",
+            "东|dong1",
+            "边|bian1"
+          ],
+          "spoken": "ye2 ye5/que4/mei2 you3/xiao4 . ta1/gao4 su5/da4 jia1 , wang2/nai3 nai5/jin1 nian2/jiu3/shi2/duo1/sui4/le5 , wu2 er2 wu2 nv3 , yi2/ge4 ren2/zhu4/zai4/cun1/dong1/bian1 .",
+          "de": "Opa aber lachte nicht. Er erzählte, dass Frau Wang über neunzig ist, keine Kinder hat und allein am Ostrand des Dorfs wohnt.",
+          "lit": "Opa aber lachte nicht. Er sagte allen, Oma Wang sei dieses Jahr über neunzig, ohne Sohn und ohne Tochter, und wohne allein im Osten des Dorfes."
+        },
+        {
+          "id": "h6-st09-14",
+          "zh": "她的丈夫三十多年前就去世了。这几年她腿不好，爬不上山坡，这个坟就再也没有人扫过。",
+          "words": [
+            "她|ta1",
+            "的|de5",
+            "丈夫|zhang4 fu5",
+            "三|san1",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "就|jiu4",
+            "去世|qu4 shi4",
+            "了|le5",
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "她|ta1",
+            "腿|tui3",
+            "不|bu4",
+            "好|hao3",
+            "爬|pa2",
+            "不|bu4",
+            "上|shang4",
+            "山坡|shan1 po1",
+            "这个|zhe4 ge5",
+            "坟|fen2",
+            "就|jiu4",
+            "再|zai4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "人|ren2",
+            "扫|sao3",
+            "过|guo5"
+          ],
+          "spoken": "ta1/de5/zhang4 fu5/san1/shi2/duo1/nian2/qian2/jiu4/qu4 shi4/le5 . zhe4/ji3/nian2/ta1/tui3/bu4/hao3 , pa2/bu2/shang4/shan1 po1 , zhe4 ge5/fen2/jiu4/zai4/ye3/mei2 you3/ren2/sao3/guo5 .",
+          "de": "Ihr Mann ist schon vor über dreißig Jahren gestorben. Seit ein paar Jahren machen ihre Beine nicht mehr mit, sie kommt den Hang nicht mehr hinauf, und so hat niemand mehr das Grab gepflegt.",
+          "lit": "Ihr Mann ist schon vor über dreißig Jahren gestorben. In diesen Jahren sind ihre Beine nicht gut, sie kann den Hang nicht hinaufklettern, dieses Grab hat dann nie mehr jemand gefegt."
+        },
+        {
+          "id": "h6-st09-15",
+          "zh": "爷爷小时候家里穷，常常吃不饱，是王奶奶一次又一次给他吃的。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "小时候|xiao3 shi2 hou5",
+            "家|jia1",
+            "里|li3",
+            "穷|qiong2",
+            "常常|chang2 chang2",
+            "吃|chi1",
+            "不|bu4",
+            "饱|bao3",
+            "是|shi4",
+            "王|wang2",
+            "奶奶|nai3 nai5",
+            "一|yi1",
+            "次|ci4",
+            "又|you4",
+            "一|yi1",
+            "次|ci4",
+            "给|gei3",
+            "他|ta1",
+            "吃|chi1",
+            "的|de5"
+          ],
+          "spoken": "ye2 ye5/xiao3 shi2 hou5/jia1/li5/qiong2 , chang2 chang2/chi1/bu4/bao3 , shi4/wang2/nai3 nai5/yi2/ci4/you4/yi2/ci4/gei3/ta1/chi1/de5 .",
+          "de": "Als Opa klein war, war seine Familie arm, und er wurde oft nicht satt; Frau Wang gab ihm immer wieder etwas zu essen.",
+          "lit": "Als Opa klein war, war die Familie arm, er aß sich oft nicht satt, es war Oma Wang, die ihm immer wieder etwas zu essen gab."
+        },
+        {
+          "id": "h6-st09-16",
+          "zh": "他说，这个坟早就应该有人来扫了。说完，他从带来的菜里拿出两个，也摆在了老王的坟前。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "坟|fen2",
+            "早|zao3",
+            "就|jiu4",
+            "应该|ying1 gai1",
+            "有|you3",
+            "人|ren2",
+            "来|lai2",
+            "扫|sao3",
+            "了|le5",
+            "说|shuo1",
+            "完|wan2",
+            "他|ta1",
+            "从|cong2",
+            "带|dai4",
+            "来|lai2",
+            "的|de5",
+            "菜|cai4",
+            "里|li3",
+            "拿|na2",
+            "出|chu1",
+            "两|liang3",
+            "个|ge4",
+            "也|ye3",
+            "摆|bai3",
+            "在|zai4",
+            "了|le5",
+            "老|lao3",
+            "王|wang2",
+            "的|de5",
+            "坟|fen2",
+            "前|qian2"
+          ],
+          "spoken": "ta1/shuo1 , zhe4 ge5/fen2/zao3/jiu4/ying1 gai1/you3/ren2/lai2/sao3/le5 . shuo1/wan2 , ta1/cong2/dai4/lai2/de5/cai4/li5/na2/chu1/liang3/ge5 , ye2/bai3/zai4/le5/lao3/wang2/de5/fen2/qian2 .",
+          "de": "Dieses Grab, sagte er, hätte schon längst jemand pflegen sollen. Dann nahm er zwei von den mitgebrachten Gerichten und stellte sie ebenfalls vor das Grab des alten Wang.",
+          "lit": "Er sagte, dieses Grab hätte längst jemand fegen kommen sollen. Nachdem er das gesagt hatte, nahm er von den mitgebrachten Gerichten zwei heraus und stellte sie auch vor das Grab des alten Wang."
+        },
+        {
+          "id": "h6-st09-17",
+          "para": true,
+          "zh": "下山以后，浩然跟着爷爷去看王奶奶，把扫错坟的事都告诉了她。",
+          "words": [
+            "下|xia4",
+            "山|shan1",
+            "以后|yi3 hou4",
+            "浩然|hao4 ran2",
+            "跟|gen1",
+            "着|zhe5",
+            "爷爷|ye2 ye5",
+            "去|qu4",
+            "看|kan4",
+            "王|wang2",
+            "奶奶|nai3 nai5",
+            "把|ba3",
+            "扫|sao3",
+            "错|cuo4",
+            "坟|fen2",
+            "的|de5",
+            "事|shi4",
+            "都|dou1",
+            "告诉|gao4 su5",
+            "了|le5",
+            "她|ta1"
+          ],
+          "spoken": "xia4/shan1/yi3 hou4 , hao4 ran2/gen1/zhe5/ye2 ye5/qu4/kan4/wang2/nai3 nai5 , ba2/sao3/cuo4/fen2/de5/shi4/dou1/gao4 su5/le5/ta1 .",
+          "de": "Nach dem Abstieg ging Haoran mit Opa zu Frau Wang und erzählte ihr alles über das falsche Grab.",
+          "lit": "Nachdem sie den Berg hinuntergegangen waren, ging Haoran mit Opa Oma Wang besuchen und erzählte ihr die ganze Sache mit dem falsch gefegten Grab."
+        },
+        {
+          "id": "h6-st09-18",
+          "zh": "王奶奶听了，拉着浩然的手，眼泪马上流了下来。",
+          "words": [
+            "王|wang2",
+            "奶奶|nai3 nai5",
+            "听|ting1",
+            "了|le5",
+            "拉|la1",
+            "着|zhe5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "手|shou3",
+            "眼泪|yan3 lei4",
+            "马上|ma3 shang4",
+            "流|liu2",
+            "了|le5",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "wang2/nai3 nai5/ting1/le5 , la1/zhe5/hao4 ran2/de5/shou3 , yan3 lei4/ma3 shang4/liu2/le5/xia4 lai5 .",
+          "de": "Frau Wang hörte zu, nahm Haorans Hand, und sofort liefen ihr die Tränen herunter.",
+          "lit": "Als Oma Wang das hörte, hielt sie Haorans Hand, die Tränen flossen sofort herunter."
+        },
+        {
+          "id": "h6-st09-19",
+          "zh": "她说，每年清明节，她最担心的就是：等她走了，就没有人给老王扫墓了。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "每|mei3",
+            "年|nian2",
+            "清明节|qing1 ming2 jie2",
+            "她|ta1",
+            "最|zui4",
+            "担心|dan1 xin1",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "等|deng3",
+            "她|ta1",
+            "走|zou3",
+            "了|le5",
+            "就|jiu4",
+            "没有|mei2 you3",
+            "人|ren2",
+            "给|gei3",
+            "老|lao3",
+            "王|wang2",
+            "扫墓|sao3 mu4",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1 , mei3/nian2/qing1 ming2 jie2 , ta1/zui4/dan1 xin1/de5/jiu4 shi4 : deng3/ta1/zou3/le5 , jiu4/mei2 you3/ren2/gei2/lao3/wang2/sao3 mu4/le5 .",
+          "de": "Jedes Jahr an Qingming, sagte sie, habe sie am meisten Angst gehabt, dass niemand mehr das Grab ihres Mannes pflegt, wenn sie einmal nicht mehr ist.",
+          "lit": "Sie sagte, jedes Jahr zum Qingming-Fest sei ihre größte Sorge gewesen: Wenn sie gegangen ist, gibt es niemanden mehr, der für den alten Wang die Gräber fegt."
+        },
+        {
+          "id": "h6-st09-20",
+          "zh": "浩然想了想，说以后只要他来村里过清明节，就一定去扫这个坟。",
+          "words": [
+            "浩然|hao4 ran2",
+            "想|xiang3",
+            "了|le5",
+            "想|xiang3",
+            "说|shuo1",
+            "以后|yi3 hou4",
+            "只要|zhi3 yao4",
+            "他|ta1",
+            "来|lai2",
+            "村|cun1",
+            "里|li3",
+            "过|guo4",
+            "清明节|qing1 ming2 jie2",
+            "就|jiu4",
+            "一定|yi2 ding4",
+            "去|qu4",
+            "扫|sao3",
+            "这个|zhe4 ge5",
+            "坟|fen2"
+          ],
+          "spoken": "hao4 ran2/xiang3/le5/xiang3 , shuo1/yi3 hou4/zhi3 yao4/ta1/lai2/cun1/li5/guo4/qing1 ming2 jie2 , jiu4/yi2 ding4/qu4/sao3/zhe4 ge5/fen2 .",
+          "de": "Haoran überlegte kurz und sagte, er werde dieses Grab pflegen, wann immer er an Qingming im Dorf sei.",
+          "lit": "Haoran überlegte und sagte, künftig, solange er zum Qingming-Fest ins Dorf komme, werde er bestimmt dieses Grab fegen gehen."
+        },
+        {
+          "id": "h6-st09-21",
+          "para": true,
+          "zh": "走的时候，王奶奶一定要给浩然装一大包鸡蛋，浩然说不要，她就不高兴。",
+          "words": [
+            "走|zou3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "王|wang2",
+            "奶奶|nai3 nai5",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "装|zhuang1",
+            "一|yi1",
+            "大|da4",
+            "包|bao1",
+            "鸡蛋|ji1 dan4",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "不要|bu2 yao4",
+            "她|ta1",
+            "就|jiu4",
+            "不|bu4",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "zou3/de5/shi2 hou5 , wang2/nai3 nai5/yi2 ding4/yao4/gei3/hao4 ran2/zhuang1/yi2/da4/bao1/ji1 dan4 , hao4 ran2/shuo1/bu2 yao4 , ta1/jiu4/bu4/gao1 xing4 .",
+          "de": "Beim Abschied bestand Frau Wang darauf, Haoran eine große Tüte Eier einzupacken; als er ablehnen wollte, wurde sie ärgerlich.",
+          "lit": "Beim Gehen wollte Oma Wang Haoran unbedingt eine große Tüte Eier einpacken, als Haoran sagte, er wolle sie nicht, war sie nicht froh."
+        },
+        {
+          "id": "h6-st09-22",
+          "zh": "回去的路上，浩然还有一点儿不好意思，说自己今天又闹了一个笑话。",
+          "words": [
+            "回去|hui2 qu4",
+            "的|de5",
+            "路上|lu4 shang5",
+            "浩然|hao4 ran2",
+            "还|hai2",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "不好意思|bu4 hao3 yi4 si5",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "今天|jin1 tian1",
+            "又|you4",
+            "闹|nao4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "笑话|xiao4 hua5"
+          ],
+          "spoken": "hui2 qu5/de5/lu4 shang5 , hao4 ran2/hai2/you3/yi4 dian3 r5/bu4 hao3 yi4 si5 , shuo1/zi4 ji3/jin1 tian1/you4/nao4/le5/yi2/ge5/xiao4 hua5 .",
+          "de": "Auf dem Rückweg war es Haoran noch ein bisschen peinlich; heute habe er sich wieder einmal lächerlich gemacht, sagte er.",
+          "lit": "Auf dem Weg zurück war es Haoran noch ein bisschen unangenehm, er sagte, er habe heute wieder einen Witz verursacht."
+        },
+        {
+          "id": "h6-st09-23",
+          "zh": "二爷爷却笑着说了一句：扫错了，也扫对了。",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "却|que4",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "了|le5",
+            "一|yi1",
+            "句|ju4",
+            "扫|sao3",
+            "错|cuo4",
+            "了|le5",
+            "也|ye3",
+            "扫|sao3",
+            "对|dui4",
+            "了|le5"
+          ],
+          "spoken": "er4/ye2 ye5/que4/xiao4/zhe5/shuo1/le5/yi2/ju4 : sao3/cuo4/le5 , ye2/sao3/dui4/le5 .",
+          "de": "Der Großonkel aber lachte und sagte nur: Falsch gefegt, und doch richtig gefegt.",
+          "lit": "Der Großonkel aber sagte lachend einen Satz: Falsch gefegt, auch richtig gefegt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum wollte Haoran unbedingt etwas tun?",
+          "options": [
+            "Er stand nur herum und konnte nirgends helfen.",
+            "Der Großonkel hatte es ihm aufgetragen.",
+            "Ihm war am Hang kalt."
+          ],
+          "answer": 0,
+          "at": "h6-st09-03"
+        },
+        {
+          "q": "Warum kümmerte sich Haoran um das kleine Grab?",
+          "options": [
+            "Er hielt es für ein Grab der Familie Chen.",
+            "Frau Wang hatte ihn darum gebeten.",
+            "Der Großonkel hatte es ihm gezeigt."
+          ],
+          "answer": 0,
+          "at": "h6-st09-05"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st09-04",
+          "at": "h6-st09-09",
+          "q": {
+            "id": "h6-st09-q1",
+            "zh": "浩然在那个小坟前做了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "在|zai4",
+              "那个|na4 ge5",
+              "小|xiao3",
+              "坟|fen2",
+              "前|qian2",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/zai4/na4 ge5/xiao3/fen2/qian2/zuo4/le5/shen2 me5 ?",
+            "de": "Was tat Haoran an dem kleinen Grab?"
+          },
+          "options": [
+            {
+              "id": "h6-st09-q1a",
+              "zh": "割草，加土，擦石头，放野花。",
+              "words": [
+                "割|ge1",
+                "草|cao3",
+                "加|jia1",
+                "土|tu3",
+                "擦|ca1",
+                "石头|shi2 tou5",
+                "放|fang4",
+                "野|ye3",
+                "花|hua1"
+              ],
+              "spoken": "ge1/cao3 , jia1/tu3 , ca1/shi2 tou5 , fang4/ye3/hua1 .",
+              "de": "Gras schneiden, Erde aufhäufen, den Stein abwischen, Wildblumen hinlegen."
+            },
+            {
+              "id": "h6-st09-q1b",
+              "zh": "在坟前烧了很多纸。",
+              "words": [
+                "在|zai4",
+                "坟|fen2",
+                "前|qian2",
+                "烧|shao1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "纸|zhi3"
+              ],
+              "spoken": "zai4/fen2/qian2/shao1/le5/hen3/duo1/zhi3 .",
+              "de": "Er verbrannte am Grab viel Papier."
+            },
+            {
+              "id": "h6-st09-q1c",
+              "zh": "在坟边睡了一会儿。",
+              "words": [
+                "在|zai4",
+                "坟|fen2",
+                "边|bian1",
+                "睡|shui4",
+                "了|le5",
+                "一会儿|yi2 hui4 r5"
+              ],
+              "spoken": "zai4/fen2/bian1/shui4/le5/yi2 hui4 r5 .",
+              "de": "Er schlief eine Weile neben dem Grab."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-st09-10",
+          "at": "h6-st09-12",
+          "q": {
+            "id": "h6-st09-q2",
+            "zh": "二爷爷为什么笑了？",
+            "words": [
+              "二|er4",
+              "爷爷|ye2 ye5",
+              "为什么|wei4 shen2 me5",
+              "笑|xiao4",
+              "了|le5"
+            ],
+            "spoken": "er4/ye2 ye5/wei4 shen2 me5/xiao4/le5 ?",
+            "de": "Warum lachte der Großonkel?"
+          },
+          "options": [
+            {
+              "id": "h6-st09-q2a",
+              "zh": "那不是陈家的坟，是王奶奶丈夫的坟。",
+              "words": [
+                "那|na4",
+                "不|bu4",
+                "是|shi4",
+                "陈|chen2",
+                "家|jia1",
+                "的|de5",
+                "坟|fen2",
+                "是|shi4",
+                "王|wang2",
+                "奶奶|nai3 nai5",
+                "丈夫|zhang4 fu5",
+                "的|de5",
+                "坟|fen2"
+              ],
+              "spoken": "na4/bu2/shi4/chen2/jia1/de5/fen2 , shi4/wang2/nai3 nai5/zhang4 fu5/de5/fen2 .",
+              "de": "Es war kein Grab der Chens, sondern das von Frau Wangs Mann."
+            },
+            {
+              "id": "h6-st09-q2b",
+              "zh": "浩然在山坡上摔倒了。",
+              "words": [
+                "浩然|hao4 ran2",
+                "在|zai4",
+                "山坡|shan1 po1",
+                "上|shang4",
+                "摔|shuai1",
+                "倒|dao3",
+                "了|le5"
+              ],
+              "spoken": "hao4 ran2/zai4/shan1 po1/shang4/shuai1/dao3/le5 .",
+              "de": "Haoran war am Hang hingefallen."
+            },
+            {
+              "id": "h6-st09-q2c",
+              "zh": "浩然把花放在了石头上。",
+              "words": [
+                "浩然|hao4 ran2",
+                "把|ba3",
+                "花|hua1",
+                "放|fang4",
+                "在|zai4",
+                "了|le5",
+                "石头|shi2 tou5",
+                "上|shang4"
+              ],
+              "spoken": "hao4 ran2/ba3/hua1/fang4/zai4/le5/shi2 tou5/shang4 .",
+              "de": "Haoran hatte die Blumen auf den Stein gelegt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st09-14",
+          "gap": 21,
+          "wrong": [
+            "清晨|qing1 chen2",
+            "野|ye3"
+          ]
+        },
+        {
+          "q": "Was hat Frau Wang früher für Opa getan?",
+          "options": [
+            "Sie hat ihm oft etwas zu essen gegeben.",
+            "Sie hat ihm das Lesen beigebracht.",
+            "Sie hat ihm Geld für die Fahrt nach Peking gegeben."
+          ],
+          "answer": 0,
+          "at": "h6-st09-15"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st09-13",
+          "at": "h6-st09-16",
+          "q": {
+            "id": "h6-st09-q3",
+            "zh": "为什么老王的坟很多年没有人扫？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "老|lao3",
+              "王|wang2",
+              "的|de5",
+              "坟|fen2",
+              "很|hen3",
+              "多|duo1",
+              "年|nian2",
+              "没有|mei2 you3",
+              "人|ren2",
+              "扫|sao3"
+            ],
+            "spoken": "wei4 shen2 me5/lao3/wang2/de5/fen2/hen3/duo1/nian2/mei2 you3/ren2/sao3 ?",
+            "de": "Warum hat viele Jahre niemand das Grab des alten Wang gepflegt?"
+          },
+          "options": [
+            {
+              "id": "h6-st09-q3a",
+              "zh": "王奶奶无儿无女，腿不好，爬不上山坡。",
+              "words": [
+                "王|wang2",
+                "奶奶|nai3 nai5",
+                "无儿无女|wu2 er2 wu2 nv3",
+                "腿|tui3",
+                "不|bu4",
+                "好|hao3",
+                "爬|pa2",
+                "不|bu4",
+                "上|shang4",
+                "山坡|shan1 po1"
+              ],
+              "spoken": "wang2/nai3 nai5/wu2 er2 wu2 nv3 , tui3/bu4/hao3 , pa2/bu2/shang4/shan1 po1 .",
+              "de": "Frau Wang hat keine Kinder und kommt mit ihren Beinen den Hang nicht mehr hinauf."
+            },
+            {
+              "id": "h6-st09-q3b",
+              "zh": "王奶奶不喜欢扫墓。",
+              "words": [
+                "王|wang2",
+                "奶奶|nai3 nai5",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "扫墓|sao3 mu4"
+              ],
+              "spoken": "wang2/nai3 nai5/bu4/xi3 huan5/sao3 mu4 .",
+              "de": "Frau Wang pflegt nicht gern Gräber."
+            },
+            {
+              "id": "h6-st09-q3c",
+              "zh": "村里不让扫这个坟。",
+              "words": [
+                "村|cun1",
+                "里|li3",
+                "不|bu4",
+                "让|rang4",
+                "扫|sao3",
+                "这个|zhe4 ge5",
+                "坟|fen2"
+              ],
+              "spoken": "cun1/li5/bu2/rang4/sao3/zhe4 ge5/fen2 .",
+              "de": "Das Dorf verbietet, dieses Grab zu pflegen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-st09-17",
+          "at": "h6-st09-20",
+          "q": {
+            "id": "h6-st09-q4",
+            "zh": "浩然答应了王奶奶什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "答应|da1 ying5",
+              "了|le5",
+              "王|wang2",
+              "奶奶|nai3 nai5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/da1 ying5/le5/wang2/nai3 nai5/shen2 me5 ?",
+            "de": "Was versprach Haoran Frau Wang?"
+          },
+          "options": [
+            {
+              "id": "h6-st09-q4a",
+              "zh": "以后来村里过清明节，就去扫这个坟。",
+              "words": [
+                "以后|yi3 hou4",
+                "来|lai2",
+                "村|cun1",
+                "里|li3",
+                "过|guo4",
+                "清明节|qing1 ming2 jie2",
+                "就|jiu4",
+                "去|qu4",
+                "扫|sao3",
+                "这个|zhe4 ge5",
+                "坟|fen2"
+              ],
+              "spoken": "yi3 hou4/lai2/cun1/li5/guo4/qing1 ming2 jie2 , jiu4/qu4/sao3/zhe4 ge5/fen2 .",
+              "de": "Wann immer er an Qingming im Dorf ist, pflegt er dieses Grab."
+            },
+            {
+              "id": "h6-st09-q4b",
+              "zh": "每个月都来看她。",
+              "words": [
+                "每|mei3",
+                "个|ge4",
+                "月|yue4",
+                "都|dou1",
+                "来|lai2",
+                "看|kan4",
+                "她|ta1"
+              ],
+              "spoken": "mei3/ge5/yue4/dou1/lai2/kan4/ta1 .",
+              "de": "Sie jeden Monat zu besuchen."
+            },
+            {
+              "id": "h6-st09-q4c",
+              "zh": "把她带到北京去住。",
+              "words": [
+                "把|ba3",
+                "她|ta1",
+                "带|dai4",
+                "到|dao4",
+                "北京|bei3 jing1",
+                "去|qu4",
+                "住|zhu4"
+              ],
+              "spoken": "ba3/ta1/dai4/dao4/bei3 jing1/qu4/zhu4 .",
+              "de": "Sie zu sich nach Peking zu holen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bekam Haoran von Frau Wang?",
+          "options": [
+            "Eine große Tüte Eier.",
+            "Einen Strauß Wildblumen.",
+            "Ein Foto ihres Mannes."
+          ],
+          "answer": 0,
+          "at": "h6-st09-21"
+        },
+        {
+          "q": "Was sagte der Großonkel am Ende?",
+          "options": [
+            "Falsch gefegt und doch richtig gefegt.",
+            "Beim nächsten Mal sollst du besser hinsehen.",
+            "Das war ein schöner Witz."
+          ],
+          "answer": 0,
+          "at": "h6-st09-23"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "山坡|shan1 po1",
+            "割|ge1",
+            "坟|fen2",
+            "野|ye3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
       "id": "h6-st37",
       "title": "Was ist eine Jahresfeier wert?",
       "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
@@ -15084,6 +16158,874 @@
             "收购|shou1 gou4",
             "集团|ji2 tuan2",
             "营业|ying2 ye4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-st45",
+      "title": "Zurück ins Bergdorf",
+      "scene": "Abends zeigt der Großonkel Lena stolz einen Artikel aus der Kreiszeitung, in dem er selbst vorkommt.",
+      "speakers": {},
+      "form": "artikel",
+      "lines": [
+        {
+          "id": "h6-st45-01",
+          "look": "title",
+          "zh": "回到山村的年轻人",
+          "words": [
+            "回|hui2",
+            "到|dao4",
+            "山|shan1",
+            "村|cun1",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2"
+          ],
+          "spoken": "hui2/dao4/shan1/cun1/de5/nian2 qing1/ren2",
+          "de": "Zurück ins Bergdorf",
+          "lit": "Junge Leute, die ins Bergdorf zurückkehren"
+        },
+        {
+          "id": "h6-st45-02",
+          "zh": "这些年，我县不少村庄的年轻人去了城镇和大城市工作，村里大多只剩下老人。",
+          "words": [
+            "这些|zhe4 xie1",
+            "年|nian2",
+            "我|wo3",
+            "县|xian4",
+            "不|bu4",
+            "少|shao3",
+            "村庄|cun1 zhuang1",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "去|qu4",
+            "了|le5",
+            "城镇|cheng2 zhen4",
+            "和|he2",
+            "大|da4",
+            "城市|cheng2 shi4",
+            "工作|gong1 zuo4",
+            "村|cun1",
+            "里|li3",
+            "大多|da4 duo1",
+            "只|zhi3",
+            "剩|sheng4",
+            "下|xia4",
+            "老人|lao3 ren2"
+          ],
+          "spoken": "zhe4 xie1/nian2 , wo3/xian4/bu4/shao3/cun1 zhuang1/de5/nian2 qing1/ren2/qu4/le5/cheng2 zhen4/he2/da4/cheng2 shi4/gong1 zuo4 , cun1/li5/da4 duo1/zhi3/sheng4/xia4/lao3 ren2 .",
+          "de": "In den letzten Jahren sind aus vielen Dörfern unseres Kreises die jungen Leute zum Arbeiten in die Kleinstädte und Großstädte gegangen; in den Dörfern sind meist nur die Alten geblieben.",
+          "lit": "In diesen Jahren sind die jungen Leute aus nicht wenigen Dörfern unseres Kreises in Städte und große Städte arbeiten gegangen, in den Dörfern sind größtenteils nur noch Alte übrig."
+        },
+        {
+          "id": "h6-st45-03",
+          "zh": "不少家庭不再种地，农田只好租给邻居，有的就一直空着。",
+          "words": [
+            "不|bu4",
+            "少|shao3",
+            "家庭|jia1 ting2",
+            "不|bu4",
+            "再|zai4",
+            "种地|zhong4 di4",
+            "农田|nong2 tian2",
+            "只好|zhi3 hao3",
+            "租|zu1",
+            "给|gei3",
+            "邻居|lin2 ju1",
+            "有的|you3 de5",
+            "就|jiu4",
+            "一直|yi4 zhi2",
+            "空|kong4",
+            "着|zhe5"
+          ],
+          "spoken": "bu4/shao3/jia1 ting2/bu2/zai4/zhong4 di4 , nong2 tian2/zhi2 hao3/zu1/gei3/lin2 ju1 , you3 de5/jiu4/yi4 zhi2/kong4/zhe5 .",
+          "de": "Viele Familien bestellen keine Felder mehr; das Ackerland verpachten sie an Nachbarn, oder es liegt einfach brach.",
+          "lit": "Nicht wenige Familien bestellen das Land nicht mehr, das Ackerland muss man an Nachbarn verpachten, manches bleibt einfach die ganze Zeit leer."
+        },
+        {
+          "id": "h6-st45-04",
+          "zh": "然而，最近两年，有一些年轻人又回到了家乡。",
+          "words": [
+            "然而|ran2 er2",
+            "最近|zui4 jin4",
+            "两|liang3",
+            "年|nian2",
+            "有|you3",
+            "一些|yi4 xie1",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "又|you4",
+            "回|hui2",
+            "到|dao4",
+            "了|le5",
+            "家乡|jia1 xiang1"
+          ],
+          "spoken": "ran2 er2 , zui4 jin4/liang3/nian2 , you3/yi4 xie1/nian2 qing1/ren2/you4/hui2/dao4/le5/jia1 xiang1 .",
+          "de": "Doch in den letzten zwei Jahren sind einige junge Leute in ihre Heimat zurückgekehrt.",
+          "lit": "Jedoch sind in den letzten zwei Jahren einige junge Leute wieder in ihre Heimat zurückgekommen."
+        },
+        {
+          "id": "h6-st45-05",
+          "para": true,
+          "zh": "一对年轻夫妻前年从南方的一个大城市回到了村里。丈夫在这里长大，妻子是城里人。",
+          "words": [
+            "一|yi1",
+            "对|dui4",
+            "年轻|nian2 qing1",
+            "夫妻|fu1 qi1",
+            "前年|qian2 nian2",
+            "从|cong2",
+            "南方|nan2 fang1",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "城市|cheng2 shi4",
+            "回|hui2",
+            "到|dao4",
+            "了|le5",
+            "村|cun1",
+            "里|li3",
+            "丈夫|zhang4 fu5",
+            "在|zai4",
+            "这里|zhe4 li3",
+            "长|zhang3",
+            "大|da4",
+            "妻子|qi1 zi5",
+            "是|shi4",
+            "城|cheng2",
+            "里|li3",
+            "人|ren2"
+          ],
+          "spoken": "yi2/dui4/nian2 qing1/fu1 qi1/qian2 nian2/cong2/nan2 fang1/de5/yi2/ge5/da4/cheng2 shi4/hui2/dao4/le5/cun1/li5 . zhang4 fu5/zai4/zhe4 li5/zhang3/da4 , qi1 zi5/shi4/cheng2/li3/ren2 .",
+          "de": "Ein junges Ehepaar ist vorletztes Jahr aus einer Großstadt im Süden ins Dorf gekommen. Der Mann ist hier aufgewachsen, die Frau stammt aus der Stadt.",
+          "lit": "Ein junges Ehepaar ist vorletztes Jahr aus einer großen Stadt im Süden ins Dorf zurückgekehrt. Der Ehemann ist hier groß geworden, die Ehefrau ist ein Stadtmensch."
+        },
+        {
+          "id": "h6-st45-06",
+          "zh": "他们以前都在网上卖衣服，知道城里人喜欢买什么。",
+          "words": [
+            "他们|ta1 men5",
+            "以前|yi3 qian2",
+            "都|dou1",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "卖|mai4",
+            "衣服|yi1 fu5",
+            "知道|zhi1 dao4",
+            "城|cheng2",
+            "里|li3",
+            "人|ren2",
+            "喜欢|xi3 huan5",
+            "买|mai3",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1 men5/yi3 qian2/dou1/zai4/wang3 shang5/mai4/yi1 fu5 , zhi1 dao4/cheng2/li3/ren2/xi3 huan5/mai3/shen2 me5 .",
+          "de": "Beide haben früher im Netz Kleidung verkauft und wissen, was Städter gern kaufen.",
+          "lit": "Sie haben früher beide im Internet Kleidung verkauft und wissen, was Stadtleute gern kaufen."
+        },
+        {
+          "id": "h6-st45-07",
+          "zh": "回来以后，他们在网上开了一家店，帮村里的老人卖鸡蛋、梨和土豆。",
+          "words": [
+            "回来|hui2 lai2",
+            "以后|yi3 hou4",
+            "他们|ta1 men5",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "开|kai1",
+            "了|le5",
+            "一|yi1",
+            "家|jia1",
+            "店|dian4",
+            "帮|bang1",
+            "村|cun1",
+            "里|li3",
+            "的|de5",
+            "老人|lao3 ren2",
+            "卖|mai4",
+            "鸡蛋|ji1 dan4",
+            "梨|li2",
+            "和|he2",
+            "土豆|tu3 dou4"
+          ],
+          "spoken": "hui2 lai5/yi3 hou4 , ta1 men5/zai4/wang3 shang5/kai1/le5/yi4/jia1/dian4 , bang1/cun1/li5/de5/lao3 ren2/mai4/ji1 dan4 , li2/he2/tu3 dou4 .",
+          "de": "Nach ihrer Rückkehr haben sie einen Laden im Netz eröffnet und verkaufen dort für die Alten im Dorf Eier, Birnen und Kartoffeln.",
+          "lit": "Nachdem sie zurückgekommen waren, haben sie im Internet ein Geschäft eröffnet und helfen den Alten im Dorf, Eier, Birnen und Kartoffeln zu verkaufen."
+        },
+        {
+          "id": "h6-st45-08",
+          "zh": "每到丰收的季节，他们就在田边直播：鸡在院子里走，小麦在风里动，七十多岁的陈大爷一边劳动，一边跟看直播的人说话。",
+          "words": [
+            "每|mei3",
+            "到|dao4",
+            "丰收|feng1 shou1",
+            "的|de5",
+            "季节|ji4 jie2",
+            "他们|ta1 men5",
+            "就|jiu4",
+            "在|zai4",
+            "田|tian2",
+            "边|bian1",
+            "直播|zhi2 bo1",
+            "鸡|ji1",
+            "在|zai4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "走|zou3",
+            "小麦|xiao3 mai4",
+            "在|zai4",
+            "风|feng1",
+            "里|li3",
+            "动|dong4",
+            "七|qi1",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "的|de5",
+            "陈|chen2",
+            "大爷|da4 ye5",
+            "一边|yi4 bian1",
+            "劳动|lao2 dong4",
+            "一边|yi4 bian1",
+            "跟|gen1",
+            "看|kan4",
+            "直播|zhi2 bo1",
+            "的|de5",
+            "人|ren2",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "mei3/dao4/feng1 shou1/de5/ji4 jie2 , ta1 men5/jiu4/zai4/tian2/bian1/zhi2 bo1 : ji1/zai4/yuan4 zi5/li5/zou3 , xiao3 mai4/zai4/feng1/li3/dong4 , qi1/shi2/duo1/sui4/de5/chen2/da4 ye5/yi4 bian1/lao2 dong4 , yi4 bian1/gen1/kan4/zhi2 bo1/de5/ren2/shuo1 hua4 .",
+          "de": "Zur Erntezeit streamen sie live vom Feldrand: Hühner laufen durch den Hof, der Weizen wiegt sich im Wind, und der über siebzigjährige Herr Chen arbeitet und unterhält sich dabei mit den Zuschauern.",
+          "lit": "Jedes Mal, wenn die Erntezeit kommt, übertragen sie live am Feldrand: Hühner gehen im Hof herum, der Weizen bewegt sich im Wind, der über siebzig Jahre alte Onkel Chen arbeitet und spricht dabei mit den Leuten, die das Livevideo sehen."
+        },
+        {
+          "id": "h6-st45-09",
+          "para": true,
+          "zh": "城里人觉得山里的农产品更新鲜，也更放心，所以愿意多花一点儿钱。",
+          "words": [
+            "城|cheng2",
+            "里|li3",
+            "人|ren2",
+            "觉得|jue2 de5",
+            "山|shan1",
+            "里|li3",
+            "的|de5",
+            "农产品|nong2 chan3 pin3",
+            "更|geng4",
+            "新鲜|xin1 xian1",
+            "也|ye3",
+            "更|geng4",
+            "放心|fang4 xin1",
+            "所以|suo3 yi3",
+            "愿意|yuan4 yi4",
+            "多|duo1",
+            "花|hua1",
+            "一点儿|yi4 dian3 r5",
+            "钱|qian2"
+          ],
+          "spoken": "cheng2/li3/ren2/jue2 de5/shan1/li5/de5/nong2 chan2 pin3/geng4/xin1 xian1 , ye3/geng4/fang4 xin1 , suo2 yi3/yuan4 yi4/duo1/hua1/yi4 dian3 r5/qian2 .",
+          "de": "Städter finden die Produkte aus den Bergen frischer und vertrauen ihnen mehr, darum zahlen sie gern etwas mehr.",
+          "lit": "Stadtleute finden die Agrarprodukte aus den Bergen frischer und sind auch beruhigter, darum sind sie bereit, ein bisschen mehr Geld auszugeben."
+        },
+        {
+          "id": "h6-st45-10",
+          "zh": "去年，这对夫妻一共卖出了两万多斤土豆、三万多个鸡蛋。",
+          "words": [
+            "去年|qu4 nian2",
+            "这|zhe4",
+            "对|dui4",
+            "夫妻|fu1 qi1",
+            "一共|yi2 gong4",
+            "卖|mai4",
+            "出|chu1",
+            "了|le5",
+            "两|liang3",
+            "万|wan4",
+            "多|duo1",
+            "斤|jin1",
+            "土豆|tu3 dou4",
+            "三|san1",
+            "万|wan4",
+            "多|duo1",
+            "个|ge4",
+            "鸡蛋|ji1 dan4"
+          ],
+          "spoken": "qu4 nian2 , zhe4/dui4/fu1 qi1/yi2 gong4/mai4/chu1/le5/liang3/wan4/duo1/jin1/tu3 dou4 , san1/wan4/duo1/ge5/ji1 dan4 .",
+          "de": "Letztes Jahr hat das Paar insgesamt über zwanzigtausend Jin Kartoffeln und über dreißigtausend Eier verkauft.",
+          "lit": "Letztes Jahr hat dieses Ehepaar insgesamt über zwanzigtausend Jin Kartoffeln und über dreißigtausend Eier verkauft."
+        },
+        {
+          "id": "h6-st45-11",
+          "zh": "陈大爷种了六十多年地。他说，以前土豆常常卖不出去，现在不用出门，就有人在网上订了。",
+          "words": [
+            "陈|chen2",
+            "大爷|da4 ye5",
+            "种|zhong4",
+            "了|le5",
+            "六|liu4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "地|di4",
+            "他|ta1",
+            "说|shuo1",
+            "以前|yi3 qian2",
+            "土豆|tu3 dou4",
+            "常常|chang2 chang2",
+            "卖|mai4",
+            "不|bu4",
+            "出去|chu1 qu4",
+            "现在|xian4 zai4",
+            "不用|bu2 yong4",
+            "出门|chu1 men2",
+            "就|jiu4",
+            "有|you3",
+            "人|ren2",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "订|ding4",
+            "了|le5"
+          ],
+          "spoken": "chen2/da4 ye5/zhong4/le5/liu4/shi2/duo1/nian2/di4 . ta1/shuo1 , yi3 qian2/tu3 dou4/chang2 chang2/mai4/bu4/chu1 qu5 , xian4 zai4/bu2 yong4/chu1 men2 , jiu4/you3/ren2/zai4/wang3 shang5/ding4/le5 .",
+          "de": "Herr Chen bestellt seit über sechzig Jahren das Land. Früher, sagt er, sei er seine Kartoffeln oft nicht losgeworden; heute bestellt sie jemand im Netz, ohne dass er aus dem Haus muss.",
+          "lit": "Onkel Chen hat über sechzig Jahre das Land bestellt. Er sagt, früher konnte man die Kartoffeln oft nicht verkaufen, jetzt muss man nicht aus dem Haus gehen, und schon bestellt jemand im Internet."
+        },
+        {
+          "id": "h6-st45-12",
+          "para": true,
+          "zh": "当然，困难也不少。由于山路远，快递到城市要三天，梨很容易坏。",
+          "words": [
+            "当然|dang1 ran2",
+            "困难|kun4 nan5",
+            "也|ye3",
+            "不|bu4",
+            "少|shao3",
+            "由于|you2 yu2",
+            "山|shan1",
+            "路|lu4",
+            "远|yuan3",
+            "快递|kuai4 di4",
+            "到|dao4",
+            "城市|cheng2 shi4",
+            "要|yao4",
+            "三|san1",
+            "天|tian1",
+            "梨|li2",
+            "很|hen3",
+            "容易|rong2 yi4",
+            "坏|huai4"
+          ],
+          "spoken": "dang1 ran2 , kun4 nan5/ye3/bu4/shao3 . you2 yu2/shan1/lu4/yuan3 , kuai4 di4/dao4/cheng2 shi4/yao4/san1/tian1 , li2/hen3/rong2 yi4/huai4 .",
+          "de": "Natürlich gibt es auch Schwierigkeiten. Weil der Weg durch die Berge weit ist, braucht ein Paket drei Tage in die Stadt, und Birnen verderben leicht.",
+          "lit": "Natürlich gibt es auch nicht wenige Schwierigkeiten. Weil die Bergstraße weit ist, braucht ein Expresspaket in die Stadt drei Tage, die Birnen gehen sehr leicht kaputt."
+        },
+        {
+          "id": "h6-st45-13",
+          "zh": "因此，他们花了很多时间研究包装，还请了城里的朋友帮忙。",
+          "words": [
+            "因此|yin1 ci3",
+            "他们|ta1 men5",
+            "花|hua1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "时间|shi2 jian1",
+            "研究|yan2 jiu1",
+            "包装|bao1 zhuang1",
+            "还|hai2",
+            "请|qing3",
+            "了|le5",
+            "城|cheng2",
+            "里|li3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "帮忙|bang1 mang2"
+          ],
+          "spoken": "yin1 ci3 , ta1 men5/hua1/le5/hen3/duo1/shi2 jian1/yan2 jiu1/bao1 zhuang1 , hai2/qing3/le5/cheng2/li3/de5/peng2 you5/bang1 mang2 .",
+          "de": "Deshalb haben sie viel Zeit in die Verpackung gesteckt und Freunde aus der Stadt um Hilfe gebeten.",
+          "lit": "Deshalb haben sie viel Zeit darauf verwendet, die Verpackung zu erforschen, und außerdem Freunde aus der Stadt um Hilfe gebeten."
+        },
+        {
+          "id": "h6-st45-14",
+          "zh": "此外，有的老人不会用手机，钱怎么收、货怎么发，年轻人都要一次一次地教。",
+          "words": [
+            "此外|ci3 wai4",
+            "有的|you3 de5",
+            "老人|lao3 ren2",
+            "不|bu4",
+            "会|hui4",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "钱|qian2",
+            "怎么|zen3 me5",
+            "收|shou1",
+            "货|huo4",
+            "怎么|zen3 me5",
+            "发|fa1",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "都|dou1",
+            "要|yao4",
+            "一|yi1",
+            "次|ci4",
+            "一|yi1",
+            "次|ci4",
+            "地|de5",
+            "教|jiao1"
+          ],
+          "spoken": "ci3 wai4 , you3 de5/lao3 ren2/bu2/hui4/yong4/shou3 ji1 , qian2/zen3 me5/shou1 , huo4/zen3 me5/fa1 , nian2 qing1/ren2/dou1/yao4/yi2/ci4/yi2/ci4/de5/jiao1 .",
+          "de": "Außerdem können manche Alte kein Smartphone bedienen; wie man Geld bekommt und Ware verschickt, müssen die Jungen ihnen immer wieder zeigen.",
+          "lit": "Außerdem können manche alte Leute das Handy nicht benutzen, wie man das Geld bekommt, wie man die Ware verschickt, das müssen die jungen Leute alles Mal für Mal beibringen."
+        },
+        {
+          "id": "h6-st45-15",
+          "para": true,
+          "zh": "对于回乡的年轻人，县里今年开始提供免费培训，帮他们学习直播和网上销售。",
+          "words": [
+            "对于|dui4 yu2",
+            "回|hui2",
+            "乡|xiang1",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "县|xian4",
+            "里|li3",
+            "今年|jin1 nian2",
+            "开始|kai1 shi3",
+            "提供|ti2 gong1",
+            "免费|mian3 fei4",
+            "培训|pei2 xun4",
+            "帮|bang1",
+            "他们|ta1 men5",
+            "学习|xue2 xi2",
+            "直播|zhi2 bo1",
+            "和|he2",
+            "网上|wang3 shang5",
+            "销售|xiao1 shou4"
+          ],
+          "spoken": "dui4 yu2/hui2/xiang1/de5/nian2 qing1/ren2 , xian4/li3/jin1 nian2/kai1 shi3/ti2 gong1/mian3 fei4/pei2 xun4 , bang1/ta1 men5/xue2 xi2/zhi2 bo1/he2/wang3 shang5/xiao1 shou4 .",
+          "de": "Für junge Leute, die heimkehren, bietet der Kreis seit diesem Jahr kostenlose Schulungen an, in denen sie Livestreaming und Online-Verkauf lernen.",
+          "lit": "Für junge Leute, die in die Heimat zurückkehren, beginnt der Kreis dieses Jahr, kostenlose Schulungen anzubieten, um ihnen zu helfen, Livestreaming und Verkauf im Internet zu lernen."
+        },
+        {
+          "id": "h6-st45-16",
+          "zh": "这对夫妻说：我们卖的不只是土豆和鸡蛋，也是家乡的故事。",
+          "words": [
+            "这|zhe4",
+            "对|dui4",
+            "夫妻|fu1 qi1",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "卖|mai4",
+            "的|de5",
+            "不|bu4",
+            "只是|zhi3 shi4",
+            "土豆|tu3 dou4",
+            "和|he2",
+            "鸡蛋|ji1 dan4",
+            "也|ye3",
+            "是|shi4",
+            "家乡|jia1 xiang1",
+            "的|de5",
+            "故事|gu4 shi5"
+          ],
+          "spoken": "zhe4/dui4/fu1 qi1/shuo1 : wo3 men5/mai4/de5/bu4/zhi3 shi4/tu3 dou4/he2/ji1 dan4 , ye3/shi4/jia1 xiang1/de5/gu4 shi5 .",
+          "de": "Das Paar sagt: Wir verkaufen nicht nur Kartoffeln und Eier, sondern auch die Geschichten unserer Heimat.",
+          "lit": "Dieses Ehepaar sagt: Was wir verkaufen, sind nicht nur Kartoffeln und Eier, es sind auch die Geschichten der Heimat."
+        },
+        {
+          "id": "h6-st45-17",
+          "zh": "他们希望，以后会有更多的年轻人回来，让村庄重新热闹起来。",
+          "words": [
+            "他们|ta1 men5",
+            "希望|xi1 wang4",
+            "以后|yi3 hou4",
+            "会|hui4",
+            "有|you3",
+            "更|geng4",
+            "多|duo1",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "回来|hui2 lai2",
+            "让|rang4",
+            "村庄|cun1 zhuang1",
+            "重新|chong2 xin1",
+            "热闹|re4 nao5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "ta1 men5/xi1 wang4 , yi3 hou4/hui4/you3/geng4/duo1/de5/nian2 qing1/ren2/hui2 lai5 , rang4/cun1 zhuang1/chong2 xin1/re4 nao5/qi3 lai5 .",
+          "de": "Sie hoffen, dass künftig noch mehr junge Leute zurückkommen und das Dorf wieder lebendig wird.",
+          "lit": "Sie hoffen, dass es künftig mehr junge Leute geben wird, die zurückkommen, und das Dorf wieder belebt wird."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer lebt heute meist noch in den Dörfern des Kreises?",
+          "options": [
+            "Vor allem die Alten.",
+            "Vor allem junge Familien.",
+            "Vor allem Leute aus der Stadt."
+          ],
+          "answer": 0,
+          "at": "h6-st45-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st45-05",
+          "at": "h6-st45-08",
+          "q": {
+            "id": "h6-st45-q1",
+            "zh": "这对年轻夫妻回来以后做了什么？",
+            "words": [
+              "这|zhe4",
+              "对|dui4",
+              "年轻|nian2 qing1",
+              "夫妻|fu1 qi1",
+              "回来|hui2 lai2",
+              "以后|yi3 hou4",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zhe4/dui4/nian2 qing1/fu1 qi1/hui2 lai5/yi3 hou4/zuo4/le5/shen2 me5 ?",
+            "de": "Was macht das junge Paar nach seiner Rückkehr?"
+          },
+          "options": [
+            {
+              "id": "h6-st45-q1a",
+              "zh": "在网上帮老人卖农产品。",
+              "words": [
+                "在|zai4",
+                "网上|wang3 shang5",
+                "帮|bang1",
+                "老人|lao3 ren2",
+                "卖|mai4",
+                "农产品|nong2 chan3 pin3"
+              ],
+              "spoken": "zai4/wang3 shang5/bang1/lao3 ren2/mai4/nong2 chan2 pin3 .",
+              "de": "Sie verkaufen im Netz die Produkte der Alten."
+            },
+            {
+              "id": "h6-st45-q1b",
+              "zh": "在村里开了一家饭馆。",
+              "words": [
+                "在|zai4",
+                "村|cun1",
+                "里|li3",
+                "开|kai1",
+                "了|le5",
+                "一|yi1",
+                "家|jia1",
+                "饭馆|fan4 guan3"
+              ],
+              "spoken": "zai4/cun1/li5/kai1/le5/yi4/jia1/fan4 guan3 .",
+              "de": "Sie eröffnen im Dorf ein Restaurant."
+            },
+            {
+              "id": "h6-st45-q1c",
+              "zh": "回城里继续卖衣服。",
+              "words": [
+                "回|hui2",
+                "城|cheng2",
+                "里|li3",
+                "继续|ji4 xu4",
+                "卖|mai4",
+                "衣服|yi1 fu5"
+              ],
+              "spoken": "hui2/cheng2/li3/ji4 xu4/mai4/yi1 fu5 .",
+              "de": "Sie verkaufen in der Stadt weiter Kleidung."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st45-08",
+          "gap": 2,
+          "wrong": [
+            "肥沃|fei2 wo4",
+            "庄稼|zhuang1 jia5"
+          ]
+        },
+        {
+          "q": "Warum zahlen Städter gern mehr?",
+          "options": [
+            "Sie finden die Produkte frischer und vertrauen ihnen mehr.",
+            "Die Produkte sind größer als in der Stadt.",
+            "Sie kennen die Bauern persönlich."
+          ],
+          "answer": 0,
+          "at": "h6-st45-09"
+        },
+        {
+          "q": "Wie viele Kartoffeln hat das Paar letztes Jahr verkauft?",
+          "options": [
+            "über zwanzigtausend Jin",
+            "über dreißigtausend Jin",
+            "etwa zweitausend Jin"
+          ],
+          "answer": 0,
+          "at": "h6-st45-10"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st45-09",
+          "at": "h6-st45-11",
+          "q": {
+            "id": "h6-st45-q2",
+            "zh": "对陈大爷来说，现在跟以前有什么不一样？",
+            "words": [
+              "对|dui4",
+              "陈|chen2",
+              "大爷|da4 ye5",
+              "来|lai2",
+              "说|shuo1",
+              "现在|xian4 zai4",
+              "跟|gen1",
+              "以前|yi3 qian2",
+              "有|you3",
+              "什么|shen2 me5",
+              "不|bu4",
+              "一样|yi2 yang4"
+            ],
+            "spoken": "dui4/chen2/da4 ye5/lai2/shuo1 , xian4 zai4/gen1/yi3 qian2/you3/shen2 me5/bu4/yi2 yang4 ?",
+            "de": "Was ist für Herrn Chen heute anders als früher?"
+          },
+          "options": [
+            {
+              "id": "h6-st45-q2a",
+              "zh": "以前土豆常常卖不出去，现在不出门就有人订。",
+              "words": [
+                "以前|yi3 qian2",
+                "土豆|tu3 dou4",
+                "常常|chang2 chang2",
+                "卖|mai4",
+                "不|bu4",
+                "出去|chu1 qu4",
+                "现在|xian4 zai4",
+                "不|bu4",
+                "出门|chu1 men2",
+                "就|jiu4",
+                "有|you3",
+                "人|ren2",
+                "订|ding4"
+              ],
+              "spoken": "yi3 qian2/tu3 dou4/chang2 chang2/mai4/bu4/chu1 qu5 , xian4 zai4/bu4/chu1 men2/jiu4/you3/ren2/ding4 .",
+              "de": "Früher wurde er seine Kartoffeln oft nicht los, heute bestellt sie jemand, ohne dass er aus dem Haus muss."
+            },
+            {
+              "id": "h6-st45-q2b",
+              "zh": "以前种小麦，现在只种土豆。",
+              "words": [
+                "以前|yi3 qian2",
+                "种|zhong4",
+                "小麦|xiao3 mai4",
+                "现在|xian4 zai4",
+                "只|zhi3",
+                "种|zhong4",
+                "土豆|tu3 dou4"
+              ],
+              "spoken": "yi3 qian2/zhong4/xiao3 mai4 , xian4 zai4/zhi3/zhong4/tu3 dou4 .",
+              "de": "Früher baute er Weizen an, heute nur noch Kartoffeln."
+            },
+            {
+              "id": "h6-st45-q2c",
+              "zh": "以前很忙，现在不用种地了。",
+              "words": [
+                "以前|yi3 qian2",
+                "很|hen3",
+                "忙|mang2",
+                "现在|xian4 zai4",
+                "不用|bu2 yong4",
+                "种地|zhong4 di4",
+                "了|le5"
+              ],
+              "spoken": "yi3 qian2/hen3/mang2 , xian4 zai4/bu2 yong4/zhong4 di4/le5 .",
+              "de": "Früher hatte er viel zu tun, heute muss er nicht mehr aufs Feld."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was haben die beiden gegen kaputte Birnen getan?",
+          "options": [
+            "Sie haben an der Verpackung gearbeitet.",
+            "Sie verkaufen keine Birnen mehr.",
+            "Sie bringen die Birnen selbst in die Stadt."
+          ],
+          "answer": 0,
+          "at": "h6-st45-13"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st45-12",
+          "at": "h6-st45-14",
+          "q": {
+            "id": "h6-st45-q3",
+            "zh": "在网上卖农产品，有哪些困难？",
+            "words": [
+              "在|zai4",
+              "网上|wang3 shang5",
+              "卖|mai4",
+              "农产品|nong2 chan3 pin3",
+              "有|you3",
+              "哪些|na3 xie1",
+              "困难|kun4 nan5"
+            ],
+            "spoken": "zai4/wang3 shang5/mai4/nong2 chan2 pin3 , you2/na3 xie1/kun4 nan5 ?",
+            "de": "Welche Schwierigkeiten gibt es beim Verkauf im Netz?"
+          },
+          "options": [
+            {
+              "id": "h6-st45-q3a",
+              "zh": "快递慢，梨容易坏，有的老人不会用手机。",
+              "words": [
+                "快递|kuai4 di4",
+                "慢|man4",
+                "梨|li2",
+                "容易|rong2 yi4",
+                "坏|huai4",
+                "有的|you3 de5",
+                "老人|lao3 ren2",
+                "不|bu4",
+                "会|hui4",
+                "用|yong4",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "kuai4 di4/man4 , li2/rong2 yi4/huai4 , you3 de5/lao3 ren2/bu2/hui4/yong4/shou3 ji1 .",
+              "de": "Pakete sind lange unterwegs, Birnen verderben leicht, manche Alte können kein Smartphone bedienen."
+            },
+            {
+              "id": "h6-st45-q3b",
+              "zh": "城里人不喜欢山里的东西。",
+              "words": [
+                "城|cheng2",
+                "里|li3",
+                "人|ren2",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "山|shan1",
+                "里|li3",
+                "的|de5",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "cheng2/li3/ren2/bu4/xi3 huan5/shan1/li5/de5/dong1 xi5 .",
+              "de": "Städter mögen nichts aus den Bergen."
+            },
+            {
+              "id": "h6-st45-q3c",
+              "zh": "村里的老人不愿意卖鸡蛋。",
+              "words": [
+                "村|cun1",
+                "里|li3",
+                "的|de5",
+                "老人|lao3 ren2",
+                "不|bu4",
+                "愿意|yuan4 yi4",
+                "卖|mai4",
+                "鸡蛋|ji1 dan4"
+              ],
+              "spoken": "cun1/li5/de5/lao3 ren2/bu2/yuan4 yi4/mai4/ji1 dan4 .",
+              "de": "Die Alten im Dorf wollen keine Eier verkaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bietet der Kreis seit diesem Jahr an?",
+          "options": [
+            "Kostenlose Schulungen für Rückkehrer.",
+            "Eine neue Straße in die Berge.",
+            "Billigere Pakete in die Stadt."
+          ],
+          "answer": 0,
+          "at": "h6-st45-15"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st45-15",
+          "at": "h6-st45-17",
+          "q": {
+            "id": "h6-st45-q4",
+            "zh": "这对夫妻希望什么？",
+            "words": [
+              "这|zhe4",
+              "对|dui4",
+              "夫妻|fu1 qi1",
+              "希望|xi1 wang4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zhe4/dui4/fu1 qi1/xi1 wang4/shen2 me5 ?",
+            "de": "Was wünscht sich das Paar?"
+          },
+          "options": [
+            {
+              "id": "h6-st45-q4a",
+              "zh": "有更多的年轻人回来，村庄重新热闹起来。",
+              "words": [
+                "有|you3",
+                "更|geng4",
+                "多|duo1",
+                "的|de5",
+                "年轻|nian2 qing1",
+                "人|ren2",
+                "回来|hui2 lai2",
+                "村庄|cun1 zhuang1",
+                "重新|chong2 xin1",
+                "热闹|re4 nao5",
+                "起来|qi3 lai2"
+              ],
+              "spoken": "you3/geng4/duo1/de5/nian2 qing1/ren2/hui2 lai5 , cun1 zhuang1/chong2 xin1/re4 nao5/qi3 lai5 .",
+              "de": "Dass mehr junge Leute zurückkommen und das Dorf wieder lebendig wird."
+            },
+            {
+              "id": "h6-st45-q4b",
+              "zh": "以后搬回南方的大城市。",
+              "words": [
+                "以后|yi3 hou4",
+                "搬|ban1",
+                "回|hui2",
+                "南方|nan2 fang1",
+                "的|de5",
+                "大|da4",
+                "城市|cheng2 shi4"
+              ],
+              "spoken": "yi3 hou4/ban1/hui2/nan2 fang1/de5/da4/cheng2 shi4 .",
+              "de": "Später wieder in die Großstadt im Süden zu ziehen."
+            },
+            {
+              "id": "h6-st45-q4c",
+              "zh": "县里多给他们一些钱。",
+              "words": [
+                "县|xian4",
+                "里|li3",
+                "多|duo1",
+                "给|gei3",
+                "他们|ta1 men5",
+                "一些|yi4 xie1",
+                "钱|qian2"
+              ],
+              "spoken": "xian4/li3/duo1/gei3/ta1 men5/yi4 xie1/qian2 .",
+              "de": "Dass der Kreis ihnen mehr Geld gibt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "农产品|nong2 chan3 pin3",
+            "丰收|feng1 shou1",
+            "农田|nong2 tian2",
+            "种地|zhong4 di4"
           ]
         }
       ],

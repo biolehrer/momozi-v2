@@ -789,6 +789,190 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g160",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 417",
+      "title": "Zeitweise und wie immer: 一时, 不时, 仍旧, 依旧, 一向",
+      "summary": "Fünf Zeitwörter, die vor dem Verb oder Adjektiv stehen: 一时 (yìshí) „für einen Moment“, 不时 (bùshí) „immer wieder, ab und zu“, 仍旧 (réngjiù) und 依旧 (yījiù) „noch immer, wie früher“, 一向 (yíxiàng) „schon immer, seit jeher“. 爷爷一时没认出来。 Opa erkennt es einen Moment lang nicht.",
+      "explain": [
+        "一时 sagt, dass etwas nur kurz so ist, meist mit einer Verneinung oder mit 想不起来, 说不出来: 他一时想不起来她的名字 „ihr Name fällt ihm im Moment nicht ein“. 不时 heißt, dass etwas in kurzen Abständen immer wieder geschieht: 他不时往窗户外面看 (tā bùshí wǎng chuānghu wàimiàn kàn) „er schaut immer wieder aus dem Fenster“.",
+        "仍旧 und 依旧 sagen, dass sich etwas nicht verändert hat, obwohl Zeit vergangen ist oder man es anders erwarten würde. Beide klingen etwas schriftlicher als 还 (hái). 一向 sagt, dass etwas schon lange und immer so ist, oft eine Eigenschaft: 二奶奶一向热情 „die Großtante ist schon immer herzlich“."
+      ],
+      "patterns": [
+        {
+          "form": "一时 + (没/不) Verb",
+          "de": "einen Moment lang (nicht) …"
+        },
+        {
+          "form": "不时 + Verb",
+          "de": "immer wieder …"
+        },
+        {
+          "form": "仍旧 / 依旧 + Verb/Adjektiv",
+          "de": "noch immer …, wie früher"
+        },
+        {
+          "form": "一向 + Verb/Adjektiv",
+          "de": "schon immer …"
+        }
+      ],
+      "examples": [
+        "h6-l41-s33",
+        "h6-l41-s34",
+        "h6-l41-s35"
+      ],
+      "pitfalls": [
+        "一向 beschreibt eine Gewohnheit oder Eigenschaft über lange Zeit, nicht einen einzelnen Zeitraum: 他一向起得早 (tā yíxiàng qǐ de zǎo) „er steht schon immer früh auf“, aber nicht 我昨天一向在家. Für „die ganze Zeit“ an einem Tag sagt man 一直 (yìzhí): 我昨天一直在家 „ich war gestern die ganze Zeit zu Hause“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g170",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan)",
+      "title": "Wendung: 饮水思源",
+      "summary": "饮水思源 (yǐnshuǐsīyuán) heißt wörtlich „beim Wassertrinken an die Quelle denken“: Wer etwas Gutes hat, soll nicht vergessen, woher es kommt und wem er es verdankt. 爷爷说：这就叫饮水思源。 Opa sagt: Das nennt man „an die Quelle denken“.",
+      "explain": [
+        "Die vier Zeichen sind alte Schriftsprache: 饮 (yǐn) heißt „trinken“ wie in 饮料 (yǐnliào), 思 (sī) „denken an“ wie in 思考 (sīkǎo), 源 (yuán) „Quelle“ wie in 资源 (zīyuán).",
+        "Man sagt die Wendung über Eltern, Lehrer, frühere Generationen oder alle, die einem geholfen haben, oft nach 这就叫 … „das nennt man …“ oder als Mahnung: 做人要饮水思源 (zuòrén yào yǐnshuǐsīyuán) „man soll nie vergessen, wem man etwas verdankt“."
+      ],
+      "patterns": [
+        {
+          "form": "…，这就叫饮水思源",
+          "de": "…, das nennt man: an die Quelle denken"
+        },
+        {
+          "form": "要饮水思源",
+          "de": "man soll nicht vergessen, wem man etwas verdankt"
+        }
+      ],
+      "examples": [
+        "h6-l42-s41",
+        "h6-l42-s42"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g165",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 417",
+      "title": "Gegenüberstellung: 仍旧, 依旧, 仍然, 依然",
+      "summary": "Alle vier heißen „noch immer, nach wie vor“ und stehen vor dem Verb oder Adjektiv. Sie unterscheiden sich vor allem im Klang: 仍然 ist das gewöhnliche Wort, die anderen klingen schriftlicher, und 依旧 kann auch allein am Satzende stehen.",
+      "explain": [
+        "仍然 (réngrán) hört man im Gespräch wie in Texten; im Gespräch sagt man oft auch einfach 还 (hái). 依然 (yīrán) bedeutet dasselbe, klingt aber gehobener, wie in einem Bericht, einer Rede oder einem Lied.",
+        "仍旧 (réngjiù) und 依旧 (yījiù) (Lektion {lektion:h6-g160}) enthalten 旧 (jiù) „alt, früher“ und betonen: so wie früher. 依旧 (seltener auch 依然 und 仍旧) kann ohne Verb am Satzende stehen: 风景依旧 „die Landschaft ist wie früher“. Nach 仍然 muss dagegen immer ein Verb oder Adjektiv folgen."
+      ],
+      "patterns": [
+        {
+          "form": "仍然 + Verb/Adjektiv",
+          "de": "noch immer … (gewöhnlich)"
+        },
+        {
+          "form": "依然 / 仍旧 / 依旧 + Verb/Adjektiv",
+          "de": "noch immer … (schriftlicher)"
+        },
+        {
+          "form": "Nomen + 依旧",
+          "de": "… ist wie früher"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Nicht: 风景仍然。 Nach 仍然 folgt ein Verb oder Adjektiv: 风景仍然很美, oder kurz: 风景依旧。"
+      ],
+      "contrast": {
+        "sides": [
+          {
+            "label": "仍然",
+            "text": "Das gewöhnliche „noch immer“, im Gespräch wie im Text.",
+            "sentence": "h6-l43-s46"
+          },
+          {
+            "label": "依然",
+            "text": "Dasselbe, gehobener: in Berichten, Reden und Liedern.",
+            "sentence": "h6-l43-s47"
+          },
+          {
+            "label": "仍旧",
+            "text": "Wie 仍然, betont aber „so wie früher“; etwas schriftlicher.",
+            "sentence": "h6-l43-s48"
+          },
+          {
+            "label": "依旧",
+            "text": "Kann auch allein am Satzende stehen: … ist wie früher.",
+            "sentence": "h6-l43-s49"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Haoran steht nass im Graben und ruft, dass das Wasser im April immer noch eiskalt ist.",
+            "answer": "h6-l43-s46",
+            "wrong": [
+              "h6-l43-s47"
+            ],
+            "why": "Ein Ausruf im Gespräch: Dafür ist 仍然 das gewöhnliche Wort. 依然 klingt nach einem geschriebenen Text."
+          },
+          {
+            "situation": "Lena schreibt in ihrem Artikel, dass die Felder am Fluss trotz allem weiter bestellt werden.",
+            "answer": "h6-l43-s47",
+            "wrong": [
+              "h6-l43-s46"
+            ],
+            "why": "In einem geschriebenen Artikel passt das gehobene 依然. 仍然 ginge auch, Haorans Ausruf aber gehört ins Gespräch."
+          },
+          {
+            "situation": "Opa schaut auf Berge und Fluss und sagt mit wenigen Worten, dass sie wie früher sind, nur er ist alt geworden.",
+            "answer": "h6-l43-s49",
+            "wrong": [
+              "h6-l43-s48"
+            ],
+            "why": "Ohne Verb am Satzende steht 依旧: 山依旧. Nach 仍旧 folgt ein Verb, wie in 仍旧去地里劳动."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g169",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Qingming, 清明节",
+      "summary": "Qingming, 清明节 (Qīngmíngjié), ist der Tag des Totengedenkens. Familien fahren in ihre Heimatorte und pflegen die Gräber der Vorfahren, 扫墓 (sǎomù): Sie schneiden das Gras, häufen frische Erde auf und legen Blumen, Obst und Essen vor das Grab. Zugleich ist Frühling, und viele machen einen Ausflug ins Grüne, 踏青 (tàqīng).",
+      "explain": [
+        "Das Fest fällt auf 清明 (qīngmíng) „klar und hell“, einen der 二十四节气 (èrshísì jiéqì), der 24 Jahresabschnitte (Lektion {lektion:h5-g270}), meist auf den 4. oder 5. April; 2028 ist es Dienstag, der 4. April. Seit 2008 ist Qingming in China ein gesetzlicher Feiertag (Beschluss des Staatsrats vom 14. Dezember 2007).",
+        "Früher verbrannte man am Grab Papiergeld, 纸钱 (zhǐqián). Heute ermuntern die Behörden dazu, Blumen niederzulegen oder Bäume zu pflanzen, und bieten Gedenkseiten im Netz an (Rundschreiben vom März 2026). In den Bergen geht es auch um Waldbrände: In der örtlichen Brandschutzzeit ist Feuer im Freien verboten (Verordnung über Wald- und Graslandbrände, Artikel 27, gültig seit 1. Januar 2026).",
+        "Ein altes Gedicht, das man Du Mu, 杜牧 (Dù Mù), aus dem 9. Jahrhundert zuschreibt, beginnt mit 清明时节雨纷纷 (Qīngmíng shíjié yǔ fēnfēn) „zur Zeit von Qingming fällt dichter Regen“. An manchen Orten steckt man zu Qingming Weidenzweige an die Tür, 插柳 (chā liǔ)."
+      ],
+      "patterns": [
+        {
+          "form": "清明节 (Qīngmíngjié)",
+          "de": "Qingming, Fest des Totengedenkens"
+        },
+        {
+          "form": "扫墓 (sǎomù)",
+          "de": "die Gräber pflegen"
+        },
+        {
+          "form": "踏青 (tàqīng)",
+          "de": "Ausflug ins Grüne im Frühling"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
