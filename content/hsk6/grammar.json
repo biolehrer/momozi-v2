@@ -3040,6 +3040,68 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g609",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Xiangsheng (相声)",
+      "summary": "Xiangsheng, 相声 (xiàngsheng), ist eine Bühnenkunst zum Lachen. Meist stehen zwei Leute in langen Gewändern nebeneinander und reden: Der eine erzählt und macht die Witze, 逗哏 (dòugén), der andere fragt nach, staunt, widerspricht und gibt so die Stichworte, 捧哏 (pěnggén). Entstanden ist Xiangsheng um die Mitte des 19. Jahrhunderts in Peking, unter den Kaisern Xianfeng und Tongzhi der Qing-Zeit; heute ist es vor allem in Peking und Tianjin zu Hause.",
+      "explain": [
+        "Es gibt Xiangsheng allein, 单口 (dānkǒu), zu zweit, 对口 (duìkǒu), und zu dritt oder mehr, 群口 (qúnkǒu). Am häufigsten ist das Stück zu zweit. Man sagt, ein Xiangsheng-Spieler brauche vier Fertigkeiten: 说学逗唱 (shuō xué dòu chàng), also erzählen, Leute und Geräusche nachahmen, Witze machen und singen.",
+        "Die Pointe heißt 包袱 (bāofu), eigentlich „Bündel“: Man schnürt es langsam zu und öffnet es im richtigen Augenblick, dann lacht der Saal. Darum kommt es beim Xiangsheng sehr auf das Tempo an. 2008 kam Xiangsheng auf die zweite Liste des nationalen immateriellen Kulturerbes Chinas."
+      ],
+      "patterns": [
+        {
+          "form": "相声 (xiàngsheng)",
+          "de": "Xiangsheng, komischer Dialog"
+        },
+        {
+          "form": "逗哏 (dòugén) / 捧哏 (pěnggén)",
+          "de": "der Witzemacher / sein Partner, der die Stichworte gibt"
+        },
+        {
+          "form": "说学逗唱 (shuō xué dòu chàng)",
+          "de": "erzählen, nachahmen, Witze machen, singen"
+        },
+        {
+          "form": "包袱 (bāofu)",
+          "de": "die Pointe"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g600",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 440",
+      "title": "Erst wenn man es tut: 不尝不知道，一尝 …",
+      "summary": "Mit 不 + Verb + 不知道，一 + Verb + 才 … sagt man, dass man etwas erst merkt, wenn man es selbst tut, oft mit einer Überraschung: „Solange man es nicht (tut), weiß man es nicht; sobald man es (tut), …“. Dasselbe Verb steht zweimal. 这茶不尝不知道，一尝就喜欢上了。 Diesen Tee muss man probieren, dann mag man ihn sofort.",
+      "explain": [
+        "Im zweiten Teil steht oft 才知道 (cái zhīdào) „erst dann weiß man“ und danach, was man erfahren hat: 不看不知道，一看才知道他这一年画了这么多 (bù kàn bù zhīdào yí kàn cái zhīdào tā zhè yì nián huà le zhème duō)。 Erst beim Hinsehen merkt man, wie viel er in diesem Jahr gemalt hat. Mit 就 (jiù) folgt eher, was sofort geschieht: 一尝就喜欢上了 „probiert und sofort ins Herz geschlossen“.",
+        "Die Wendung ist fest und klingt mündlich und ein wenig werbend. Häufig ist 不比不知道，一比吓一跳 (bù bǐ bù zhīdào, yì bǐ xià yí tiào) „erst im Vergleich merkt man, wie groß der Unterschied ist“, eigentlich „vergleicht man, erschrickt man“."
+      ],
+      "patterns": [
+        {
+          "form": "不 + Verb + 不知道，一 + Verb + 才 / 就 …",
+          "de": "erst wenn man es tut, merkt man …"
+        }
+      ],
+      "examples": [
+        "h6-l149-s30",
+        "h6-l149-s35"
+      ],
+      "pitfalls": [
+        "Im ersten Teil steht 不 (bù), nicht 没 (méi): 不看不知道 (bù kàn bù zhīdào), nicht 没看不知道 (méi kàn bù zhīdào). Gemeint ist keine bestimmte Vergangenheit, sondern was allgemein gilt."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

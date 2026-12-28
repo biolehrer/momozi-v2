@@ -40536,6 +40536,1413 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv31",
+      "title": "Wo war ich?",
+      "scene": "Mittwochabend, zweite Probe im Café: Haoran und Herr Fang spielen ihr Xiangsheng einmal ganz durch.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "fang": {
+          "name": "方大爷",
+          "de": "Herr Fang",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv31-01",
+          "who": "haoran",
+          "zh": "方大爷，今天是第二次排练。咱们从开始到最后说一遍，中间不停。星期六就要上台了，今天就当是真的。",
+          "words": [
+            "方|fang1",
+            "大爷|da4 ye5",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "第|di4",
+            "二|er4",
+            "次|ci4",
+            "排练|pai2 lian4",
+            "咱们|zan2 men5",
+            "从|cong2",
+            "开始|kai1 shi3",
+            "到|dao4",
+            "最后|zui4 hou4",
+            "说|shuo1",
+            "一|yi1",
+            "遍|bian4",
+            "中间|zhong1 jian1",
+            "不|bu4",
+            "停|ting2",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "就|jiu4",
+            "要|yao4",
+            "上台|shang4 tai2",
+            "了|le5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "当|dang4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5"
+          ],
+          "spoken": "fang1/da4 ye5 , jin1 tian1/shi4/di4/er4/ci4/pai2 lian4 . zan2 men5/cong2/kai1 shi3/dao4/zui4 hou4/shuo1/yi2/bian4 , zhong1 jian1/bu4/ting2 . xing1 qi1/liu4/jiu4/yao4/shang4 tai2/le5 , jin1 tian1/jiu4/dang4/shi4/zhen1/de5 .",
+          "de": "Herr Fang, heute ist die zweite Probe. Wir spielen alles einmal von vorn bis hinten durch, ohne Pause. Am Samstag stehen wir schon auf der Bühne, also tun wir heute so, als wäre es echt.",
+          "lit": "Herr Fang, heute ist das zweite Proben. Wir sprechen es einmal vom Anfang bis zum Ende, in der Mitte halten wir nicht an. Am Samstag gehen wir schon auf die Bühne, heute nehmen wir es als echt."
+        },
+        {
+          "id": "h6-cv31-02",
+          "who": "fang",
+          "zh": "好。这两天我每天晚上都在家里背剧本，一直背到十一点。我爱人说，我睡觉的时候嘴里都在说相声。",
+          "words": [
+            "好|hao3",
+            "这|zhe4",
+            "两|liang3",
+            "天|tian1",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "背|bei4",
+            "剧本|ju4 ben3",
+            "一直|yi4 zhi2",
+            "背|bei4",
+            "到|dao4",
+            "十|shi2",
+            "一|yi1",
+            "点|dian3",
+            "我|wo3",
+            "爱人|ai4 ren5",
+            "说|shuo1",
+            "我|wo3",
+            "睡觉|shui4 jiao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "嘴|zui3",
+            "里|li3",
+            "都|dou1",
+            "在|zai4",
+            "说|shuo1",
+            "相声|xiang4 sheng5"
+          ],
+          "spoken": "hao3 . zhe4/liang3/tian1/wo2/mei3/tian1/wan3 shang5/dou1/zai4/jia1/li5/bei4/ju4 ben3 , yi4 zhi2/bei4/dao4/shi2/yi1/dian3 . wo3/ai4 ren5/shuo1 , wo3/shui4 jiao4/de5/shi2 hou5/zui3/li5/dou1/zai4/shuo1/xiang4 sheng5 .",
+          "de": "Gut. Die letzten Tage habe ich jeden Abend zu Hause den Text gelernt, bis elf Uhr. Meine Frau sagt, ich spreche sogar im Schlaf Xiangsheng.",
+          "lit": "Gut. Diese zwei Tage habe ich jeden Abend zu Hause das Stück auswendig gelernt, die ganze Zeit bis elf Uhr. Meine Frau sagt, wenn ich schlafe, sage ich im Mund Xiangsheng."
+        },
+        {
+          "id": "h6-cv31-03",
+          "who": "lena",
+          "zh": "方大爷真用功！我拿着剧本坐在下面，谁忘了词，我就马上提醒。",
+          "words": [
+            "方|fang1",
+            "大爷|da4 ye5",
+            "真|zhen1",
+            "用功|yong4 gong1",
+            "我|wo3",
+            "拿|na2",
+            "着|zhe5",
+            "剧本|ju4 ben3",
+            "坐|zuo4",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "谁|shei2",
+            "忘|wang4",
+            "了|le5",
+            "词|ci2",
+            "我|wo3",
+            "就|jiu4",
+            "马上|ma3 shang4",
+            "提醒|ti2 xing3"
+          ],
+          "spoken": "fang1/da4 ye5/zhen1/yong4 gong1 ! wo3/na2/zhe5/ju4 ben3/zuo4/zai4/xia4 mian5 , shei2/wang4/le5/ci2 , wo3/jiu4/ma3 shang4/ti2 xing3 .",
+          "de": "Sie sind wirklich fleißig, Herr Fang! Ich sitze unten mit dem Text, und wenn jemand hängenbleibt, sage ich gleich vor.",
+          "lit": "Opa Fang ist wirklich fleißig! Ich halte das Stück und sitze unten, wer seinen Text vergisst, den erinnere ich sofort.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我先回家了，你们自己练吧。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "先|xian1",
+                  "回|hui2",
+                  "家|jia1",
+                  "了|le5",
+                  "你们|ni3 men5",
+                  "自己|zi4 ji3",
+                  "练|lian4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3/xian1/hui2/jia1/le5 , ni3 men5/zi4 ji3/lian4/ba5 .",
+                "de": "Dann gehe ich mal nach Hause, übt ihr allein.",
+                "why": "Lena ist zur Probe gekommen, um mit dem Text zu helfen."
+              },
+              {
+                "zh": "我今天不看剧本了，你们想说什么就说什么。",
+                "words": [
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "看|kan4",
+                  "剧本|ju4 ben3",
+                  "了|le5",
+                  "你们|ni3 men5",
+                  "想|xiang3",
+                  "说|shuo1",
+                  "什么|shen2 me5",
+                  "就|jiu4",
+                  "说|shuo1",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "wo3/jin1 tian1/bu2/kan4/ju4 ben3/le5 , ni3 men5/xiang3/shuo1/shen2 me5/jiu4/shuo1/shen2 me5 .",
+                "de": "Heute schaue ich nicht in den Text, sagt einfach, was ihr wollt.",
+                "why": "Lena hält den Text, damit sie helfen kann, wenn jemand hängenbleibt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv31-04",
+          "who": "haoran",
+          "zh": "开始了！大家好，今天我给大家讲讲我老婆的爸爸。",
+          "words": [
+            "开始|kai1 shi3",
+            "了|le5",
+            "大家|da4 jia1",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "给|gei3",
+            "大家|da4 jia1",
+            "讲|jiang3",
+            "讲|jiang3",
+            "我|wo3",
+            "老婆|lao3 po5",
+            "的|de5",
+            "爸爸|ba4 ba5"
+          ],
+          "spoken": "kai1 shi3/le5 ! da4 jia1/hao3 , jin1 tian1/wo2/gei3/da4 jia1/jiang2/jiang2/wo2/lao3 po5/de5/ba4 ba5 .",
+          "de": "Es geht los! Guten Abend allerseits, heute erzähle ich Ihnen von meinem Schwiegervater.",
+          "lit": "Es fängt an! Hallo alle, heute erzähle ich euch etwas über den Vater meiner Frau."
+        },
+        {
+          "id": "h6-cv31-05",
+          "who": "fang",
+          "zh": "你老婆的爸爸？他是做什么的？",
+          "words": [
+            "你|ni3",
+            "老婆|lao3 po5",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "他|ta1",
+            "是|shi4",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "的|de5"
+          ],
+          "spoken": "ni2/lao3 po5/de5/ba4 ba5 ? ta1/shi4/zuo4/shen2 me5/de5 ?",
+          "de": "Der Vater deiner Frau? Was macht der denn?",
+          "lit": "Der Vater deiner Frau? Was macht er beruflich?"
+        },
+        {
+          "id": "h6-cv31-06",
+          "who": "haoran",
+          "zh": "他开了三十五年火车，一说起火车，就说个不停。吃饭的时候说，喝酒的时候也说。",
+          "words": [
+            "他|ta1",
+            "开|kai1",
+            "了|le5",
+            "三|san1",
+            "十|shi2",
+            "五|wu3",
+            "年|nian2",
+            "火车|huo3 che1",
+            "一|yi1",
+            "说|shuo1",
+            "起|qi3",
+            "火车|huo3 che1",
+            "就|jiu4",
+            "说|shuo1",
+            "个|ge4",
+            "不|bu4",
+            "停|ting2",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "说|shuo1",
+            "喝|he1",
+            "酒|jiu3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "说|shuo1"
+          ],
+          "spoken": "ta1/kai1/le5/san1/shi2/wu3/nian2/huo3 che1 , yi4/shuo1/qi2/huo3 che1 , jiu4/shuo1/ge4/bu4/ting2 . chi1/fan4/de5/shi2 hou5/shuo1 , he1/jiu3/de5/shi2 hou5/ye3/shuo1 .",
+          "de": "Er ist fünfunddreißig Jahre Zug gefahren, und fängt er von Zügen an, hört er nicht mehr auf. Beim Essen redet er davon und beim Trinken auch.",
+          "lit": "Er hat fünfunddreißig Jahre lang Züge gefahren, sobald er von Zügen anfängt, redet er ohne Pause. Beim Essen sagt er es, beim Trinken sagt er es auch."
+        },
+        {
+          "id": "h6-cv31-07",
+          "who": "fang",
+          "zh": "那他一定去过很多地方吧？东北冬天那么冷，火车不怕冷吗？",
+          "words": [
+            "那|na4",
+            "他|ta1",
+            "一定|yi2 ding4",
+            "去|qu4",
+            "过|guo5",
+            "很|hen3",
+            "多|duo1",
+            "地方|di4 fang5",
+            "吧|ba5",
+            "东北|dong1 bei3",
+            "冬天|dong1 tian1",
+            "那么|na4 me5",
+            "冷|leng3",
+            "火车|huo3 che1",
+            "不|bu4",
+            "怕|pa4",
+            "冷|leng3",
+            "吗|ma5"
+          ],
+          "spoken": "na4/ta1/yi2 ding4/qu4/guo5/hen3/duo1/di4 fang5/ba5 ? dong1 bei3/dong1 tian1/na4 me5/leng3 , huo3 che1/bu2/pa4/leng3/ma5 ?",
+          "de": "Dann ist er sicher viel herumgekommen? Im Nordosten ist der Winter so kalt, macht das den Zügen nichts aus?",
+          "lit": "Dann ist er bestimmt an vielen Orten gewesen? Im Nordosten ist es im Winter so kalt, fürchtet der Zug die Kälte nicht?"
+        },
+        {
+          "id": "h6-cv31-08",
+          "who": "haoran",
+          "zh": "他最爱说一句：咱们东北的火车，零下三十度也不晚点！",
+          "words": [
+            "他|ta1",
+            "最|zui4",
+            "爱|ai4",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "咱们|zan2 men5",
+            "东北|dong1 bei3",
+            "的|de5",
+            "火车|huo3 che1",
+            "零下|ling2 xia4",
+            "三|san1",
+            "十|shi2",
+            "度|du4",
+            "也|ye3",
+            "不|bu4",
+            "晚点|wan3 dian3"
+          ],
+          "spoken": "ta1/zui4/ai4/shuo1/yi2/ju4 : zan2 men5/dong1 bei3/de5/huo3 che1 , ling2 xia4/san1/shi2/du4/ye3/bu4/wan2 dian3 !",
+          "de": "Sein Lieblingsspruch: Unsere Züge im Nordosten haben selbst bei minus dreißig Grad keine Verspätung!",
+          "lit": "Er sagt am liebsten einen Satz: Die Züge unseres Nordostens haben auch bei minus dreißig Grad keine Verspätung!"
+        },
+        {
+          "id": "h6-cv31-09",
+          "who": "fang",
+          "zh": "零下三十度……那……那……",
+          "words": [
+            "零下|ling2 xia4",
+            "三|san1",
+            "十|shi2",
+            "度|du4",
+            "那|na4",
+            "那|na4"
+          ],
+          "spoken": "ling2 xia4/san1/shi2/du4/na4/na4",
+          "de": "Minus dreißig Grad … und … und …",
+          "lit": "Minus dreißig Grad … dann … dann …"
+        },
+        {
+          "id": "h6-cv31-10",
+          "who": "lena",
+          "zh": "方大爷，下一句是：那火车上冷不冷？",
+          "words": [
+            "方|fang1",
+            "大爷|da4 ye5",
+            "下|xia4",
+            "一|yi1",
+            "句|ju4",
+            "是|shi4",
+            "那|na4",
+            "火车|huo3 che1",
+            "上|shang4",
+            "冷|leng3",
+            "不|bu4",
+            "冷|leng3"
+          ],
+          "spoken": "fang1/da4 ye5 , xia4/yi2/ju4/shi4 : na4/huo3 che1/shang5/leng3/bu5/leng3 ?",
+          "de": "Herr Fang, der nächste Satz ist: Ist es im Zug denn nicht kalt?",
+          "lit": "Opa Fang, der nächste Satz ist: Ist es dann im Zug kalt oder nicht kalt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "方大爷，您又笑了，别笑！",
+                "words": [
+                  "方|fang1",
+                  "大爷|da4 ye5",
+                  "您|nin2",
+                  "又|you4",
+                  "笑|xiao4",
+                  "了|le5",
+                  "别|bie2",
+                  "笑|xiao4"
+                ],
+                "spoken": "fang1/da4 ye5 , nin2/you4/xiao4/le5 , bie2/xiao4 !",
+                "de": "Herr Fang, Sie lachen schon wieder, nicht lachen!",
+                "why": "Diesmal lacht Herr Fang nicht, er hat seinen Text vergessen."
+              },
+              {
+                "zh": "方大爷，没关系，我们明天再练吧。",
+                "words": [
+                  "方|fang1",
+                  "大爷|da4 ye5",
+                  "没关系|mei2 guan1 xi5",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "练|lian4",
+                  "吧|ba5"
+                ],
+                "spoken": "fang1/da4 ye5 , mei2 guan1 xi5 , wo3 men5/ming2 tian1/zai4/lian4/ba5 .",
+                "de": "Macht nichts, Herr Fang, wir üben morgen weiter.",
+                "why": "Sie wollen heute ohne Pause durchspielen; Lena hilft mit dem nächsten Satz."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv31-11",
+          "who": "fang",
+          "zh": "对，对！那火车上冷不冷？",
+          "words": [
+            "对|dui4",
+            "对|dui4",
+            "那|na4",
+            "火车|huo3 che1",
+            "上|shang4",
+            "冷|leng3",
+            "不|bu4",
+            "冷|leng3"
+          ],
+          "spoken": "dui4 , dui4 ! na4/huo3 che1/shang5/leng3/bu5/leng3 ?",
+          "de": "Richtig, richtig! Ist es im Zug denn nicht kalt?",
+          "lit": "Ja, ja! Ist es dann im Zug kalt oder nicht kalt?"
+        },
+        {
+          "id": "h6-cv31-12",
+          "who": "haoran",
+          "zh": "冷？他说火车上比家里还暖和，有的人到了站都不想下车。还有一次，他在车上给大家唱歌，唱得一车人都睡着了。",
+          "words": [
+            "冷|leng3",
+            "他|ta1",
+            "说|shuo1",
+            "火车|huo3 che1",
+            "上|shang4",
+            "比|bi3",
+            "家|jia1",
+            "里|li3",
+            "还|hai2",
+            "暖和|nuan3 huo5",
+            "有的|you3 de5",
+            "人|ren2",
+            "到|dao4",
+            "了|le5",
+            "站|zhan4",
+            "都|dou1",
+            "不|bu4",
+            "想|xiang3",
+            "下|xia4",
+            "车|che1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "次|ci4",
+            "他|ta1",
+            "在|zai4",
+            "车|che1",
+            "上|shang4",
+            "给|gei3",
+            "大家|da4 jia1",
+            "唱|chang4",
+            "歌|ge1",
+            "唱|chang4",
+            "得|de5",
+            "一|yi1",
+            "车|che1",
+            "人|ren2",
+            "都|dou1",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5"
+          ],
+          "spoken": "leng3 ? ta1/shuo1/huo3 che1/shang5/bi3/jia1/li5/hai2/nuan3 huo5 , you3 de5/ren2/dao4/le5/zhan4/dou1/bu4/xiang3/xia4/che1 . hai2/you3/yi2/ci4 , ta1/zai4/che1/shang5/gei3/da4 jia1/chang4/ge1 , chang4/de5/yi4/che1/ren2/dou1/shui4/zhao2/le5 .",
+          "de": "Kalt? Er sagt, im Zug sei es wärmer als zu Hause; manche wollen am Bahnhof gar nicht aussteigen. Und einmal hat er im Zug für alle gesungen – bis der ganze Wagen eingeschlafen war.",
+          "lit": "Kalt? Er sagt, im Zug ist es noch wärmer als zu Hause, manche Leute wollen, wenn sie am Bahnhof sind, gar nicht aussteigen. Noch ein Mal hat er im Zug allen etwas vorgesungen, er sang so, dass der ganze Zug eingeschlafen ist."
+        },
+        {
+          "id": "h6-cv31-13",
+          "who": "fang",
+          "zh": "那……后面是什么？我又忘了。",
+          "words": [
+            "那|na4",
+            "后面|hou4 mian4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "我|wo3",
+            "又|you4",
+            "忘|wang4",
+            "了|le5"
+          ],
+          "spoken": "na4/hou4 mian5/shi4/shen2 me5 ? wo3/you4/wang4/le5 .",
+          "de": "Und … wie geht es weiter? Ich hab’s schon wieder vergessen.",
+          "lit": "Dann … was kommt danach? Ich habe es wieder vergessen."
+        },
+        {
+          "id": "h6-cv31-14",
+          "who": "haoran",
+          "zh": "大家看，我讲得太好了，方大爷听着听着，忘了自己也在台上！",
+          "words": [
+            "大家|da4 jia1",
+            "看|kan4",
+            "我|wo3",
+            "讲|jiang3",
+            "得|de5",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "听|ting1",
+            "着|zhe5",
+            "听|ting1",
+            "着|zhe5",
+            "忘|wang4",
+            "了|le5",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "在|zai4",
+            "台|tai2",
+            "上|shang4"
+          ],
+          "spoken": "da4 jia1/kan4 , wo2/jiang3/de5/tai4/hao3/le5 , fang1/da4 ye5/ting1/zhe5/ting1/zhe5 , wang4/le5/zi4 ji2/ye3/zai4/tai2/shang4 !",
+          "de": "Sehen Sie, ich erzähle so gut, dass Herr Fang vor lauter Zuhören vergessen hat, dass er selbst auf der Bühne steht!",
+          "lit": "Schaut alle, ich erzähle zu gut, Opa Fang hört und hört und hat vergessen, dass er selbst auch auf der Bühne ist!"
+        },
+        {
+          "id": "h6-cv31-15",
+          "who": "fang",
+          "zh": "哈哈，你这孩子！",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "你|ni3",
+            "这|zhe4",
+            "孩子|hai2 zi5"
+          ],
+          "spoken": "ha1/ha1 , ni3/zhe4/hai2 zi5 !",
+          "de": "Haha, du Lausbub!",
+          "lit": "Haha, du Kind!"
+        },
+        {
+          "id": "h6-cv31-16",
+          "who": "lena",
+          "zh": "浩然，这个笑话真好！星期六要是方大爷忘了词，你也这样说。",
+          "words": [
+            "浩然|hao4 ran2",
+            "这个|zhe4 ge5",
+            "笑话|xiao4 hua5",
+            "真|zhen1",
+            "好|hao3",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "要是|yao4 shi5",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "忘|wang4",
+            "了|le5",
+            "词|ci2",
+            "你|ni3",
+            "也|ye3",
+            "这样|zhe4 yang4",
+            "说|shuo1"
+          ],
+          "spoken": "hao4 ran2 , zhe4 ge5/xiao4 hua5/zhen1/hao3 ! xing1 qi1/liu4/yao4 shi5/fang1/da4 ye5/wang4/le5/ci2 , ni2/ye3/zhe4 yang4/shuo1 .",
+          "de": "Haoran, der Witz ist super! Wenn Herr Fang am Samstag hängenbleibt, sagst du das wieder.",
+          "lit": "Haoran, dieser Witz ist wirklich gut! Wenn Opa Fang am Samstag den Text vergisst, sagst du es auch so.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你应该停下来，等方大爷自己想起来。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "停|ting2",
+                  "下来|xia4 lai2",
+                  "等|deng3",
+                  "方|fang1",
+                  "大爷|da4 ye5",
+                  "自己|zi4 ji3",
+                  "想|xiang3",
+                  "起来|qi3 lai2"
+                ],
+                "spoken": "hao4 ran2 , ni3/ying1 gai1/ting2/xia4 lai5 , deng3/fang1/da4 ye5/zi4 ji2/xiang2/qi3 lai5 .",
+                "de": "Haoran, du hättest anhalten und warten sollen, bis es Herrn Fang wieder einfällt.",
+                "why": "Beim Xiangsheng darf der Rhythmus nicht abreißen; Haorans Witz hat die Stelle gerettet."
+              },
+              {
+                "zh": "浩然，你不应该笑方大爷。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "不|bu4",
+                  "应该|ying1 gai1",
+                  "笑|xiao4",
+                  "方|fang1",
+                  "大爷|da4 ye5"
+                ],
+                "spoken": "hao4 ran2 , ni3/bu4/ying1 gai1/xiao4/fang1/da4 ye5 .",
+                "de": "Haoran, du solltest Herrn Fang nicht auslachen.",
+                "why": "Haoran lacht ihn nicht aus; sein Witz hilft Herrn Fang aus der Klemme, und Herr Fang lacht selbst mit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv31-17",
+          "who": "haoran",
+          "zh": "说相声最怕停下来。忘了词没关系，节奏不能断。观众一笑，你就有时间想下一句了。",
+          "words": [
+            "说|shuo1",
+            "相声|xiang4 sheng5",
+            "最|zui4",
+            "怕|pa4",
+            "停|ting2",
+            "下来|xia4 lai2",
+            "忘|wang4",
+            "了|le5",
+            "词|ci2",
+            "没关系|mei2 guan1 xi5",
+            "节奏|jie2 zou4",
+            "不|bu4",
+            "能|neng2",
+            "断|duan4",
+            "观众|guan1 zhong4",
+            "一|yi1",
+            "笑|xiao4",
+            "你|ni3",
+            "就|jiu4",
+            "有时|you3 shi2",
+            "间|jian1",
+            "想|xiang3",
+            "下|xia4",
+            "一|yi1",
+            "句|ju4",
+            "了|le5"
+          ],
+          "spoken": "shuo1/xiang4 sheng5/zui4/pa4/ting2/xia4 lai5 . wang4/le5/ci2/mei2 guan1 xi5 , jie2 zou4/bu4/neng2/duan4 . guan1 zhong4/yi2/xiao4 , ni3/jiu4/you3 shi2/jian1/xiang3/xia4/yi2/ju4/le5 .",
+          "de": "Beim Xiangsheng ist Stillstand das Schlimmste. Den Text vergessen macht nichts, aber der Rhythmus darf nicht abreißen. Sobald das Publikum lacht, hast du Zeit, an den nächsten Satz zu denken.",
+          "lit": "Beim Xiangsheng-Sprechen fürchtet man am meisten das Anhalten. Den Text vergessen macht nichts, der Rhythmus darf nicht brechen. Sobald die Zuschauer lachen, hast du Zeit, den nächsten Satz zu überlegen."
+        },
+        {
+          "id": "h6-cv31-18",
+          "who": "fang",
+          "zh": "可是我老忘，大家会不会觉得没意思？我年纪大了，脑子没有以前好用了。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "老|lao3",
+            "忘|wang4",
+            "大家|da4 jia1",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "觉得|jue2 de5",
+            "没意思|mei2 yi4 si5",
+            "我|wo3",
+            "年纪|nian2 ji4",
+            "大|da4",
+            "了|le5",
+            "脑子|nao3 zi5",
+            "没有|mei2 you3",
+            "以前|yi3 qian2",
+            "好|hao3",
+            "用|yong4",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/wo2/lao3/wang4 , da4 jia1/hui4/bu5/hui4/jue2 de5/mei2 yi4 si5 ? wo3/nian2 ji4/da4/le5 , nao3 zi5/mei2 you2/yi3 qian2/hao3/yong4/le5 .",
+          "de": "Aber ich vergesse dauernd etwas. Finden die Leute das nicht langweilig? Ich bin alt, mein Kopf ist nicht mehr so gut wie früher.",
+          "lit": "Aber ich vergesse immer, werden alle es langweilig finden oder nicht? Ich bin alt geworden, das Hirn ist nicht mehr so gut zu benutzen wie früher."
+        },
+        {
+          "id": "h6-cv31-19",
+          "who": "lena",
+          "zh": "不会的。大家看见您忘了词还能笑，会觉得更有意思。",
+          "words": [
+            "不|bu4",
+            "会|hui4",
+            "的|de5",
+            "大家|da4 jia1",
+            "看见|kan4 jian4",
+            "您|nin2",
+            "忘|wang4",
+            "了|le5",
+            "词|ci2",
+            "还|hai2",
+            "能|neng2",
+            "笑|xiao4",
+            "会|hui4",
+            "觉得|jue2 de5",
+            "更|geng4",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "bu2/hui4/de5 . da4 jia1/kan4 jian4/nin2/wang4/le5/ci2/hai2/neng2/xiao4 , hui4/jue2 de5/geng4/you3 yi4 si5 .",
+          "de": "Bestimmt nicht. Wenn die Leute sehen, dass Sie über einen vergessenen Satz lachen können, finden sie es noch lustiger.",
+          "lit": "Werden sie nicht. Wenn alle sehen, dass Sie den Text vergessen und noch lachen können, werden sie es noch interessanter finden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "会的，所以您一定不能忘。",
+                "words": [
+                  "会|hui4",
+                  "的|de5",
+                  "所以|suo3 yi3",
+                  "您|nin2",
+                  "一定|yi2 ding4",
+                  "不|bu4",
+                  "能|neng2",
+                  "忘|wang4"
+                ],
+                "spoken": "hui4/de5 , suo2 yi3/nin2/yi2 ding4/bu4/neng2/wang4 .",
+                "de": "Doch, deshalb dürfen Sie auf keinen Fall etwas vergessen.",
+                "why": "Das macht Herrn Fang nur noch nervöser; Lena will ihn beruhigen."
+              },
+              {
+                "zh": "那您别说了，让浩然一个人说吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "别|bie2",
+                  "说|shuo1",
+                  "了|le5",
+                  "让|rang4",
+                  "浩然|hao4 ran2",
+                  "一|yi1",
+                  "个|ge4",
+                  "人|ren2",
+                  "说|shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/bie2/shuo1/le5 , rang4/hao4 ran2/yi2/ge5/ren2/shuo1/ba5 .",
+                "de": "Dann sagen Sie lieber nichts, und Haoran redet allein.",
+                "why": "Dieses Xiangsheng braucht zwei; Herr Fang soll ja mitmachen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv31-20",
+          "who": "fang",
+          "zh": "好吧。那我回家再背十遍。背到我自己都能笑出来。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "那|na4",
+            "我|wo3",
+            "回|hui2",
+            "家|jia1",
+            "再|zai4",
+            "背|bei4",
+            "十|shi2",
+            "遍|bian4",
+            "背|bei4",
+            "到|dao4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "都|dou1",
+            "能|neng2",
+            "笑|xiao4",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "hao3/ba5 . na4/wo3/hui2/jia1/zai4/bei4/shi2/bian4 . bei4/dao4/wo3/zi4 ji3/dou1/neng2/xiao4/chu1 lai5 .",
+          "de": "Na gut. Dann lerne ich es zu Hause noch zehnmal. Bis ich selbst darüber lachen kann.",
+          "lit": "Na gut. Dann gehe ich nach Hause und lerne es noch zehnmal auswendig. Bis ich beim Aufsagen selbst lachen kann."
+        },
+        {
+          "id": "h6-cv31-21",
+          "who": "haoran",
+          "zh": "十遍可不够，得二十遍！方大爷，我开玩笑的。",
+          "words": [
+            "十|shi2",
+            "遍|bian4",
+            "可|ke3",
+            "不够|bu2 gou4",
+            "得|dei3",
+            "二|er4",
+            "十|shi2",
+            "遍|bian4",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "我|wo3",
+            "开玩笑|kai1 wan2 xiao4",
+            "的|de5"
+          ],
+          "spoken": "shi2/bian4/ke3/bu2 gou4 , dei3/er4/shi2/bian4 ! fang1/da4 ye5 , wo3/kai1 wan2 xiao4/de5 .",
+          "de": "Zehnmal reicht nicht, zwanzigmal! Herr Fang, das war ein Scherz.",
+          "lit": "Zehnmal reicht wirklich nicht, es müssen zwanzigmal sein! Opa Fang, ich mache Witze."
+        },
+        {
+          "id": "h6-cv31-22",
+          "who": "lena",
+          "zh": "别背到太晚，嗓子也要休息。上次排练了一个小时，您的嗓子就不舒服了。",
+          "words": [
+            "别|bie2",
+            "背|bei4",
+            "到|dao4",
+            "太|tai4",
+            "晚|wan3",
+            "嗓子|sang3 zi5",
+            "也|ye3",
+            "要|yao4",
+            "休息|xiu1 xi5",
+            "上|shang4",
+            "次|ci4",
+            "排练|pai2 lian4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "您|nin2",
+            "的|de5",
+            "嗓子|sang3 zi5",
+            "就|jiu4",
+            "不|bu4",
+            "舒服|shu1 fu5",
+            "了|le5"
+          ],
+          "spoken": "bie2/bei4/dao4/tai4/wan3 , sang3 zi5/ye3/yao4/xiu1 xi5 . shang4/ci4/pai2 lian4/le5/yi2/ge5/xiao3 shi2 , nin2/de5/sang3 zi5/jiu4/bu4/shu1 fu5/le5 .",
+          "de": "Lernen Sie nicht bis spät in die Nacht, auch die Stimme braucht Ruhe. Letztes Mal hat Ihnen nach einer Stunde Probe schon der Hals wehgetan.",
+          "lit": "Lernen Sie nicht bis zu spät, die Kehle muss sich auch ausruhen. Letztes Mal haben Sie eine Stunde geprobt, und schon war Ihre Kehle nicht wohl.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，二十遍，今天晚上别睡觉了。",
+                "words": [
+                  "对|dui4",
+                  "二|er4",
+                  "十|shi2",
+                  "遍|bian4",
+                  "今天|jin1 tian1",
+                  "晚上|wan3 shang5",
+                  "别|bie2",
+                  "睡觉|shui4 jiao4",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , er4/shi2/bian4 , jin1 tian1/wan3 shang5/bie2/shui4 jiao4/le5 .",
+                "de": "Genau, zwanzigmal, heute Nacht wird nicht geschlafen.",
+                "why": "Haoran macht nur einen Witz; Lena denkt an Herrn Fangs Stimme und an seinen Schlaf."
+              },
+              {
+                "zh": "不用背了，星期六看着剧本说就行。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "背|bei4",
+                  "了|le5",
+                  "星期|xing1 qi1",
+                  "六|liu4",
+                  "看|kan4",
+                  "着|zhe5",
+                  "剧本|ju4 ben3",
+                  "说|shuo1",
+                  "就|jiu4",
+                  "行|xing2"
+                ],
+                "spoken": "bu2 yong4/bei4/le5 , xing1 qi1/liu4/kan4/zhe5/ju4 ben3/shuo1/jiu4/xing2 .",
+                "de": "Sie müssen nichts lernen, am Samstag lesen Sie einfach ab.",
+                "why": "Beim Xiangsheng liest man nicht ab; Herr Fang will den Text können."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv31-23",
+          "who": "fang",
+          "zh": "还是丽娜心疼我。浩然，你学学人家。",
+          "words": [
+            "还是|hai2 shi5",
+            "丽娜|li4 na4",
+            "心疼|xin1 teng2",
+            "我|wo3",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "学|xue2",
+            "学|xue2",
+            "人家|ren2 jia5"
+          ],
+          "spoken": "hai2 shi5/li4 na4/xin1 teng2/wo3 . hao4 ran2 , ni3/xue2/xue2/ren2 jia5 .",
+          "de": "Wenigstens Lena sorgt sich um mich. Haoran, nimm dir mal ein Beispiel an ihr.",
+          "lit": "Doch Lena hat Mitleid mit mir. Haoran, lern mal von ihr."
+        },
+        {
+          "id": "h6-cv31-24",
+          "who": "haoran",
+          "zh": "好，最后再来一遍。我做手势，您学火车的声音。学得像一点儿，让大家觉得真的坐在火车上。",
+          "words": [
+            "好|hao3",
+            "最后|zui4 hou4",
+            "再|zai4",
+            "来|lai2",
+            "一|yi1",
+            "遍|bian4",
+            "我|wo3",
+            "做|zuo4",
+            "手势|shou3 shi4",
+            "您|nin2",
+            "学|xue2",
+            "火车|huo3 che1",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "学|xue2",
+            "得|de5",
+            "像|xiang4",
+            "一点儿|yi4 dian3 r5",
+            "让|rang4",
+            "大家|da4 jia1",
+            "觉得|jue2 de5",
+            "真|zhen1",
+            "的|de5",
+            "坐|zuo4",
+            "在|zai4",
+            "火车|huo3 che1",
+            "上|shang4"
+          ],
+          "spoken": "hao3 , zui4 hou4/zai4/lai2/yi2/bian4 . wo3/zuo4/shou3 shi4 , nin2/xue2/huo3 che1/de5/sheng1 yin1 . xue2/de5/xiang4/yi4 dian3 r5 , rang4/da4 jia1/jue2 de5/zhen1/de5/zuo4/zai4/huo3 che1/shang5 .",
+          "de": "Gut, ein letztes Mal. Ich mache die Gesten, Sie machen das Geräusch vom Zug. Machen Sie es echt, damit alle glauben, sie säßen wirklich im Zug.",
+          "lit": "Gut, zum Schluss noch einmal. Ich mache die Gesten, Sie ahmen das Geräusch des Zuges nach. Machen Sie es ein bisschen ähnlicher, damit alle meinen, sie säßen wirklich im Zug."
+        },
+        {
+          "id": "h6-cv31-25",
+          "who": "lena",
+          "zh": "我看着表，看你们一共要说多长时间。",
+          "words": [
+            "我|wo3",
+            "看|kan4",
+            "着|zhe5",
+            "表|biao3",
+            "看|kan4",
+            "你们|ni3 men5",
+            "一共|yi2 gong4",
+            "要|yao4",
+            "说|shuo1",
+            "多|duo1",
+            "长|chang2",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "wo3/kan4/zhe5/biao3 , kan4/ni3 men5/yi2 gong4/yao4/shuo1/duo1/chang2/shi2 jian1 .",
+          "de": "Ich schaue auf die Uhr, wie lange ihr insgesamt braucht.",
+          "lit": "Ich schaue auf die Uhr und sehe, wie lange ihr insgesamt sprechen werdet.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用看表，你们想说多长时间就说多长时间。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "看|kan4",
+                  "表|biao3",
+                  "你们|ni3 men5",
+                  "想|xiang3",
+                  "说|shuo1",
+                  "多|duo1",
+                  "长|chang2",
+                  "时间|shi2 jian1",
+                  "就|jiu4",
+                  "说|shuo1",
+                  "多|duo1",
+                  "长|chang2",
+                  "时间|shi2 jian1"
+                ],
+                "spoken": "bu2 yong4/kan4/biao3 , ni3 men5/xiang3/shuo1/duo1/chang2/shi2 jian1/jiu4/shuo1/duo1/chang2/shi2 jian1 .",
+                "de": "Keine Uhr nötig, redet, so lange ihr wollt.",
+                "why": "Am Samstag gibt es noch Musik und Oper; die Zeit ist wichtig."
+              },
+              {
+                "zh": "我也上台，跟你们一起说吧。",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "上台|shang4 tai2",
+                  "跟|gen1",
+                  "你们|ni3 men5",
+                  "一起|yi4 qi3",
+                  "说|shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo2/ye3/shang4 tai2 , gen1/ni3 men5/yi4 qi3/shuo1/ba5 .",
+                "de": "Ich gehe auch auf die Bühne und spiele mit.",
+                "why": "Das Stück ist für zwei geschrieben; Lena bleibt unten und hilft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv31-26",
+          "who": "lena",
+          "zh": "十二分钟，方大爷一句也没忘！",
+          "words": [
+            "十|shi2",
+            "二|er4",
+            "分钟|fen1 zhong1",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "一|yi1",
+            "句|ju4",
+            "也|ye3",
+            "没|mei2",
+            "忘|wang4"
+          ],
+          "spoken": "shi2/er4/fen1 zhong1 , fang1/da4 ye5/yi2/ju4/ye3/mei2/wang4 !",
+          "de": "Zwölf Minuten, und Herr Fang hat keinen einzigen Satz vergessen!",
+          "lit": "Zwölf Minuten, Opa Fang hat nicht einen Satz vergessen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "二十分钟，方大爷又忘了三句。",
+                "words": [
+                  "二|er4",
+                  "十|shi2",
+                  "分钟|fen1 zhong1",
+                  "方|fang1",
+                  "大爷|da4 ye5",
+                  "又|you4",
+                  "忘|wang4",
+                  "了|le5",
+                  "三|san1",
+                  "句|ju4"
+                ],
+                "spoken": "er4/shi2/fen1 zhong1 , fang1/da4 ye5/you4/wang4/le5/san1/ju4 .",
+                "de": "Zwanzig Minuten, und Herr Fang hat wieder drei Sätze vergessen.",
+                "why": "Beim letzten Durchlauf ist alles glatt gegangen; Lena freut sich mit ihm."
+              },
+              {
+                "zh": "太长了，星期六你们只能说五分钟。",
+                "words": [
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "星期|xing1 qi1",
+                  "六|liu4",
+                  "你们|ni3 men5",
+                  "只能|zhi3 neng2",
+                  "说|shuo1",
+                  "五|wu3",
+                  "分钟|fen1 zhong1"
+                ],
+                "spoken": "tai4/chang2/le5 , xing1 qi1/liu4/ni3 men5/zhi3 neng2/shuo1/wu3/fen1 zhong1 .",
+                "de": "Zu lang, am Samstag habt ihr nur fünf Minuten.",
+                "why": "Zwölf Minuten passen; Lena hat nichts dagegen gesagt, sie lobt Herrn Fang."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv31-27",
+          "who": "fang",
+          "zh": "星期六我也一句都不会忘！我还要带一个小本子，放在口袋里。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "我|wo3",
+            "也|ye3",
+            "一|yi1",
+            "句|ju4",
+            "都|dou1",
+            "不|bu4",
+            "会|hui4",
+            "忘|wang4",
+            "我|wo3",
+            "还|hai2",
+            "要|yao4",
+            "带|dai4",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "本子|ben3 zi5",
+            "放|fang4",
+            "在|zai4",
+            "口袋|kou3 dai5",
+            "里|li3"
+          ],
+          "spoken": "xing1 qi1/liu4/wo2/ye3/yi2/ju4/dou1/bu2/hui4/wang4 ! wo3/hai2/yao4/dai4/yi2/ge5/xiao2/ben3 zi5 , fang4/zai4/kou3 dai5/li5 .",
+          "de": "Am Samstag vergesse ich auch keinen einzigen Satz! Und ich stecke mir noch ein kleines Heft in die Tasche.",
+          "lit": "Am Samstag werde ich auch nicht einen Satz vergessen! Ich nehme auch ein kleines Heft mit und stecke es in die Tasche."
+        },
+        {
+          "id": "h6-cv31-28",
+          "who": "haoran",
+          "zh": "那可不一定。不过忘了也不怕，有我呢。",
+          "words": [
+            "那|na4",
+            "可|ke3",
+            "不|bu4",
+            "一定|yi2 ding4",
+            "不过|bu2 guo4",
+            "忘|wang4",
+            "了|le5",
+            "也|ye3",
+            "不|bu4",
+            "怕|pa4",
+            "有|you3",
+            "我|wo3",
+            "呢|ne5"
+          ],
+          "spoken": "na4/ke3/bu4/yi2 ding4 . bu2 guo4/wang4/le5/ye3/bu2/pa4 , you2/wo3/ne5 .",
+          "de": "Da wäre ich nicht so sicher. Aber wenn, macht nichts, ich bin ja da.",
+          "lit": "Das ist wirklich nicht sicher. Aber auch wenn Sie vergessen, keine Angst, es gibt ja mich."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Herr Fang in den letzten Tagen gemacht?",
+          "options": [
+            "Jeden Abend zu Hause den Text gelernt.",
+            "Jeden Abend Xiangsheng im Theater gehört.",
+            "Jeden Abend Zug gefahren."
+          ],
+          "answer": 0,
+          "at": "h6-cv31-02"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv31-03",
+          "q": {
+            "id": "h6-cv31-q1",
+            "zh": "排练的时候，丽娜做什么？",
+            "words": [
+              "排练|pai2 lian4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "丽娜|li4 na4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "pai2 lian4/de5/shi2 hou5 , li4 na4/zuo4/shen2 me5 ?",
+            "de": "Was macht Lena bei der Probe?"
+          },
+          "options": [
+            {
+              "id": "h6-cv31-q1a",
+              "zh": "拿着剧本坐在下面，谁忘了词就提醒。",
+              "words": [
+                "拿|na2",
+                "着|zhe5",
+                "剧本|ju4 ben3",
+                "坐|zuo4",
+                "在|zai4",
+                "下面|xia4 mian4",
+                "谁|shei2",
+                "忘|wang4",
+                "了|le5",
+                "词|ci2",
+                "就|jiu4",
+                "提醒|ti2 xing3"
+              ],
+              "spoken": "na2/zhe5/ju4 ben3/zuo4/zai4/xia4 mian5 , shei2/wang4/le5/ci2/jiu4/ti2 xing3 .",
+              "de": "Sie sitzt unten mit dem Text und sagt vor, wenn jemand hängenbleibt."
+            },
+            {
+              "id": "h6-cv31-q1b",
+              "zh": "跟浩然一起上台说相声。",
+              "words": [
+                "跟|gen1",
+                "浩然|hao4 ran2",
+                "一起|yi4 qi3",
+                "上台|shang4 tai2",
+                "说|shuo1",
+                "相声|xiang4 sheng5"
+              ],
+              "spoken": "gen1/hao4 ran2/yi4 qi3/shang4 tai2/shuo1/xiang4 sheng5 .",
+              "de": "Sie spielt mit Haoran Xiangsheng auf der Bühne."
+            },
+            {
+              "id": "h6-cv31-q1c",
+              "zh": "给大家泡茶。",
+              "words": [
+                "给|gei3",
+                "大家|da4 jia1",
+                "泡|pao4",
+                "茶|cha2"
+              ],
+              "spoken": "gei3/da4 jia1/pao4/cha2 .",
+              "de": "Sie kocht Tee für alle."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv31-08",
+          "gap": 16,
+          "wrong": [
+            "排练|pai2 lian4",
+            "模仿|mo2 fang3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv31-09",
+          "at": "h6-cv31-11",
+          "q": {
+            "id": "h6-cv31-q2",
+            "zh": "方大爷第一次忘了词，是谁帮了他？",
+            "words": [
+              "方|fang1",
+              "大爷|da4 ye5",
+              "第|di4",
+              "一|yi1",
+              "次|ci4",
+              "忘|wang4",
+              "了|le5",
+              "词|ci2",
+              "是|shi4",
+              "谁|shei2",
+              "帮|bang1",
+              "了|le5",
+              "他|ta1"
+            ],
+            "spoken": "fang1/da4 ye5/di4/yi1/ci4/wang4/le5/ci2 , shi4/shei2/bang1/le5/ta1 ?",
+            "de": "Wer hilft Herrn Fang, als er zum ersten Mal hängenbleibt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv31-q2a",
+              "zh": "丽娜告诉他下一句。",
+              "words": [
+                "丽娜|li4 na4",
+                "告诉|gao4 su5",
+                "他|ta1",
+                "下|xia4",
+                "一|yi1",
+                "句|ju4"
+              ],
+              "spoken": "li4 na4/gao4 su5/ta1/xia4/yi2/ju4 .",
+              "de": "Lena sagt ihm den nächsten Satz."
+            },
+            {
+              "id": "h6-cv31-q2b",
+              "zh": "浩然讲了一个笑话。",
+              "words": [
+                "浩然|hao4 ran2",
+                "讲|jiang3",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "笑话|xiao4 hua5"
+              ],
+              "spoken": "hao4 ran2/jiang3/le5/yi2/ge5/xiao4 hua5 .",
+              "de": "Haoran macht einen Witz."
+            },
+            {
+              "id": "h6-cv31-q2c",
+              "zh": "他自己想起来了。",
+              "words": [
+                "他|ta1",
+                "自己|zi4 ji3",
+                "想|xiang3",
+                "起来|qi3 lai2",
+                "了|le5"
+              ],
+              "spoken": "ta1/zi4 ji2/xiang2/qi3 lai5/le5 .",
+              "de": "Es fällt ihm selbst wieder ein."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv31-14"
+        },
+        {
+          "q": "Was ist laut Haoran beim Xiangsheng am schlimmsten?",
+          "options": [
+            "Wenn man stehen bleibt und der Rhythmus abreißt.",
+            "Wenn man einen Satz vergisst.",
+            "Wenn die Zuschauer lachen."
+          ],
+          "answer": 0,
+          "at": "h6-cv31-17"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv31-20",
+          "at": "h6-cv31-22",
+          "q": {
+            "id": "h6-cv31-q3",
+            "zh": "丽娜为什么让方大爷别练到太晚？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "让|rang4",
+              "方|fang1",
+              "大爷|da4 ye5",
+              "别|bie2",
+              "练|lian4",
+              "到|dao4",
+              "太|tai4",
+              "晚|wan3"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/rang4/fang1/da4 ye5/bie2/lian4/dao4/tai4/wan3 ?",
+            "de": "Warum soll Herr Fang laut Lena nicht so spät lernen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv31-q3a",
+              "zh": "他的嗓子也要休息。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "嗓子|sang3 zi5",
+                "也|ye3",
+                "要|yao4",
+                "休息|xiu1 xi5"
+              ],
+              "spoken": "ta1/de5/sang3 zi5/ye3/yao4/xiu1 xi5 .",
+              "de": "Seine Stimme braucht auch Ruhe."
+            },
+            {
+              "id": "h6-cv31-q3b",
+              "zh": "星期六他要早起。",
+              "words": [
+                "星期|xing1 qi1",
+                "六|liu4",
+                "他|ta1",
+                "要|yao4",
+                "早|zao3",
+                "起|qi3"
+              ],
+              "spoken": "xing1 qi1/liu4/ta1/yao4/zao2/qi3 .",
+              "de": "Am Samstag muss er früh aufstehen."
+            },
+            {
+              "id": "h6-cv31-q3c",
+              "zh": "他的邻居要睡觉。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "邻居|lin2 ju1",
+                "要|yao4",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "ta1/de5/lin2 ju1/yao4/shui4 jiao4 .",
+              "de": "Seine Nachbarn wollen schlafen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv31-12",
+            "h6-cv31-17",
+            "h6-cv31-24"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv31-25",
+          "at": "h6-cv31-26",
+          "q": {
+            "id": "h6-cv31-q4",
+            "zh": "最后一遍说了多长时间？",
+            "words": [
+              "最后|zui4 hou4",
+              "一|yi1",
+              "遍|bian4",
+              "说|shuo1",
+              "了|le5",
+              "多|duo1",
+              "长|chang2",
+              "时间|shi2 jian1"
+            ],
+            "spoken": "zui4 hou4/yi2/bian4/shuo1/le5/duo1/chang2/shi2 jian1 ?",
+            "de": "Wie lange hat der letzte Durchlauf gedauert?"
+          },
+          "options": [
+            {
+              "id": "h6-cv31-q4a",
+              "zh": "十二分钟。",
+              "words": [
+                "十|shi2",
+                "二|er4",
+                "分钟|fen1 zhong1"
+              ],
+              "spoken": "shi2/er4/fen1 zhong1 .",
+              "de": "Zwölf Minuten."
+            },
+            {
+              "id": "h6-cv31-q4b",
+              "zh": "二十分钟。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "分钟|fen1 zhong1"
+              ],
+              "spoken": "er4/shi2/fen1 zhong1 .",
+              "de": "Zwanzig Minuten."
+            },
+            {
+              "id": "h6-cv31-q4c",
+              "zh": "一个小时。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "yi2/ge5/xiao3 shi2 .",
+              "de": "Eine Stunde."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Haoran ganz am Ende?",
+          "options": [
+            "Auch wenn Herr Fang etwas vergisst, ist er ja da.",
+            "Herr Fang wird sicher nichts vergessen.",
+            "Sie müssen morgen noch einmal proben."
+          ],
+          "answer": 0,
+          "at": "h6-cv31-28"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "排练|pai2 lian4",
+            "剧本|ju4 ben3",
+            "节奏|jie2 zou4",
+            "手势|shou3 shi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

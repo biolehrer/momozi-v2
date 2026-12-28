@@ -984,6 +984,27 @@
         "语言|yu3 yan2",
         "自由|zi4 you2"
       ]
+    },
+    "乐器|yue4 qi4": {
+      "wrong": [
+        "音乐|yin1 yue4",
+        "机器|ji1 qi4",
+        "电器|dian4 qi4"
+      ]
+    },
+    "民歌|min2 ge1": {
+      "wrong": [
+        "人民|ren2 min2",
+        "歌手|ge1 shou3",
+        "农民|nong2 min2"
+      ]
+    },
+    "艺人|yi4 ren2": {
+      "wrong": [
+        "艺术|yi4 shu4",
+        "工人|gong1 ren2",
+        "名人|ming2 ren2"
+      ]
     }
   }
 }
