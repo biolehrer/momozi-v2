@@ -14316,6 +14316,1517 @@
           "after": "h6-pc10"
         }
       ]
+    },
+    {
+      "id": "h6-u11",
+      "title": "Der Dieb",
+      "icon": "cctv",
+      "goal": "Du lernst, über Diebstahl, Verdacht und Vertrauen zu sprechen, Polizei und Strafen zu nennen und einen Streit beizulegen.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h6-l50",
+          "title": "Die Kasse stimmt nicht",
+          "goal": "Du kannst sagen, dass etwas gestohlen wurde, nach Spuren und Hinweisen suchen und einen Verdacht vorsichtig äußern.",
+          "scene": "Zum dritten Mal fehlt abends Bargeld an der Fensterbank. Haoran sucht Spuren und findet keine.",
+          "kind": "neu",
+          "words": [
+            "偷|tou1",
+            "小偷儿|xiao3 tou1 r5",
+            "痕迹|hen2 ji4",
+            "线索|xian4 suo3",
+            "掏|tao1",
+            "财物|cai2 wu4",
+            "财产|cai2 chan3",
+            "隐藏|yin3 cang2",
+            "中等|zhong1 deng3",
+            "犹如|you2 ru2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l50-s01",
+            "h6-l50-s02",
+            "h6-l50-s03",
+            "h6-l50-s04",
+            "h6-l50-s05",
+            "h6-l50-s06",
+            "h6-l50-s10",
+            "h6-l50-s11",
+            "h6-l50-s12",
+            "h6-l50-s13",
+            "h6-l50-s14",
+            "h6-l50-s15",
+            "h6-l50-s16",
+            "h6-l50-s20",
+            "h6-l50-s21",
+            "h6-l50-s22",
+            "h6-l50-s23",
+            "h6-l50-s24",
+            "h6-l50-s25",
+            "h6-l50-s29",
+            "h6-l50-s30",
+            "h6-l50-s31",
+            "h6-l50-s32",
+            "h6-l50-s33",
+            "h6-l50-s37",
+            "h6-l50-s38",
+            "h6-l50-s39",
+            "h6-l50-s40",
+            "h6-l50-s41",
+            "h6-l50-s42",
+            "h6-l50-s43",
+            "h6-l50-s44"
+          ],
+          "practice": [
+            "h6-l50-s07",
+            "h6-l50-s08",
+            "h6-l50-s09",
+            "h6-l50-s18",
+            "h6-l50-s19",
+            "h6-l50-s26",
+            "h6-l50-s27",
+            "h6-l50-s28",
+            "h6-l50-s34",
+            "h6-l50-s35",
+            "h6-l50-s17",
+            "h6-l50-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l50-b03",
+            "h6-l50-b04",
+            "h6-l50-b07",
+            "h6-l50-b08",
+            "h6-l50-b09",
+            "h6-l50-b10",
+            "h6-l50-b11",
+            "h6-l50-b12",
+            "h6-l50-b13",
+            "h6-l50-b14",
+            "h6-l50-b15",
+            "h6-l50-b16",
+            "h6-l50-b17",
+            "h6-l50-b18",
+            "h6-l50-b19",
+            "h6-l50-b20",
+            "h6-l50-b21",
+            "h6-l50-b22",
+            "h6-l50-b23",
+            "h6-l50-b24",
+            "h6-l50-b25",
+            "h6-l50-b26",
+            "h6-l50-b27",
+            "h6-l50-b28",
+            "h6-l50-b29",
+            "h6-l50-b30",
+            "h6-l50-b31",
+            "h6-l50-b32",
+            "h6-l50-b33",
+            "h6-l50-b34"
+          ],
+          "drills": [
+            {
+              "s": "h6-l50-s13",
+              "gap": 4,
+              "wrong": [
+                "痕迹|hen2 ji4",
+                "证据|zheng4 ju4"
+              ]
+            },
+            {
+              "s": "h6-l50-s27",
+              "gap": 3,
+              "wrong": [
+                "财物|cai2 wu4",
+                "线索|xian4 suo3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "偷|tou1",
+                "小偷儿|xiao3 tou1 r5"
+              ],
+              "sentences": [
+                "h6-l50-s01",
+                "h6-l50-s02",
+                "h6-l50-s03",
+                "h6-l50-s04",
+                "h6-l50-s05",
+                "h6-l50-s06"
+              ],
+              "practice": [
+                "h6-l50-s07",
+                "h6-l50-s08",
+                "h6-l50-s09"
+              ]
+            },
+            {
+              "words": [
+                "痕迹|hen2 ji4",
+                "线索|xian4 suo3",
+                "掏|tao1"
+              ],
+              "sentences": [
+                "h6-l50-s10",
+                "h6-l50-s11",
+                "h6-l50-s12",
+                "h6-l50-s13",
+                "h6-l50-s14",
+                "h6-l50-s15",
+                "h6-l50-s16"
+              ],
+              "practice": [
+                "h6-l50-s18",
+                "h6-l50-s19"
+              ]
+            },
+            {
+              "words": [
+                "财物|cai2 wu4",
+                "财产|cai2 chan3",
+                "隐藏|yin3 cang2"
+              ],
+              "sentences": [
+                "h6-l50-s20",
+                "h6-l50-s21",
+                "h6-l50-s22",
+                "h6-l50-s23",
+                "h6-l50-s24",
+                "h6-l50-s25"
+              ],
+              "practice": [
+                "h6-l50-s26",
+                "h6-l50-s27",
+                "h6-l50-s28"
+              ]
+            },
+            {
+              "words": [
+                "中等|zhong1 deng3",
+                "犹如|you2 ru2"
+              ],
+              "sentences": [
+                "h6-l50-s29",
+                "h6-l50-s30",
+                "h6-l50-s31",
+                "h6-l50-s32",
+                "h6-l50-s33"
+              ],
+              "practice": [
+                "h6-l50-s34",
+                "h6-l50-s35",
+                "h6-l50-s17",
+                "h6-l50-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l50-s37",
+                "h6-l50-s38",
+                "h6-l50-s39",
+                "h6-l50-s40"
+              ],
+              "fresh": [
+                "h6-l50-b03",
+                "h6-l50-b04",
+                "h6-l50-b07",
+                "h6-l50-b08",
+                "h6-l50-b09",
+                "h6-l50-b10",
+                "h6-l50-b11",
+                "h6-l50-b12",
+                "h6-l50-b13",
+                "h6-l50-b14",
+                "h6-l50-b15",
+                "h6-l50-b16",
+                "h6-l50-b17",
+                "h6-l50-b18",
+                "h6-l50-b19"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l50-s41",
+                "h6-l50-s42",
+                "h6-l50-s43",
+                "h6-l50-s44"
+              ],
+              "fresh": [
+                "h6-l50-b20",
+                "h6-l50-b21",
+                "h6-l50-b22",
+                "h6-l50-b23",
+                "h6-l50-b24",
+                "h6-l50-b25",
+                "h6-l50-b26",
+                "h6-l50-b27",
+                "h6-l50-b28",
+                "h6-l50-b29",
+                "h6-l50-b30",
+                "h6-l50-b31",
+                "h6-l50-b32",
+                "h6-l50-b33",
+                "h6-l50-b34"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l51",
+          "title": "Ein falscher Verdacht",
+          "goal": "Du kannst jemanden vorsichtig nach der Wahrheit fragen, über Ehrlichkeit sprechen und dich gegen einen Verdacht wehren.",
+          "scene": "Haoran fragt Xiao Zhou vorsichtig nach dem Geld. Sie ist verletzt und will kündigen.",
+          "kind": "neu",
+          "words": [
+            "老实|lao3 shi5",
+            "实话|shi2 hua4",
+            "认定|ren4 ding4",
+            "欺骗|qi1 pian4",
+            "吓|xia4",
+            "诚信|cheng2 xin4",
+            "认错|ren4 cuo4",
+            "犯|fan4",
+            "罪|zui4",
+            "当场|dang1 chang3"
+          ],
+          "grammar": [
+            "h6-g201"
+          ],
+          "sentences": [
+            "h6-l51-s01",
+            "h6-l51-s02",
+            "h6-l51-s03",
+            "h6-l51-s04",
+            "h6-l51-s05",
+            "h6-l51-s06",
+            "h6-l51-s10",
+            "h6-l51-s11",
+            "h6-l51-s12",
+            "h6-l51-s13",
+            "h6-l51-s14",
+            "h6-l51-s17",
+            "h6-l51-s18",
+            "h6-l51-s19",
+            "h6-l51-s20",
+            "h6-l51-s21",
+            "h6-l51-s22",
+            "h6-l51-s23",
+            "h6-l51-s28",
+            "h6-l51-s29",
+            "h6-l51-s30",
+            "h6-l51-s31",
+            "h6-l51-s32",
+            "h6-l51-s37",
+            "h6-l51-s38",
+            "h6-l51-s39",
+            "h6-l51-s40",
+            "h6-l51-s41",
+            "h6-l51-s42",
+            "h6-l51-s43",
+            "h6-l51-s44"
+          ],
+          "practice": [
+            "h6-l51-s07",
+            "h6-l51-s08",
+            "h6-l51-s09",
+            "h6-l51-s15",
+            "h6-l51-s16",
+            "h6-l51-s24",
+            "h6-l51-s25",
+            "h6-l51-s26",
+            "h6-l51-s27",
+            "h6-l51-s33",
+            "h6-l51-s34",
+            "h6-l51-s35",
+            "h6-l51-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l51-b01",
+            "h6-l51-b02",
+            "h6-l51-b04",
+            "h6-l51-b05",
+            "h6-l51-b06",
+            "h6-l51-b07",
+            "h6-l51-b08",
+            "h6-l51-b09",
+            "h6-l51-b10",
+            "h6-l51-b12",
+            "h6-l51-b14",
+            "h6-l51-b15",
+            "h6-l51-b16",
+            "h6-l51-b17",
+            "h6-l51-b18",
+            "h6-l51-b19",
+            "h6-l51-b20",
+            "h6-l51-b21",
+            "h6-l51-b22",
+            "h6-l51-b23",
+            "h6-l51-b24",
+            "h6-l51-b25",
+            "h6-l51-b26",
+            "h6-l51-b27",
+            "h6-l51-b28",
+            "h6-l51-b29",
+            "h6-l51-b30",
+            "h6-l51-b31",
+            "h6-l51-b32",
+            "h6-l51-b33"
+          ],
+          "write": [
+            "犯|fan4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l51-s04",
+              "gap": 4,
+              "wrong": [
+                "老实|lao3 shi5",
+                "痕迹|hen2 ji4"
+              ]
+            },
+            {
+              "s": "h6-l51-s27",
+              "gap": 5,
+              "wrong": [
+                "实话|shi2 hua4",
+                "财产|cai2 chan3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "老实|lao3 shi5",
+                "实话|shi2 hua4"
+              ],
+              "sentences": [
+                "h6-l51-s01",
+                "h6-l51-s02",
+                "h6-l51-s03",
+                "h6-l51-s04",
+                "h6-l51-s05",
+                "h6-l51-s06"
+              ],
+              "practice": [
+                "h6-l51-s07",
+                "h6-l51-s08",
+                "h6-l51-s09"
+              ]
+            },
+            {
+              "words": [
+                "认定|ren4 ding4",
+                "欺骗|qi1 pian4",
+                "吓|xia4"
+              ],
+              "grammar": [
+                "h6-g201"
+              ],
+              "sentences": [
+                "h6-l51-s10",
+                "h6-l51-s11",
+                "h6-l51-s12",
+                "h6-l51-s13",
+                "h6-l51-s14",
+                "h6-l51-s17",
+                "h6-l51-s18"
+              ],
+              "practice": [
+                "h6-l51-s15",
+                "h6-l51-s16"
+              ]
+            },
+            {
+              "words": [
+                "诚信|cheng2 xin4",
+                "认错|ren4 cuo4"
+              ],
+              "sentences": [
+                "h6-l51-s19",
+                "h6-l51-s20",
+                "h6-l51-s21",
+                "h6-l51-s22",
+                "h6-l51-s23"
+              ],
+              "practice": [
+                "h6-l51-s24",
+                "h6-l51-s25",
+                "h6-l51-s26",
+                "h6-l51-s27"
+              ]
+            },
+            {
+              "words": [
+                "犯|fan4",
+                "罪|zui4",
+                "当场|dang1 chang3"
+              ],
+              "sentences": [
+                "h6-l51-s28",
+                "h6-l51-s29",
+                "h6-l51-s30",
+                "h6-l51-s31",
+                "h6-l51-s32"
+              ],
+              "practice": [
+                "h6-l51-s33",
+                "h6-l51-s34",
+                "h6-l51-s35",
+                "h6-l51-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l51-s37",
+                "h6-l51-s38",
+                "h6-l51-s39",
+                "h6-l51-s40"
+              ],
+              "fresh": [
+                "h6-l51-b01",
+                "h6-l51-b02",
+                "h6-l51-b04",
+                "h6-l51-b05",
+                "h6-l51-b06",
+                "h6-l51-b07",
+                "h6-l51-b08",
+                "h6-l51-b09",
+                "h6-l51-b10",
+                "h6-l51-b12",
+                "h6-l51-b14",
+                "h6-l51-b15",
+                "h6-l51-b16",
+                "h6-l51-b17",
+                "h6-l51-b18"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l51-s41",
+                "h6-l51-s42",
+                "h6-l51-s43",
+                "h6-l51-s44"
+              ],
+              "fresh": [
+                "h6-l51-b19",
+                "h6-l51-b20",
+                "h6-l51-b21",
+                "h6-l51-b22",
+                "h6-l51-b23",
+                "h6-l51-b24",
+                "h6-l51-b25",
+                "h6-l51-b26",
+                "h6-l51-b27",
+                "h6-l51-b28",
+                "h6-l51-b29",
+                "h6-l51-b30",
+                "h6-l51-b31",
+                "h6-l51-b32",
+                "h6-l51-b33"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-cv11",
+          "title": "Hast du das Video angesehen?",
+          "goal": "Du spielst Lena, fragst Haoran nach seinem Verdacht und rätst ihm, sich zuerst die Beweise anzusehen.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l52",
+          "title": "Was die Kamera zeigt",
+          "goal": "Du kannst ein Überwachungsvideo beschreiben, erzählen, wie jemand flieht und gefasst wird, und 好你个 nutzen.",
+          "scene": "Im Video greift eine Hand durch die Fensterbank. Zwei Tage später kommt der Mann wieder.",
+          "kind": "neu",
+          "words": [
+            "摄像头|she4 xiang4 tou2",
+            "证实|zheng4 shi2",
+            "真相|zhen1 xiang4",
+            "暴露|bao4 lu4",
+            "公安|gong1 an1",
+            "跟踪|gen1 zong1",
+            "拦|lan2",
+            "逃|tao2",
+            "逃跑|tao2 pao3",
+            "捉|zhuo1"
+          ],
+          "grammar": [
+            "h6-g200"
+          ],
+          "sentences": [
+            "h6-l52-s01",
+            "h6-l52-s02",
+            "h6-l52-s03",
+            "h6-l52-s04",
+            "h6-l52-s05",
+            "h6-l52-s06",
+            "h6-l52-s07",
+            "h6-l52-s10",
+            "h6-l52-s11",
+            "h6-l52-s12",
+            "h6-l52-s13",
+            "h6-l52-s14",
+            "h6-l52-s19",
+            "h6-l52-s20",
+            "h6-l52-s21",
+            "h6-l52-s22",
+            "h6-l52-s23",
+            "h6-l52-s28",
+            "h6-l52-s29",
+            "h6-l52-s30",
+            "h6-l52-s31",
+            "h6-l52-s32",
+            "h6-l52-s33",
+            "h6-l52-s37",
+            "h6-l52-s38",
+            "h6-l52-s39",
+            "h6-l52-s40",
+            "h6-l52-s41",
+            "h6-l52-s42",
+            "h6-l52-s43",
+            "h6-l52-s44"
+          ],
+          "practice": [
+            "h6-l52-s08",
+            "h6-l52-s09",
+            "h6-l52-s15",
+            "h6-l52-s16",
+            "h6-l52-s17",
+            "h6-l52-s18",
+            "h6-l52-s24",
+            "h6-l52-s25",
+            "h6-l52-s26",
+            "h6-l52-s27",
+            "h6-l52-s34",
+            "h6-l52-s35",
+            "h6-l52-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l52-b04",
+            "h6-l52-b06",
+            "h6-l52-b07",
+            "h6-l52-b08",
+            "h6-l52-b09",
+            "h6-l52-b10",
+            "h6-l52-b12",
+            "h6-l52-b13",
+            "h6-l52-b14",
+            "h6-l52-b15",
+            "h6-l52-b16",
+            "h6-l52-b18",
+            "h6-l52-b19",
+            "h6-l52-b20",
+            "h6-l52-b21",
+            "h6-l52-b22",
+            "h6-l52-b23",
+            "h6-l52-b24",
+            "h6-l52-b25",
+            "h6-l52-b26",
+            "h6-l52-b27",
+            "h6-l52-b28",
+            "h6-l52-b29",
+            "h6-l52-b30",
+            "h6-l52-b31",
+            "h6-l52-b32",
+            "h6-l52-b33",
+            "h6-l52-b34",
+            "h6-l52-b35",
+            "h6-l52-b36"
+          ],
+          "write": [
+            "拦|lan2"
+          ],
+          "drills": [
+            {
+              "s": "h6-l52-s03",
+              "gap": 0,
+              "wrong": [
+                "线索|xian4 suo3",
+                "痕迹|hen2 ji4"
+              ]
+            },
+            {
+              "s": "h6-l52-s25",
+              "gap": 6,
+              "wrong": [
+                "暴露|bao4 lu4",
+                "证实|zheng4 shi2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "摄像头|she4 xiang4 tou2"
+              ],
+              "sentences": [
+                "h6-l52-s01",
+                "h6-l52-s02",
+                "h6-l52-s03",
+                "h6-l52-s04",
+                "h6-l52-s05",
+                "h6-l52-s06",
+                "h6-l52-s07"
+              ],
+              "practice": [
+                "h6-l52-s08",
+                "h6-l52-s09"
+              ]
+            },
+            {
+              "words": [
+                "证实|zheng4 shi2",
+                "真相|zhen1 xiang4",
+                "暴露|bao4 lu4"
+              ],
+              "grammar": [
+                "h6-g200"
+              ],
+              "sentences": [
+                "h6-l52-s10",
+                "h6-l52-s11",
+                "h6-l52-s12",
+                "h6-l52-s13",
+                "h6-l52-s14"
+              ],
+              "practice": [
+                "h6-l52-s15",
+                "h6-l52-s16",
+                "h6-l52-s17",
+                "h6-l52-s18"
+              ]
+            },
+            {
+              "words": [
+                "公安|gong1 an1",
+                "跟踪|gen1 zong1",
+                "拦|lan2"
+              ],
+              "sentences": [
+                "h6-l52-s19",
+                "h6-l52-s20",
+                "h6-l52-s21",
+                "h6-l52-s22",
+                "h6-l52-s23"
+              ],
+              "practice": [
+                "h6-l52-s24",
+                "h6-l52-s25",
+                "h6-l52-s26",
+                "h6-l52-s27"
+              ]
+            },
+            {
+              "words": [
+                "逃|tao2",
+                "逃跑|tao2 pao3",
+                "捉|zhuo1"
+              ],
+              "sentences": [
+                "h6-l52-s28",
+                "h6-l52-s29",
+                "h6-l52-s30",
+                "h6-l52-s31",
+                "h6-l52-s32",
+                "h6-l52-s33"
+              ],
+              "practice": [
+                "h6-l52-s34",
+                "h6-l52-s35",
+                "h6-l52-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l52-s37",
+                "h6-l52-s38",
+                "h6-l52-s39",
+                "h6-l52-s40"
+              ],
+              "fresh": [
+                "h6-l52-b04",
+                "h6-l52-b06",
+                "h6-l52-b07",
+                "h6-l52-b08",
+                "h6-l52-b09",
+                "h6-l52-b10",
+                "h6-l52-b12",
+                "h6-l52-b13",
+                "h6-l52-b14",
+                "h6-l52-b15",
+                "h6-l52-b16",
+                "h6-l52-b18",
+                "h6-l52-b19",
+                "h6-l52-b20",
+                "h6-l52-b21"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l52-s41",
+                "h6-l52-s42",
+                "h6-l52-s43",
+                "h6-l52-s44"
+              ],
+              "fresh": [
+                "h6-l52-b22",
+                "h6-l52-b23",
+                "h6-l52-b24",
+                "h6-l52-b25",
+                "h6-l52-b26",
+                "h6-l52-b27",
+                "h6-l52-b28",
+                "h6-l52-b29",
+                "h6-l52-b30",
+                "h6-l52-b31",
+                "h6-l52-b32",
+                "h6-l52-b33",
+                "h6-l52-b34",
+                "h6-l52-b35",
+                "h6-l52-b36"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l53",
+          "title": "Bei der Polizei",
+          "goal": "Du kannst über Strafen, Gesetze und Schadenersatz sprechen, vor Betrügern warnen und dich ehrlich entschuldigen.",
+          "scene": "Der Dieb hat in sechs Läden gestohlen und muss alles zurückzahlen. Abends geht Haoran zu Xiao Zhou.",
+          "kind": "neu",
+          "words": [
+            "处罚|chu3 fa2",
+            "法规|fa3 gui1",
+            "追究|zhui1 jiu1",
+            "法官|fa3 guan1",
+            "法定|fa3 ding4",
+            "惩罚|cheng2 fa2",
+            "案例|an4 li4",
+            "骗子|pian4 zi5",
+            "上当|shang4 dang4",
+            "赔偿|pei2 chang2",
+            "补偿|bu3 chang2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l53-s01",
+            "h6-l53-s02",
+            "h6-l53-s03",
+            "h6-l53-s04",
+            "h6-l53-s05",
+            "h6-l53-s06",
+            "h6-l53-s10",
+            "h6-l53-s11",
+            "h6-l53-s12",
+            "h6-l53-s13",
+            "h6-l53-s14",
+            "h6-l53-s18",
+            "h6-l53-s19",
+            "h6-l53-s20",
+            "h6-l53-s21",
+            "h6-l53-s22",
+            "h6-l53-s23",
+            "h6-l53-s27",
+            "h6-l53-s28",
+            "h6-l53-s29",
+            "h6-l53-s30",
+            "h6-l53-s31",
+            "h6-l53-s32",
+            "h6-l53-s36",
+            "h6-l53-s37",
+            "h6-l53-s38",
+            "h6-l53-s39",
+            "h6-l53-s40",
+            "h6-l53-s41",
+            "h6-l53-s42",
+            "h6-l53-s43"
+          ],
+          "practice": [
+            "h6-l53-s07",
+            "h6-l53-s08",
+            "h6-l53-s09",
+            "h6-l53-s15",
+            "h6-l53-s16",
+            "h6-l53-s17",
+            "h6-l53-s24",
+            "h6-l53-s25",
+            "h6-l53-s26",
+            "h6-l53-s33",
+            "h6-l53-s34",
+            "h6-l53-s35"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l53-b31",
+            "h6-l53-b01",
+            "h6-l53-b02",
+            "h6-l53-b03",
+            "h6-l53-b04",
+            "h6-l53-b05",
+            "h6-l53-b06",
+            "h6-l53-b08",
+            "h6-l53-b09",
+            "h6-l53-b10",
+            "h6-l53-b11",
+            "h6-l53-b12",
+            "h6-l53-b13",
+            "h6-l53-b14",
+            "h6-l53-b15",
+            "h6-l53-b16",
+            "h6-l53-b23",
+            "h6-l53-b24",
+            "h6-l53-b25",
+            "h6-l53-b26",
+            "h6-l53-b27",
+            "h6-l53-b28",
+            "h6-l53-b29",
+            "h6-l53-b30",
+            "h6-l53-b33",
+            "h6-l53-b34",
+            "h6-l53-b32",
+            "h6-l53-b35",
+            "h6-l53-b36",
+            "h6-l53-b37",
+            "h6-l53-b39"
+          ],
+          "write": [
+            "法官|fa3 guan1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l53-s06",
+              "gap": 5,
+              "wrong": [
+                "处罚|chu3 fa2",
+                "法规|fa3 gui1"
+              ]
+            },
+            {
+              "s": "h6-l53-s20",
+              "gap": 7,
+              "wrong": [
+                "案例|an4 li4",
+                "骗子|pian4 zi5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "处罚|chu3 fa2",
+                "法规|fa3 gui1",
+                "追究|zhui1 jiu1"
+              ],
+              "sentences": [
+                "h6-l53-s01",
+                "h6-l53-s02",
+                "h6-l53-s03",
+                "h6-l53-s04",
+                "h6-l53-s05",
+                "h6-l53-s06"
+              ],
+              "practice": [
+                "h6-l53-s07",
+                "h6-l53-s08",
+                "h6-l53-s09"
+              ]
+            },
+            {
+              "words": [
+                "法官|fa3 guan1",
+                "法定|fa3 ding4",
+                "惩罚|cheng2 fa2"
+              ],
+              "sentences": [
+                "h6-l53-s10",
+                "h6-l53-s11",
+                "h6-l53-s12",
+                "h6-l53-s13",
+                "h6-l53-s14"
+              ],
+              "practice": [
+                "h6-l53-s15",
+                "h6-l53-s16",
+                "h6-l53-s17"
+              ],
+              "fresh": [
+                "h6-l53-b31"
+              ]
+            },
+            {
+              "words": [
+                "案例|an4 li4",
+                "骗子|pian4 zi5",
+                "上当|shang4 dang4"
+              ],
+              "sentences": [
+                "h6-l53-s18",
+                "h6-l53-s19",
+                "h6-l53-s20",
+                "h6-l53-s21",
+                "h6-l53-s22",
+                "h6-l53-s23"
+              ],
+              "practice": [
+                "h6-l53-s24",
+                "h6-l53-s25",
+                "h6-l53-s26"
+              ]
+            },
+            {
+              "words": [
+                "赔偿|pei2 chang2",
+                "补偿|bu3 chang2"
+              ],
+              "sentences": [
+                "h6-l53-s27",
+                "h6-l53-s28",
+                "h6-l53-s29",
+                "h6-l53-s30",
+                "h6-l53-s31",
+                "h6-l53-s32"
+              ],
+              "practice": [
+                "h6-l53-s33",
+                "h6-l53-s34",
+                "h6-l53-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l53-s36",
+                "h6-l53-s37",
+                "h6-l53-s38",
+                "h6-l53-s39"
+              ],
+              "fresh": [
+                "h6-l53-b01",
+                "h6-l53-b02",
+                "h6-l53-b03",
+                "h6-l53-b04",
+                "h6-l53-b05",
+                "h6-l53-b06",
+                "h6-l53-b08",
+                "h6-l53-b09",
+                "h6-l53-b10",
+                "h6-l53-b11",
+                "h6-l53-b12",
+                "h6-l53-b13",
+                "h6-l53-b14",
+                "h6-l53-b15",
+                "h6-l53-b16"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l53-s40",
+                "h6-l53-s41",
+                "h6-l53-s42",
+                "h6-l53-s43"
+              ],
+              "fresh": [
+                "h6-l53-b23",
+                "h6-l53-b24",
+                "h6-l53-b25",
+                "h6-l53-b26",
+                "h6-l53-b27",
+                "h6-l53-b28",
+                "h6-l53-b29",
+                "h6-l53-b30",
+                "h6-l53-b33",
+                "h6-l53-b34",
+                "h6-l53-b32",
+                "h6-l53-b35",
+                "h6-l53-b36",
+                "h6-l53-b37",
+                "h6-l53-b39"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st47",
+          "title": "Dieb an der Fensterbank gefasst",
+          "goal": "Du liest einen Zeitungsartikel über den gefassten Dieb und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-pc11",
+          "title": "Wem kann man trauen?",
+          "goal": "Du hörst eine Folge über Vertrauen, Betrug und einen falschen Verdacht und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l54",
+          "title": "Streit um die Kamera",
+          "goal": "Du kannst über Streit und Schlichtung sprechen, Regeln nennen und sagen, wie man fair zu einer Lösung kommt.",
+          "scene": "Der Nachbar will nicht gefilmt werden. Erst gibt es Streit, dann vermittelt das Wohnviertel.",
+          "kind": "neu",
+          "words": [
+            "违规|wei2 gui1",
+            "启事|qi3 shi4",
+            "纠纷|jiu1 fen1",
+            "打架|da3 jia4",
+            "透露|tou4 lu4",
+            "修复|xiu1 fu4",
+            "公正|gong1 zheng4",
+            "监督|jian1 du1",
+            "适度|shi4 du4",
+            "外交|wai4 jiao1"
+          ],
+          "grammar": [
+            "h6-g209"
+          ],
+          "sentences": [
+            "h6-l54-s01",
+            "h6-l54-s02",
+            "h6-l54-s03",
+            "h6-l54-s04",
+            "h6-l54-s05",
+            "h6-l54-s06",
+            "h6-l54-s07",
+            "h6-l54-s10",
+            "h6-l54-s11",
+            "h6-l54-s12",
+            "h6-l54-s13",
+            "h6-l54-s14",
+            "h6-l54-s15",
+            "h6-l54-s19",
+            "h6-l54-s20",
+            "h6-l54-s21",
+            "h6-l54-s22",
+            "h6-l54-s23",
+            "h6-l54-s24",
+            "h6-l54-s28",
+            "h6-l54-s29",
+            "h6-l54-s30",
+            "h6-l54-s31",
+            "h6-l54-s32",
+            "h6-l54-s33",
+            "h6-l54-s34",
+            "h6-l54-s35",
+            "h6-l54-s36",
+            "h6-l54-s37",
+            "h6-l54-s38",
+            "h6-l54-s39"
+          ],
+          "practice": [
+            "h6-l54-s08",
+            "h6-l54-s09",
+            "h6-l54-s16",
+            "h6-l54-s17",
+            "h6-l54-s18",
+            "h6-l54-s25",
+            "h6-l54-s26",
+            "h6-l54-s27"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l54-b01",
+            "h6-l54-b02",
+            "h6-l54-b03",
+            "h6-l54-b04",
+            "h6-l54-b05",
+            "h6-l54-b06",
+            "h6-l54-b07",
+            "h6-l54-b08",
+            "h6-l54-b09",
+            "h6-l54-b10",
+            "h6-l54-b11",
+            "h6-l54-b12",
+            "h6-l54-b13",
+            "h6-l54-b14",
+            "h6-l54-b15",
+            "h6-l54-b16",
+            "h6-l54-b17",
+            "h6-l54-b18",
+            "h6-l54-b19",
+            "h6-l54-b20",
+            "h6-l54-b21",
+            "h6-l54-b22",
+            "h6-l54-b23",
+            "h6-l54-b24",
+            "h6-l54-b25",
+            "h6-l54-b26",
+            "h6-l54-b27",
+            "h6-l54-b28",
+            "h6-l54-b29",
+            "h6-l54-b30",
+            "h6-l54-b31",
+            "h6-l54-b32",
+            "h6-l54-b33",
+            "h6-l54-b34",
+            "h6-l54-b35",
+            "h6-l54-b36",
+            "h6-l54-b37",
+            "h6-l54-b38",
+            "h6-l54-b39",
+            "h6-l54-b40",
+            "h6-l54-b41",
+            "h6-l54-b42",
+            "h6-l54-b43",
+            "h6-l54-b44",
+            "h6-l54-b45"
+          ],
+          "write": [
+            "纠纷|jiu1 fen1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l54-s07",
+              "gap": 10,
+              "wrong": [
+                "违规|wei2 gui1",
+                "启事|qi3 shi4"
+              ]
+            },
+            {
+              "s": "h6-l54-s20",
+              "gap": 13,
+              "wrong": [
+                "监督|jian1 du1",
+                "适度|shi4 du4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "违规|wei2 gui1",
+                "启事|qi3 shi4",
+                "纠纷|jiu1 fen1"
+              ],
+              "sentences": [
+                "h6-l54-s01",
+                "h6-l54-s02",
+                "h6-l54-s03",
+                "h6-l54-s04",
+                "h6-l54-s05",
+                "h6-l54-s06",
+                "h6-l54-s07"
+              ],
+              "practice": [
+                "h6-l54-s08",
+                "h6-l54-s09"
+              ]
+            },
+            {
+              "words": [
+                "打架|da3 jia4",
+                "透露|tou4 lu4",
+                "修复|xiu1 fu4"
+              ],
+              "grammar": [
+                "h6-g209"
+              ],
+              "sentences": [
+                "h6-l54-s10",
+                "h6-l54-s11",
+                "h6-l54-s12",
+                "h6-l54-s13",
+                "h6-l54-s14",
+                "h6-l54-s15"
+              ],
+              "practice": [
+                "h6-l54-s16",
+                "h6-l54-s17",
+                "h6-l54-s18"
+              ]
+            },
+            {
+              "words": [
+                "公正|gong1 zheng4",
+                "监督|jian1 du1",
+                "适度|shi4 du4",
+                "外交|wai4 jiao1"
+              ],
+              "sentences": [
+                "h6-l54-s19",
+                "h6-l54-s20",
+                "h6-l54-s21",
+                "h6-l54-s22",
+                "h6-l54-s23",
+                "h6-l54-s24"
+              ],
+              "practice": [
+                "h6-l54-s25",
+                "h6-l54-s26",
+                "h6-l54-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l54-s28",
+                "h6-l54-s29",
+                "h6-l54-s30",
+                "h6-l54-s31"
+              ],
+              "fresh": [
+                "h6-l54-b01",
+                "h6-l54-b02",
+                "h6-l54-b03",
+                "h6-l54-b04",
+                "h6-l54-b05",
+                "h6-l54-b06",
+                "h6-l54-b07",
+                "h6-l54-b08",
+                "h6-l54-b09",
+                "h6-l54-b10",
+                "h6-l54-b11",
+                "h6-l54-b12",
+                "h6-l54-b13",
+                "h6-l54-b14",
+                "h6-l54-b15"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l54-s32",
+                "h6-l54-s33",
+                "h6-l54-s34",
+                "h6-l54-s35"
+              ],
+              "fresh": [
+                "h6-l54-b16",
+                "h6-l54-b17",
+                "h6-l54-b18",
+                "h6-l54-b19",
+                "h6-l54-b20",
+                "h6-l54-b21",
+                "h6-l54-b22",
+                "h6-l54-b23",
+                "h6-l54-b24",
+                "h6-l54-b25",
+                "h6-l54-b26",
+                "h6-l54-b27",
+                "h6-l54-b28",
+                "h6-l54-b29",
+                "h6-l54-b30"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l54-s36",
+                "h6-l54-s37",
+                "h6-l54-s38",
+                "h6-l54-s39"
+              ],
+              "fresh": [
+                "h6-l54-b31",
+                "h6-l54-b32",
+                "h6-l54-b33",
+                "h6-l54-b34",
+                "h6-l54-b35",
+                "h6-l54-b36",
+                "h6-l54-b37",
+                "h6-l54-b38",
+                "h6-l54-b39",
+                "h6-l54-b40",
+                "h6-l54-b41",
+                "h6-l54-b42",
+                "h6-l54-b43",
+                "h6-l54-b44",
+                "h6-l54-b45"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st11",
+          "title": "Zehn Zentimeter",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-t11",
+          "title": "Test: Der Dieb",
+          "goal": "Du zeigst, dass du über Diebstahl, Verdacht, Polizei, Strafen und Streit sprechen und 好你个 und 头上来了 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l50-s05",
+            "h6-l50-s06",
+            "h6-l50-s11",
+            "h6-l50-s12",
+            "h6-l50-s13",
+            "h6-l50-s22",
+            "h6-l50-s24",
+            "h6-l50-s29",
+            "h6-l50-s32",
+            "h6-l51-s02",
+            "h6-l51-s04",
+            "h6-l51-s11",
+            "h6-l51-s14",
+            "h6-l51-s20",
+            "h6-l51-s22",
+            "h6-l51-s28",
+            "h6-l51-s30",
+            "h6-l51-s31",
+            "h6-l52-s10",
+            "h6-l52-s11",
+            "h6-l52-s12",
+            "h6-l52-s14",
+            "h6-l52-s22",
+            "h6-l52-s31",
+            "h6-l52-s32",
+            "h6-l52-s33",
+            "h6-l52-s43",
+            "h6-l53-s05",
+            "h6-l53-s06",
+            "h6-l53-s10",
+            "h6-l53-s12",
+            "h6-l53-s14",
+            "h6-l53-s19",
+            "h6-l53-s20",
+            "h6-l53-s23",
+            "h6-l53-s30",
+            "h6-l54-s03",
+            "h6-l54-s06",
+            "h6-l54-s07",
+            "h6-l54-s12",
+            "h6-l54-s14",
+            "h6-l54-s20",
+            "h6-l54-s21",
+            "h6-l54-s23",
+            "h6-l54-s24"
+          ],
+          "write": [
+            "犯|fan4",
+            "拦|lan2",
+            "法官|fa3 guan1",
+            "纠纷|jiu1 fen1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l50-s05",
+                "h6-l50-s06",
+                "h6-l50-s11",
+                "h6-l50-s12",
+                "h6-l50-s13",
+                "h6-l50-s22",
+                "h6-l50-s24",
+                "h6-l50-s29"
+              ]
+            },
+            {
+              "review": [
+                "h6-l50-s32",
+                "h6-l51-s02",
+                "h6-l51-s04",
+                "h6-l51-s11",
+                "h6-l51-s14",
+                "h6-l51-s20",
+                "h6-l51-s22",
+                "h6-l51-s28"
+              ]
+            },
+            {
+              "review": [
+                "h6-l51-s30",
+                "h6-l51-s31",
+                "h6-l52-s10",
+                "h6-l52-s11",
+                "h6-l52-s12",
+                "h6-l52-s14",
+                "h6-l52-s22",
+                "h6-l52-s31"
+              ]
+            },
+            {
+              "review": [
+                "h6-l52-s32",
+                "h6-l52-s33",
+                "h6-l52-s43",
+                "h6-l53-s05",
+                "h6-l53-s06",
+                "h6-l53-s10",
+                "h6-l53-s12",
+                "h6-l53-s14"
+              ]
+            },
+            {
+              "review": [
+                "h6-l53-s19",
+                "h6-l53-s20",
+                "h6-l53-s23",
+                "h6-l53-s30",
+                "h6-l54-s03",
+                "h6-l54-s06",
+                "h6-l54-s07",
+                "h6-l54-s12"
+              ]
+            },
+            {
+              "review": [
+                "h6-l54-s14",
+                "h6-l54-s20",
+                "h6-l54-s21",
+                "h6-l54-s23",
+                "h6-l54-s24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv11-zeichen",
+          "after": "h6-cv11"
+        },
+        {
+          "id": "h6-u11-zeichen",
+          "after": "h6-st11"
+        }
+      ]
     }
   ]
 }

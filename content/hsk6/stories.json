@@ -10463,6 +10463,994 @@
       }
     },
     {
+      "id": "h6-st11",
+      "title": "Zehn Zentimeter",
+      "scene": "Eine Woche nach der Schlichtung ist das alte Fahrrad des Nachbarn verschwunden.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st11-01",
+          "zh": "那天在社区办公室谈好以后，窗台上面的摄像头往左转了十厘米，从此只拍窗台。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "在|zai4",
+            "社区|she4 qu1",
+            "办公室|ban4 gong1 shi4",
+            "谈|tan2",
+            "好|hao3",
+            "以后|yi3 hou4",
+            "窗台|chuang1 tai2",
+            "上面|shang4 mian4",
+            "的|de5",
+            "摄像头|she4 xiang4 tou2",
+            "往|wang3",
+            "左|zuo3",
+            "转|zhuan3",
+            "了|le5",
+            "十|shi2",
+            "厘米|li2 mi3",
+            "从此|cong2 ci3",
+            "只|zhi3",
+            "拍|pai1",
+            "窗台|chuang1 tai2"
+          ],
+          "spoken": "na4/tian1/zai4/she4 qu1/ban4 gong1 shi4/tan2/hao2/yi3 hou4 , chuang1 tai2/shang4 mian5/de5/she4 xiang4 tou2/wang2/zuo2/zhuan3/le5/shi2/li2 mi3 , cong2 ci2/zhi3/pai1/chuang1 tai2 .",
+          "de": "Seit der Einigung im Büro des Wohnviertels war die Kamera über der Fensterbank zehn Zentimeter nach links gedreht und filmte nur noch die Fensterbank.",
+          "lit": "Nachdem man sich an jenem Tag im Büro des Wohnviertels geeinigt hatte, wurde die Kamera über der Fensterbank zehn Zentimeter nach links gedreht und filmte von da an nur die Fensterbank."
+        },
+        {
+          "id": "h6-st11-02",
+          "zh": "排队的人都站到了另一边，方大爷门口再也没有人停电动车。",
+          "words": [
+            "排队|pai2 dui4",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "站|zhan4",
+            "到|dao4",
+            "了|le5",
+            "另|ling4",
+            "一边|yi4 bian1",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "门口|men2 kou3",
+            "再|zai4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "人|ren2",
+            "停|ting2",
+            "电动车|dian4 dong4 che1"
+          ],
+          "spoken": "pai2 dui4/de5/ren2/dou1/zhan4/dao4/le5/ling4/yi4 bian1 , fang1/da4 ye5/men2 kou3/zai4/ye3/mei2 you3/ren2/ting2/dian4 dong4 che1 .",
+          "de": "Die Leute in der Schlange standen jetzt auf der anderen Seite, und vor Herrn Fangs Tür parkte niemand mehr einen E-Roller.",
+          "lit": "Die Schlange stehenden Leute stellten sich alle auf die andere Seite, vor Opa Fangs Tür parkte nie wieder jemand einen E-Roller."
+        },
+        {
+          "id": "h6-st11-03",
+          "zh": "方大爷早上常常坐在门口，一边喝茶，一边跟马师傅聊几句。",
+          "words": [
+            "方|fang1",
+            "大爷|da4 ye5",
+            "早上|zao3 shang5",
+            "常常|chang2 chang2",
+            "坐|zuo4",
+            "在|zai4",
+            "门口|men2 kou3",
+            "一边|yi4 bian1",
+            "喝|he1",
+            "茶|cha2",
+            "一边|yi4 bian1",
+            "跟|gen1",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "聊|liao2",
+            "几|ji3",
+            "句|ju4"
+          ],
+          "spoken": "fang1/da4 ye5/zao3 shang5/chang2 chang2/zuo4/zai4/men2 kou3 , yi4 bian1/he1/cha2 , yi4 bian1/gen1/ma3/shi1 fu5/liao2/ji3/ju4 .",
+          "de": "Morgens saß Herr Fang oft vor seiner Tür, trank Tee und wechselte ein paar Worte mit Meister Ma.",
+          "lit": "Opa Fang saß morgens oft vor der Tür, trank einerseits Tee und plauderte andererseits ein paar Sätze mit Meister Ma."
+        },
+        {
+          "id": "h6-st11-04",
+          "para": true,
+          "zh": "下个星期一早上，方大爷一开门，就发现门口的自行车不见了。",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "早上|zao3 shang5",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "一|yi1",
+            "开|kai1",
+            "门|men2",
+            "就|jiu4",
+            "发现|fa1 xian4",
+            "门口|men2 kou3",
+            "的|de5",
+            "自行车|zi4 xing2 che1",
+            "不见|bu2 jian4",
+            "了|le5"
+          ],
+          "spoken": "xia4/ge5/xing1 qi1/yi1/zao3 shang5 , fang1/da4 ye5/yi4/kai1/men2 , jiu4/fa1 xian4/men2 kou3/de5/zi4 xing2 che1/bu2 jian4/le5 .",
+          "de": "Am Montag darauf öffnete Herr Fang morgens die Tür und merkte sofort, dass sein Fahrrad weg war.",
+          "lit": "Am folgenden Montagmorgen, sobald Opa Fang die Tür öffnete, entdeckte er, dass das Fahrrad vor der Tür verschwunden war."
+        },
+        {
+          "id": "h6-st11-05",
+          "zh": "那辆旧自行车他骑了二十多年。妻子在的时候，常常坐在后面，跟他一起去买菜。",
+          "words": [
+            "那|na4",
+            "辆|liang4",
+            "旧|jiu4",
+            "自行车|zi4 xing2 che1",
+            "他|ta1",
+            "骑|qi2",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "妻子|qi1 zi5",
+            "在|zai4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "常常|chang2 chang2",
+            "坐|zuo4",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "跟|gen1",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "买|mai3",
+            "菜|cai4"
+          ],
+          "spoken": "na4/liang4/jiu4/zi4 xing2 che1/ta1/qi2/le5/er4/shi2/duo1/nian2 . qi1 zi5/zai4/de5/shi2 hou5 , chang2 chang2/zuo4/zai4/hou4 mian5 , gen1/ta1/yi4 qi3/qu4/mai3/cai4 .",
+          "de": "Auf dem alten Rad fuhr er seit über zwanzig Jahren. Als seine Frau noch lebte, saß sie oft hinten drauf, wenn sie zusammen einkaufen fuhren.",
+          "lit": "Dieses alte Fahrrad ist er über zwanzig Jahre gefahren. Als seine Frau da war, saß sie oft hinten und fuhr mit ihm zusammen Gemüse kaufen."
+        },
+        {
+          "id": "h6-st11-06",
+          "zh": "他在门口站了很久，最后走到窗台前，有点儿不好意思地问马师傅，摄像头有没有拍到什么。",
+          "words": [
+            "他|ta1",
+            "在|zai4",
+            "门口|men2 kou3",
+            "站|zhan4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "最后|zui4 hou4",
+            "走|zou3",
+            "到|dao4",
+            "窗台|chuang1 tai2",
+            "前|qian2",
+            "有点儿|you3 dian3 r5",
+            "不好意思|bu4 hao3 yi4 si5",
+            "地|de5",
+            "问|wen4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "摄像头|she4 xiang4 tou2",
+            "有|you3",
+            "没有|mei2 you3",
+            "拍|pai1",
+            "到|dao4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1/zai4/men2 kou3/zhan4/le5/hen2/jiu3 , zui4 hou4/zou3/dao4/chuang1 tai2/qian2 , you2 dian3 r5/bu4 hao3 yi4 si5/de5/wen4/ma3/shi1 fu5 , she4 xiang4 tou2/you3/mei2 you3/pai1/dao4/shen2 me5 .",
+          "de": "Er stand lange vor der Tür, dann ging er zur Fensterbank und fragte Meister Ma etwas verlegen, ob die Kamera etwas aufgenommen habe.",
+          "lit": "Er stand lange vor der Tür, zuletzt ging er vor die Fensterbank und fragte Meister Ma ein bisschen verlegen, ob die Kamera etwas aufgenommen habe."
+        },
+        {
+          "id": "h6-st11-07",
+          "para": true,
+          "zh": "马师傅马上给浩然打了电话。浩然在家打开手机，把那天晚上的视频看了一遍。",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "马上|ma3 shang4",
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "打|da3",
+            "了|le5",
+            "电话|dian4 hua4",
+            "浩然|hao4 ran2",
+            "在|zai4",
+            "家|jia1",
+            "打开|da3 kai1",
+            "手机|shou3 ji1",
+            "把|ba3",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "的|de5",
+            "视频|shi4 pin2",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "ma3/shi1 fu5/ma3 shang4/gei3/hao4 ran2/da3/le5/dian4 hua4 . hao4 ran2/zai4/jia1/da3 kai1/shou3 ji1 , ba3/na4/tian1/wan3 shang5/de5/shi4 pin2/kan4/le5/yi2/bian4 .",
+          "de": "Meister Ma rief sofort Haoran an. Haoran öffnete zu Hause sein Handy und sah sich das Video jener Nacht an.",
+          "lit": "Meister Ma rief sofort Haoran an. Haoran öffnete zu Hause das Handy und sah sich das Video jenes Abends einmal an."
+        },
+        {
+          "id": "h6-st11-08",
+          "zh": "视频里只有窗台。方大爷的门就在画面外面，离画面的边正好十厘米。",
+          "words": [
+            "视频|shi4 pin2",
+            "里|li3",
+            "只有|zhi3 you3",
+            "窗台|chuang1 tai2",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "的|de5",
+            "门|men2",
+            "就|jiu4",
+            "在|zai4",
+            "画面|hua4 mian4",
+            "外面|wai4 mian4",
+            "离|li2",
+            "画面|hua4 mian4",
+            "的|de5",
+            "边|bian1",
+            "正好|zheng4 hao3",
+            "十|shi2",
+            "厘米|li2 mi3"
+          ],
+          "spoken": "shi4 pin2/li2/zhi2 you3/chuang1 tai2 . fang1/da4 ye5/de5/men2/jiu4/zai4/hua4 mian4/wai4 mian5 , li2/hua4 mian4/de5/bian1/zheng4 hao3/shi2/li2 mi3 .",
+          "de": "Im Video war nur die Fensterbank. Herrn Fangs Tür lag gleich außerhalb des Bildes, genau zehn Zentimeter vom Rand.",
+          "lit": "Im Video gab es nur die Fensterbank. Opa Fangs Tür war gleich außerhalb des Bildes, vom Rand des Bildes genau zehn Zentimeter."
+        },
+        {
+          "id": "h6-st11-09",
+          "zh": "半夜两点多，画面的边上好像有人走过，可是只看到了一只手。",
+          "words": [
+            "半夜|ban4 ye4",
+            "两|liang3",
+            "点|dian3",
+            "多|duo1",
+            "画面|hua4 mian4",
+            "的|de5",
+            "边|bian1",
+            "上|shang4",
+            "好像|hao3 xiang4",
+            "有|you3",
+            "人|ren2",
+            "走|zou3",
+            "过|guo4",
+            "可是|ke3 shi4",
+            "只|zhi3",
+            "看|kan4",
+            "到|dao4",
+            "了|le5",
+            "一|yi1",
+            "只|zhi1",
+            "手|shou3"
+          ],
+          "spoken": "ban4 ye4/liang2/dian3/duo1 , hua4 mian4/de5/bian1/shang4/hao3 xiang4/you3/ren2/zou3/guo4 , ke3 shi4/zhi3/kan4/dao4/le5/yi4/zhi1/shou3 .",
+          "de": "Kurz nach zwei Uhr nachts schien jemand am Bildrand vorbeizugehen, aber zu sehen war nur eine Hand.",
+          "lit": "Nach zwei Uhr nachts schien am Rand des Bildes jemand vorbeizugehen, aber man sah nur eine Hand."
+        },
+        {
+          "id": "h6-st11-10",
+          "zh": "方大爷听了，半天没说话。",
+          "words": [
+            "方|fang1",
+            "大爷|da4 ye5",
+            "听|ting1",
+            "了|le5",
+            "半天|ban4 tian1",
+            "没|mei2",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "fang1/da4 ye5/ting1/le5 , ban4 tian1/mei2/shuo1 hua4 .",
+          "de": "Herr Fang hörte es und sagte lange nichts.",
+          "lit": "Opa Fang hörte es und sprach lange nicht."
+        },
+        {
+          "id": "h6-st11-11",
+          "para": true,
+          "zh": "过了一会儿，他问浩然，摄像头能不能往右转回十厘米。",
+          "words": [
+            "过|guo4",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "他|ta1",
+            "问|wen4",
+            "浩然|hao4 ran2",
+            "摄像头|she4 xiang4 tou2",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "往|wang3",
+            "右|you4",
+            "转|zhuan3",
+            "回|hui2",
+            "十|shi2",
+            "厘米|li2 mi3"
+          ],
+          "spoken": "guo4/le5/yi2 hui4 r5 , ta1/wen4/hao4 ran2 , she4 xiang4 tou2/neng2/bu5/neng2/wang3/you4/zhuan3/hui2/shi2/li2 mi3 .",
+          "de": "Nach einer Weile fragte er Haoran, ob man die Kamera nicht zehn Zentimeter nach rechts zurückdrehen könne.",
+          "lit": "Nach einem Moment fragte er Haoran, ob die Kamera nach rechts zehn Zentimeter zurückgedreht werden könne."
+        },
+        {
+          "id": "h6-st11-12",
+          "zh": "浩然说，这是大家在白阿姨面前商量好的，要改，也得请白阿姨来。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "大家|da4 jia1",
+            "在|zai4",
+            "白|bai2",
+            "阿姨|a1 yi2",
+            "面前|mian4 qian2",
+            "商量|shang1 liang5",
+            "好|hao3",
+            "的|de5",
+            "要|yao4",
+            "改|gai3",
+            "也|ye3",
+            "得|dei3",
+            "请|qing3",
+            "白|bai2",
+            "阿姨|a1 yi2",
+            "来|lai2"
+          ],
+          "spoken": "hao4 ran2/shuo1 , zhe4/shi4/da4 jia1/zai4/bai2/a1 yi2/mian4 qian2/shang1 liang5/hao3/de5 , yao4/gai3 , ye2/dei2/qing3/bai2/a1 yi2/lai2 .",
+          "de": "Haoran sagte, das hätten alle vor Frau Bai vereinbart; wenn man es ändern wolle, müsse man auch Frau Bai holen.",
+          "lit": "Haoran sagte, das hätten alle vor Tante Bai abgesprochen, wenn man es ändern wolle, müsse man auch Tante Bai bitten zu kommen."
+        },
+        {
+          "id": "h6-st11-13",
+          "zh": "下午白阿姨来了。听完以后，她笑着说，要拿走摄像头的是他，要把它请回来的也是他。",
+          "words": [
+            "下午|xia4 wu3",
+            "白|bai2",
+            "阿姨|a1 yi2",
+            "来|lai2",
+            "了|le5",
+            "听|ting1",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "她|ta1",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "要|yao4",
+            "拿|na2",
+            "走|zou3",
+            "摄像头|she4 xiang4 tou2",
+            "的|de5",
+            "是|shi4",
+            "他|ta1",
+            "要|yao4",
+            "把|ba3",
+            "它|ta1",
+            "请|qing3",
+            "回来|hui2 lai2",
+            "的|de5",
+            "也|ye3",
+            "是|shi4",
+            "他|ta1"
+          ],
+          "spoken": "xia4 wu3/bai2/a1 yi2/lai2/le5 . ting1/wan2/yi3 hou4 , ta1/xiao4/zhe5/shuo1 , yao4/na2/zou3/she4 xiang4 tou2/de5/shi4/ta1 , yao4/ba3/ta1/qing3/hui2 lai5/de5/ye3/shi4/ta1 .",
+          "de": "Am Nachmittag kam Frau Bai. Als sie alles gehört hatte, meinte sie lachend, er sei es gewesen, der die Kamera loswerden wollte, und jetzt wolle er sie zurück.",
+          "lit": "Nachmittags kam Tante Bai. Nachdem sie zu Ende gehört hatte, sagte sie lachend, derjenige, der die Kamera wegnehmen wollte, war er, und derjenige, der sie zurückbittet, ist auch er."
+        },
+        {
+          "id": "h6-st11-14",
+          "zh": "双方写了一个新的协议：摄像头可以拍到门口，可是只在出了事的时候看视频，而且要方大爷一起看。",
+          "words": [
+            "双方|shuang1 fang1",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "新|xin1",
+            "的|de5",
+            "协议|xie2 yi4",
+            "摄像头|she4 xiang4 tou2",
+            "可以|ke3 yi3",
+            "拍|pai1",
+            "到|dao4",
+            "门口|men2 kou3",
+            "可是|ke3 shi4",
+            "只|zhi3",
+            "在|zai4",
+            "出|chu1",
+            "了|le5",
+            "事|shi4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "看|kan4",
+            "视频|shi4 pin2",
+            "而且|er2 qie3",
+            "要|yao4",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "一起|yi4 qi3",
+            "看|kan4"
+          ],
+          "spoken": "shuang1 fang1/xie3/le5/yi2/ge5/xin1/de5/xie2 yi4 : she4 xiang4 tou2/ke2 yi3/pai1/dao4/men2 kou3 , ke3 shi4/zhi3/zai4/chu1/le5/shi4/de5/shi2 hou5/kan4/shi4 pin2 , er2 qie3/yao4/fang1/da4 ye5/yi4 qi3/kan4 .",
+          "de": "Beide Seiten setzten eine neue Vereinbarung auf: Die Kamera darf die Tür filmen, aber die Videos werden nur angesehen, wenn etwas passiert ist, und nur zusammen mit Herrn Fang.",
+          "lit": "Beide Seiten schrieben eine neue Vereinbarung: Die Kamera kann bis zur Tür filmen, aber man sieht die Videos nur an, wenn etwas passiert ist, und Opa Fang muss mitschauen."
+        },
+        {
+          "id": "h6-st11-15",
+          "para": true,
+          "zh": "方大爷还在门上贴了一张启事，请看到这辆自行车的人告诉他。",
+          "words": [
+            "方|fang1",
+            "大爷|da4 ye5",
+            "还|hai2",
+            "在|zai4",
+            "门|men2",
+            "上|shang4",
+            "贴|tie1",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "启事|qi3 shi4",
+            "请|qing3",
+            "看|kan4",
+            "到|dao4",
+            "这|zhe4",
+            "辆|liang4",
+            "自行车|zi4 xing2 che1",
+            "的|de5",
+            "人|ren2",
+            "告诉|gao4 su5",
+            "他|ta1"
+          ],
+          "spoken": "fang1/da4 ye5/hai2/zai4/men2/shang5/tie1/le5/yi4/zhang1/qi3 shi4 , qing3/kan4/dao4/zhe4/liang4/zi4 xing2 che1/de5/ren2/gao4 su5/ta1 .",
+          "de": "Herr Fang klebte außerdem einen Aushang an seine Tür: Wer das Fahrrad gesehen habe, möge ihm Bescheid sagen.",
+          "lit": "Opa Fang klebte außerdem eine Bekanntmachung an die Tür und bat Leute, die dieses Fahrrad sehen, es ihm zu sagen."
+        },
+        {
+          "id": "h6-st11-16",
+          "zh": "第二天早上，排队买包子的人都在看那张启事。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "排队|pai2 dui4",
+            "买|mai3",
+            "包子|bao1 zi5",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "在|zai4",
+            "看|kan4",
+            "那|na4",
+            "张|zhang1",
+            "启事|qi3 shi4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , pai2 dui4/mai3/bao1 zi5/de5/ren2/dou1/zai4/kan4/na4/zhang1/qi3 shi4 .",
+          "de": "Am nächsten Morgen lasen alle in der Schlange vor dem Baozi-Laden den Aushang.",
+          "lit": "Am nächsten Morgen lasen alle Leute, die zum Baozi-Kaufen anstanden, diese Bekanntmachung."
+        },
+        {
+          "id": "h6-st11-17",
+          "zh": "一个年轻人说，他在地铁站旁边见过一辆这样的旧自行车。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "说|shuo1",
+            "他|ta1",
+            "在|zai4",
+            "地铁|di4 tie3",
+            "站|zhan4",
+            "旁边|pang2 bian1",
+            "见|jian4",
+            "过|guo4",
+            "一|yi1",
+            "辆|liang4",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "旧|jiu4",
+            "自行车|zi4 xing2 che1"
+          ],
+          "spoken": "yi2/ge5/nian2 qing1/ren2/shuo1 , ta1/zai4/di4 tie3/zhan4/pang2 bian1/jian4/guo4/yi2/liang4/zhe4 yang4/de5/jiu4/zi4 xing2 che1 .",
+          "de": "Ein junger Mann sagte, er habe neben der U-Bahn-Station so ein altes Fahrrad gesehen.",
+          "lit": "Ein junger Mensch sagte, er habe neben der U-Bahn-Station ein solches altes Fahrrad gesehen."
+        },
+        {
+          "id": "h6-st11-18",
+          "zh": "中午，马师傅陪他一起去看，自行车果然在那儿，只是锁已经坏了。",
+          "words": [
+            "中午|zhong1 wu3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "陪|pei2",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "看|kan4",
+            "自行车|zi4 xing2 che1",
+            "果然|guo3 ran2",
+            "在|zai4",
+            "那儿|na4 r5",
+            "只是|zhi3 shi4",
+            "锁|suo3",
+            "已经|yi3 jing1",
+            "坏|huai4",
+            "了|le5"
+          ],
+          "spoken": "zhong1 wu3 , ma3/shi1 fu5/pei2/ta1/yi4 qi3/qu4/kan4 , zi4 xing2 che1/guo3 ran2/zai4/na4 r5 , zhi3 shi4/suo2/yi3 jing1/huai4/le5 .",
+          "de": "Mittags ging Meister Ma mit ihm hin, und das Fahrrad stand tatsächlich dort, nur das Schloss war kaputt.",
+          "lit": "Mittags begleitete Meister Ma ihn, um nachzusehen, das Fahrrad war tatsächlich dort, nur das Schloss war schon kaputt."
+        },
+        {
+          "id": "h6-st11-19",
+          "para": true,
+          "zh": "从那以后，方大爷再也不觉得排队的人吵了。",
+          "words": [
+            "从|cong2",
+            "那|na4",
+            "以后|yi3 hou4",
+            "方|fang1",
+            "大爷|da4 ye5",
+            "再|zai4",
+            "也|ye3",
+            "不|bu4",
+            "觉得|jue2 de5",
+            "排队|pai2 dui4",
+            "的|de5",
+            "人|ren2",
+            "吵|chao3",
+            "了|le5"
+          ],
+          "spoken": "cong2/na4/yi3 hou4 , fang1/da4 ye5/zai4/ye3/bu4/jue2 de5/pai2 dui4/de5/ren2/chao3/le5 .",
+          "de": "Seitdem stört Herrn Fang die Schlange nicht mehr.",
+          "lit": "Von da an fand Opa Fang die Schlange stehenden Leute nie wieder laut."
+        },
+        {
+          "id": "h6-st11-20",
+          "zh": "他每天早上坐在门口，给排队的人讲老街以前的故事。",
+          "words": [
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "坐|zuo4",
+            "在|zai4",
+            "门口|men2 kou3",
+            "给|gei3",
+            "排队|pai2 dui4",
+            "的|de5",
+            "人|ren2",
+            "讲|jiang3",
+            "老|lao3",
+            "街|jie1",
+            "以前|yi3 qian2",
+            "的|de5",
+            "故事|gu4 shi5"
+          ],
+          "spoken": "ta1/mei3/tian1/zao3 shang5/zuo4/zai4/men2 kou3 , gei3/pai2 dui4/de5/ren2/jiang2/lao3/jie1/yi3 qian2/de5/gu4 shi5 .",
+          "de": "Jeden Morgen sitzt er vor seiner Tür und erzählt den Wartenden Geschichten aus der alten Straße.",
+          "lit": "Er sitzt jeden Morgen vor der Tür und erzählt den Schlange stehenden Leuten Geschichten davon, wie die alte Straße früher war."
+        },
+        {
+          "id": "h6-st11-21",
+          "zh": "摄像头又往右转回了十厘米，正好能看到他的门，还有门口那辆旧自行车。",
+          "words": [
+            "摄像头|she4 xiang4 tou2",
+            "又|you4",
+            "往|wang3",
+            "右|you4",
+            "转|zhuan3",
+            "回|hui2",
+            "了|le5",
+            "十|shi2",
+            "厘米|li2 mi3",
+            "正好|zheng4 hao3",
+            "能|neng2",
+            "看|kan4",
+            "到|dao4",
+            "他|ta1",
+            "的|de5",
+            "门|men2",
+            "还|hai2",
+            "有|you3",
+            "门口|men2 kou3",
+            "那|na4",
+            "辆|liang4",
+            "旧|jiu4",
+            "自行车|zi4 xing2 che1"
+          ],
+          "spoken": "she4 xiang4 tou2/you4/wang3/you4/zhuan3/hui2/le5/shi2/li2 mi3 , zheng4 hao3/neng2/kan4/dao4/ta1/de5/men2 , hai2/you3/men2 kou3/na4/liang4/jiu4/zi4 xing2 che1 .",
+          "de": "Die Kamera ist wieder zehn Zentimeter nach rechts gedreht und sieht genau seine Tür, und davor das alte Fahrrad.",
+          "lit": "Die Kamera ist wieder zehn Zentimeter nach rechts zurückgedreht, gerade kann sie seine Tür sehen und auch das alte Fahrrad vor der Tür."
+        },
+        {
+          "id": "h6-st11-22",
+          "zh": "现在，谁也不说它拍得太多了。",
+          "words": [
+            "现在|xian4 zai4",
+            "谁|shei2",
+            "也|ye3",
+            "不|bu4",
+            "说|shuo1",
+            "它|ta1",
+            "拍|pai1",
+            "得|de5",
+            "太|tai4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "xian4 zai4 , shei2/ye3/bu4/shuo1/ta1/pai1/de5/tai4/duo1/le5 .",
+          "de": "Und niemand sagt mehr, dass sie zu viel filmt.",
+          "lit": "Jetzt sagt niemand, dass sie zu viel filmt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was filmte die Kamera nach der Einigung?",
+          "options": [
+            "Nur die Fensterbank.",
+            "Die ganze Straße.",
+            "Nur Herrn Fangs Tür."
+          ],
+          "answer": 0,
+          "at": "h6-st11-01"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st11-01",
+          "at": "h6-st11-03",
+          "q": {
+            "id": "h6-st11-q1",
+            "zh": "方大爷早上常常做什么？",
+            "words": [
+              "方|fang1",
+              "大爷|da4 ye5",
+              "早上|zao3 shang5",
+              "常常|chang2 chang2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "fang1/da4 ye5/zao3 shang5/chang2 chang2/zuo4/shen2 me5 ?",
+            "de": "Was macht Herr Fang morgens oft?"
+          },
+          "options": [
+            {
+              "id": "h6-st11-q1a",
+              "zh": "坐在门口喝茶，跟马师傅聊天。",
+              "words": [
+                "坐|zuo4",
+                "在|zai4",
+                "门口|men2 kou3",
+                "喝|he1",
+                "茶|cha2",
+                "跟|gen1",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "聊|liao2",
+                "天|tian1"
+              ],
+              "spoken": "zuo4/zai4/men2 kou3/he1/cha2 , gen1/ma3/shi1 fu5/liao2/tian1 .",
+              "de": "Er sitzt vor der Tür, trinkt Tee und plaudert mit Meister Ma."
+            },
+            {
+              "id": "h6-st11-q1b",
+              "zh": "在窗台前排队买包子。",
+              "words": [
+                "在|zai4",
+                "窗台|chuang1 tai2",
+                "前|qian2",
+                "排队|pai2 dui4",
+                "买|mai3",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "zai4/chuang1 tai2/qian2/pai2 dui4/mai3/bao1 zi5 .",
+              "de": "Er steht an der Fensterbank für Baozi an."
+            },
+            {
+              "id": "h6-st11-q1c",
+              "zh": "骑自行车去公园。",
+              "words": [
+                "骑|qi2",
+                "自行车|zi4 xing2 che1",
+                "去|qu4",
+                "公园|gong1 yuan2"
+              ],
+              "spoken": "qi2/zi4 xing2 che1/qu4/gong1 yuan2 .",
+              "de": "Er fährt mit dem Rad in den Park."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hängt Herr Fang an dem alten Fahrrad?",
+          "options": [
+            "Er fährt es seit über zwanzig Jahren, früher saß seine Frau hinten drauf.",
+            "Es war sehr teuer.",
+            "Er hat es von Haoran geschenkt bekommen."
+          ],
+          "answer": 0,
+          "at": "h6-st11-05"
+        },
+        {
+          "q": "Was sieht man um zwei Uhr nachts am Bildrand?",
+          "options": [
+            "Nur eine Hand.",
+            "Einen E-Roller.",
+            "Herrn Fang."
+          ],
+          "answer": 0,
+          "at": "h6-st11-09"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st11-07",
+          "at": "h6-st11-10",
+          "q": {
+            "id": "h6-st11-q2",
+            "zh": "视频里为什么看不到方大爷的门？",
+            "words": [
+              "视频|shi4 pin2",
+              "里|li3",
+              "为什么|wei4 shen2 me5",
+              "看|kan4",
+              "不|bu4",
+              "到|dao4",
+              "方|fang1",
+              "大爷|da4 ye5",
+              "的|de5",
+              "门|men2"
+            ],
+            "spoken": "shi4 pin2/li3/wei4 shen2 me5/kan4/bu2/dao4/fang1/da4 ye5/de5/men2 ?",
+            "de": "Warum sieht man Herrn Fangs Tür im Video nicht?"
+          },
+          "options": [
+            {
+              "id": "h6-st11-q2a",
+              "zh": "摄像头往左转了十厘米，门在画面外面。",
+              "words": [
+                "摄像头|she4 xiang4 tou2",
+                "往|wang3",
+                "左|zuo3",
+                "转|zhuan3",
+                "了|le5",
+                "十|shi2",
+                "厘米|li2 mi3",
+                "门|men2",
+                "在|zai4",
+                "画面|hua4 mian4",
+                "外面|wai4 mian4"
+              ],
+              "spoken": "she4 xiang4 tou2/wang2/zuo2/zhuan3/le5/shi2/li2 mi3 , men2/zai4/hua4 mian4/wai4 mian5 .",
+              "de": "Die Kamera war zehn Zentimeter nach links gedreht, die Tür lag außerhalb des Bildes."
+            },
+            {
+              "id": "h6-st11-q2b",
+              "zh": "那天晚上摄像头坏了。",
+              "words": [
+                "那|na4",
+                "天|tian1",
+                "晚上|wan3 shang5",
+                "摄像头|she4 xiang4 tou2",
+                "坏|huai4",
+                "了|le5"
+              ],
+              "spoken": "na4/tian1/wan3 shang5/she4 xiang4 tou2/huai4/le5 .",
+              "de": "Die Kamera war in der Nacht kaputt."
+            },
+            {
+              "id": "h6-st11-q2c",
+              "zh": "浩然把视频丢了。",
+              "words": [
+                "浩然|hao4 ran2",
+                "把|ba3",
+                "视频|shi4 pin2",
+                "丢|diu1",
+                "了|le5"
+              ],
+              "spoken": "hao4 ran2/ba3/shi4 pin2/diu1/le5 .",
+              "de": "Haoran hat das Video verloren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st11-14",
+          "gap": 7,
+          "wrong": [
+            "启事|qi3 shi4",
+            "纠纷|jiu1 fen1"
+          ]
+        },
+        {
+          "q": "Warum ruft Haoran Frau Bai?",
+          "options": [
+            "Die Einigung wurde vor ihr getroffen, ändern geht nur mit ihr.",
+            "Sie kennt sich mit Kameras aus.",
+            "Sie hat das Fahrrad gesehen."
+          ],
+          "answer": 0,
+          "at": "h6-st11-12"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st11-11",
+          "at": "h6-st11-14",
+          "q": {
+            "id": "h6-st11-q3",
+            "zh": "新的协议说什么？",
+            "words": [
+              "新|xin1",
+              "的|de5",
+              "协议|xie2 yi4",
+              "说|shuo1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1/de5/xie2 yi4/shuo1/shen2 me5 ?",
+            "de": "Was steht in der neuen Vereinbarung?"
+          },
+          "options": [
+            {
+              "id": "h6-st11-q3a",
+              "zh": "出了事才看视频，而且方大爷要一起看。",
+              "words": [
+                "出|chu1",
+                "了|le5",
+                "事|shi4",
+                "才|cai2",
+                "看|kan4",
+                "视频|shi4 pin2",
+                "而且|er2 qie3",
+                "方|fang1",
+                "大爷|da4 ye5",
+                "要|yao4",
+                "一起|yi4 qi3",
+                "看|kan4"
+              ],
+              "spoken": "chu1/le5/shi4/cai2/kan4/shi4 pin2 , er2 qie3/fang1/da4 ye5/yao4/yi4 qi3/kan4 .",
+              "de": "Videos nur, wenn etwas passiert ist, und Herr Fang schaut mit."
+            },
+            {
+              "id": "h6-st11-q3b",
+              "zh": "摄像头每天晚上都要关上。",
+              "words": [
+                "摄像头|she4 xiang4 tou2",
+                "每|mei3",
+                "天|tian1",
+                "晚上|wan3 shang5",
+                "都|dou1",
+                "要|yao4",
+                "关|guan1",
+                "上|shang4"
+              ],
+              "spoken": "she4 xiang4 tou2/mei3/tian1/wan3 shang5/dou1/yao4/guan1/shang4 .",
+              "de": "Die Kamera wird jeden Abend ausgeschaltet."
+            },
+            {
+              "id": "h6-st11-q3c",
+              "zh": "方大爷不能再坐在门口。",
+              "words": [
+                "方|fang1",
+                "大爷|da4 ye5",
+                "不|bu4",
+                "能|neng2",
+                "再|zai4",
+                "坐|zuo4",
+                "在|zai4",
+                "门口|men2 kou3"
+              ],
+              "spoken": "fang1/da4 ye5/bu4/neng2/zai4/zuo4/zai4/men2 kou3 .",
+              "de": "Herr Fang darf nicht mehr vor der Tür sitzen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie wurde das Fahrrad gefunden?",
+          "options": [
+            "Ein junger Kunde aus der Schlange hatte es an der U-Bahn gesehen.",
+            "Die Polizei brachte es zurück.",
+            "Es stand am nächsten Morgen wieder vor der Tür."
+          ],
+          "answer": 0,
+          "at": "h6-st11-17"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st11-19",
+          "at": "h6-st11-20",
+          "q": {
+            "id": "h6-st11-q4",
+            "zh": "现在方大爷跟排队的人怎么样？",
+            "words": [
+              "现在|xian4 zai4",
+              "方|fang1",
+              "大爷|da4 ye5",
+              "跟|gen1",
+              "排队|pai2 dui4",
+              "的|de5",
+              "人|ren2",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "xian4 zai4/fang1/da4 ye5/gen1/pai2 dui4/de5/ren2/zen3 me5 yang4 ?",
+            "de": "Wie ist Herr Fang heute zu den Wartenden?"
+          },
+          "options": [
+            {
+              "id": "h6-st11-q4a",
+              "zh": "每天早上给他们讲老街的故事。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "早上|zao3 shang5",
+                "给|gei3",
+                "他们|ta1 men5",
+                "讲|jiang3",
+                "老|lao3",
+                "街|jie1",
+                "的|de5",
+                "故事|gu4 shi5"
+              ],
+              "spoken": "mei3/tian1/zao3 shang5/gei3/ta1 men5/jiang2/lao3/jie1/de5/gu4 shi5 .",
+              "de": "Er erzählt ihnen jeden Morgen Geschichten aus der alten Straße."
+            },
+            {
+              "id": "h6-st11-q4b",
+              "zh": "还是觉得他们太吵。",
+              "words": [
+                "还是|hai2 shi5",
+                "觉得|jue2 de5",
+                "他们|ta1 men5",
+                "太|tai4",
+                "吵|chao3"
+              ],
+              "spoken": "hai2 shi5/jue2 de5/ta1 men5/tai4/chao3 .",
+              "de": "Er findet sie immer noch zu laut."
+            },
+            {
+              "id": "h6-st11-q4c",
+              "zh": "请他们站到别的地方去。",
+              "words": [
+                "请|qing3",
+                "他们|ta1 men5",
+                "站|zhan4",
+                "到|dao4",
+                "别的|bie2 de5",
+                "地方|di4 fang5",
+                "去|qu4"
+              ],
+              "spoken": "qing3/ta1 men5/zhan4/dao4/bie2 de5/di4 fang5/qu4 .",
+              "de": "Er bittet sie, woanders zu stehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "协议|xie2 yi4",
+            "启事|qi3 shi4",
+            "摄像头|she4 xiang4 tou2",
+            "画面|hua4 mian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
       "id": "h6-st37",
       "title": "Was ist eine Jahresfeier wert?",
       "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
@@ -18834,6 +19822,809 @@
             "消毒|xiao1 du2",
             "服用|fu2 yong4",
             "感染|gan3 ran3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-st47",
+      "title": "Dieb an der Fensterbank gefasst",
+      "scene": "Am Samstag berichtet die Lokalzeitung über den Dieb, der am Vortag gefasst wurde.",
+      "speakers": {},
+      "form": "artikel",
+      "lines": [
+        {
+          "id": "h6-st47-01",
+          "look": "title",
+          "zh": "窗台前的小偷儿被捉住了",
+          "words": [
+            "窗台|chuang1 tai2",
+            "前|qian2",
+            "的|de5",
+            "小偷儿|xiao3 tou1 r5",
+            "被|bei4",
+            "捉|zhuo1",
+            "住|zhu4",
+            "了|le5"
+          ],
+          "spoken": "chuang1 tai2/qian2/de5/xiao3 tou1 r5/bei4/zhuo1/zhu4/le5",
+          "de": "Dieb an der Fensterbank gefasst",
+          "lit": "Der Dieb vor der Fensterbank ist gefangen worden"
+        },
+        {
+          "id": "h6-st47-02",
+          "zh": "从三月开始，我区一条老街上的几家小店接连丢钱，丢的都是放在窗台旁边的现金。",
+          "words": [
+            "从|cong2",
+            "三|san1",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "我|wo3",
+            "区|qu1",
+            "一|yi1",
+            "条|tiao2",
+            "老|lao3",
+            "街|jie1",
+            "上|shang4",
+            "的|de5",
+            "几|ji3",
+            "家|jia1",
+            "小|xiao3",
+            "店|dian4",
+            "接连|jie1 lian2",
+            "丢|diu1",
+            "钱|qian2",
+            "丢|diu1",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "放|fang4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "现金|xian4 jin1"
+          ],
+          "spoken": "cong2/san1/yue4/kai1 shi3 , wo3/qu1/yi4/tiao2/lao3/jie1/shang5/de5/ji3/jia1/xiao3/dian4/jie1 lian2/diu1/qian2 , diu1/de5/dou1/shi4/fang4/zai4/chuang1 tai2/pang2 bian1/de5/xian4 jin1 .",
+          "de": "Seit März ist in mehreren kleinen Läden einer alten Straße unseres Bezirks nacheinander Geld verschwunden, jedes Mal Bargeld, das neben der Fensterbank lag.",
+          "lit": "Ab März haben mehrere kleine Läden in einer alten Straße unseres Bezirks nacheinander Geld verloren, verloren wurde immer Bargeld, das neben der Fensterbank lag."
+        },
+        {
+          "id": "h6-st47-03",
+          "zh": "昨天上午十点左右，一名四十岁的男子在路口被公安拦住，当场被捉。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "上午|shang4 wu3",
+            "十|shi2",
+            "点|dian3",
+            "左右|zuo3 you4",
+            "一|yi1",
+            "名|ming2",
+            "四|si4",
+            "十|shi2",
+            "岁|sui4",
+            "的|de5",
+            "男子|nan2 zi3",
+            "在|zai4",
+            "路口|lu4 kou3",
+            "被|bei4",
+            "公安|gong1 an1",
+            "拦|lan2",
+            "住|zhu4",
+            "当场|dang1 chang3",
+            "被|bei4",
+            "捉|zhuo1"
+          ],
+          "spoken": "zuo2 tian1/shang4 wu3/shi2/dian2/zuo3 you4 , yi4/ming2/si4/shi2/sui4/de5/nan2 zi3/zai4/lu4 kou3/bei4/gong1 an1/lan2/zhu4 , dang1 chang3/bei4/zhuo1 .",
+          "de": "Gestern gegen zehn Uhr vormittags wurde ein vierzigjähriger Mann an einer Kreuzung von der Polizei aufgehalten und auf der Stelle festgenommen.",
+          "lit": "Gestern Vormittag gegen zehn Uhr wurde ein vierzig Jahre alter Mann an der Kreuzung von der Polizei aufgehalten und auf der Stelle gefangen."
+        },
+        {
+          "id": "h6-st47-04",
+          "para": true,
+          "zh": "据公安介绍，这名男子去年失业以后欠了不少钱。从三月到现在，他一共在六家店偷过钱，有八千多元。",
+          "words": [
+            "据|ju4",
+            "公安|gong1 an1",
+            "介绍|jie4 shao4",
+            "这|zhe4",
+            "名|ming2",
+            "男子|nan2 zi3",
+            "去年|qu4 nian2",
+            "失业|shi1 ye4",
+            "以后|yi3 hou4",
+            "欠|qian4",
+            "了|le5",
+            "不|bu4",
+            "少|shao3",
+            "钱|qian2",
+            "从|cong2",
+            "三|san1",
+            "月|yue4",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "一共|yi2 gong4",
+            "在|zai4",
+            "六|liu4",
+            "家|jia1",
+            "店|dian4",
+            "偷|tou1",
+            "过|guo4",
+            "钱|qian2",
+            "有|you3",
+            "八|ba1",
+            "千|qian1",
+            "多|duo1",
+            "元|yuan2"
+          ],
+          "spoken": "ju4/gong1 an1/jie4 shao4 , zhe4/ming2/nan2 zi3/qu4 nian2/shi1 ye4/yi3 hou4/qian4/le5/bu4/shao3/qian2 . cong2/san1/yue4/dao4/xian4 zai4 , ta1/yi2 gong4/zai4/liu4/jia1/dian4/tou1/guo4/qian2 , you3/ba1/qian1/duo1/yuan2 .",
+          "de": "Nach Angaben der Polizei hatte der Mann, seit er letztes Jahr arbeitslos wurde, hohe Schulden. Seit März hat er in insgesamt sechs Läden Geld gestohlen, über achttausend Yuan.",
+          "lit": "Laut Vorstellung der Polizei hat dieser Mann, nachdem er letztes Jahr arbeitslos wurde, nicht wenig Geld geschuldet. Von März bis jetzt hat er insgesamt in sechs Läden Geld gestohlen, es sind über achttausend Yuan."
+        },
+        {
+          "id": "h6-st47-05",
+          "zh": "由于小店里的人常常很忙，他总是挑没人注意的时候，把手伸进窗台，不到十秒就走。",
+          "words": [
+            "由于|you2 yu2",
+            "小|xiao3",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "常常|chang2 chang2",
+            "很|hen3",
+            "忙|mang2",
+            "他|ta1",
+            "总是|zong3 shi4",
+            "挑|tiao1",
+            "没|mei2",
+            "人|ren2",
+            "注意|zhu4 yi4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "把|ba3",
+            "手|shou3",
+            "伸|shen1",
+            "进|jin4",
+            "窗台|chuang1 tai2",
+            "不|bu4",
+            "到|dao4",
+            "十|shi2",
+            "秒|miao3",
+            "就|jiu4",
+            "走|zou3"
+          ],
+          "spoken": "you2 yu2/xiao3/dian4/li5/de5/ren2/chang2 chang2/hen3/mang2 , ta1/zong3 shi4/tiao1/mei2/ren2/zhu4 yi4/de5/shi2 hou5 , ba2/shou3/shen1/jin4/chuang1 tai2 , bu2/dao4/shi2/miao3/jiu4/zou3 .",
+          "de": "Weil in den kleinen Läden oft viel los ist, wählte er immer einen Moment, in dem niemand hinsah, griff durch die Fensterbank und war in weniger als zehn Sekunden wieder weg.",
+          "lit": "Weil die Leute in den kleinen Läden oft sehr beschäftigt sind, wählte er immer die Zeit, in der niemand aufpasste, streckte die Hand durch die Fensterbank und ging in weniger als zehn Sekunden."
+        },
+        {
+          "id": "h6-st47-06",
+          "zh": "一家包子店的老板刘先生说，他的店一共丢了一千多元。",
+          "words": [
+            "一|yi1",
+            "家|jia1",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "的|de5",
+            "老板|lao3 ban3",
+            "刘|liu2",
+            "先生|xian1 sheng5",
+            "说|shuo1",
+            "他|ta1",
+            "的|de5",
+            "店|dian4",
+            "一共|yi2 gong4",
+            "丢|diu1",
+            "了|le5",
+            "一|yi1",
+            "千|qian1",
+            "多|duo1",
+            "元|yuan2"
+          ],
+          "spoken": "yi4/jia1/bao1 zi5/dian4/de5/lao2 ban3/liu2/xian1 sheng5/shuo1 , ta1/de5/dian4/yi2 gong4/diu1/le5/yi4/qian1/duo1/yuan2 .",
+          "de": "Herr Liu, der Inhaber eines Baozi-Ladens, sagt, ihm seien insgesamt über tausend Yuan gestohlen worden.",
+          "lit": "Herr Liu, der Chef eines Baozi-Ladens, sagt, sein Laden habe insgesamt über tausend Yuan verloren."
+        },
+        {
+          "id": "h6-st47-07",
+          "zh": "他说，一开始他没有任何线索，还怀疑过店里的员工，现在他很后悔。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "一|yi1",
+            "开始|kai1 shi3",
+            "他|ta1",
+            "没有|mei2 you3",
+            "任何|ren4 he2",
+            "线索|xian4 suo3",
+            "还|hai2",
+            "怀疑|huai2 yi2",
+            "过|guo4",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "员工|yuan2 gong1",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "很|hen3",
+            "后悔|hou4 hui3"
+          ],
+          "spoken": "ta1/shuo1 , yi4/kai1 shi3/ta1/mei2 you3/ren4 he2/xian4 suo3 , hai2/huai2 yi2/guo4/dian4/li5/de5/yuan2 gong1 , xian4 zai4/ta1/hen3/hou4 hui3 .",
+          "de": "Anfangs, sagt er, habe er keinerlei Anhaltspunkte gehabt und sogar eine Mitarbeiterin verdächtigt; das bereue er heute sehr.",
+          "lit": "Er sagt, am Anfang habe er überhaupt keine Hinweise gehabt und sogar die Mitarbeiter im Laden verdächtigt, jetzt bereue er es sehr."
+        },
+        {
+          "id": "h6-st47-08",
+          "para": true,
+          "zh": "然而，事情在这个星期有了变化：刘先生店外新装的摄像头拍下了男子偷钱的画面。",
+          "words": [
+            "然而|ran2 er2",
+            "事情|shi4 qing5",
+            "在|zai4",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "有|you3",
+            "了|le5",
+            "变化|bian4 hua4",
+            "刘|liu2",
+            "先生|xian1 sheng5",
+            "店|dian4",
+            "外|wai4",
+            "新|xin1",
+            "装|zhuang1",
+            "的|de5",
+            "摄像头|she4 xiang4 tou2",
+            "拍|pai1",
+            "下|xia4",
+            "了|le5",
+            "男子|nan2 zi3",
+            "偷|tou1",
+            "钱|qian2",
+            "的|de5",
+            "画面|hua4 mian4"
+          ],
+          "spoken": "ran2 er2 , shi4 qing5/zai4/zhe4 ge5/xing1 qi1/you3/le5/bian4 hua4 : liu2/xian1 sheng5/dian4/wai4/xin1/zhuang1/de5/she4 xiang4 tou2/pai1/xia4/le5/nan2 zi3/tou1/qian2/de5/hua4 mian4 .",
+          "de": "Diese Woche aber wendete sich das Blatt: Die neue Kamera an Herrn Lius Laden hatte aufgenommen, wie der Mann das Geld stahl.",
+          "lit": "Jedoch hat sich die Sache diese Woche verändert: Die außen an Herrn Lius Laden neu angebrachte Kamera hat das Bild aufgenommen, wie der Mann Geld stiehlt."
+        },
+        {
+          "id": "h6-st47-09",
+          "zh": "星期五上午，男子又来到包子店。刘先生一边打电话报警，一边在后面跟踪他。",
+          "words": [
+            "星期|xing1 qi1",
+            "五|wu3",
+            "上午|shang4 wu3",
+            "男子|nan2 zi3",
+            "又|you4",
+            "来|lai2",
+            "到|dao4",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "刘|liu2",
+            "先生|xian1 sheng5",
+            "一边|yi4 bian1",
+            "打电话|da3 dian4 hua4",
+            "报警|bao4 jing3",
+            "一边|yi4 bian1",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "跟踪|gen1 zong1",
+            "他|ta1"
+          ],
+          "spoken": "xing1 qi1/wu3/shang4 wu3 , nan2 zi3/you4/lai2/dao4/bao1 zi5/dian4 . liu2/xian1 sheng5/yi4 bian1/da3 dian4 hua4/bao4 jing3 , yi4 bian1/zai4/hou4 mian5/gen1 zong1/ta1 .",
+          "de": "Am Freitagvormittag kam der Mann wieder zum Baozi-Laden. Herr Liu rief die Polizei an und folgte ihm dabei.",
+          "lit": "Freitagvormittag kam der Mann wieder zum Baozi-Laden. Herr Liu rief einerseits die Polizei an und folgte ihm andererseits von hinten."
+        },
+        {
+          "id": "h6-st47-10",
+          "zh": "男子发现有人跟踪，就开始逃跑，在路口被一名骑电动车的公安拦了下来。",
+          "words": [
+            "男子|nan2 zi3",
+            "发现|fa1 xian4",
+            "有|you3",
+            "人|ren2",
+            "跟踪|gen1 zong1",
+            "就|jiu4",
+            "开始|kai1 shi3",
+            "逃跑|tao2 pao3",
+            "在|zai4",
+            "路口|lu4 kou3",
+            "被|bei4",
+            "一|yi1",
+            "名|ming2",
+            "骑|qi2",
+            "电动车|dian4 dong4 che1",
+            "的|de5",
+            "公安|gong1 an1",
+            "拦|lan2",
+            "了|le5",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "nan2 zi3/fa1 xian4/you3/ren2/gen1 zong1 , jiu4/kai1 shi3/tao2 pao3 , zai4/lu4 kou3/bei4/yi4/ming2/qi2/dian4 dong4 che1/de5/gong1 an1/lan2/le5/xia4 lai5 .",
+          "de": "Als der Mann merkte, dass ihm jemand folgte, rannte er los und wurde an der Kreuzung von einem Polizisten auf einem E-Roller angehalten.",
+          "lit": "Der Mann bemerkte, dass jemand ihm folgt, fing an zu fliehen und wurde an der Kreuzung von einem Polizisten, der E-Roller fuhr, aufgehalten."
+        },
+        {
+          "id": "h6-st47-11",
+          "para": true,
+          "zh": "依据有关法规，两年内偷三次以上就不只是罚款，这名男子将由法官决定怎么处罚。",
+          "words": [
+            "依据|yi1 ju4",
+            "有关|you3 guan1",
+            "法规|fa3 gui1",
+            "两|liang3",
+            "年|nian2",
+            "内|nei4",
+            "偷|tou1",
+            "三|san1",
+            "次|ci4",
+            "以上|yi3 shang4",
+            "就|jiu4",
+            "不|bu4",
+            "只是|zhi3 shi4",
+            "罚款|fa2 kuan3",
+            "这|zhe4",
+            "名|ming2",
+            "男子|nan2 zi3",
+            "将|jiang1",
+            "由|you2",
+            "法官|fa3 guan1",
+            "决定|jue2 ding4",
+            "怎么|zen3 me5",
+            "处罚|chu3 fa2"
+          ],
+          "spoken": "yi1 ju4/you3 guan1/fa3 gui1 , liang3/nian2/nei4/tou1/san1/ci4/yi3 shang4/jiu4/bu4/zhi3 shi4/fa2 kuan3 , zhe4/ming2/nan2 zi3/jiang1/you2/fa3 guan1/jue2 ding4/zen3 me5/chu3 fa2 .",
+          "de": "Nach den geltenden Vorschriften bleibt es bei drei und mehr Diebstählen in zwei Jahren nicht bei einem Bußgeld; über seine Strafe wird ein Richter entscheiden.",
+          "lit": "Gemäß den betreffenden Vorschriften ist es bei dreimal oder mehr Stehlen innerhalb von zwei Jahren nicht nur eine Geldstrafe, über diesen Mann wird ein Richter entscheiden, wie er bestraft wird."
+        },
+        {
+          "id": "h6-st47-12",
+          "zh": "偷走的钱，他也要全部赔偿给各家小店。",
+          "words": [
+            "偷|tou1",
+            "走|zou3",
+            "的|de5",
+            "钱|qian2",
+            "他|ta1",
+            "也|ye3",
+            "要|yao4",
+            "全部|quan2 bu4",
+            "赔偿|pei2 chang2",
+            "给|gei3",
+            "各|ge4",
+            "家|jia1",
+            "小|xiao3",
+            "店|dian4"
+          ],
+          "spoken": "tou1/zou3/de5/qian2 , ta1/ye3/yao4/quan2 bu4/pei2 chang2/gei3/ge4/jia1/xiao3/dian4 .",
+          "de": "Das gestohlene Geld muss er den Läden vollständig ersetzen.",
+          "lit": "Das weggestohlene Geld muss er auch vollständig jedem der kleinen Läden ersetzen."
+        },
+        {
+          "id": "h6-st47-13",
+          "para": true,
+          "zh": "对于开小店的人，公安提醒：现金不要放在顾客能碰到的地方，最好每天及时存进银行。",
+          "words": [
+            "对于|dui4 yu2",
+            "开|kai1",
+            "小|xiao3",
+            "店|dian4",
+            "的|de5",
+            "人|ren2",
+            "公安|gong1 an1",
+            "提醒|ti2 xing3",
+            "现金|xian4 jin1",
+            "不要|bu2 yao4",
+            "放|fang4",
+            "在|zai4",
+            "顾客|gu4 ke4",
+            "能|neng2",
+            "碰|peng4",
+            "到|dao4",
+            "的|de5",
+            "地方|di4 fang5",
+            "最好|zui4 hao3",
+            "每|mei3",
+            "天|tian1",
+            "及时|ji2 shi2",
+            "存|cun2",
+            "进|jin4",
+            "银行|yin2 hang2"
+          ],
+          "spoken": "dui4 yu2/kai1/xiao3/dian4/de5/ren2 , gong1 an1/ti2 xing3 : xian4 jin1/bu2 yao4/fang4/zai4/gu4 ke4/neng2/peng4/dao4/de5/di4 fang5 , zui4 hao2/mei3/tian1/ji2 shi2/cun2/jin4/yin2 hang2 .",
+          "de": "Inhabern kleiner Läden rät die Polizei: Bargeld nicht dort aufbewahren, wo Kunden hinlangen können, und am besten täglich zur Bank bringen.",
+          "lit": "Für Leute, die kleine Läden führen, erinnert die Polizei: Bargeld nicht an einen Ort legen, den Kunden berühren können, am besten jeden Tag rechtzeitig auf die Bank einzahlen."
+        },
+        {
+          "id": "h6-st47-14",
+          "zh": "此外，有的骗子付钱的时候只拿出一张假照片，老板一忙就容易上当。",
+          "words": [
+            "此外|ci3 wai4",
+            "有的|you3 de5",
+            "骗子|pian4 zi5",
+            "付|fu4",
+            "钱|qian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "只|zhi3",
+            "拿|na2",
+            "出|chu1",
+            "一|yi1",
+            "张|zhang1",
+            "假|jia3",
+            "照片|zhao4 pian4",
+            "老板|lao3 ban3",
+            "一|yi1",
+            "忙|mang2",
+            "就|jiu4",
+            "容易|rong2 yi4",
+            "上当|shang4 dang4"
+          ],
+          "spoken": "ci3 wai4 , you3 de5/pian4 zi5/fu4/qian2/de5/shi2 hou5/zhi3/na2/chu1/yi4/zhang1/jia3/zhao4 pian4 , lao2 ban3/yi4/mang2/jiu4/rong2 yi4/shang4 dang4 .",
+          "de": "Außerdem zeigen manche Betrüger beim Bezahlen nur ein gefälschtes Bild vor; wer gerade viel zu tun hat, fällt leicht darauf herein.",
+          "lit": "Außerdem holen manche Betrüger beim Bezahlen nur ein falsches Foto heraus, sobald der Chef beschäftigt ist, fällt er leicht herein."
+        },
+        {
+          "id": "h6-st47-15",
+          "zh": "因此，收钱以后一定要看清楚，钱是不是真的到了。",
+          "words": [
+            "因此|yin1 ci3",
+            "收|shou1",
+            "钱|qian2",
+            "以后|yi3 hou4",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "看|kan4",
+            "清楚|qing1 chu5",
+            "钱|qian2",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "yin1 ci3 , shou1/qian2/yi3 hou4/yi2 ding4/yao4/kan4/qing1 chu5 , qian2/shi4/bu5/shi4/zhen1/de5/dao4/le5 .",
+          "de": "Deshalb sollte man nach dem Kassieren immer genau nachsehen, ob das Geld wirklich angekommen ist.",
+          "lit": "Deshalb muss man nach dem Geld-Einnehmen unbedingt genau hinsehen, ob das Geld wirklich angekommen ist."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was für Geld ist in den Läden verschwunden?",
+          "options": [
+            "Bargeld, das neben der Fensterbank lag.",
+            "Geld von den Handys der Kunden.",
+            "Geld aus einer Bank in der Straße."
+          ],
+          "answer": 0,
+          "at": "h6-st47-02"
+        },
+        {
+          "q": "In wie vielen Läden hat der Mann gestohlen?",
+          "options": [
+            "In sechs.",
+            "In drei.",
+            "In acht."
+          ],
+          "answer": 0,
+          "at": "h6-st47-04"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st47-04",
+          "at": "h6-st47-05",
+          "q": {
+            "id": "h6-st47-q1",
+            "zh": "这名男子为什么偷钱？",
+            "words": [
+              "这|zhe4",
+              "名|ming2",
+              "男子|nan2 zi3",
+              "为什么|wei4 shen2 me5",
+              "偷|tou1",
+              "钱|qian2"
+            ],
+            "spoken": "zhe4/ming2/nan2 zi3/wei4 shen2 me5/tou1/qian2 ?",
+            "de": "Warum hat der Mann gestohlen?"
+          },
+          "options": [
+            {
+              "id": "h6-st47-q1a",
+              "zh": "他失业以后欠了不少钱。",
+              "words": [
+                "他|ta1",
+                "失业|shi1 ye4",
+                "以后|yi3 hou4",
+                "欠|qian4",
+                "了|le5",
+                "不|bu4",
+                "少|shao3",
+                "钱|qian2"
+              ],
+              "spoken": "ta1/shi1 ye4/yi3 hou4/qian4/le5/bu4/shao3/qian2 .",
+              "de": "Er hatte nach dem Verlust seiner Arbeit viele Schulden."
+            },
+            {
+              "id": "h6-st47-q1b",
+              "zh": "他想开一家包子店。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "开|kai1",
+                "一|yi1",
+                "家|jia1",
+                "包子|bao1 zi5",
+                "店|dian4"
+              ],
+              "spoken": "ta1/xiang3/kai1/yi4/jia1/bao1 zi5/dian4 .",
+              "de": "Er wollte einen Baozi-Laden eröffnen."
+            },
+            {
+              "id": "h6-st47-q1c",
+              "zh": "他觉得偷钱很有意思。",
+              "words": [
+                "他|ta1",
+                "觉得|jue2 de5",
+                "偷|tou1",
+                "钱|qian2",
+                "很|hen3",
+                "有意思|you3 yi4 si5"
+              ],
+              "spoken": "ta1/jue2 de5/tou1/qian2/hen2/you3 yi4 si5 .",
+              "de": "Er fand Stehlen spannend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st47-07",
+          "gap": 7,
+          "wrong": [
+            "财产|cai2 chan3",
+            "惩罚|cheng2 fa2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-st47-06",
+          "at": "h6-st47-07",
+          "q": {
+            "id": "h6-st47-q2",
+            "zh": "刘先生现在为什么后悔？",
+            "words": [
+              "刘|liu2",
+              "先生|xian1 sheng5",
+              "现在|xian4 zai4",
+              "为什么|wei4 shen2 me5",
+              "后悔|hou4 hui3"
+            ],
+            "spoken": "liu2/xian1 sheng5/xian4 zai4/wei4 shen2 me5/hou4 hui3 ?",
+            "de": "Was bereut Herr Liu heute?"
+          },
+          "options": [
+            {
+              "id": "h6-st47-q2a",
+              "zh": "他怀疑过店里的员工。",
+              "words": [
+                "他|ta1",
+                "怀疑|huai2 yi2",
+                "过|guo4",
+                "店|dian4",
+                "里|li3",
+                "的|de5",
+                "员工|yuan2 gong1"
+              ],
+              "spoken": "ta1/huai2 yi2/guo4/dian4/li5/de5/yuan2 gong1 .",
+              "de": "Dass er eine Mitarbeiterin verdächtigt hat."
+            },
+            {
+              "id": "h6-st47-q2b",
+              "zh": "他没有早一点儿报警。",
+              "words": [
+                "他|ta1",
+                "没有|mei2 you3",
+                "早|zao3",
+                "一点儿|yi4 dian3 r5",
+                "报警|bao4 jing3"
+              ],
+              "spoken": "ta1/mei2 you2/zao3/yi4 dian3 r5/bao4 jing3 .",
+              "de": "Dass er die Polizei nicht früher gerufen hat."
+            },
+            {
+              "id": "h6-st47-q2c",
+              "zh": "他在店外装了摄像头。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "店|dian4",
+                "外|wai4",
+                "装|zhuang1",
+                "了|le5",
+                "摄像头|she4 xiang4 tou2"
+              ],
+              "spoken": "ta1/zai4/dian4/wai4/zhuang1/le5/she4 xiang4 tou2 .",
+              "de": "Dass er eine Kamera angebracht hat."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat die Kamera aufgenommen?",
+          "options": [
+            "Wie der Mann das Geld stahl.",
+            "Wie Herr Liu Baozi verkaufte.",
+            "Wie der Polizist den Mann festnahm."
+          ],
+          "answer": 0,
+          "at": "h6-st47-08"
+        },
+        {
+          "q": "Wie wurde der Mann gefasst?",
+          "options": [
+            "Ein Polizist auf einem E-Roller hielt ihn an der Kreuzung auf.",
+            "Herr Liu hielt ihn im Laden fest.",
+            "Er ging selbst zur Polizei."
+          ],
+          "answer": 0,
+          "at": "h6-st47-10"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st47-11",
+          "at": "h6-st47-12",
+          "q": {
+            "id": "h6-st47-q3",
+            "zh": "这名男子会受到什么处罚？",
+            "words": [
+              "这|zhe4",
+              "名|ming2",
+              "男子|nan2 zi3",
+              "会|hui4",
+              "受到|shou4 dao4",
+              "什么|shen2 me5",
+              "处罚|chu3 fa2"
+            ],
+            "spoken": "zhe4/ming2/nan2 zi3/hui4/shou4 dao4/shen2 me5/chu3 fa2 ?",
+            "de": "Welche Strafe erwartet den Mann?"
+          },
+          "options": [
+            {
+              "id": "h6-st47-q3a",
+              "zh": "由法官决定，他还要赔偿偷走的钱。",
+              "words": [
+                "由|you2",
+                "法官|fa3 guan1",
+                "决定|jue2 ding4",
+                "他|ta1",
+                "还|hai2",
+                "要|yao4",
+                "赔偿|pei2 chang2",
+                "偷|tou1",
+                "走|zou3",
+                "的|de5",
+                "钱|qian2"
+              ],
+              "spoken": "you2/fa3 guan1/jue2 ding4 , ta1/hai2/yao4/pei2 chang2/tou1/zou3/de5/qian2 .",
+              "de": "Ein Richter entscheidet, und er muss das Geld ersetzen."
+            },
+            {
+              "id": "h6-st47-q3b",
+              "zh": "罚款就完了。",
+              "words": [
+                "罚款|fa2 kuan3",
+                "就|jiu4",
+                "完|wan2",
+                "了|le5"
+              ],
+              "spoken": "fa2 kuan3/jiu4/wan2/le5 .",
+              "de": "Mit einem Bußgeld ist es erledigt."
+            },
+            {
+              "id": "h6-st47-q3c",
+              "zh": "什么处罚也没有。",
+              "words": [
+                "什么|shen2 me5",
+                "处罚|chu3 fa2",
+                "也|ye3",
+                "没有|mei2 you3"
+              ],
+              "spoken": "shen2 me5/chu3 fa2/ye3/mei2 you3 .",
+              "de": "Gar keine Strafe."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was rät die Polizei mit dem Bargeld?",
+          "options": [
+            "Es täglich zur Bank bringen und nicht in Reichweite der Kunden lassen.",
+            "Nur noch Bargeld annehmen.",
+            "Es zu Hause aufbewahren."
+          ],
+          "answer": 0,
+          "at": "h6-st47-13"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st47-13",
+          "at": "h6-st47-15",
+          "q": {
+            "id": "h6-st47-q4",
+            "zh": "骗子怎么让老板上当？",
+            "words": [
+              "骗子|pian4 zi5",
+              "怎么|zen3 me5",
+              "让|rang4",
+              "老板|lao3 ban3",
+              "上当|shang4 dang4"
+            ],
+            "spoken": "pian4 zi5/zen3 me5/rang4/lao2 ban3/shang4 dang4 ?",
+            "de": "Wie legen Betrüger die Ladeninhaber herein?"
+          },
+          "options": [
+            {
+              "id": "h6-st47-q4a",
+              "zh": "付钱的时候拿出一张假照片。",
+              "words": [
+                "付|fu4",
+                "钱|qian2",
+                "的|de5",
+                "时候|shi2 hou5",
+                "拿|na2",
+                "出|chu1",
+                "一|yi1",
+                "张|zhang1",
+                "假|jia3",
+                "照片|zhao4 pian4"
+              ],
+              "spoken": "fu4/qian2/de5/shi2 hou5/na2/chu1/yi4/zhang1/jia3/zhao4 pian4 .",
+              "de": "Sie zeigen beim Bezahlen ein gefälschtes Bild."
+            },
+            {
+              "id": "h6-st47-q4b",
+              "zh": "说自己是公安。",
+              "words": [
+                "说|shuo1",
+                "自己|zi4 ji3",
+                "是|shi4",
+                "公安|gong1 an1"
+              ],
+              "spoken": "shuo1/zi4 ji3/shi4/gong1 an1 .",
+              "de": "Sie geben sich als Polizei aus."
+            },
+            {
+              "id": "h6-st47-q4c",
+              "zh": "买东西的时候不说话。",
+              "words": [
+                "买|mai3",
+                "东西|dong1 xi5",
+                "的|de5",
+                "时候|shi2 hou5",
+                "不|bu4",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "mai3/dong1 xi5/de5/shi2 hou5/bu4/shuo1 hua4 .",
+              "de": "Sie sagen beim Kaufen nichts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "线索|xian4 suo3",
+            "跟踪|gen1 zong1",
+            "逃跑|tao2 pao3",
+            "赔偿|pei2 chang2"
           ]
         }
       ],

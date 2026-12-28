@@ -13261,6 +13261,1295 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv11",
+      "title": "Hast du das Video angesehen?",
+      "scene": "Mittwochabend im Laden. Haoran sieht schlecht aus, und Xiao Zhou ist nicht da.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "ma": {
+          "name": "马师傅",
+          "de": "Meister Ma",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv11-01",
+          "who": "haoran",
+          "zh": "丽娜，你来了。要几个包子？今天只有菜的了。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "来|lai2",
+            "了|le5",
+            "要|yao4",
+            "几|ji3",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "今天|jin1 tian1",
+            "只有|zhi3 you3",
+            "菜|cai4",
+            "的|de5",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , ni3/lai2/le5 . yao4/ji3/ge5/bao1 zi5 ? jin1 tian1/zhi2 you3/cai4/de5/le5 .",
+          "de": "Lena, du bist da. Wie viele Baozi? Heute gibt es nur noch die mit Gemüse.",
+          "lit": "Lena, du bist gekommen. Wie viele Baozi willst du? Heute gibt es nur noch Gemüse-Baozi."
+        },
+        {
+          "id": "h6-cv11-02",
+          "who": "lena",
+          "zh": "两个就行。你怎么了？脸色这么难看，出什么事了？",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "就|jiu4",
+            "行|xing2",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "了|le5",
+            "脸色|lian3 se4",
+            "这么|zhe4 me5",
+            "难看|nan2 kan4",
+            "出|chu1",
+            "什么|shen2 me5",
+            "事|shi4",
+            "了|le5"
+          ],
+          "spoken": "liang3/ge5/jiu4/xing2 . ni2/zen3 me5/le5 ? lian3 se4/zhe4 me5/nan2 kan4 , chu1/shen2 me5/shi4/le5 ?",
+          "de": "Zwei reichen. Was ist los mit dir? Du siehst so schlecht aus, ist etwas passiert?",
+          "lit": "Zwei sind genug. Was ist mit dir? Deine Gesichtsfarbe ist so schlecht, was ist passiert?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "四个肉的，快一点儿！",
+                "words": [
+                  "四|si4",
+                  "个|ge4",
+                  "肉|rou4",
+                  "的|de5",
+                  "快|kuai4",
+                  "一点儿|yi4 dian3 r5"
+                ],
+                "spoken": "si4/ge5/rou4/de5 , kuai4/yi4 dian3 r5 !",
+                "de": "Vier mit Fleisch, aber schnell!",
+                "why": "Es gibt nur noch Gemüse-Baozi, und Lena merkt, dass etwas nicht stimmt."
+              },
+              {
+                "zh": "你今天看起来真高兴！",
+                "words": [
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "看|kan4",
+                  "起来|qi3 lai2",
+                  "真|zhen1",
+                  "高兴|gao1 xing4"
+                ],
+                "spoken": "ni3/jin1 tian1/kan4/qi3 lai5/zhen1/gao1 xing4 !",
+                "de": "Du siehst heute aber fröhlich aus!",
+                "why": "Haoran sieht ganz und gar nicht fröhlich aus."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-03",
+          "who": "haoran",
+          "zh": "店里又丢钱了，已经是第三次了。昨天晚上少了五百多。",
+          "words": [
+            "店|dian4",
+            "里|li3",
+            "又|you4",
+            "丢|diu1",
+            "钱|qian2",
+            "了|le5",
+            "已经|yi3 jing1",
+            "是|shi4",
+            "第|di4",
+            "三|san1",
+            "次|ci4",
+            "了|le5",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "少|shao3",
+            "了|le5",
+            "五|wu3",
+            "百|bai3",
+            "多|duo1"
+          ],
+          "spoken": "dian4/li5/you4/diu1/qian2/le5 , yi3 jing1/shi4/di4/san1/ci4/le5 . zuo2 tian1/wan3 shang5/shao3/le5/wu2/bai3/duo1 .",
+          "de": "Im Laden fehlt schon wieder Geld, zum dritten Mal. Gestern Abend waren es über fünfhundert zu wenig.",
+          "lit": "Im Laden ist wieder Geld verloren gegangen, es ist schon das dritte Mal. Gestern Abend fehlten über fünfhundert."
+        },
+        {
+          "id": "h6-cv11-04",
+          "who": "lena",
+          "zh": "第三次？你报警了吗？",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "次|ci4",
+            "你|ni3",
+            "报警|bao4 jing3",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "di4/san1/ci4 ? ni3/bao4 jing3/le5/ma5 ?",
+          "de": "Zum dritten Mal? Hast du die Polizei gerufen?",
+          "lit": "Das dritte Mal? Hast du die Polizei gerufen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "五百块不多，别管了。",
+                "words": [
+                  "五|wu3",
+                  "百|bai3",
+                  "块|kuai4",
+                  "不|bu4",
+                  "多|duo1",
+                  "别|bie2",
+                  "管|guan3",
+                  "了|le5"
+                ],
+                "spoken": "wu2/bai3/kuai4/bu4/duo1 , bie2/guan3/le5 .",
+                "de": "Fünfhundert Yuan sind nicht viel, lass es gut sein.",
+                "why": "Für einen kleinen Laden ist das viel, und es ist schon das dritte Mal."
+              },
+              {
+                "zh": "那你以后别卖包子了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "以后|yi3 hou4",
+                  "别|bie2",
+                  "卖|mai4",
+                  "包子|bao1 zi5",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni2/yi3 hou4/bie2/mai4/bao1 zi5/le5 .",
+                "de": "Dann verkauf eben keine Baozi mehr.",
+                "why": "Das löst nichts; Lena will wissen, was Haoran unternommen hat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-05",
+          "who": "haoran",
+          "zh": "还没有。门锁好好的，盒子上也没有任何痕迹。我觉得是店里的人。",
+          "words": [
+            "还|hai2",
+            "没有|mei2 you3",
+            "门|men2",
+            "锁|suo3",
+            "好好|hao3 hao3",
+            "的|de5",
+            "盒子|he2 zi5",
+            "上|shang4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "任何|ren4 he2",
+            "痕迹|hen2 ji4",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "是|shi4",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "hai2/mei2 you3 . men2/suo2/hao2 hao3/de5 , he2 zi5/shang4/ye3/mei2 you3/ren4 he2/hen2 ji4 . wo3/jue2 de5/shi4/dian4/li5/de5/ren2 .",
+          "de": "Noch nicht. Das Schloss ist heil, auch an der Kiste ist keine Spur. Ich glaube, es ist jemand aus dem Laden.",
+          "lit": "Noch nicht. Das Türschloss ist ganz in Ordnung, auch an der Kiste gibt es keinerlei Spuren. Ich finde, es ist jemand aus dem Laden."
+        },
+        {
+          "id": "h6-cv11-06",
+          "who": "lena",
+          "zh": "店里的人？你说的不会是小周吧？",
+          "words": [
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "不|bu4",
+            "会|hui4",
+            "是|shi4",
+            "小|xiao3",
+            "周|zhou1",
+            "吧|ba5"
+          ],
+          "spoken": "dian4/li5/de5/ren2 ? ni3/shuo1/de5/bu2/hui4/shi4/xiao3/zhou1/ba5 ?",
+          "de": "Jemand aus dem Laden? Du meinst doch nicht etwa Xiao Zhou?",
+          "lit": "Jemand aus dem Laden? Den du meinst, das wird doch nicht Xiao Zhou sein?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那一定是马师傅！",
+                "words": [
+                  "那|na4",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "马|ma3",
+                  "师傅|shi1 fu5"
+                ],
+                "spoken": "na4/yi2 ding4/shi4/ma3/shi1 fu5 !",
+                "de": "Dann war es bestimmt Meister Ma!",
+                "why": "Lena verdächtigt niemanden einfach so."
+              },
+              {
+                "zh": "那你明天就让她走吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "让|rang4",
+                  "她|ta1",
+                  "走|zou3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/ming2 tian1/jiu4/rang4/ta1/zou3/ba5 .",
+                "de": "Dann schick sie morgen einfach weg.",
+                "why": "Lena würde niemanden ohne Beweise wegschicken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-07",
+          "who": "haoran",
+          "zh": "丢钱的那三天早上我都不在，窗台前面只有小周在。",
+          "words": [
+            "丢|diu1",
+            "钱|qian2",
+            "的|de5",
+            "那|na4",
+            "三|san1",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "我|wo3",
+            "都|dou1",
+            "不|bu4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "前面|qian2 mian4",
+            "只有|zhi3 you3",
+            "小|xiao3",
+            "周|zhou1",
+            "在|zai4"
+          ],
+          "spoken": "diu1/qian2/de5/na4/san1/tian1/zao3 shang5/wo3/dou1/bu2/zai4 , chuang1 tai2/qian2 mian5/zhi2 you2/xiao3/zhou1/zai4 .",
+          "de": "An den drei Tagen, an denen Geld fehlte, war ich morgens nicht da; an der Fensterbank war nur Xiao Zhou.",
+          "lit": "An den Morgen der drei Tage, an denen Geld verloren ging, war ich nie da, vor der Fensterbank war nur Xiao Zhou da."
+        },
+        {
+          "id": "h6-cv11-08",
+          "who": "lena",
+          "zh": "那你问她了吗？她怎么说？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "问|wen4",
+            "她|ta1",
+            "了|le5",
+            "吗|ma5",
+            "她|ta1",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "na4/ni3/wen4/ta1/le5/ma5 ? ta1/zen3 me5/shuo1 ?",
+          "de": "Und, hast du sie gefragt? Was sagt sie?",
+          "lit": "Hast du sie dann gefragt? Wie sagt sie?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那一定是她了，没有别的可能。",
+                "words": [
+                  "那|na4",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "她|ta1",
+                  "了|le5",
+                  "没有|mei2 you3",
+                  "别的|bie2 de5",
+                  "可能|ke3 neng2"
+                ],
+                "spoken": "na4/yi2 ding4/shi4/ta1/le5 , mei2 you3/bie2 de5/ke3 neng2 .",
+                "de": "Dann war sie es, es gibt keine andere Möglichkeit.",
+                "why": "Lena zieht keine Schlüsse, sie fragt erst nach."
+              },
+              {
+                "zh": "那你自己早上也别来了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "自己|zi4 ji3",
+                  "早上|zao3 shang5",
+                  "也|ye3",
+                  "别|bie2",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/zi4 ji2/zao3 shang5/ye3/bie2/lai2/le5 .",
+                "de": "Dann komm morgens selbst auch nicht mehr.",
+                "why": "Das ergibt keinen Sinn; Lena will wissen, was Xiao Zhou sagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-09",
+          "who": "haoran",
+          "zh": "今天早上问了。她说，钱丢了，怎么怪到她头上来了？她觉得我已经认定她是小偷儿了。",
+          "words": [
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "问|wen4",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "钱|qian2",
+            "丢|diu1",
+            "了|le5",
+            "怎么|zen3 me5",
+            "怪|guai4",
+            "到|dao4",
+            "她|ta1",
+            "头|tou2",
+            "上来|shang4 lai2",
+            "了|le5",
+            "她|ta1",
+            "觉得|jue2 de5",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "认定|ren4 ding4",
+            "她|ta1",
+            "是|shi4",
+            "小偷儿|xiao3 tou1 r5",
+            "了|le5"
+          ],
+          "spoken": "jin1 tian1/zao3 shang5/wen4/le5 . ta1/shuo1 , qian2/diu1/le5 , zen3 me5/guai4/dao4/ta1/tou2/shang4 lai5/le5 ? ta1/jue2 de5/wo2/yi3 jing1/ren4 ding4/ta1/shi4/xiao3 tou1 r5/le5 .",
+          "de": "Heute Morgen. Sie hat gesagt: Das Geld ist weg, und wieso soll ausgerechnet sie schuld sein? Sie meint, für mich stehe schon fest, dass sie die Diebin ist.",
+          "lit": "Heute Morgen habe ich gefragt. Sie sagt: Das Geld ist verloren, wieso wird es auf ihren Kopf geschoben? Sie findet, ich habe schon festgelegt, dass sie die Diebin ist."
+        },
+        {
+          "id": "h6-cv11-10",
+          "who": "ma",
+          "zh": "她当场就哭了，拿起包就走了，说不在这儿干了。她在这儿干了一年，从来没少过一分钱。",
+          "words": [
+            "她|ta1",
+            "当场|dang1 chang3",
+            "就|jiu4",
+            "哭|ku1",
+            "了|le5",
+            "拿|na2",
+            "起|qi3",
+            "包|bao1",
+            "就|jiu4",
+            "走|zou3",
+            "了|le5",
+            "说|shuo1",
+            "不|bu4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "干|gan4",
+            "了|le5",
+            "她|ta1",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "干|gan4",
+            "了|le5",
+            "一|yi1",
+            "年|nian2",
+            "从来|cong2 lai2",
+            "没|mei2",
+            "少|shao3",
+            "过|guo4",
+            "一|yi1",
+            "分|fen1",
+            "钱|qian2"
+          ],
+          "spoken": "ta1/dang1 chang3/jiu4/ku1/le5 , na2/qi3/bao1/jiu4/zou3/le5 , shuo1/bu2/zai4/zhe4 r5/gan4/le5 . ta1/zai4/zhe4 r5/gan4/le5/yi4/nian2 , cong2 lai2/mei2/shao3/guo4/yi4/fen1/qian2 .",
+          "de": "Sie hat auf der Stelle geweint, ihre Tasche genommen und ist gegangen; sie will hier nicht mehr arbeiten. Ein Jahr lang hat bei ihr nie auch nur ein Fen gefehlt.",
+          "lit": "Sie hat auf der Stelle geweint, die Tasche genommen und ist gegangen, sagt, sie arbeitet nicht mehr hier. Sie hat hier ein Jahr gearbeitet, nie hat ein Fen gefehlt."
+        },
+        {
+          "id": "h6-cv11-11",
+          "who": "lena",
+          "zh": "浩然，你有证据吗？没有证据，不能随便怀疑别人。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "有|you3",
+            "证据|zheng4 ju4",
+            "吗|ma5",
+            "没有|mei2 you3",
+            "证据|zheng4 ju4",
+            "不|bu4",
+            "能|neng2",
+            "随便|sui2 bian4",
+            "怀疑|huai2 yi2",
+            "别人|bie2 ren2"
+          ],
+          "spoken": "hao4 ran2 , ni2/you3/zheng4 ju4/ma5 ? mei2 you3/zheng4 ju4 , bu4/neng2/sui2 bian4/huai2 yi2/bie2 ren2 .",
+          "de": "Haoran, hast du Beweise? Ohne Beweise darf man niemanden einfach verdächtigen.",
+          "lit": "Haoran, hast du Beweise? Ohne Beweise kann man andere nicht beliebig verdächtigen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她哭了，说明她心里有问题。",
+                "words": [
+                  "她|ta1",
+                  "哭|ku1",
+                  "了|le5",
+                  "说明|shuo1 ming2",
+                  "她|ta1",
+                  "心里|xin1 li3",
+                  "有|you3",
+                  "问题|wen4 ti2"
+                ],
+                "spoken": "ta1/ku1/le5 , shuo1 ming2/ta1/xin1 li2/you3/wen4 ti2 .",
+                "de": "Dass sie geweint hat, zeigt doch, dass sie etwas verbirgt.",
+                "why": "Weinen beweist nichts; Lena verlangt Beweise."
+              },
+              {
+                "zh": "马师傅说得对，你应该给她多发工资。",
+                "words": [
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "给|gei3",
+                  "她|ta1",
+                  "多|duo1",
+                  "发|fa1",
+                  "工资|gong1 zi1"
+                ],
+                "spoken": "ma3/shi1 fu5/shuo1/de5/dui4 , ni3/ying1 gai1/gei3/ta1/duo1/fa1/gong1 zi1 .",
+                "de": "Meister Ma hat recht, du solltest ihr mehr Lohn zahlen.",
+                "why": "Um den Lohn geht es gerade nicht; zuerst muss klar werden, was passiert ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-12",
+          "who": "haoran",
+          "zh": "我知道。可是我想来想去，也想不出别的可能。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "想|xiang3",
+            "来|lai2",
+            "想|xiang3",
+            "去|qu4",
+            "也|ye3",
+            "想|xiang3",
+            "不|bu4",
+            "出|chu1",
+            "别的|bie2 de5",
+            "可能|ke3 neng2"
+          ],
+          "spoken": "wo3/zhi1 dao4 . ke3 shi4/wo2/xiang3/lai2/xiang3/qu4 , ye2/xiang3/bu4/chu1/bie2 de5/ke3 neng2 .",
+          "de": "Ich weiß. Aber ich habe hin und her überlegt und komme auf keine andere Möglichkeit.",
+          "lit": "Ich weiß. Aber ich denke hin und denke her und kann mir keine andere Möglichkeit ausdenken."
+        },
+        {
+          "id": "h6-cv11-13",
+          "who": "lena",
+          "zh": "你想想，要是有人一直怀疑你偷东西，你心里会怎么样？",
+          "words": [
+            "你|ni3",
+            "想想|xiang3 xiang5",
+            "要是|yao4 shi5",
+            "有|you3",
+            "人|ren2",
+            "一直|yi4 zhi2",
+            "怀疑|huai2 yi2",
+            "你|ni3",
+            "偷|tou1",
+            "东西|dong1 xi5",
+            "你|ni3",
+            "心里|xin1 li3",
+            "会|hui4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ni2/xiang3 xiang5 , yao4 shi5/you3/ren2/yi4 zhi2/huai2 yi2/ni3/tou1/dong1 xi5 , ni3/xin1 li3/hui4/zen3 me5 yang4 ?",
+          "de": "Stell dir vor, jemand würde dich ständig verdächtigen, etwas zu stehlen. Wie würdest du dich fühlen?",
+          "lit": "Denk mal nach: Wenn jemand dich die ganze Zeit verdächtigt, Sachen zu stehlen, wie wäre dir zumute?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你想想，五百块能买多少包子。",
+                "words": [
+                  "你|ni3",
+                  "想想|xiang3 xiang5",
+                  "五|wu3",
+                  "百|bai3",
+                  "块|kuai4",
+                  "能|neng2",
+                  "买|mai3",
+                  "多少|duo1 shao5",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "ni2/xiang3 xiang5 , wu2/bai3/kuai4/neng2/mai3/duo1 shao5/bao1 zi5 .",
+                "de": "Denk mal nach, wie viele Baozi man für fünfhundert Yuan kaufen kann.",
+                "why": "Es geht Lena nicht ums Geld, sondern darum, wie sich Xiao Zhou fühlt."
+              },
+              {
+                "zh": "你别想了，早一点儿回家睡觉吧。",
+                "words": [
+                  "你|ni3",
+                  "别|bie2",
+                  "想|xiang3",
+                  "了|le5",
+                  "早|zao3",
+                  "一点儿|yi4 dian3 r5",
+                  "回|hui2",
+                  "家|jia1",
+                  "睡觉|shui4 jiao4",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/bie2/xiang3/le5 , zao3/yi4 dian3 r5/hui2/jia1/shui4 jiao4/ba5 .",
+                "de": "Hör auf zu grübeln und geh früh schlafen.",
+                "why": "Lena will, dass Haoran sich in Xiao Zhou hineinversetzt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-14",
+          "who": "haoran",
+          "zh": "我会很生气，也会很伤心。",
+          "words": [
+            "我|wo3",
+            "会|hui4",
+            "很|hen3",
+            "生气|sheng1 qi4",
+            "也|ye3",
+            "会|hui4",
+            "很|hen3",
+            "伤心|shang1 xin1"
+          ],
+          "spoken": "wo3/hui4/hen3/sheng1 qi4 , ye3/hui4/hen3/shang1 xin1 .",
+          "de": "Ich wäre sehr wütend und auch sehr traurig.",
+          "lit": "Ich würde sehr wütend und auch sehr traurig sein."
+        },
+        {
+          "id": "h6-cv11-15",
+          "who": "ma",
+          "zh": "小周是个老实孩子，这个我敢保证。浩然，你今天犯了一个大错。",
+          "words": [
+            "小|xiao3",
+            "周|zhou1",
+            "是|shi4",
+            "个|ge4",
+            "老实|lao3 shi5",
+            "孩子|hai2 zi5",
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "敢|gan3",
+            "保证|bao3 zheng4",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "犯|fan4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "错|cuo4"
+          ],
+          "spoken": "xiao3/zhou1/shi4/ge4/lao3 shi5/hai2 zi5 , zhe4 ge5/wo2/gan2/bao3 zheng4 . hao4 ran2 , ni3/jin1 tian1/fan4/le5/yi2/ge5/da4/cuo4 .",
+          "de": "Xiao Zhou ist ein ehrliches Mädchen, dafür lege ich die Hand ins Feuer. Haoran, heute hast du einen großen Fehler gemacht.",
+          "lit": "Xiao Zhou ist ein ehrliches Kind, das kann ich garantieren. Haoran, du hast heute einen großen Fehler begangen."
+        },
+        {
+          "id": "h6-cv11-16",
+          "who": "lena",
+          "zh": "对了，物业不是给你装了一个能拍视频的小东西吗？以前的视频你看过了吗？",
+          "words": [
+            "对|dui4",
+            "了|le5",
+            "物业|wu4 ye4",
+            "不|bu4",
+            "是|shi4",
+            "给|gei3",
+            "你|ni3",
+            "装|zhuang1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "能|neng2",
+            "拍|pai1",
+            "视频|shi4 pin2",
+            "的|de5",
+            "小东|xiao3 dong1",
+            "西|xi1",
+            "吗|ma5",
+            "以前|yi3 qian2",
+            "的|de5",
+            "视频|shi4 pin2",
+            "你|ni3",
+            "看|kan4",
+            "过|guo4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "dui4/le5 , wu4 ye4/bu2/shi4/gei2/ni3/zhuang1/le5/yi2/ge5/neng2/pai1/shi4 pin2/de5/xiao3 dong1/xi1/ma5 ? yi3 qian2/de5/shi4 pin2/ni3/kan4/guo4/le5/ma5 ?",
+          "de": "Moment mal, hat dir die Hausverwaltung nicht so ein kleines Gerät angebracht, das Videos aufnimmt? Hast du dir die alten Aufnahmen angesehen?",
+          "lit": "Richtig, hat die Hausverwaltung dir nicht ein kleines Ding angebracht, das Videos aufnehmen kann? Hast du die früheren Videos angesehen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你应该在门上多装几把锁。",
+                "words": [
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "在|zai4",
+                  "门|men2",
+                  "上|shang4",
+                  "多|duo1",
+                  "装|zhuang1",
+                  "几|ji3",
+                  "把|ba3",
+                  "锁|suo3"
+                ],
+                "spoken": "ni3/ying1 gai1/zai4/men2/shang5/duo1/zhuang1/ji2/ba2/suo3 .",
+                "de": "Du solltest mehr Schlösser an der Tür anbringen.",
+                "why": "Das Schloss ist heil; Lena denkt an die Videos."
+              },
+              {
+                "zh": "那个东西没用，把它拿下来吧。",
+                "words": [
+                  "那个|na4 ge5",
+                  "东西|dong1 xi5",
+                  "没|mei2",
+                  "用|yong4",
+                  "把|ba3",
+                  "它|ta1",
+                  "拿|na2",
+                  "下来|xia4 lai2",
+                  "吧|ba5"
+                ],
+                "spoken": "na4 ge5/dong1 xi5/mei2/yong4 , ba3/ta1/na2/xia4 lai5/ba5 .",
+                "de": "Das Ding nützt nichts, nimm es ab.",
+                "why": "Gerade das Gerät kann zeigen, was passiert ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-17",
+          "who": "haoran",
+          "zh": "我只会看现在的画面，以前的我找不到。",
+          "words": [
+            "我|wo3",
+            "只|zhi3",
+            "会|hui4",
+            "看|kan4",
+            "现在|xian4 zai4",
+            "的|de5",
+            "画面|hua4 mian4",
+            "以前|yi3 qian2",
+            "的|de5",
+            "我|wo3",
+            "找|zhao3",
+            "不|bu4",
+            "到|dao4"
+          ],
+          "spoken": "wo2/zhi3/hui4/kan4/xian4 zai4/de5/hua4 mian4 , yi3 qian2/de5/wo2/zhao3/bu2/dao4 .",
+          "de": "Ich kann nur das Livebild ansehen, die alten finde ich nicht.",
+          "lit": "Ich kann nur das jetzige Bild ansehen, die früheren finde ich nicht."
+        },
+        {
+          "id": "h6-cv11-18",
+          "who": "lena",
+          "zh": "你连视频都没看，就去问小周了？",
+          "words": [
+            "你|ni3",
+            "连|lian2",
+            "视频|shi4 pin2",
+            "都|dou1",
+            "没|mei2",
+            "看|kan4",
+            "就|jiu4",
+            "去|qu4",
+            "问|wen4",
+            "小|xiao3",
+            "周|zhou1",
+            "了|le5"
+          ],
+          "spoken": "ni3/lian2/shi4 pin2/dou1/mei2/kan4 , jiu4/qu4/wen4/xiao3/zhou1/le5 ?",
+          "de": "Du hast dir nicht einmal das Video angesehen und hast Xiao Zhou gefragt?",
+          "lit": "Du hast nicht einmal das Video angesehen und bist schon Xiao Zhou fragen gegangen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那就别看了，反正也看不到。",
+                "words": [
+                  "那|na4",
+                  "就|jiu4",
+                  "别|bie2",
+                  "看|kan4",
+                  "了|le5",
+                  "反正|fan3 zheng4",
+                  "也|ye3",
+                  "看|kan4",
+                  "不|bu4",
+                  "到|dao4"
+                ],
+                "spoken": "na4/jiu4/bie2/kan4/le5 , fan3 zheng4/ye3/kan4/bu2/dao4 .",
+                "de": "Dann lass es, man sieht ja sowieso nichts.",
+                "why": "Lena gibt nicht auf; vielleicht zeigt das Video, wer es war."
+              },
+              {
+                "zh": "你做得很对，先问人最快。",
+                "words": [
+                  "你|ni3",
+                  "做|zuo4",
+                  "得|de5",
+                  "很|hen3",
+                  "对|dui4",
+                  "先|xian1",
+                  "问|wen4",
+                  "人|ren2",
+                  "最|zui4",
+                  "快|kuai4"
+                ],
+                "spoken": "ni3/zuo4/de5/hen3/dui4 , xian1/wen4/ren2/zui4/kuai4 .",
+                "de": "Das hast du richtig gemacht, erst fragen geht am schnellsten.",
+                "why": "Lena findet, er hätte zuerst die Beweise ansehen müssen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-19",
+          "who": "haoran",
+          "zh": "我当时太着急了，什么都没想。",
+          "words": [
+            "我|wo3",
+            "当时|dang1 shi2",
+            "太|tai4",
+            "着急|zhao2 ji2",
+            "了|le5",
+            "什么|shen2 me5",
+            "都|dou1",
+            "没|mei2",
+            "想|xiang3"
+          ],
+          "spoken": "wo3/dang1 shi2/tai4/zhao2 ji2/le5 , shen2 me5/dou1/mei2/xiang3 .",
+          "de": "Ich war in dem Moment zu aufgeregt und habe gar nicht nachgedacht.",
+          "lit": "Ich war damals zu aufgeregt und habe an nichts gedacht."
+        },
+        {
+          "id": "h6-cv11-20",
+          "who": "lena",
+          "zh": "把手机给我。这种软件我用过，以前的视频一般都能找到。",
+          "words": [
+            "把|ba3",
+            "手机|shou3 ji1",
+            "给|gei3",
+            "我|wo3",
+            "这|zhe4",
+            "种|zhong3",
+            "软件|ruan3 jian4",
+            "我|wo3",
+            "用|yong4",
+            "过|guo4",
+            "以前|yi3 qian2",
+            "的|de5",
+            "视频|shi4 pin2",
+            "一般|yi4 ban1",
+            "都|dou1",
+            "能|neng2",
+            "找|zhao3",
+            "到|dao4"
+          ],
+          "spoken": "ba2/shou3 ji1/gei2/wo3 . zhe4/zhong2/ruan3 jian4/wo3/yong4/guo4 , yi3 qian2/de5/shi4 pin2/yi4 ban1/dou1/neng2/zhao3/dao4 .",
+          "de": "Gib mir dein Handy. Mit solchen Apps kenne ich mich aus; alte Aufnahmen findet man da normalerweise.",
+          "lit": "Gib mir das Handy. So eine Software habe ich benutzt, die früheren Videos kann man im Allgemeinen alle finden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "明天你再问小周一次吧。",
+                "words": [
+                  "明天|ming2 tian1",
+                  "你|ni3",
+                  "再|zai4",
+                  "问|wen4",
+                  "小|xiao3",
+                  "周|zhou1",
+                  "一|yi1",
+                  "次|ci4",
+                  "吧|ba5"
+                ],
+                "spoken": "ming2 tian1/ni3/zai4/wen4/xiao3/zhou1/yi2/ci4/ba5 .",
+                "de": "Frag Xiao Zhou morgen einfach noch einmal.",
+                "why": "Erst die Beweise ansehen, nicht Xiao Zhou noch einmal fragen."
+              },
+              {
+                "zh": "我也不会用，你找别人吧。",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "不|bu4",
+                  "会|hui4",
+                  "用|yong4",
+                  "你|ni3",
+                  "找|zhao3",
+                  "别人|bie2 ren2",
+                  "吧|ba5"
+                ],
+                "spoken": "wo2/ye3/bu2/hui4/yong4 , ni2/zhao3/bie2 ren2/ba5 .",
+                "de": "Ich kann das auch nicht, frag jemand anderen.",
+                "why": "Lena kennt sich mit solchen Apps aus und hilft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-21",
+          "who": "haoran",
+          "zh": "要是视频里的人不是她，我该怎么办？",
+          "words": [
+            "要是|yao4 shi5",
+            "视频|shi4 pin2",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "不|bu4",
+            "是|shi4",
+            "她|ta1",
+            "我|wo3",
+            "该|gai1",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "yao4 shi5/shi4 pin2/li3/de5/ren2/bu2/shi4/ta1 , wo3/gai1/zen3 me5 ban4 ?",
+          "de": "Und wenn es im Video nicht sie ist, was mache ich dann?",
+          "lit": "Wenn die Person im Video nicht sie ist, was soll ich tun?"
+        },
+        {
+          "id": "h6-cv11-22",
+          "who": "lena",
+          "zh": "那你就得马上去找她，好好跟她认错。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "就|jiu4",
+            "得|dei3",
+            "马上|ma3 shang4",
+            "去|qu4",
+            "找|zhao3",
+            "她|ta1",
+            "好好|hao3 hao3",
+            "跟|gen1",
+            "她|ta1",
+            "认错|ren4 cuo4"
+          ],
+          "spoken": "na4/ni3/jiu4/dei2/ma3 shang4/qu4/zhao3/ta1 , hao2 hao3/gen1/ta1/ren4 cuo4 .",
+          "de": "Dann musst du sie sofort aufsuchen und dich richtig bei ihr entschuldigen.",
+          "lit": "Dann musst du sofort zu ihr gehen und ihr ordentlich deinen Fehler eingestehen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那就当什么都没发生过。",
+                "words": [
+                  "那|na4",
+                  "就|jiu4",
+                  "当|dang4",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "没|mei2",
+                  "发生|fa1 sheng1",
+                  "过|guo4"
+                ],
+                "spoken": "na4/jiu4/dang4/shen2 me5/dou1/mei2/fa1 sheng1/guo4 .",
+                "de": "Dann tust du einfach so, als wäre nichts gewesen.",
+                "why": "Haoran muss sich entschuldigen."
+              },
+              {
+                "zh": "那你给她发一条消息就行了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "给|gei3",
+                  "她|ta1",
+                  "发|fa1",
+                  "一|yi1",
+                  "条|tiao2",
+                  "消息|xiao1 xi5",
+                  "就|jiu4",
+                  "行|xing2",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni2/gei3/ta1/fa1/yi4/tiao2/xiao1 xi5/jiu4/xing2/le5 .",
+                "de": "Dann schick ihr einfach eine Nachricht.",
+                "why": "Eine Nachricht hat er schon geschickt, ohne Antwort; er muss sich richtig entschuldigen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv11-23",
+          "who": "ma",
+          "zh": "包子我先给你们热一热，你们慢慢看。",
+          "words": [
+            "包子|bao1 zi5",
+            "我|wo3",
+            "先|xian1",
+            "给|gei3",
+            "你们|ni3 men5",
+            "热|re4",
+            "一|yi1",
+            "热|re4",
+            "你们|ni3 men5",
+            "慢|man4",
+            "慢|man4",
+            "看|kan4"
+          ],
+          "spoken": "bao1 zi5/wo3/xian1/gei2/ni3 men5/re4/yi2/re4 , ni3 men5/man4/man4/kan4 .",
+          "de": "Ich wärme euch erst mal die Baozi auf, schaut ihr in Ruhe.",
+          "lit": "Die Baozi wärme ich euch zuerst auf, ihr schaut langsam."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h6-cv11-01",
+          "at": "h6-cv11-03",
+          "q": {
+            "id": "h6-cv11-q1",
+            "zh": "店里一共丢了几次钱？",
+            "words": [
+              "店|dian4",
+              "里|li3",
+              "一共|yi2 gong4",
+              "丢|diu1",
+              "了|le5",
+              "几|ji3",
+              "次|ci4",
+              "钱|qian2"
+            ],
+            "spoken": "dian4/li5/yi2 gong4/diu1/le5/ji3/ci4/qian2 ?",
+            "de": "Wie oft hat im Laden schon Geld gefehlt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv11-q1a",
+              "zh": "三次。",
+              "words": [
+                "三|san1",
+                "次|ci4"
+              ],
+              "spoken": "san1/ci4 .",
+              "de": "Dreimal."
+            },
+            {
+              "id": "h6-cv11-q1b",
+              "zh": "一次。",
+              "words": [
+                "一|yi1",
+                "次|ci4"
+              ],
+              "spoken": "yi2/ci4 .",
+              "de": "Einmal."
+            },
+            {
+              "id": "h6-cv11-q1c",
+              "zh": "五次。",
+              "words": [
+                "五|wu3",
+                "次|ci4"
+              ],
+              "spoken": "wu3/ci4 .",
+              "de": "Fünfmal."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum verdächtigt Haoran Xiao Zhou?",
+          "options": [
+            "An allen drei Tagen war morgens nur sie an der Fensterbank.",
+            "Sie hat schon einmal Geld genommen.",
+            "Meister Ma hat sie dabei gesehen."
+          ],
+          "answer": 0,
+          "at": "h6-cv11-07"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv11-09",
+          "gap": 20,
+          "wrong": [
+            "欺骗|qi1 pian4",
+            "吓|xia4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv11-09",
+          "at": "h6-cv11-10",
+          "q": {
+            "id": "h6-cv11-q2",
+            "zh": "小周听了浩然的问题以后怎么样？",
+            "words": [
+              "小|xiao3",
+              "周|zhou1",
+              "听|ting1",
+              "了|le5",
+              "浩然|hao4 ran2",
+              "的|de5",
+              "问题|wen4 ti2",
+              "以后|yi3 hou4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "xiao3/zhou1/ting1/le5/hao4 ran2/de5/wen4 ti2/yi3 hou4/zen3 me5 yang4 ?",
+            "de": "Wie hat Xiao Zhou auf Haorans Frage reagiert?"
+          },
+          "options": [
+            {
+              "id": "h6-cv11-q2a",
+              "zh": "哭了，拿起包就走了。",
+              "words": [
+                "哭|ku1",
+                "了|le5",
+                "拿|na2",
+                "起|qi3",
+                "包|bao1",
+                "就|jiu4",
+                "走|zou3",
+                "了|le5"
+              ],
+              "spoken": "ku1/le5 , na2/qi3/bao1/jiu4/zou3/le5 .",
+              "de": "Sie hat geweint, ihre Tasche genommen und ist gegangen."
+            },
+            {
+              "id": "h6-cv11-q2b",
+              "zh": "笑了，说没关系。",
+              "words": [
+                "笑|xiao4",
+                "了|le5",
+                "说|shuo1",
+                "没关系|mei2 guan1 xi5"
+              ],
+              "spoken": "xiao4/le5 , shuo1/mei2 guan1 xi5 .",
+              "de": "Sie hat gelacht und gesagt, es mache nichts."
+            },
+            {
+              "id": "h6-cv11-q2c",
+              "zh": "把钱还给了浩然。",
+              "words": [
+                "把|ba3",
+                "钱|qian2",
+                "还|huan2",
+                "给|gei3",
+                "了|le5",
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "ba3/qian2/huan2/gei3/le5/hao4 ran2 .",
+              "de": "Sie hat Haoran das Geld zurückgegeben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll Haoran sich laut Lena vorstellen?",
+          "options": [
+            "Wie es wäre, selbst zu Unrecht verdächtigt zu werden.",
+            "Wie viel Geld er noch verlieren könnte.",
+            "Was die Polizei sagen würde."
+          ],
+          "answer": 0,
+          "at": "h6-cv11-13"
+        },
+        {
+          "type": "who",
+          "line": "h6-cv11-15"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv11-16",
+          "at": "h6-cv11-17",
+          "q": {
+            "id": "h6-cv11-q3",
+            "zh": "浩然为什么没看以前的视频？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "没|mei2",
+              "看|kan4",
+              "以前|yi3 qian2",
+              "的|de5",
+              "视频|shi4 pin2"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/mei2/kan4/yi3 qian2/de5/shi4 pin2 ?",
+            "de": "Warum hat Haoran sich die alten Videos nicht angesehen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv11-q3a",
+              "zh": "他只会看现在的画面。",
+              "words": [
+                "他|ta1",
+                "只|zhi3",
+                "会|hui4",
+                "看|kan4",
+                "现在|xian4 zai4",
+                "的|de5",
+                "画面|hua4 mian4"
+              ],
+              "spoken": "ta1/zhi3/hui4/kan4/xian4 zai4/de5/hua4 mian4 .",
+              "de": "Er kann nur das Livebild ansehen."
+            },
+            {
+              "id": "h6-cv11-q3b",
+              "zh": "视频都丢了。",
+              "words": [
+                "视频|shi4 pin2",
+                "都|dou1",
+                "丢|diu1",
+                "了|le5"
+              ],
+              "spoken": "shi4 pin2/dou1/diu1/le5 .",
+              "de": "Die Videos sind alle weg."
+            },
+            {
+              "id": "h6-cv11-q3c",
+              "zh": "他没有手机。",
+              "words": [
+                "他|ta1",
+                "没有|mei2 you3",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "ta1/mei2 you2/shou3 ji1 .",
+              "de": "Er hat kein Handy."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum will Lena Haorans Handy?",
+          "options": [
+            "Sie kennt solche Apps und will die alten Aufnahmen suchen.",
+            "Sie will Xiao Zhou anrufen.",
+            "Sie will die Polizei rufen."
+          ],
+          "answer": 0,
+          "at": "h6-cv11-20"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv11-21",
+          "at": "h6-cv11-22",
+          "q": {
+            "id": "h6-cv11-q4",
+            "zh": "如果视频里不是小周，浩然应该怎么做？",
+            "words": [
+              "如果|ru2 guo3",
+              "视频|shi4 pin2",
+              "里|li3",
+              "不|bu4",
+              "是|shi4",
+              "小|xiao3",
+              "周|zhou1",
+              "浩然|hao4 ran2",
+              "应该|ying1 gai1",
+              "怎么|zen3 me5",
+              "做|zuo4"
+            ],
+            "spoken": "ru2 guo3/shi4 pin2/li3/bu2/shi4/xiao3/zhou1 , hao4 ran2/ying1 gai1/zen3 me5/zuo4 ?",
+            "de": "Was soll Haoran tun, wenn es im Video nicht Xiao Zhou ist?"
+          },
+          "options": [
+            {
+              "id": "h6-cv11-q4a",
+              "zh": "马上去找她，好好跟她认错。",
+              "words": [
+                "马上|ma3 shang4",
+                "去|qu4",
+                "找|zhao3",
+                "她|ta1",
+                "好好|hao3 hao3",
+                "跟|gen1",
+                "她|ta1",
+                "认错|ren4 cuo4"
+              ],
+              "spoken": "ma3 shang4/qu4/zhao3/ta1 , hao2 hao3/gen1/ta1/ren4 cuo4 .",
+              "de": "Sie sofort aufsuchen und sich richtig entschuldigen."
+            },
+            {
+              "id": "h6-cv11-q4b",
+              "zh": "再问她一次。",
+              "words": [
+                "再|zai4",
+                "问|wen4",
+                "她|ta1",
+                "一|yi1",
+                "次|ci4"
+              ],
+              "spoken": "zai4/wen4/ta1/yi2/ci4 .",
+              "de": "Sie noch einmal fragen."
+            },
+            {
+              "id": "h6-cv11-q4c",
+              "zh": "什么也不用做。",
+              "words": [
+                "什么|shen2 me5",
+                "也|ye3",
+                "不用|bu2 yong4",
+                "做|zuo4"
+              ],
+              "spoken": "shen2 me5/ye3/bu2 yong4/zuo4 .",
+              "de": "Gar nichts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv11-05",
+            "h6-cv11-12",
+            "h6-cv11-19"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "认定|ren4 ding4",
+            "老实|lao3 shi5",
+            "当场|dang1 chang3",
+            "证据|zheng4 ju4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

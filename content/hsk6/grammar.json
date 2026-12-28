@@ -1119,6 +1119,101 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g201",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 439",
+      "title": "Ausgerechnet ich: 到 + Person + 头上 (tóu shàng) + 来了",
+      "summary": "Mit Verb + 到 + Person + 头上 (tóu shàng) + 来了 sagt man empört, dass etwas Unangenehmes ausgerechnet einen selbst trifft, oft ganz unerwartet. Wer fragt „Das Geld fehlt, und jetzt soll ich schuld sein?“, sagt: 怎么 + 怪 + 到 + 我 + 头上 (tóu shàng) + 来了？",
+      "explain": [
+        "Vor 到 steht, was einem angetan wird: 怪 (guài) „die Schuld geben“, 骗 (piàn) „betrügen“, 偷 (tōu) „stehlen“, 算 (suàn) „anrechnen“. Nach 到 steht die Person, die es trifft, meist 我 oder 自己, aber auch andere, etwa ein Polizist, den ausgerechnet ein Dieb bestiehlt. 头上 (tóu shàng) heißt hier nicht „auf dem Kopf“.",
+        "Oft stehen 怎么 (zěnme) davor, wenn man empört fragt, oder 竟然 (jìngrán) und 居然 (jūrán) „tatsächlich, ausgerechnet“, wenn man staunt. Die Beispiele unten zeigen beides."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 到 + Person + 头上 (tóu shàng) + 来了",
+          "de": "trifft ausgerechnet …"
+        },
+        {
+          "form": "怎么 + 怪 + 到 + 我 + 头上 (tóu shàng) + 来了？",
+          "de": "Wieso soll ausgerechnet ich schuld sein?"
+        }
+      ],
+      "examples": [
+        "h6-l51-s13",
+        "h6-l51-s17",
+        "h6-l51-s18"
+      ],
+      "pitfalls": [
+        "Nach 到 steht der, den es trifft, nicht der Täter: 他 + 骗 + 到 + 我 + 头上 (tóu shàng) + 来了 heißt „jetzt betrügt er sogar mich“, nicht „ich betrüge ihn“. Für Erfreuliches passt die Form nicht, sie klingt immer nach Ärger."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g200",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 441",
+      "title": "Na warte: 好你个 (hǎo nǐ ge) …",
+      "summary": "Mit 好你个 (hǎo nǐ ge) + Name oder Bezeichnung ruft man aus, wenn man herausfindet, was jemand getan hat: halb empört, halb überrascht, unter Freunden auch im Scherz. 好你个小偷儿，原来是你！ (hǎo nǐ ge xiǎotōur yuánlái shì nǐ) Na warte, du Dieb, du warst das also!",
+      "explain": [
+        "Nach 好你个 (hǎo nǐ ge) steht ein Name, etwa 好你个浩然 (hǎo nǐ ge Hàorán), oder ein Wort für die Person: 好你个小偷儿 (hǎo nǐ ge xiǎotōur), 好你个骗子 (hǎo nǐ ge piànzi). Danach sagt man meist, was man entdeckt hat, oft mit 原来 (yuánlái) „also, wie sich zeigt“: 好你个小王，原来是你吃了我的蛋糕！",
+        "Gemeint ist immer der, den man anspricht, auch wenn er gar nicht da ist, etwa vor einem Video. Unter Freunden klingt es neckend, gegenüber einem Täter wütend."
+      ],
+      "patterns": [
+        {
+          "form": "好你个 (hǎo nǐ ge) + Name / Person，…",
+          "de": "Na warte, … ! (empört oder neckend)"
+        },
+        {
+          "form": "好你个 (hǎo nǐ ge) + Person，原来是你 …！",
+          "de": "Du warst das also!"
+        }
+      ],
+      "examples": [
+        "h6-l52-s10",
+        "h6-l52-s12"
+      ],
+      "pitfalls": [
+        "Die Form ist sehr umgangssprachlich und wird nicht für Ältere oder Fremde gebraucht, die man respektvoll anspricht. 好 (hǎo) heißt hier nicht „gut“, und 个 (ge) steht ohne Zahl davor."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g209",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Schlichtung im Wohnviertel, 人民调解 (rénmín tiáojiě)",
+      "summary": "Streit unter Nachbarn landet in China selten zuerst vor Gericht. Erste Anlaufstelle ist oft das Schlichtungskomitee des Wohnviertels: Leute aus der Nachbarschaft setzen sich mit beiden Seiten an einen Tisch. Diese Volksschlichtung heißt 人民调解 (rénmín tiáojiě).",
+      "explain": [
+        "Seit dem 1. Januar 2011 regelt sie ein eigenes Gesetz, das 人民调解法 (rénmín tiáojiě fǎ). Die Komitees gehören zu den Einwohner- und Dorfkomitees und haben drei bis neun Mitglieder (Artikel 8). Die Schlichtung ist freiwillig und kostet nichts (Artikel 3 und 4). Die Schlichter entscheiden nicht, sie sollen überzeugen und zureden, bis beide Seiten sich selbst einigen (Artikel 2); der Weg zum Gericht bleibt offen.",
+        "Einigen sich beide Seiten, wird das schriftlich festgehalten und bindet sie (Artikel 31). Wer sichergehen will, kann die Einigung binnen 30 Tagen von einem Gericht bestätigen lassen (Artikel 33). Dahinter steht ein alter Gedanke aus den Gesprächen des Konfuzius, 论语 (Lúnyǔ): 和为贵 (hé wéi guì) „Eintracht ist das Kostbarste“."
+      ],
+      "patterns": [
+        {
+          "form": "调解 (tiáojiě)",
+          "de": "schlichten, vermitteln"
+        },
+        {
+          "form": "居委会 (jūwěihuì)",
+          "de": "Einwohnerkomitee des Wohnviertels"
+        },
+        {
+          "form": "和为贵 (hé wéi guì)",
+          "de": "Eintracht ist das Kostbarste"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
