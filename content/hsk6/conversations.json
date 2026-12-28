@@ -39120,6 +39120,1422 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv30",
+      "title": "Warum sagen sie nichts?",
+      "scene": "Nach dem Gespräch über den Versuch fragt Professor Wang Lena nach ihrer eigenen Angst vorm Sprechen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "wang": {
+          "name": "王教授",
+          "de": "Professor Wang",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv30-01",
+          "who": "wang",
+          "zh": "丽娜，刚才我说了半天，你觉得这个课题怎么样？",
+          "words": [
+            "丽娜|li4 na4",
+            "刚才|gang1 cai2",
+            "我|wo3",
+            "说|shuo1",
+            "了|le5",
+            "半天|ban4 tian1",
+            "你|ni3",
+            "觉得|jue2 de5",
+            "这个|zhe4 ge5",
+            "课题|ke4 ti2",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "li4 na4 , gang1 cai2/wo3/shuo1/le5/ban4 tian1 , ni3/jue2 de5/zhe4 ge5/ke4 ti2/zen3 me5 yang4 ?",
+          "de": "Lena, ich habe eben lange geredet. Was hältst du von dem Thema?",
+          "lit": "Lena, eben habe ich eine ganze Weile gesprochen, wie findest du dieses Forschungsthema?"
+        },
+        {
+          "id": "h6-cv30-02",
+          "who": "lena",
+          "zh": "我觉得很有意思。很多人知道的东西很多，可是一到要开口的时候，就什么也说不出来。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "很|hen3",
+            "有意思|you3 yi4 si5",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "知道|zhi1 dao4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "很|hen3",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "一|yi1",
+            "到|dao4",
+            "要|yao4",
+            "开|kai1",
+            "口|kou3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "就|jiu4",
+            "什么|shen2 me5",
+            "也|ye3",
+            "说|shuo1",
+            "不|bu4",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "wo3/jue2 de5/hen2/you3 yi4 si5 . hen3/duo1/ren2/zhi1 dao4/de5/dong1 xi5/hen3/duo1 , ke3 shi4/yi2/dao4/yao4/kai1/kou3/de5/shi2 hou5 , jiu4/shen2 me5/ye3/shuo1/bu4/chu1 lai5 .",
+          "de": "Sehr spannend. Viele wissen eine Menge, aber sobald sie den Mund aufmachen sollen, bringen sie nichts heraus.",
+          "lit": "Ich finde es sehr interessant. Viele Menschen wissen viele Dinge, aber sobald es ans Mundaufmachen geht, können sie nichts herausbringen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我觉得没什么意思，学中文的人都很敢说。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "没|mei2",
+                  "什么|shen2 me5",
+                  "意思|yi4 si5",
+                  "学|xue2",
+                  "中文|zhong1 wen2",
+                  "的|de5",
+                  "人|ren2",
+                  "都|dou1",
+                  "很|hen3",
+                  "敢|gan3",
+                  "说|shuo1"
+                ],
+                "spoken": "wo3/jue2 de5/mei2/shen2 me5/yi4 si5 , xue2/zhong1 wen2/de5/ren2/dou1/hen2/gan3/shuo1 .",
+                "de": "Nicht besonders spannend, wer Chinesisch lernt, traut sich doch zu reden.",
+                "why": "Genau darum geht es im Projekt: Viele trauen sich eben nicht."
+              },
+              {
+                "zh": "我觉得太难了，我们换一个课题吧。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "太|tai4",
+                  "难|nan2",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "换|huan4",
+                  "一|yi1",
+                  "个|ge4",
+                  "课题|ke4 ti2",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/jue2 de5/tai4/nan2/le5 , wo3 men5/huan4/yi2/ge5/ke4 ti2/ba5 .",
+                "de": "Zu schwer, nehmen wir ein anderes Thema.",
+                "why": "Lena forscht seit September gern in diesem Projekt mit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-03",
+          "who": "wang",
+          "zh": "对。所以我想先量一量：他们回答问题以前，要停几秒。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "想|xiang3",
+            "先|xian1",
+            "量|liang2",
+            "一|yi1",
+            "量|liang2",
+            "他们|ta1 men5",
+            "回答|hui2 da2",
+            "问题|wen4 ti2",
+            "以前|yi3 qian2",
+            "要|yao4",
+            "停|ting2",
+            "几|ji3",
+            "秒|miao3"
+          ],
+          "spoken": "dui4 . suo2 yi2/wo2/xiang3/xian1/liang2/yi4/liang2 : ta1 men5/hui2 da2/wen4 ti2/yi3 qian2 , yao4/ting2/ji2/miao3 .",
+          "de": "Genau. Darum will ich zuerst messen, wie viele Sekunden sie vor einer Antwort schweigen.",
+          "lit": "Richtig. Deshalb will ich zuerst ein wenig messen: Bevor sie Fragen beantworten, wie viele Sekunden halten sie an."
+        },
+        {
+          "id": "h6-cv30-04",
+          "who": "lena",
+          "zh": "您想量时间，我更想知道，这几秒里他们心里在想什么。",
+          "words": [
+            "您|nin2",
+            "想|xiang3",
+            "量|liang2",
+            "时间|shi2 jian1",
+            "我|wo3",
+            "更|geng4",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "这|zhe4",
+            "几|ji3",
+            "秒|miao3",
+            "里|li3",
+            "他们|ta1 men5",
+            "心里|xin1 li3",
+            "在|zai4",
+            "想|xiang3",
+            "什么|shen2 me5"
+          ],
+          "spoken": "nin2/xiang3/liang2/shi2 jian1 , wo3/geng4/xiang3/zhi1 dao4 , zhe4/ji2/miao2/li3/ta1 men5/xin1 li3/zai4/xiang3/shen2 me5 .",
+          "de": "Sie wollen die Zeit messen, ich möchte lieber wissen, was in diesen Sekunden in ihnen vorgeht.",
+          "lit": "Sie wollen die Zeit messen, ich will lieber wissen, was sie in diesen paar Sekunden im Herzen denken.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "几秒不重要，我们只看考试成绩就行。",
+                "words": [
+                  "几|ji3",
+                  "秒|miao3",
+                  "不|bu4",
+                  "重要|zhong4 yao4",
+                  "我们|wo3 men5",
+                  "只|zhi3",
+                  "看|kan4",
+                  "考试|kao3 shi4",
+                  "成绩|cheng2 ji4",
+                  "就|jiu4",
+                  "行|xing2"
+                ],
+                "spoken": "ji2/miao3/bu2/zhong4 yao4 , wo3 men5/zhi3/kan4/kao3 shi4/cheng2 ji4/jiu4/xing2 .",
+                "de": "Ein paar Sekunden sind egal, wir schauen nur auf die Prüfungsnoten.",
+                "why": "Gerade die Sekunden vor dem Sprechen will das Projekt untersuchen."
+              },
+              {
+                "zh": "量时间太麻烦了，我们问问他们的名字就好。",
+                "words": [
+                  "量|liang2",
+                  "时间|shi2 jian1",
+                  "太|tai4",
+                  "麻烦|ma2 fan5",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "问问|wen4 wen5",
+                  "他们|ta1 men5",
+                  "的|de5",
+                  "名字|ming2 zi5",
+                  "就|jiu4",
+                  "好|hao3"
+                ],
+                "spoken": "liang2/shi2 jian1/tai4/ma2 fan5/le5 , wo3 men5/wen4 wen5/ta1 men5/de5/ming2 zi5/jiu4/hao3 .",
+                "de": "Zeit messen ist zu umständlich, fragen wir einfach nach ihren Namen.",
+                "why": "Lena will verstehen, warum jemand schweigt; der Name hilft dabei nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-05",
+          "who": "wang",
+          "zh": "想什么？你自己有没有这样的经验？",
+          "words": [
+            "想|xiang3",
+            "什么|shen2 me5",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "有|you3",
+            "没有|mei2 you3",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "经验|jing1 yan4"
+          ],
+          "spoken": "xiang3/shen2 me5 ? ni3/zi4 ji2/you3/mei2 you3/zhe4 yang4/de5/jing1 yan4 ?",
+          "de": "Was in ihnen vorgeht? Kennst du das von dir selbst?",
+          "lit": "Was sie denken? Hast du selbst so eine Erfahrung oder nicht?"
+        },
+        {
+          "id": "h6-cv30-06",
+          "who": "lena",
+          "zh": "当然有。我第一年在北京，在饭馆想要一碗汤，结果说成了糖。",
+          "words": [
+            "当然|dang1 ran2",
+            "有|you3",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "年|nian2",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "在|zai4",
+            "饭馆|fan4 guan3",
+            "想|xiang3",
+            "要|yao4",
+            "一|yi1",
+            "碗|wan3",
+            "汤|tang1",
+            "结果|jie2 guo3",
+            "说|shuo1",
+            "成|cheng2",
+            "了|le5",
+            "糖|tang2"
+          ],
+          "spoken": "dang1 ran2/you3 . wo3/di4/yi1/nian2/zai4/bei3 jing1 , zai4/fan4 guan2/xiang3/yao4/yi4/wan3/tang1 , jie2 guo3/shuo1/cheng2/le5/tang2 .",
+          "de": "Natürlich. In meinem ersten Jahr in Peking wollte ich im Restaurant eine Suppe und habe am Ende „Zucker“ gesagt.",
+          "lit": "Natürlich habe ich das. Im ersten Jahr in Peking wollte ich im Restaurant eine Schale Suppe, am Ende habe ich Zucker daraus gemacht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没有，我来北京第一天就什么都敢说。",
+                "words": [
+                  "没有|mei2 you3",
+                  "我|wo3",
+                  "来|lai2",
+                  "北京|bei3 jing1",
+                  "第|di4",
+                  "一|yi1",
+                  "天|tian1",
+                  "就|jiu4",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "敢|gan3",
+                  "说|shuo1"
+                ],
+                "spoken": "mei2 you3 , wo3/lai2/bei3 jing1/di4/yi1/tian1/jiu4/shen2 me5/dou1/gan3/shuo1 .",
+                "de": "Nein, schon am ersten Tag in Peking habe ich mich alles zu sagen getraut.",
+                "why": "Lena hat als Neuling in Peking selbst Angst vorm Sprechen gehabt."
+              },
+              {
+                "zh": "有，可是我都忘了，一点儿也想不起来。",
+                "words": [
+                  "有|you3",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "都|dou1",
+                  "忘|wang4",
+                  "了|le5",
+                  "一点儿|yi4 dian3 r5",
+                  "也|ye3",
+                  "想|xiang3",
+                  "不|bu4",
+                  "起来|qi3 lai2"
+                ],
+                "spoken": "you3 , ke3 shi4/wo3/dou1/wang4/le5 , yi4 dian2 r5/ye2/xiang3/bu4/qi3 lai5 .",
+                "de": "Ja, aber ich habe alles vergessen und weiß nichts mehr davon.",
+                "why": "Lena erinnert sich gut an ihr erstes Jahr und erzählt gleich davon."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-07",
+          "who": "wang",
+          "zh": "汤是第一声，糖是第二声，意思就差远了。",
+          "words": [
+            "汤|tang1",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "声|sheng1",
+            "糖|tang2",
+            "是|shi4",
+            "第|di4",
+            "二|er4",
+            "声|sheng1",
+            "意思|yi4 si5",
+            "就|jiu4",
+            "差|cha4",
+            "远|yuan3",
+            "了|le5"
+          ],
+          "spoken": "tang1/shi4/di4/yi1/sheng1 , tang2/shi4/di4/er4/sheng1 , yi4 si5/jiu4/cha4/yuan3/le5 .",
+          "de": "Suppe im ersten Ton, Zucker im zweiten: Das ist eine ganz andere Bedeutung.",
+          "lit": "Suppe ist der erste Ton, Zucker ist der zweite Ton, die Bedeutung ist dann weit voneinander entfernt."
+        },
+        {
+          "id": "h6-cv30-08",
+          "who": "lena",
+          "zh": "饭馆的阿姨很客气，又慢慢地说了一遍。可是后来两个星期，我都不敢再点汤了。",
+          "words": [
+            "饭馆|fan4 guan3",
+            "的|de5",
+            "阿姨|a1 yi2",
+            "很|hen3",
+            "客气|ke4 qi5",
+            "又|you4",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "说|shuo1",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "可是|ke3 shi4",
+            "后来|hou4 lai2",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "都|dou1",
+            "不|bu4",
+            "敢|gan3",
+            "再|zai4",
+            "点|dian3",
+            "汤|tang1",
+            "了|le5"
+          ],
+          "spoken": "fan4 guan3/de5/a1 yi2/hen3/ke4 qi5 , you4/man4/man4/de5/shuo1/le5/yi2/bian4 . ke3 shi4/hou4 lai2/liang3/ge5/xing1 qi1 , wo3/dou1/bu4/gan3/zai4/dian3/tang1/le5 .",
+          "de": "Die Frau im Restaurant war sehr freundlich und hat es mir noch einmal langsam vorgesprochen. Aber danach habe ich mich zwei Wochen lang nicht mehr getraut, Suppe zu bestellen.",
+          "lit": "Die Tante im Restaurant war sehr höflich und hat es noch einmal langsam gesagt. Aber danach, zwei Wochen lang, traute ich mich nicht mehr, Suppe zu bestellen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "后来我每天都去那家饭馆，一次点十碗汤。",
+                "words": [
+                  "后来|hou4 lai2",
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "去|qu4",
+                  "那|na4",
+                  "家|jia1",
+                  "饭馆|fan4 guan3",
+                  "一|yi1",
+                  "次|ci4",
+                  "点|dian3",
+                  "十|shi2",
+                  "碗|wan3",
+                  "汤|tang1"
+                ],
+                "spoken": "hou4 lai2/wo2/mei3/tian1/dou1/qu4/na4/jia1/fan4 guan3 , yi2/ci4/dian3/shi2/wan3/tang1 .",
+                "de": "Danach ging ich jeden Tag in das Restaurant und bestellte zehn Schalen Suppe auf einmal.",
+                "why": "Nach dem kleinen Fehler hat Lena sich eher nicht mehr getraut."
+              },
+              {
+                "zh": "阿姨很生气，让我以后别再来了。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "很|hen3",
+                  "生气|sheng1 qi4",
+                  "让|rang4",
+                  "我|wo3",
+                  "以后|yi3 hou4",
+                  "别|bie2",
+                  "再|zai4",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "a1 yi2/hen3/sheng1 qi4 , rang4/wo2/yi3 hou4/bie2/zai4/lai2/le5 .",
+                "de": "Die Frau wurde wütend und sagte, ich solle nicht mehr kommen.",
+                "why": "Die Frau war freundlich und hat es Lena langsam vorgesprochen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-09",
+          "who": "wang",
+          "zh": "这就是一次小挫折。人遇到这种事，本能地会想保护自己。",
+          "words": [
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "一|yi1",
+            "次|ci4",
+            "小|xiao3",
+            "挫折|cuo4 zhe2",
+            "人|ren2",
+            "遇到|yu4 dao4",
+            "这|zhe4",
+            "种|zhong3",
+            "事|shi4",
+            "本能|ben3 neng2",
+            "地|de5",
+            "会|hui4",
+            "想|xiang3",
+            "保护|bao3 hu4",
+            "自己|zi4 ji3"
+          ],
+          "spoken": "zhe4/jiu4 shi4/yi2/ci4/xiao3/cuo4 zhe2 . ren2/yu4 dao4/zhe4/zhong3/shi4 , ben3 neng2/de5/hui4/xiang2/bao3 hu4/zi4 ji3 .",
+          "de": "Das ist ein kleiner Rückschlag. Nach so etwas will man sich instinktiv schützen.",
+          "lit": "Das ist eben ein kleiner Rückschlag. Wenn Menschen auf so eine Sache stoßen, wollen sie sich instinktiv schützen."
+        },
+        {
+          "id": "h6-cv30-10",
+          "who": "lena",
+          "zh": "我那时候就是这样：用手指菜单上的图片，一个字也不说。",
+          "words": [
+            "我|wo3",
+            "那|na4",
+            "时候|shi2 hou5",
+            "就是|jiu4 shi4",
+            "这样|zhe4 yang4",
+            "用|yong4",
+            "手指|shou3 zhi3",
+            "菜单|cai4 dan1",
+            "上|shang4",
+            "的|de5",
+            "图片|tu2 pian4",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "不|bu4",
+            "说|shuo1"
+          ],
+          "spoken": "wo3/na4/shi2 hou5/jiu4 shi4/zhe4 yang4 : yong4/shou2 zhi3/cai4 dan1/shang4/de5/tu2 pian4 , yi2/ge5/zi4/ye3/bu4/shuo1 .",
+          "de": "Genau so war ich damals: Ich zeigte mit dem Finger auf die Bilder der Speisekarte und sagte kein Wort.",
+          "lit": "Ich war damals eben so: Mit dem Finger auf die Bilder auf der Speisekarte zeigen, kein einziges Zeichen sagen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我那时候每天给饭馆打电话，在电话里点菜。",
+                "words": [
+                  "我|wo3",
+                  "那|na4",
+                  "时候|shi2 hou5",
+                  "每|mei3",
+                  "天|tian1",
+                  "给|gei3",
+                  "饭馆|fan4 guan3",
+                  "打电话|da3 dian4 hua4",
+                  "在|zai4",
+                  "电话|dian4 hua4",
+                  "里|li3",
+                  "点|dian3",
+                  "菜|cai4"
+                ],
+                "spoken": "wo3/na4/shi2 hou5/mei3/tian1/gei3/fan4 guan2/da3 dian4 hua4 , zai4/dian4 hua4/li2/dian3/cai4 .",
+                "de": "Damals rief ich jeden Tag im Restaurant an und bestellte am Telefon.",
+                "why": "Am Telefon zu bestellen ist noch schwerer; Lena wollte gerade nicht sprechen."
+              },
+              {
+                "zh": "我那时候每顿饭都自己做，从来不去饭馆。",
+                "words": [
+                  "我|wo3",
+                  "那|na4",
+                  "时候|shi2 hou5",
+                  "每|mei3",
+                  "顿|dun4",
+                  "饭|fan4",
+                  "都|dou1",
+                  "自己|zi4 ji3",
+                  "做|zuo4",
+                  "从来|cong2 lai2",
+                  "不|bu4",
+                  "去|qu4",
+                  "饭馆|fan4 guan3"
+                ],
+                "spoken": "wo3/na4/shi2 hou5/mei3/dun4/fan4/dou1/zi4 ji3/zuo4 , cong2 lai2/bu2/qu4/fan4 guan3 .",
+                "de": "Damals kochte ich jede Mahlzeit selbst und ging nie ins Restaurant.",
+                "why": "Lena ging weiter ins Restaurant, sie sprach nur nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-11",
+          "who": "wang",
+          "zh": "那你是怎么摆脱这种恐惧的？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "摆脱|bai3 tuo1",
+            "这|zhe4",
+            "种|zhong3",
+            "恐惧|kong3 ju4",
+            "的|de5"
+          ],
+          "spoken": "na4/ni3/shi4/zen3 me5/bai3 tuo1/zhe4/zhong2/kong3 ju4/de5 ?",
+          "de": "Und wie bist du diese Angst losgeworden?",
+          "lit": "Wie hast du dich dann von dieser Art Angst befreit?"
+        },
+        {
+          "id": "h6-cv30-12",
+          "who": "lena",
+          "zh": "是朋友们帮了我。他们每天跟我聊天，我说错了，他们也不笑我。",
+          "words": [
+            "是|shi4",
+            "朋友|peng2 you5",
+            "们|men5",
+            "帮|bang1",
+            "了|le5",
+            "我|wo3",
+            "他们|ta1 men5",
+            "每|mei3",
+            "天|tian1",
+            "跟|gen1",
+            "我|wo3",
+            "聊|liao2",
+            "天|tian1",
+            "我|wo3",
+            "说|shuo1",
+            "错|cuo4",
+            "了|le5",
+            "他们|ta1 men5",
+            "也|ye3",
+            "不|bu4",
+            "笑|xiao4",
+            "我|wo3"
+          ],
+          "spoken": "shi4/peng2 you5/men5/bang1/le5/wo3 . ta1 men5/mei3/tian1/gen1/wo3/liao2/tian1 , wo3/shuo1/cuo4/le5 , ta1 men5/ye3/bu2/xiao4/wo3 .",
+          "de": "Meine Freunde haben mir geholfen. Sie haben jeden Tag mit mir geplaudert und nicht gelacht, wenn ich Fehler gemacht habe.",
+          "lit": "Es waren die Freunde, die mir geholfen haben. Sie plauderten jeden Tag mit mir, wenn ich falsch sprach, lachten sie mich auch nicht aus.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我一个人在家抑制自己，一年没有出门。",
+                "words": [
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4",
+                  "人|ren2",
+                  "在|zai4",
+                  "家|jia1",
+                  "抑制|yi4 zhi4",
+                  "自己|zi4 ji3",
+                  "一|yi1",
+                  "年|nian2",
+                  "没有|mei2 you3",
+                  "出门|chu1 men2"
+                ],
+                "spoken": "wo3/yi2/ge5/ren2/zai4/jia1/yi4 zhi4/zi4 ji3 , yi4/nian2/mei2 you3/chu1 men2 .",
+                "de": "Ich habe mich allein zu Hause zurückgehalten und bin ein Jahr nicht rausgegangen.",
+                "why": "Lena ist die Angst durch Reden mit anderen losgeworden, nicht durch Rückzug."
+              },
+              {
+                "zh": "我回了德国，再也不学中文了。",
+                "words": [
+                  "我|wo3",
+                  "回|hui2",
+                  "了|le5",
+                  "德国|de2 guo2",
+                  "再|zai4",
+                  "也|ye3",
+                  "不|bu4",
+                  "学|xue2",
+                  "中文|zhong1 wen2",
+                  "了|le5"
+                ],
+                "spoken": "wo3/hui2/le5/de2 guo2 , zai4/ye3/bu4/xue2/zhong1 wen2/le5 .",
+                "de": "Ich bin nach Deutschland zurück und habe nie wieder Chinesisch gelernt.",
+                "why": "Lena lebt weiter in Peking und spricht gut Chinesisch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-13",
+          "who": "wang",
+          "zh": "所以很多人不是不会说，是怕说错。",
+          "words": [
+            "所以|suo3 yi3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "是|shi4",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4"
+          ],
+          "spoken": "suo2 yi2/hen3/duo1/ren2/bu2/shi4/bu2/hui4/shuo1 , shi4/pa4/shuo1/cuo4 .",
+          "de": "Viele können also sprechen, sie haben nur Angst vor Fehlern.",
+          "lit": "Also können viele Menschen nicht nicht sprechen, sondern sie fürchten, falsch zu sprechen."
+        },
+        {
+          "id": "h6-cv30-14",
+          "who": "lena",
+          "zh": "我觉得是这样。很多大人对自己太严格，一说错就很悲观。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "很|hen3",
+            "多|duo1",
+            "大人|da4 ren5",
+            "对|dui4",
+            "自己|zi4 ji3",
+            "太|tai4",
+            "严格|yan2 ge2",
+            "一|yi1",
+            "说|shuo1",
+            "错|cuo4",
+            "就|jiu4",
+            "很|hen3",
+            "悲观|bei1 guan1"
+          ],
+          "spoken": "wo3/jue2 de5/shi4/zhe4 yang4 . hen3/duo1/da4 ren5/dui4/zi4 ji3/tai4/yan2 ge2 , yi4/shuo1/cuo4/jiu4/hen3/bei1 guan1 .",
+          "de": "Ich glaube schon. Viele Erwachsene sind zu streng mit sich und werden nach einem Fehler gleich mutlos.",
+          "lit": "Ich finde, es ist so. Viele Erwachsene sind zu streng zu sich selbst, sobald sie falsch sprechen, sind sie sehr pessimistisch.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我觉得不是，他们只是不想学中文。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "不|bu4",
+                  "是|shi4",
+                  "他们|ta1 men5",
+                  "只是|zhi3 shi4",
+                  "不|bu4",
+                  "想|xiang3",
+                  "学|xue2",
+                  "中文|zhong1 wen2"
+                ],
+                "spoken": "wo3/jue2 de5/bu2/shi4 , ta1 men5/zhi3 shi4/bu4/xiang3/xue2/zhong1 wen2 .",
+                "de": "Ich glaube nicht, sie wollen einfach kein Chinesisch lernen.",
+                "why": "Die Lernenden wollen sprechen, sie trauen sich nur nicht."
+              },
+              {
+                "zh": "我觉得是因为他们的老师太好了。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "是|shi4",
+                  "因为|yin1 wei4",
+                  "他们|ta1 men5",
+                  "的|de5",
+                  "老师|lao3 shi1",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5"
+                ],
+                "spoken": "wo3/jue2 de5/shi4/yin1 wei4/ta1 men5/de5/lao3 shi1/tai4/hao3/le5 .",
+                "de": "Ich glaube, es liegt daran, dass ihre Lehrer zu gut sind.",
+                "why": "Gute Lehrkräfte sind nicht der Grund für die Angst vorm Sprechen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-15",
+          "who": "wang",
+          "zh": "文献里也有人这么说，可是数据很少。我们的思路要清楚：先量，再问。",
+          "words": [
+            "文献|wen2 xian4",
+            "里|li3",
+            "也|ye3",
+            "有|you3",
+            "人|ren2",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "可是|ke3 shi4",
+            "数据|shu4 ju4",
+            "很|hen3",
+            "少|shao3",
+            "我们|wo3 men5",
+            "的|de5",
+            "思路|si1 lu4",
+            "要|yao4",
+            "清楚|qing1 chu5",
+            "先|xian1",
+            "量|liang2",
+            "再|zai4",
+            "问|wen4"
+          ],
+          "spoken": "wen2 xian4/li2/ye2/you3/ren2/zhe4 me5/shuo1 , ke3 shi4/shu4 ju4/hen2/shao3 . wo3 men5/de5/si1 lu4/yao4/qing1 chu5 : xian1/liang2 , zai4/wen4 .",
+          "de": "In der Fachliteratur sagen das auch manche, aber Daten gibt es kaum. Unser Vorgehen muss klar sein: erst messen, dann fragen.",
+          "lit": "In der Literatur sagen das auch Leute, aber die Daten sind sehr wenige. Unser Gedankengang muss klar sein: zuerst messen, dann fragen."
+        },
+        {
+          "id": "h6-cv30-16",
+          "who": "lena",
+          "zh": "那我准备几个问题，比如：开口以前，你心里最怕的是什么？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "准备|zhun3 bei4",
+            "几|ji3",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "比如|bi3 ru2",
+            "开|kai1",
+            "口|kou3",
+            "以前|yi3 qian2",
+            "你|ni3",
+            "心里|xin1 li3",
+            "最|zui4",
+            "怕|pa4",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/wo2/zhun3 bei4/ji3/ge5/wen4 ti2 , bi3 ru2 : kai1/kou2/yi3 qian2 , ni3/xin1 li3/zui4/pa4/de5/shi4/shen2 me5 ?",
+          "de": "Dann bereite ich ein paar Fragen vor, etwa: Wovor hast du am meisten Angst, bevor du den Mund aufmachst?",
+          "lit": "Dann bereite ich einige Fragen vor, zum Beispiel: Bevor du den Mund aufmachst, was fürchtest du im Herzen am meisten?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我不问问题了，让他们自己写论文。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "不|bu4",
+                  "问问|wen4 wen5",
+                  "题|ti2",
+                  "了|le5",
+                  "让|rang4",
+                  "他们|ta1 men5",
+                  "自己|zi4 ji3",
+                  "写|xie3",
+                  "论文|lun4 wen2"
+                ],
+                "spoken": "na4/wo3/bu2/wen4 wen5/ti2/le5 , rang4/ta1 men5/zi4 ji2/xie3/lun4 wen2 .",
+                "de": "Dann stelle ich keine Fragen, sie sollen selbst eine Arbeit schreiben.",
+                "why": "Lena will die Gründe erfragen; die Teilnehmenden schreiben keine Arbeiten."
+              },
+              {
+                "zh": "那我们不要学员了，我一个人做实验就行。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "不要|bu2 yao4",
+                  "学员|xue2 yuan2",
+                  "了|le5",
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4",
+                  "人|ren2",
+                  "做|zuo4",
+                  "实验|shi2 yan4",
+                  "就|jiu4",
+                  "行|xing2"
+                ],
+                "spoken": "na4/wo3 men5/bu2 yao4/xue2 yuan2/le5 , wo3/yi2/ge5/ren2/zuo4/shi2 yan4/jiu4/xing2 .",
+                "de": "Dann brauchen wir keine Teilnehmenden, ich mache den Versuch allein.",
+                "why": "Ohne Lernende kann man ihre Angst nicht untersuchen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-17",
+          "who": "wang",
+          "zh": "好问题。不过别问得太直接，人在别人面前很脆弱。",
+          "words": [
+            "好|hao3",
+            "问题|wen4 ti2",
+            "不过|bu2 guo4",
+            "别|bie2",
+            "问|wen4",
+            "得|de5",
+            "太|tai4",
+            "直接|zhi2 jie1",
+            "人|ren2",
+            "在|zai4",
+            "别人|bie2 ren2",
+            "面前|mian4 qian2",
+            "很|hen3",
+            "脆弱|cui4 ruo4"
+          ],
+          "spoken": "hao3/wen4 ti2 . bu2 guo4/bie2/wen4/de5/tai4/zhi2 jie1 , ren2/zai4/bie2 ren2/mian4 qian2/hen3/cui4 ruo4 .",
+          "de": "Gute Frage. Aber frag nicht zu direkt, vor anderen ist man sehr verletzlich.",
+          "lit": "Gute Frage. Aber frag nicht zu direkt, Menschen sind vor anderen sehr zerbrechlich."
+        },
+        {
+          "id": "h6-cv30-18",
+          "who": "lena",
+          "zh": "明白。我会先让他们放松，再慢慢地问。",
+          "words": [
+            "明白|ming2 bai5",
+            "我|wo3",
+            "会|hui4",
+            "先|xian1",
+            "让|rang4",
+            "他们|ta1 men5",
+            "放松|fang4 song1",
+            "再|zai4",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "问|wen4"
+          ],
+          "spoken": "ming2 bai5 . wo3/hui4/xian1/rang4/ta1 men5/fang4 song1 , zai4/man4/man4/de5/wen4 .",
+          "de": "Verstanden. Ich sorge erst dafür, dass sie sich entspannen, und frage dann behutsam.",
+          "lit": "Verstanden. Ich lasse sie zuerst entspannen und frage dann langsam.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "明白。我会让他们一个一个站起来，马上回答。",
+                "words": [
+                  "明白|ming2 bai5",
+                  "我|wo3",
+                  "会|hui4",
+                  "让|rang4",
+                  "他们|ta1 men5",
+                  "一|yi1",
+                  "个|ge4",
+                  "一|yi1",
+                  "个|ge4",
+                  "站|zhan4",
+                  "起来|qi3 lai2",
+                  "马上|ma3 shang4",
+                  "回答|hui2 da2"
+                ],
+                "spoken": "ming2 bai5 . wo3/hui4/rang4/ta1 men5/yi2/ge5/yi2/ge5/zhan4/qi3 lai5 , ma3 shang4/hui2 da2 .",
+                "de": "Verstanden. Ich lasse sie einzeln aufstehen und sofort antworten.",
+                "why": "Das würde die Angst vergrößern; Wang hat gerade zur Vorsicht geraten."
+              },
+              {
+                "zh": "没关系，他们说不出来，我就替他们说。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "他们|ta1 men5",
+                  "说|shuo1",
+                  "不|bu4",
+                  "出来|chu1 lai2",
+                  "我|wo3",
+                  "就|jiu4",
+                  "替|ti4",
+                  "他们|ta1 men5",
+                  "说|shuo1"
+                ],
+                "spoken": "mei2 guan1 xi5 , ta1 men5/shuo1/bu4/chu1 lai5 , wo3/jiu4/ti4/ta1 men5/shuo1 .",
+                "de": "Macht nichts, wenn sie nichts herausbringen, rede ich eben für sie.",
+                "why": "Dann erfährt Lena nicht, was die Teilnehmenden selbst denken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-19",
+          "who": "wang",
+          "zh": "丽娜，你现在说中文，还要等几秒吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "现在|xian4 zai4",
+            "说|shuo1",
+            "中文|zhong1 wen2",
+            "还|hai2",
+            "要|yao4",
+            "等|deng3",
+            "几|ji3",
+            "秒|miao3",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , ni3/xian4 zai4/shuo1/zhong1 wen2 , hai2/yao4/deng2/ji2/miao3/ma5 ?",
+          "de": "Lena, musst du heute noch ein paar Sekunden warten, bevor du Chinesisch sprichst?",
+          "lit": "Lena, wenn du jetzt Chinesisch sprichst, musst du noch einige Sekunden warten?"
+        },
+        {
+          "id": "h6-cv30-20",
+          "who": "lena",
+          "zh": "跟朋友聊天不用等。可是在您面前，有的时候还要等两秒。",
+          "words": [
+            "跟|gen1",
+            "朋友|peng2 you5",
+            "聊|liao2",
+            "天|tian1",
+            "不用|bu2 yong4",
+            "等|deng3",
+            "可是|ke3 shi4",
+            "在|zai4",
+            "您|nin2",
+            "面前|mian4 qian2",
+            "有的|you3 de5",
+            "时候|shi2 hou5",
+            "还|hai2",
+            "要|yao4",
+            "等|deng3",
+            "两|liang3",
+            "秒|miao3"
+          ],
+          "spoken": "gen1/peng2 you5/liao2/tian1/bu2 yong4/deng3 . ke3 shi4/zai4/nin2/mian4 qian2 , you3 de5/shi2 hou5/hai2/yao4/deng2/liang2/miao3 .",
+          "de": "Mit Freunden nicht. Aber bei Ihnen brauche ich manchmal noch zwei Sekunden.",
+          "lit": "Mit Freunden plaudern, da muss ich nicht warten. Aber vor Ihnen muss ich manchmal noch zwei Sekunden warten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一秒也不用，我从来没有紧张过。",
+                "words": [
+                  "一|yi1",
+                  "秒|miao3",
+                  "也|ye3",
+                  "不用|bu2 yong4",
+                  "我|wo3",
+                  "从来|cong2 lai2",
+                  "没有|mei2 you3",
+                  "紧张|jin3 zhang1",
+                  "过|guo5"
+                ],
+                "spoken": "yi4/miao2/ye3/bu2 yong4 , wo3/cong2 lai2/mei2 you2/jin3 zhang1/guo5 .",
+                "de": "Keine Sekunde, ich war noch nie nervös.",
+                "why": "Lena hat gerade von ihrer eigenen Angst erzählt."
+              },
+              {
+                "zh": "要等很久，所以我今天什么也没说。",
+                "words": [
+                  "要|yao4",
+                  "等|deng3",
+                  "很|hen3",
+                  "久|jiu3",
+                  "所以|suo3 yi3",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "什么|shen2 me5",
+                  "也|ye3",
+                  "没|mei2",
+                  "说|shuo1"
+                ],
+                "spoken": "yao4/deng2/hen2/jiu3 , suo2 yi2/wo3/jin1 tian1/shen2 me5/ye3/mei2/shuo1 .",
+                "de": "Sehr lange, deshalb habe ich heute gar nichts gesagt.",
+                "why": "Lena hat an diesem Abend viel mit Wang gesprochen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv30-21",
+          "who": "wang",
+          "zh": "那我们的第一个数据，就是你的两秒。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "数据|shu4 ju4",
+            "就是|jiu4 shi4",
+            "你|ni3",
+            "的|de5",
+            "两|liang3",
+            "秒|miao3"
+          ],
+          "spoken": "na4/wo3 men5/de5/di4/yi1/ge5/shu4 ju4 , jiu4 shi4/ni3/de5/liang2/miao3 .",
+          "de": "Dann ist unser erster Messwert also deine zwei Sekunden.",
+          "lit": "Dann ist unser erstes Datum eben deine zwei Sekunden."
+        },
+        {
+          "id": "h6-cv30-22",
+          "who": "lena",
+          "zh": "那您可别把它写进书里！",
+          "words": [
+            "那|na4",
+            "您|nin2",
+            "可|ke3",
+            "别|bie2",
+            "把|ba3",
+            "它|ta1",
+            "写|xie3",
+            "进|jin4",
+            "书|shu1",
+            "里|li3"
+          ],
+          "spoken": "na4/nin2/ke3/bie2/ba3/ta1/xie3/jin4/shu1/li5 !",
+          "de": "Aber das schreiben Sie bitte nicht in Ihr Buch!",
+          "lit": "Dann schreiben Sie es bloß nicht in ein Buch!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那您把我的名字也写在书的封面上吧。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "您|nin2",
+                  "把|ba3",
+                  "我|wo3",
+                  "的|de5",
+                  "名字|ming2 zi5",
+                  "也|ye3",
+                  "写|xie3",
+                  "在|zai4",
+                  "书|shu1",
+                  "的|de5",
+                  "封面|feng1 mian4",
+                  "上|shang4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , na4/nin2/ba2/wo3/de5/ming2 zi5/ye2/xie3/zai4/shu1/de5/feng1 mian4/shang4/ba5 .",
+                "de": "Gut, dann schreiben Sie meinen Namen auch auf den Buchumschlag.",
+                "why": "Lena ist die Sache eher ein bisschen peinlich."
+              },
+              {
+                "zh": "那我以后每次都等十秒。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "以后|yi3 hou4",
+                  "每|mei3",
+                  "次|ci4",
+                  "都|dou1",
+                  "等|deng3",
+                  "十|shi2",
+                  "秒|miao3"
+                ],
+                "spoken": "na4/wo2/yi3 hou4/mei3/ci4/dou1/deng3/shi2/miao3 .",
+                "de": "Dann warte ich ab jetzt jedes Mal zehn Sekunden.",
+                "why": "Lena will ihre zwei Sekunden nicht verlängern, sie scherzt nur über Wangs Idee."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was will Professor Wang zuerst messen?",
+          "options": [
+            "Wie viele Sekunden Lernende vor einer Antwort schweigen.",
+            "Wie viele Wörter sie kennen.",
+            "Wie alt sie sind."
+          ],
+          "answer": 0,
+          "at": "h6-cv30-03"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv30-09",
+          "gap": 5,
+          "wrong": [
+            "悲观|bei1 guan1",
+            "本能|ben3 neng2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv30-05",
+          "at": "h6-cv30-06",
+          "q": {
+            "id": "h6-cv30-q1",
+            "zh": "丽娜第一年在北京点菜的时候，发生了什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "第|di4",
+              "一|yi1",
+              "年|nian2",
+              "在|zai4",
+              "北京|bei3 jing1",
+              "点|dian3",
+              "菜|cai4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "发生|fa1 sheng1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/di4/yi1/nian2/zai4/bei3 jing1/dian3/cai4/de5/shi2 hou5 , fa1 sheng1/le5/shen2 me5 ?",
+            "de": "Was ist Lena in ihrem ersten Jahr in Peking beim Bestellen passiert?"
+          },
+          "options": [
+            {
+              "id": "h6-cv30-q1a",
+              "zh": "她想要汤，说成了糖。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "要|yao4",
+                "汤|tang1",
+                "说|shuo1",
+                "成|cheng2",
+                "了|le5",
+                "糖|tang2"
+              ],
+              "spoken": "ta1/xiang3/yao4/tang1 , shuo1/cheng2/le5/tang2 .",
+              "de": "Sie wollte Suppe und hat „Zucker“ gesagt."
+            },
+            {
+              "id": "h6-cv30-q1b",
+              "zh": "她把菜单拿反了。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "菜单|cai4 dan1",
+                "拿|na2",
+                "反|fan3",
+                "了|le5"
+              ],
+              "spoken": "ta1/ba3/cai4 dan1/na2/fan3/le5 .",
+              "de": "Sie hat die Speisekarte verkehrt herum gehalten."
+            },
+            {
+              "id": "h6-cv30-q1c",
+              "zh": "她一次点了十碗汤。",
+              "words": [
+                "她|ta1",
+                "一|yi1",
+                "次|ci4",
+                "点|dian3",
+                "了|le5",
+                "十|shi2",
+                "碗|wan3",
+                "汤|tang1"
+              ],
+              "spoken": "ta1/yi2/ci4/dian3/le5/shi2/wan3/tang1 .",
+              "de": "Sie hat zehn Schalen Suppe auf einmal bestellt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv30-08",
+          "at": "h6-cv30-10",
+          "q": {
+            "id": "h6-cv30-q2",
+            "zh": "后来两个星期，丽娜怎么点菜？",
+            "words": [
+              "后来|hou4 lai2",
+              "两|liang3",
+              "个|ge4",
+              "星期|xing1 qi1",
+              "丽娜|li4 na4",
+              "怎么|zen3 me5",
+              "点|dian3",
+              "菜|cai4"
+            ],
+            "spoken": "hou4 lai2/liang3/ge5/xing1 qi1 , li4 na4/zen3 me5/dian3/cai4 ?",
+            "de": "Wie hat Lena in den zwei Wochen danach bestellt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv30-q2a",
+              "zh": "用手指菜单上的图片，一个字也不说。",
+              "words": [
+                "用|yong4",
+                "手指|shou3 zhi3",
+                "菜单|cai4 dan1",
+                "上|shang4",
+                "的|de5",
+                "图片|tu2 pian4",
+                "一|yi1",
+                "个|ge4",
+                "字|zi4",
+                "也|ye3",
+                "不|bu4",
+                "说|shuo1"
+              ],
+              "spoken": "yong4/shou2 zhi3/cai4 dan1/shang4/de5/tu2 pian4 , yi2/ge5/zi4/ye3/bu4/shuo1 .",
+              "de": "Sie zeigte auf die Bilder der Speisekarte und sagte kein Wort."
+            },
+            {
+              "id": "h6-cv30-q2b",
+              "zh": "每天都点汤。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "都|dou1",
+                "点|dian3",
+                "汤|tang1"
+              ],
+              "spoken": "mei3/tian1/dou1/dian3/tang1 .",
+              "de": "Sie bestellte jeden Tag Suppe."
+            },
+            {
+              "id": "h6-cv30-q2c",
+              "zh": "打电话点菜。",
+              "words": [
+                "打电话|da3 dian4 hua4",
+                "点|dian3",
+                "菜|cai4"
+              ],
+              "spoken": "da3 dian4 hua4/dian3/cai4 .",
+              "de": "Sie bestellte am Telefon."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv30-13"
+        },
+        {
+          "q": "Wie ist Lena ihre Angst losgeworden?",
+          "options": [
+            "Freunde plauderten jeden Tag mit ihr und lachten nicht.",
+            "Sie machte einen Kurs in Deutschland.",
+            "Sie schrieb ein Jahr lang nur."
+          ],
+          "answer": 0,
+          "at": "h6-cv30-12"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv30-16",
+          "at": "h6-cv30-17",
+          "q": {
+            "id": "h6-cv30-q3",
+            "zh": "王教授说，问学员问题的时候要注意什么？",
+            "words": [
+              "王|wang2",
+              "教授|jiao4 shou4",
+              "说|shuo1",
+              "问|wen4",
+              "学员|xue2 yuan2",
+              "问题|wen4 ti2",
+              "的|de5",
+              "时候|shi2 hou5",
+              "要|yao4",
+              "注意|zhu4 yi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wang2/jiao4 shou4/shuo1 , wen4/xue2 yuan2/wen4 ti2/de5/shi2 hou5/yao4/zhu4 yi4/shen2 me5 ?",
+            "de": "Worauf soll Lena nach Professor Wang beim Fragen achten?"
+          },
+          "options": [
+            {
+              "id": "h6-cv30-q3a",
+              "zh": "别问得太直接，因为人在别人面前很脆弱。",
+              "words": [
+                "别|bie2",
+                "问|wen4",
+                "得|de5",
+                "太|tai4",
+                "直接|zhi2 jie1",
+                "因为|yin1 wei4",
+                "人|ren2",
+                "在|zai4",
+                "别人|bie2 ren2",
+                "面前|mian4 qian2",
+                "很|hen3",
+                "脆弱|cui4 ruo4"
+              ],
+              "spoken": "bie2/wen4/de5/tai4/zhi2 jie1 , yin1 wei4/ren2/zai4/bie2 ren2/mian4 qian2/hen3/cui4 ruo4 .",
+              "de": "Nicht zu direkt fragen, weil man vor anderen verletzlich ist."
+            },
+            {
+              "id": "h6-cv30-q3b",
+              "zh": "问题越多越好。",
+              "words": [
+                "问题|wen4 ti2",
+                "越|yue4",
+                "多|duo1",
+                "越|yue4",
+                "好|hao3"
+              ],
+              "spoken": "wen4 ti2/yue4/duo1/yue4/hao3 .",
+              "de": "Je mehr Fragen, desto besser."
+            },
+            {
+              "id": "h6-cv30-q3c",
+              "zh": "只能问他们的名字。",
+              "words": [
+                "只能|zhi3 neng2",
+                "问|wen4",
+                "他们|ta1 men5",
+                "的|de5",
+                "名字|ming2 zi5"
+              ],
+              "spoken": "zhi3 neng2/wen4/ta1 men5/de5/ming2 zi5 .",
+              "de": "Sie darf nur nach den Namen fragen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie lange wartet Lena bei Professor Wang manchmal noch?",
+          "options": [
+            "Zwei Sekunden.",
+            "Gar nicht.",
+            "Zehn Sekunden."
+          ],
+          "answer": 0,
+          "at": "h6-cv30-20"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv30-21",
+          "at": "h6-cv30-22",
+          "q": {
+            "id": "h6-cv30-q4",
+            "zh": "王教授说他们的第一个数据是什么？",
+            "words": [
+              "王|wang2",
+              "教授|jiao4 shou4",
+              "说|shuo1",
+              "他们|ta1 men5",
+              "的|de5",
+              "第|di4",
+              "一|yi1",
+              "个|ge4",
+              "数据|shu4 ju4",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wang2/jiao4 shou4/shuo1/ta1 men5/de5/di4/yi1/ge5/shu4 ju4/shi4/shen2 me5 ?",
+            "de": "Was nennt Professor Wang ihren ersten Messwert?"
+          },
+          "options": [
+            {
+              "id": "h6-cv30-q4a",
+              "zh": "丽娜在他面前等的两秒。",
+              "words": [
+                "丽娜|li4 na4",
+                "在|zai4",
+                "他|ta1",
+                "面前|mian4 qian2",
+                "等|deng3",
+                "的|de5",
+                "两|liang3",
+                "秒|miao3"
+              ],
+              "spoken": "li4 na4/zai4/ta1/mian4 qian2/deng3/de5/liang2/miao3 .",
+              "de": "Lenas zwei Sekunden, die sie bei ihm wartet."
+            },
+            {
+              "id": "h6-cv30-q4b",
+              "zh": "丽娜点汤的那家饭馆。",
+              "words": [
+                "丽娜|li4 na4",
+                "点|dian3",
+                "汤|tang1",
+                "的|de5",
+                "那|na4",
+                "家|jia1",
+                "饭馆|fan4 guan3"
+              ],
+              "spoken": "li4 na4/dian3/tang1/de5/na4/jia1/fan4 guan3 .",
+              "de": "Das Restaurant, in dem Lena Suppe bestellte."
+            },
+            {
+              "id": "h6-cv30-q4c",
+              "zh": "文献里的一个数字。",
+              "words": [
+                "文献|wen2 xian4",
+                "里|li3",
+                "的|de5",
+                "一|yi1",
+                "个|ge4",
+                "数字|shu4 zi4"
+              ],
+              "spoken": "wen2 xian4/li3/de5/yi2/ge5/shu4 zi4 .",
+              "de": "Eine Zahl aus der Fachliteratur."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv30-02",
+            "h6-cv30-11",
+            "h6-cv30-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "挫折|cuo4 zhe2",
+            "本能|ben3 neng2",
+            "摆脱|bai3 tuo1",
+            "脆弱|cui4 ruo4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

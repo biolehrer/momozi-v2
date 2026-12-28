@@ -2942,6 +2942,104 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g581",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 427",
+      "title": "Was man …: 所 + Verb",
+      "summary": "所 (suǒ) vor einem Verb macht daraus „das, was man …“. Meist folgt 的 und oft ein Nomen: 我所知道的 (wǒ suǒ zhīdào de) „das, was ich weiß“, 他所说的情况 „die Lage, die er beschreibt“. Es klingt schriftlich und genau. 这就是我们所需要的人。 Das sind genau die Leute, die wir brauchen.",
+      "explain": [
+        "Das Verb hat dann kein eigenes Objekt mehr: Das Nomen am Ende ist das, was gewusst, gesagt oder gebraucht wird. 你所选的学员 heißt „die Teilnehmenden, die du ausgewählt hast“. Wer handelt, steht vor 所: 王教授所提的问题 „die Fragen, die Professor Wang stellt“.",
+        "Im Gespräch lässt man 所 meist weg: 我知道的, 你选的学员. Mit 所 wird der Satz förmlicher, wie in Berichten, Aufsätzen und Reden. Bekannte Wörter mit diesem 所: 所有 „alles, was es gibt“, 无所谓 „egal“."
+      ],
+      "patterns": [
+        {
+          "form": "(Wer) + 所 + Verb + 的 (+ Nomen)",
+          "de": "das, was (jemand) …; der/die …, den (jemand) …"
+        },
+        {
+          "form": "所 + Verb + 的 + 是 …",
+          "de": "was man …, ist …"
+        }
+      ],
+      "examples": [
+        "h6-l145-s19",
+        "h6-l145-s20",
+        "h6-l145-s23"
+      ],
+      "pitfalls": [
+        "Hinter das Verb kommt kein Objekt: 我所认识的人 „die Leute, die ich kenne“, nicht 我所认识他们的人.",
+        "所 + Verb ist nicht 所以 „deshalb“: In 我所想的 steht ein Verb hinter 所, in 所以我想 beginnt ein neuer Satzteil."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g580",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 454",
+      "title": "Zwar (schriftlich): 虽 …，但 …",
+      "summary": "虽 (suī) ist die kurze, schriftliche Form von 虽然 „obwohl, zwar“. Es steht im ersten Satzteil direkt hinter dem Subjekt, der zweite beginnt mit 但 (dàn), 但是 oder 却 (què): 她虽精通五种语言，但说中文还是会紧张 (tā suī jīngtōng wǔ zhǒng yǔyán dàn shuō Zhōngwén háishi huì jǐnzhāng)。 Sie beherrscht zwar fünf Sprachen, wird beim Chinesischsprechen aber trotzdem nervös.",
+      "explain": [
+        "虽 klingt knapp und gehoben, wie in Zeitungen, Berichten und Reden. Oft folgt ein kurzes Adjektiv oder ein Verb: 实验虽小，但很重要 „das Experiment ist zwar klein, aber wichtig“. Im Gespräch sagt man meist 虽然 … 但是 ….",
+        "Ein Subjekt, das beide Satzteile teilen, steht vor 虽: 他虽年轻，却很有经验。 Hat der zweite Teil ein eigenes Subjekt, steht es hinter 但: 房间虽小，但我们住得很舒服 (fángjiān suī xiǎo dàn wǒmen zhù de hěn shūfu)。"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 虽 + …，但/却 + …",
+          "de": "zwar …, aber …"
+        },
+        {
+          "form": "虽 + Adjektiv，但 + …",
+          "de": "zwar …, aber … (knapp, schriftlich)"
+        }
+      ],
+      "examples": [
+        "h6-l146-s19",
+        "h6-l146-s20",
+        "h6-l146-s21"
+      ],
+      "pitfalls": [
+        "虽 steht nicht vor dem Subjekt: 她虽很累, nicht 虽她很累. Vor dem Subjekt steht 虽然: 虽然她很累，但是….",
+        "Beide Hälften gehören zusammen: Nach 虽 erwartet man ein 但, 但是 oder 却; ohne zweiten Teil bleibt der Satz in der Luft."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g589",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die kaiserlichen Beamtenprüfungen",
+      "summary": "Über viele Jahrhunderte wählte der chinesische Staat seine Beamten durch schriftliche Prüfungen aus, die 科举 (kējǔ) hießen. Sie begannen in der Sui-Zeit um 600 und wurden 1905 abgeschafft, nach rund 1300 Jahren.",
+      "explain": [
+        "In der Ming- und Qing-Zeit gab es drei Stufen, alle drei Jahre: die Prüfung in der Provinz, 乡试 (xiāngshì), die Prüfung in der Hauptstadt, 会试 (huìshì), und zuletzt die Palastprüfung vor dem Kaiser, 殿试 (diànshì). Wer dort Erster wurde, hieß 状元 (zhuàngyuán); im ersten Rang standen nur drei Namen.",
+        "Geprüft wurde vor allem, wie gut man die alten konfuzianischen Schriften kannte und wie man darüber schrieb. Viele lernten von Kind an jahrelang dafür, die meisten bestanden nie. Am 2. September 1905 bestimmte ein kaiserlicher Erlass, dass ab dem folgenden Jahr keine Prüfungen mehr stattfinden. Bis heute nennt man den Besten eines Jahrgangs, etwa bei der Hochschulaufnahmeprüfung, gern 状元 (zhuàngyuán)."
+      ],
+      "patterns": [
+        {
+          "form": "科举 (kējǔ)",
+          "de": "kaiserliche Beamtenprüfungen"
+        },
+        {
+          "form": "殿试 (diànshì)",
+          "de": "Palastprüfung vor dem Kaiser"
+        },
+        {
+          "form": "状元 (zhuàngyuán)",
+          "de": "Bester der Palastprüfung; Jahrgangsbester"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

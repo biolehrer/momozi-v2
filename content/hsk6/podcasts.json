@@ -39465,6 +39465,1286 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-pc30",
+      "title": "Sprechen trotz Angst",
+      "scene": "Haoran in Peking, Xinyi per Video aus Hamburg: Warum bringt man kein Wort heraus, wenn man es kann?",
+      "speakers": {
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc30-01",
+          "who": "haoran",
+          "zh": "大家好！昨天刚录完一期，今天星期天，我们再加一期。我是浩然，我在北京，现在是晚上八点。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "昨天|zuo2 tian1",
+            "刚|gang1",
+            "录|lu4",
+            "完|wan2",
+            "一|yi1",
+            "期|qi1",
+            "今天|jin1 tian1",
+            "星期天|xing1 qi1 tian1",
+            "我们|wo3 men5",
+            "再|zai4",
+            "加|jia1",
+            "一|yi1",
+            "期|qi1",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3"
+          ],
+          "spoken": "da4 jia1/hao3 ! zuo2 tian1/gang1/lu4/wan2/yi4/qi1 , jin1 tian1/xing1 qi1 tian1 , wo3 men5/zai4/jia1/yi4/qi1 . wo3/shi4/hao4 ran2 , wo3/zai4/bei3 jing1 , xian4 zai4/shi4/wan3 shang5/ba1/dian3 .",
+          "de": "Hallo zusammen! Gestern haben wir gerade erst eine Folge aufgenommen, heute ist Sonntag, und wir legen noch eine nach. Ich bin Haoran, ich bin in Peking, und es ist acht Uhr abends.",
+          "lit": "Hallo alle! Gestern haben wir gerade eine Folge fertig aufgenommen, heute ist Sonntag, wir fügen noch eine Folge hinzu. Ich bin Haoran, ich bin in Peking, jetzt ist es acht Uhr abends."
+        },
+        {
+          "id": "h6-pc30-02",
+          "who": "xinyi",
+          "zh": "我是欣怡，我在汉堡，这里才下午一点。我们差了七个小时。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "这里|zhe4 li3",
+            "才|cai2",
+            "下午|xia4 wu3",
+            "一|yi1",
+            "点|dian3",
+            "我们|wo3 men5",
+            "差|cha4",
+            "了|le5",
+            "七|qi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "wo3/shi4/xin1 yi2 , wo3/zai4/han4 bao3 , zhe4 li5/cai2/xia4 wu3/yi1/dian3 . wo3 men5/cha4/le5/qi1/ge5/xiao3 shi2 .",
+          "de": "Ich bin Xinyi, ich bin in Hamburg, hier ist es erst ein Uhr mittags. Zwischen uns liegen sieben Stunden.",
+          "lit": "Ich bin Xinyi, ich bin in Hamburg, hier ist es erst ein Uhr nachmittags. Wir liegen sieben Stunden auseinander."
+        },
+        {
+          "id": "h6-pc30-03",
+          "who": "haoran",
+          "zh": "今天的话题有点儿特别：明明会说，为什么就是不敢开口？",
+          "words": [
+            "今天|jin1 tian1",
+            "的话|de5 hua4",
+            "题|ti2",
+            "有点儿|you3 dian3 r5",
+            "特别|te4 bie2",
+            "明明|ming2 ming2",
+            "会|hui4",
+            "说|shuo1",
+            "为什么|wei4 shen2 me5",
+            "就是|jiu4 shi4",
+            "不|bu4",
+            "敢|gan3",
+            "开|kai1",
+            "口|kou3"
+          ],
+          "spoken": "jin1 tian1/de5 hua4/ti2/you2 dian3 r5/te4 bie2 : ming2 ming2/hui4/shuo1 , wei4 shen2 me5/jiu4 shi4/bu4/gan3/kai1/kou3 ?",
+          "de": "Unser Thema heute ist etwas besonders: Warum traut man sich nicht zu sprechen, obwohl man es doch kann?",
+          "lit": "Das Thema heute ist etwas besonders: Man kann doch eindeutig sprechen, warum traut man sich einfach nicht, den Mund aufzumachen?"
+        },
+        {
+          "id": "h6-pc30-04",
+          "who": "xinyi",
+          "zh": "这个话题我太熟悉了。我在汉堡读书，每个星期还要上两次德语课。",
+          "words": [
+            "这个|zhe4 ge5",
+            "话题|hua4 ti2",
+            "我|wo3",
+            "太|tai4",
+            "熟悉|shu2 xi5",
+            "了|le5",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "读书|du2 shu1",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "还|hai2",
+            "要|yao4",
+            "上|shang4",
+            "两|liang3",
+            "次|ci4",
+            "德语|de2 yu3",
+            "课|ke4"
+          ],
+          "spoken": "zhe4 ge5/hua4 ti2/wo3/tai4/shu2 xi5/le5 . wo3/zai4/han4 bao3/du2 shu1 , mei3/ge5/xing1 qi1/hai2/yao4/shang4/liang3/ci4/de2 yu3/ke4 .",
+          "de": "Das Thema kenne ich nur zu gut. Ich studiere in Hamburg und habe jede Woche noch zweimal Deutschkurs.",
+          "lit": "Dieses Thema ist mir zu vertraut. Ich studiere in Hamburg, jede Woche muss ich noch zweimal Deutschunterricht haben."
+        },
+        {
+          "id": "h6-pc30-05",
+          "who": "haoran",
+          "zh": "你的德语不是学了好几年了吗？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "德语|de2 yu3",
+            "不|bu4",
+            "是|shi4",
+            "学|xue2",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "年|nian2",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/de5/de2 yu3/bu2/shi4/xue2/le5/hao2/ji3/nian2/le5/ma5 ?",
+          "de": "Lernst du Deutsch nicht schon seit ein paar Jahren?",
+          "lit": "Hast du Deutsch nicht schon etliche Jahre gelernt?"
+        },
+        {
+          "id": "h6-pc30-06",
+          "who": "xinyi",
+          "zh": "是啊。德语的书我看得懂，报告也写得出来。然而一到课上要说，我的脑子就空了。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "德语|de2 yu3",
+            "的|de5",
+            "书|shu1",
+            "我|wo3",
+            "看|kan4",
+            "得|de5",
+            "懂|dong3",
+            "报告|bao4 gao4",
+            "也|ye3",
+            "写|xie3",
+            "得|de5",
+            "出来|chu1 lai2",
+            "然而|ran2 er2",
+            "一|yi1",
+            "到|dao4",
+            "课|ke4",
+            "上|shang4",
+            "要|yao4",
+            "说|shuo1",
+            "我|wo3",
+            "的|de5",
+            "脑子|nao3 zi5",
+            "就|jiu4",
+            "空|kong1",
+            "了|le5"
+          ],
+          "spoken": "shi4/a5 . de2 yu3/de5/shu1/wo3/kan4/de5/dong3 , bao4 gao4/ye2/xie3/de5/chu1 lai5 . ran2 er2/yi2/dao4/ke4/shang4/yao4/shuo1 , wo3/de5/nao3 zi5/jiu4/kong1/le5 .",
+          "de": "Ja. Deutsche Bücher verstehe ich, Berichte bekomme ich auch hin. Aber sobald ich im Kurs sprechen soll, ist mein Kopf leer.",
+          "lit": "Ja. Deutsche Bücher kann ich lesen und verstehen, Berichte kann ich auch schreiben. Jedoch sobald ich im Unterricht sprechen soll, wird mein Kopf leer."
+        },
+        {
+          "id": "h6-pc30-07",
+          "who": "haoran",
+          "zh": "脑子空了？是太紧张了吧？",
+          "words": [
+            "脑子|nao3 zi5",
+            "空|kong1",
+            "了|le5",
+            "是|shi4",
+            "太|tai4",
+            "紧张|jin3 zhang1",
+            "了|le5",
+            "吧|ba5"
+          ],
+          "spoken": "nao3 zi5/kong1/le5 ? shi4/tai4/jin3 zhang1/le5/ba5 ?",
+          "de": "Der Kopf ist leer? Du bist wohl zu nervös?",
+          "lit": "Der Kopf ist leer geworden? Es ist wohl zu viel Anspannung?"
+        },
+        {
+          "id": "h6-pc30-08",
+          "who": "xinyi",
+          "zh": "对。老师一叫我的名字，我心里就想：要是说错了，大家会不会笑我？",
+          "words": [
+            "对|dui4",
+            "老师|lao3 shi1",
+            "一|yi1",
+            "叫|jiao4",
+            "我|wo3",
+            "的|de5",
+            "名字|ming2 zi5",
+            "我|wo3",
+            "心里|xin1 li3",
+            "就|jiu4",
+            "想|xiang3",
+            "要是|yao4 shi5",
+            "说|shuo1",
+            "错|cuo4",
+            "了|le5",
+            "大家|da4 jia1",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "笑|xiao4",
+            "我|wo3"
+          ],
+          "spoken": "dui4 . lao3 shi1/yi2/jiao4/wo3/de5/ming2 zi5 , wo3/xin1 li3/jiu4/xiang3 : yao4 shi5/shuo1/cuo4/le5 , da4 jia1/hui4/bu5/hui4/xiao4/wo3 ?",
+          "de": "Genau. Sobald die Lehrerin meinen Namen ruft, denke ich: Wenn ich jetzt einen Fehler mache, lachen dann alle über mich?",
+          "lit": "Ja. Sobald die Lehrerin meinen Namen ruft, denke ich im Herzen: Wenn ich falsch spreche, werden alle mich auslachen oder nicht?"
+        },
+        {
+          "id": "h6-pc30-09",
+          "who": "xinyi",
+          "zh": "等我想好了怎么说，别的同学已经回答完了。",
+          "words": [
+            "等|deng3",
+            "我|wo3",
+            "想|xiang3",
+            "好|hao3",
+            "了|le5",
+            "怎么|zen3 me5",
+            "说|shuo1",
+            "别的|bie2 de5",
+            "同学|tong2 xue2",
+            "已经|yi3 jing1",
+            "回答|hui2 da2",
+            "完|wan2",
+            "了|le5"
+          ],
+          "spoken": "deng2/wo2/xiang2/hao3/le5/zen3 me5/shuo1 , bie2 de5/tong2 xue2/yi3 jing1/hui2 da2/wan2/le5 .",
+          "de": "Bis ich mir überlegt habe, wie ich es sage, haben die anderen längst geantwortet.",
+          "lit": "Bis ich mir gut überlegt habe, wie ich es sage, haben die anderen Mitschüler schon fertig geantwortet."
+        },
+        {
+          "id": "h6-pc30-10",
+          "who": "haoran",
+          "zh": "丽娜现在做的研究，说的正是这个。",
+          "words": [
+            "丽娜|li4 na4",
+            "现在|xian4 zai4",
+            "做|zuo4",
+            "的|de5",
+            "研究|yan2 jiu1",
+            "说|shuo1",
+            "的|de5",
+            "正|zheng4",
+            "是|shi4",
+            "这个|zhe4 ge5"
+          ],
+          "spoken": "li4 na4/xian4 zai4/zuo4/de5/yan2 jiu1 , shuo1/de5/zheng4/shi4/zhe4 ge5 .",
+          "de": "Genau darum geht es in Lenas Forschung gerade.",
+          "lit": "Die Forschung, die Lena jetzt macht, spricht genau hiervon."
+        },
+        {
+          "id": "h6-pc30-11",
+          "who": "haoran",
+          "zh": "她每个星期四晚上跟王教授一起，研究大人为什么怕说外语。",
+          "words": [
+            "她|ta1",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "四|si4",
+            "晚上|wan3 shang5",
+            "跟|gen1",
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "一起|yi4 qi3",
+            "研究|yan2 jiu1",
+            "大人|da4 ren5",
+            "为什么|wei4 shen2 me5",
+            "怕|pa4",
+            "说|shuo1",
+            "外语|wai4 yu3"
+          ],
+          "spoken": "ta1/mei3/ge5/xing1 qi1/si4/wan3 shang5/gen1/wang2/jiao4 shou4/yi4 qi3 , yan2 jiu1/da4 ren5/wei4 shen2 me5/pa4/shuo1/wai4 yu3 .",
+          "de": "Jeden Donnerstagabend untersucht sie mit Professor Wang, warum Erwachsene Angst haben, eine Fremdsprache zu sprechen.",
+          "lit": "Jeden Donnerstagabend erforscht sie zusammen mit Professor Wang, warum Erwachsene fürchten, Fremdsprachen zu sprechen."
+        },
+        {
+          "id": "h6-pc30-12",
+          "who": "xinyi",
+          "zh": "我知道！上次视频的时候她说过，他们找了十二个学员。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "上|shang4",
+            "次|ci4",
+            "视频|shi4 pin2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "说|shuo1",
+            "过|guo5",
+            "他们|ta1 men5",
+            "找|zhao3",
+            "了|le5",
+            "十|shi2",
+            "二|er4",
+            "个|ge4",
+            "学员|xue2 yuan2"
+          ],
+          "spoken": "wo3/zhi1 dao4 ! shang4/ci4/shi4 pin2/de5/shi2 hou5/ta1/shuo1/guo5 , ta1 men5/zhao3/le5/shi2/er4/ge5/xue2 yuan2 .",
+          "de": "Ich weiß! Beim letzten Videoanruf hat sie erzählt, dass sie zwölf Teilnehmende gefunden haben.",
+          "lit": "Ich weiß! Beim letzten Video hat sie gesagt, sie haben zwölf Kursteilnehmer gesucht."
+        },
+        {
+          "id": "h6-pc30-13",
+          "who": "haoran",
+          "zh": "对。丽娜说，那些学员所害怕的，跟你一样：不是不会说，是怕说错。",
+          "words": [
+            "对|dui4",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "那些|na4 xie1",
+            "学员|xue2 yuan2",
+            "所|suo3",
+            "害怕|hai4 pa4",
+            "的|de5",
+            "跟|gen1",
+            "你|ni3",
+            "一样|yi2 yang4",
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "是|shi4",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4"
+          ],
+          "spoken": "dui4 . li4 na4/shuo1 , na4 xie1/xue2 yuan2/suo3/hai4 pa4/de5 , gen1/ni3/yi2 yang4 : bu2/shi4/bu2/hui4/shuo1 , shi4/pa4/shuo1/cuo4 .",
+          "de": "Genau. Lena sagt, die Teilnehmenden fürchten dasselbe wie du: Sie können es, sie haben nur Angst vor Fehlern.",
+          "lit": "Ja. Lena sagt, was jene Kursteilnehmer fürchten, ist wie bei dir: Nicht, dass sie nicht sprechen können, sondern sie fürchten, falsch zu sprechen."
+        },
+        {
+          "id": "h6-pc30-14",
+          "who": "haoran",
+          "zh": "其中有一位女士，以前在联合国当了三十年翻译，精通五种语言。",
+          "words": [
+            "其中|qi2 zhong1",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "女士|nv3 shi4",
+            "以前|yi3 qian2",
+            "在|zai4",
+            "联合国|lian2 he2 guo2",
+            "当|dang1",
+            "了|le5",
+            "三|san1",
+            "十|shi2",
+            "年|nian2",
+            "翻译|fan1 yi4",
+            "精通|jing1 tong1",
+            "五|wu3",
+            "种|zhong3",
+            "语言|yu3 yan2"
+          ],
+          "spoken": "qi2 zhong1/you3/yi2/wei4/nv3 shi4 , yi3 qian2/zai4/lian2 he2 guo2/dang1/le5/san1/shi2/nian2/fan1 yi4 , jing1 tong1/wu2/zhong2/yu3 yan2 .",
+          "de": "Darunter ist eine Frau, die dreißig Jahre bei den Vereinten Nationen gedolmetscht hat und fünf Sprachen fließend spricht.",
+          "lit": "Darunter gibt es eine Dame, die früher bei den Vereinten Nationen dreißig Jahre Übersetzerin war und fünf Sprachen beherrscht."
+        },
+        {
+          "id": "h6-pc30-15",
+          "who": "xinyi",
+          "zh": "精通五种语言，还会怕说中文？",
+          "words": [
+            "精通|jing1 tong1",
+            "五|wu3",
+            "种|zhong3",
+            "语言|yu3 yan2",
+            "还|hai2",
+            "会|hui4",
+            "怕|pa4",
+            "说|shuo1",
+            "中文|zhong1 wen2"
+          ],
+          "spoken": "jing1 tong1/wu2/zhong2/yu3 yan2 , hai2/hui4/pa4/shuo1/zhong1 wen2 ?",
+          "de": "Fünf Sprachen fließend, und trotzdem Angst vorm Chinesischsprechen?",
+          "lit": "Fünf Sprachen beherrschen, und dann noch Angst haben, Chinesisch zu sprechen?"
+        },
+        {
+          "id": "h6-pc30-16",
+          "who": "haoran",
+          "zh": "是啊。她虽给总理当过翻译，但说中文的时候，耳朵还是会红。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "她|ta1",
+            "虽|sui1",
+            "给|gei3",
+            "总理|zong3 li3",
+            "当|dang1",
+            "过|guo5",
+            "翻译|fan1 yi4",
+            "但|dan4",
+            "说|shuo1",
+            "中文|zhong1 wen2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "耳朵|er3 duo5",
+            "还是|hai2 shi5",
+            "会|hui4",
+            "红|hong2"
+          ],
+          "spoken": "shi4/a5 . ta1/sui1/gei2/zong2 li3/dang1/guo5/fan1 yi4 , dan4/shuo1/zhong1 wen2/de5/shi2 hou5 , er3 duo5/hai2 shi5/hui4/hong2 .",
+          "de": "Ja. Sie hat zwar für Premierminister gedolmetscht, aber wenn sie Chinesisch spricht, werden ihre Ohren trotzdem rot.",
+          "lit": "Ja. Sie war zwar für Premierminister Übersetzerin, aber wenn sie Chinesisch spricht, werden die Ohren trotzdem rot."
+        },
+        {
+          "id": "h6-pc30-17",
+          "who": "xinyi",
+          "zh": "听你这么说，我放心多了。原来不只是我这样。",
+          "words": [
+            "听|ting1",
+            "你|ni3",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "我|wo3",
+            "放心|fang4 xin1",
+            "多|duo1",
+            "了|le5",
+            "原来|yuan2 lai2",
+            "不|bu4",
+            "只是|zhi3 shi4",
+            "我|wo3",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "ting1/ni3/zhe4 me5/shuo1 , wo3/fang4 xin1/duo1/le5 . yuan2 lai2/bu4/zhi3 shi4/wo3/zhe4 yang4 .",
+          "de": "Wenn ich das höre, bin ich viel beruhigter. Es geht also nicht nur mir so.",
+          "lit": "Wenn ich dich so sprechen höre, bin ich viel beruhigter. Es stellt sich heraus, nicht nur ich bin so."
+        },
+        {
+          "id": "h6-pc30-18",
+          "who": "haoran",
+          "zh": "说到怕，我也给大家讲一件事。去年六月我们第一次做直播，你还记得吗？",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "怕|pa4",
+            "我|wo3",
+            "也|ye3",
+            "给|gei3",
+            "大家|da4 jia1",
+            "讲|jiang3",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "去年|qu4 nian2",
+            "六|liu4",
+            "月|yue4",
+            "我们|wo3 men5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "做|zuo4",
+            "直播|zhi2 bo1",
+            "你|ni3",
+            "还|hai2",
+            "记得|ji4 de5",
+            "吗|ma5"
+          ],
+          "spoken": "shuo1/dao4/pa4 , wo2/ye2/gei3/da4 jia1/jiang3/yi2/jian4/shi4 . qu4 nian2/liu4/yue4/wo3 men5/di4/yi1/ci4/zuo4/zhi2 bo1 , ni3/hai2/ji4 de5/ma5 ?",
+          "de": "Wo wir von Angst reden, erzähle ich auch etwas. Weißt du noch, unsere erste Live-Sendung im Juni letzten Jahres?",
+          "lit": "Wenn wir vom Fürchten sprechen, erzähle ich allen auch eine Sache. Im Juni letzten Jahres haben wir zum ersten Mal live gesendet, erinnerst du dich noch?"
+        },
+        {
+          "id": "h6-pc30-19",
+          "who": "xinyi",
+          "zh": "当然记得！有人在留言里问你：浩然，你的女朋友是谁？",
+          "words": [
+            "当然|dang1 ran2",
+            "记得|ji4 de5",
+            "有|you3",
+            "人|ren2",
+            "在|zai4",
+            "留言|liu2 yan2",
+            "里|li3",
+            "问|wen4",
+            "你|ni3",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "的|de5",
+            "女朋友|nv3 peng2 you5",
+            "是|shi4",
+            "谁|shei2"
+          ],
+          "spoken": "dang1 ran2/ji4 de5 ! you3/ren2/zai4/liu2 yan2/li3/wen4/ni3 : hao4 ran2 , ni3/de5/nv3 peng2 you5/shi4/shei2 ?",
+          "de": "Natürlich! Jemand fragte dich in den Kommentaren: Haoran, wer ist deine Freundin?",
+          "lit": "Natürlich erinnere ich mich! Jemand fragte dich in einer Nachricht: Haoran, wer ist deine Freundin?"
+        },
+        {
+          "id": "h6-pc30-20",
+          "who": "haoran",
+          "zh": "我的脸马上就红了，说了半天“这个……这个……”，别的什么也说不出来。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "脸|lian3",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "红|hong2",
+            "了|le5",
+            "说|shuo1",
+            "了|le5",
+            "半天|ban4 tian1",
+            "这个|zhe4 ge5",
+            "这个|zhe4 ge5",
+            "别的|bie2 de5",
+            "什么|shen2 me5",
+            "也|ye3",
+            "说|shuo1",
+            "不|bu4",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "wo3/de5/lian2/ma3 shang4/jiu4/hong2/le5 , shuo1/le5/ban4 tian1/zhe4 ge5/zhe4 ge5 , bie2 de5/shen2 me5/ye3/shuo1/bu4/chu1 lai5 .",
+          "de": "Ich wurde sofort rot, sagte ewig nur „also … also …“ und brachte sonst nichts heraus.",
+          "lit": "Mein Gesicht wurde sofort rot, ich sagte eine ganze Weile „das … das …“, anderes konnte ich gar nicht herausbringen."
+        },
+        {
+          "id": "h6-pc30-21",
+          "who": "xinyi",
+          "zh": "最后还是晓雨自己走进画面，说：是我。",
+          "words": [
+            "最后|zui4 hou4",
+            "还是|hai2 shi5",
+            "晓雨|xiao3 yu3",
+            "自己|zi4 ji3",
+            "走|zou3",
+            "进|jin4",
+            "画面|hua4 mian4",
+            "说|shuo1",
+            "是|shi4",
+            "我|wo3"
+          ],
+          "spoken": "zui4 hou4/hai2 shi5/xiao2 yu3/zi4 ji2/zou3/jin4/hua4 mian4 , shuo1 : shi4/wo3 .",
+          "de": "Am Ende kam Xiaoyu selbst ins Bild und sagte: Ich bin es.",
+          "lit": "Am Ende ist doch Xiaoyu selbst ins Bild gegangen und hat gesagt: Ich bin es."
+        },
+        {
+          "id": "h6-pc30-22",
+          "who": "haoran",
+          "zh": "所以说，怕说错跟会不会说没有关系。我在播客里说了四年，还是会紧张。",
+          "words": [
+            "所以|suo3 yi3",
+            "说|shuo1",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4",
+            "跟|gen1",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "没有|mei2 you3",
+            "关系|guan1 xi4",
+            "我|wo3",
+            "在|zai4",
+            "播客|bo1 ke4",
+            "里|li3",
+            "说|shuo1",
+            "了|le5",
+            "四|si4",
+            "年|nian2",
+            "还是|hai2 shi5",
+            "会|hui4",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "suo2 yi3/shuo1 , pa4/shuo1/cuo4/gen1/hui4/bu5/hui4/shuo1/mei2 you3/guan1 xi4 . wo3/zai4/bo1 ke4/li3/shuo1/le5/si4/nian2 , hai2 shi5/hui4/jin3 zhang1 .",
+          "de": "Angst vor Fehlern hat also nichts damit zu tun, ob man sprechen kann. Ich rede seit vier Jahren im Podcast und bin trotzdem manchmal nervös.",
+          "lit": "Darum heißt es: Angst, falsch zu sprechen, hat nichts damit zu tun, ob man sprechen kann. Ich spreche seit vier Jahren im Podcast und werde trotzdem nervös."
+        },
+        {
+          "id": "h6-pc30-23",
+          "who": "xinyi",
+          "zh": "那丽娜他们有没有好办法？",
+          "words": [
+            "那|na4",
+            "丽娜|li4 na4",
+            "他们|ta1 men5",
+            "有|you3",
+            "没有|mei2 you3",
+            "好|hao3",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "na4/li4 na4/ta1 men5/you3/mei2 you2/hao3/ban4 fa3 ?",
+          "de": "Und haben Lena und Professor Wang einen guten Rat?",
+          "lit": "Und haben Lena und die anderen eine gute Methode?"
+        },
+        {
+          "id": "h6-pc30-24",
+          "who": "haoran",
+          "zh": "有一个学生每天骑摩托车上学，在头盔里用中文自言自语。没人听得见，他说错了也毫不在乎。",
+          "words": [
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "学生|xue2 sheng1",
+            "每|mei3",
+            "天|tian1",
+            "骑|qi2",
+            "摩托车|mo2 tuo1 che1",
+            "上学|shang4 xue2",
+            "在|zai4",
+            "头盔|tou2 kui1",
+            "里|li3",
+            "用|yong4",
+            "中文|zhong1 wen2",
+            "自言自语|zi4 yan2 zi4 yu3",
+            "没|mei2",
+            "人|ren2",
+            "听|ting1",
+            "得|de5",
+            "见|jian4",
+            "他|ta1",
+            "说|shuo1",
+            "错|cuo4",
+            "了|le5",
+            "也|ye3",
+            "毫不|hao2 bu4",
+            "在乎|zai4 hu5"
+          ],
+          "spoken": "you3/yi2/ge5/xue2 sheng1/mei3/tian1/qi2/mo2 tuo1 che1/shang4 xue2 , zai4/tou2 kui1/li3/yong4/zhong1 wen2/zi4 yan2 zi4 yu3 . mei2/ren2/ting1/de5/jian4 , ta1/shuo1/cuo4/le5/ye3/hao2 bu4/zai4 hu5 .",
+          "de": "Ein Student fährt jeden Tag mit dem Motorrad zur Uni und führt unter dem Helm Selbstgespräche auf Chinesisch. Niemand hört ihn, also sind ihm Fehler völlig egal.",
+          "lit": "Es gibt einen Studenten, der jeden Tag mit dem Motorrad zur Schule fährt und im Helm auf Chinesisch Selbstgespräche führt. Niemand kann es hören, auch wenn er falsch spricht, kümmert es ihn nicht im Geringsten."
+        },
+        {
+          "id": "h6-pc30-25",
+          "who": "xinyi",
+          "zh": "这个办法好！我在汉堡骑自行车，也可以在路上用德语自言自语。",
+          "words": [
+            "这个|zhe4 ge5",
+            "办法|ban4 fa3",
+            "好|hao3",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "骑|qi2",
+            "自行车|zi4 xing2 che1",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "在|zai4",
+            "路上|lu4 shang5",
+            "用|yong4",
+            "德语|de2 yu3",
+            "自言自语|zi4 yan2 zi4 yu3"
+          ],
+          "spoken": "zhe4 ge5/ban4 fa2/hao3 ! wo3/zai4/han4 bao3/qi2/zi4 xing2 che1 , ye2/ke2 yi3/zai4/lu4 shang5/yong4/de2 yu3/zi4 yan2 zi4 yu3 .",
+          "de": "Gute Idee! Ich fahre in Hamburg Fahrrad, da kann ich unterwegs auch auf Deutsch mit mir selbst reden.",
+          "lit": "Diese Methode ist gut! Ich fahre in Hamburg Fahrrad, ich kann auch unterwegs auf Deutsch Selbstgespräche führen."
+        },
+        {
+          "id": "h6-pc30-26",
+          "who": "haoran",
+          "zh": "可别骑着车说得太专心，要看路！",
+          "words": [
+            "可|ke3",
+            "别|bie2",
+            "骑|qi2",
+            "着|zhe5",
+            "车|che1",
+            "说|shuo1",
+            "得|de5",
+            "太|tai4",
+            "专心|zhuan1 xin1",
+            "要|yao4",
+            "看|kan4",
+            "路|lu4"
+          ],
+          "spoken": "ke3/bie2/qi2/zhe5/che1/shuo1/de5/tai4/zhuan1 xin1 , yao4/kan4/lu4 !",
+          "de": "Aber rede beim Radfahren nicht so konzentriert, schau auf die Straße!",
+          "lit": "Sprich bloß nicht zu konzentriert, während du Rad fährst, du musst auf den Weg schauen!"
+        },
+        {
+          "id": "h6-pc30-27",
+          "who": "xinyi",
+          "zh": "放心吧。此外，我还想试一试丽娜他们的另一个办法：话题要贴近生活。",
+          "words": [
+            "放心|fang4 xin1",
+            "吧|ba5",
+            "此外|ci3 wai4",
+            "我|wo3",
+            "还|hai2",
+            "想|xiang3",
+            "试|shi4",
+            "一|yi1",
+            "试|shi4",
+            "丽娜|li4 na4",
+            "他们|ta1 men5",
+            "的|de5",
+            "另|ling4",
+            "一|yi1",
+            "个|ge4",
+            "办法|ban4 fa3",
+            "话题|hua4 ti2",
+            "要|yao4",
+            "贴近|tie1 jin4",
+            "生活|sheng1 huo2"
+          ],
+          "spoken": "fang4 xin1/ba5 . ci3 wai4 , wo3/hai2/xiang3/shi4/yi2/shi4/li4 na4/ta1 men5/de5/ling4/yi2/ge5/ban4 fa3 : hua4 ti2/yao4/tie1 jin4/sheng1 huo2 .",
+          "de": "Keine Sorge. Außerdem will ich noch Lenas zweiten Rat ausprobieren: Die Themen sollen nah am Alltag sein.",
+          "lit": "Sei beruhigt. Außerdem will ich noch eine andere Methode von Lena und den anderen ausprobieren: Die Themen müssen dem Leben nahekommen."
+        },
+        {
+          "id": "h6-pc30-28",
+          "who": "xinyi",
+          "zh": "比如去面包店买面包、在宿舍跟邻居聊天、去银行办事，这些都是衣食住行。",
+          "words": [
+            "比如|bi3 ru2",
+            "去|qu4",
+            "面包|mian4 bao1",
+            "店|dian4",
+            "买|mai3",
+            "面包|mian4 bao1",
+            "在|zai4",
+            "宿舍|su4 she4",
+            "跟|gen1",
+            "邻居|lin2 ju1",
+            "聊|liao2",
+            "天|tian1",
+            "去|qu4",
+            "银行|yin2 hang2",
+            "办事|ban4 shi4",
+            "这些|zhe4 xie1",
+            "都|dou1",
+            "是|shi4",
+            "衣食住行|yi1 shi2 zhu4 xing2"
+          ],
+          "spoken": "bi3 ru2/qu4/mian4 bao1/dian4/mai3/mian4 bao1 , zai4/su4 she4/gen1/lin2 ju1/liao2/tian1 , qu4/yin2 hang2/ban4 shi4 , zhe4 xie1/dou1/shi4/yi1 shi2 zhu4 xing2 .",
+          "de": "Zum Beispiel Brot beim Bäcker kaufen, im Wohnheim mit den Nachbarn plaudern, etwas bei der Bank erledigen: alles Alltag.",
+          "lit": "Zum Beispiel in die Bäckerei gehen und Brot kaufen, im Wohnheim mit Nachbarn plaudern, zur Bank gehen und etwas erledigen, das alles ist Kleidung, Essen, Wohnen und Fortbewegung."
+        },
+        {
+          "id": "h6-pc30-29",
+          "who": "haoran",
+          "zh": "对，从衣食住行开始，比在课上讨论大问题容易多了。",
+          "words": [
+            "对|dui4",
+            "从|cong2",
+            "衣食住行|yi1 shi2 zhu4 xing2",
+            "开始|kai1 shi3",
+            "比|bi3",
+            "在|zai4",
+            "课|ke4",
+            "上|shang4",
+            "讨论|tao3 lun4",
+            "大|da4",
+            "问题|wen4 ti2",
+            "容易|rong2 yi4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "dui4 , cong2/yi1 shi2 zhu4 xing2/kai1 shi3 , bi3/zai4/ke4/shang4/tao3 lun4/da4/wen4 ti2/rong2 yi4/duo1/le5 .",
+          "de": "Genau, mit dem Alltag anzufangen ist viel leichter, als im Kurs über große Fragen zu diskutieren.",
+          "lit": "Ja, mit Kleidung, Essen, Wohnen und Fortbewegung anzufangen ist viel leichter, als im Unterricht große Fragen zu diskutieren."
+        },
+        {
+          "id": "h6-pc30-30",
+          "who": "xinyi",
+          "zh": "不过我还是有点儿怕。要是我说错了，德国人会不会觉得我很可怜？",
+          "words": [
+            "不过|bu2 guo4",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "有点儿|you3 dian3 r5",
+            "怕|pa4",
+            "要是|yao4 shi5",
+            "我|wo3",
+            "说|shuo1",
+            "错|cuo4",
+            "了|le5",
+            "德国|de2 guo2",
+            "人|ren2",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "觉得|jue2 de5",
+            "我|wo3",
+            "很|hen3",
+            "可怜|ke3 lian2"
+          ],
+          "spoken": "bu2 guo4/wo3/hai2 shi5/you2 dian3 r5/pa4 . yao4 shi5/wo3/shuo1/cuo4/le5 , de2 guo2/ren2/hui4/bu5/hui4/jue2 de5/wo2/hen2/ke3 lian2 ?",
+          "de": "Ein bisschen Angst habe ich trotzdem. Wenn ich Fehler mache, finden die Deutschen mich dann bemitleidenswert?",
+          "lit": "Aber ich habe immer noch ein wenig Angst. Wenn ich falsch spreche, werden die Deutschen mich dann bemitleidenswert finden?"
+        },
+        {
+          "id": "h6-pc30-31",
+          "who": "haoran",
+          "zh": "不会的。丽娜刚来北京的时候，把汤说成了糖，现在她的中文比我的还好。",
+          "words": [
+            "不|bu4",
+            "会|hui4",
+            "的|de5",
+            "丽娜|li4 na4",
+            "刚|gang1",
+            "来|lai2",
+            "北京|bei3 jing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "把|ba3",
+            "汤|tang1",
+            "说|shuo1",
+            "成|cheng2",
+            "了|le5",
+            "糖|tang2",
+            "现在|xian4 zai4",
+            "她|ta1",
+            "的|de5",
+            "中文|zhong1 wen2",
+            "比|bi3",
+            "我|wo3",
+            "的|de5",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "bu2/hui4/de5 . li4 na4/gang1/lai2/bei3 jing1/de5/shi2 hou5 , ba3/tang1/shuo1/cheng2/le5/tang2 , xian4 zai4/ta1/de5/zhong1 wen2/bi2/wo3/de5/hai2/hao3 .",
+          "de": "Bestimmt nicht. Als Lena neu in Peking war, hat sie „Suppe“ wie „Zucker“ ausgesprochen, und heute ist ihr Chinesisch besser als meins.",
+          "lit": "Nein. Als Lena gerade nach Peking gekommen war, hat sie Suppe als Zucker gesagt, jetzt ist ihr Chinesisch noch besser als meins."
+        },
+        {
+          "id": "h6-pc30-32",
+          "who": "xinyi",
+          "zh": "这个我可要告诉丽娜！因此，我决定明天在德语课上第一个举手。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "可|ke3",
+            "要|yao4",
+            "告诉|gao4 su5",
+            "丽娜|li4 na4",
+            "因此|yin1 ci3",
+            "我|wo3",
+            "决定|jue2 ding4",
+            "明天|ming2 tian1",
+            "在|zai4",
+            "德语|de2 yu3",
+            "课|ke4",
+            "上|shang4",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "举|ju3",
+            "手|shou3"
+          ],
+          "spoken": "zhe4 ge5/wo2/ke3/yao4/gao4 su5/li4 na4 ! yin1 ci3 , wo3/jue2 ding4/ming2 tian1/zai4/de2 yu3/ke4/shang4/di4/yi1/ge5/ju2/shou3 .",
+          "de": "Das erzähle ich Lena aber! Deshalb habe ich beschlossen: Morgen melde ich mich im Deutschkurs als Erste.",
+          "lit": "Das muss ich Lena unbedingt sagen! Deshalb habe ich beschlossen, morgen im Deutschunterricht als Erste die Hand zu heben."
+        },
+        {
+          "id": "h6-pc30-33",
+          "who": "haoran",
+          "zh": "好！下次播客，你先用德语跟大家说一声你好。",
+          "words": [
+            "好|hao3",
+            "下|xia4",
+            "次|ci4",
+            "播客|bo1 ke4",
+            "你|ni3",
+            "先|xian1",
+            "用|yong4",
+            "德语|de2 yu3",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "说|shuo1",
+            "一|yi1",
+            "声|sheng1",
+            "你好|ni3 hao3"
+          ],
+          "spoken": "hao3 ! xia4/ci4/bo1 ke4 , ni3/xian1/yong4/de2 yu3/gen1/da4 jia1/shuo1/yi4/sheng1/ni2 hao3 .",
+          "de": "Super! In der nächsten Folge sagst du allen zuerst auf Deutsch Hallo.",
+          "lit": "Gut! Beim nächsten Podcast sagst du allen zuerst auf Deutsch einmal Hallo."
+        },
+        {
+          "id": "h6-pc30-34",
+          "who": "xinyi",
+          "zh": "说好了！大家下次见！",
+          "words": [
+            "说|shuo1",
+            "好|hao3",
+            "了|le5",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "shuo1/hao3/le5 ! da4 jia1/xia4/ci4/jian4 !",
+          "de": "Abgemacht! Bis zum nächsten Mal!",
+          "lit": "Abgemacht! Alle, bis zum nächsten Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie spät ist es in Hamburg, als die Folge aufgenommen wird?",
+          "options": [
+            "Ein Uhr mittags.",
+            "Acht Uhr abends.",
+            "Sieben Uhr morgens."
+          ],
+          "answer": 0,
+          "at": "h6-pc30-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc30-06",
+          "at": "h6-pc30-09",
+          "q": {
+            "id": "h6-pc30-q1",
+            "zh": "欣怡在德语课上为什么不敢说？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "在|zai4",
+              "德语|de2 yu3",
+              "课|ke4",
+              "上|shang4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "敢|gan3",
+              "说|shuo1"
+            ],
+            "spoken": "xin1 yi2/zai4/de2 yu3/ke4/shang4/wei4 shen2 me5/bu4/gan3/shuo1 ?",
+            "de": "Warum traut Xinyi sich im Deutschkurs nicht zu sprechen?"
+          },
+          "options": [
+            {
+              "id": "h6-pc30-q1a",
+              "zh": "她怕说错了大家笑她。",
+              "words": [
+                "她|ta1",
+                "怕|pa4",
+                "说|shuo1",
+                "错|cuo4",
+                "了|le5",
+                "大家|da4 jia1",
+                "笑|xiao4",
+                "她|ta1"
+              ],
+              "spoken": "ta1/pa4/shuo1/cuo4/le5/da4 jia1/xiao4/ta1 .",
+              "de": "Sie hat Angst, dass alle lachen, wenn sie einen Fehler macht."
+            },
+            {
+              "id": "h6-pc30-q1b",
+              "zh": "她看不懂德语的书。",
+              "words": [
+                "她|ta1",
+                "看|kan4",
+                "不|bu4",
+                "懂|dong3",
+                "德语|de2 yu3",
+                "的|de5",
+                "书|shu1"
+              ],
+              "spoken": "ta1/kan4/bu4/dong3/de2 yu3/de5/shu1 .",
+              "de": "Sie versteht keine deutschen Bücher."
+            },
+            {
+              "id": "h6-pc30-q1c",
+              "zh": "老师不让她说。",
+              "words": [
+                "老师|lao3 shi1",
+                "不|bu4",
+                "让|rang4",
+                "她|ta1",
+                "说|shuo1"
+              ],
+              "spoken": "lao3 shi1/bu2/rang4/ta1/shuo1 .",
+              "de": "Die Lehrerin lässt sie nicht sprechen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc30-14",
+          "gap": 14,
+          "wrong": [
+            "贴近|tie1 jin4",
+            "可怜|ke3 lian2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc30-14",
+          "at": "h6-pc30-16",
+          "q": {
+            "id": "h6-pc30-q2",
+            "zh": "那位以前当翻译的女士有什么特别的地方？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "以前|yi3 qian2",
+              "当|dang1",
+              "翻译|fan1 yi4",
+              "的|de5",
+              "女士|nv3 shi4",
+              "有|you3",
+              "什么|shen2 me5",
+              "特别|te4 bie2",
+              "的|de5",
+              "地方|di4 fang1"
+            ],
+            "spoken": "na4/wei4/yi3 qian2/dang1/fan1 yi4/de5/nv3 shi4/you3/shen2 me5/te4 bie2/de5/di4 fang1 ?",
+            "de": "Was ist an der früheren Dolmetscherin besonders?"
+          },
+          "options": [
+            {
+              "id": "h6-pc30-q2a",
+              "zh": "她精通五种语言，可是说中文的时候耳朵还是会红。",
+              "words": [
+                "她|ta1",
+                "精通|jing1 tong1",
+                "五|wu3",
+                "种|zhong3",
+                "语言|yu3 yan2",
+                "可是|ke3 shi4",
+                "说|shuo1",
+                "中文|zhong1 wen2",
+                "的|de5",
+                "时候|shi2 hou5",
+                "耳朵|er3 duo5",
+                "还是|hai2 shi5",
+                "会|hui4",
+                "红|hong2"
+              ],
+              "spoken": "ta1/jing1 tong1/wu2/zhong2/yu3 yan2 , ke3 shi4/shuo1/zhong1 wen2/de5/shi2 hou5/er3 duo5/hai2 shi5/hui4/hong2 .",
+              "de": "Sie spricht fünf Sprachen fließend, bekommt beim Chinesischsprechen aber trotzdem rote Ohren."
+            },
+            {
+              "id": "h6-pc30-q2b",
+              "zh": "她从来不紧张。",
+              "words": [
+                "她|ta1",
+                "从来|cong2 lai2",
+                "不|bu4",
+                "紧张|jin3 zhang1"
+              ],
+              "spoken": "ta1/cong2 lai2/bu4/jin3 zhang1 .",
+              "de": "Sie ist nie nervös."
+            },
+            {
+              "id": "h6-pc30-q2c",
+              "zh": "她一句中文也不会说。",
+              "words": [
+                "她|ta1",
+                "一|yi1",
+                "句|ju4",
+                "中文|zhong1 wen2",
+                "也|ye3",
+                "不|bu4",
+                "会|hui4",
+                "说|shuo1"
+              ],
+              "spoken": "ta1/yi2/ju4/zhong1 wen2/ye3/bu2/hui4/shuo1 .",
+              "de": "Sie kann kein Wort Chinesisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passierte bei Haorans erster Live-Sendung?",
+          "options": [
+            "Auf die Frage nach seiner Freundin wurde er rot und brachte nichts heraus.",
+            "Das Netz fiel aus.",
+            "Xinyi kam zu spät."
+          ],
+          "answer": 0,
+          "at": "h6-pc30-20",
+          "from": "h6-pc30-18"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc30-21"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc30-24",
+          "q": {
+            "id": "h6-pc30-q3",
+            "zh": "那个骑摩托车的学生用什么办法？",
+            "words": [
+              "那个|na4 ge5",
+              "骑|qi2",
+              "摩托车|mo2 tuo1 che1",
+              "的|de5",
+              "学生|xue2 sheng1",
+              "用|yong4",
+              "什么|shen2 me5",
+              "办法|ban4 fa3"
+            ],
+            "spoken": "na4 ge5/qi2/mo2 tuo1 che1/de5/xue2 sheng1/yong4/shen2 me5/ban4 fa3 ?",
+            "de": "Welchen Trick hat der Student mit dem Motorrad?"
+          },
+          "options": [
+            {
+              "id": "h6-pc30-q3a",
+              "zh": "在头盔里用中文自言自语。",
+              "words": [
+                "在|zai4",
+                "头盔|tou2 kui1",
+                "里|li3",
+                "用|yong4",
+                "中文|zhong1 wen2",
+                "自言自语|zi4 yan2 zi4 yu3"
+              ],
+              "spoken": "zai4/tou2 kui1/li3/yong4/zhong1 wen2/zi4 yan2 zi4 yu3 .",
+              "de": "Er führt unter dem Helm Selbstgespräche auf Chinesisch."
+            },
+            {
+              "id": "h6-pc30-q3b",
+              "zh": "每天给王教授打电话。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "给|gei3",
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "mei3/tian1/gei3/wang2/jiao4 shou4/da3 dian4 hua4 .",
+              "de": "Er ruft jeden Tag Professor Wang an."
+            },
+            {
+              "id": "h6-pc30-q3c",
+              "zh": "只在课上说中文。",
+              "words": [
+                "只|zhi3",
+                "在|zai4",
+                "课|ke4",
+                "上|shang4",
+                "说|shuo1",
+                "中文|zhong1 wen2"
+              ],
+              "spoken": "zhi3/zai4/ke4/shang4/shuo1/zhong1 wen2 .",
+              "de": "Er spricht nur im Unterricht Chinesisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will Xinyi auf dem Fahrrad machen?",
+          "options": [
+            "Unterwegs auf Deutsch Selbstgespräche führen.",
+            "Musik hören.",
+            "Mit Lena telefonieren."
+          ],
+          "answer": 0,
+          "at": "h6-pc30-25"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc30-27",
+          "at": "h6-pc30-28",
+          "q": {
+            "id": "h6-pc30-q4",
+            "zh": "欣怡说的衣食住行，有哪些例子？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "说|shuo1",
+              "的|de5",
+              "衣食住行|yi1 shi2 zhu4 xing2",
+              "有|you3",
+              "哪些|na3 xie1",
+              "例子|li4 zi5"
+            ],
+            "spoken": "xin1 yi2/shuo1/de5/yi1 shi2 zhu4 xing2 , you2/na3 xie1/li4 zi5 ?",
+            "de": "Welche Beispiele für den Alltag nennt Xinyi?"
+          },
+          "options": [
+            {
+              "id": "h6-pc30-q4a",
+              "zh": "买面包、跟邻居聊天、去银行办事。",
+              "words": [
+                "买|mai3",
+                "面包|mian4 bao1",
+                "跟|gen1",
+                "邻居|lin2 ju1",
+                "聊|liao2",
+                "天|tian1",
+                "去|qu4",
+                "银行|yin2 hang2",
+                "办事|ban4 shi4"
+              ],
+              "spoken": "mai3/mian4 bao1 , gen1/lin2 ju1/liao2/tian1 , qu4/yin2 hang2/ban4 shi4 .",
+              "de": "Brot kaufen, mit den Nachbarn plaudern, etwas bei der Bank erledigen."
+            },
+            {
+              "id": "h6-pc30-q4b",
+              "zh": "写报告、看书、上课。",
+              "words": [
+                "写|xie3",
+                "报告|bao4 gao4",
+                "看|kan4",
+                "书|shu1",
+                "上课|shang4 ke4"
+              ],
+              "spoken": "xie3/bao4 gao4 , kan4/shu1 , shang4 ke4 .",
+              "de": "Berichte schreiben, lesen, zum Unterricht gehen."
+            },
+            {
+              "id": "h6-pc30-q4c",
+              "zh": "做播客、直播、发留言。",
+              "words": [
+                "做|zuo4",
+                "播客|bo1 ke4",
+                "直播|zhi2 bo1",
+                "发|fa1",
+                "留言|liu2 yan2"
+              ],
+              "spoken": "zuo4/bo1 ke4 , zhi2 bo1 , fa1/liu2 yan2 .",
+              "de": "Podcast machen, live senden, Kommentare schreiben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was beschließt Xinyi am Ende?",
+          "options": [
+            "Morgen im Deutschkurs als Erste die Hand zu heben.",
+            "Den Deutschkurs aufzugeben.",
+            "Nach Peking zurückzufliegen."
+          ],
+          "answer": 0,
+          "at": "h6-pc30-32"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc30-06",
+            "h6-pc30-16",
+            "h6-pc30-24"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "精通|jing1 tong1",
+            "总理|zong3 li3",
+            "自言自语|zi4 yan2 zi4 yu3",
+            "贴近|tie1 jin4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
