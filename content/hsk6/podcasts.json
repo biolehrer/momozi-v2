@@ -24620,6 +24620,1431 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-pc19",
+      "title": "Der erste Tag",
+      "scene": "Nach drei Tagen im neuen Job ist Lena zu Gast. Und Haoran erinnert sich an seinen ersten Arbeitstag.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc19-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc19-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天的客人是一位刚上班三天的白领：丽娜！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "客人|ke4 ren2",
+            "是|shi4",
+            "一|yi1",
+            "位|wei4",
+            "刚|gang1",
+            "上班|shang4 ban1",
+            "三|san1",
+            "天|tian1",
+            "的|de5",
+            "白领|bai2 ling3",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/de5/ke4 ren2/shi4/yi2/wei4/gang1/shang4 ban1/san1/tian1/de5/bai2 ling3 : li4 na4 !",
+          "de": "Ich bin Haoran. Unser Gast heute ist eine Büroangestellte, die seit drei Tagen arbeitet: Lena!",
+          "lit": "Ich bin Haoran. Der Gast von heute ist eine Büroangestellte, die gerade drei Tage arbeitet: Lena!"
+        },
+        {
+          "id": "h6-pc19-03",
+          "who": "lena",
+          "zh": "大家好！浩然，白领这个词，我听着还不太习惯。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "浩然|hao4 ran2",
+            "白领|bai2 ling3",
+            "这个|zhe4 ge5",
+            "词|ci2",
+            "我|wo3",
+            "听|ting1",
+            "着|zhe5",
+            "还|hai2",
+            "不|bu4",
+            "太|tai4",
+            "习惯|xi2 guan4"
+          ],
+          "spoken": "da4 jia1/hao3 ! hao4 ran2 , bai2 ling3/zhe4 ge5/ci2 , wo3/ting1/zhe5/hai2/bu2/tai4/xi2 guan4 .",
+          "de": "Hallo zusammen! Haoran, an das Wort „Büroangestellte“ muss ich mich erst noch gewöhnen.",
+          "lit": "Hallo alle! Haoran, das Wort Büroangestellte, wenn ich es höre, bin ich noch nicht so daran gewöhnt."
+        },
+        {
+          "id": "h6-pc19-04",
+          "who": "xinyi",
+          "zh": "那就先说星期一吧。第一次打卡，你紧张吗？",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "先|xian1",
+            "说|shuo1",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "吧|ba5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "打卡|da3 ka3",
+            "你|ni3",
+            "紧张|jin3 zhang1",
+            "吗|ma5"
+          ],
+          "spoken": "na4/jiu4/xian1/shuo1/xing1 qi1/yi1/ba5 . di4/yi1/ci4/da2 ka3 , ni2/jin3 zhang1/ma5 ?",
+          "de": "Dann fangen wir mit Montag an. Das erste Mal einstempeln, warst du nervös?",
+          "lit": "Dann sprechen wir zuerst über Montag. Das erste Mal Karte stempeln, warst du nervös?"
+        },
+        {
+          "id": "h6-pc19-05",
+          "who": "lena",
+          "zh": "紧张极了！我七点就醒了，不到八点就到了出版社，在外面走了半个小时才敢进去，手上都是汗。",
+          "words": [
+            "紧张|jin3 zhang1",
+            "极|ji2",
+            "了|le5",
+            "我|wo3",
+            "七|qi1",
+            "点|dian3",
+            "就|jiu4",
+            "醒|xing3",
+            "了|le5",
+            "不|bu4",
+            "到|dao4",
+            "八|ba1",
+            "点|dian3",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5",
+            "出版社|chu1 ban3 she4",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "走|zou3",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "才|cai2",
+            "敢|gan3",
+            "进去|jin4 qu4",
+            "手|shou3",
+            "上|shang4",
+            "都|dou1",
+            "是|shi4",
+            "汗|han4"
+          ],
+          "spoken": "jin3 zhang1/ji2/le5 ! wo3/qi1/dian3/jiu4/xing3/le5 , bu2/dao4/ba1/dian3/jiu4/dao4/le5/chu1 ban3 she4 , zai4/wai4 mian5/zou3/le5/ban4/ge5/xiao3 shi2/cai2/gan3/jin4 qu5 , shou3/shang5/dou1/shi4/han4 .",
+          "de": "Total! Ich war um sieben wach, vor acht schon am Verlag und bin eine halbe Stunde draußen herumgelaufen, bevor ich mich hineintraute. Meine Hände waren ganz verschwitzt.",
+          "lit": "Extrem nervös! Ich bin schon um sieben aufgewacht, war vor acht beim Verlag und bin draußen eine halbe Stunde gelaufen, erst dann habe ich mich getraut hineinzugehen, an den Händen war alles Schweiß."
+        },
+        {
+          "id": "h6-pc19-06",
+          "who": "haoran",
+          "zh": "这一点你跟我一样。七年前，我上班的第一天，提前了整整一个小时。",
+          "words": [
+            "这|zhe4",
+            "一|yi1",
+            "点|dian3",
+            "你|ni3",
+            "跟|gen1",
+            "我|wo3",
+            "一样|yi2 yang4",
+            "七|qi1",
+            "年|nian2",
+            "前|qian2",
+            "我|wo3",
+            "上班|shang4 ban1",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "提前|ti2 qian2",
+            "了|le5",
+            "整整|zheng3 zheng3",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "zhe4/yi1/dian2/ni3/gen1/wo3/yi2 yang4 . qi1/nian2/qian2 , wo3/shang4 ban1/de5/di4/yi1/tian1 , ti2 qian2/le5/zheng2 zheng3/yi2/ge5/xiao3 shi2 .",
+          "de": "Da bist du wie ich. Vor sieben Jahren war ich an meinem ersten Arbeitstag eine ganze Stunde zu früh.",
+          "lit": "In diesem Punkt bist du wie ich. Vor sieben Jahren, am ersten Arbeitstag, war ich volle eine Stunde früher da."
+        },
+        {
+          "id": "h6-pc19-07",
+          "who": "xinyi",
+          "zh": "一个小时？公司的人还没来吧？",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "公司|gong1 si1",
+            "的|de5",
+            "人|ren2",
+            "还|hai2",
+            "没|mei2",
+            "来|lai2",
+            "吧|ba5"
+          ],
+          "spoken": "yi2/ge5/xiao3 shi2 ? gong1 si1/de5/ren2/hai2/mei2/lai2/ba5 ?",
+          "de": "Eine Stunde? Da war doch noch niemand aus der Firma da?",
+          "lit": "Eine Stunde? Die Leute der Firma waren noch nicht gekommen, oder?"
+        },
+        {
+          "id": "h6-pc19-08",
+          "who": "haoran",
+          "zh": "一个都没来。门口的保安看了我半天，说：送外卖的？放这儿就行。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "都|dou1",
+            "没|mei2",
+            "来|lai2",
+            "门口|men2 kou3",
+            "的|de5",
+            "保安|bao3 an1",
+            "看|kan4",
+            "了|le5",
+            "我|wo3",
+            "半天|ban4 tian1",
+            "说|shuo1",
+            "送|song4",
+            "外卖|wai4 mai4",
+            "的|de5",
+            "放|fang4",
+            "这儿|zhe4 r5",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "yi2/ge5/dou1/mei2/lai2 . men2 kou3/de5/bao3 an1/kan4/le5/wo3/ban4 tian1 , shuo1 : song4/wai4 mai4/de5 ? fang4/zhe4 r5/jiu4/xing2 .",
+          "de": "Kein Einziger. Der Wachmann am Eingang hat mich lange angeschaut und gesagt: Essenslieferung? Einfach hier abstellen.",
+          "lit": "Kein einziger war gekommen. Der Wachmann am Eingang schaute mich lange an und sagte: Lieferdienst? Hier abstellen genügt."
+        },
+        {
+          "id": "h6-pc19-09",
+          "who": "lena",
+          "zh": "为什么？你穿得像送外卖的吗？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "你|ni3",
+            "穿|chuan1",
+            "得|de5",
+            "像|xiang4",
+            "送|song4",
+            "外卖|wai4 mai4",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "wei4 shen2 me5 ? ni3/chuan1/de5/xiang4/song4/wai4 mai4/de5/ma5 ?",
+          "de": "Warum? Sahst du aus wie ein Lieferant?",
+          "lit": "Warum? Warst du angezogen wie einer, der Essen ausliefert?"
+        },
+        {
+          "id": "h6-pc19-10",
+          "who": "haoran",
+          "zh": "因为我手里拿着十个包子！我怕食堂不好吃，早上先买好了。",
+          "words": [
+            "因为|yin1 wei4",
+            "我|wo3",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "着|zhe5",
+            "十|shi2",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "我|wo3",
+            "怕|pa4",
+            "食堂|shi2 tang2",
+            "不|bu4",
+            "好吃|hao3 chi1",
+            "早上|zao3 shang5",
+            "先|xian1",
+            "买|mai3",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "yin1 wei4/wo2/shou3/li5/na2/zhe5/shi2/ge5/bao1 zi5 ! wo3/pa4/shi2 tang2/bu4/hao3 chi1 , zao3 shang5/xian1/mai2/hao3/le5 .",
+          "de": "Weil ich zehn Baozi in der Hand hatte! Ich hatte Angst, das Kantinenessen schmeckt nicht, und hatte morgens schon vorgesorgt.",
+          "lit": "Weil ich in der Hand zehn Baozi hielt! Ich fürchtete, die Kantine schmeckt nicht gut, und hatte sie morgens schon gekauft."
+        },
+        {
+          "id": "h6-pc19-11",
+          "who": "xinyi",
+          "zh": "这真像你。后来呢？",
+          "words": [
+            "这|zhe4",
+            "真|zhen1",
+            "像|xiang4",
+            "你|ni3",
+            "后来|hou4 lai2",
+            "呢|ne5"
+          ],
+          "spoken": "zhe4/zhen1/xiang4/ni3 . hou4 lai2/ne5 ?",
+          "de": "Das sieht dir ähnlich. Und dann?",
+          "lit": "Das ist wirklich wie du. Und danach?"
+        },
+        {
+          "id": "h6-pc19-12",
+          "who": "haoran",
+          "zh": "后来老李来了，他把我带到八层，路上吃了我三个包子，还说比食堂的好吃多了。",
+          "words": [
+            "后来|hou4 lai2",
+            "老|lao3",
+            "李|li3",
+            "来|lai2",
+            "了|le5",
+            "他|ta1",
+            "把|ba3",
+            "我|wo3",
+            "带|dai4",
+            "到|dao4",
+            "八|ba1",
+            "层|ceng2",
+            "路上|lu4 shang5",
+            "吃|chi1",
+            "了|le5",
+            "我|wo3",
+            "三|san1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "还|hai2",
+            "说|shuo1",
+            "比|bi3",
+            "食堂|shi2 tang2",
+            "的|de5",
+            "好吃|hao3 chi1",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "hou4 lai2/lao2/li3/lai2/le5 , ta1/ba2/wo3/dai4/dao4/ba1/ceng2 , lu4 shang5/chi1/le5/wo3/san1/ge5/bao1 zi5 , hai2/shuo1/bi3/shi2 tang2/de5/hao3 chi1/duo1/le5 .",
+          "de": "Dann kam Lao Li und brachte mich in den achten Stock, unterwegs hat er drei von meinen Baozi gegessen und gesagt, sie seien viel besser als das Kantinenessen.",
+          "lit": "Danach kam Lao Li, er brachte mich in den achten Stock, auf dem Weg aß er drei meiner Baozi und sagte noch, sie seien viel leckerer als die der Kantine."
+        },
+        {
+          "id": "h6-pc19-13",
+          "who": "lena",
+          "zh": "老李就是那位篮球打得特别好的同事吧？",
+          "words": [
+            "老|lao3",
+            "李|li3",
+            "就是|jiu4 shi4",
+            "那|na4",
+            "位|wei4",
+            "篮球|lan2 qiu2",
+            "打|da3",
+            "得|de5",
+            "特别|te4 bie2",
+            "好|hao3",
+            "的|de5",
+            "同事|tong2 shi4",
+            "吧|ba5"
+          ],
+          "spoken": "lao2/li3/jiu4 shi4/na4/wei4/lan2 qiu2/da3/de5/te4 bie2/hao3/de5/tong2 shi4/ba5 ?",
+          "de": "Lao Li, das ist doch der Kollege, der so gut Basketball spielt?",
+          "lit": "Lao Li ist doch der Kollege, der besonders gut Basketball spielt?"
+        },
+        {
+          "id": "h6-pc19-14",
+          "who": "haoran",
+          "zh": "对。从那天起，经理和老李都叫我小刘。",
+          "words": [
+            "对|dui4",
+            "从|cong2",
+            "那|na4",
+            "天|tian1",
+            "起|qi3",
+            "经理|jing1 li3",
+            "和|he2",
+            "老|lao3",
+            "李|li3",
+            "都|dou1",
+            "叫|jiao4",
+            "我|wo3",
+            "小|xiao3",
+            "刘|liu2"
+          ],
+          "spoken": "dui4 . cong2/na4/tian1/qi3 , jing1 li3/he2/lao2/li3/dou1/jiao4/wo2/xiao3/liu2 .",
+          "de": "Genau. Von dem Tag an haben der Chef und Lao Li mich Xiao Liu genannt.",
+          "lit": "Richtig. Von jenem Tag an nannten mich der Manager und Lao Li Xiao Liu."
+        },
+        {
+          "id": "h6-pc19-15",
+          "who": "xinyi",
+          "zh": "说起称呼，丽娜，听说你的助理不知道该怎么叫你了？",
+          "words": [
+            "说|shuo1",
+            "起|qi3",
+            "称呼|cheng1 hu5",
+            "丽娜|li4 na4",
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "的|de5",
+            "助理|zhu4 li3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "该|gai1",
+            "怎么|zen3 me5",
+            "叫|jiao4",
+            "你|ni3",
+            "了|le5"
+          ],
+          "spoken": "shuo1/qi3/cheng1 hu5 , li4 na4 , ting1 shuo1/ni3/de5/zhu4 li3/bu4/zhi1 dao4/gai1/zen3 me5/jiao4/ni3/le5 ?",
+          "de": "Apropos Anrede, Lena: Ich habe gehört, dein Assistent weiß nicht mehr, wie er dich nennen soll?",
+          "lit": "Wenn man von Anreden spricht, Lena, ich habe gehört, dein Assistent weiß nicht, wie er dich rufen soll?"
+        },
+        {
+          "id": "h6-pc19-16",
+          "who": "lena",
+          "zh": "是啊。以前他叫我丽娜，现在我成了他的上级，他觉得这个称呼不合适了。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "以前|yi3 qian2",
+            "他|ta1",
+            "叫|jiao4",
+            "我|wo3",
+            "丽娜|li4 na4",
+            "现在|xian4 zai4",
+            "我|wo3",
+            "成|cheng2",
+            "了|le5",
+            "他|ta1",
+            "的|de5",
+            "上级|shang4 ji2",
+            "他|ta1",
+            "觉得|jue2 de5",
+            "这个|zhe4 ge5",
+            "称呼|cheng1 hu5",
+            "不|bu4",
+            "合适|he2 shi4",
+            "了|le5"
+          ],
+          "spoken": "shi4/a5 . yi3 qian2/ta1/jiao4/wo3/li4 na4 , xian4 zai4/wo3/cheng2/le5/ta1/de5/shang4 ji2 , ta1/jue2 de5/zhe4 ge5/cheng1 hu5/bu4/he2 shi4/le5 .",
+          "de": "Ja. Früher hat er mich Lena genannt, jetzt bin ich seine Vorgesetzte, und er findet die Anrede nicht mehr passend.",
+          "lit": "Ja. Früher nannte er mich Lena, jetzt bin ich seine Vorgesetzte geworden, er findet diese Anrede nicht mehr passend."
+        },
+        {
+          "id": "h6-pc19-17",
+          "who": "haoran",
+          "zh": "那他现在叫你什么？丽娜经理？",
+          "words": [
+            "那|na4",
+            "他|ta1",
+            "现在|xian4 zai4",
+            "叫|jiao4",
+            "你|ni3",
+            "什么|shen2 me5",
+            "丽娜|li4 na4",
+            "经理|jing1 li3"
+          ],
+          "spoken": "na4/ta1/xian4 zai4/jiao4/ni3/shen2 me5 ? li4 na4/jing1 li3 ?",
+          "de": "Und wie nennt er dich jetzt? Managerin Lena?",
+          "lit": "Was nennt er dich dann jetzt? Managerin Lena?"
+        },
+        {
+          "id": "h6-pc19-18",
+          "who": "lena",
+          "zh": "别开玩笑了！最后白老师帮了忙，现在他叫我丽娜姐。",
+          "words": [
+            "别|bie2",
+            "开玩笑|kai1 wan2 xiao4",
+            "了|le5",
+            "最后|zui4 hou4",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "帮|bang1",
+            "了|le5",
+            "忙|mang2",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "叫|jiao4",
+            "我|wo3",
+            "丽娜|li4 na4",
+            "姐|jie3"
+          ],
+          "spoken": "bie2/kai1 wan2 xiao4/le5 ! zui4 hou4/bai2/lao3 shi1/bang1/le5/mang2 , xian4 zai4/ta1/jiao4/wo3/li4 na4/jie3 .",
+          "de": "Hör bloß auf! Am Ende hat Herr Bai geholfen, jetzt sagt er Lena-jie zu mir.",
+          "lit": "Mach keine Witze! Am Ende hat Herr Bai geholfen, jetzt nennt er mich große Schwester Lena."
+        },
+        {
+          "id": "h6-pc19-19",
+          "who": "xinyi",
+          "zh": "丽娜姐！既亲切又有礼貌，我觉得很好听。",
+          "words": [
+            "丽娜|li4 na4",
+            "姐|jie3",
+            "既|ji4",
+            "亲切|qin1 qie4",
+            "又|you4",
+            "有|you3",
+            "礼貌|li3 mao4",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "很|hen3",
+            "好听|hao3 ting1"
+          ],
+          "spoken": "li4 na4/jie3 ! ji4/qin1 qie4/you4/you2/li3 mao4 , wo3/jue2 de5/hen2/hao3 ting1 .",
+          "de": "Lena-jie! Herzlich und höflich zugleich, ich finde, das klingt schön.",
+          "lit": "Große Schwester Lena! Sowohl herzlich als auch höflich, ich finde es schön klingend."
+        },
+        {
+          "id": "h6-pc19-20",
+          "who": "haoran",
+          "zh": "除了称呼，第一个星期最难的是什么？",
+          "words": [
+            "除了|chu2 le5",
+            "称呼|cheng1 hu5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "最|zui4",
+            "难|nan2",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "chu2 le5/cheng1 hu5 , di4/yi1/ge5/xing1 qi1/zui4/nan2/de5/shi4/shen2 me5 ?",
+          "de": "Was war außer der Anrede in der ersten Woche am schwierigsten?",
+          "lit": "Außer der Anrede, was war in der ersten Woche am schwierigsten?"
+        },
+        {
+          "id": "h6-pc19-21",
+          "who": "lena",
+          "zh": "由于是新的工作，每件事都有自己的流程，我常常不知道下一步该问谁，一个小问题常常要问三个人。",
+          "words": [
+            "由于|you2 yu2",
+            "是|shi4",
+            "新|xin1",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "每|mei3",
+            "件|jian4",
+            "事|shi4",
+            "都|dou1",
+            "有|you3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "流程|liu2 cheng2",
+            "我|wo3",
+            "常常|chang2 chang2",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "下|xia4",
+            "一|yi1",
+            "步|bu4",
+            "该|gai1",
+            "问|wen4",
+            "谁|shei2",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "问题|wen4 ti2",
+            "常常|chang2 chang2",
+            "要|yao4",
+            "问|wen4",
+            "三|san1",
+            "个人|ge4 ren2"
+          ],
+          "spoken": "you2 yu2/shi4/xin1/de5/gong1 zuo4 , mei3/jian4/shi4/dou1/you3/zi4 ji3/de5/liu2 cheng2 , wo3/chang2 chang2/bu4/zhi1 dao4/xia4/yi2/bu4/gai1/wen4/shei2 , yi2/ge5/xiao3/wen4 ti2/chang2 chang2/yao4/wen4/san1/ge4 ren2 .",
+          "de": "Weil die Stelle neu ist, hat jede Sache ihren eigenen Ablauf, und ich weiß oft nicht, wen ich beim nächsten Schritt fragen soll. Für eine kleine Frage muss ich oft drei Leute fragen.",
+          "lit": "Weil es eine neue Arbeit ist, hat jede Sache ihren eigenen Ablauf, ich weiß oft nicht, wen ich beim nächsten Schritt fragen soll, eine kleine Frage muss oft drei Leute fragen."
+        },
+        {
+          "id": "h6-pc19-22",
+          "who": "xinyi",
+          "zh": "那你怎么办？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "na4/ni2/zen3 me5 ban4 ?",
+          "de": "Und was machst du dann?",
+          "lit": "Was machst du dann?"
+        },
+        {
+          "id": "h6-pc19-23",
+          "who": "lena",
+          "zh": "我把所有的事项都写在一张卡片上，每天下班以前看一看。",
+          "words": [
+            "我|wo3",
+            "把|ba3",
+            "所有|suo3 you3",
+            "的|de5",
+            "事项|shi4 xiang4",
+            "都|dou1",
+            "写|xie3",
+            "在|zai4",
+            "一|yi1",
+            "张|zhang1",
+            "卡片|ka3 pian4",
+            "上|shang4",
+            "每|mei3",
+            "天|tian1",
+            "下班|xia4 ban1",
+            "以前|yi3 qian2",
+            "看一看|kan4 yi5 kan4"
+          ],
+          "spoken": "wo2/ba2/suo2 you3/de5/shi4 xiang4/dou1/xie3/zai4/yi4/zhang1/ka3 pian4/shang4 , mei3/tian1/xia4 ban1/yi3 qian2/kan4 yi5 kan4 .",
+          "de": "Ich habe alle Punkte auf eine Karteikarte geschrieben und schaue jeden Tag vor Feierabend drauf.",
+          "lit": "Ich habe alle Punkte auf eine Karte geschrieben, jeden Tag vor dem Feierabend schaue ich sie mir an."
+        },
+        {
+          "id": "h6-pc19-24",
+          "who": "haoran",
+          "zh": "我第一年也写过卡片。然而，后来上面写的都是哪儿的包子好吃。",
+          "words": [
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "年|nian2",
+            "也|ye3",
+            "写|xie3",
+            "过|guo5",
+            "卡片|ka3 pian4",
+            "然而|ran2 er2",
+            "后来|hou4 lai2",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "哪儿|na3 r5",
+            "的|de5",
+            "包子|bao1 zi5",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "wo3/di4/yi1/nian2/ye2/xie3/guo5/ka3 pian4 . ran2 er2 , hou4 lai2/shang4 mian5/xie3/de5/dou1/shi4/na3 r5/de5/bao1 zi5/hao3 chi1 .",
+          "de": "Im ersten Jahr habe ich auch Karten geschrieben. Später stand darauf allerdings nur noch, wo es gute Baozi gibt.",
+          "lit": "Im ersten Jahr habe ich auch Karten geschrieben. Jedoch stand später darauf nur, wo die Baozi gut schmecken."
+        },
+        {
+          "id": "h6-pc19-25",
+          "who": "xinyi",
+          "zh": "原来你那个时候就想开包子店了！",
+          "words": [
+            "原来|yuan2 lai2",
+            "你|ni3",
+            "那个|na4 ge5",
+            "时候|shi2 hou5",
+            "就|jiu4",
+            "想|xiang3",
+            "开|kai1",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "了|le5"
+          ],
+          "spoken": "yuan2 lai2/ni3/na4 ge5/shi2 hou5/jiu4/xiang3/kai1/bao1 zi5/dian4/le5 !",
+          "de": "Ach, deshalb wolltest du schon damals einen Baozi-Laden aufmachen!",
+          "lit": "Ach so, du wolltest also zu jener Zeit schon einen Baozi-Laden eröffnen!"
+        },
+        {
+          "id": "h6-pc19-26",
+          "who": "xinyi",
+          "zh": "我们还收到了一位听众的留言。他下个星期一开始第一份工作，问第一天应该注意什么。",
+          "words": [
+            "我们|wo3 men5",
+            "还|hai2",
+            "收到|shou1 dao4",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "的|de5",
+            "留言|liu2 yan2",
+            "他|ta1",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "开始|kai1 shi3",
+            "第|di4",
+            "一|yi1",
+            "份|fen4",
+            "工作|gong1 zuo4",
+            "问|wen4",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "应该|ying1 gai1",
+            "注意|zhu4 yi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "wo3 men5/hai2/shou1 dao4/le5/yi2/wei4/ting1 zhong4/de5/liu2 yan2 . ta1/xia4/ge5/xing1 qi1/yi1/kai1 shi3/di4/yi1/fen4/gong1 zuo4 , wen4/di4/yi1/tian1/ying1 gai1/zhu4 yi4/shen2 me5 .",
+          "de": "Wir haben auch eine Nachricht von einem Hörer bekommen. Er fängt nächsten Montag seine erste Stelle an und fragt, worauf er am ersten Tag achten soll.",
+          "lit": "Wir haben noch die Nachricht eines Zuhörers bekommen. Er beginnt nächsten Montag die erste Arbeit und fragt, was er am ersten Tag beachten soll."
+        },
+        {
+          "id": "h6-pc19-27",
+          "who": "haoran",
+          "zh": "我的建议很简单：别提前一个小时到，也别带包子。提前十五分钟就够了。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "建议|jian4 yi4",
+            "很|hen3",
+            "简单|jian3 dan1",
+            "别|bie2",
+            "提前|ti2 qian2",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "到|dao4",
+            "也|ye3",
+            "别|bie2",
+            "带|dai4",
+            "包子|bao1 zi5",
+            "提前|ti2 qian2",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "就|jiu4",
+            "够|gou4",
+            "了|le5"
+          ],
+          "spoken": "wo3/de5/jian4 yi4/hen2/jian3 dan1 : bie2/ti2 qian2/yi2/ge5/xiao3 shi2/dao4 , ye3/bie2/dai4/bao1 zi5 . ti2 qian2/shi2/wu3/fen1 zhong1/jiu4/gou4/le5 .",
+          "de": "Mein Rat ist ganz einfach: Nicht eine Stunde zu früh kommen und keine Baozi mitbringen. Eine Viertelstunde vorher reicht.",
+          "lit": "Mein Vorschlag ist sehr einfach: Komm nicht eine Stunde früher an und bring keine Baozi mit. Fünfzehn Minuten früher reicht."
+        },
+        {
+          "id": "h6-pc19-28",
+          "who": "lena",
+          "zh": "我的建议是主动跟同事打招呼，不懂就问。此外，别怕做错，第一年谁都会做错。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "建议|jian4 yi4",
+            "是|shi4",
+            "主动|zhu3 dong4",
+            "跟|gen1",
+            "同事|tong2 shi4",
+            "打招呼|da3 zhao1 hu5",
+            "不|bu4",
+            "懂|dong3",
+            "就|jiu4",
+            "问|wen4",
+            "此外|ci3 wai4",
+            "别|bie2",
+            "怕|pa4",
+            "做|zuo4",
+            "错|cuo4",
+            "第|di4",
+            "一|yi1",
+            "年|nian2",
+            "谁|shei2",
+            "都|dou1",
+            "会|hui4",
+            "做|zuo4",
+            "错|cuo4"
+          ],
+          "spoken": "wo3/de5/jian4 yi4/shi4/zhu3 dong4/gen1/tong2 shi4/da3 zhao1 hu5 , bu4/dong3/jiu4/wen4 . ci3 wai4 , bie2/pa4/zuo4/cuo4 , di4/yi1/nian2/shei2/dou1/hui4/zuo4/cuo4 .",
+          "de": "Mein Rat: Von sich aus die Kollegen grüßen und fragen, wenn man etwas nicht versteht. Außerdem keine Angst vor Fehlern, im ersten Jahr macht jeder welche.",
+          "lit": "Mein Vorschlag ist, von sich aus die Kollegen zu grüßen und zu fragen, wenn man es nicht versteht. Außerdem keine Angst, etwas falsch zu machen, im ersten Jahr macht jeder etwas falsch."
+        },
+        {
+          "id": "h6-pc19-29",
+          "who": "xinyi",
+          "zh": "对于上级的指示，要是不明白，最好当时就问清楚，不要怕上级觉得你笨。",
+          "words": [
+            "对于|dui4 yu2",
+            "上级|shang4 ji2",
+            "的|de5",
+            "指示|zhi3 shi4",
+            "要是|yao4 shi5",
+            "不|bu4",
+            "明白|ming2 bai5",
+            "最好|zui4 hao3",
+            "当时|dang1 shi2",
+            "就|jiu4",
+            "问|wen4",
+            "清楚|qing1 chu5",
+            "不要|bu2 yao4",
+            "怕|pa4",
+            "上级|shang4 ji2",
+            "觉得|jue2 de5",
+            "你|ni3",
+            "笨|ben4"
+          ],
+          "spoken": "dui4 yu2/shang4 ji2/de5/zhi3 shi4 , yao4 shi5/bu4/ming2 bai5 , zui4 hao3/dang1 shi2/jiu4/wen4/qing1 chu5 , bu2 yao4/pa4/shang4 ji2/jue2 de5/ni3/ben4 .",
+          "de": "Und wenn man eine Anweisung der Vorgesetzten nicht versteht, fragt man am besten gleich nach, ohne Angst, dass der Chef einen für dumm hält.",
+          "lit": "Was die Anweisungen der Vorgesetzten betrifft: Wenn man sie nicht versteht, fragt man am besten sofort deutlich nach, man soll keine Angst haben, dass der Vorgesetzte einen dumm findet."
+        },
+        {
+          "id": "h6-pc19-30",
+          "who": "lena",
+          "zh": "我们江主任也这么说：多问十次，也比做错一次好。",
+          "words": [
+            "我们|wo3 men5",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "也|ye3",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "多|duo1",
+            "问|wen4",
+            "十|shi2",
+            "次|ci4",
+            "也|ye3",
+            "比|bi3",
+            "做|zuo4",
+            "错|cuo4",
+            "一|yi1",
+            "次|ci4",
+            "好|hao3"
+          ],
+          "spoken": "wo3 men5/jiang1/zhu3 ren4/ye3/zhe4 me5/shuo1 : duo1/wen4/shi2/ci4 , ye2/bi3/zuo4/cuo4/yi2/ci4/hao3 .",
+          "de": "Das sagt Frau Jiang auch: Lieber zehnmal fragen als einmal etwas falsch machen.",
+          "lit": "Unsere Leiterin Jiang sagt es auch so: Zehnmal mehr fragen ist auch besser, als einmal etwas falsch zu machen."
+        },
+        {
+          "id": "h6-pc19-31",
+          "who": "haoran",
+          "zh": "那倒也是。好，最后一个问题：你给汉堡写的邮件，有反馈了吗？",
+          "words": [
+            "那|na4",
+            "倒|dao4",
+            "也|ye3",
+            "是|shi4",
+            "好|hao3",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "给|gei3",
+            "汉堡|han4 bao3",
+            "写|xie3",
+            "的|de5",
+            "邮件|you2 jian4",
+            "有|you3",
+            "反馈|fan3 kui4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "na4/dao4/ye3/shi4 . hao3 , zui4 hou4/yi2/ge5/wen4 ti2 : ni2/gei3/han4 bao2/xie3/de5/you2 jian4 , you2/fan3 kui4/le5/ma5 ?",
+          "de": "Da ist was dran. Gut, letzte Frage: Hast du auf deine Mail nach Hamburg schon eine Antwort?",
+          "lit": "Das stimmt allerdings. Gut, die letzte Frage: Die Mail, die du nach Hamburg geschrieben hast, gab es schon eine Rückmeldung?"
+        },
+        {
+          "id": "h6-pc19-32",
+          "who": "lena",
+          "zh": "那边的编辑同意了，可是还要问问老老板。他八十多岁了，只看传真。",
+          "words": [
+            "那边|na4 bian1",
+            "的|de5",
+            "编辑|bian1 ji2",
+            "同意|tong2 yi4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "还|hai2",
+            "要|yao4",
+            "问问|wen4 wen5",
+            "老|lao3",
+            "老板|lao3 ban3",
+            "他|ta1",
+            "八|ba1",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "了|le5",
+            "只|zhi3",
+            "看|kan4",
+            "传真|chuan2 zhen1"
+          ],
+          "spoken": "na4 bian1/de5/bian1 ji2/tong2 yi4/le5 , ke3 shi4/hai2/yao4/wen4 wen5/lao2/lao2 ban3 . ta1/ba1/shi2/duo1/sui4/le5 , zhi3/kan4/chuan2 zhen1 .",
+          "de": "Die Redakteurin dort ist einverstanden, aber sie muss noch den alten Chef fragen. Er ist über achtzig und liest nur Faxe.",
+          "lit": "Die Redakteurin dort ist einverstanden, aber man muss noch den alten Chef fragen. Er ist über achtzig und schaut nur Faxe an."
+        },
+        {
+          "id": "h6-pc19-33",
+          "who": "xinyi",
+          "zh": "传真？你们出版社还能收传真吗？我已经很多年没见过传真了。",
+          "words": [
+            "传真|chuan2 zhen1",
+            "你们|ni3 men5",
+            "出版社|chu1 ban3 she4",
+            "还|hai2",
+            "能|neng2",
+            "收|shou1",
+            "传真|chuan2 zhen1",
+            "吗|ma5",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "多|duo1",
+            "年|nian2",
+            "没|mei2",
+            "见|jian4",
+            "过|guo5",
+            "传真|chuan2 zhen1",
+            "了|le5"
+          ],
+          "spoken": "chuan2 zhen1 ? ni3 men5/chu1 ban3 she4/hai2/neng2/shou1/chuan2 zhen1/ma5 ? wo2/yi3 jing1/hen3/duo1/nian2/mei2/jian4/guo5/chuan2 zhen1/le5 .",
+          "de": "Faxe? Kann euer Verlag überhaupt noch Faxe empfangen? Ich habe seit vielen Jahren kein Fax mehr gesehen.",
+          "lit": "Fax? Kann euer Verlag noch Faxe empfangen? Ich habe schon viele Jahre kein Fax gesehen."
+        },
+        {
+          "id": "h6-pc19-34",
+          "who": "lena",
+          "zh": "应该能。可是收传真的机器在哪儿，到现在谁也不知道。",
+          "words": [
+            "应该|ying1 gai1",
+            "能|neng2",
+            "可是|ke3 shi4",
+            "收|shou1",
+            "传真|chuan2 zhen1",
+            "的|de5",
+            "机器|ji1 qi4",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "谁|shei2",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "ying1 gai1/neng2 . ke3 shi4/shou1/chuan2 zhen1/de5/ji1 qi4/zai4/na3 r5 , dao4/xian4 zai4/shei2/ye3/bu4/zhi1 dao4 .",
+          "de": "Müsste gehen. Aber wo das Faxgerät steht, weiß bis jetzt niemand.",
+          "lit": "Müsste können. Aber wo die Maschine steht, die Faxe empfängt, weiß bis jetzt niemand."
+        },
+        {
+          "id": "h6-pc19-35",
+          "who": "xinyi",
+          "zh": "你们没问问出版社里的老职员吗？",
+          "words": [
+            "你们|ni3 men5",
+            "没|mei2",
+            "问问|wen4 wen5",
+            "出版社|chu1 ban3 she4",
+            "里|li3",
+            "的|de5",
+            "老|lao3",
+            "职员|zhi2 yuan2",
+            "吗|ma5"
+          ],
+          "spoken": "ni3 men5/mei2/wen4 wen5/chu1 ban3 she4/li3/de5/lao3/zhi2 yuan2/ma5 ?",
+          "de": "Habt ihr nicht die langjährigen Kollegen im Verlag gefragt?",
+          "lit": "Habt ihr die alten Angestellten im Verlag nicht ein bisschen gefragt?"
+        },
+        {
+          "id": "h6-pc19-36",
+          "who": "lena",
+          "zh": "小常问了几个同事，他们都说很多年没用过传真了。他说星期五以前，一定把那台机器找出来。",
+          "words": [
+            "小|xiao3",
+            "常|chang2",
+            "问|wen4",
+            "了|le5",
+            "几|ji3",
+            "个|ge4",
+            "同事|tong2 shi4",
+            "他们|ta1 men5",
+            "都|dou1",
+            "说|shuo1",
+            "很|hen3",
+            "多|duo1",
+            "年|nian2",
+            "没|mei2",
+            "用|yong4",
+            "过|guo5",
+            "传真|chuan2 zhen1",
+            "了|le5",
+            "他|ta1",
+            "说|shuo1",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "以前|yi3 qian2",
+            "一定|yi2 ding4",
+            "把|ba3",
+            "那|na4",
+            "台|tai2",
+            "机器|ji1 qi4",
+            "找|zhao3",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "xiao3/chang2/wen4/le5/ji3/ge5/tong2 shi4 , ta1 men5/dou1/shuo1/hen3/duo1/nian2/mei2/yong4/guo5/chuan2 zhen1/le5 . ta1/shuo1/xing1 qi1/wu2/yi3 qian2 , yi2 ding4/ba3/na4/tai2/ji1 qi4/zhao3/chu1 lai5 .",
+          "de": "Xiao Chang hat ein paar Kollegen gefragt; alle sagen, sie hätten seit Jahren kein Fax mehr benutzt. Er sagt, bis Freitag findet er das Gerät auf jeden Fall.",
+          "lit": "Xiao Chang hat einige Kollegen gefragt, sie sagen alle, sie haben viele Jahre kein Fax benutzt. Er sagt, vor Freitag holt er jene Maschine bestimmt hervor."
+        },
+        {
+          "id": "h6-pc19-37",
+          "who": "xinyi",
+          "zh": "希望星期五有好消息。大家谁还用过传真，也可以给我们留言！",
+          "words": [
+            "希望|xi1 wang4",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "有|you3",
+            "好|hao3",
+            "消息|xiao1 xi5",
+            "大家|da4 jia1",
+            "谁|shei2",
+            "还|hai2",
+            "用|yong4",
+            "过|guo5",
+            "传真|chuan2 zhen1",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "给|gei3",
+            "我们|wo3 men5",
+            "留言|liu2 yan2"
+          ],
+          "spoken": "xi1 wang4/xing1 qi1/wu2/you2/hao3/xiao1 xi5 . da4 jia1/shei2/hai2/yong4/guo5/chuan2 zhen1 , ye2/ke2 yi2/gei2/wo3 men5/liu2 yan2 !",
+          "de": "Hoffentlich gibt es am Freitag gute Nachrichten. Wer von euch noch Faxe benutzt hat, kann uns gern eine Nachricht schreiben!",
+          "lit": "Hoffentlich gibt es am Freitag gute Nachrichten. Wer von allen noch ein Fax benutzt hat, kann uns auch eine Nachricht hinterlassen!"
+        },
+        {
+          "id": "h6-pc19-38",
+          "who": "haoran",
+          "zh": "传真也好，邮件也好，你可别像我，提前一个小时去等。",
+          "words": [
+            "传真|chuan2 zhen1",
+            "也好|ye3 hao3",
+            "邮件|you2 jian4",
+            "也好|ye3 hao3",
+            "你|ni3",
+            "可|ke3",
+            "别|bie2",
+            "像|xiang4",
+            "我|wo3",
+            "提前|ti2 qian2",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "去|qu4",
+            "等|deng3"
+          ],
+          "spoken": "chuan2 zhen1/ye2 hao3 , you2 jian4/ye2 hao3 , ni2/ke3/bie2/xiang4/wo3 , ti2 qian2/yi2/ge5/xiao3 shi2/qu4/deng3 .",
+          "de": "Ob Fax oder Mail: Wart bloß nicht wie ich schon eine Stunde vorher darauf.",
+          "lit": "Fax auch gut, Mail auch gut, du darfst bloß nicht wie ich eine Stunde vorher hingehen und warten."
+        },
+        {
+          "id": "h6-pc19-39",
+          "who": "xinyi",
+          "zh": "好，今天就到这儿。丽娜姐，下次再来！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "丽娜|li4 na4",
+            "姐|jie3",
+            "下|xia4",
+            "次|ci4",
+            "再|zai4",
+            "来|lai2"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . li4 na4/jie3 , xia4/ci4/zai4/lai2 !",
+          "de": "Gut, das war es für heute. Lena-jie, komm bald wieder!",
+          "lit": "Gut, heute bis hierher. Große Schwester Lena, komm nächstes Mal wieder!"
+        },
+        {
+          "id": "h6-pc19-40",
+          "who": "lena",
+          "zh": "一定来！不过欣怡，你可别也叫我姐啊。",
+          "words": [
+            "一定|yi2 ding4",
+            "来|lai2",
+            "不过|bu2 guo4",
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "可|ke3",
+            "别|bie2",
+            "也|ye3",
+            "叫|jiao4",
+            "我|wo3",
+            "姐|jie3",
+            "啊|a5"
+          ],
+          "spoken": "yi2 ding4/lai2 ! bu2 guo4/xin1 yi2 , ni2/ke3/bie2/ye3/jiao4/wo2/jie3/a5 .",
+          "de": "Auf jeden Fall! Aber Xinyi, nenn du mich bitte nicht auch noch „jie“.",
+          "lit": "Ich komme bestimmt! Aber Xinyi, nenn du mich bloß nicht auch große Schwester."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Lena am Montag vor der Arbeit gemacht?",
+          "options": [
+            "Sie ist eine halbe Stunde draußen herumgelaufen.",
+            "Sie hat im Verlag auf die Kollegen gewartet.",
+            "Sie hat in der Kantine gefrühstückt."
+          ],
+          "answer": 0,
+          "at": "h6-pc19-05"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc19-08",
+          "at": "h6-pc19-10",
+          "q": {
+            "id": "h6-pc19-q1",
+            "zh": "保安为什么以为浩然是送外卖的？",
+            "words": [
+              "保安|bao3 an1",
+              "为什么|wei4 shen2 me5",
+              "以为|yi3 wei2",
+              "浩然|hao4 ran2",
+              "是|shi4",
+              "送|song4",
+              "外卖|wai4 mai4",
+              "的|de5"
+            ],
+            "spoken": "bao3 an1/wei4 shen2 me5/yi3 wei2/hao4 ran2/shi4/song4/wai4 mai4/de5 ?",
+            "de": "Warum hielt der Wachmann Haoran für einen Lieferanten?"
+          },
+          "options": [
+            {
+              "id": "h6-pc19-q1a",
+              "zh": "因为他手里拿着十个包子。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "手|shou3",
+                "里|li3",
+                "拿|na2",
+                "着|zhe5",
+                "十|shi2",
+                "个|ge4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "yin1 wei4/ta1/shou3/li5/na2/zhe5/shi2/ge5/bao1 zi5 .",
+              "de": "Weil er zehn Baozi in der Hand hatte."
+            },
+            {
+              "id": "h6-pc19-q1b",
+              "zh": "因为他骑着自行车来。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "骑|qi2",
+                "着|zhe5",
+                "自行车|zi4 xing2 che1",
+                "来|lai2"
+              ],
+              "spoken": "yin1 wei4/ta1/qi2/zhe5/zi4 xing2 che1/lai2 .",
+              "de": "Weil er mit dem Fahrrad kam."
+            },
+            {
+              "id": "h6-pc19-q1c",
+              "zh": "因为他穿着很旧的衣服。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "穿|chuan1",
+                "着|zhe5",
+                "很|hen3",
+                "旧|jiu4",
+                "的|de5",
+                "衣服|yi1 fu5"
+              ],
+              "spoken": "yin1 wei4/ta1/chuan1/zhe5/hen3/jiu4/de5/yi1 fu5 .",
+              "de": "Weil er sehr alte Kleidung trug."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-pc19-12"
+        },
+        {
+          "q": "Wie haben der Chef und Lao Li Haoran genannt?",
+          "options": [
+            "Xiao Liu.",
+            "Lao Liu.",
+            "Herr Liu."
+          ],
+          "answer": 0,
+          "at": "h6-pc19-14"
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc19-16",
+          "gap": 13,
+          "wrong": [
+            "助理|zhu4 li3",
+            "同行|tong2 hang2"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc19-18",
+          "q": {
+            "id": "h6-pc19-q2",
+            "zh": "小常现在怎么称呼丽娜？",
+            "words": [
+              "小|xiao3",
+              "常|chang2",
+              "现在|xian4 zai4",
+              "怎么|zen3 me5",
+              "称呼|cheng1 hu5",
+              "丽娜|li4 na4"
+            ],
+            "spoken": "xiao3/chang2/xian4 zai4/zen3 me5/cheng1 hu5/li4 na4 ?",
+            "de": "Wie redet Xiao Chang Lena jetzt an?"
+          },
+          "options": [
+            {
+              "id": "h6-pc19-q2a",
+              "zh": "丽娜姐。",
+              "words": [
+                "丽娜|li4 na4",
+                "姐|jie3"
+              ],
+              "spoken": "li4 na4/jie3 .",
+              "de": "Lena-jie."
+            },
+            {
+              "id": "h6-pc19-q2b",
+              "zh": "丽娜经理。",
+              "words": [
+                "丽娜|li4 na4",
+                "经理|jing1 li3"
+              ],
+              "spoken": "li4 na4/jing1 li3 .",
+              "de": "Managerin Lena."
+            },
+            {
+              "id": "h6-pc19-q2c",
+              "zh": "丽娜老师。",
+              "words": [
+                "丽娜|li4 na4",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "li4 na4/lao3 shi1 .",
+              "de": "Lehrerin Lena."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc19-21",
+            "h6-pc19-23",
+            "h6-pc19-29"
+          ]
+        },
+        {
+          "q": "Was macht Lena mit ihrer Karte?",
+          "options": [
+            "Sie schaut jeden Tag vor Feierabend auf alle Punkte.",
+            "Sie stempelt damit morgens ein.",
+            "Sie schreibt darauf, wo es gute Baozi gibt."
+          ],
+          "answer": 0,
+          "at": "h6-pc19-23"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc19-26",
+          "at": "h6-pc19-28",
+          "q": {
+            "id": "h6-pc19-q3",
+            "zh": "丽娜给那位听众的建议是什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "给|gei3",
+              "那|na4",
+              "位|wei4",
+              "听众|ting1 zhong4",
+              "的|de5",
+              "建议|jian4 yi4",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/gei3/na4/wei4/ting1 zhong4/de5/jian4 yi4/shi4/shen2 me5 ?",
+            "de": "Was rät Lena dem Hörer?"
+          },
+          "options": [
+            {
+              "id": "h6-pc19-q3a",
+              "zh": "主动跟同事打招呼，不懂就问，别怕做错。",
+              "words": [
+                "主动|zhu3 dong4",
+                "跟|gen1",
+                "同事|tong2 shi4",
+                "打招呼|da3 zhao1 hu5",
+                "不|bu4",
+                "懂|dong3",
+                "就|jiu4",
+                "问|wen4",
+                "别|bie2",
+                "怕|pa4",
+                "做|zuo4",
+                "错|cuo4"
+              ],
+              "spoken": "zhu3 dong4/gen1/tong2 shi4/da3 zhao1 hu5 , bu4/dong3/jiu4/wen4 , bie2/pa4/zuo4/cuo4 .",
+              "de": "Von sich aus die Kollegen grüßen, fragen, wenn man etwas nicht versteht, und keine Angst vor Fehlern haben."
+            },
+            {
+              "id": "h6-pc19-q3b",
+              "zh": "提前一个小时到公司。",
+              "words": [
+                "提前|ti2 qian2",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "到|dao4",
+                "公司|gong1 si1"
+              ],
+              "spoken": "ti2 qian2/yi2/ge5/xiao3 shi2/dao4/gong1 si1 .",
+              "de": "Eine Stunde früher in die Firma kommen."
+            },
+            {
+              "id": "h6-pc19-q3c",
+              "zh": "第一年千万不要说话。",
+              "words": [
+                "第|di4",
+                "一|yi1",
+                "年|nian2",
+                "千万|qian1 wan4",
+                "不要|bu2 yao4",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "di4/yi1/nian2/qian1 wan4/bu2 yao4/shuo1 hua4 .",
+              "de": "Im ersten Jahr bloß nichts sagen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc19-31",
+          "at": "h6-pc19-32",
+          "q": {
+            "id": "h6-pc19-q4",
+            "zh": "汉堡的老老板为什么不回邮件？",
+            "words": [
+              "汉堡|han4 bao3",
+              "的|de5",
+              "老|lao3",
+              "老板|lao3 ban3",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "回|hui2",
+              "邮件|you2 jian4"
+            ],
+            "spoken": "han4 bao3/de5/lao2/lao2 ban3/wei4 shen2 me5/bu4/hui2/you2 jian4 ?",
+            "de": "Warum antwortet der alte Chef in Hamburg nicht per Mail?"
+          },
+          "options": [
+            {
+              "id": "h6-pc19-q4a",
+              "zh": "他八十多岁了，只看传真。",
+              "words": [
+                "他|ta1",
+                "八|ba1",
+                "十|shi2",
+                "多|duo1",
+                "岁|sui4",
+                "了|le5",
+                "只|zhi3",
+                "看|kan4",
+                "传真|chuan2 zhen1"
+              ],
+              "spoken": "ta1/ba1/shi2/duo1/sui4/le5 , zhi3/kan4/chuan2 zhen1 .",
+              "de": "Er ist über achtzig und liest nur Faxe."
+            },
+            {
+              "id": "h6-pc19-q4b",
+              "zh": "他觉得丽娜的流程不好。",
+              "words": [
+                "他|ta1",
+                "觉得|jue2 de5",
+                "丽娜|li4 na4",
+                "的|de5",
+                "流程|liu2 cheng2",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "ta1/jue2 de5/li4 na4/de5/liu2 cheng2/bu4/hao3 .",
+              "de": "Er findet Lenas Ablauf nicht gut."
+            },
+            {
+              "id": "h6-pc19-q4c",
+              "zh": "他去外地出差了。",
+              "words": [
+                "他|ta1",
+                "去|qu4",
+                "外地|wai4 di4",
+                "出差|chu1 chai1",
+                "了|le5"
+              ],
+              "spoken": "ta1/qu4/wai4 di4/chu1 chai1/le5 .",
+              "de": "Er ist auf Dienstreise."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was weiß im Verlag bis jetzt niemand?",
+          "options": [
+            "Wo das Faxgerät steht.",
+            "Wie die Faxnummer lautet.",
+            "Wer die Mail geschrieben hat."
+          ],
+          "answer": 0,
+          "at": "h6-pc19-34"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "反馈|fan3 kui4",
+            "传真|chuan2 zhen1",
+            "流程|liu2 cheng2",
+            "指示|zhi3 shi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

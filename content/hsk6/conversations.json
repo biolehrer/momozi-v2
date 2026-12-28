@@ -24186,6 +24186,1380 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv19",
+      "title": "Lena oder Chefin?",
+      "scene": "Mittags in der Kantine: Xiao Chang weiß nicht mehr, wie er Lena anreden soll. Herr Bai hilft mit.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "chang": {
+          "name": "小常",
+          "de": "Xiao Chang",
+          "voice": "m"
+        },
+        "bai": {
+          "name": "白老师",
+          "de": "Herr Bai",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv19-01",
+          "who": "chang",
+          "zh": "丽娜……不对。舒经理，食堂在这边，请。今天有饺子，去晚了就没有了。",
+          "words": [
+            "丽娜|li4 na4",
+            "不|bu4",
+            "对|dui4",
+            "舒|shu1",
+            "经理|jing1 li3",
+            "食堂|shi2 tang2",
+            "在|zai4",
+            "这边|zhe4 bian1",
+            "请|qing3",
+            "今天|jin1 tian1",
+            "有|you3",
+            "饺子|jiao3 zi5",
+            "去|qu4",
+            "晚|wan3",
+            "了|le5",
+            "就|jiu4",
+            "没有|mei2 you3",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/bu2/dui4 . shu1/jing1 li3 , shi2 tang2/zai4/zhe4 bian1 , qing3 . jin1 tian1/you2/jiao3 zi5 , qu4/wan3/le5/jiu4/mei2 you3/le5 .",
+          "de": "Lena … nein. Frau Managerin Shu, die Kantine ist hier entlang, bitte. Heute gibt es Jiaozi, wer zu spät kommt, kriegt keine mehr.",
+          "lit": "Lena … nicht richtig. Managerin Shu, die Kantine ist auf dieser Seite, bitte. Heute gibt es Jiaozi, geht man spät hin, gibt es keine mehr."
+        },
+        {
+          "id": "h6-cv19-02",
+          "who": "lena",
+          "zh": "舒经理？我不是经理，我只是负责这套书。",
+          "words": [
+            "舒|shu1",
+            "经理|jing1 li3",
+            "我|wo3",
+            "不|bu4",
+            "是|shi4",
+            "经理|jing1 li3",
+            "我|wo3",
+            "只是|zhi3 shi4",
+            "负责|fu4 ze2",
+            "这|zhe4",
+            "套|tao4",
+            "书|shu1"
+          ],
+          "spoken": "shu1/jing1 li3 ? wo3/bu2/shi4/jing1 li3 , wo2/zhi3 shi4/fu4 ze2/zhe4/tao4/shu1 .",
+          "de": "Managerin Shu? Ich bin keine Managerin, ich bin nur für diese Buchreihe zuständig.",
+          "lit": "Managerin Shu? Ich bin keine Managerin, ich bin nur für diese Reihe Bücher verantwortlich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "舒经理？好啊，以后你每天都这么叫我。",
+                "words": [
+                  "舒|shu1",
+                  "经理|jing1 li3",
+                  "好|hao3",
+                  "啊|a5",
+                  "以后|yi3 hou4",
+                  "你|ni3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "这么|zhe4 me5",
+                  "叫|jiao4",
+                  "我|wo3"
+                ],
+                "spoken": "shu1/jing1 li3 ? hao3/a5 , yi3 hou4/ni2/mei3/tian1/dou1/zhe4 me5/jiao4/wo3 .",
+                "de": "Managerin Shu? Gern, nenn mich ab jetzt jeden Tag so.",
+                "why": "Lena hat ihm am Morgen gesagt, er solle sie einfach Lena nennen; Titel mag sie nicht."
+              },
+              {
+                "zh": "舒经理？你是在叫江主任吗？",
+                "words": [
+                  "舒|shu1",
+                  "经理|jing1 li3",
+                  "你|ni3",
+                  "是|shi4",
+                  "在|zai4",
+                  "叫|jiao4",
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "吗|ma5"
+                ],
+                "spoken": "shu1/jing1 li3 ? ni3/shi4/zai4/jiao4/jiang1/zhu3 ren4/ma5 ?",
+                "de": "Managerin Shu? Meinst du Frau Jiang?",
+                "why": "Shu ist Lenas eigener Familienname; Frau Jiang heißt Jiang."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-03",
+          "who": "chang",
+          "zh": "那叫舒老师？在出版社里，大家都叫年纪大的同事老师。",
+          "words": [
+            "那|na4",
+            "叫|jiao4",
+            "舒|shu1",
+            "老师|lao3 shi1",
+            "在|zai4",
+            "出版社|chu1 ban3 she4",
+            "里|li3",
+            "大家|da4 jia1",
+            "都|dou1",
+            "叫|jiao4",
+            "年纪|nian2 ji4",
+            "大|da4",
+            "的|de5",
+            "同事|tong2 shi4",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "na4/jiao4/shu1/lao3 shi1 ? zai4/chu1 ban3 she4/li3 , da4 jia1/dou1/jiao4/nian2 ji4/da4/de5/tong2 shi4/lao3 shi1 .",
+          "de": "Dann „Lehrerin Shu“? Im Verlag nennen alle die älteren Kollegen „Lehrer“.",
+          "lit": "Dann „Lehrerin Shu“ nennen? Im Verlag nennen alle ältere Kollegen Lehrer."
+        },
+        {
+          "id": "h6-cv19-04",
+          "who": "lena",
+          "zh": "我才二十六岁。你叫我老师，我觉得自己突然老了二十岁。",
+          "words": [
+            "我|wo3",
+            "才|cai2",
+            "二|er4",
+            "十|shi2",
+            "六|liu4",
+            "岁|sui4",
+            "你|ni3",
+            "叫|jiao4",
+            "我|wo3",
+            "老师|lao3 shi1",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "突然|tu1 ran2",
+            "老|lao3",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "岁|sui4"
+          ],
+          "spoken": "wo3/cai2/er4/shi2/liu4/sui4 . ni3/jiao4/wo2/lao3 shi1 , wo3/jue2 de5/zi4 ji3/tu1 ran2/lao3/le5/er4/shi2/sui4 .",
+          "de": "Ich bin erst sechsundzwanzig. Wenn du mich „Lehrerin“ nennst, fühle ich mich plötzlich zwanzig Jahre älter.",
+          "lit": "Ich bin erst sechsundzwanzig. Wenn du mich Lehrerin nennst, fühle ich, ich bin plötzlich zwanzig Jahre alt geworden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，舒老师很好听，就这么叫吧。",
+                "words": [
+                  "好|hao3",
+                  "舒|shu1",
+                  "老师|lao3 shi1",
+                  "很|hen3",
+                  "好听|hao3 ting1",
+                  "就|jiu4",
+                  "这么|zhe4 me5",
+                  "叫|jiao4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , shu1/lao3 shi1/hen2/hao3 ting1 , jiu4/zhe4 me5/jiao4/ba5 .",
+                "de": "Gut, „Lehrerin Shu“ klingt schön, nennen wir es so.",
+                "why": "Lena ist nur zwei Jahre älter als Xiao Chang; „Lehrer“ ist für deutlich ältere Kollegen."
+              },
+              {
+                "zh": "我不是老师，我还是学生。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "是|shi4",
+                  "老师|lao3 shi1",
+                  "我|wo3",
+                  "还是|hai2 shi5",
+                  "学生|xue2 sheng1"
+                ],
+                "spoken": "wo3/bu2/shi4/lao3 shi1 , wo3/hai2 shi5/xue2 sheng1 .",
+                "de": "Ich bin keine Lehrerin, ich bin noch Studentin.",
+                "why": "Lena hat ihren Master abgeschlossen und ist seit heute fest angestellt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-05",
+          "who": "bai",
+          "zh": "谁叫老师？我在这儿。",
+          "words": [
+            "谁|shei2",
+            "叫|jiao4",
+            "老师|lao3 shi1",
+            "我|wo3",
+            "在|zai4",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "shei2/jiao4/lao3 shi1 ? wo3/zai4/zhe4 r5 .",
+          "de": "Wer ruft da „Lehrer“? Hier bin ich.",
+          "lit": "Wer ruft Lehrer? Ich bin hier."
+        },
+        {
+          "id": "h6-cv19-06",
+          "who": "chang",
+          "zh": "白老师，不是叫您。我在想，以后怎么称呼丽娜……不对，怎么称呼她。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "不|bu4",
+            "是|shi4",
+            "叫|jiao4",
+            "您|nin2",
+            "我|wo3",
+            "在|zai4",
+            "想|xiang3",
+            "以后|yi3 hou4",
+            "怎么|zen3 me5",
+            "称呼|cheng1 hu5",
+            "丽娜|li4 na4",
+            "不|bu4",
+            "对|dui4",
+            "怎么|zen3 me5",
+            "称呼|cheng1 hu5",
+            "她|ta1"
+          ],
+          "spoken": "bai2/lao3 shi1 , bu2/shi4/jiao4/nin2 . wo3/zai4/xiang3 , yi3 hou4/zen3 me5/cheng1 hu5/li4 na4/bu2/dui4 , zen3 me5/cheng1 hu5/ta1 .",
+          "de": "Herr Bai, ich meinte nicht Sie. Ich überlege, wie ich Lena … nein, wie ich sie künftig anrede.",
+          "lit": "Lehrer Bai, ich rufe nicht Sie. Ich denke nach, wie ich Lena … nicht richtig, wie ich sie später anrede."
+        },
+        {
+          "id": "h6-cv19-07",
+          "who": "bai",
+          "zh": "这还不简单？她现在是你的上级，你就叫她领导。",
+          "words": [
+            "这|zhe4",
+            "还|hai2",
+            "不|bu4",
+            "简单|jian3 dan1",
+            "她|ta1",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "上级|shang4 ji2",
+            "你|ni3",
+            "就|jiu4",
+            "叫|jiao4",
+            "她|ta1",
+            "领导|ling3 dao3"
+          ],
+          "spoken": "zhe4/hai2/bu4/jian3 dan1 ? ta1/xian4 zai4/shi4/ni3/de5/shang4 ji2 , ni3/jiu4/jiao4/ta1/ling2 dao3 .",
+          "de": "Ist doch ganz einfach! Sie ist jetzt deine Vorgesetzte, also nennst du sie „Chefin“.",
+          "lit": "Ist das etwa nicht einfach? Sie ist jetzt deine Vorgesetzte, du nennst sie einfach Führung."
+        },
+        {
+          "id": "h6-cv19-08",
+          "who": "lena",
+          "zh": "白老师，您别开玩笑了。“领导”这个称呼，听着好像我已经五十岁了。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "您|nin2",
+            "别|bie2",
+            "开玩笑|kai1 wan2 xiao4",
+            "了|le5",
+            "领导|ling3 dao3",
+            "这个|zhe4 ge5",
+            "称呼|cheng1 hu5",
+            "听|ting1",
+            "着|zhe5",
+            "好像|hao3 xiang4",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "五|wu3",
+            "十|shi2",
+            "岁|sui4",
+            "了|le5"
+          ],
+          "spoken": "bai2/lao3 shi1 , nin2/bie2/kai1 wan2 xiao4/le5 . ling2 dao3/zhe4 ge5/cheng1 hu5 , ting1/zhe5/hao3 xiang4/wo2/yi3 jing1/wu3/shi2/sui4/le5 .",
+          "de": "Herr Bai, Sie machen Witze. Bei „Chefin“ klingt es, als wäre ich schon fünfzig.",
+          "lit": "Lehrer Bai, machen Sie keine Witze. Diese Anrede „Führung“ hört sich an, als ob ich schon fünfzig wäre.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "白老师说得对，以后大家都叫我领导吧。",
+                "words": [
+                  "白|bai2",
+                  "老师|lao3 shi1",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "以后|yi3 hou4",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "叫|jiao4",
+                  "我|wo3",
+                  "领导|ling3 dao3",
+                  "吧|ba5"
+                ],
+                "spoken": "bai2/lao3 shi1/shuo1/de5/dui4 , yi3 hou4/da4 jia1/dou1/jiao4/wo2/ling2 dao3/ba5 .",
+                "de": "Herr Bai hat recht, ab jetzt sollen mich alle „Chefin“ nennen.",
+                "why": "Lena will gerade keine Chefin spielen, sie wünscht sich eine einfache Anrede."
+              },
+              {
+                "zh": "白老师，您也应该叫我领导。",
+                "words": [
+                  "白|bai2",
+                  "老师|lao3 shi1",
+                  "您|nin2",
+                  "也|ye3",
+                  "应该|ying1 gai1",
+                  "叫|jiao4",
+                  "我|wo3",
+                  "领导|ling3 dao3"
+                ],
+                "spoken": "bai2/lao3 shi1 , nin2/ye3/ying1 gai1/jiao4/wo2/ling2 dao3 .",
+                "de": "Herr Bai, Sie sollten mich auch „Chefin“ nennen.",
+                "why": "Herr Bai ist über siebzig und malt für die Reihe; Lena würde so etwas nie von ihm verlangen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-09",
+          "who": "chang",
+          "zh": "一月的时候，我就这么叫过你，那是开玩笑。现在真是领导了，我反而不敢叫了。",
+          "words": [
+            "一|yi1",
+            "月|yue4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "就|jiu4",
+            "这么|zhe4 me5",
+            "叫|jiao4",
+            "过|guo5",
+            "你|ni3",
+            "那|na4",
+            "是|shi4",
+            "开玩笑|kai1 wan2 xiao4",
+            "现在|xian4 zai4",
+            "真|zhen1",
+            "是|shi4",
+            "领导|ling3 dao3",
+            "了|le5",
+            "我|wo3",
+            "反而|fan3 er2",
+            "不|bu4",
+            "敢|gan3",
+            "叫|jiao4",
+            "了|le5"
+          ],
+          "spoken": "yi1/yue4/de5/shi2 hou5 , wo3/jiu4/zhe4 me5/jiao4/guo5/ni3 , na4/shi4/kai1 wan2 xiao4 . xian4 zai4/zhen1/shi4/ling2 dao3/le5 , wo2/fan3 er2/bu4/gan3/jiao4/le5 .",
+          "de": "Im Januar habe ich dich schon mal so genannt, das war ein Witz. Jetzt, wo du wirklich Chefin bist, traue ich mich nicht mehr.",
+          "lit": "Im Januar habe ich dich schon so genannt, das war ein Scherz. Jetzt bist du wirklich Führung, da traue ich mich im Gegenteil nicht, es zu sagen."
+        },
+        {
+          "id": "h6-cv19-10",
+          "who": "lena",
+          "zh": "那就跟以前一样，叫我丽娜嘛。名字不就是给人叫的吗？",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "跟|gen1",
+            "以前|yi3 qian2",
+            "一样|yi2 yang4",
+            "叫|jiao4",
+            "我|wo3",
+            "丽娜|li4 na4",
+            "嘛|ma5",
+            "名字|ming2 zi5",
+            "不|bu4",
+            "就是|jiu4 shi4",
+            "给|gei3",
+            "人|ren2",
+            "叫|jiao4",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "na4/jiu4/gen1/yi3 qian2/yi2 yang4 , jiao4/wo3/li4 na4/ma5 . ming2 zi5/bu2/jiu4 shi4/gei3/ren2/jiao4/de5/ma5 ?",
+          "de": "Dann mach es wie früher und nenn mich Lena. Dafür sind Namen doch da.",
+          "lit": "Dann wie früher, nenn mich doch Lena. Ist ein Name nicht dafür da, dass Leute ihn rufen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你什么都别叫了，有事给我发邮件吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "别|bie2",
+                  "叫|jiao4",
+                  "了|le5",
+                  "有|you3",
+                  "事|shi4",
+                  "给|gei3",
+                  "我|wo3",
+                  "发|fa1",
+                  "邮件|you2 jian4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/shen2 me5/dou1/bie2/jiao4/le5 , you3/shi4/gei2/wo3/fa1/you2 jian4/ba5 .",
+                "de": "Dann nenn mich gar nicht, schreib mir einfach eine Mail, wenn etwas ist.",
+                "why": "Die beiden sitzen nebeneinander; Lena will mit ihm reden, nicht nur Mails tauschen."
+              },
+              {
+                "zh": "那你叫我舒主管吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "叫|jiao4",
+                  "我|wo3",
+                  "舒|shu1",
+                  "主管|zhu3 guan3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/jiao4/wo3/shu1/zhu2 guan3/ba5 .",
+                "de": "Dann nenn mich „Leiterin Shu“.",
+                "why": "Das wäre noch ein Titel; Lena will es weniger förmlich."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-11",
+          "who": "chang",
+          "zh": "可是江主任说过，在出版社里要注意称呼，特别是在客户面前。",
+          "words": [
+            "可是|ke3 shi4",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "说|shuo1",
+            "过|guo5",
+            "在|zai4",
+            "出版社|chu1 ban3 she4",
+            "里|li3",
+            "要|yao4",
+            "注意|zhu4 yi4",
+            "称呼|cheng1 hu5",
+            "特别|te4 bie2",
+            "是|shi4",
+            "在|zai4",
+            "客户|ke4 hu4",
+            "面前|mian4 qian2"
+          ],
+          "spoken": "ke3 shi4/jiang1/zhu3 ren4/shuo1/guo5 , zai4/chu1 ban3 she4/li3/yao4/zhu4 yi4/cheng1 hu5 , te4 bie2/shi4/zai4/ke4 hu4/mian4 qian2 .",
+          "de": "Aber Frau Jiang hat gesagt, im Verlag soll man auf die Anrede achten, vor allem vor Kunden.",
+          "lit": "Aber Frau Jiang hat gesagt, im Verlag muss man auf die Anrede achten, besonders vor Kunden."
+        },
+        {
+          "id": "h6-cv19-12",
+          "who": "bai",
+          "zh": "我年轻的时候，大家都叫“老张”、“小王”，很简单。现在的年轻人叫什么，我也不懂了。",
+          "words": [
+            "我|wo3",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "叫|jiao4",
+            "老|lao3",
+            "张|zhang1",
+            "小|xiao3",
+            "王|wang2",
+            "很|hen3",
+            "简单|jian3 dan1",
+            "现在|xian4 zai4",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "叫|jiao4",
+            "什么|shen2 me5",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "懂|dong3",
+            "了|le5"
+          ],
+          "spoken": "wo3/nian2 qing1/de5/shi2 hou5 , da4 jia1/dou1/jiao4/lao3/zhang1 , xiao3/wang2 , hen2/jian3 dan1 . xian4 zai4/de5/nian2 qing1/ren2/jiao4/shen2 me5 , wo2/ye3/bu4/dong3/le5 .",
+          "de": "Als ich jung war, hieß es einfach „Lao Zhang“ oder „Xiao Wang“. Wie die jungen Leute sich heute anreden, verstehe ich nicht mehr.",
+          "lit": "Als ich jung war, riefen alle „alter Zhang“, „kleiner Wang“, sehr einfach. Was die jungen Leute jetzt rufen, verstehe ich auch nicht mehr."
+        },
+        {
+          "id": "h6-cv19-13",
+          "who": "lena",
+          "zh": "白老师，那您年轻的时候，怎么称呼比您大一点儿的同事？",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "那|na4",
+            "您|nin2",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "怎么|zen3 me5",
+            "称呼|cheng1 hu5",
+            "比|bi3",
+            "您|nin2",
+            "大|da4",
+            "一点儿|yi4 dian3 r5",
+            "的|de5",
+            "同事|tong2 shi4"
+          ],
+          "spoken": "bai2/lao3 shi1 , na4/nin2/nian2 qing1/de5/shi2 hou5 , zen3 me5/cheng1 hu5/bi3/nin2/da4/yi4 dian3 r5/de5/tong2 shi4 ?",
+          "de": "Herr Bai, und wie haben Sie früher Kollegen angeredet, die etwas älter waren als Sie?",
+          "lit": "Lehrer Bai, wie haben Sie, als Sie jung waren, Kollegen angeredet, die ein bisschen älter waren als Sie?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "白老师，您今天怎么不画猫了？",
+                "words": [
+                  "白|bai2",
+                  "老师|lao3 shi1",
+                  "您|nin2",
+                  "今天|jin1 tian1",
+                  "怎么|zen3 me5",
+                  "不|bu4",
+                  "画|hua4",
+                  "猫|mao1",
+                  "了|le5"
+                ],
+                "spoken": "bai2/lao3 shi1 , nin2/jin1 tian1/zen3 me5/bu2/hua4/mao1/le5 ?",
+                "de": "Herr Bai, warum malen Sie heute keine Katzen?",
+                "why": "Es geht gerade um die Anrede, nicht um Herrn Bais Bilder."
+              },
+              {
+                "zh": "白老师，您年轻的时候，是不是没有同事？",
+                "words": [
+                  "白|bai2",
+                  "老师|lao3 shi1",
+                  "您|nin2",
+                  "年轻|nian2 qing1",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "没有|mei2 you3",
+                  "同事|tong2 shi4"
+                ],
+                "spoken": "bai2/lao3 shi1 , nin2/nian2 qing1/de5/shi2 hou5 , shi4/bu5/shi4/mei2 you3/tong2 shi4 ?",
+                "de": "Herr Bai, hatten Sie als junger Mann etwa keine Kollegen?",
+                "why": "Herr Bai hat gerade von seinen Kollegen erzählt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-14",
+          "who": "bai",
+          "zh": "比我大一点儿的女同事，我们就在她的名字后面加一个“姐”字。又亲切，又有礼貌。",
+          "words": [
+            "比|bi3",
+            "我|wo3",
+            "大|da4",
+            "一点儿|yi4 dian3 r5",
+            "的|de5",
+            "女|nv3",
+            "同事|tong2 shi4",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "在|zai4",
+            "她|ta1",
+            "的|de5",
+            "名字|ming2 zi5",
+            "后面|hou4 mian4",
+            "加|jia1",
+            "一|yi1",
+            "个|ge4",
+            "姐|jie3",
+            "字|zi4",
+            "又|you4",
+            "亲切|qin1 qie4",
+            "又|you4",
+            "有|you3",
+            "礼貌|li3 mao4"
+          ],
+          "spoken": "bi2/wo3/da4/yi4 dian3 r5/de5/nv3/tong2 shi4 , wo3 men5/jiu4/zai4/ta1/de5/ming2 zi5/hou4 mian5/jia1/yi2/ge5/jie3/zi4 . you4/qin1 qie4 , you4/you2/li3 mao4 .",
+          "de": "Bei Kolleginnen, die etwas älter waren, haben wir einfach ein „jie“ (große Schwester) an den Namen gehängt. Herzlich und trotzdem höflich.",
+          "lit": "Bei Kolleginnen, die ein bisschen älter waren als ich, haben wir hinter ihren Namen ein Zeichen „ältere Schwester“ angefügt. Sowohl herzlich als auch höflich."
+        },
+        {
+          "id": "h6-cv19-15",
+          "who": "chang",
+          "zh": "姐？丽娜比我大两岁……丽娜姐！你看怎么样？",
+          "words": [
+            "姐|jie3",
+            "丽娜|li4 na4",
+            "比|bi3",
+            "我|wo3",
+            "大|da4",
+            "两|liang3",
+            "岁|sui4",
+            "丽娜|li4 na4",
+            "姐|jie3",
+            "你|ni3",
+            "看|kan4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "jie3 ? li4 na4/bi2/wo3/da4/liang3/sui4/li4 na4/jie3 ! ni3/kan4/zen3 me5 yang4 ?",
+          "de": "„Schwester“? Lena ist zwei Jahre älter als ich … Lena-jie! Was meinst du?",
+          "lit": "Ältere Schwester? Lena ist zwei Jahre älter als ich … Schwester Lena! Wie findest du das?"
+        },
+        {
+          "id": "h6-cv19-16",
+          "who": "lena",
+          "zh": "丽娜姐……听着像一家人。好，就这么叫吧。",
+          "words": [
+            "丽娜|li4 na4",
+            "姐|jie3",
+            "听|ting1",
+            "着|zhe5",
+            "像|xiang4",
+            "一|yi1",
+            "家人|jia1 ren2",
+            "好|hao3",
+            "就|jiu4",
+            "这么|zhe4 me5",
+            "叫|jiao4",
+            "吧|ba5"
+          ],
+          "spoken": "li4 na4/jie3/ting1/zhe5/xiang4/yi4/jia1 ren2 . hao3 , jiu4/zhe4 me5/jiao4/ba5 .",
+          "de": "Lena-jie … klingt nach Familie. Gut, nenn mich so.",
+          "lit": "Schwester Lena … klingt wie eine Familie. Gut, ruf mich einfach so.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "丽娜姐？太长了，你还是叫我舒经理吧。",
+                "words": [
+                  "丽娜|li4 na4",
+                  "姐|jie3",
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "你|ni3",
+                  "还是|hai2 shi5",
+                  "叫|jiao4",
+                  "我|wo3",
+                  "舒|shu1",
+                  "经理|jing1 li3",
+                  "吧|ba5"
+                ],
+                "spoken": "li4 na4/jie3 ? tai4/chang2/le5 , ni3/hai2 shi5/jiao4/wo3/shu1/jing1 li3/ba5 .",
+                "de": "Lena-jie? Zu lang, nenn mich lieber doch Managerin Shu.",
+                "why": "Genau diese Anrede fand Lena eben noch zu steif."
+              },
+              {
+                "zh": "丽娜姐？我又不是你的姐姐，不行。",
+                "words": [
+                  "丽娜|li4 na4",
+                  "姐|jie3",
+                  "我|wo3",
+                  "又|you4",
+                  "不|bu4",
+                  "是|shi4",
+                  "你|ni3",
+                  "的|de5",
+                  "姐姐|jie3 jie5",
+                  "不行|bu4 xing2"
+                ],
+                "spoken": "li4 na4/jie3 ? wo3/you4/bu2/shi4/ni3/de5/jie3 jie5 , bu4 xing2 .",
+                "de": "Lena-jie? Ich bin doch nicht deine Schwester, das geht nicht.",
+                "why": "Herr Bai hat erklärt, dass 姐 unter Kollegen herzlich gemeint ist; Lena findet es nett."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-17",
+          "who": "chang",
+          "zh": "丽娜姐，那以后有事，你就交给我。打印、复印、订机票，我都会。我是你的助理嘛。",
+          "words": [
+            "丽娜|li4 na4",
+            "姐|jie3",
+            "那|na4",
+            "以后|yi3 hou4",
+            "有|you3",
+            "事|shi4",
+            "你|ni3",
+            "就|jiu4",
+            "交|jiao1",
+            "给|gei3",
+            "我|wo3",
+            "打印|da3 yin4",
+            "复印|fu4 yin4",
+            "订|ding4",
+            "机票|ji1 piao4",
+            "我|wo3",
+            "都|dou1",
+            "会|hui4",
+            "我|wo3",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "助理|zhu4 li3",
+            "嘛|ma5"
+          ],
+          "spoken": "li4 na4/jie3 , na4/yi3 hou4/you3/shi4 , ni3/jiu4/jiao1/gei2/wo3 . da3 yin4 , fu4 yin4 , ding4/ji1 piao4 , wo3/dou1/hui4 . wo3/shi4/ni3/de5/zhu4 li3/ma5 .",
+          "de": "Lena-jie, wenn künftig etwas ist, gib es einfach mir. Drucken, Kopieren, Flüge buchen, das kann ich alles. Ich bin doch dein Assistent.",
+          "lit": "Schwester Lena, dann, wenn es später etwas gibt, übergib es einfach mir. Drucken, kopieren, Flugtickets buchen, ich kann alles. Ich bin doch dein Assistent."
+        },
+        {
+          "id": "h6-cv19-18",
+          "who": "bai",
+          "zh": "那我呢？以后谁是我的助手？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "呢|ne5",
+            "以后|yi3 hou4",
+            "谁|shei2",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "助手|zhu4 shou3"
+          ],
+          "spoken": "na4/wo3/ne5 ? yi3 hou4/shei2/shi4/wo3/de5/zhu4 shou3 ?",
+          "de": "Und ich? Wer ist dann mein Helfer?",
+          "lit": "Und ich? Wer ist später mein Helfer?"
+        },
+        {
+          "id": "h6-cv19-19",
+          "who": "lena",
+          "zh": "白老师，您有事也交给我们。我们两个都是您的助手。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "您|nin2",
+            "有|you3",
+            "事|shi4",
+            "也|ye3",
+            "交|jiao1",
+            "给|gei3",
+            "我们|wo3 men5",
+            "我们|wo3 men5",
+            "两|liang3",
+            "个|ge4",
+            "都|dou1",
+            "是|shi4",
+            "您|nin2",
+            "的|de5",
+            "助手|zhu4 shou3"
+          ],
+          "spoken": "bai2/lao3 shi1 , nin2/you3/shi4/ye3/jiao1/gei2/wo3 men5 . wo3 men5/liang3/ge5/dou1/shi4/nin2/de5/zhu4 shou3 .",
+          "de": "Herr Bai, wenn Sie etwas brauchen, geben Sie es auch uns. Wir sind beide Ihre Helfer.",
+          "lit": "Lehrer Bai, wenn Sie etwas haben, übergeben Sie es auch uns. Wir zwei sind beide Ihre Helfer.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "白老师，您自己的事，自己做吧。",
+                "words": [
+                  "白|bai2",
+                  "老师|lao3 shi1",
+                  "您|nin2",
+                  "自己|zi4 ji3",
+                  "的|de5",
+                  "事|shi4",
+                  "自己|zi4 ji3",
+                  "做|zuo4",
+                  "吧|ba5"
+                ],
+                "spoken": "bai2/lao3 shi1 , nin2/zi4 ji3/de5/shi4 , zi4 ji3/zuo4/ba5 .",
+                "de": "Herr Bai, Ihre Sachen erledigen Sie bitte selbst.",
+                "why": "Lena hat Herrn Bai am Morgen versprochen, ihm zu helfen; so unhöflich wäre sie nie."
+              },
+              {
+                "zh": "白老师，您不是有猫吗？让猫帮您吧。",
+                "words": [
+                  "白|bai2",
+                  "老师|lao3 shi1",
+                  "您|nin2",
+                  "不|bu4",
+                  "是|shi4",
+                  "有|you3",
+                  "猫|mao1",
+                  "吗|ma5",
+                  "让|rang4",
+                  "猫|mao1",
+                  "帮|bang1",
+                  "您|nin2",
+                  "吧|ba5"
+                ],
+                "spoken": "bai2/lao3 shi1 , nin2/bu2/shi4/you3/mao1/ma5 ? rang4/mao1/bang1/nin2/ba5 .",
+                "de": "Herr Bai, Sie haben doch Katzen. Lassen Sie die Ihnen helfen.",
+                "why": "Herrn Bais eigene Katze ist im Winter gestorben; Lena würde darüber keinen Witz machen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-20",
+          "who": "bai",
+          "zh": "好，好。那你们还叫我白老师，跟以前一样，一个字也不能改。",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "那|na4",
+            "你们|ni3 men5",
+            "还|hai2",
+            "叫|jiao4",
+            "我|wo3",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "跟|gen1",
+            "以前|yi3 qian2",
+            "一样|yi2 yang4",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "不|bu4",
+            "能|neng2",
+            "改|gai3"
+          ],
+          "spoken": "hao3 , hao3 . na4/ni3 men5/hai2/jiao4/wo3/bai2/lao3 shi1 , gen1/yi3 qian2/yi2 yang4 , yi2/ge5/zi4/ye3/bu4/neng2/gai3 .",
+          "de": "Gut, gut. Dann nennt ihr mich weiter „Lehrer Bai“, wie früher, kein Zeichen wird geändert.",
+          "lit": "Gut, gut. Dann nennt ihr mich weiter Lehrer Bai, wie früher, kein einziges Zeichen darf man ändern."
+        },
+        {
+          "id": "h6-cv19-21",
+          "who": "chang",
+          "zh": "白老师您放心，您永远是白老师。丽娜姐，快吃吧，面要凉了。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "您|nin2",
+            "放心|fang4 xin1",
+            "您|nin2",
+            "永远|yong3 yuan3",
+            "是|shi4",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "丽娜|li4 na4",
+            "姐|jie3",
+            "快|kuai4",
+            "吃|chi1",
+            "吧|ba5",
+            "面|mian4",
+            "要|yao4",
+            "凉|liang2",
+            "了|le5"
+          ],
+          "spoken": "bai2/lao3 shi1/nin2/fang4 xin1 , nin2/yong2 yuan3/shi4/bai2/lao3 shi1 . li4 na4/jie3 , kuai4/chi1/ba5 , mian4/yao4/liang2/le5 .",
+          "de": "Keine Sorge, Herr Bai, Sie bleiben für immer Lehrer Bai. Lena-jie, iss schnell, die Nudeln werden kalt.",
+          "lit": "Lehrer Bai, seien Sie beruhigt, Sie sind für immer Lehrer Bai. Schwester Lena, iss schnell, die Nudeln werden kalt."
+        },
+        {
+          "id": "h6-cv19-22",
+          "who": "lena",
+          "zh": "好。小常，谢谢你。对了，“舒经理”以后千万别再叫了，我听着紧张。",
+          "words": [
+            "好|hao3",
+            "小|xiao3",
+            "常|chang2",
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "对|dui4",
+            "了|le5",
+            "舒|shu1",
+            "经理|jing1 li3",
+            "以后|yi3 hou4",
+            "千万|qian1 wan4",
+            "别|bie2",
+            "再|zai4",
+            "叫|jiao4",
+            "了|le5",
+            "我|wo3",
+            "听|ting1",
+            "着|zhe5",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "hao3 . xiao3/chang2 , xie4 xie5/ni3 . dui4/le5 , shu1/jing1 li2/yi3 hou4/qian1 wan4/bie2/zai4/jiao4/le5 , wo3/ting1/zhe5/jin3 zhang1 .",
+          "de": "Gut. Danke, Xiao Chang. Ach ja, „Managerin Shu“ sag bitte nie wieder, da werde ich nervös.",
+          "lit": "Gut. Xiao Chang, danke dir. Richtig, „Managerin Shu“ ruf später auf keinen Fall mehr, beim Hören werde ich nervös.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好。小常，以后你每天都给我买午饭吧。",
+                "words": [
+                  "好|hao3",
+                  "小|xiao3",
+                  "常|chang2",
+                  "以后|yi3 hou4",
+                  "你|ni3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "给|gei3",
+                  "我|wo3",
+                  "买|mai3",
+                  "午饭|wu3 fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 . xiao3/chang2 , yi3 hou4/ni2/mei3/tian1/dou1/gei2/wo2/mai2/wu3 fan4/ba5 .",
+                "de": "Gut. Xiao Chang, ab jetzt kaufst du mir jeden Tag das Mittagessen.",
+                "why": "Lena nutzt ihre neue Stelle nicht aus; sie will gerade weniger Chefin sein."
+              },
+              {
+                "zh": "好。小常，你吃吧，我不饿。",
+                "words": [
+                  "好|hao3",
+                  "小|xiao3",
+                  "常|chang2",
+                  "你|ni3",
+                  "吃|chi1",
+                  "吧|ba5",
+                  "我|wo3",
+                  "不|bu4",
+                  "饿|e4"
+                ],
+                "spoken": "hao3 . xiao3/chang2 , ni3/chi1/ba5 , wo3/bu2/e4 .",
+                "de": "Gut. Xiao Chang, iss du, ich habe keinen Hunger.",
+                "why": "Die beiden sind zum Essen in die Kantine gekommen, und die Nudeln stehen schon da."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-23",
+          "who": "chang",
+          "zh": "好，我明白了。不过在客户面前，我还是叫你舒主管吧，江主任说过的。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "明白|ming2 bai5",
+            "了|le5",
+            "不过|bu2 guo4",
+            "在|zai4",
+            "客户|ke4 hu4",
+            "面前|mian4 qian2",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "叫|jiao4",
+            "你|ni3",
+            "舒|shu1",
+            "主管|zhu3 guan3",
+            "吧|ba5",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "说|shuo1",
+            "过|guo5",
+            "的|de5"
+          ],
+          "spoken": "hao3 , wo3/ming2 bai5/le5 . bu2 guo4/zai4/ke4 hu4/mian4 qian2 , wo3/hai2 shi5/jiao4/ni3/shu1/zhu2 guan3/ba5 , jiang1/zhu3 ren4/shuo1/guo5/de5 .",
+          "de": "Gut, verstanden. Aber vor Kunden nenne ich dich doch lieber „Leiterin Shu“, das hat Frau Jiang ja gesagt.",
+          "lit": "Gut, ich habe verstanden. Aber vor Kunden nenne ich dich trotzdem Leiterin Shu, Leiterin Jiang hat es gesagt."
+        },
+        {
+          "id": "h6-cv19-24",
+          "who": "lena",
+          "zh": "在客户面前可以。可是在食堂里，只有丽娜姐，没有舒主管。",
+          "words": [
+            "在|zai4",
+            "客户|ke4 hu4",
+            "面前|mian4 qian2",
+            "可以|ke3 yi3",
+            "可是|ke3 shi4",
+            "在|zai4",
+            "食堂|shi2 tang2",
+            "里|li3",
+            "只有|zhi3 you3",
+            "丽娜|li4 na4",
+            "姐|jie3",
+            "没有|mei2 you3",
+            "舒|shu1",
+            "主管|zhu3 guan3"
+          ],
+          "spoken": "zai4/ke4 hu4/mian4 qian2/ke2 yi3 . ke3 shi4/zai4/shi2 tang2/li3 , zhi2 you3/li4 na4/jie3 , mei2 you3/shu1/zhu2 guan3 .",
+          "de": "Vor Kunden geht das. Aber in der Kantine gibt es nur Lena-jie und keine Leiterin Shu.",
+          "lit": "Vor Kunden ist es in Ordnung. Aber in der Kantine gibt es nur Schwester Lena, keine Leiterin Shu.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，以后在哪儿都叫我舒主管吧。",
+                "words": [
+                  "好|hao3",
+                  "以后|yi3 hou4",
+                  "在|zai4",
+                  "哪儿|na3 r5",
+                  "都|dou1",
+                  "叫|jiao4",
+                  "我|wo3",
+                  "舒|shu1",
+                  "主管|zhu3 guan3",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , yi3 hou4/zai4/na3 r5/dou1/jiao4/wo3/shu1/zhu2 guan3/ba5 .",
+                "de": "Gut, dann nenn mich ab jetzt überall „Leiterin Shu“.",
+                "why": "Lena wollte gerade eine einfache Anrede; ein Titel passt für sie nur vor Kunden."
+              },
+              {
+                "zh": "不行，在客户面前也只能叫我丽娜。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "在|zai4",
+                  "客户|ke4 hu4",
+                  "面前|mian4 qian2",
+                  "也|ye3",
+                  "只能|zhi3 neng2",
+                  "叫|jiao4",
+                  "我|wo3",
+                  "丽娜|li4 na4"
+                ],
+                "spoken": "bu4 xing2 , zai4/ke4 hu4/mian4 qian2/ye2/zhi3 neng2/jiao4/wo3/li4 na4 .",
+                "de": "Nein, auch vor Kunden darfst du mich nur Lena nennen.",
+                "why": "Frau Jiang will, dass man vor Kunden auf die Anrede achtet; Lena hält sich daran."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv19-25",
+          "who": "bai",
+          "zh": "说得好。吃饭的时候，谁也不是领导。",
+          "words": [
+            "说|shuo1",
+            "得|de5",
+            "好|hao3",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "谁|shei2",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4",
+            "领导|ling3 dao3"
+          ],
+          "spoken": "shuo1/de5/hao3 . chi1/fan4/de5/shi2 hou5 , shei2/ye3/bu2/shi4/ling2 dao3 .",
+          "de": "Gut gesagt. Beim Essen ist keiner Chef.",
+          "lit": "Gut gesprochen. Beim Essen ist niemand Vorgesetzter."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie redet Xiao Chang Lena zuerst an?",
+          "options": [
+            "Managerin Shu.",
+            "Lena-jie.",
+            "Lehrerin Shu."
+          ],
+          "answer": 0,
+          "at": "h6-cv19-01"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv19-03",
+          "at": "h6-cv19-04",
+          "q": {
+            "id": "h6-cv19-q1",
+            "zh": "丽娜为什么不想让小常叫她“舒老师”？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "想|xiang3",
+              "让|rang4",
+              "小|xiao3",
+              "常|chang2",
+              "叫|jiao4",
+              "她|ta1",
+              "舒|shu1",
+              "老师|lao3 shi1"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/bu4/xiang3/rang4/xiao3/chang2/jiao4/ta1/shu1/lao3 shi1 ?",
+            "de": "Warum will Lena nicht, dass Xiao Chang sie „Lehrerin Shu“ nennt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv19-q1a",
+              "zh": "她觉得自己一下就老了很多。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "自己|zi4 ji3",
+                "一下|yi2 xia4",
+                "就|jiu4",
+                "老|lao3",
+                "了|le5",
+                "很|hen3",
+                "多|duo1"
+              ],
+              "spoken": "ta1/jue2 de5/zi4 ji3/yi2 xia4/jiu4/lao3/le5/hen3/duo1 .",
+              "de": "Sie fühlt sich dadurch auf einmal viel älter."
+            },
+            {
+              "id": "h6-cv19-q1b",
+              "zh": "她还是学生，不是老师。",
+              "words": [
+                "她|ta1",
+                "还是|hai2 shi5",
+                "学生|xue2 sheng1",
+                "不|bu4",
+                "是|shi4",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "ta1/hai2 shi5/xue2 sheng1 , bu2/shi4/lao3 shi1 .",
+              "de": "Sie ist noch Studentin, keine Lehrerin."
+            },
+            {
+              "id": "h6-cv19-q1c",
+              "zh": "白老师不喜欢这个称呼。",
+              "words": [
+                "白|bai2",
+                "老师|lao3 shi1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "这个|zhe4 ge5",
+                "称呼|cheng1 hu5"
+              ],
+              "spoken": "bai2/lao3 shi1/bu4/xi3 huan5/zhe4 ge5/cheng1 hu5 .",
+              "de": "Herr Bai mag diese Anrede nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv19-07",
+          "gap": 9,
+          "wrong": [
+            "卡片|ka3 pian4",
+            "同行|tong2 hang2"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h6-cv19-12"
+        },
+        {
+          "q": "Warum traut sich Xiao Chang jetzt nicht mehr, Lena „Chefin“ zu nennen?",
+          "options": [
+            "Weil sie jetzt wirklich seine Vorgesetzte ist.",
+            "Weil Frau Jiang es verboten hat.",
+            "Weil Lena im Januar böse geworden ist."
+          ],
+          "answer": 0,
+          "at": "h6-cv19-09"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv19-12",
+          "q": {
+            "id": "h6-cv19-q2",
+            "zh": "白老师年轻的时候，同事之间怎么称呼？",
+            "words": [
+              "白|bai2",
+              "老师|lao3 shi1",
+              "年轻|nian2 qing1",
+              "的|de5",
+              "时候|shi2 hou5",
+              "同事|tong2 shi4",
+              "之间|zhi1 jian1",
+              "怎么|zen3 me5",
+              "称呼|cheng1 hu5"
+            ],
+            "spoken": "bai2/lao3 shi1/nian2 qing1/de5/shi2 hou5 , tong2 shi4/zhi1 jian1/zen3 me5/cheng1 hu5 ?",
+            "de": "Wie haben sich Kollegen in Herrn Bais Jugend angeredet?"
+          },
+          "options": [
+            {
+              "id": "h6-cv19-q2a",
+              "zh": "叫“老张”、“小王”，很简单。",
+              "words": [
+                "叫|jiao4",
+                "老|lao3",
+                "张|zhang1",
+                "小|xiao3",
+                "王|wang2",
+                "很|hen3",
+                "简单|jian3 dan1"
+              ],
+              "spoken": "jiao4/lao3/zhang1 , xiao3/wang2 , hen2/jian3 dan1 .",
+              "de": "Mit „Lao Zhang“, „Xiao Wang“, ganz einfach."
+            },
+            {
+              "id": "h6-cv19-q2b",
+              "zh": "都叫“经理”。",
+              "words": [
+                "都|dou1",
+                "叫|jiao4",
+                "经理|jing1 li3"
+              ],
+              "spoken": "dou1/jiao4/jing1 li3 .",
+              "de": "Alle mit „Manager“."
+            },
+            {
+              "id": "h6-cv19-q2c",
+              "zh": "只叫名字，不叫姓。",
+              "words": [
+                "只|zhi3",
+                "叫|jiao4",
+                "名字|ming2 zi5",
+                "不|bu4",
+                "叫|jiao4",
+                "姓|xing4"
+              ],
+              "spoken": "zhi3/jiao4/ming2 zi5 , bu2/jiao4/xing4 .",
+              "de": "Nur mit dem Vornamen, nie mit dem Familiennamen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv19-14",
+          "q": {
+            "id": "h6-cv19-q3",
+            "zh": "比自己大一点儿的女同事，白老师说可以怎么称呼？",
+            "words": [
+              "比|bi3",
+              "自己|zi4 ji3",
+              "大|da4",
+              "一点儿|yi4 dian3 r5",
+              "的|de5",
+              "女|nv3",
+              "同事|tong2 shi4",
+              "白|bai2",
+              "老师|lao3 shi1",
+              "说|shuo1",
+              "可以|ke3 yi3",
+              "怎么|zen3 me5",
+              "称呼|cheng1 hu5"
+            ],
+            "spoken": "bi3/zi4 ji3/da4/yi4 dian3 r5/de5/nv3/tong2 shi4 , bai2/lao3 shi1/shuo1/ke2 yi2/zen3 me5/cheng1 hu5 ?",
+            "de": "Wie kann man laut Herrn Bai eine etwas ältere Kollegin anreden?"
+          },
+          "options": [
+            {
+              "id": "h6-cv19-q3a",
+              "zh": "在名字后面加一个“姐”字。",
+              "words": [
+                "在|zai4",
+                "名字|ming2 zi5",
+                "后面|hou4 mian4",
+                "加|jia1",
+                "一|yi1",
+                "个|ge4",
+                "姐|jie3",
+                "字|zi4"
+              ],
+              "spoken": "zai4/ming2 zi5/hou4 mian5/jia1/yi2/ge5/jie3/zi4 .",
+              "de": "Man hängt ein „jie“ an ihren Namen."
+            },
+            {
+              "id": "h6-cv19-q3b",
+              "zh": "叫她“领导”。",
+              "words": [
+                "叫|jiao4",
+                "她|ta1",
+                "领导|ling3 dao3"
+              ],
+              "spoken": "jiao4/ta1/ling2 dao3 .",
+              "de": "Mit „Chefin“."
+            },
+            {
+              "id": "h6-cv19-q3c",
+              "zh": "叫她“老师”。",
+              "words": [
+                "叫|jiao4",
+                "她|ta1",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "jiao4/ta1/lao3 shi1 .",
+              "de": "Mit „Lehrerin“."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv19-04",
+            "h6-cv19-16",
+            "h6-cv19-20"
+          ]
+        },
+        {
+          "q": "Was wünscht sich Herr Bai am Ende?",
+          "options": [
+            "Dass alle ihn weiter „Lehrer Bai“ nennen.",
+            "Einen eigenen Assistenten nur für sich.",
+            "Dass Lena ihm jeden Tag Tee kocht."
+          ],
+          "answer": 0,
+          "at": "h6-cv19-20"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv19-15",
+          "at": "h6-cv19-21",
+          "q": {
+            "id": "h6-cv19-q4",
+            "zh": "最后，小常怎么称呼丽娜？",
+            "words": [
+              "最后|zui4 hou4",
+              "小|xiao3",
+              "常|chang2",
+              "怎么|zen3 me5",
+              "称呼|cheng1 hu5",
+              "丽娜|li4 na4"
+            ],
+            "spoken": "zui4 hou4 , xiao3/chang2/zen3 me5/cheng1 hu5/li4 na4 ?",
+            "de": "Wie redet Xiao Chang Lena am Ende an?"
+          },
+          "options": [
+            {
+              "id": "h6-cv19-q4a",
+              "zh": "丽娜姐。",
+              "words": [
+                "丽娜|li4 na4",
+                "姐|jie3"
+              ],
+              "spoken": "li4 na4/jie3 .",
+              "de": "Lena-jie."
+            },
+            {
+              "id": "h6-cv19-q4b",
+              "zh": "舒经理。",
+              "words": [
+                "舒|shu1",
+                "经理|jing1 li3"
+              ],
+              "spoken": "shu1/jing1 li3 .",
+              "de": "Managerin Shu."
+            },
+            {
+              "id": "h6-cv19-q4c",
+              "zh": "领导。",
+              "words": [
+                "领导|ling3 dao3"
+              ],
+              "spoken": "ling2 dao3 .",
+              "de": "Chefin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "称呼|cheng1 hu5",
+            "助理|zhu4 li3",
+            "上级|shang4 ji2",
+            "主管|zhu3 guan3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

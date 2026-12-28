@@ -18748,6 +18748,1137 @@
       }
     },
     {
+      "id": "h6-st19",
+      "title": "Ein Fax aus Hamburg",
+      "scene": "Am Freitag soll das Fax aus Hamburg kommen. Nur weiß im Verlag niemand, wo das Faxgerät steht.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st19-01",
+          "zh": "星期五下午两点半，汉堡的编辑发来一封邮件，说老老板已经写好了回信，三点用传真发过来。",
+          "words": [
+            "星期|xing1 qi1",
+            "五|wu3",
+            "下午|xia4 wu3",
+            "两|liang3",
+            "点|dian3",
+            "半|ban4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "编辑|bian1 ji2",
+            "发|fa1",
+            "来|lai2",
+            "一|yi1",
+            "封|feng1",
+            "邮件|you2 jian4",
+            "说|shuo1",
+            "老|lao3",
+            "老板|lao3 ban3",
+            "已经|yi3 jing1",
+            "写|xie3",
+            "好|hao3",
+            "了|le5",
+            "回信|hui2 xin4",
+            "三|san1",
+            "点|dian3",
+            "用|yong4",
+            "传真|chuan2 zhen1",
+            "发|fa1",
+            "过来|guo4 lai2"
+          ],
+          "spoken": "xing1 qi1/wu3/xia4 wu2/liang2/dian3/ban4 , han4 bao3/de5/bian1 ji2/fa1/lai2/yi4/feng1/you2 jian4 , shuo1/lao2/lao2 ban2/yi3 jing1/xie2/hao3/le5/hui2 xin4 , san1/dian3/yong4/chuan2 zhen1/fa1/guo4 lai5 .",
+          "de": "Am Freitag um halb drei schreibt die Redakteurin aus Hamburg eine Mail: Der alte Chef habe seine Antwort fertig und faxe sie um drei.",
+          "lit": "Freitag um halb drei Uhr nachmittags schickt die Redakteurin aus Hamburg eine Mail und sagt, der alte Chef habe die Antwort schon fertig geschrieben und schicke sie um drei per Fax herüber."
+        },
+        {
+          "id": "h6-st19-02",
+          "zh": "可是，收传真的机器到底在哪儿，出版社里还是没有一个人知道。",
+          "words": [
+            "可是|ke3 shi4",
+            "收|shou1",
+            "传真|chuan2 zhen1",
+            "的|de5",
+            "机器|ji1 qi4",
+            "到底|dao4 di3",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "出版社|chu1 ban3 she4",
+            "里|li3",
+            "还是|hai2 shi5",
+            "没有|mei2 you3",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "ke3 shi4 , shou1/chuan2 zhen1/de5/ji1 qi4/dao4 di3/zai4/na3 r5 , chu1 ban3 she4/li3/hai2 shi5/mei2 you3/yi2/ge4 ren2/zhi1 dao4 .",
+          "de": "Aber wo das Faxgerät eigentlich steht, weiß im Verlag immer noch niemand.",
+          "lit": "Aber wo die Maschine, die Faxe empfängt, eigentlich ist, weiß im Verlag noch immer kein einziger Mensch."
+        },
+        {
+          "id": "h6-st19-03",
+          "zh": "小常有点儿着急，他怕错过了这份传真，那位八十多岁的老老板会以为北京没有人给他回信。",
+          "words": [
+            "小|xiao3",
+            "常|chang2",
+            "有点儿|you3 dian3 r5",
+            "着急|zhao2 ji2",
+            "他|ta1",
+            "怕|pa4",
+            "错过|cuo4 guo4",
+            "了|le5",
+            "这|zhe4",
+            "份|fen4",
+            "传真|chuan2 zhen1",
+            "那|na4",
+            "位|wei4",
+            "八|ba1",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "的|de5",
+            "老|lao3",
+            "老板|lao3 ban3",
+            "会|hui4",
+            "以为|yi3 wei2",
+            "北京|bei3 jing1",
+            "没有|mei2 you3",
+            "人|ren2",
+            "给|gei3",
+            "他|ta1",
+            "回信|hui2 xin4"
+          ],
+          "spoken": "xiao3/chang2/you2 dian3 r5/zhao2 ji2 , ta1/pa4/cuo4 guo4/le5/zhe4/fen4/chuan2 zhen1 , na4/wei4/ba1/shi2/duo1/sui4/de5/lao2/lao2 ban3/hui4/yi3 wei2/bei3 jing1/mei2 you3/ren2/gei3/ta1/hui2 xin4 .",
+          "de": "Xiao Chang wird unruhig. Er fürchtet, wenn sie das Fax verpassen, glaubt der über achtzigjährige alte Chef, in Peking antworte ihm keiner.",
+          "lit": "Xiao Chang ist etwas besorgt, er fürchtet, wenn man dieses Fax verpasst hat, wird jener über achtzig Jahre alte alte Chef glauben, dass in Peking niemand ihm zurückschreibt."
+        },
+        {
+          "id": "h6-st19-04",
+          "para": true,
+          "zh": "小常把每个办公室都找了，连厕所旁边的小房间也看了，桌子下面、柜子后面都找过了，还是没有找到。",
+          "words": [
+            "小|xiao3",
+            "常|chang2",
+            "把|ba3",
+            "每|mei3",
+            "个|ge4",
+            "办公室|ban4 gong1 shi4",
+            "都|dou1",
+            "找|zhao3",
+            "了|le5",
+            "连|lian2",
+            "厕所|ce4 suo3",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "小|xiao3",
+            "房间|fang2 jian1",
+            "也|ye3",
+            "看|kan4",
+            "了|le5",
+            "桌子|zhuo1 zi5",
+            "下面|xia4 mian4",
+            "柜子|gui4 zi5",
+            "后面|hou4 mian4",
+            "都|dou1",
+            "找|zhao3",
+            "过|guo5",
+            "了|le5",
+            "还是|hai2 shi5",
+            "没有|mei2 you3",
+            "找|zhao3",
+            "到|dao4"
+          ],
+          "spoken": "xiao3/chang2/ba2/mei3/ge5/ban4 gong1 shi4/dou1/zhao3/le5 , lian2/ce4 suo3/pang2 bian1/de5/xiao3/fang2 jian1/ye3/kan4/le5 , zhuo1 zi5/xia4 mian5 , gui4 zi5/hou4 mian5/dou1/zhao3/guo5/le5 , hai2 shi5/mei2 you2/zhao3/dao4 .",
+          "de": "Xiao Chang durchsucht jedes Büro, schaut sogar in das kleine Zimmer neben der Toilette, unter Tische und hinter Schränke, findet es aber nicht.",
+          "lit": "Xiao Chang hat jedes Büro durchsucht, sogar das kleine Zimmer neben der Toilette angeschaut, unter den Tischen und hinter den Schränken hat er überall gesucht, und es trotzdem nicht gefunden."
+        },
+        {
+          "id": "h6-st19-05",
+          "zh": "江主任问了几个老职员，他们都说很多年没见过那台机器了，有的人还以为出版社早就不用传真了。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "问|wen4",
+            "了|le5",
+            "几|ji3",
+            "个|ge4",
+            "老|lao3",
+            "职员|zhi2 yuan2",
+            "他们|ta1 men5",
+            "都|dou1",
+            "说|shuo1",
+            "很|hen3",
+            "多|duo1",
+            "年|nian2",
+            "没|mei2",
+            "见|jian4",
+            "过|guo5",
+            "那|na4",
+            "台|tai2",
+            "机器|ji1 qi4",
+            "了|le5",
+            "有的|you3 de5",
+            "人|ren2",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "出版社|chu1 ban3 she4",
+            "早|zao3",
+            "就|jiu4",
+            "不用|bu2 yong4",
+            "传真|chuan2 zhen1",
+            "了|le5"
+          ],
+          "spoken": "jiang1/zhu3 ren4/wen4/le5/ji3/ge5/lao3/zhi2 yuan2 , ta1 men5/dou1/shuo1/hen3/duo1/nian2/mei2/jian4/guo5/na4/tai2/ji1 qi4/le5 , you3 de5/ren2/hai2/yi3 wei2/chu1 ban3 she4/zao3/jiu4/bu2 yong4/chuan2 zhen1/le5 .",
+          "de": "Frau Jiang fragt ein paar langjährige Kollegen; alle sagen, sie hätten das Gerät seit vielen Jahren nicht gesehen, manche dachten sogar, der Verlag faxe längst nicht mehr.",
+          "lit": "Leiterin Jiang fragt einige alte Angestellte, sie sagen alle, sie haben diese Maschine viele Jahre nicht gesehen, manche glaubten sogar, der Verlag benutze Faxe schon lange nicht mehr."
+        },
+        {
+          "id": "h6-st19-06",
+          "zh": "丽娜看了看表，已经两点五十了，大家你看看我，我看看你，谁也没有办法。",
+          "words": [
+            "丽娜|li4 na4",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "表|biao3",
+            "已经|yi3 jing1",
+            "两|liang3",
+            "点|dian3",
+            "五|wu3",
+            "十|shi2",
+            "了|le5",
+            "大家|da4 jia1",
+            "你|ni3",
+            "看看|kan4 kan5",
+            "我|wo3",
+            "我|wo3",
+            "看看|kan4 kan5",
+            "你|ni3",
+            "谁|shei2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "li4 na4/kan4/le5/kan4/biao3 , yi3 jing1/liang2/dian2/wu3/shi2/le5 , da4 jia1/ni3/kan4 kan5/wo3 , wo3/kan4 kan5/ni3 , shei2/ye3/mei2 you3/ban4 fa3 .",
+          "de": "Lena schaut auf die Uhr: Es ist schon zehn vor drei. Alle schauen sich ratlos an, keiner weiß weiter.",
+          "lit": "Lena schaut auf die Uhr, es ist schon zwei Uhr fünfzig, alle schauen einander an, du mich, ich dich, niemand hat einen Ausweg."
+        },
+        {
+          "id": "h6-st19-07",
+          "para": true,
+          "zh": "这时候，白老师拿着杯子从外面走了进来。",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "拿|na2",
+            "着|zhe5",
+            "杯子|bei1 zi5",
+            "从|cong2",
+            "外面|wai4 mian4",
+            "走|zou3",
+            "了|le5",
+            "进来|jin4 lai2"
+          ],
+          "spoken": "zhe4/shi2 hou5 , bai2/lao3 shi1/na2/zhe5/bei1 zi5/cong2/wai4 mian5/zou3/le5/jin4 lai5 .",
+          "de": "Da kommt Herr Bai mit seiner Tasse in der Hand von draußen herein.",
+          "lit": "In diesem Moment kommt Herr Bai, eine Tasse haltend, von draußen herein."
+        },
+        {
+          "id": "h6-st19-08",
+          "zh": "他听大家说完，放下杯子，带他们走到楼道最里面的一个小房间。",
+          "words": [
+            "他|ta1",
+            "听|ting1",
+            "大家|da4 jia1",
+            "说|shuo1",
+            "完|wan2",
+            "放|fang4",
+            "下|xia4",
+            "杯子|bei1 zi5",
+            "带|dai4",
+            "他们|ta1 men5",
+            "走|zou3",
+            "到|dao4",
+            "楼道|lou2 dao4",
+            "最|zui4",
+            "里面|li3 mian4",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "房间|fang2 jian1"
+          ],
+          "spoken": "ta1/ting1/da4 jia1/shuo1/wan2 , fang4/xia4/bei1 zi5 , dai4/ta1 men5/zou3/dao4/lou2 dao4/zui4/li3 mian5/de5/yi2/ge5/xiao3/fang2 jian1 .",
+          "de": "Er hört sich alles an, stellt die Tasse ab und führt sie in ein kleines Zimmer ganz hinten im Flur.",
+          "lit": "Er hört allen zu, bis sie fertig sind, stellt die Tasse ab und bringt sie zu einem kleinen Zimmer ganz innen im Flur."
+        },
+        {
+          "id": "h6-st19-09",
+          "zh": "房间里堆满了旧稿子和旧杂志，在一个书架后面，有一台机器，上面全是灰尘。",
+          "words": [
+            "房间|fang2 jian1",
+            "里|li3",
+            "堆|dui1",
+            "满|man3",
+            "了|le5",
+            "旧|jiu4",
+            "稿子|gao3 zi5",
+            "和|he2",
+            "旧|jiu4",
+            "杂志|za2 zhi4",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "书架|shu1 jia4",
+            "后面|hou4 mian4",
+            "有|you3",
+            "一|yi1",
+            "台|tai2",
+            "机器|ji1 qi4",
+            "上面|shang4 mian4",
+            "全|quan2",
+            "是|shi4",
+            "灰尘|hui1 chen2"
+          ],
+          "spoken": "fang2 jian1/li5/dui1/man3/le5/jiu4/gao3 zi5/he2/jiu4/za2 zhi4 , zai4/yi2/ge5/shu1 jia4/hou4 mian5 , you3/yi4/tai2/ji1 qi4 , shang4 mian5/quan2/shi4/hui1 chen2 .",
+          "de": "Das Zimmer ist voller alter Manuskripte und Zeitschriften, und hinter einem Regal steht ein Gerät, ganz voller Staub.",
+          "lit": "Im Zimmer sind alte Manuskripte und alte Zeitschriften vollgestapelt, hinter einem Bücherregal gibt es eine Maschine, darauf ist alles Staub."
+        },
+        {
+          "id": "h6-st19-10",
+          "zh": "原来，二十多年前，出版社的传真都是从这台机器出来的，白老师那时候常常在这儿等外地作者的稿子。",
+          "words": [
+            "原来|yuan2 lai2",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "出版社|chu1 ban3 she4",
+            "的|de5",
+            "传真|chuan2 zhen1",
+            "都|dou1",
+            "是|shi4",
+            "从|cong2",
+            "这|zhe4",
+            "台|tai2",
+            "机器|ji1 qi4",
+            "出来|chu1 lai2",
+            "的|de5",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "那|na4",
+            "时候|shi2 hou5",
+            "常常|chang2 chang2",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "等|deng3",
+            "外地|wai4 di4",
+            "作者|zuo4 zhe3",
+            "的|de5",
+            "稿子|gao3 zi5"
+          ],
+          "spoken": "yuan2 lai2 , er4/shi2/duo1/nian2/qian2 , chu1 ban3 she4/de5/chuan2 zhen1/dou1/shi4/cong2/zhe4/tai2/ji1 qi4/chu1 lai5/de5 , bai2/lao3 shi1/na4/shi2 hou5/chang2 chang2/zai4/zhe4 r5/deng3/wai4 di4/zuo4 zhe3/de5/gao3 zi5 .",
+          "de": "Vor über zwanzig Jahren kamen nämlich alle Faxe des Verlags aus diesem Gerät, und Herr Bai wartete damals oft hier auf die Manuskripte auswärtiger Autoren.",
+          "lit": "Es ist so: Vor über zwanzig Jahren kamen die Faxe des Verlags alle aus dieser Maschine, Herr Bai wartete zu jener Zeit oft hier auf die Manuskripte von Autoren von auswärts."
+        },
+        {
+          "id": "h6-st19-11",
+          "zh": "白老师用手擦了擦机器上的灰尘，插上电，过了一会儿，机器居然亮了。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "用|yong4",
+            "手|shou3",
+            "擦|ca1",
+            "了|le5",
+            "擦|ca1",
+            "机器|ji1 qi4",
+            "上|shang4",
+            "的|de5",
+            "灰尘|hui1 chen2",
+            "插|cha1",
+            "上|shang4",
+            "电|dian4",
+            "过|guo4",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "机器|ji1 qi4",
+            "居然|ju1 ran2",
+            "亮|liang4",
+            "了|le5"
+          ],
+          "spoken": "bai2/lao3 shi1/yong4/shou3/ca1/le5/ca1/ji1 qi4/shang4/de5/hui1 chen2 , cha1/shang4/dian4 , guo4/le5/yi2 hui4 r5 , ji1 qi4/ju1 ran2/liang4/le5 .",
+          "de": "Herr Bai wischt mit der Hand den Staub vom Gerät und steckt den Stecker ein. Nach einem Moment leuchtet es tatsächlich.",
+          "lit": "Herr Bai wischt mit der Hand den Staub auf der Maschine ab, steckt den Strom ein, nach einer Weile leuchtet die Maschine tatsächlich."
+        },
+        {
+          "id": "h6-st19-12",
+          "zh": "大家都笑了，小常更是高兴得差点儿跳起来。",
+          "words": [
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "小|xiao3",
+            "常|chang2",
+            "更|geng4",
+            "是|shi4",
+            "高兴|gao1 xing4",
+            "得|de5",
+            "差点儿|cha4 dian3 r5",
+            "跳|tiao4",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "da4 jia1/dou1/xiao4/le5 , xiao3/chang2/geng4/shi4/gao1 xing4/de5/cha4 dian3 r5/tiao4/qi3 lai5 .",
+          "de": "Alle lachen, und Xiao Chang springt vor Freude fast in die Luft.",
+          "lit": "Alle haben gelacht, Xiao Chang war sogar so froh, dass er beinahe aufgesprungen wäre."
+        },
+        {
+          "id": "h6-st19-13",
+          "para": true,
+          "zh": "三点整，机器响了起来，一张长长的纸一点一点地出来了。",
+          "words": [
+            "三|san1",
+            "点|dian3",
+            "整|zheng3",
+            "机器|ji1 qi4",
+            "响|xiang3",
+            "了|le5",
+            "起来|qi3 lai2",
+            "一|yi1",
+            "张|zhang1",
+            "长长|chang2 chang2",
+            "的|de5",
+            "纸|zhi3",
+            "一|yi1",
+            "点|dian3",
+            "一|yi1",
+            "点|dian3",
+            "地|de5",
+            "出来|chu1 lai2",
+            "了|le5"
+          ],
+          "spoken": "san1/dian2/zheng3 , ji1 qi4/xiang3/le5/qi3 lai5 , yi4/zhang1/chang2 chang2/de5/zhi3/yi1/dian3/yi1/dian3/de5/chu1 lai5/le5 .",
+          "de": "Punkt drei piept das Gerät, und ein langes Blatt Papier kommt Stück für Stück heraus.",
+          "lit": "Genau drei Uhr, die Maschine fängt an zu tönen, ein langes, langes Papier kommt Stück für Stück heraus."
+        },
+        {
+          "id": "h6-st19-14",
+          "zh": "上面是老老板用钢笔写的德语，字很大，有一点儿歪。",
+          "words": [
+            "上面|shang4 mian4",
+            "是|shi4",
+            "老|lao3",
+            "老板|lao3 ban3",
+            "用|yong4",
+            "钢笔|gang1 bi3",
+            "写|xie3",
+            "的|de5",
+            "德语|de2 yu3",
+            "字|zi4",
+            "很|hen3",
+            "大|da4",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "歪|wai1"
+          ],
+          "spoken": "shang4 mian5/shi4/lao2/lao2 ban3/yong4/gang1 bi2/xie3/de5/de2 yu3 , zi4/hen3/da4 , you3/yi4 dian3 r5/wai1 .",
+          "de": "Darauf hat der alte Chef mit dem Füller auf Deutsch geschrieben, in großer, etwas schiefer Schrift.",
+          "lit": "Darauf ist Deutsch, das der alte Chef mit dem Füller geschrieben hat, die Schrift ist groß und ein bisschen schief."
+        },
+        {
+          "id": "h6-st19-15",
+          "zh": "他同意了新的流程，也同意第一本书在十月以前出版。",
+          "words": [
+            "他|ta1",
+            "同意|tong2 yi4",
+            "了|le5",
+            "新|xin1",
+            "的|de5",
+            "流程|liu2 cheng2",
+            "也|ye3",
+            "同意|tong2 yi4",
+            "第|di4",
+            "一|yi1",
+            "本|ben3",
+            "书|shu1",
+            "在|zai4",
+            "十|shi2",
+            "月|yue4",
+            "以前|yi3 qian2",
+            "出版|chu1 ban3"
+          ],
+          "spoken": "ta1/tong2 yi4/le5/xin1/de5/liu2 cheng2 , ye3/tong2 yi4/di4/yi1/ben3/shu1/zai4/shi2/yue4/yi3 qian2/chu1 ban3 .",
+          "de": "Er ist mit dem neuen Ablauf einverstanden und auch damit, dass der erste Band vor Oktober erscheint.",
+          "lit": "Er hat dem neuen Ablauf zugestimmt und auch zugestimmt, dass das erste Buch vor Oktober veröffentlicht wird."
+        },
+        {
+          "id": "h6-st19-16",
+          "zh": "在最后几行，他说自己等这样一套书，已经等了很多年。",
+          "words": [
+            "在|zai4",
+            "最后|zui4 hou4",
+            "几|ji3",
+            "行|hang2",
+            "他|ta1",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "等|deng3",
+            "这样|zhe4 yang4",
+            "一|yi1",
+            "套|tao4",
+            "书|shu1",
+            "已经|yi3 jing1",
+            "等|deng3",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "年|nian2"
+          ],
+          "spoken": "zai4/zui4 hou4/ji3/hang2 , ta1/shuo1/zi4 ji2/deng3/zhe4 yang4/yi2/tao4/shu1 , yi3 jing1/deng3/le5/hen3/duo1/nian2 .",
+          "de": "In den letzten Zeilen schreibt er, er habe schon viele Jahre auf so eine Buchreihe gewartet.",
+          "lit": "In den letzten paar Zeilen sagt er, auf so eine Reihe Bücher habe er schon viele Jahre gewartet."
+        },
+        {
+          "id": "h6-st19-17",
+          "zh": "白老师虽然看不懂德语，却把那张纸看了很久。",
+          "words": [
+            "白|bai2",
+            "老师|lao3 shi1",
+            "虽然|sui1 ran2",
+            "看|kan4",
+            "不|bu4",
+            "懂|dong3",
+            "德语|de2 yu3",
+            "却|que4",
+            "把|ba3",
+            "那|na4",
+            "张|zhang1",
+            "纸|zhi3",
+            "看|kan4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3"
+          ],
+          "spoken": "bai2/lao3 shi1/sui1 ran2/kan4/bu4/dong3/de2 yu3 , que4/ba3/na4/zhang1/zhi3/kan4/le5/hen2/jiu3 .",
+          "de": "Herr Bai versteht kein Deutsch, schaut das Blatt aber trotzdem lange an.",
+          "lit": "Obwohl Herr Bai Deutsch nicht lesen kann, hat er jenes Blatt lange angeschaut."
+        },
+        {
+          "id": "h6-st19-18",
+          "zh": "江主任笑着说，她也是第一次看见白老师这么认真地看一张纸。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "她|ta1",
+            "也|ye3",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "看见|kan4 jian4",
+            "白|bai2",
+            "老师|lao3 shi1",
+            "这么|zhe4 me5",
+            "认真|ren4 zhen1",
+            "地|de5",
+            "看|kan4",
+            "一|yi1",
+            "张|zhang1",
+            "纸|zhi3"
+          ],
+          "spoken": "jiang1/zhu3 ren4/xiao4/zhe5/shuo1 , ta1/ye3/shi4/di4/yi1/ci4/kan4 jian4/bai2/lao3 shi1/zhe4 me5/ren4 zhen1/de5/kan4/yi4/zhang1/zhi3 .",
+          "de": "Frau Jiang meint lachend, auch sie sehe Herrn Bai zum ersten Mal so aufmerksam ein Blatt Papier anschauen.",
+          "lit": "Leiterin Jiang sagt lachend, auch sie sehe zum ersten Mal, dass Herr Bai so ernsthaft ein Blatt Papier anschaut."
+        },
+        {
+          "id": "h6-st19-19",
+          "zh": "小常把传真复印了三份，一份给江主任，一份给丽娜，一份给白老师。",
+          "words": [
+            "小|xiao3",
+            "常|chang2",
+            "把|ba3",
+            "传真|chuan2 zhen1",
+            "复印|fu4 yin4",
+            "了|le5",
+            "三|san1",
+            "份|fen4",
+            "一|yi1",
+            "份|fen4",
+            "给|gei3",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "一|yi1",
+            "份|fen4",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "一|yi1",
+            "份|fen4",
+            "给|gei3",
+            "白|bai2",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "xiao3/chang2/ba3/chuan2 zhen1/fu4 yin4/le5/san1/fen4 , yi2/fen4/gei3/jiang1/zhu3 ren4 , yi2/fen4/gei3/li4 na4 , yi2/fen4/gei3/bai2/lao3 shi1 .",
+          "de": "Xiao Chang macht drei Kopien: eine für Frau Jiang, eine für Lena und eine für Herrn Bai.",
+          "lit": "Xiao Chang hat das Fax dreimal kopiert, eine Kopie für Leiterin Jiang, eine für Lena, eine für Herrn Bai."
+        },
+        {
+          "id": "h6-st19-20",
+          "para": true,
+          "zh": "下班以前，丽娜用星期四新买的钢笔给老老板写了回信。",
+          "words": [
+            "下班|xia4 ban1",
+            "以前|yi3 qian2",
+            "丽娜|li4 na4",
+            "用|yong4",
+            "星期|xing1 qi1",
+            "四|si4",
+            "新|xin1",
+            "买|mai3",
+            "的|de5",
+            "钢笔|gang1 bi3",
+            "给|gei3",
+            "老|lao3",
+            "老板|lao3 ban3",
+            "写|xie3",
+            "了|le5",
+            "回信|hui2 xin4"
+          ],
+          "spoken": "xia4 ban1/yi3 qian2 , li4 na4/yong4/xing1 qi1/si4/xin1/mai3/de5/gang1 bi2/gei2/lao2/lao2 ban2/xie3/le5/hui2 xin4 .",
+          "de": "Vor Feierabend schreibt Lena dem alten Chef mit dem Füller, den sie am Donnerstag gekauft hat, eine Antwort.",
+          "lit": "Vor dem Feierabend schreibt Lena mit dem am Donnerstag neu gekauften Füller dem alten Chef einen Antwortbrief."
+        },
+        {
+          "id": "h6-st19-21",
+          "zh": "她写得很慢，写错一个字，就重新写一张。",
+          "words": [
+            "她|ta1",
+            "写|xie3",
+            "得|de5",
+            "很|hen3",
+            "慢|man4",
+            "写|xie3",
+            "错|cuo4",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "就|jiu4",
+            "重新|chong2 xin1",
+            "写|xie3",
+            "一|yi1",
+            "张|zhang1"
+          ],
+          "spoken": "ta1/xie3/de5/hen3/man4 , xie3/cuo4/yi2/ge5/zi4 , jiu4/chong2 xin1/xie3/yi4/zhang1 .",
+          "de": "Sie schreibt sehr langsam, und bei jedem falschen Wort fängt sie ein neues Blatt an.",
+          "lit": "Sie schreibt sehr langsam, schreibt sie ein Wort falsch, schreibt sie noch einmal ein neues Blatt."
+        },
+        {
+          "id": "h6-st19-22",
+          "zh": "写完以后，她一个人走到那个小房间，把信放进机器，按下了发送键。",
+          "words": [
+            "写|xie3",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "她|ta1",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "走|zou3",
+            "到|dao4",
+            "那个|na4 ge5",
+            "小|xiao3",
+            "房间|fang2 jian1",
+            "把|ba3",
+            "信|xin4",
+            "放|fang4",
+            "进|jin4",
+            "机器|ji1 qi4",
+            "按|an4",
+            "下|xia4",
+            "了|le5",
+            "发送|fa1 song4",
+            "键|jian4"
+          ],
+          "spoken": "xie3/wan2/yi3 hou4 , ta1/yi2/ge4 ren2/zou3/dao4/na4 ge5/xiao3/fang2 jian1 , ba3/xin4/fang4/jin4/ji1 qi4 , an4/xia4/le5/fa1 song4/jian4 .",
+          "de": "Danach geht sie allein in das kleine Zimmer, legt den Brief in das Gerät und drückt auf „Senden“.",
+          "lit": "Nachdem sie fertig geschrieben hat, geht sie allein zu jenem kleinen Zimmer, legt den Brief in die Maschine und drückt die Sendetaste."
+        },
+        {
+          "id": "h6-st19-23",
+          "zh": "机器把信一点一点地拉了进去。",
+          "words": [
+            "机器|ji1 qi4",
+            "把|ba3",
+            "信|xin4",
+            "一|yi1",
+            "点|dian3",
+            "一|yi1",
+            "点|dian3",
+            "地|de5",
+            "拉|la1",
+            "了|le5",
+            "进去|jin4 qu4"
+          ],
+          "spoken": "ji1 qi4/ba3/xin4/yi1/dian3/yi1/dian3/de5/la1/le5/jin4 qu5 .",
+          "de": "Das Gerät zieht den Brief Stück für Stück ein.",
+          "lit": "Die Maschine zieht den Brief Stück für Stück hinein."
+        },
+        {
+          "id": "h6-st19-24",
+          "zh": "她想，汉堡现在是中午，那位老人大概正在吃午饭。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "汉堡|han4 bao3",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "中午|zhong1 wu3",
+            "那|na4",
+            "位|wei4",
+            "老人|lao3 ren2",
+            "大概|da4 gai4",
+            "正在|zheng4 zai4",
+            "吃|chi1",
+            "午饭|wu3 fan4"
+          ],
+          "spoken": "ta1/xiang3 , han4 bao3/xian4 zai4/shi4/zhong1 wu3 , na4/wei4/lao3 ren2/da4 gai4/zheng4 zai4/chi1/wu3 fan4 .",
+          "de": "Sie denkt: In Hamburg ist jetzt Mittag, der alte Herr sitzt wohl gerade beim Mittagessen.",
+          "lit": "Sie denkt, in Hamburg ist jetzt Mittag, jener alte Mensch isst wahrscheinlich gerade zu Mittag."
+        },
+        {
+          "id": "h6-st19-25",
+          "zh": "也许吃完饭，他就会戴上眼镜，看她写的每一个字。",
+          "words": [
+            "也许|ye3 xu3",
+            "吃|chi1",
+            "完|wan2",
+            "饭|fan4",
+            "他|ta1",
+            "就|jiu4",
+            "会|hui4",
+            "戴|dai4",
+            "上|shang4",
+            "眼镜|yan3 jing4",
+            "看|kan4",
+            "她|ta1",
+            "写|xie3",
+            "的|de5",
+            "每|mei3",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "ye2 xu3/chi1/wan2/fan4 , ta1/jiu4/hui4/dai4/shang4/yan3 jing4 , kan4/ta1/xie3/de5/mei3/yi2/ge5/zi4 .",
+          "de": "Vielleicht setzt er nach dem Essen die Brille auf und liest jedes Wort, das sie geschrieben hat.",
+          "lit": "Vielleicht setzt er, wenn er fertig gegessen hat, die Brille auf und schaut jedes Wort an, das sie geschrieben hat."
+        },
+        {
+          "id": "h6-st19-26",
+          "zh": "离开小房间以前，她又用手擦了擦那台旧机器，好像在跟一位老朋友说谢谢。",
+          "words": [
+            "离开|li2 kai1",
+            "小|xiao3",
+            "房间|fang2 jian1",
+            "以前|yi3 qian2",
+            "她|ta1",
+            "又|you4",
+            "用|yong4",
+            "手|shou3",
+            "擦|ca1",
+            "了|le5",
+            "擦|ca1",
+            "那|na4",
+            "台|tai2",
+            "旧|jiu4",
+            "机器|ji1 qi4",
+            "好像|hao3 xiang4",
+            "在|zai4",
+            "跟|gen1",
+            "一|yi1",
+            "位|wei4",
+            "老|lao3",
+            "朋友|peng2 you5",
+            "说|shuo1",
+            "谢谢|xie4 xie5"
+          ],
+          "spoken": "li2 kai1/xiao3/fang2 jian1/yi3 qian2 , ta1/you4/yong4/shou3/ca1/le5/ca1/na4/tai2/jiu4/ji1 qi4 , hao3 xiang4/zai4/gen1/yi2/wei4/lao3/peng2 you5/shuo1/xie4 xie5 .",
+          "de": "Bevor sie das kleine Zimmer verlässt, wischt sie noch einmal über das alte Gerät, als bedanke sie sich bei einem alten Freund.",
+          "lit": "Bevor sie das kleine Zimmer verlässt, wischt sie noch einmal mit der Hand über jene alte Maschine, als ob sie einem alten Freund Danke sagt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann soll das Fax aus Hamburg kommen?",
+          "options": [
+            "Um drei Uhr.",
+            "Um halb drei.",
+            "Am Abend."
+          ],
+          "answer": 0,
+          "at": "h6-st19-01"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st19-04",
+          "at": "h6-st19-05",
+          "q": {
+            "id": "h6-st19-q1",
+            "zh": "小常找到那台机器了吗？",
+            "words": [
+              "小|xiao3",
+              "常|chang2",
+              "找|zhao3",
+              "到|dao4",
+              "那|na4",
+              "台|tai2",
+              "机器|ji1 qi4",
+              "了|le5",
+              "吗|ma5"
+            ],
+            "spoken": "xiao3/chang2/zhao3/dao4/na4/tai2/ji1 qi4/le5/ma5 ?",
+            "de": "Hat Xiao Chang das Gerät gefunden?"
+          },
+          "options": [
+            {
+              "id": "h6-st19-q1a",
+              "zh": "没有，每个办公室都找了，也没找到。",
+              "words": [
+                "没有|mei2 you3",
+                "每|mei3",
+                "个|ge4",
+                "办公室|ban4 gong1 shi4",
+                "都|dou1",
+                "找|zhao3",
+                "了|le5",
+                "也|ye3",
+                "没|mei2",
+                "找|zhao3",
+                "到|dao4"
+              ],
+              "spoken": "mei2 you3 , mei3/ge5/ban4 gong1 shi4/dou1/zhao3/le5 , ye3/mei2/zhao3/dao4 .",
+              "de": "Nein, er hat jedes Büro durchsucht und es nicht gefunden."
+            },
+            {
+              "id": "h6-st19-q1b",
+              "zh": "找到了，在厕所旁边。",
+              "words": [
+                "找|zhao3",
+                "到|dao4",
+                "了|le5",
+                "在|zai4",
+                "厕所|ce4 suo3",
+                "旁边|pang2 bian1"
+              ],
+              "spoken": "zhao3/dao4/le5 , zai4/ce4 suo3/pang2 bian1 .",
+              "de": "Ja, neben der Toilette."
+            },
+            {
+              "id": "h6-st19-q1c",
+              "zh": "他忘了找。",
+              "words": [
+                "他|ta1",
+                "忘|wang4",
+                "了|le5",
+                "找|zhao3"
+              ],
+              "spoken": "ta1/wang4/le5/zhao3 .",
+              "de": "Er hat vergessen zu suchen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie spät ist es, als Lena auf die Uhr schaut?",
+          "options": [
+            "Zehn vor drei.",
+            "Halb drei.",
+            "Drei Uhr."
+          ],
+          "answer": 0,
+          "at": "h6-st19-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st19-07",
+          "at": "h6-st19-12",
+          "q": {
+            "id": "h6-st19-q2",
+            "zh": "白老师为什么知道机器在哪儿？",
+            "words": [
+              "白|bai2",
+              "老师|lao3 shi1",
+              "为什么|wei4 shen2 me5",
+              "知道|zhi1 dao4",
+              "机器|ji1 qi4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "bai2/lao3 shi1/wei4 shen2 me5/zhi1 dao4/ji1 qi4/zai4/na3 r5 ?",
+            "de": "Warum weiß Herr Bai, wo das Gerät steht?"
+          },
+          "options": [
+            {
+              "id": "h6-st19-q2a",
+              "zh": "二十多年前，他常常在那儿等外地作者的稿子。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "多|duo1",
+                "年|nian2",
+                "前|qian2",
+                "他|ta1",
+                "常常|chang2 chang2",
+                "在|zai4",
+                "那儿|na4 r5",
+                "等|deng3",
+                "外地|wai4 di4",
+                "作者|zuo4 zhe3",
+                "的|de5",
+                "稿子|gao3 zi5"
+              ],
+              "spoken": "er4/shi2/duo1/nian2/qian2 , ta1/chang2 chang2/zai4/na4 r5/deng3/wai4 di4/zuo4 zhe3/de5/gao3 zi5 .",
+              "de": "Vor über zwanzig Jahren hat er dort oft auf Manuskripte auswärtiger Autoren gewartet."
+            },
+            {
+              "id": "h6-st19-q2b",
+              "zh": "他昨天刚用过那台机器。",
+              "words": [
+                "他|ta1",
+                "昨天|zuo2 tian1",
+                "刚|gang1",
+                "用|yong4",
+                "过|guo5",
+                "那|na4",
+                "台|tai2",
+                "机器|ji1 qi4"
+              ],
+              "spoken": "ta1/zuo2 tian1/gang1/yong4/guo5/na4/tai2/ji1 qi4 .",
+              "de": "Er hat das Gerät gestern erst benutzt."
+            },
+            {
+              "id": "h6-st19-q2c",
+              "zh": "小常告诉了他。",
+              "words": [
+                "小|xiao3",
+                "常|chang2",
+                "告诉|gao4 su5",
+                "了|le5",
+                "他|ta1"
+              ],
+              "spoken": "xiao3/chang2/gao4 su5/le5/ta1 .",
+              "de": "Xiao Chang hat es ihm gesagt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st19-14",
+          "gap": 5,
+          "wrong": [
+            "颈椎|jing3 zhui1",
+            "福利|fu2 li4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-st19-15",
+          "at": "h6-st19-16",
+          "q": {
+            "id": "h6-st19-q3",
+            "zh": "老老板在传真里写了什么？",
+            "words": [
+              "老|lao3",
+              "老板|lao3 ban3",
+              "在|zai4",
+              "传真|chuan2 zhen1",
+              "里|li3",
+              "写|xie3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "lao2/lao2 ban3/zai4/chuan2 zhen1/li2/xie3/le5/shen2 me5 ?",
+            "de": "Was hat der alte Chef in dem Fax geschrieben?"
+          },
+          "options": [
+            {
+              "id": "h6-st19-q3a",
+              "zh": "他同意新的流程，等这样一套书已经等了很多年。",
+              "words": [
+                "他|ta1",
+                "同意|tong2 yi4",
+                "新|xin1",
+                "的|de5",
+                "流程|liu2 cheng2",
+                "等|deng3",
+                "这样|zhe4 yang4",
+                "一|yi1",
+                "套|tao4",
+                "书|shu1",
+                "已经|yi3 jing1",
+                "等|deng3",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "年|nian2"
+              ],
+              "spoken": "ta1/tong2 yi4/xin1/de5/liu2 cheng2 , deng3/zhe4 yang4/yi2/tao4/shu1/yi3 jing1/deng3/le5/hen3/duo1/nian2 .",
+              "de": "Er ist mit dem neuen Ablauf einverstanden und hat viele Jahre auf so eine Reihe gewartet."
+            },
+            {
+              "id": "h6-st19-q3b",
+              "zh": "他觉得第一本书应该晚一点儿出版。",
+              "words": [
+                "他|ta1",
+                "觉得|jue2 de5",
+                "第|di4",
+                "一|yi1",
+                "本|ben3",
+                "书|shu1",
+                "应该|ying1 gai1",
+                "晚|wan3",
+                "一点儿|yi4 dian3 r5",
+                "出版|chu1 ban3"
+              ],
+              "spoken": "ta1/jue2 de5/di4/yi1/ben3/shu1/ying1 gai1/wan3/yi4 dian3 r5/chu1 ban3 .",
+              "de": "Er findet, der erste Band sollte später erscheinen."
+            },
+            {
+              "id": "h6-st19-q3c",
+              "zh": "他想马上来北京。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "马上|ma3 shang4",
+                "来|lai2",
+                "北京|bei3 jing1"
+              ],
+              "spoken": "ta1/xiang2/ma3 shang4/lai2/bei3 jing1 .",
+              "de": "Er will sofort nach Peking kommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Herr Bai mit dem Fax?",
+          "options": [
+            "Er schaut es lange an, obwohl er kein Deutsch versteht.",
+            "Er übersetzt es für alle.",
+            "Er legt es in einen Schrank."
+          ],
+          "answer": 0,
+          "at": "h6-st19-17"
+        },
+        {
+          "q": "Für wen macht Xiao Chang Kopien?",
+          "options": [
+            "Für Frau Jiang, Lena und Herrn Bai.",
+            "Für alle Angestellten.",
+            "Nur für sich selbst."
+          ],
+          "answer": 0,
+          "at": "h6-st19-19"
+        },
+        {
+          "q": "Wie schreibt Lena ihre Antwort?",
+          "options": [
+            "Langsam; nach jedem falschen Wort nimmt sie ein neues Blatt.",
+            "Schnell am Computer.",
+            "Sie lässt Xiao Chang schreiben."
+          ],
+          "answer": 0,
+          "at": "h6-st19-21"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st19-20",
+          "at": "h6-st19-22",
+          "q": {
+            "id": "h6-st19-q4",
+            "zh": "丽娜写完回信以后做了什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "写|xie3",
+              "完|wan2",
+              "回信|hui2 xin4",
+              "以后|yi3 hou4",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/xie3/wan2/hui2 xin4/yi3 hou4/zuo4/le5/shen2 me5 ?",
+            "de": "Was macht Lena, nachdem sie die Antwort geschrieben hat?"
+          },
+          "options": [
+            {
+              "id": "h6-st19-q4a",
+              "zh": "她一个人把信传真到了汉堡。",
+              "words": [
+                "她|ta1",
+                "一|yi1",
+                "个人|ge4 ren2",
+                "把|ba3",
+                "信|xin4",
+                "传真|chuan2 zhen1",
+                "到|dao4",
+                "了|le5",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "ta1/yi2/ge4 ren2/ba3/xin4/chuan2 zhen1/dao4/le5/han4 bao3 .",
+              "de": "Sie faxt den Brief allein nach Hamburg."
+            },
+            {
+              "id": "h6-st19-q4b",
+              "zh": "她让小常发邮件。",
+              "words": [
+                "她|ta1",
+                "让|rang4",
+                "小|xiao3",
+                "常|chang2",
+                "发|fa1",
+                "邮件|you2 jian4"
+              ],
+              "spoken": "ta1/rang4/xiao3/chang2/fa1/you2 jian4 .",
+              "de": "Sie lässt Xiao Chang eine Mail schicken."
+            },
+            {
+              "id": "h6-st19-q4c",
+              "zh": "她把信放进了口袋。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "信|xin4",
+                "放|fang4",
+                "进|jin4",
+                "了|le5",
+                "口袋|kou3 dai5"
+              ],
+              "spoken": "ta1/ba3/xin4/fang4/jin4/le5/kou3 dai5 .",
+              "de": "Sie steckt den Brief in die Tasche."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "传真|chuan2 zhen1",
+            "钢笔|gang1 bi3",
+            "流程|liu2 cheng2",
+            "职员|zhi2 yuan2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
       "id": "h6-st37",
       "title": "Was ist eine Jahresfeier wert?",
       "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
@@ -33780,6 +34911,830 @@
             "数目|shu4 mu4",
             "赞赏|zan4 shang3",
             "为期|wei2 qi1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-st55",
+      "title": "Das erste Jahr im Job",
+      "scene": "Am zweiten Arbeitsabend liest Lena in der Zeitung einen Artikel über junge Leute im ersten Job.",
+      "speakers": {},
+      "form": "artikel",
+      "lines": [
+        {
+          "id": "h6-st55-01",
+          "look": "title",
+          "zh": "工作第一年：新人最需要什么？",
+          "words": [
+            "工作|gong1 zuo4",
+            "第|di4",
+            "一|yi1",
+            "年|nian2",
+            "新人|xin1 ren2",
+            "最|zui4",
+            "需要|xu1 yao4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "gong1 zuo4/di4/yi1/nian2 : xin1 ren2/zui4/xu1 yao4/shen2 me5 ?",
+          "de": "Das erste Jahr im Job: Was brauchen Neue am meisten?",
+          "lit": "Das erste Arbeitsjahr: Was brauchen neue Leute am meisten?"
+        },
+        {
+          "id": "h6-st55-02",
+          "zh": "每年七月，北京都有很多刚毕业的大学生第一次走进公司，成为白领。",
+          "words": [
+            "每|mei3",
+            "年|nian2",
+            "七|qi1",
+            "月|yue4",
+            "北京|bei3 jing1",
+            "都|dou1",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "刚|gang1",
+            "毕业|bi4 ye4",
+            "的|de5",
+            "大学生|da4 xue2 sheng1",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "走|zou3",
+            "进|jin4",
+            "公司|gong1 si1",
+            "成为|cheng2 wei2",
+            "白领|bai2 ling3"
+          ],
+          "spoken": "mei3/nian2/qi1/yue4 , bei3 jing1/dou1/you2/hen3/duo1/gang1/bi4 ye4/de5/da4 xue2 sheng1/di4/yi1/ci4/zou3/jin4/gong1 si1 , cheng2 wei2/bai2 ling3 .",
+          "de": "Jedes Jahr im Juli betreten in Peking viele frische Hochschulabsolventen zum ersten Mal eine Firma und werden Büroangestellte.",
+          "lit": "Jedes Jahr im Juli gehen in Peking viele gerade fertig studierte Studenten zum ersten Mal in eine Firma und werden Büroangestellte."
+        },
+        {
+          "id": "h6-st55-03",
+          "zh": "对于他们来说，第一年往往是最难的一年。",
+          "words": [
+            "对于|dui4 yu2",
+            "他们|ta1 men5",
+            "来|lai2",
+            "说|shuo1",
+            "第|di4",
+            "一|yi1",
+            "年|nian2",
+            "往往|wang3 wang3",
+            "是|shi4",
+            "最|zui4",
+            "难|nan2",
+            "的|de5",
+            "一|yi1",
+            "年|nian2"
+          ],
+          "spoken": "dui4 yu2/ta1 men5/lai2/shuo1 , di4/yi1/nian2/wang2 wang3/shi4/zui4/nan2/de5/yi4/nian2 .",
+          "de": "Für sie ist das erste Jahr oft das schwerste.",
+          "lit": "Für sie ist das erste Jahr oft das schwierigste Jahr."
+        },
+        {
+          "id": "h6-st55-04",
+          "zh": "最近，一家求职网站对两千名工作不到一年的年轻人做了调查。",
+          "words": [
+            "最近|zui4 jin4",
+            "一|yi1",
+            "家|jia1",
+            "求职|qiu2 zhi2",
+            "网站|wang3 zhan4",
+            "对|dui4",
+            "两|liang3",
+            "千|qian1",
+            "名|ming2",
+            "工作|gong1 zuo4",
+            "不|bu4",
+            "到|dao4",
+            "一|yi1",
+            "年|nian2",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "做|zuo4",
+            "了|le5",
+            "调查|diao4 cha2"
+          ],
+          "spoken": "zui4 jin4 , yi4/jia1/qiu2 zhi2/wang3 zhan4/dui4/liang3/qian1/ming2/gong1 zuo4/bu2/dao4/yi4/nian2/de5/nian2 qing1/ren2/zuo4/le5/diao4 cha2 .",
+          "de": "Vor Kurzem hat eine Stellenbörse im Internet zweitausend junge Leute befragt, die noch kein Jahr arbeiten.",
+          "lit": "Kürzlich hat eine Jobsuche-Website bei zweitausend jungen Leuten, die weniger als ein Jahr arbeiten, eine Umfrage gemacht."
+        },
+        {
+          "id": "h6-st55-05",
+          "para": true,
+          "zh": "调查发现，百分之六十二的人每天工作超过九个小时，百分之三十的人周末也常常加班。",
+          "words": [
+            "调查|diao4 cha2",
+            "发现|fa1 xian4",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "六|liu4",
+            "十|shi2",
+            "二|er4",
+            "的|de5",
+            "人|ren2",
+            "每|mei3",
+            "天|tian1",
+            "工作|gong1 zuo4",
+            "超过|chao1 guo4",
+            "九|jiu3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "三|san1",
+            "十|shi2",
+            "的|de5",
+            "人|ren2",
+            "周末|zhou1 mo4",
+            "也|ye3",
+            "常常|chang2 chang2",
+            "加班|jia1 ban1"
+          ],
+          "spoken": "diao4 cha2/fa1 xian4 , bai3/fen1/zhi1/liu4/shi2/er4/de5/ren2/mei3/tian1/gong1 zuo4/chao1 guo4/jiu3/ge5/xiao3 shi2 , bai3/fen1/zhi1/san1/shi2/de5/ren2/zhou1 mo4/ye3/chang2 chang2/jia1 ban1 .",
+          "de": "Die Umfrage ergab: 62 Prozent arbeiten täglich mehr als neun Stunden, 30 Prozent machen oft auch am Wochenende Überstunden.",
+          "lit": "Die Umfrage hat entdeckt, zweiundsechzig Prozent der Leute arbeiten jeden Tag über neun Stunden, dreißig Prozent machen am Wochenende auch oft Überstunden."
+        },
+        {
+          "id": "h6-st55-06",
+          "zh": "尽管很累，百分之七十的人还是对工作感到满意。",
+          "words": [
+            "尽管|jin3 guan3",
+            "很|hen3",
+            "累|lei4",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "七|qi1",
+            "十|shi2",
+            "的|de5",
+            "人|ren2",
+            "还是|hai2 shi5",
+            "对|dui4",
+            "工作|gong1 zuo4",
+            "感到|gan3 dao4",
+            "满意|man3 yi4"
+          ],
+          "spoken": "jin2 guan2/hen3/lei4 , bai3/fen1/zhi1/qi1/shi2/de5/ren2/hai2 shi5/dui4/gong1 zuo4/gan3 dao4/man3 yi4 .",
+          "de": "Trotz der Müdigkeit sind 70 Prozent mit ihrer Arbeit zufrieden.",
+          "lit": "Obwohl sie sehr müde sind, fühlen sich siebzig Prozent trotzdem mit der Arbeit zufrieden."
+        },
+        {
+          "id": "h6-st55-07",
+          "zh": "然而，也有百分之四十五的人在第一年就换了工作。",
+          "words": [
+            "然而|ran2 er2",
+            "也|ye3",
+            "有|you3",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "四|si4",
+            "十|shi2",
+            "五|wu3",
+            "的|de5",
+            "人|ren2",
+            "在|zai4",
+            "第|di4",
+            "一|yi1",
+            "年|nian2",
+            "就|jiu4",
+            "换|huan4",
+            "了|le5",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "ran2 er2 , ye2/you2/bai3/fen1/zhi1/si4/shi2/wu3/de5/ren2/zai4/di4/yi1/nian2/jiu4/huan4/le5/gong1 zuo4 .",
+          "de": "45 Prozent haben allerdings schon im ersten Jahr die Stelle gewechselt.",
+          "lit": "Jedoch haben auch fünfundvierzig Prozent schon im ersten Jahr die Arbeit gewechselt."
+        },
+        {
+          "id": "h6-st55-08",
+          "para": true,
+          "zh": "让新人最难受的，不是加班，而是不知道该做什么。",
+          "words": [
+            "让|rang4",
+            "新人|xin1 ren2",
+            "最|zui4",
+            "难受|nan2 shou4",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "加班|jia1 ban1",
+            "而|er2",
+            "是|shi4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "该|gai1",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "rang4/xin1 ren2/zui4/nan2 shou4/de5 , bu2/shi4/jia1 ban1 , er2/shi4/bu4/zhi1 dao4/gai1/zuo4/shen2 me5 .",
+          "de": "Am meisten macht den Neuen nicht die Mehrarbeit zu schaffen, sondern dass sie nicht wissen, was sie tun sollen.",
+          "lit": "Was neue Leute am meisten quält, ist nicht Überstunden, sondern nicht zu wissen, was man tun soll."
+        },
+        {
+          "id": "h6-st55-09",
+          "zh": "很多人说，上级的指示不清楚，自己的职责也不明确，一件事常常不知道该问谁。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "说|shuo1",
+            "上级|shang4 ji2",
+            "的|de5",
+            "指示|zhi3 shi4",
+            "不|bu4",
+            "清楚|qing1 chu5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "职责|zhi2 ze2",
+            "也|ye3",
+            "不|bu4",
+            "明确|ming2 que4",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "常常|chang2 chang2",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "该|gai1",
+            "问|wen4",
+            "谁|shei2"
+          ],
+          "spoken": "hen3/duo1/ren2/shuo1 , shang4 ji2/de5/zhi3 shi4/bu4/qing1 chu5 , zi4 ji3/de5/zhi2 ze2/ye3/bu4/ming2 que4 , yi2/jian4/shi4/chang2 chang2/bu4/zhi1 dao4/gai1/wen4/shei2 .",
+          "de": "Viele sagen, die Anweisungen der Vorgesetzten seien unklar, die eigenen Zuständigkeiten auch, und oft wüssten sie nicht, wen sie fragen sollen.",
+          "lit": "Viele sagen, die Anweisungen der Vorgesetzten sind nicht klar, die eigenen Pflichten sind auch nicht eindeutig, bei einer Sache weiß man oft nicht, wen man fragen soll."
+        },
+        {
+          "id": "h6-st55-10",
+          "zh": "由于没有经验，他们也很难安排进度，期限快到了，才发现已经来不及了。",
+          "words": [
+            "由于|you2 yu2",
+            "没有|mei2 you3",
+            "经验|jing1 yan4",
+            "他们|ta1 men5",
+            "也|ye3",
+            "很|hen3",
+            "难|nan2",
+            "安排|an1 pai2",
+            "进度|jin4 du4",
+            "期限|qi1 xian4",
+            "快|kuai4",
+            "到|dao4",
+            "了|le5",
+            "才|cai2",
+            "发现|fa1 xian4",
+            "已经|yi3 jing1",
+            "来不及|lai2 bu5 ji2",
+            "了|le5"
+          ],
+          "spoken": "you2 yu2/mei2 you3/jing1 yan4 , ta1 men5/ye2/hen3/nan2/an1 pai2/jin4 du4 , qi1 xian4/kuai4/dao4/le5 , cai2/fa1 xian4/yi3 jing1/lai2 bu5 ji2/le5 .",
+          "de": "Weil ihnen Erfahrung fehlt, können sie auch ihre Arbeit schlecht einteilen; erst kurz vor der Frist merken sie, dass es schon zu spät ist.",
+          "lit": "Weil sie keine Erfahrung haben, ist es auch schwer für sie, den Fortschritt zu planen, wenn die Frist bald da ist, entdecken sie erst, dass es schon zu spät ist."
+        },
+        {
+          "id": "h6-st55-11",
+          "para": true,
+          "zh": "那么，什么能帮助新人？调查里排第一的，是有一位愿意教新人的上级。",
+          "words": [
+            "那么|na4 me5",
+            "什么|shen2 me5",
+            "能|neng2",
+            "帮助|bang1 zhu4",
+            "新人|xin1 ren2",
+            "调查|diao4 cha2",
+            "里|li3",
+            "排|pai2",
+            "第|di4",
+            "一|yi1",
+            "的|de5",
+            "是|shi4",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "愿意|yuan4 yi4",
+            "教|jiao1",
+            "新人|xin1 ren2",
+            "的|de5",
+            "上级|shang4 ji2"
+          ],
+          "spoken": "na4 me5 , shen2 me5/neng2/bang1 zhu4/xin1 ren2 ? diao4 cha2/li3/pai2/di4/yi1/de5 , shi4/you3/yi2/wei4/yuan4 yi4/jiao1/xin1 ren2/de5/shang4 ji2 .",
+          "de": "Was hilft Neuen also? Auf Platz eins der Umfrage steht eine Vorgesetzte oder ein Vorgesetzter, die bereit sind, Neue anzuleiten.",
+          "lit": "Was kann Neuen also helfen? Was in der Umfrage auf Platz eins steht, ist, einen Vorgesetzten zu haben, der bereit ist, Neue zu unterrichten."
+        },
+        {
+          "id": "h6-st55-12",
+          "zh": "排第二的，是公司有清楚的流程：每一步做什么，什么时候截止，都写得明明白白。",
+          "words": [
+            "排|pai2",
+            "第|di4",
+            "二|er4",
+            "的|de5",
+            "是|shi4",
+            "公司|gong1 si1",
+            "有|you3",
+            "清楚|qing1 chu5",
+            "的|de5",
+            "流程|liu2 cheng2",
+            "每|mei3",
+            "一|yi1",
+            "步|bu4",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "截止|jie2 zhi3",
+            "都|dou1",
+            "写|xie3",
+            "得|de5",
+            "明明|ming2 ming2",
+            "白|bai2",
+            "白|bai2"
+          ],
+          "spoken": "pai2/di4/er4/de5 , shi4/gong1 si1/you3/qing1 chu5/de5/liu2 cheng2 : mei3/yi2/bu4/zuo4/shen2 me5 , shen2 me5/shi2 hou5/jie2 zhi3 , dou1/xie3/de5/ming2 ming2/bai2/bai2 .",
+          "de": "Auf Platz zwei stehen klare Abläufe in der Firma: Was in jedem Schritt zu tun ist und bis wann, steht klar und deutlich geschrieben.",
+          "lit": "Auf Platz zwei steht, dass die Firma klare Abläufe hat: Was man bei jedem Schritt macht und wann Schluss ist, ist alles ganz deutlich geschrieben."
+        },
+        {
+          "id": "h6-st55-13",
+          "zh": "此外，同事之间的关系也很重要，一句真心的欢迎，就能让新人放松很多。",
+          "words": [
+            "此外|ci3 wai4",
+            "同事|tong2 shi4",
+            "之间|zhi1 jian1",
+            "的|de5",
+            "关系|guan1 xi4",
+            "也|ye3",
+            "很|hen3",
+            "重要|zhong4 yao4",
+            "一|yi1",
+            "句|ju4",
+            "真|zhen1",
+            "心|xin1",
+            "的|de5",
+            "欢迎|huan1 ying2",
+            "就|jiu4",
+            "能|neng2",
+            "让|rang4",
+            "新人|xin1 ren2",
+            "放松|fang4 song1",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "ci3 wai4 , tong2 shi4/zhi1 jian1/de5/guan1 xi4/ye2/hen3/zhong4 yao4 , yi2/ju4/zhen1/xin1/de5/huan1 ying2 , jiu4/neng2/rang4/xin1 ren2/fang4 song1/hen3/duo1 .",
+          "de": "Außerdem ist das Verhältnis unter Kollegen wichtig: Ein herzliches Willkommen kann Neue schon sehr entspannen.",
+          "lit": "Außerdem ist die Beziehung zwischen Kollegen auch sehr wichtig, ein Satz ehrliches Willkommen kann Neue schon viel entspannter machen."
+        },
+        {
+          "id": "h6-st55-14",
+          "para": true,
+          "zh": "一位工作了十年的主管说，第一年出错是正常的，重要的是早一点儿说出来。",
+          "words": [
+            "一|yi1",
+            "位|wei4",
+            "工作|gong1 zuo4",
+            "了|le5",
+            "十|shi2",
+            "年|nian2",
+            "的|de5",
+            "主管|zhu3 guan3",
+            "说|shuo1",
+            "第|di4",
+            "一|yi1",
+            "年|nian2",
+            "出|chu1",
+            "错|cuo4",
+            "是|shi4",
+            "正常|zheng4 chang2",
+            "的|de5",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "是|shi4",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "说|shuo1",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "yi2/wei4/gong1 zuo4/le5/shi2/nian2/de5/zhu2 guan3/shuo1 , di4/yi1/nian2/chu1/cuo4/shi4/zheng4 chang2/de5 , zhong4 yao4/de5/shi4/zao3/yi4 dian3 r5/shuo1/chu1 lai5 .",
+          "de": "Eine Abteilungsleiterin mit zehn Jahren Berufserfahrung sagt, Fehler im ersten Jahr seien normal, wichtig sei, sie früh anzusprechen.",
+          "lit": "Eine Leiterin, die zehn Jahre gearbeitet hat, sagt, im ersten Jahr Fehler zu machen ist normal, wichtig ist, es etwas früher auszusprechen."
+        },
+        {
+          "id": "h6-st55-15",
+          "zh": "她说，问题要是在上旬发现，中旬就能解决；等到下旬才说，往往就来不及了。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "问题|wen4 ti2",
+            "要是|yao4 shi5",
+            "在|zai4",
+            "上旬|shang4 xun2",
+            "发现|fa1 xian4",
+            "中旬|zhong1 xun2",
+            "就|jiu4",
+            "能|neng2",
+            "解决|jie3 jue2",
+            "等到|deng3 dao4",
+            "下旬|xia4 xun2",
+            "才|cai2",
+            "说|shuo1",
+            "往往|wang3 wang3",
+            "就|jiu4",
+            "来不及|lai2 bu5 ji2",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1 , wen4 ti2/yao4 shi5/zai4/shang4 xun2/fa1 xian4 , zhong1 xun2/jiu4/neng2/jie3 jue2 ; deng3 dao4/xia4 xun2/cai2/shuo1 , wang2 wang3/jiu4/lai2 bu5 ji2/le5 .",
+          "de": "Wenn ein Problem Anfang des Monats auffalle, sagt sie, lasse es sich bis zur Monatsmitte lösen; wer erst am Monatsende davon spricht, ist oft zu spät dran.",
+          "lit": "Sie sagt, wenn man ein Problem im ersten Monatsdrittel entdeckt, kann man es im mittleren lösen; wartet man bis zum letzten Drittel, um es zu sagen, ist es oft zu spät."
+        },
+        {
+          "id": "h6-st55-16",
+          "zh": "因此，她建议新人每个星期主动向上级说一说自己的进度。",
+          "words": [
+            "因此|yin1 ci3",
+            "她|ta1",
+            "建议|jian4 yi4",
+            "新人|xin1 ren2",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "主动|zhu3 dong4",
+            "向上|xiang4 shang4",
+            "级|ji2",
+            "说|shuo1",
+            "一|yi1",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "进度|jin4 du4"
+          ],
+          "spoken": "yin1 ci3 , ta1/jian4 yi4/xin1 ren2/mei3/ge5/xing1 qi1/zhu3 dong4/xiang4 shang4/ji2/shuo1/yi4/shuo1/zi4 ji3/de5/jin4 du4 .",
+          "de": "Deshalb rät sie Neuen, ihren Vorgesetzten jede Woche von sich aus zu erzählen, wie weit sie sind.",
+          "lit": "Deshalb schlägt sie Neuen vor, jede Woche von sich aus dem Vorgesetzten den eigenen Fortschritt kurz zu erzählen."
+        },
+        {
+          "id": "h6-st55-17",
+          "zh": "第一年也好，第十年也好，没有人从第一天起就什么都会。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "年|nian2",
+            "也好|ye3 hao3",
+            "第|di4",
+            "十|shi2",
+            "年|nian2",
+            "也好|ye3 hao3",
+            "没有|mei2 you3",
+            "人|ren2",
+            "从|cong2",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "起|qi3",
+            "就|jiu4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "会|hui4"
+          ],
+          "spoken": "di4/yi1/nian2/ye2 hao3 , di4/shi2/nian2/ye2 hao3 , mei2 you3/ren2/cong2/di4/yi1/tian1/qi3/jiu4/shen2 me5/dou1/hui4 .",
+          "de": "Ob im ersten oder im zehnten Jahr: Niemand kann vom ersten Tag an alles.",
+          "lit": "Erstes Jahr auch gut, zehntes Jahr auch gut, niemand kann vom ersten Tag an alles."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wen hat die Stellenbörse befragt?",
+          "options": [
+            "Zweitausend junge Leute, die noch kein Jahr arbeiten.",
+            "Zweitausend Abteilungsleiter.",
+            "Zweitausend Studierende vor dem Abschluss."
+          ],
+          "answer": 0,
+          "at": "h6-st55-04"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st55-05",
+          "q": {
+            "id": "h6-st55-q1",
+            "zh": "每天工作超过九个小时的人有多少？",
+            "words": [
+              "每|mei3",
+              "天|tian1",
+              "工作|gong1 zuo4",
+              "超过|chao1 guo4",
+              "九|jiu3",
+              "个|ge4",
+              "小时|xiao3 shi2",
+              "的|de5",
+              "人|ren2",
+              "有|you3",
+              "多少|duo1 shao5"
+            ],
+            "spoken": "mei3/tian1/gong1 zuo4/chao1 guo4/jiu3/ge5/xiao3 shi2/de5/ren2/you3/duo1 shao5 ?",
+            "de": "Wie viele arbeiten täglich mehr als neun Stunden?"
+          },
+          "options": [
+            {
+              "id": "h6-st55-q1a",
+              "zh": "百分之六十二。",
+              "words": [
+                "百|bai3",
+                "分|fen1",
+                "之|zhi1",
+                "六|liu4",
+                "十|shi2",
+                "二|er4"
+              ],
+              "spoken": "bai3/fen1/zhi1/liu4/shi2/er4 .",
+              "de": "62 Prozent."
+            },
+            {
+              "id": "h6-st55-q1b",
+              "zh": "百分之三十。",
+              "words": [
+                "百|bai3",
+                "分|fen1",
+                "之|zhi1",
+                "三|san1",
+                "十|shi2"
+              ],
+              "spoken": "bai3/fen1/zhi1/san1/shi2 .",
+              "de": "30 Prozent."
+            },
+            {
+              "id": "h6-st55-q1c",
+              "zh": "百分之四十五。",
+              "words": [
+                "百|bai3",
+                "分|fen1",
+                "之|zhi1",
+                "四|si4",
+                "十|shi2",
+                "五|wu3"
+              ],
+              "spoken": "bai3/fen1/zhi1/si4/shi2/wu3 .",
+              "de": "45 Prozent."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele haben schon im ersten Jahr die Stelle gewechselt?",
+          "options": [
+            "45 Prozent.",
+            "70 Prozent.",
+            "62 Prozent."
+          ],
+          "answer": 0,
+          "at": "h6-st55-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st55-08",
+          "at": "h6-st55-10",
+          "q": {
+            "id": "h6-st55-q2",
+            "zh": "让新人最难受的是什么？",
+            "words": [
+              "让|rang4",
+              "新人|xin1 ren2",
+              "最|zui4",
+              "难受|nan2 shou4",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "rang4/xin1 ren2/zui4/nan2 shou4/de5/shi4/shen2 me5 ?",
+            "de": "Was macht den Neuen am meisten zu schaffen?"
+          },
+          "options": [
+            {
+              "id": "h6-st55-q2a",
+              "zh": "不知道该做什么。",
+              "words": [
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "该|gai1",
+                "做|zuo4",
+                "什么|shen2 me5"
+              ],
+              "spoken": "bu4/zhi1 dao4/gai1/zuo4/shen2 me5 .",
+              "de": "Nicht zu wissen, was sie tun sollen."
+            },
+            {
+              "id": "h6-st55-q2b",
+              "zh": "每天都要加班。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "都|dou1",
+                "要|yao4",
+                "加班|jia1 ban1"
+              ],
+              "spoken": "mei3/tian1/dou1/yao4/jia1 ban1 .",
+              "de": "Jeden Tag Überstunden."
+            },
+            {
+              "id": "h6-st55-q2c",
+              "zh": "薪水太低。",
+              "words": [
+                "薪水|xin1 shui5",
+                "太|tai4",
+                "低|di1"
+              ],
+              "spoken": "xin1 shui5/tai4/di1 .",
+              "de": "Das niedrige Gehalt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st55-10",
+          "gap": 8,
+          "wrong": [
+            "称呼|cheng1 hu5",
+            "白领|bai2 ling3"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-st55-11",
+          "q": {
+            "id": "h6-st55-q3",
+            "zh": "调查里排第一的是什么？",
+            "words": [
+              "调查|diao4 cha2",
+              "里|li3",
+              "排|pai2",
+              "第|di4",
+              "一|yi1",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "diao4 cha2/li3/pai2/di4/yi1/de5/shi4/shen2 me5 ?",
+            "de": "Was steht in der Umfrage auf Platz eins?"
+          },
+          "options": [
+            {
+              "id": "h6-st55-q3a",
+              "zh": "有一位愿意教新人的上级。",
+              "words": [
+                "有|you3",
+                "一|yi1",
+                "位|wei4",
+                "愿意|yuan4 yi4",
+                "教|jiao1",
+                "新人|xin1 ren2",
+                "的|de5",
+                "上级|shang4 ji2"
+              ],
+              "spoken": "you3/yi2/wei4/yuan4 yi4/jiao1/xin1 ren2/de5/shang4 ji2 .",
+              "de": "Eine vorgesetzte Person, die bereit ist, Neue anzuleiten."
+            },
+            {
+              "id": "h6-st55-q3b",
+              "zh": "薪水高。",
+              "words": [
+                "薪水|xin1 shui5",
+                "高|gao1"
+              ],
+              "spoken": "xin1 shui5/gao1 .",
+              "de": "Ein hohes Gehalt."
+            },
+            {
+              "id": "h6-st55-q3c",
+              "zh": "公司离家近。",
+              "words": [
+                "公司|gong1 si1",
+                "离|li2",
+                "家|jia1",
+                "近|jin4"
+              ],
+              "spoken": "gong1 si1/li2/jia1/jin4 .",
+              "de": "Eine Firma nah an der Wohnung."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hilft Neuen außerdem?",
+          "options": [
+            "Klare Abläufe und ein herzliches Willkommen der Kollegen.",
+            "Ein eigenes Büro.",
+            "Weniger Arbeitstage."
+          ],
+          "answer": 0,
+          "at": "h6-st55-13",
+          "from": "h6-st55-12"
+        },
+        {
+          "q": "Bis wann lässt sich laut der Leiterin ein Problem noch gut lösen, das Anfang des Monats auffällt?",
+          "options": [
+            "Bis zur Monatsmitte.",
+            "Erst am Monatsende.",
+            "Erst im nächsten Jahr."
+          ],
+          "answer": 0,
+          "at": "h6-st55-15"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st55-14",
+          "at": "h6-st55-16",
+          "q": {
+            "id": "h6-st55-q4",
+            "zh": "那位主管建议新人做什么？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "主管|zhu3 guan3",
+              "建议|jian4 yi4",
+              "新人|xin1 ren2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "na4/wei4/zhu2 guan3/jian4 yi4/xin1 ren2/zuo4/shen2 me5 ?",
+            "de": "Was rät die Abteilungsleiterin den Neuen?"
+          },
+          "options": [
+            {
+              "id": "h6-st55-q4a",
+              "zh": "每个星期主动向上级说说自己的进度。",
+              "words": [
+                "每|mei3",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "主动|zhu3 dong4",
+                "向上|xiang4 shang4",
+                "级|ji2",
+                "说说|shuo1 shuo5",
+                "自己|zi4 ji3",
+                "的|de5",
+                "进度|jin4 du4"
+              ],
+              "spoken": "mei3/ge5/xing1 qi1/zhu3 dong4/xiang4 shang4/ji2/shuo1 shuo5/zi4 ji3/de5/jin4 du4 .",
+              "de": "Jede Woche den Vorgesetzten von sich aus sagen, wie weit sie sind."
+            },
+            {
+              "id": "h6-st55-q4b",
+              "zh": "第一年千万不要出错。",
+              "words": [
+                "第|di4",
+                "一|yi1",
+                "年|nian2",
+                "千万|qian1 wan4",
+                "不要|bu2 yao4",
+                "出|chu1",
+                "错|cuo4"
+              ],
+              "spoken": "di4/yi1/nian2/qian1 wan4/bu2 yao4/chu1/cuo4 .",
+              "de": "Im ersten Jahr bloß keine Fehler machen."
+            },
+            {
+              "id": "h6-st55-q4c",
+              "zh": "周末也来公司加班。",
+              "words": [
+                "周末|zhou1 mo4",
+                "也|ye3",
+                "来|lai2",
+                "公司|gong1 si1",
+                "加班|jia1 ban1"
+              ],
+              "spoken": "zhou1 mo4/ye3/lai2/gong1 si1/jia1 ban1 .",
+              "de": "Auch am Wochenende Überstunden machen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Womit endet der Artikel?",
+          "options": [
+            "Niemand kann vom ersten Tag an alles.",
+            "Wer im ersten Jahr Fehler macht, sollte kündigen.",
+            "Nach zehn Jahren muss man nichts mehr lernen."
+          ],
+          "answer": 0,
+          "at": "h6-st55-17"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "截止|jie2 zhi3",
+            "期限|qi1 xian4",
+            "指示|zhi3 shi4",
+            "流程|liu2 cheng2"
           ]
         }
       ],

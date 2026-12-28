@@ -1881,6 +1881,110 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g369",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Anreden im Büro (职场称呼)",
+      "summary": "Wie man Kolleginnen und Vorgesetzte anredet, hängt in China von der Branche, der Firma und der Nähe ab. Am sichersten ist Familienname und Amt: 江主任 (Jiāng zhǔrèn), 王经理 (Wáng jīnglǐ). Wer neu ist, hört erst einmal zu, wie die anderen es machen.",
+      "explain": [
+        "Leitende nennt man oft nur mit Familienname und 总 (zǒng) für 总经理: 张总 (Zhāng zǒng). In Werkstätten und Technikbetrieben sagt man 师傅 (shīfu) oder Familienname und 工 (gōng) für Ingenieure: 王工 (Wáng gōng). In Schulen, Verlagen und Medien heißen Ältere und Erfahrene gern 老师, auch wenn sie nicht unterrichten.",
+        "Unter Kollegen nennt man Jüngere 小 und Familienname (小常), Ältere 老 und Familienname (老李). Junge Angestellte sagen zu etwas älteren Kollegen oft Vorname und 哥 (gē) oder 姐 (jiě): 丽娜姐. Das klingt herzlich, manchen aber zu privat. Eine Personalberaterin riet in einem Zeitungsbericht von 2017: im Dienst lieber das Amt, privat ruhig 哥 (gē) und 姐."
+      ],
+      "patterns": [
+        {
+          "form": "Familienname + Amt",
+          "de": "höflich und sicher: 江主任, 王经理"
+        },
+        {
+          "form": "小 / 老 + Familienname",
+          "de": "jüngere / ältere Kollegen: 小常, 老李"
+        },
+        {
+          "form": "Vorname + 姐 / 哥 (gē)",
+          "de": "herzlich unter Kollegen: 丽娜姐"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g360",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 429",
+      "title": "Auch gut so; ob … oder …: 也好",
+      "summary": "也好 (yěhǎo) hat zwei Aufgaben. Hinter einem Satz sagt es „das ist auch ganz gut so“: Man nimmt etwas an, das man nicht geplant hat, und sieht die gute Seite. 第一天就这么忙也好，没时间紧张了。 Gut, dass der erste Tag so voll ist, da bleibt keine Zeit, nervös zu sein. Doppelt heißt A也好，B也好 „ob A oder B, es ist egal“.",
+      "explain": [
+        "Allein steht 也好 am Ende des ersten Satzteils, danach folgt fast immer der Grund, warum es gut ist: 你不来也好，我可以早点儿休息 (nǐ bù lái yěhǎo wǒ kěyǐ zǎo diǎnr xiūxi) „wenn du nicht kommst, ist es auch gut, dann kann ich mich früher ausruhen“. Es klingt gelassen, manchmal ein wenig getröstet.",
+        "Doppelt zählt es zwei oder mehr Möglichkeiten auf, und für alle gilt dasselbe; im zweiten Teil steht dann 都 (dōu) oder 也: 用邮件也好，用纸也好，我的猫都一样 „ob per Mail oder auf Papier, meine Katzen bleiben dieselben“. Ähnlich, aber schriftlicher ist 无论 A 还是 B，都 …"
+      ],
+      "patterns": [
+        {
+          "form": "Satz + 也好，(Grund)",
+          "de": "das ist auch gut so, denn …"
+        },
+        {
+          "form": "A 也好，B 也好，都 / 也 …",
+          "de": "ob A oder B, …"
+        }
+      ],
+      "examples": [
+        "h6-l90-s30",
+        "h6-l90-s31",
+        "h6-l90-s32",
+        "h6-l90-s33"
+      ],
+      "pitfalls": [
+        "Nicht mit 也很好 (yě hěn hǎo) verwechseln: 这个也很好 (zhège yě hěn hǎo) heißt „das hier ist auch sehr gut“ und lobt eine Sache. 也好 lobt nichts, es findet sich mit einer Lage ab: 下雨了，不去也好 „es regnet, dann gehen wir eben nicht, ist auch gut so“.",
+        "In der doppelten Form braucht der Hauptsatz 都 oder 也: nicht 用邮件也好，用纸也好，我的猫一样, sondern … 我的猫都一样."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g361",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 433",
+      "title": "Da ist was dran: 那倒也是 (nà dào yě shì)",
+      "summary": "那倒也是 (nà dào yě shì) ist eine Antwort: Man gibt dem anderen recht, obwohl man selbst zuerst anders gedacht hat, etwa „da ist was dran, das stimmt allerdings“. Oft folgt danach ein „aber“: 画是慢的东西。那倒也是，可是书展不等人啊。 (huà shì màn de dōngxi nà dào yě shì kěshì shūzhǎn bù děng rén a) Nach einem Satz mit 要是 heißt es „dann wäre das gar nicht so schlecht“.",
+      "explain": [
+        "倒 (dào) heißt hier „eigentlich, anders als erwartet“. 那倒也是 (nà dào yě shì) nimmt einen Gedanken an, den man selbst nicht hatte, und klingt nachdenklich, nicht begeistert. 那倒是 ohne 也 klingt etwas knapper. Häufig geht es mit 不过 (bùguò) oder 可是 weiter: Man gibt nur zum Teil recht.",
+        "Nach einem Bedingungssatz mit 要是 oder 假如 (jiǎrú) steht 那倒也是 (nà dào yě shì) vor 个 oder 件 und einem Nomen: 要是白老师七月上旬就能画完，那倒也是件好事 (yàoshi Bái lǎoshī qīyuè shàngxún jiù néng huà wán nà dào yě shì jiàn hǎo shì) „wenn Herr Bai schon Anfang Juli fertig wäre, wäre das gar keine schlechte Sache“. Man entdeckt eine gute Seite, an die man vorher nicht gedacht hat."
+      ],
+      "patterns": [
+        {
+          "form": "(Antwort:) 那倒也是。 (nà dào yě shì)",
+          "de": "da ist was dran; das stimmt allerdings"
+        },
+        {
+          "form": "那倒也是，不过 (nà dào yě shì bùguò) / 可是 …",
+          "de": "stimmt schon, aber …"
+        },
+        {
+          "form": "要是 …，那倒也是 (nà dào yě shì) + 个 / 件 + Nomen",
+          "de": "wenn …, dann wäre das gar nicht so schlecht"
+        }
+      ],
+      "examples": [
+        "h6-l91-s30",
+        "h6-l91-s31",
+        "h6-l91-s32",
+        "h6-l91-s33"
+      ],
+      "pitfalls": [
+        "那倒也是 (nà dào yě shì) ist kein begeistertes Ja. Wer ohne Vorbehalt zustimmt, sagt 对 oder 没错 (méi cuò). 那倒也是 (nà dào yě shì) heißt eher „daran habe ich nicht gedacht, aber du hast recht“.",
+        "倒 (dào) spricht man hier im 4. Ton wie in 倒茶 (dào chá) „Tee einschenken“, nicht im 3. Ton wie in 倒下 (dǎo xià) „umfallen“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
