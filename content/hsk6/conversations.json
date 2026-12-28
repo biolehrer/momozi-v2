@@ -25560,6 +25560,1456 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv20",
+      "title": "Nur fünf Minuten",
+      "scene": "Am ersten Morgen der Hundstage kauft Lena Frühstück. In der Backstube hat es achtunddreißig Grad.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "ma": {
+          "name": "马师傅",
+          "de": "Meister Ma",
+          "voice": "m"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xiaozhou": {
+          "name": "小周",
+          "de": "Xiao Zhou",
+          "voice": "f"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv20-01",
+          "who": "lena",
+          "zh": "早上好！今天店里怎么这么热？我站在窗台外面，都能感觉到里面的热气。",
+          "words": [
+            "早上|zao3 shang5",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "店|dian4",
+            "里|li3",
+            "怎么|zen3 me5",
+            "这么|zhe4 me5",
+            "热|re4",
+            "我|wo3",
+            "站|zhan4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "外面|wai4 mian4",
+            "都|dou1",
+            "能|neng2",
+            "感觉|gan3 jue2",
+            "到|dao4",
+            "里面|li3 mian4",
+            "的|de5",
+            "热|re4",
+            "气|qi4"
+          ],
+          "spoken": "zao3 shang5/hao3 ! jin1 tian1/dian4/li5/zen3 me5/zhe4 me5/re4 ? wo3/zhan4/zai4/chuang1 tai2/wai4 mian5 , dou1/neng2/gan3 jue2/dao4/li3 mian5/de5/re4/qi4 .",
+          "de": "Guten Morgen! Warum ist es heute so heiß im Laden? Sogar draußen an der Fensterbank spüre ich die Hitze von drinnen.",
+          "lit": "Guten Morgen! Warum ist es heute im Laden so heiß? Ich stehe außerhalb der Fensterbank und kann die heiße Luft von drinnen spüren.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "早上好！今天的包子怎么这么贵？",
+                "words": [
+                  "早上|zao3 shang5",
+                  "好|hao3",
+                  "今天|jin1 tian1",
+                  "的|de5",
+                  "包子|bao1 zi5",
+                  "怎么|zen3 me5",
+                  "这么|zhe4 me5",
+                  "贵|gui4"
+                ],
+                "spoken": "zao3 shang5/hao3 ! jin1 tian1/de5/bao1 zi5/zen3 me5/zhe4 me5/gui4 ?",
+                "de": "Guten Morgen! Warum sind die Baozi heute so teuer?",
+                "why": "Die Preise sind gleich geblieben; Lena fällt die Hitze auf, die aus der Küche kommt."
+              },
+              {
+                "zh": "早上好！我今天不想吃包子了。",
+                "words": [
+                  "早上|zao3 shang5",
+                  "好|hao3",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "想|xiang3",
+                  "吃|chi1",
+                  "包子|bao1 zi5",
+                  "了|le5"
+                ],
+                "spoken": "zao3 shang5/hao3 ! wo3/jin1 tian1/bu4/xiang3/chi1/bao1 zi5/le5 .",
+                "de": "Guten Morgen! Heute habe ich keine Lust auf Baozi.",
+                "why": "Lena ist gekommen, um wie immer Frühstück zu kaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-02",
+          "who": "xiaozhou",
+          "zh": "丽娜，你快进来看看马师傅吧，他的脸白得像纸一样。他从早上四点一直包到现在，一次也没休息。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "快|kuai4",
+            "进来|jin4 lai2",
+            "看看|kan4 kan5",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "吧|ba5",
+            "他|ta1",
+            "的|de5",
+            "脸|lian3",
+            "白|bai2",
+            "得|de5",
+            "像|xiang4",
+            "纸|zhi3",
+            "一样|yi2 yang4",
+            "他|ta1",
+            "从|cong2",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "一直|yi4 zhi2",
+            "包|bao1",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "一|yi1",
+            "次|ci4",
+            "也|ye3",
+            "没|mei2",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "li4 na4 , ni3/kuai4/jin4 lai5/kan4 kan5/ma3/shi1 fu5/ba5 , ta1/de5/lian3/bai2/de5/xiang4/zhi3/yi2 yang4 . ta1/cong2/zao3 shang5/si4/dian3/yi4 zhi2/bao1/dao4/xian4 zai4 , yi2/ci4/ye3/mei2/xiu1 xi5 .",
+          "de": "Lena, komm schnell rein und sieh dir Meister Ma an, er ist weiß wie Papier. Er faltet seit vier Uhr früh ununterbrochen, keine einzige Pause.",
+          "lit": "Lena, komm schnell herein und schau Meister Ma an, sein Gesicht ist weiß wie Papier. Er faltet seit vier Uhr morgens bis jetzt ununterbrochen, kein einziges Mal hat er sich ausgeruht."
+        },
+        {
+          "id": "h6-cv20-03",
+          "who": "lena",
+          "zh": "马师傅，您没事吧？您的背心都湿透了。",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "您|nin2",
+            "没事|mei2 shi4",
+            "吧|ba5",
+            "您|nin2",
+            "的|de5",
+            "背心|bei4 xin1",
+            "都|dou1",
+            "湿|shi1",
+            "透|tou4",
+            "了|le5"
+          ],
+          "spoken": "ma3/shi1 fu5 , nin2/mei2 shi4/ba5 ? nin2/de5/bei4 xin1/dou1/shi1/tou4/le5 .",
+          "de": "Meister Ma, ist alles in Ordnung? Ihr Unterhemd ist ja völlig durchgeschwitzt.",
+          "lit": "Meister Ma, Sie haben doch nichts? Ihr Unterhemd ist ganz durch und durch nass.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "马师傅，您今天的背心真好看。",
+                "words": [
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "您|nin2",
+                  "今天|jin1 tian1",
+                  "的|de5",
+                  "背心|bei4 xin1",
+                  "真|zhen1",
+                  "好看|hao3 kan4"
+                ],
+                "spoken": "ma3/shi1 fu5 , nin2/jin1 tian1/de5/bei4 xin1/zhen1/hao3 kan4 .",
+                "de": "Meister Ma, Ihr Unterhemd sieht heute toll aus.",
+                "why": "Lena sorgt sich um Meister Mas blasses Gesicht, nicht um seine Kleidung."
+              },
+              {
+                "zh": "马师傅，您怎么还没开始包包子？",
+                "words": [
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "您|nin2",
+                  "怎么|zen3 me5",
+                  "还|hai2",
+                  "没|mei2",
+                  "开始|kai1 shi3",
+                  "包|bao1",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "ma3/shi1 fu5 , nin2/zen3 me5/hai2/mei2/kai1 shi3/bao1/bao1 zi5 ?",
+                "de": "Meister Ma, warum haben Sie noch nicht mit den Baozi angefangen?",
+                "why": "Meister Ma faltet schon seit vier Uhr; das sieht Lena."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-04",
+          "who": "ma",
+          "zh": "没事，没事。三伏天嘛，厨房里哪天不热？就是有点儿疲劳。",
+          "words": [
+            "没事|mei2 shi4",
+            "没事|mei2 shi4",
+            "三伏天|san1 fu2 tian1",
+            "嘛|ma5",
+            "厨房|chu2 fang2",
+            "里|li3",
+            "哪|na3",
+            "天|tian1",
+            "不|bu4",
+            "热|re4",
+            "就是|jiu4 shi4",
+            "有点儿|you3 dian3 r5",
+            "疲劳|pi2 lao2"
+          ],
+          "spoken": "mei2 shi4 , mei2 shi4 . san1 fu2 tian1/ma5 , chu2 fang2/li5/na3/tian1/bu2/re4 ? jiu4 shi4/you2 dian3 r5/pi2 lao2 .",
+          "de": "Nichts, nichts. Es sind halt die Hundstage, wann ist es in der Küche nicht heiß? Ich bin nur ein bisschen erschöpft.",
+          "lit": "Nichts, nichts. Es sind doch die Hundstage, an welchem Tag ist es in der Küche nicht heiß? Ich bin nur etwas müde."
+        },
+        {
+          "id": "h6-cv20-05",
+          "who": "haoran",
+          "zh": "我已经再三让他歇一会儿了，他就是不听。",
+          "words": [
+            "我|wo3",
+            "已经|yi3 jing1",
+            "再三|zai4 san1",
+            "让|rang4",
+            "他|ta1",
+            "歇|xie1",
+            "一会儿|yi2 hui4 r5",
+            "了|le5",
+            "他|ta1",
+            "就是|jiu4 shi4",
+            "不|bu4",
+            "听|ting1"
+          ],
+          "spoken": "wo2/yi3 jing1/zai4 san1/rang4/ta1/xie1/yi2 hui4 r5/le5 , ta1/jiu4 shi4/bu4/ting1 .",
+          "de": "Ich habe ihn schon mehrmals gebeten, eine Pause zu machen, er hört einfach nicht.",
+          "lit": "Ich habe ihn schon wieder und wieder sich ein Weilchen ausruhen lassen wollen, er hört einfach nicht."
+        },
+        {
+          "id": "h6-cv20-06",
+          "who": "lena",
+          "zh": "厨房里现在多少度？空调开着吗？",
+          "words": [
+            "厨房|chu2 fang2",
+            "里|li3",
+            "现在|xian4 zai4",
+            "多少|duo1 shao5",
+            "度|du4",
+            "空调|kong1 tiao2",
+            "开|kai1",
+            "着|zhe5",
+            "吗|ma5"
+          ],
+          "spoken": "chu2 fang2/li5/xian4 zai4/duo1 shao5/du4 ? kong1 tiao2/kai1/zhe5/ma5 ?",
+          "de": "Wie viel Grad hat es jetzt in der Küche? Läuft die Klimaanlage?",
+          "lit": "Wie viel Grad gibt es jetzt in der Küche? Ist die Klimaanlage an?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "厨房里有没有西瓜？",
+                "words": [
+                  "厨房|chu2 fang2",
+                  "里|li3",
+                  "有|you3",
+                  "没有|mei2 you3",
+                  "西瓜|xi1 gua1"
+                ],
+                "spoken": "chu2 fang2/li5/you3/mei2 you3/xi1 gua1 ?",
+                "de": "Gibt es in der Küche Wassermelone?",
+                "why": "Lena will wissen, wie heiß es ist, nicht etwas Süßes."
+              },
+              {
+                "zh": "今天的包子是什么肉的？",
+                "words": [
+                  "今天|jin1 tian1",
+                  "的|de5",
+                  "包子|bao1 zi5",
+                  "是|shi4",
+                  "什么|shen2 me5",
+                  "肉|rou4",
+                  "的|de5"
+                ],
+                "spoken": "jin1 tian1/de5/bao1 zi5/shi4/shen2 me5/rou4/de5 ?",
+                "de": "Was für Fleisch ist heute in den Baozi?",
+                "why": "Gerade geht es um Meister Ma, nicht um die Füllung."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-07",
+          "who": "haoran",
+          "zh": "三十八度。那台旧空调，马师傅嫌风太冷，早上就关了。我想开，他不让我开。",
+          "words": [
+            "三|san1",
+            "十|shi2",
+            "八|ba1",
+            "度|du4",
+            "那|na4",
+            "台|tai2",
+            "旧|jiu4",
+            "空调|kong1 tiao2",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "嫌|xian2",
+            "风|feng1",
+            "太|tai4",
+            "冷|leng3",
+            "早上|zao3 shang5",
+            "就|jiu4",
+            "关|guan1",
+            "了|le5",
+            "我|wo3",
+            "想|xiang3",
+            "开|kai1",
+            "他|ta1",
+            "不|bu4",
+            "让|rang4",
+            "我|wo3",
+            "开|kai1"
+          ],
+          "spoken": "san1/shi2/ba1/du4 . na4/tai2/jiu4/kong1 tiao2 , ma3/shi1 fu5/xian2/feng1/tai4/leng3 , zao3 shang5/jiu4/guan1/le5 . wo2/xiang3/kai1 , ta1/bu2/rang4/wo3/kai1 .",
+          "de": "Achtunddreißig Grad. Die alte Klimaanlage hat Meister Ma heute früh ausgeschaltet, ihm ist der Luftzug zu kalt. Ich wollte sie anmachen, er lässt mich nicht.",
+          "lit": "Achtunddreißig Grad. Die alte Klimaanlage hat Meister Ma, weil er den Wind zu kalt findet, schon morgens ausgemacht. Ich will sie anmachen, er lässt mich sie nicht anmachen."
+        },
+        {
+          "id": "h6-cv20-08",
+          "who": "ma",
+          "zh": "风一吹，我的腿就疼。再说，面也怕风。",
+          "words": [
+            "风|feng1",
+            "一|yi1",
+            "吹|chui1",
+            "我|wo3",
+            "的|de5",
+            "腿|tui3",
+            "就|jiu4",
+            "疼|teng2",
+            "再说|zai4 shuo1",
+            "面|mian4",
+            "也|ye3",
+            "怕|pa4",
+            "风|feng1"
+          ],
+          "spoken": "feng1/yi4/chui1 , wo3/de5/tui3/jiu4/teng2 . zai4 shuo1 , mian4/ye3/pa4/feng1 .",
+          "de": "Wenn es zieht, tun mir die Beine weh. Und außerdem verträgt der Teig keinen Wind.",
+          "lit": "Sobald der Wind bläst, tut mein Bein weh. Außerdem fürchtet auch der Teig den Wind."
+        },
+        {
+          "id": "h6-cv20-09",
+          "who": "lena",
+          "zh": "马师傅，您先坐下来，喝一点儿水，好不好？",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "您|nin2",
+            "先|xian1",
+            "坐|zuo4",
+            "下来|xia4 lai2",
+            "喝|he1",
+            "一点儿|yi4 dian3 r5",
+            "水|shui3",
+            "好不|hao3 bu4",
+            "好|hao3"
+          ],
+          "spoken": "ma3/shi1 fu5 , nin2/xian1/zuo4/xia4 lai5 , he1/yi4 dian2 r5/shui3 , hao3 bu4/hao3 ?",
+          "de": "Meister Ma, setzen Sie sich doch erst mal hin und trinken Sie etwas, ja?",
+          "lit": "Meister Ma, Sie setzen sich zuerst hin, trinken ein bisschen Wasser, gut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "马师傅，您再多包一点儿，我要二十个。",
+                "words": [
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "您|nin2",
+                  "再|zai4",
+                  "多|duo1",
+                  "包|bao1",
+                  "一点儿|yi4 dian3 r5",
+                  "我|wo3",
+                  "要|yao4",
+                  "二|er4",
+                  "十|shi2",
+                  "个|ge4"
+                ],
+                "spoken": "ma3/shi1 fu5 , nin2/zai4/duo1/bao1/yi4 dian3 r5 , wo3/yao4/er4/shi2/ge5 .",
+                "de": "Meister Ma, falten Sie noch mehr, ich nehme zwanzig.",
+                "why": "Lena sieht, dass es Meister Ma schlecht geht; sie treibt ihn nicht noch an."
+              },
+              {
+                "zh": "马师傅，您出去跑一会儿步吧。",
+                "words": [
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "您|nin2",
+                  "出去|chu1 qu4",
+                  "跑|pao3",
+                  "一会儿|yi2 hui4 r5",
+                  "步|bu4",
+                  "吧|ba5"
+                ],
+                "spoken": "ma3/shi1 fu5 , nin2/chu1 qu5/pao3/yi2 hui4 r5/bu4/ba5 .",
+                "de": "Meister Ma, gehen Sie doch ein bisschen joggen.",
+                "why": "Bei achtunddreißig Grad schickt man einen erschöpften Menschen nicht zum Laufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-10",
+          "who": "ma",
+          "zh": "再包五分钟，就五分钟。这锅包子马上就好了，客人在外面等着呢。",
+          "words": [
+            "再|zai4",
+            "包|bao1",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "就|jiu4",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "这|zhe4",
+            "锅|guo1",
+            "包子|bao1 zi5",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "好|hao3",
+            "了|le5",
+            "客人|ke4 ren2",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "等|deng3",
+            "着|zhe5",
+            "呢|ne5"
+          ],
+          "spoken": "zai4/bao1/wu3/fen1 zhong1 , jiu4/wu3/fen1 zhong1 . zhe4/guo1/bao1 zi5/ma3 shang4/jiu4/hao3/le5 , ke4 ren2/zai4/wai4 mian5/deng3/zhe5/ne5 .",
+          "de": "Noch fünf Minuten, nur fünf Minuten. Dieser Kessel ist gleich fertig, die Kunden warten draußen.",
+          "lit": "Noch fünf Minuten falten, nur fünf Minuten. Dieser Topf Baozi ist gleich fertig, die Kunden warten draußen."
+        },
+        {
+          "id": "h6-cv20-11",
+          "who": "lena",
+          "zh": "包子可以等，您的身体不能等。浩然，你来包，好吗？",
+          "words": [
+            "包子|bao1 zi5",
+            "可以|ke3 yi3",
+            "等|deng3",
+            "您|nin2",
+            "的|de5",
+            "身体|shen1 ti3",
+            "不|bu4",
+            "能|neng2",
+            "等|deng3",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "来|lai2",
+            "包|bao1",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "bao1 zi5/ke2 yi2/deng3 , nin2/de5/shen1 ti3/bu4/neng2/deng3 . hao4 ran2 , ni3/lai2/bao1 , hao3/ma5 ?",
+          "de": "Die Baozi können warten, Ihre Gesundheit nicht. Haoran, übernimmst du das Falten?",
+          "lit": "Die Baozi können warten, Ihr Körper kann nicht warten. Haoran, kommst du falten, gut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "包子不能等，您快一点儿包吧。",
+                "words": [
+                  "包子|bao1 zi5",
+                  "不|bu4",
+                  "能|neng2",
+                  "等|deng3",
+                  "您|nin2",
+                  "快|kuai4",
+                  "一点儿|yi4 dian3 r5",
+                  "包|bao1",
+                  "吧|ba5"
+                ],
+                "spoken": "bao1 zi5/bu4/neng2/deng3 , nin2/kuai4/yi4 dian3 r5/bao1/ba5 .",
+                "de": "Die Baozi können nicht warten, falten Sie schneller.",
+                "why": "Lena stellt Meister Mas Gesundheit vor die Kunden."
+              },
+              {
+                "zh": "浩然，今天店里关门吧，我也不吃了。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "今天|jin1 tian1",
+                  "店|dian4",
+                  "里|li3",
+                  "关|guan1",
+                  "门|men2",
+                  "吧|ba5",
+                  "我|wo3",
+                  "也|ye3",
+                  "不|bu4",
+                  "吃|chi1",
+                  "了|le5"
+                ],
+                "spoken": "hao4 ran2 , jin1 tian1/dian4/li5/guan1/men2/ba5 , wo2/ye3/bu4/chi1/le5 .",
+                "de": "Haoran, mach den Laden heute zu, ich esse auch nichts.",
+                "why": "Lena will zuerst, dass Meister Ma sich setzt; Haoran kann für ihn falten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-12",
+          "who": "haoran",
+          "zh": "好，我来。马师傅，您就坐在这儿，今天我说了算。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "来|lai2",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "您|nin2",
+            "就|jiu4",
+            "坐|zuo4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "说|shuo1",
+            "了|le5",
+            "算|suan4"
+          ],
+          "spoken": "hao3 , wo3/lai2 . ma3/shi1 fu5 , nin2/jiu4/zuo4/zai4/zhe4 r5 , jin1 tian1/wo3/shuo1/le5/suan4 .",
+          "de": "Gut, ich mache das. Meister Ma, Sie setzen sich hierhin, heute bestimme ich.",
+          "lit": "Gut, ich komme. Meister Ma, Sie sitzen einfach hier, heute zählt, was ich sage."
+        },
+        {
+          "id": "h6-cv20-13",
+          "who": "ma",
+          "zh": "你包？你包的包子，连小周都嫌难看，一个大一个小，像孩子做的。",
+          "words": [
+            "你|ni3",
+            "包|bao1",
+            "你|ni3",
+            "包|bao1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "连|lian2",
+            "小|xiao3",
+            "周|zhou1",
+            "都|dou1",
+            "嫌|xian2",
+            "难看|nan2 kan4",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "像|xiang4",
+            "孩子|hai2 zi5",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "ni3/bao1 ? ni3/bao1/de5/bao1 zi5 , lian2/xiao3/zhou1/dou1/xian2/nan2 kan4 , yi2/ge5/da4/yi2/ge5/xiao3 , xiang4/hai2 zi5/zuo4/de5 .",
+          "de": "Du willst falten? Deine Baozi findet sogar Xiao Zhou hässlich: eins groß, eins klein, wie von Kindern gemacht.",
+          "lit": "Du faltest? Die Baozi, die du faltest, findet sogar Xiao Zhou hässlich. Eins groß, eins klein, wie von Kindern gemacht."
+        },
+        {
+          "id": "h6-cv20-14",
+          "who": "xiaozhou",
+          "zh": "这倒是真的。不过今天难看一点儿也好，好看一点儿也好，客人不会说什么的。",
+          "words": [
+            "这|zhe4",
+            "倒是|dao4 shi4",
+            "真|zhen1",
+            "的|de5",
+            "不过|bu2 guo4",
+            "今天|jin1 tian1",
+            "难看|nan2 kan4",
+            "一点儿|yi4 dian3 r5",
+            "也好|ye3 hao3",
+            "好看|hao3 kan4",
+            "一点儿|yi4 dian3 r5",
+            "也好|ye3 hao3",
+            "客人|ke4 ren2",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "的|de5"
+          ],
+          "spoken": "zhe4/dao4 shi4/zhen1/de5 . bu2 guo4/jin1 tian1/nan2 kan4/yi4 dian2 r5/ye2 hao3 , hao3 kan4/yi4 dian2 r5/ye2 hao3 , ke4 ren2/bu2/hui4/shuo1/shen2 me5/de5 .",
+          "de": "Das stimmt allerdings. Aber ob sie heute etwas hässlicher sind oder hübscher, die Kunden werden nichts sagen.",
+          "lit": "Das ist allerdings wahr. Aber heute etwas hässlich, auch gut, etwas hübsch, auch gut, die Kunden werden nichts sagen."
+        },
+        {
+          "id": "h6-cv20-15",
+          "who": "ma",
+          "zh": "我年轻的时候，厨房里根本没有空调，一个夏天一个夏天，不也过来了？",
+          "words": [
+            "我|wo3",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "厨房|chu2 fang2",
+            "里|li3",
+            "根本|gen1 ben3",
+            "没有|mei2 you3",
+            "空调|kong1 tiao2",
+            "一|yi1",
+            "个|ge4",
+            "夏天|xia4 tian1",
+            "一|yi1",
+            "个|ge4",
+            "夏天|xia4 tian1",
+            "不|bu4",
+            "也|ye3",
+            "过来|guo4 lai2",
+            "了|le5"
+          ],
+          "spoken": "wo3/nian2 qing1/de5/shi2 hou5 , chu2 fang2/li5/gen1 ben3/mei2 you3/kong1 tiao2 , yi2/ge5/xia4 tian1/yi2/ge5/xia4 tian1 , bu4/ye3/guo4 lai5/le5 ?",
+          "de": "Als ich jung war, gab es in der Küche überhaupt keine Klimaanlage, und ich habe einen Sommer nach dem anderen überstanden.",
+          "lit": "Als ich jung war, gab es in der Küche überhaupt keine Klimaanlage, ein Sommer nach dem anderen, bin ich nicht auch durchgekommen?"
+        },
+        {
+          "id": "h6-cv20-16",
+          "who": "lena",
+          "zh": "可是那个时候您年轻，而且以前的夏天，也没有这么热。",
+          "words": [
+            "可是|ke3 shi4",
+            "那个|na4 ge5",
+            "时候|shi2 hou5",
+            "您|nin2",
+            "年轻|nian2 qing1",
+            "而且|er2 qie3",
+            "以前|yi3 qian2",
+            "的|de5",
+            "夏天|xia4 tian1",
+            "也|ye3",
+            "没有|mei2 you3",
+            "这么|zhe4 me5",
+            "热|re4"
+          ],
+          "spoken": "ke3 shi4/na4 ge5/shi2 hou5/nin2/nian2 qing1 , er2 qie2/yi3 qian2/de5/xia4 tian1 , ye3/mei2 you3/zhe4 me5/re4 .",
+          "de": "Aber damals waren Sie jung, und die Sommer früher waren auch nicht so heiß.",
+          "lit": "Aber zu jener Zeit waren Sie jung, und außerdem waren die Sommer früher auch nicht so heiß.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那个时候的包子也没有现在好吃。",
+                "words": [
+                  "那个|na4 ge5",
+                  "时候|shi2 hou5",
+                  "的|de5",
+                  "包子|bao1 zi5",
+                  "也|ye3",
+                  "没有|mei2 you3",
+                  "现在|xian4 zai4",
+                  "好吃|hao3 chi1"
+                ],
+                "spoken": "na4 ge5/shi2 hou5/de5/bao1 zi5/ye3/mei2 you3/xian4 zai4/hao3 chi1 .",
+                "de": "Damals waren die Baozi auch nicht so lecker wie heute.",
+                "why": "Lena will Meister Ma nicht ärgern, sondern ihn zum Ausruhen bringen."
+              },
+              {
+                "zh": "您说得对，空调确实没有用。",
+                "words": [
+                  "您|nin2",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "空调|kong1 tiao2",
+                  "确实|que4 shi2",
+                  "没有|mei2 you3",
+                  "用|yong4"
+                ],
+                "spoken": "nin2/shuo1/de5/dui4 , kong1 tiao2/que4 shi2/mei2 you3/yong4 .",
+                "de": "Sie haben recht, Klimaanlagen bringen wirklich nichts.",
+                "why": "Lena findet das nicht; sie will, dass es in der Küche kühler wird."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-17",
+          "who": "ma",
+          "zh": "那倒也是……好吧，我坐一会儿。",
+          "words": [
+            "那|na4",
+            "倒|dao4",
+            "也|ye3",
+            "是|shi4",
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "坐|zuo4",
+            "一会儿|yi2 hui4 r5"
+          ],
+          "spoken": "na4/dao4/ye3/shi4/hao3/ba5 , wo3/zuo4/yi2 hui4 r5 .",
+          "de": "Da haben Sie allerdings recht … na gut, ich setze mich kurz.",
+          "lit": "Das ist allerdings auch so … gut, ich sitze ein Weilchen."
+        },
+        {
+          "id": "h6-cv20-18",
+          "who": "xiaozhou",
+          "zh": "马师傅！小心！",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "小心|xiao3 xin1"
+          ],
+          "spoken": "ma3/shi1 fu5 ! xiao3 xin1 !",
+          "de": "Meister Ma! Vorsicht!",
+          "lit": "Meister Ma! Vorsichtig!"
+        },
+        {
+          "id": "h6-cv20-19",
+          "who": "lena",
+          "zh": "快扶住他！小周，冰箱里有冰吗？拿一点儿冰来。",
+          "words": [
+            "快|kuai4",
+            "扶|fu2",
+            "住|zhu4",
+            "他|ta1",
+            "小|xiao3",
+            "周|zhou1",
+            "冰箱|bing1 xiang1",
+            "里|li3",
+            "有|you3",
+            "冰|bing1",
+            "吗|ma5",
+            "拿|na2",
+            "一点儿|yi4 dian3 r5",
+            "冰|bing1",
+            "来|lai2"
+          ],
+          "spoken": "kuai4/fu2/zhu4/ta1 ! xiao3/zhou1 , bing1 xiang1/li2/you3/bing1/ma5 ? na2/yi4 dian3 r5/bing1/lai2 .",
+          "de": "Schnell, haltet ihn fest! Xiao Zhou, ist Eis im Kühlschrank? Hol etwas Eis.",
+          "lit": "Schnell, stützt ihn! Xiao Zhou, gibt es im Kühlschrank Eis? Bring etwas Eis her.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "快给他拿一碗热汤来！",
+                "words": [
+                  "快|kuai4",
+                  "给|gei3",
+                  "他|ta1",
+                  "拿|na2",
+                  "一|yi1",
+                  "碗|wan3",
+                  "热|re4",
+                  "汤|tang1",
+                  "来|lai2"
+                ],
+                "spoken": "kuai4/gei3/ta1/na2/yi4/wan3/re4/tang1/lai2 !",
+                "de": "Schnell, bringt ihm eine Schale heiße Suppe!",
+                "why": "Bei Hitze braucht Meister Ma Kühlung, keine heiße Suppe."
+              },
+              {
+                "zh": "别管他，他一会儿就好了。",
+                "words": [
+                  "别|bie2",
+                  "管|guan3",
+                  "他|ta1",
+                  "他|ta1",
+                  "一会儿|yi2 hui4 r5",
+                  "就|jiu4",
+                  "好|hao3",
+                  "了|le5"
+                ],
+                "spoken": "bie2/guan3/ta1 , ta1/yi2 hui4 r5/jiu4/hao3/le5 .",
+                "de": "Lasst ihn, gleich geht es ihm wieder gut.",
+                "why": "Meister Ma ist fast umgekippt; jetzt muss jemand helfen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-20",
+          "who": "xiaozhou",
+          "zh": "有！我马上去拿。",
+          "words": [
+            "有|you3",
+            "我|wo3",
+            "马上|ma3 shang4",
+            "去|qu4",
+            "拿|na2"
+          ],
+          "spoken": "you3 ! wo2/ma3 shang4/qu4/na2 .",
+          "de": "Ja! Ich hole es sofort.",
+          "lit": "Gibt es! Ich gehe sofort holen."
+        },
+        {
+          "id": "h6-cv20-21",
+          "who": "lena",
+          "zh": "我给保罗打个视频电话，让他看看马师傅。",
+          "words": [
+            "我|wo3",
+            "给|gei3",
+            "保罗|bao3 luo2",
+            "打|da3",
+            "个|ge4",
+            "视频|shi4 pin2",
+            "电话|dian4 hua4",
+            "让|rang4",
+            "他|ta1",
+            "看看|kan4 kan5",
+            "马|ma3",
+            "师傅|shi1 fu5"
+          ],
+          "spoken": "wo2/gei2/bao3 luo2/da3/ge4/shi4 pin2/dian4 hua4 , rang4/ta1/kan4 kan5/ma3/shi1 fu5 .",
+          "de": "Ich rufe Paul per Video an, damit er sich Meister Ma ansehen kann.",
+          "lit": "Ich rufe Paul mit Video an, ich lasse ihn Meister Ma anschauen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我给欣怡打个电话，问问她今天晚上吃什么。",
+                "words": [
+                  "我|wo3",
+                  "给|gei3",
+                  "欣怡|xin1 yi2",
+                  "打|da3",
+                  "个|ge4",
+                  "电话|dian4 hua4",
+                  "问问|wen4 wen5",
+                  "她|ta1",
+                  "今天|jin1 tian1",
+                  "晚上|wan3 shang5",
+                  "吃|chi1",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "wo2/gei3/xin1 yi2/da3/ge4/dian4 hua4 , wen4 wen5/ta1/jin1 tian1/wan3 shang5/chi1/shen2 me5 .",
+                "de": "Ich rufe Xinyi an und frage, was es heute Abend zu essen gibt.",
+                "why": "Jetzt braucht Meister Ma einen Arzt, und Paul ist Arzt."
+              },
+              {
+                "zh": "我先给汉堡发一封邮件。",
+                "words": [
+                  "我|wo3",
+                  "先|xian1",
+                  "给|gei3",
+                  "汉堡|han4 bao3",
+                  "发|fa1",
+                  "一|yi1",
+                  "封|feng1",
+                  "邮件|you2 jian4"
+                ],
+                "spoken": "wo3/xian1/gei3/han4 bao3/fa1/yi4/feng1/you2 jian4 .",
+                "de": "Ich schicke erst mal eine E-Mail nach Hamburg.",
+                "why": "Die Arbeit kann warten; Meister Ma braucht jetzt Hilfe."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-22",
+          "who": "paul",
+          "zh": "丽娜？让我看看……脸这么白，出了这么多汗，很可能是中暑了。",
+          "words": [
+            "丽娜|li4 na4",
+            "让|rang4",
+            "我|wo3",
+            "看看|kan4 kan5",
+            "脸|lian3",
+            "这么|zhe4 me5",
+            "白|bai2",
+            "出|chu1",
+            "了|le5",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "汗|han4",
+            "很|hen3",
+            "可能|ke3 neng2",
+            "是|shi4",
+            "中暑|zhong4 shu3",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 ? rang4/wo3/kan4 kan5/lian3/zhe4 me5/bai2 , chu1/le5/zhe4 me5/duo1/han4 , hen2/ke3 neng2/shi4/zhong4 shu3/le5 .",
+          "de": "Lena? Lass mich sehen … so blass und so verschwitzt, das ist sehr wahrscheinlich ein Hitzschlag.",
+          "lit": "Lena? Lass mich schauen … das Gesicht so weiß, so viel Schweiß, sehr wahrscheinlich ist es ein Hitzschlag."
+        },
+        {
+          "id": "h6-cv20-23",
+          "who": "paul",
+          "zh": "先借助冰让他凉快下来，别让他再站起来。不能拖，马上送医院。路上给他喝一点儿水，一次别喝太多。",
+          "words": [
+            "先|xian1",
+            "借助|jie4 zhu4",
+            "冰|bing1",
+            "让|rang4",
+            "他|ta1",
+            "凉快|liang2 kuai5",
+            "下来|xia4 lai2",
+            "别|bie2",
+            "让|rang4",
+            "他|ta1",
+            "再|zai4",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "不|bu4",
+            "能|neng2",
+            "拖|tuo1",
+            "马上|ma3 shang4",
+            "送|song4",
+            "医院|yi1 yuan4",
+            "路上|lu4 shang5",
+            "给|gei3",
+            "他|ta1",
+            "喝|he1",
+            "一点儿|yi4 dian3 r5",
+            "水|shui3",
+            "一|yi1",
+            "次|ci4",
+            "别|bie2",
+            "喝|he1",
+            "太|tai4",
+            "多|duo1"
+          ],
+          "spoken": "xian1/jie4 zhu4/bing1/rang4/ta1/liang2 kuai5/xia4 lai5 , bie2/rang4/ta1/zai4/zhan4/qi3 lai5 . bu4/neng2/tuo1 , ma3 shang4/song4/yi1 yuan4 . lu4 shang5/gei3/ta1/he1/yi4 dian2 r5/shui3 , yi2/ci4/bie2/he1/tai4/duo1 .",
+          "de": "Kühlt ihn erst mit dem Eis ab und lasst ihn nicht wieder aufstehen. Nicht warten, sofort ins Krankenhaus. Gebt ihm unterwegs etwas zu trinken, aber nicht zu viel auf einmal.",
+          "lit": "Mit Hilfe des Eises lasst ihn zuerst abkühlen, lasst ihn nicht wieder aufstehen. Nicht hinauszögern, sofort ins Krankenhaus bringen. Auf dem Weg gebt ihm ein bisschen Wasser, auf einmal nicht zu viel trinken."
+        },
+        {
+          "id": "h6-cv20-24",
+          "who": "haoran",
+          "zh": "我去叫车！小周，今天的包子不卖了，十点关门。你在门口贴一张通知，告诉客人。",
+          "words": [
+            "我|wo3",
+            "去|qu4",
+            "叫|jiao4",
+            "车|che1",
+            "小|xiao3",
+            "周|zhou1",
+            "今天|jin1 tian1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "不|bu4",
+            "卖|mai4",
+            "了|le5",
+            "十|shi2",
+            "点|dian3",
+            "关|guan1",
+            "门|men2",
+            "你|ni3",
+            "在|zai4",
+            "门口|men2 kou3",
+            "贴|tie1",
+            "一|yi1",
+            "张|zhang1",
+            "通知|tong1 zhi1",
+            "告诉|gao4 su5",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "wo3/qu4/jiao4/che1 ! xiao3/zhou1 , jin1 tian1/de5/bao1 zi5/bu2/mai4/le5 , shi2/dian3/guan1/men2 . ni3/zai4/men2 kou3/tie1/yi4/zhang1/tong1 zhi1 , gao4 su5/ke4 ren2 .",
+          "de": "Ich hole ein Taxi! Xiao Zhou, heute verkaufen wir keine Baozi mehr, um zehn machen wir zu. Häng an der Tür einen Zettel auf und sag den Kunden Bescheid.",
+          "lit": "Ich gehe ein Auto rufen! Xiao Zhou, die Baozi von heute verkaufen wir nicht mehr, um zehn Uhr schließen wir. Du klebst an der Tür eine Mitteilung an und sagst es den Kunden."
+        },
+        {
+          "id": "h6-cv20-25",
+          "who": "ma",
+          "zh": "早不病，晚不病，三伏天第一天就病了。这锅包子怎么办？",
+          "words": [
+            "早|zao3",
+            "不|bu4",
+            "病|bing4",
+            "晚|wan3",
+            "不|bu4",
+            "病|bing4",
+            "三伏天|san1 fu2 tian1",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "就|jiu4",
+            "病|bing4",
+            "了|le5",
+            "这|zhe4",
+            "锅|guo1",
+            "包子|bao1 zi5",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "zao3/bu2/bing4 , wan3/bu2/bing4 , san1 fu2 tian1/di4/yi1/tian1/jiu4/bing4/le5 . zhe4/guo1/bao1 zi5/zen3 me5 ban4 ?",
+          "de": "Ausgerechnet am ersten Tag der Hundstage werde ich krank. Was wird aus diesem Kessel Baozi?",
+          "lit": "Nicht früher krank, nicht später krank, am ersten Tag der Hundstage bin ich krank geworden. Was macht man mit diesem Topf Baozi?"
+        },
+        {
+          "id": "h6-cv20-26",
+          "who": "lena",
+          "zh": "包子的事您别管了，您现在最重要的事，就是休息。",
+          "words": [
+            "包子|bao1 zi5",
+            "的|de5",
+            "事|shi4",
+            "您|nin2",
+            "别|bie2",
+            "管|guan3",
+            "了|le5",
+            "您|nin2",
+            "现在|xian4 zai4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "事|shi4",
+            "就是|jiu4 shi4",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "bao1 zi5/de5/shi4/nin2/bie2/guan3/le5 , nin2/xian4 zai4/zui4/zhong4 yao4/de5/shi4 , jiu4 shi4/xiu1 xi5 .",
+          "de": "Um die Baozi kümmern Sie sich jetzt nicht, das Wichtigste ist, dass Sie sich ausruhen.",
+          "lit": "Die Sache mit den Baozi, kümmern Sie sich nicht mehr darum, Ihre wichtigste Sache jetzt ist, sich auszuruhen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "包子您带到医院去包吧。",
+                "words": [
+                  "包子|bao1 zi5",
+                  "您|nin2",
+                  "带|dai4",
+                  "到|dao4",
+                  "医院|yi1 yuan4",
+                  "去|qu4",
+                  "包|bao1",
+                  "吧|ba5"
+                ],
+                "spoken": "bao1 zi5/nin2/dai4/dao4/yi1 yuan4/qu4/bao1/ba5 .",
+                "de": "Nehmen Sie die Baozi doch mit ins Krankenhaus und falten Sie dort weiter.",
+                "why": "Im Krankenhaus soll Meister Ma sich erholen, nicht arbeiten."
+              },
+              {
+                "zh": "包子您明天早上四点再来包吧。",
+                "words": [
+                  "包子|bao1 zi5",
+                  "您|nin2",
+                  "明天|ming2 tian1",
+                  "早上|zao3 shang5",
+                  "四|si4",
+                  "点|dian3",
+                  "再|zai4",
+                  "来|lai2",
+                  "包|bao1",
+                  "吧|ba5"
+                ],
+                "spoken": "bao1 zi5/nin2/ming2 tian1/zao3 shang5/si4/dian3/zai4/lai2/bao1/ba5 .",
+                "de": "Falten Sie die Baozi einfach morgen früh um vier weiter.",
+                "why": "Nach einem Hitzschlag steht man nicht am nächsten Morgen wieder in der Küche."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv20-27",
+          "who": "ma",
+          "zh": "好，好……那我就歇五分钟。",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "那|na4",
+            "我|wo3",
+            "就|jiu4",
+            "歇|xie1",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "hao3 , hao3/na4/wo3/jiu4/xie1/wu3/fen1 zhong1 .",
+          "de": "Gut, gut … dann ruhe ich mich eben fünf Minuten aus.",
+          "lit": "Gut, gut … dann ruhe ich mich fünf Minuten aus."
+        },
+        {
+          "id": "h6-cv20-28",
+          "who": "haoran",
+          "zh": "五分钟可不够。这次歇多久，听医生的。店里有我和小周，您放心。",
+          "words": [
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "可|ke3",
+            "不够|bu2 gou4",
+            "这|zhe4",
+            "次|ci4",
+            "歇|xie1",
+            "多|duo1",
+            "久|jiu3",
+            "听|ting1",
+            "医生|yi1 sheng1",
+            "的|de5",
+            "店|dian4",
+            "里|li3",
+            "有|you3",
+            "我|wo3",
+            "和|he2",
+            "小|xiao3",
+            "周|zhou1",
+            "您|nin2",
+            "放心|fang4 xin1"
+          ],
+          "spoken": "wu3/fen1 zhong1/ke3/bu2 gou4 . zhe4/ci4/xie1/duo1/jiu3 , ting1/yi1 sheng1/de5 . dian4/li5/you2/wo3/he2/xiao3/zhou1 , nin2/fang4 xin1 .",
+          "de": "Fünf Minuten reichen da nicht. Wie lange Sie sich diesmal ausruhen, sagt der Arzt. Um den Laden kümmern Xiao Zhou und ich uns, machen Sie sich keine Sorgen.",
+          "lit": "Fünf Minuten reichen wirklich nicht. Wie lange Sie sich diesmal ausruhen, hört man auf den Arzt. Im Laden gibt es mich und Xiao Zhou, seien Sie beruhigt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie sieht Meister Ma aus, als Lena hereinkommt?",
+          "options": [
+            "Weiß wie Papier.",
+            "Rot im Gesicht.",
+            "Fröhlich und munter."
+          ],
+          "answer": 0,
+          "at": "h6-cv20-02"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv20-04",
+          "gap": 12,
+          "wrong": [
+            "烫|tang4",
+            "严|yan2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv20-06",
+          "at": "h6-cv20-08",
+          "q": {
+            "id": "h6-cv20-q1",
+            "zh": "厨房里的旧空调为什么关着？",
+            "words": [
+              "厨房|chu2 fang2",
+              "里|li3",
+              "的|de5",
+              "旧|jiu4",
+              "空调|kong1 tiao2",
+              "为什么|wei4 shen2 me5",
+              "关|guan1",
+              "着|zhe5"
+            ],
+            "spoken": "chu2 fang2/li5/de5/jiu4/kong1 tiao2/wei4 shen2 me5/guan1/zhe5 ?",
+            "de": "Warum ist die alte Klimaanlage in der Küche aus?"
+          },
+          "options": [
+            {
+              "id": "h6-cv20-q1a",
+              "zh": "马师傅嫌风太冷，吹得腿疼。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "嫌|xian2",
+                "风|feng1",
+                "太|tai4",
+                "冷|leng3",
+                "吹|chui1",
+                "得|de5",
+                "腿|tui3",
+                "疼|teng2"
+              ],
+              "spoken": "ma3/shi1 fu5/xian2/feng1/tai4/leng3 , chui1/de5/tui3/teng2 .",
+              "de": "Meister Ma ist der Luftzug zu kalt, die Beine tun ihm weh."
+            },
+            {
+              "id": "h6-cv20-q1b",
+              "zh": "空调坏了，还没修好。",
+              "words": [
+                "空调|kong1 tiao2",
+                "坏|huai4",
+                "了|le5",
+                "还|hai2",
+                "没|mei2",
+                "修|xiu1",
+                "好|hao3"
+              ],
+              "spoken": "kong1 tiao2/huai4/le5 , hai2/mei2/xiu1/hao3 .",
+              "de": "Die Klimaanlage ist kaputt und noch nicht repariert."
+            },
+            {
+              "id": "h6-cv20-q1c",
+              "zh": "浩然想少用一点儿电。",
+              "words": [
+                "浩然|hao4 ran2",
+                "想|xiang3",
+                "少|shao3",
+                "用|yong4",
+                "一点儿|yi4 dian3 r5",
+                "电|dian4"
+              ],
+              "spoken": "hao4 ran2/xiang2/shao3/yong4/yi4 dian3 r5/dian4 .",
+              "de": "Haoran will Strom sparen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv20-13",
+          "q": {
+            "id": "h6-cv20-q2",
+            "zh": "马师傅为什么不想让浩然包包子？",
+            "words": [
+              "马|ma3",
+              "师傅|shi1 fu5",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "想|xiang3",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "包|bao1",
+              "包子|bao1 zi5"
+            ],
+            "spoken": "ma3/shi1 fu5/wei4 shen2 me5/bu4/xiang3/rang4/hao4 ran2/bao1/bao1 zi5 ?",
+            "de": "Warum will Meister Ma Haoran nicht falten lassen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv20-q2a",
+              "zh": "浩然包的包子不好看，连小周都嫌难看。",
+              "words": [
+                "浩然|hao4 ran2",
+                "包|bao1",
+                "的|de5",
+                "包子|bao1 zi5",
+                "不|bu4",
+                "好看|hao3 kan4",
+                "连|lian2",
+                "小|xiao3",
+                "周|zhou1",
+                "都|dou1",
+                "嫌|xian2",
+                "难看|nan2 kan4"
+              ],
+              "spoken": "hao4 ran2/bao1/de5/bao1 zi5/bu4/hao3 kan4 , lian2/xiao3/zhou1/dou1/xian2/nan2 kan4 .",
+              "de": "Haorans Baozi sind nicht hübsch, sogar Xiao Zhou findet sie hässlich."
+            },
+            {
+              "id": "h6-cv20-q2b",
+              "zh": "浩然要去买菜。",
+              "words": [
+                "浩然|hao4 ran2",
+                "要|yao4",
+                "去|qu4",
+                "买|mai3",
+                "菜|cai4"
+              ],
+              "spoken": "hao4 ran2/yao4/qu4/mai3/cai4 .",
+              "de": "Haoran muss einkaufen gehen."
+            },
+            {
+              "id": "h6-cv20-q2c",
+              "zh": "浩然的手太烫了。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "手|shou3",
+                "太|tai4",
+                "烫|tang4",
+                "了|le5"
+              ],
+              "spoken": "hao4 ran2/de5/shou3/tai4/tang4/le5 .",
+              "de": "Haorans Hände sind zu heiß."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv20-14"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv20-15",
+          "at": "h6-cv20-16",
+          "q": {
+            "id": "h6-cv20-q3",
+            "zh": "马师傅说他年轻的时候怎么样？",
+            "words": [
+              "马|ma3",
+              "师傅|shi1 fu5",
+              "说|shuo1",
+              "他|ta1",
+              "年轻|nian2 qing1",
+              "的|de5",
+              "时候|shi2 hou5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "ma3/shi1 fu5/shuo1/ta1/nian2 qing1/de5/shi2 hou5/zen3 me5 yang4 ?",
+            "de": "Was erzählt Meister Ma von seiner Jugend?"
+          },
+          "options": [
+            {
+              "id": "h6-cv20-q3a",
+              "zh": "厨房里没有空调，他也过来了。",
+              "words": [
+                "厨房|chu2 fang2",
+                "里|li3",
+                "没有|mei2 you3",
+                "空调|kong1 tiao2",
+                "他|ta1",
+                "也|ye3",
+                "过来|guo4 lai2",
+                "了|le5"
+              ],
+              "spoken": "chu2 fang2/li5/mei2 you3/kong1 tiao2 , ta1/ye3/guo4 lai5/le5 .",
+              "de": "In der Küche gab es keine Klimaanlage, und er hat es trotzdem überstanden."
+            },
+            {
+              "id": "h6-cv20-q3b",
+              "zh": "他每天只包一个小时包子。",
+              "words": [
+                "他|ta1",
+                "每|mei3",
+                "天|tian1",
+                "只|zhi3",
+                "包|bao1",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/mei3/tian1/zhi3/bao1/yi2/ge5/xiao3 shi2/bao1 zi5 .",
+              "de": "Er hat jeden Tag nur eine Stunde Baozi gefaltet."
+            },
+            {
+              "id": "h6-cv20-q3c",
+              "zh": "他在医院当过医生。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "医院|yi1 yuan4",
+                "当|dang1",
+                "过|guo5",
+                "医生|yi1 sheng1"
+              ],
+              "spoken": "ta1/zai4/yi1 yuan4/dang1/guo5/yi1 sheng1 .",
+              "de": "Er war Arzt im Krankenhaus."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll Xiao Zhou holen?",
+          "options": [
+            "Eis aus dem Kühlschrank.",
+            "Eine Schale heiße Suppe.",
+            "Ein Taxi."
+          ],
+          "answer": 0,
+          "at": "h6-cv20-19"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv20-22",
+          "at": "h6-cv20-23",
+          "q": {
+            "id": "h6-cv20-q4",
+            "zh": "保罗让他们怎么做？",
+            "words": [
+              "保罗|bao3 luo2",
+              "让|rang4",
+              "他们|ta1 men5",
+              "怎么|zen3 me5",
+              "做|zuo4"
+            ],
+            "spoken": "bao3 luo2/rang4/ta1 men5/zen3 me5/zuo4 ?",
+            "de": "Was sollen sie laut Paul tun?"
+          },
+          "options": [
+            {
+              "id": "h6-cv20-q4a",
+              "zh": "先用冰让马师傅凉快下来，马上送医院。",
+              "words": [
+                "先|xian1",
+                "用|yong4",
+                "冰|bing1",
+                "让|rang4",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "凉快|liang2 kuai5",
+                "下来|xia4 lai2",
+                "马上|ma3 shang4",
+                "送|song4",
+                "医院|yi1 yuan4"
+              ],
+              "spoken": "xian1/yong4/bing1/rang4/ma3/shi1 fu5/liang2 kuai5/xia4 lai5 , ma3 shang4/song4/yi1 yuan4 .",
+              "de": "Meister Ma erst mit Eis abkühlen und sofort ins Krankenhaus bringen."
+            },
+            {
+              "id": "h6-cv20-q4b",
+              "zh": "让马师傅回家好好睡觉。",
+              "words": [
+                "让|rang4",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "回|hui2",
+                "家|jia1",
+                "好好|hao3 hao3",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "rang4/ma3/shi1 fu5/hui2/jia1/hao2 hao3/shui4 jiao4 .",
+              "de": "Meister Ma nach Hause schicken, damit er sich ausschläft."
+            },
+            {
+              "id": "h6-cv20-q4c",
+              "zh": "让马师傅多吃几个包子。",
+              "words": [
+                "让|rang4",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "多|duo1",
+                "吃|chi1",
+                "几|ji3",
+                "个|ge4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "rang4/ma3/shi1 fu5/duo1/chi1/ji3/ge5/bao1 zi5 .",
+              "de": "Meister Ma ein paar Baozi mehr essen lassen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv20-03",
+            "h6-cv20-11",
+            "h6-cv20-26"
+          ]
+        },
+        {
+          "q": "Wie lange will Meister Ma sich am Ende ausruhen?",
+          "options": [
+            "Fünf Minuten.",
+            "Zwei Tage.",
+            "Bis zum Abend."
+          ],
+          "answer": 0,
+          "at": "h6-cv20-27"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "疲劳|pi2 lao2",
+            "中暑|zhong4 shu3",
+            "嫌|xian2",
+            "借助|jie4 zhu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

@@ -725,6 +725,27 @@
         "首先|shou3 xian1",
         "先生|xian1 sheng5"
       ]
+    },
+    "发电|fa1 dian4": {
+      "wrong": [
+        "发现|fa1 xian4",
+        "电视|dian4 shi4",
+        "发烧|fa1 shao1"
+      ]
+    },
+    "湿度|shi1 du4": {
+      "wrong": [
+        "温度|wen1 du4",
+        "速度|su4 du4",
+        "程度|cheng2 du4"
+      ]
+    },
+    "电源|dian4 yuan2": {
+      "wrong": [
+        "电脑|dian4 nao3",
+        "来源|lai2 yuan2",
+        "电梯|dian4 ti1"
+      ]
     }
   }
 }

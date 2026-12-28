@@ -8,7 +8,7 @@
     ["木", "艹", "⺮", "禾"],
     ["亻", "女"],
     ["口", "讠"],
-    ["冫", "氵"],
+    ["冫", "氵", "雨"],
     ["扌", "攵", "殳"],
     ["衤", "巾"],
     ["心", "忄"]
@@ -41,7 +41,7 @@
     },
     {
       "part": "土",
-      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺", "教", "胜", "社", "到"],
+      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺", "教", "胜", "社", "到", "雷"],
       "noMeaning": ["走", "去"]
     },
     {
@@ -109,13 +109,14 @@
     {
       "part": "田",
       "note": "In 男 „Mann“ steht 田 „Feld“ über 力 (lì) „Kraft“: wer auf dem Feld arbeitet. In 鱼 „Fisch“ ist es nur die Form.",
-      "noMeaning": ["鱼"]
+      "noMeaning": ["鱼"],
+      "alsoIn": ["雷"]
     },
     {
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神", "别", "源", "种", "瞧", "晕", "晚"],
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神", "别", "源", "种", "瞧", "晕", "晚", "雷"],
       "noMeaning": ["四"]
     },
     {
@@ -132,7 +133,7 @@
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的", "肠", "意", "神", "管", "源", "瞧"],
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的", "肠", "意", "神", "管", "源", "瞧", "雷"],
       "noMeaning": ["得", "踢", "错"]
     },
     {
@@ -146,7 +147,8 @@
     },
     {
       "part": "巾",
-      "note": "In 帮 „helfen“ steht 巾 (jīn) „Tuch“ unten, 邦 (bāng) oben gibt den Klang an."
+      "note": "In 帮 „helfen“ steht 巾 (jīn) „Tuch“ unten, 邦 (bāng) oben gibt den Klang an.",
+      "alsoIn": ["雷"]
     },
     {
       "part": "走",
@@ -313,6 +315,11 @@
       "place": "rechts",
       "note": "Als Zeichen heißt 马 (mǎ) „Pferd“; gezeichnet war ein Pferd mit Mähne und Beinen. In 妈 (mā) und 吗 (ma) gibt 马 nur den Klang.",
       "noMeaning": ["吗", "妈"]
+    },
+    {
+      "part": "雨",
+      "place": "oben",
+      "note": "Als Zeichen heißt 雨 (yǔ) „Regen“. Oben im Zeichen wird es flach, oft bei Wetter: 雷 (léi) „Donner“, 雪 (xuě) „Schnee“."
     }
   ]
 }

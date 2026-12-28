@@ -1985,6 +1985,97 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g389",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die heißesten Wochen des Sommers (三伏天)",
+      "summary": "Die heißeste Zeit des Jahres heißt 三伏天 (sānfútiān), die „drei Fu“. Sie beginnt einige Wochen nach der Sommersonnenwende 夏至 (xiàzhì) und endet erst nach dem Herbstanfang 立秋 (lìqiū). Ein altes Sprichwort sagt: 冷在三九，热在三伏 (lěng zài sānjiǔ rè zài sānfú) „Am kältesten in den drei Neunern, am heißesten in den drei Fu.“",
+      "explain": [
+        "Wann sie beginnt, rechnet man nach dem alten Kalender der zehn Himmelsstämme: Jeder zehnte Tag ist ein 庚 (gēng)-Tag. Der erste Abschnitt, 初伏 (chūfú), beginnt am dritten Geng-Tag nach der Sommersonnenwende, so sagt es die alte Regel 夏至三庚便数伏 (xiàzhì sān gēng biàn shǔ fú). Darum fällt der Anfang jedes Jahr auf ein anderes Datum, meist Mitte Juli. Der letzte Abschnitt beginnt am ersten Geng-Tag nach dem Herbstanfang. Der erste und der letzte dauern je zehn Tage, der mittlere zehn oder zwanzig: Die Hundstage dauern also 30 oder 40 Tage.",
+        "Im Norden Chinas, wo viel Weizen wächst, sagt man: 头伏饺子二伏面 (tóufú jiǎozi èrfú miàn), im ersten Abschnitt isst man Jiaozi, im zweiten Nudeln. Für den Tag, an dem die Hundstage beginnen, sagt man 入伏 (rùfú)."
+      ],
+      "patterns": [
+        {
+          "form": "三伏天 (sānfútiān)",
+          "de": "die Hundstage, die heißesten Wochen des Sommers"
+        },
+        {
+          "form": "入伏 (rùfú)",
+          "de": "die Hundstage beginnen"
+        },
+        {
+          "form": "头伏饺子二伏面 (tóufú jiǎozi èrfú miàn)",
+          "de": "im ersten Abschnitt Jiaozi, im zweiten Nudeln"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g381",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 442",
+      "title": "Ausgerechnet jetzt: 早不 …，晚不 …",
+      "summary": "早不 X，晚不 X (zǎo bù X, wǎn bù X) klagt darüber, dass etwas genau im ungünstigsten Moment passiert: „Nicht früher und nicht später, sondern ausgerechnet jetzt.“ Danach sagt man, wann es geschah, oft mit 正 (zhèng) oder 刚 (gāng). 早不停电，晚不停电，我正要发邮件，电就停了。 Ausgerechnet als ich die Mail schicken wollte, fiel der Strom aus.",
+      "explain": [
+        "In beide Hälften kommt dasselbe Verb, meist kurz und mit 不 verneint: 早不来，晚不来 (zǎo bù lái, wǎn bù lái), 早不下，晚不下. Die Wendung ist umgangssprachlich und klingt leicht genervt oder komisch.",
+        "Mit 也 (yě) klingt es noch stärker: 早也不下雨，晚也不下雨，比赛一开始就下起来了。 Den ganzen Tag regnete es nicht, aber kaum begann das Spiel, ging es los."
+      ],
+      "patterns": [
+        {
+          "form": "早不 + Verb，晚不 + Verb，(正 / 刚) …",
+          "de": "ausgerechnet dann, als …"
+        },
+        {
+          "form": "早也不 + Verb，晚也不 + Verb",
+          "de": "ebenso, noch stärker"
+        }
+      ],
+      "examples": [
+        "h6-l95-s20",
+        "h6-l95-s21"
+      ],
+      "pitfalls": [
+        "Beide Hälften brauchen dasselbe Verb: nicht 早不停，晚不来. Und die Wendung passt nur zu etwas Ungelegenem; über etwas Erfreuliches zur rechten Zeit sagt man 正好 (zhènghǎo) „gerade richtig“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g380",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 449",
+      "title": "Durch und durch: 透了",
+      "summary": "透 (tòu) heißt „durchdringen“. Hinter einem Verb oder Adjektiv mit 了 (le) sagt es „durch und durch, völlig“: 衣服湿透了 (yīfu shī tòu le) „die Kleidung ist völlig durchnässt“, 我累透了 „ich bin todmüde“.",
+      "explain": [
+        "Nach Verben wie 淋 (lín) und 湿 (shī) ist es wörtlich gemeint: Das Wasser ist ganz durchgegangen. 大雨把他的衣服淋透了。 Der Regen hat ihn bis auf die Haut durchnässt.",
+        "Nach Gefühlen und Urteilen verstärkt 透了 fast immer etwas Unangenehmes: 累透了 „völlig erschöpft“, 糟糕透了 (zāogāo tòu le) „ganz furchtbar“, 坏透了 „durch und durch schlecht“, 恨透了 (hèn tòu le) „abgrundtief hassen“."
+      ],
+      "patterns": [
+        {
+          "form": "Verb / Adjektiv + 透 + 了",
+          "de": "durch und durch, völlig"
+        }
+      ],
+      "examples": [
+        "h6-l96-s29",
+        "h6-l96-s30",
+        "h6-l96-s31"
+      ],
+      "pitfalls": [
+        "Das 了 gehört dazu: 衣服湿透了, nicht nur 衣服湿透. Über etwas Schönes sagt man meist nicht 透了: statt 高兴透了 lieber 高兴极了 (gāoxìng jí le)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
