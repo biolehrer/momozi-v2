@@ -2837,6 +2837,1234 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-cv03",
+      "title": "Was sage ich deinem Vater?",
+      "scene": "Im Nachtzug nach Harbin kann Haoran nicht schlafen: Morgen trifft er Xiaoyus Eltern.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv03-01",
+          "who": "xinyi",
+          "zh": "太好了，我们四个人的床正好在一起，今天晚上可以好好聊天了。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我们|wo3 men5",
+            "四|si4",
+            "个人|ge4 ren2",
+            "的|de5",
+            "床|chuang2",
+            "正好|zheng4 hao3",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "可以|ke3 yi3",
+            "好好|hao3 hao3",
+            "聊|liao2",
+            "天|tian1",
+            "了|le5"
+          ],
+          "spoken": "tai4/hao3/le5 , wo3 men5/si4/ge4 ren2/de5/chuang2/zheng4 hao3/zai4/yi4 qi3 , jin1 tian1/wan3 shang5/ke2 yi2/hao2 hao3/liao2/tian1/le5 .",
+          "de": "Super, unsere vier Betten sind direkt nebeneinander, heute Abend können wir ausgiebig quatschen.",
+          "lit": "Toll, die Betten von uns vier sind genau beieinander, heute Abend können wir gut plaudern."
+        },
+        {
+          "id": "h6-cv03-02",
+          "who": "haoran",
+          "zh": "你们聊吧，我现在什么也不想说。",
+          "words": [
+            "你们|ni3 men5",
+            "聊|liao2",
+            "吧|ba5",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "什么|shen2 me5",
+            "也|ye3",
+            "不|bu4",
+            "想|xiang3",
+            "说|shuo1"
+          ],
+          "spoken": "ni3 men5/liao2/ba5 , wo3/xian4 zai4/shen2 me5/ye3/bu4/xiang3/shuo1 .",
+          "de": "Redet ihr nur, mir ist gerade gar nicht nach Reden.",
+          "lit": "Plaudert ihr, ich will jetzt nichts sagen."
+        },
+        {
+          "id": "h6-cv03-03",
+          "who": "lena",
+          "zh": "浩然，你怎么了？是不是晕车了？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "了|le5",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "晕车|yun4 che1",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2 , ni2/zen3 me5/le5 ? shi4/bu5/shi4/yun4 che1/le5 ?",
+          "de": "Haoran, was ist los? Ist dir schlecht von der Fahrt?",
+          "lit": "Haoran, was hast du? Bist du reisekrank geworden?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你今天怎么这么高兴？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "怎么|zen3 me5",
+                  "这么|zhe4 me5",
+                  "高兴|gao1 xing4"
+                ],
+                "spoken": "hao4 ran2 , ni3/jin1 tian1/zen3 me5/zhe4 me5/gao1 xing4 ?",
+                "de": "Haoran, warum bist du heute so fröhlich?",
+                "why": "Haoran sagt gerade, dass er nicht reden mag; fröhlich ist er nicht."
+              },
+              {
+                "zh": "浩然，我们下一站要倒车，快起来！",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "我们|wo3 men5",
+                  "下|xia4",
+                  "一|yi1",
+                  "站|zhan4",
+                  "要|yao4",
+                  "倒车|dao3 che1",
+                  "快|kuai4",
+                  "起来|qi3 lai2"
+                ],
+                "spoken": "hao4 ran2 , wo3 men5/xia4/yi2/zhan4/yao4/dao3 che1 , kuai4/qi3 lai5 !",
+                "de": "Haoran, an der nächsten Station müssen wir umsteigen, steh auf!",
+                "why": "Der Zug fährt ohne Umsteigen bis Harbin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv03-04",
+          "who": "xiaoyu",
+          "zh": "他不是晕车，是紧张。明天早上他就要见我爸爸妈妈了。",
+          "words": [
+            "他|ta1",
+            "不|bu4",
+            "是|shi4",
+            "晕车|yun4 che1",
+            "是|shi4",
+            "紧张|jin3 zhang1",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "他|ta1",
+            "就|jiu4",
+            "要|yao4",
+            "见|jian4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "了|le5"
+          ],
+          "spoken": "ta1/bu2/shi4/yun4 che1 , shi4/jin3 zhang1 . ming2 tian1/zao3 shang5/ta1/jiu4/yao4/jian4/wo3/ba4 ba5/ma1 ma5/le5 .",
+          "de": "Ihm ist nicht schlecht, er ist nervös. Morgen früh lernt er meine Eltern kennen.",
+          "lit": "Er ist nicht reisekrank, er ist nervös. Morgen früh trifft er meinen Vater und meine Mutter."
+        },
+        {
+          "id": "h6-cv03-05",
+          "who": "haoran",
+          "zh": "对，我紧张得睡不着。见了你爸爸，我先说什么呢？",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "紧张|jin3 zhang1",
+            "得|de5",
+            "睡|shui4",
+            "不|bu4",
+            "着|zhao2",
+            "见|jian4",
+            "了|le5",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "我|wo3",
+            "先|xian1",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "呢|ne5"
+          ],
+          "spoken": "dui4 , wo2/jin3 zhang1/de5/shui4/bu4/zhao2 . jian4/le5/ni3/ba4 ba5 , wo3/xian1/shuo1/shen2 me5/ne5 ?",
+          "de": "Genau, ich bin so nervös, dass ich nicht schlafen kann. Was sage ich als Erstes, wenn ich deinen Vater sehe?",
+          "lit": "Ja, ich bin so nervös, dass ich nicht einschlafen kann. Wenn ich deinen Vater sehe, was sage ich zuerst?"
+        },
+        {
+          "id": "h6-cv03-06",
+          "who": "lena",
+          "zh": "见了面，先说一声叔叔好就行了，别想太多。",
+          "words": [
+            "见|jian4",
+            "了|le5",
+            "面|mian4",
+            "先|xian1",
+            "说|shuo1",
+            "一|yi1",
+            "声|sheng1",
+            "叔叔|shu1 shu5",
+            "好|hao3",
+            "就|jiu4",
+            "行|xing2",
+            "了|le5",
+            "别|bie2",
+            "想|xiang3",
+            "太|tai4",
+            "多|duo1"
+          ],
+          "spoken": "jian4/le5/mian4 , xian1/shuo1/yi4/sheng1/shu1 shu5/hao3/jiu4/xing2/le5 , bie2/xiang3/tai4/duo1 .",
+          "de": "Begrüß ihn einfach höflich, mach dir nicht so viele Gedanken.",
+          "lit": "Wenn ihr euch seht, zuerst einmal „Guten Tag, Onkel“ sagen, dann ist es gut, denk nicht zu viel.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "先告诉叔叔，你一个月能挣多少钱。",
+                "words": [
+                  "先|xian1",
+                  "告诉|gao4 su5",
+                  "叔叔|shu1 shu5",
+                  "你|ni3",
+                  "一|yi1",
+                  "个|ge4",
+                  "月|yue4",
+                  "能|neng2",
+                  "挣|zheng4",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "xian1/gao4 su5/shu1 shu5 , ni3/yi2/ge5/yue4/neng2/zheng4/duo1 shao5/qian2 .",
+                "de": "Erzähl ihm als Erstes, wie viel du im Monat verdienst.",
+                "why": "Damit fängt man ein erstes Treffen nicht an."
+              },
+              {
+                "zh": "什么也别说，等叔叔先问你。",
+                "words": [
+                  "什么|shen2 me5",
+                  "也|ye3",
+                  "别|bie2",
+                  "说|shuo1",
+                  "等|deng3",
+                  "叔叔|shu1 shu5",
+                  "先|xian1",
+                  "问|wen4",
+                  "你|ni3"
+                ],
+                "spoken": "shen2 me5/ye3/bie2/shuo1 , deng3/shu1 shu5/xian1/wen4/ni3 .",
+                "de": "Sag gar nichts und warte, bis er dich etwas fragt.",
+                "why": "Schweigen macht Haoran nur noch nervöser; grüßen ist einfacher."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv03-07",
+          "who": "xinyi",
+          "zh": "你给叔叔阿姨带礼物了吗？",
+          "words": [
+            "你|ni3",
+            "给|gei3",
+            "叔叔|shu1 shu5",
+            "阿姨|a1 yi2",
+            "带|dai4",
+            "礼物|li3 wu4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "ni2/gei3/shu1 shu5/a1 yi2/dai4/li3 wu4/le5/ma5 ?",
+          "de": "Hast du ein Geschenk für Xiaoyus Eltern dabei?",
+          "lit": "Hast du dem Onkel und der Tante Geschenke mitgebracht?"
+        },
+        {
+          "id": "h6-cv03-08",
+          "who": "haoran",
+          "zh": "带了，两瓶酒，还有我们店的包子，都是今天早上刚做的。",
+          "words": [
+            "带|dai4",
+            "了|le5",
+            "两|liang3",
+            "瓶|ping2",
+            "酒|jiu3",
+            "还|hai2",
+            "有|you3",
+            "我们|wo3 men5",
+            "店|dian4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "都|dou1",
+            "是|shi4",
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "刚|gang1",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "dai4/le5 , liang3/ping2/jiu3 , hai2/you2/wo3 men5/dian4/de5/bao1 zi5 , dou1/shi4/jin1 tian1/zao3 shang5/gang1/zuo4/de5 .",
+          "de": "Ja, zwei Flaschen Schnaps und Baozi aus unserem Laden, heute Morgen frisch gemacht.",
+          "lit": "Ja, zwei Flaschen Alkohol und außerdem Baozi aus unserem Laden, alle heute Morgen gerade gemacht."
+        },
+        {
+          "id": "h6-cv03-09",
+          "who": "lena",
+          "zh": "包子是你们自己做的，叔叔阿姨一定会喜欢。",
+          "words": [
+            "包子|bao1 zi5",
+            "是|shi4",
+            "你们|ni3 men5",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "的|de5",
+            "叔叔|shu1 shu5",
+            "阿姨|a1 yi2",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "bao1 zi5/shi4/ni3 men5/zi4 ji3/zuo4/de5 , shu1 shu5/a1 yi2/yi2 ding4/hui4/xi3 huan5 .",
+          "de": "Die Baozi habt ihr selbst gemacht, die werden ihnen bestimmt schmecken.",
+          "lit": "Die Baozi habt ihr selbst gemacht, Onkel und Tante werden sie bestimmt mögen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "包子太普通了，你应该带一个大蛋糕。",
+                "words": [
+                  "包子|bao1 zi5",
+                  "太|tai4",
+                  "普通|pu3 tong1",
+                  "了|le5",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "带|dai4",
+                  "一|yi1",
+                  "个|ge4",
+                  "大|da4",
+                  "蛋糕|dan4 gao1"
+                ],
+                "spoken": "bao1 zi5/tai4/pu3 tong1/le5 , ni3/ying1 gai1/dai4/yi2/ge5/da4/dan4 gao1 .",
+                "de": "Baozi sind zu gewöhnlich, du hättest eine große Torte mitbringen sollen.",
+                "why": "Lena will Haoran Mut machen, nicht noch mehr Sorgen."
+              },
+              {
+                "zh": "酒你今天晚上在火车上喝了吧。",
+                "words": [
+                  "酒|jiu3",
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "晚上|wan3 shang5",
+                  "在|zai4",
+                  "火车|huo3 che1",
+                  "上|shang4",
+                  "喝|he1",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "jiu2/ni3/jin1 tian1/wan3 shang5/zai4/huo3 che1/shang5/he1/le5/ba5 .",
+                "de": "Den Schnaps trink doch heute Abend im Zug.",
+                "why": "Der Schnaps ist ein Geschenk für Xiaoyus Eltern."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv03-10",
+          "who": "haoran",
+          "zh": "可是我最怕的是聊天。叔叔开了三十五年火车，我对火车什么都不懂。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "最|zui4",
+            "怕|pa4",
+            "的|de5",
+            "是|shi4",
+            "聊|liao2",
+            "天|tian1",
+            "叔叔|shu1 shu5",
+            "开|kai1",
+            "了|le5",
+            "三|san1",
+            "十|shi2",
+            "五|wu3",
+            "年|nian2",
+            "火车|huo3 che1",
+            "我|wo3",
+            "对|dui4",
+            "火车|huo3 che1",
+            "什么|shen2 me5",
+            "都|dou1",
+            "不|bu4",
+            "懂|dong3"
+          ],
+          "spoken": "ke3 shi4/wo3/zui4/pa4/de5/shi4/liao2/tian1 . shu1 shu5/kai1/le5/san1/shi2/wu3/nian2/huo3 che1 , wo3/dui4/huo3 che1/shen2 me5/dou1/bu4/dong3 .",
+          "de": "Aber am meisten Angst habe ich vor dem Gespräch. Dein Vater ist fünfunddreißig Jahre Züge gefahren, und ich habe von Zügen keine Ahnung.",
+          "lit": "Aber was ich am meisten fürchte, ist das Plaudern. Der Onkel ist fünfunddreißig Jahre Zug gefahren, ich verstehe von Zügen gar nichts."
+        },
+        {
+          "id": "h6-cv03-11",
+          "who": "xiaoyu",
+          "zh": "你放心，我爸爸最爱说的就是火车。你只要问一个问题，他就能讲一个晚上。",
+          "words": [
+            "你|ni3",
+            "放心|fang4 xin1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "最|zui4",
+            "爱|ai4",
+            "说|shuo1",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "火车|huo3 che1",
+            "你|ni3",
+            "只要|zhi3 yao4",
+            "问|wen4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "他|ta1",
+            "就|jiu4",
+            "能|neng2",
+            "讲|jiang3",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5"
+          ],
+          "spoken": "ni3/fang4 xin1 , wo3/ba4 ba5/zui4/ai4/shuo1/de5/jiu4 shi4/huo3 che1 . ni2/zhi3 yao4/wen4/yi2/ge5/wen4 ti2 , ta1/jiu4/neng2/jiang3/yi2/ge5/wan3 shang5 .",
+          "de": "Keine Sorge, über nichts redet mein Vater lieber als über Züge. Du musst nur eine Frage stellen, dann erzählt er den ganzen Abend.",
+          "lit": "Sei beruhigt, was mein Vater am liebsten sagt, sind Züge. Du musst nur eine Frage stellen, dann kann er einen Abend lang erzählen."
+        },
+        {
+          "id": "h6-cv03-12",
+          "who": "lena",
+          "zh": "那你可以问问叔叔，以前坐火车去哈尔滨要多长时间。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "问问|wen4 wen5",
+            "叔叔|shu1 shu5",
+            "以前|yi3 qian2",
+            "坐|zuo4",
+            "火车|huo3 che1",
+            "去|qu4",
+            "哈尔滨|ha1 er3 bin1",
+            "要|yao4",
+            "多|duo1",
+            "长|chang2",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "na4/ni2/ke2 yi3/wen4 wen5/shu1 shu5 , yi3 qian2/zuo4/huo3 che1/qu4/ha1 er3 bin1/yao4/duo1/chang2/shi2 jian1 .",
+          "de": "Dann frag ihn doch, wie lange man früher mit dem Zug nach Harbin gebraucht hat.",
+          "lit": "Dann kannst du den Onkel fragen, wie lange man früher mit dem Zug nach Harbin brauchte.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你最好别提火车，跟叔叔聊包子吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "最好|zui4 hao3",
+                  "别|bie2",
+                  "提|ti2",
+                  "火车|huo3 che1",
+                  "跟|gen1",
+                  "叔叔|shu1 shu5",
+                  "聊|liao2",
+                  "包子|bao1 zi5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/zui4 hao3/bie2/ti2/huo3 che1 , gen1/shu1 shu5/liao2/bao1 zi5/ba5 .",
+                "de": "Dann sprich lieber nicht über Züge, sondern über Baozi.",
+                "why": "Xiaoyu sagt gerade, dass ihr Vater am liebsten über Züge redet."
+              },
+              {
+                "zh": "那你就说你最喜欢坐飞机。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "说|shuo1",
+                  "你|ni3",
+                  "最|zui4",
+                  "喜欢|xi3 huan5",
+                  "坐|zuo4",
+                  "飞机|fei1 ji1"
+                ],
+                "spoken": "na4/ni3/jiu4/shuo1/ni3/zui4/xi3 huan5/zuo4/fei1 ji1 .",
+                "de": "Dann sag einfach, dass du am liebsten fliegst.",
+                "why": "Das wäre kein guter Anfang bei einem Lokführer."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv03-13",
+          "who": "xiaoyu",
+          "zh": "好主意！以前从北京到哈尔滨，要坐十几个小时。这段路，我爸爸开过很多次。",
+          "words": [
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "以前|yi3 qian2",
+            "从|cong2",
+            "北京|bei3 jing1",
+            "到|dao4",
+            "哈尔滨|ha1 er3 bin1",
+            "要|yao4",
+            "坐|zuo4",
+            "十|shi2",
+            "几|ji3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "这|zhe4",
+            "段|duan4",
+            "路|lu4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "开|kai1",
+            "过|guo5",
+            "很|hen3",
+            "多|duo1",
+            "次|ci4"
+          ],
+          "spoken": "hao2/zhu3 yi5 ! yi3 qian2/cong2/bei3 jing1/dao4/ha1 er3 bin1 , yao4/zuo4/shi2/ji3/ge5/xiao3 shi2 . zhe4/duan4/lu4 , wo3/ba4 ba5/kai1/guo5/hen3/duo1/ci4 .",
+          "de": "Gute Idee! Früher brauchte man von Peking nach Harbin über zehn Stunden. Genau diese Strecke ist mein Vater oft gefahren.",
+          "lit": "Gute Idee! Früher musste man von Peking nach Harbin zehn und einige Stunden fahren. Diese Strecke ist mein Vater viele Male gefahren."
+        },
+        {
+          "id": "h6-cv03-14",
+          "who": "haoran",
+          "zh": "现在坐高铁不到五个小时，我们为什么还坐夜间列车？",
+          "words": [
+            "现在|xian4 zai4",
+            "坐|zuo4",
+            "高铁|gao1 tie3",
+            "不|bu4",
+            "到|dao4",
+            "五|wu3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "我们|wo3 men5",
+            "为什么|wei4 shen2 me5",
+            "还|hai2",
+            "坐|zuo4",
+            "夜间|ye4 jian1",
+            "列车|lie4 che1"
+          ],
+          "spoken": "xian4 zai4/zuo4/gao1 tie3/bu2/dao4/wu3/ge5/xiao3 shi2 , wo3 men5/wei4 shen2 me5/hai2/zuo4/ye4 jian1/lie4 che1 ?",
+          "de": "Heute braucht der Schnellzug keine fünf Stunden. Warum fahren wir eigentlich mit dem Nachtzug?",
+          "lit": "Jetzt mit dem Hochgeschwindigkeitszug sind es keine fünf Stunden, warum fahren wir noch mit dem Nachtzug?"
+        },
+        {
+          "id": "h6-cv03-15",
+          "who": "xinyi",
+          "zh": "是我想坐的！在列车上睡一夜，第二天早上醒了就到了，多有意思！",
+          "words": [
+            "是|shi4",
+            "我|wo3",
+            "想|xiang3",
+            "坐|zuo4",
+            "的|de5",
+            "在|zai4",
+            "列车|lie4 che1",
+            "上|shang4",
+            "睡|shui4",
+            "一|yi1",
+            "夜|ye4",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "醒|xing3",
+            "了|le5",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5",
+            "多|duo1",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "shi4/wo2/xiang3/zuo4/de5 ! zai4/lie4 che1/shang5/shui4/yi2/ye4 , di4/er4/tian1/zao3 shang5/xing3/le5/jiu4/dao4/le5 , duo1/you3 yi4 si5 !",
+          "de": "Das war mein Wunsch! Im Zug eine Nacht schlafen und am nächsten Morgen beim Aufwachen schon da sein, wie schön ist das denn!",
+          "lit": "Ich wollte damit fahren! Eine Nacht im Zug schlafen, am nächsten Morgen aufwachen und schon da sein, wie interessant!"
+        },
+        {
+          "id": "h6-cv03-16",
+          "who": "lena",
+          "zh": "而且还能省一晚的住宿费呢。",
+          "words": [
+            "而且|er2 qie3",
+            "还|hai2",
+            "能|neng2",
+            "省|sheng3",
+            "一|yi1",
+            "晚|wan3",
+            "的|de5",
+            "住宿|zhu4 su4",
+            "费|fei4",
+            "呢|ne5"
+          ],
+          "spoken": "er2 qie3/hai2/neng2/sheng3/yi4/wan3/de5/zhu4 su4/fei4/ne5 .",
+          "de": "Und außerdem spart man eine Übernachtung.",
+          "lit": "Und außerdem kann man noch die Übernachtungskosten für eine Nacht sparen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "而且夜间列车比高铁快多了。",
+                "words": [
+                  "而且|er2 qie3",
+                  "夜间|ye4 jian1",
+                  "列车|lie4 che1",
+                  "比|bi3",
+                  "高铁|gao1 tie3",
+                  "快|kuai4",
+                  "多|duo1",
+                  "了|le5"
+                ],
+                "spoken": "er2 qie3/ye4 jian1/lie4 che1/bi3/gao1 tie3/kuai4/duo1/le5 .",
+                "de": "Und außerdem ist der Nachtzug viel schneller als der Schnellzug.",
+                "why": "Der Nachtzug braucht eine ganze Nacht, der Schnellzug keine fünf Stunden."
+              },
+              {
+                "zh": "而且我们明天还要坐飞机回北京。",
+                "words": [
+                  "而且|er2 qie3",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "还|hai2",
+                  "要|yao4",
+                  "坐|zuo4",
+                  "飞机|fei1 ji1",
+                  "回|hui2",
+                  "北京|bei3 jing1"
+                ],
+                "spoken": "er2 qie2/wo3 men5/ming2 tian1/hai2/yao4/zuo4/fei1 ji1/hui2/bei3 jing1 .",
+                "de": "Und außerdem fliegen wir morgen schon wieder nach Peking zurück.",
+                "why": "Sie bleiben bis Donnerstag in Harbin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv03-17",
+          "who": "haoran",
+          "zh": "还有一个问题：叔叔喝酒吗？要是他让我喝，我喝不喝？",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "叔叔|shu1 shu5",
+            "喝|he1",
+            "酒|jiu3",
+            "吗|ma5",
+            "要是|yao4 shi5",
+            "他|ta1",
+            "让|rang4",
+            "我|wo3",
+            "喝|he1",
+            "我|wo3",
+            "喝|he1",
+            "不|bu4",
+            "喝|he1"
+          ],
+          "spoken": "hai2/you3/yi2/ge5/wen4 ti2 : shu1 shu5/he1/jiu3/ma5 ? yao4 shi5/ta1/rang4/wo3/he1 , wo3/he1/bu5/he1 ?",
+          "de": "Noch eine Frage: Trinkt dein Vater? Wenn er mir etwas anbietet, trinke ich dann mit?",
+          "lit": "Es gibt noch eine Frage: Trinkt der Onkel Alkohol? Wenn er mich trinken lässt, trinke ich oder nicht?"
+        },
+        {
+          "id": "h6-cv03-18",
+          "who": "xiaoyu",
+          "zh": "他喝一点儿，可是我妈妈不让他多喝。你也别喝多了就行。",
+          "words": [
+            "他|ta1",
+            "喝|he1",
+            "一点儿|yi4 dian3 r5",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "不|bu4",
+            "让|rang4",
+            "他|ta1",
+            "多|duo1",
+            "喝|he1",
+            "你|ni3",
+            "也|ye3",
+            "别|bie2",
+            "喝|he1",
+            "多|duo1",
+            "了|le5",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "ta1/he1/yi4 dian3 r5 , ke3 shi4/wo3/ma1 ma5/bu2/rang4/ta1/duo1/he1 . ni2/ye3/bie2/he1/duo1/le5/jiu4/xing2 .",
+          "de": "Ein bisschen, aber meine Mutter lässt ihn nicht viel trinken. Trink du einfach auch nicht zu viel.",
+          "lit": "Er trinkt ein bisschen, aber meine Mutter lässt ihn nicht viel trinken. Wenn du auch nicht zu viel trinkst, ist es gut."
+        },
+        {
+          "id": "h6-cv03-19",
+          "who": "lena",
+          "zh": "少喝一点儿酒，多听叔叔讲，这样最好。",
+          "words": [
+            "少|shao3",
+            "喝|he1",
+            "一点儿|yi4 dian3 r5",
+            "酒|jiu3",
+            "多|duo1",
+            "听|ting1",
+            "叔叔|shu1 shu5",
+            "讲|jiang3",
+            "这样|zhe4 yang4",
+            "最好|zui4 hao3"
+          ],
+          "spoken": "shao3/he1/yi4 dian2 r5/jiu3 , duo1/ting1/shu1 shu5/jiang3 , zhe4 yang4/zui4 hao3 .",
+          "de": "Wenig trinken und viel zuhören, wenn er erzählt, das ist das Beste.",
+          "lit": "Ein bisschen weniger Alkohol trinken, mehr dem Onkel beim Erzählen zuhören, so ist es am besten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "喝得越多越好，叔叔会高兴的。",
+                "words": [
+                  "喝|he1",
+                  "得|de5",
+                  "越|yue4",
+                  "多|duo1",
+                  "越|yue4",
+                  "好|hao3",
+                  "叔叔|shu1 shu5",
+                  "会|hui4",
+                  "高兴|gao1 xing4",
+                  "的|de5"
+                ],
+                "spoken": "he1/de5/yue4/duo1/yue4/hao3 , shu1 shu5/hui4/gao1 xing4/de5 .",
+                "de": "Je mehr du trinkst, desto besser, das freut ihn.",
+                "why": "Xiaoyu hat gerade gesagt: nicht zu viel trinken."
+              },
+              {
+                "zh": "你一直说话，别让叔叔说。",
+                "words": [
+                  "你|ni3",
+                  "一直|yi4 zhi2",
+                  "说话|shuo1 hua4",
+                  "别|bie2",
+                  "让|rang4",
+                  "叔叔|shu1 shu5",
+                  "说|shuo1"
+                ],
+                "spoken": "ni3/yi4 zhi2/shuo1 hua4 , bie2/rang4/shu1 shu5/shuo1 .",
+                "de": "Rede du die ganze Zeit und lass ihn nicht zu Wort kommen.",
+                "why": "Xiaoyus Vater erzählt gern; Haoran soll zuhören."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv03-20",
+          "who": "haoran",
+          "zh": "好，我都记住了：先说叔叔好，再送包子，然后问火车，少喝酒。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "都|dou1",
+            "记|ji4",
+            "住|zhu4",
+            "了|le5",
+            "先|xian1",
+            "说|shuo1",
+            "叔叔|shu1 shu5",
+            "好|hao3",
+            "再|zai4",
+            "送|song4",
+            "包子|bao1 zi5",
+            "然后|ran2 hou4",
+            "问|wen4",
+            "火车|huo3 che1",
+            "少|shao3",
+            "喝|he1",
+            "酒|jiu3"
+          ],
+          "spoken": "hao3 , wo3/dou1/ji4/zhu4/le5 : xian1/shuo1/shu1 shu5/hao3 , zai4/song4/bao1 zi5 , ran2 hou4/wen4/huo3 che1 , shao3/he1/jiu3 .",
+          "de": "Gut, ich hab’s: erst grüßen, dann die Baozi überreichen, danach nach Zügen fragen, wenig trinken.",
+          "lit": "Gut, ich habe alles behalten: zuerst „Guten Tag, Onkel“ sagen, dann Baozi schenken, danach nach Zügen fragen, wenig Alkohol trinken."
+        },
+        {
+          "id": "h6-cv03-21",
+          "who": "xinyi",
+          "zh": "你看，你已经准备得很好了。快睡吧，明天早上七点就到了。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "你|ni3",
+            "已经|yi3 jing1",
+            "准备|zhun3 bei4",
+            "得|de5",
+            "很|hen3",
+            "好|hao3",
+            "了|le5",
+            "快|kuai4",
+            "睡|shui4",
+            "吧|ba5",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "七|qi1",
+            "点|dian3",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "ni3/kan4 , ni2/yi3 jing1/zhun3 bei4/de5/hen2/hao3/le5 . kuai4/shui4/ba5 , ming2 tian1/zao3 shang5/qi1/dian3/jiu4/dao4/le5 .",
+          "de": "Siehst du, du bist schon bestens vorbereitet. Schlaf jetzt, morgen um sieben sind wir da.",
+          "lit": "Schau, du hast dich schon sehr gut vorbereitet. Schlaf schnell, morgen früh um sieben sind wir schon da."
+        },
+        {
+          "id": "h6-cv03-22",
+          "who": "lena",
+          "zh": "晚安！明天早上我叫你们起床。",
+          "words": [
+            "晚安|wan3 an1",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "我|wo3",
+            "叫|jiao4",
+            "你们|ni3 men5",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "wan3 an1 ! ming2 tian1/zao3 shang5/wo3/jiao4/ni3 men5/qi3 chuang2 .",
+          "de": "Gute Nacht! Morgen früh wecke ich euch.",
+          "lit": "Gute Nacht! Morgen früh rufe ich euch zum Aufstehen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "晚安！我们明天中午再起床吧。",
+                "words": [
+                  "晚安|wan3 an1",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "中午|zhong1 wu3",
+                  "再|zai4",
+                  "起床|qi3 chuang2",
+                  "吧|ba5"
+                ],
+                "spoken": "wan3 an1 ! wo3 men5/ming2 tian1/zhong1 wu3/zai4/qi3 chuang2/ba5 .",
+                "de": "Gute Nacht! Morgen stehen wir erst mittags auf.",
+                "why": "Der Zug kommt schon um sieben Uhr morgens an."
+              },
+              {
+                "zh": "别睡了，我们再聊一个晚上吧！",
+                "words": [
+                  "别|bie2",
+                  "睡|shui4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "再|zai4",
+                  "聊|liao2",
+                  "一|yi1",
+                  "个|ge4",
+                  "晚上|wan3 shang5",
+                  "吧|ba5"
+                ],
+                "spoken": "bie2/shui4/le5 , wo3 men5/zai4/liao2/yi2/ge5/wan3 shang5/ba5 !",
+                "de": "Nicht schlafen, wir quatschen die ganze Nacht weiter!",
+                "why": "Haoran soll morgen ausgeschlafen sein."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv03-23",
+          "who": "haoran",
+          "zh": "晚安……哎，我还是睡不着。",
+          "words": [
+            "晚安|wan3 an1",
+            "哎|ai1",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "睡|shui4",
+            "不|bu4",
+            "着|zhao2"
+          ],
+          "spoken": "wan3 an1/ai1 , wo3/hai2 shi5/shui4/bu4/zhao2 .",
+          "de": "Gute Nacht … ach, ich kann trotzdem nicht schlafen.",
+          "lit": "Gute Nacht … ach, ich kann immer noch nicht einschlafen."
+        },
+        {
+          "id": "h6-cv03-24",
+          "who": "xiaoyu",
+          "zh": "那就听火车的声音睡吧。我小时候，我爸爸说，这是世界上最好听的歌。",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "听|ting1",
+            "火车|huo3 che1",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "睡|shui4",
+            "吧|ba5",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "世界|shi4 jie4",
+            "上|shang4",
+            "最好|zui4 hao3",
+            "听|ting1",
+            "的|de5",
+            "歌|ge1"
+          ],
+          "spoken": "na4/jiu4/ting1/huo3 che1/de5/sheng1 yin1/shui4/ba5 . wo2/xiao3 shi2 hou5 , wo3/ba4 ba5/shuo1 , zhe4/shi4/shi4 jie4/shang5/zui4 hao3/ting1/de5/ge1 .",
+          "de": "Dann hör einfach dem Zug zu und schlaf dabei ein. Als ich klein war, hat mein Vater gesagt, das sei das schönste Lied der Welt.",
+          "lit": "Dann hör auf das Geräusch des Zuges und schlaf. Als ich klein war, sagte mein Vater, das ist das schönste Lied der Welt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum will Haoran nicht reden?",
+          "options": [
+            "Er ist nervös, weil er morgen Xiaoyus Eltern trifft.",
+            "Ihm ist im Zug schlecht.",
+            "Er ist müde von der Arbeit."
+          ],
+          "answer": 0,
+          "at": "h6-cv03-04"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv03-07",
+          "at": "h6-cv03-08",
+          "q": {
+            "id": "h6-cv03-q1",
+            "zh": "浩然给晓雨的父母带了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "给|gei3",
+              "晓雨|xiao3 yu3",
+              "的|de5",
+              "父母|fu4 mu3",
+              "带|dai4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/gei2/xiao2 yu3/de5/fu4 mu3/dai4/le5/shen2 me5 ?",
+            "de": "Was bringt Haoran Xiaoyus Eltern mit?"
+          },
+          "options": [
+            {
+              "id": "h6-cv03-q1a",
+              "zh": "两瓶酒和店里的包子。",
+              "words": [
+                "两|liang3",
+                "瓶|ping2",
+                "酒|jiu3",
+                "和|he2",
+                "店|dian4",
+                "里|li3",
+                "的|de5",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "liang3/ping2/jiu3/he2/dian4/li5/de5/bao1 zi5 .",
+              "de": "Zwei Flaschen Schnaps und Baozi aus dem Laden."
+            },
+            {
+              "id": "h6-cv03-q1b",
+              "zh": "一个大蛋糕。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "大|da4",
+                "蛋糕|dan4 gao1"
+              ],
+              "spoken": "yi2/ge5/da4/dan4 gao1 .",
+              "de": "Eine große Torte."
+            },
+            {
+              "id": "h6-cv03-q1c",
+              "zh": "两件新衣服。",
+              "words": [
+                "两|liang3",
+                "件|jian4",
+                "新|xin1",
+                "衣服|yi1 fu5"
+              ],
+              "spoken": "liang3/jian4/xin1/yi1 fu5 .",
+              "de": "Zwei neue Kleidungsstücke."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv03-10",
+          "q": {
+            "id": "h6-cv03-q2",
+            "zh": "浩然最怕什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "最|zui4",
+              "怕|pa4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/zui4/pa4/shen2 me5 ?",
+            "de": "Wovor hat Haoran am meisten Angst?"
+          },
+          "options": [
+            {
+              "id": "h6-cv03-q2a",
+              "zh": "跟叔叔聊天。",
+              "words": [
+                "跟|gen1",
+                "叔叔|shu1 shu5",
+                "聊|liao2",
+                "天|tian1"
+              ],
+              "spoken": "gen1/shu1 shu5/liao2/tian1 .",
+              "de": "Vor dem Gespräch mit Xiaoyus Vater."
+            },
+            {
+              "id": "h6-cv03-q2b",
+              "zh": "坐夜间列车。",
+              "words": [
+                "坐|zuo4",
+                "夜间|ye4 jian1",
+                "列车|lie4 che1"
+              ],
+              "spoken": "zuo4/ye4 jian1/lie4 che1 .",
+              "de": "Vor der Fahrt im Nachtzug."
+            },
+            {
+              "id": "h6-cv03-q2c",
+              "zh": "零下三十度的天气。",
+              "words": [
+                "零下|ling2 xia4",
+                "三|san1",
+                "十|shi2",
+                "度|du4",
+                "的|de5",
+                "天气|tian1 qi4"
+              ],
+              "spoken": "ling2 xia4/san1/shi2/du4/de5/tian1 qi4 .",
+              "de": "Vor minus dreißig Grad."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Worüber redet Xiaoyus Vater am liebsten?",
+          "options": [
+            "über Züge",
+            "über Baozi",
+            "über das Wetter"
+          ],
+          "answer": 0,
+          "at": "h6-cv03-11"
+        },
+        {
+          "q": "Wie lange brauchte man früher mit dem Zug von Peking nach Harbin?",
+          "options": [
+            "über zehn Stunden",
+            "knapp fünf Stunden",
+            "eine ganze Woche"
+          ],
+          "answer": 0,
+          "at": "h6-cv03-13"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv03-16",
+          "gap": 3,
+          "wrong": [
+            "花|hua1",
+            "交|jiao1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv03-14",
+          "at": "h6-cv03-16",
+          "q": {
+            "id": "h6-cv03-q3",
+            "zh": "为什么他们坐夜间列车？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "他们|ta1 men5",
+              "坐|zuo4",
+              "夜间|ye4 jian1",
+              "列车|lie4 che1"
+            ],
+            "spoken": "wei4 shen2 me5/ta1 men5/zuo4/ye4 jian1/lie4 che1 ?",
+            "de": "Warum fahren sie mit dem Nachtzug?"
+          },
+          "options": [
+            {
+              "id": "h6-cv03-q3a",
+              "zh": "欣怡想坐，还能省住宿费。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "想|xiang3",
+                "坐|zuo4",
+                "还|hai2",
+                "能|neng2",
+                "省|sheng3",
+                "住宿|zhu4 su4",
+                "费|fei4"
+              ],
+              "spoken": "xin1 yi2/xiang3/zuo4 , hai2/neng2/sheng3/zhu4 su4/fei4 .",
+              "de": "Xinyi wollte es, und man spart eine Übernachtung."
+            },
+            {
+              "id": "h6-cv03-q3b",
+              "zh": "高铁票都卖完了。",
+              "words": [
+                "高铁|gao1 tie3",
+                "票|piao4",
+                "都|dou1",
+                "卖|mai4",
+                "完|wan2",
+                "了|le5"
+              ],
+              "spoken": "gao1 tie3/piao4/dou1/mai4/wan2/le5 .",
+              "de": "Die Schnellzugkarten waren ausverkauft."
+            },
+            {
+              "id": "h6-cv03-q3c",
+              "zh": "夜间列车比高铁快。",
+              "words": [
+                "夜间|ye4 jian1",
+                "列车|lie4 che1",
+                "比|bi3",
+                "高铁|gao1 tie3",
+                "快|kuai4"
+              ],
+              "spoken": "ye4 jian1/lie4 che1/bi3/gao1 tie3/kuai4 .",
+              "de": "Der Nachtzug ist schneller."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Xiaoyu über ihren Vater und den Alkohol?",
+          "options": [
+            "Er trinkt ein bisschen, aber ihre Mutter passt auf.",
+            "Er trinkt nie.",
+            "Er trinkt jeden Abend viel."
+          ],
+          "answer": 0,
+          "at": "h6-cv03-18"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv03-20",
+          "q": {
+            "id": "h6-cv03-q4",
+            "zh": "浩然最后记住了哪几件事？",
+            "words": [
+              "浩然|hao4 ran2",
+              "最后|zui4 hou4",
+              "记|ji4",
+              "住|zhu4",
+              "了|le5",
+              "哪|na3",
+              "几|ji3",
+              "件|jian4",
+              "事|shi4"
+            ],
+            "spoken": "hao4 ran2/zui4 hou4/ji4/zhu4/le5/na2/ji3/jian4/shi4 ?",
+            "de": "Was hat sich Haoran am Ende gemerkt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv03-q4a",
+              "zh": "说叔叔好、送包子、问火车、少喝酒。",
+              "words": [
+                "说|shuo1",
+                "叔叔|shu1 shu5",
+                "好|hao3",
+                "送|song4",
+                "包子|bao1 zi5",
+                "问|wen4",
+                "火车|huo3 che1",
+                "少|shao3",
+                "喝|he1",
+                "酒|jiu3"
+              ],
+              "spoken": "shuo1/shu1 shu5/hao3 , song4/bao1 zi5 , wen4/huo3 che1 , shao3/he1/jiu3 .",
+              "de": "Grüßen, Baozi überreichen, nach Zügen fragen, wenig trinken."
+            },
+            {
+              "id": "h6-cv03-q4b",
+              "zh": "多喝酒、少说话。",
+              "words": [
+                "多|duo1",
+                "喝|he1",
+                "酒|jiu3",
+                "少|shao3",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "duo1/he1/jiu3 , shao3/shuo1 hua4 .",
+              "de": "Viel trinken, wenig reden."
+            },
+            {
+              "id": "h6-cv03-q4c",
+              "zh": "先睡觉，明天再想。",
+              "words": [
+                "先|xian1",
+                "睡觉|shui4 jiao4",
+                "明天|ming2 tian1",
+                "再|zai4",
+                "想|xiang3"
+              ],
+              "spoken": "xian1/shui4 jiao4 , ming2 tian1/zai4/xiang3 .",
+              "de": "Erst schlafen, morgen weiterdenken."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv03-24"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "晕车|yun4 che1",
+            "列车|lie4 che1",
+            "夜间|ye4 jian1",
+            "高铁|gao1 tie3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }

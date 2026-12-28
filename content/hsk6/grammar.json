@@ -169,6 +169,116 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g041",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 415",
+      "title": "Besonders, ungewöhnlich, eher: 特, 异常, 较为",
+      "summary": "Drei Wörter, die vor einem Adjektiv oder Verb sagen, wie stark etwas ist. 特 (tè) heißt „besonders, mächtig“ und klingt locker, wie im Gespräch. 异常 (yìcháng) heißt „ungewöhnlich, außerordentlich“ und klingt gehoben. 较为 (jiàowéi) heißt „verhältnismäßig, eher“ und steht vor allem in der Schriftsprache. 今天特冷 (jīntiān tè lěng)。 Heute ist es mächtig kalt.",
+      "explain": [
+        "特 steht wie 特别 (tèbié) vor Adjektiven und Verben des Fühlens: 特好吃 (tè hǎochī) „unglaublich lecker“, 特爱说话 (tè ài shuōhuà) „redet unheimlich gern“, 特想你 (tè xiǎng nǐ). Man hört es oft im Norden Chinas; in Texten und Briefen schreibt man 特别 oder 非常.",
+        "异常 verstärkt wie 非常, sagt aber auch, dass es nicht normal ist: 异常寒冷 (yìcháng hánlěng) „ungewöhnlich kalt“, 异常安静 (yìcháng ānjìng). Es ist auch ein Adjektiv: 情况异常 (qíngkuàng yìcháng) „etwas stimmt nicht“. 较为 macht eine Aussage vorsichtig: 较为便宜 (jiàowéi piányi) „recht günstig“, 较为合理 (jiàowéi hélǐ) „ziemlich vernünftig“; danach steht fast immer ein Wort mit zwei Silben."
+      ],
+      "patterns": [
+        {
+          "form": "特 + Adjektiv/Verb",
+          "de": "besonders, mächtig (im Gespräch)"
+        },
+        {
+          "form": "异常 + Adjektiv",
+          "de": "ungewöhnlich, außerordentlich"
+        },
+        {
+          "form": "Nomen + 异常",
+          "de": "nicht normal, auffällig"
+        },
+        {
+          "form": "较为 + zweisilbiges Adjektiv",
+          "de": "verhältnismäßig, eher (schriftlich)"
+        }
+      ],
+      "examples": [
+        "h6-l12-s27",
+        "h6-l12-s28",
+        "h6-l12-s29"
+      ],
+      "pitfalls": [
+        "较为 steht nicht in einem Vergleich mit 比 (bǐ) und nicht vor einsilbigen Adjektiven: nicht 今天比昨天较为冷 (jīntiān bǐ zuótiān jiàowéi lěng), sondern 今天比昨天冷一点儿 oder 今天较为寒冷."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g049",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Das Eis- und Schneefest in Harbin (冰雪节)",
+      "summary": "Harbin im Nordosten Chinas heißt auch „Stadt des Eises“, 冰城 (bīngchéng). Jeden Winter baut die Stadt aus dem Eis des Flusses Songhua (松花江) Paläste, Türme und Mauern; nachts leuchten sie von innen in allen Farben. Das Fest heißt 冰雪节 (bīngxuějié), Eis- und Schneefest.",
+      "explain": [
+        "Angefangen hat es mit Eislaternen, 冰灯 (bīngdēng): Wasser gefriert in einem Gefäß zu einer Hülle aus Eis, in die man ein Licht stellt. 1963 zeigte Harbin im Zhaolin-Park zum ersten Mal eine ganze Schau mit Eislaternen. Die Angestellten des Parks gossen sie in Waschschüsseln und Eimern. In sechs Tagen zählte man 200.000 Besuche, so viele wie ein Zehntel der Einwohner. 1985 wurde daraus das erste Eis- und Schneefest.",
+        "Zum Jahrtausendwechsel öffnete auf einer Sandbank im Fluss die „Eis- und Schneewelt“, 冰雪大世界 (bīngxuě dàshìjiè); seitdem wird sie jeden Winter neu gebaut. Das Eis dafür sägen Arbeiter Anfang Dezember, um den Sonnenabschnitt „großer Schnee“ (大雪, dàxuě) herum, in großen Blöcken aus dem zugefrorenen Fluss."
+      ],
+      "patterns": [
+        {
+          "form": "冰灯 (bīngdēng)",
+          "de": "Eislaterne"
+        },
+        {
+          "form": "冰雪大世界 (bīngxuě dàshìjiè)",
+          "de": "die „Eis- und Schneewelt“ in Harbin"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "h6-g040",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 413",
+      "title": "Zählwörter: 串, 滴, 枝",
+      "summary": "Drei Zählwörter für besondere Dinge: 串 (chuàn) zählt, was an einer Schnur oder einem Spieß hängt, 滴 (dī) zählt Tropfen, 枝 (zhī) zählt Zweige mit Blüten und Blumen mit Stiel. 一串葡萄 (yí chuàn pútao)。 Eine Traube Weintrauben.",
+      "explain": [
+        "串 steht bei Trauben, Schlüsseln, Lichterketten und Spießen: 一串钥匙 (yí chuàn yàoshi) „ein Schlüsselbund“, 一串灯 (yí chuàn dēng) „eine Lichterkette“. Auch eine Reihe von Zahlen oder Spuren ist ein 串. Als Nomen heißt 串 „Spieß“.",
+        "滴 zählt kleine Mengen Flüssigkeit: 一滴水 (yì dī shuǐ), 两滴眼泪 (liǎng dī yǎnlèi). Mit 也 und 没 oder 不 heißt es „kein Tropfen“: 一滴也没喝 (yì dī yě méi hē). Als Verb heißt 滴 „tropfen“. 枝 zählt Zweige und Blumen mit Stiel: 一枝梅花 (yì zhī méihuā) „ein Zweig Pflaumenblüten“."
+      ],
+      "patterns": [
+        {
+          "form": "一 + 串 + Nomen",
+          "de": "eine Traube, ein Bund, eine Kette, ein Spieß"
+        },
+        {
+          "form": "一 + 滴 + Nomen",
+          "de": "ein Tropfen"
+        },
+        {
+          "form": "一滴也没/不 + Verb",
+          "de": "keinen Tropfen"
+        },
+        {
+          "form": "一 + 枝 + Blume/Zweig",
+          "de": "ein Zweig, eine Blume mit Stiel"
+        }
+      ],
+      "examples": [
+        "h6-l13-s19",
+        "h6-l13-s20",
+        "h6-l13-s21",
+        "h6-l13-s22"
+      ],
+      "pitfalls": [
+        "Einen Strauß zählt man mit 束 (shù), nicht mit 枝: 一束花 (yí shù huā) ist ein Strauß, 一枝花 (yì zhī huā) eine einzelne Blume.",
+        "Bei Stiften sieht man manchmal 枝, meist schreibt man dort aber 支 (zhī): 一支笔."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
     }
   ]
 }
