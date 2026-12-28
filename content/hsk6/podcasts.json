@@ -31582,6 +31582,1359 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-pc24",
+      "title": "China im All",
+      "scene": "Pauls Sohn ist Gast im Podcast: Chinas Weg zum Mond, die Raumstation und was er werden will.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "erzi": {
+          "name": "儿子",
+          "de": "Pauls Sohn",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-pc24-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi."
+        },
+        {
+          "id": "h6-pc24-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天我们请来了一位很年轻的客人。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "很|hen3",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/wo3 men5/qing3/lai2/le5/yi2/wei4/hen3/nian2 qing1/de5/ke4 ren2 .",
+          "de": "Ich bin Haoran. Heute haben wir einen sehr jungen Gast eingeladen.",
+          "lit": "Ich bin Haoran. Heute haben wir einen sehr jungen Gast hergebeten."
+        },
+        {
+          "id": "h6-pc24-03",
+          "who": "erzi",
+          "zh": "大家好，我是保罗的儿子，今年十六岁，上高中二年级。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "儿子|er2 zi5",
+            "今年|jin1 nian2",
+            "十|shi2",
+            "六|liu4",
+            "岁|sui4",
+            "上|shang4",
+            "高中|gao1 zhong1",
+            "二|er4",
+            "年级|nian2 ji2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/bao3 luo2/de5/er2 zi5 , jin1 nian2/shi2/liu4/sui4 , shang4/gao1 zhong1/er4/nian2 ji2 .",
+          "de": "Hallo zusammen, ich bin Pauls Sohn, sechzehn Jahre alt, in der zweiten Klasse der Oberstufe.",
+          "lit": "Hallo alle, ich bin Pauls Sohn, dieses Jahr sechzehn Jahre alt, ich gehe in die zweite Klasse der Oberschule."
+        },
+        {
+          "id": "h6-pc24-04",
+          "who": "xinyi",
+          "zh": "他从小就喜欢天文。昨天他跟爸爸、丽娜和妹妹一起去了天文馆。",
+          "words": [
+            "他|ta1",
+            "从小|cong2 xiao3",
+            "就|jiu4",
+            "喜欢|xi3 huan5",
+            "天文|tian1 wen2",
+            "昨天|zuo2 tian1",
+            "他|ta1",
+            "跟|gen1",
+            "爸爸|ba4 ba5",
+            "丽娜|li4 na4",
+            "和|he2",
+            "妹妹|mei4 mei5",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "了|le5",
+            "天文馆|tian1 wen2 guan3"
+          ],
+          "spoken": "ta1/cong2 xiao3/jiu4/xi3 huan5/tian1 wen2 . zuo2 tian1/ta1/gen1/ba4 ba5 , li4 na4/he2/mei4 mei5/yi4 qi3/qu4/le5/tian1 wen2 guan3 .",
+          "de": "Er interessiert sich seit seiner Kindheit für Astronomie. Gestern war er mit seinem Vater, Lena und seiner Schwester im Planetarium.",
+          "lit": "Er mag seit klein auf Astronomie. Gestern ist er mit dem Papa, Lena und der jüngeren Schwester zusammen ins Planetarium gegangen."
+        },
+        {
+          "id": "h6-pc24-05",
+          "who": "haoran",
+          "zh": "听说你们在里面看了一个多小时的星星，脖子都看疼了？",
+          "words": [
+            "听说|ting1 shuo1",
+            "你们|ni3 men5",
+            "在|zai4",
+            "里面|li3 mian4",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "的|de5",
+            "星星|xing1 xing5",
+            "脖子|bo2 zi5",
+            "都|dou1",
+            "看|kan4",
+            "疼|teng2",
+            "了|le5"
+          ],
+          "spoken": "ting1 shuo1/ni3 men5/zai4/li3 mian5/kan4/le5/yi2/ge5/duo1/xiao3 shi2/de5/xing1 xing5 , bo2 zi5/dou1/kan4/teng2/le5 ?",
+          "de": "Wie ich höre, habt ihr dort über eine Stunde Sterne angeschaut, bis euch der Nacken wehtat?",
+          "lit": "Ich habe gehört, ihr habt darin über eine Stunde Sterne angeschaut, und der Hals hat vom Schauen schon wehgetan?"
+        },
+        {
+          "id": "h6-pc24-06",
+          "who": "erzi",
+          "zh": "是啊！灯一关，天上全是星星，我们好像真的飞进了太空。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "灯|deng1",
+            "一|yi1",
+            "关|guan1",
+            "天上|tian1 shang4",
+            "全|quan2",
+            "是|shi4",
+            "星星|xing1 xing5",
+            "我们|wo3 men5",
+            "好像|hao3 xiang4",
+            "真|zhen1",
+            "的|de5",
+            "飞|fei1",
+            "进|jin4",
+            "了|le5",
+            "太空|tai4 kong1"
+          ],
+          "spoken": "shi4/a5 ! deng1/yi4/guan1 , tian1 shang4/quan2/shi4/xing1 xing5 , wo3 men5/hao3 xiang4/zhen1/de5/fei1/jin4/le5/tai4 kong1 .",
+          "de": "Ja! Als das Licht ausging, war der ganze Himmel voller Sterne, als wären wir wirklich ins All geflogen.",
+          "lit": "Ja! Sobald das Licht aus war, waren am Himmel lauter Sterne, es war, als wären wir wirklich ins Weltall geflogen."
+        },
+        {
+          "id": "h6-pc24-07",
+          "who": "xinyi",
+          "zh": "今天我们就来谈谈中国的太空探索。先说月球吧。",
+          "words": [
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "来|lai2",
+            "谈|tan2",
+            "谈|tan2",
+            "中国|zhong1 guo2",
+            "的|de5",
+            "太空|tai4 kong1",
+            "探索|tan4 suo3",
+            "先|xian1",
+            "说|shuo1",
+            "月球|yue4 qiu2",
+            "吧|ba5"
+          ],
+          "spoken": "jin1 tian1/wo3 men5/jiu4/lai2/tan2/tan2/zhong1 guo2/de5/tai4 kong1/tan4 suo3 . xian1/shuo1/yue4 qiu2/ba5 .",
+          "de": "Heute sprechen wir über Chinas Erkundung des Alls. Fangen wir mit dem Mond an.",
+          "lit": "Heute wollen wir über Chinas Weltraumerkundung reden. Sprechen wir zuerst über den Mond."
+        },
+        {
+          "id": "h6-pc24-08",
+          "who": "erzi",
+          "zh": "中国的月球探索用的是嫦娥的名字。传说她吃了一种药，身体变得很轻，就飞到了月亮上。",
+          "words": [
+            "中国|zhong1 guo2",
+            "的|de5",
+            "月球|yue4 qiu2",
+            "探索|tan4 suo3",
+            "用|yong4",
+            "的|de5",
+            "是|shi4",
+            "嫦娥|chang2 e2",
+            "的|de5",
+            "名字|ming2 zi5",
+            "传说|chuan2 shuo1",
+            "她|ta1",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "种|zhong3",
+            "药|yao4",
+            "身体|shen1 ti3",
+            "变|bian4",
+            "得|de5",
+            "很|hen3",
+            "轻|qing1",
+            "就|jiu4",
+            "飞|fei1",
+            "到|dao4",
+            "了|le5",
+            "月亮|yue4 liang5",
+            "上|shang4"
+          ],
+          "spoken": "zhong1 guo2/de5/yue4 qiu2/tan4 suo3/yong4/de5/shi4/chang2 e2/de5/ming2 zi5 . chuan2 shuo1/ta1/chi1/le5/yi4/zhong3/yao4 , shen1 ti3/bian4/de5/hen3/qing1 , jiu4/fei1/dao4/le5/yue4 liang5/shang4 .",
+          "de": "Chinas Mondprogramm trägt den Namen Chang’e. Nach der Sage nahm sie ein Mittel, wurde ganz leicht und flog zum Mond.",
+          "lit": "Chinas Monderkundung benutzt den Namen von Chang’e. Die Sage sagt, sie hat eine Art Medizin gegessen, der Körper wurde sehr leicht, und sie flog zum Mond."
+        },
+        {
+          "id": "h6-pc24-09",
+          "who": "haoran",
+          "zh": "这个故事我小时候每年中秋节都听。",
+          "words": [
+            "这个|zhe4 ge5",
+            "故事|gu4 shi5",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "每|mei3",
+            "年|nian2",
+            "中秋节|zhong1 qiu1 jie2",
+            "都|dou1",
+            "听|ting1"
+          ],
+          "spoken": "zhe4 ge5/gu4 shi5/wo2/xiao3 shi2 hou5/mei3/nian2/zhong1 qiu1 jie2/dou1/ting1 .",
+          "de": "Die Geschichte habe ich als Kind jedes Jahr zum Mittherbstfest gehört.",
+          "lit": "Diese Geschichte habe ich, als ich klein war, jedes Jahr am Mittherbstfest gehört."
+        },
+        {
+          "id": "h6-pc24-10",
+          "who": "erzi",
+          "zh": "二零一九年一月，嫦娥四号落在了月球的另一面。在这以前，谁也没有去过那里。",
+          "words": [
+            "二|er4",
+            "零|ling2",
+            "一|yi1",
+            "九|jiu3",
+            "年|nian2",
+            "一|yi1",
+            "月|yue4",
+            "嫦娥|chang2 e2",
+            "四|si4",
+            "号|hao4",
+            "落|luo4",
+            "在|zai4",
+            "了|le5",
+            "月球|yue4 qiu2",
+            "的|de5",
+            "另|ling4",
+            "一|yi1",
+            "面|mian4",
+            "在|zai4",
+            "这|zhe4",
+            "以前|yi3 qian2",
+            "谁|shei2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "去|qu4",
+            "过|guo4",
+            "那里|na4 li3"
+          ],
+          "spoken": "er4/ling2/yi1/jiu3/nian2/yi1/yue4 , chang2 e2/si4/hao4/luo4/zai4/le5/yue4 qiu2/de5/ling4/yi2/mian4 . zai4/zhe4/yi3 qian2 , shei2/ye3/mei2 you3/qu4/guo4/na4 li5 .",
+          "de": "Im Januar 2019 ist Chang’e 4 auf der anderen Seite des Mondes gelandet. Vorher war noch niemand dort gewesen.",
+          "lit": "Im Januar 2019 ist Chang’e Nummer vier auf der anderen Seite des Mondes niedergegangen. Vor diesem ist niemand dort gewesen."
+        },
+        {
+          "id": "h6-pc24-11",
+          "who": "xinyi",
+          "zh": "月球的另一面？我们从地球上不是看不到吗？",
+          "words": [
+            "月球|yue4 qiu2",
+            "的|de5",
+            "另|ling4",
+            "一|yi1",
+            "面|mian4",
+            "我们|wo3 men5",
+            "从|cong2",
+            "地球|di4 qiu2",
+            "上|shang4",
+            "不|bu4",
+            "是|shi4",
+            "看|kan4",
+            "不|bu4",
+            "到|dao4",
+            "吗|ma5"
+          ],
+          "spoken": "yue4 qiu2/de5/ling4/yi2/mian4 ? wo3 men5/cong2/di4 qiu2/shang4/bu2/shi4/kan4/bu2/dao4/ma5 ?",
+          "de": "Die andere Seite des Mondes? Die sieht man von der Erde aus doch gar nicht, oder?",
+          "lit": "Die andere Seite des Mondes? Können wir sie von der Erde aus nicht sehen?"
+        },
+        {
+          "id": "h6-pc24-12",
+          "who": "erzi",
+          "zh": "对。由于月球总是用同一面对着地球，我们从地球上永远只能看到它的一面。",
+          "words": [
+            "对|dui4",
+            "由于|you2 yu2",
+            "月球|yue4 qiu2",
+            "总是|zong3 shi4",
+            "用|yong4",
+            "同一|tong2 yi1",
+            "面|mian4",
+            "对|dui4",
+            "着|zhe5",
+            "地球|di4 qiu2",
+            "我们|wo3 men5",
+            "从|cong2",
+            "地球|di4 qiu2",
+            "上|shang4",
+            "永远|yong3 yuan3",
+            "只能|zhi3 neng2",
+            "看|kan4",
+            "到|dao4",
+            "它|ta1",
+            "的|de5",
+            "一|yi1",
+            "面|mian4"
+          ],
+          "spoken": "dui4 . you2 yu2/yue4 qiu2/zong3 shi4/yong4/tong2 yi1/mian4/dui4/zhe5/di4 qiu2 , wo3 men5/cong2/di4 qiu2/shang4/yong2 yuan2/zhi3 neng2/kan4/dao4/ta1/de5/yi2/mian4 .",
+          "de": "Genau. Weil der Mond der Erde immer dieselbe Seite zuwendet, sehen wir von hier aus immer nur eine Seite.",
+          "lit": "Richtig. Da der Mond immer mit derselben Seite zur Erde gewandt ist, können wir von der Erde aus für immer nur seine eine Seite sehen."
+        },
+        {
+          "id": "h6-pc24-13",
+          "who": "haoran",
+          "zh": "原来是这样。那后来呢？",
+          "words": [
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "那|na4",
+            "后来|hou4 lai2",
+            "呢|ne5"
+          ],
+          "spoken": "yuan2 lai2/shi4/zhe4 yang4 . na4/hou4 lai2/ne5 ?",
+          "de": "Ach so. Und wie ging es weiter?",
+          "lit": "So ist das also. Und danach?"
+        },
+        {
+          "id": "h6-pc24-14",
+          "who": "erzi",
+          "zh": "二零二四年，嫦娥六号从月球的另一面带回了一千九百多克的土和石头。这是人类第一次拿到那里的东西。",
+          "words": [
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "四|si4",
+            "年|nian2",
+            "嫦娥|chang2 e2",
+            "六|liu4",
+            "号|hao4",
+            "从|cong2",
+            "月球|yue4 qiu2",
+            "的|de5",
+            "另|ling4",
+            "一|yi1",
+            "面|mian4",
+            "带|dai4",
+            "回|hui2",
+            "了|le5",
+            "一|yi1",
+            "千|qian1",
+            "九|jiu3",
+            "百|bai3",
+            "多|duo1",
+            "克|ke4",
+            "的|de5",
+            "土|tu3",
+            "和|he2",
+            "石头|shi2 tou5",
+            "这|zhe4",
+            "是|shi4",
+            "人类|ren2 lei4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "拿|na2",
+            "到|dao4",
+            "那里|na4 li3",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "er4/ling2/er4/si4/nian2 , chang2 e2/liu4/hao4/cong2/yue4 qiu2/de5/ling4/yi2/mian4/dai4/hui2/le5/yi4/qian1/jiu2/bai3/duo1/ke4/de5/tu3/he2/shi2 tou5 . zhe4/shi4/ren2 lei4/di4/yi1/ci4/na2/dao4/na4 li5/de5/dong1 xi5 .",
+          "de": "2024 brachte Chang’e 6 über 1.900 Gramm Boden und Gestein von der anderen Seite des Mondes zurück. Zum ersten Mal überhaupt hatte man Proben von dort.",
+          "lit": "2024 hat Chang’e Nummer sechs von der anderen Seite des Mondes über eintausendneunhundert Gramm Erde und Steine zurückgebracht. Das ist das erste Mal, dass die Menschheit Dinge von dort bekommen hat."
+        },
+        {
+          "id": "h6-pc24-15",
+          "who": "xinyi",
+          "zh": "一千九百多克，就是差不多两公斤。听起来不多啊。",
+          "words": [
+            "一|yi1",
+            "千|qian1",
+            "九|jiu3",
+            "百|bai3",
+            "多|duo1",
+            "克|ke4",
+            "就是|jiu4 shi4",
+            "差不多|cha4 bu5 duo1",
+            "两|liang3",
+            "公斤|gong1 jin1",
+            "听|ting1",
+            "起来|qi3 lai2",
+            "不|bu4",
+            "多|duo1",
+            "啊|a5"
+          ],
+          "spoken": "yi4/qian1/jiu2/bai3/duo1/ke4 , jiu4 shi4/cha4 bu5 duo1/liang3/gong1 jin1 . ting1/qi3 lai5/bu4/duo1/a5 .",
+          "de": "Über 1.900 Gramm, das sind fast zwei Kilo. Klingt nicht nach viel.",
+          "lit": "Über eintausendneunhundert Gramm, das sind fast zwei Kilo. Es klingt nicht viel."
+        },
+        {
+          "id": "h6-pc24-16",
+          "who": "erzi",
+          "zh": "可是对研究的人来说，每一克都很宝贵：里面有哪些元素，构造是什么样子，都能告诉我们月球是怎么形成的。",
+          "words": [
+            "可是|ke3 shi4",
+            "对|dui4",
+            "研究|yan2 jiu1",
+            "的|de5",
+            "人|ren2",
+            "来|lai2",
+            "说|shuo1",
+            "每|mei3",
+            "一|yi1",
+            "克|ke4",
+            "都|dou1",
+            "很|hen3",
+            "宝贵|bao3 gui4",
+            "里面|li3 mian4",
+            "有|you3",
+            "哪些|na3 xie1",
+            "元素|yuan2 su4",
+            "构造|gou4 zao4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "样子|yang4 zi5",
+            "都|dou1",
+            "能|neng2",
+            "告诉|gao4 su5",
+            "我们|wo3 men5",
+            "月球|yue4 qiu2",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "形成|xing2 cheng2",
+            "的|de5"
+          ],
+          "spoken": "ke3 shi4/dui4/yan2 jiu1/de5/ren2/lai2/shuo1 , mei3/yi2/ke4/dou1/hen2/bao3 gui4 : li3 mian5/you2/na3 xie1/yuan2 su4 , gou4 zao4/shi4/shen2 me5/yang4 zi5 , dou1/neng2/gao4 su5/wo3 men5/yue4 qiu2/shi4/zen3 me5/xing2 cheng2/de5 .",
+          "de": "Für die Forschung ist aber jedes Gramm kostbar: Welche Elemente darin sind und wie es aufgebaut ist, verrät uns, wie der Mond entstanden ist.",
+          "lit": "Aber für die Forschenden ist jedes Gramm sehr kostbar: Welche Elemente darin sind, wie der Aufbau ist, kann uns alles sagen, wie der Mond entstanden ist."
+        },
+        {
+          "id": "h6-pc24-17",
+          "who": "haoran",
+          "zh": "那中国人什么时候能上月球？",
+          "words": [
+            "那|na4",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "能|neng2",
+            "上|shang4",
+            "月球|yue4 qiu2"
+          ],
+          "spoken": "na4/zhong1 guo2/ren2/shen2 me5/shi2 hou5/neng2/shang4/yue4 qiu2 ?",
+          "de": "Und wann fliegen Chinesen selbst zum Mond?",
+          "lit": "Und wann können Chinesen auf den Mond?"
+        },
+        {
+          "id": "h6-pc24-18",
+          "who": "erzi",
+          "zh": "中国的目标是二零三零年以前让中国人登上月球。此外，以后还要在月球上建科研基地。",
+          "words": [
+            "中国|zhong1 guo2",
+            "的|de5",
+            "目标|mu4 biao1",
+            "是|shi4",
+            "二|er4",
+            "零|ling2",
+            "三|san1",
+            "零|ling2",
+            "年|nian2",
+            "以前|yi3 qian2",
+            "让|rang4",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "登|deng1",
+            "上|shang4",
+            "月球|yue4 qiu2",
+            "此外|ci3 wai4",
+            "以后|yi3 hou4",
+            "还|hai2",
+            "要|yao4",
+            "在|zai4",
+            "月球|yue4 qiu2",
+            "上|shang4",
+            "建|jian4",
+            "科研|ke1 yan2",
+            "基地|ji1 di4"
+          ],
+          "spoken": "zhong1 guo2/de5/mu4 biao1/shi4/er4/ling2/san1/ling2/nian2/yi3 qian2/rang4/zhong1 guo2/ren2/deng1/shang4/yue4 qiu2 . ci3 wai4 , yi3 hou4/hai2/yao4/zai4/yue4 qiu2/shang4/jian4/ke1 yan2/ji1 di4 .",
+          "de": "Chinas Ziel ist, dass vor 2030 Chinesen auf dem Mond landen. Außerdem soll dort später eine Forschungsstation gebaut werden.",
+          "lit": "Chinas Ziel ist, vor 2030 Chinesen den Mond betreten zu lassen. Außerdem will man später auf dem Mond eine Forschungsbasis bauen."
+        },
+        {
+          "id": "h6-pc24-19",
+          "who": "xinyi",
+          "zh": "昨天天文馆里就有一个基地的模型吧？",
+          "words": [
+            "昨天|zuo2 tian1",
+            "天文馆|tian1 wen2 guan3",
+            "里|li3",
+            "就|jiu4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "基地|ji1 di4",
+            "的|de5",
+            "模型|mo2 xing2",
+            "吧|ba5"
+          ],
+          "spoken": "zuo2 tian1/tian1 wen2 guan2/li3/jiu4/you3/yi2/ge5/ji1 di4/de5/mo2 xing2/ba5 ?",
+          "de": "Gestern im Planetarium gab es doch ein Modell so einer Station, oder?",
+          "lit": "Gestern im Planetarium gab es eben ein Modell der Basis, nicht wahr?"
+        },
+        {
+          "id": "h6-pc24-20",
+          "who": "erzi",
+          "zh": "对。模型里的房子是圆的，一半在月球的土下面，这样可以挡住太阳的热。",
+          "words": [
+            "对|dui4",
+            "模型|mo2 xing2",
+            "里|li3",
+            "的|de5",
+            "房子|fang2 zi5",
+            "是|shi4",
+            "圆|yuan2",
+            "的|de5",
+            "一半|yi2 ban4",
+            "在|zai4",
+            "月球|yue4 qiu2",
+            "的|de5",
+            "土|tu3",
+            "下面|xia4 mian4",
+            "这样|zhe4 yang4",
+            "可以|ke3 yi3",
+            "挡|dang3",
+            "住|zhu4",
+            "太阳|tai4 yang2",
+            "的|de5",
+            "热|re4"
+          ],
+          "spoken": "dui4 . mo2 xing2/li3/de5/fang2 zi5/shi4/yuan2/de5 , yi2 ban4/zai4/yue4 qiu2/de5/tu3/xia4 mian5 , zhe4 yang4/ke2 yi2/dang3/zhu4/tai4 yang2/de5/re4 .",
+          "de": "Ja. Die Häuser im Modell sind rund und stecken zur Hälfte im Mondboden, so halten sie die Hitze der Sonne ab.",
+          "lit": "Ja. Die Häuser im Modell sind rund, die Hälfte ist unter der Erde des Mondes, so kann man die Hitze der Sonne abhalten."
+        },
+        {
+          "id": "h6-pc24-21",
+          "who": "haoran",
+          "zh": "我听丽娜说，你妹妹以后要去月球基地，跟嫦娥做邻居？",
+          "words": [
+            "我|wo3",
+            "听|ting1",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "你|ni3",
+            "妹妹|mei4 mei5",
+            "以后|yi3 hou4",
+            "要|yao4",
+            "去|qu4",
+            "月球|yue4 qiu2",
+            "基地|ji1 di4",
+            "跟|gen1",
+            "嫦娥|chang2 e2",
+            "做|zuo4",
+            "邻居|lin2 ju1"
+          ],
+          "spoken": "wo3/ting1/li4 na4/shuo1 , ni3/mei4 mei5/yi3 hou4/yao4/qu4/yue4 qiu2/ji1 di4 , gen1/chang2 e2/zuo4/lin2 ju1 ?",
+          "de": "Lena hat mir erzählt, deine Schwester will später auf die Mondstation und Nachbarin von Chang’e werden?",
+          "lit": "Ich habe Lena sagen hören, deine jüngere Schwester will später zur Mondbasis und mit Chang’e Nachbarin sein?"
+        },
+        {
+          "id": "h6-pc24-22",
+          "who": "erzi",
+          "zh": "对，可是上个星期她还说要去南极洲呢。她的想法一时一个。",
+          "words": [
+            "对|dui4",
+            "可是|ke3 shi4",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "她|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "要|yao4",
+            "去|qu4",
+            "南极洲|nan2 ji2 zhou1",
+            "呢|ne5",
+            "她|ta1",
+            "的|de5",
+            "想法|xiang3 fa3",
+            "一时|yi4 shi2",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "dui4 , ke3 shi4/shang4/ge5/xing1 qi1/ta1/hai2/shuo1/yao4/qu4/nan2 ji2 zhou1/ne5 . ta1/de5/xiang2 fa3/yi4 shi2/yi2/ge5 .",
+          "de": "Ja, aber letzte Woche wollte sie noch in die Antarktis. Bei ihr gibt es jeden Moment eine neue Idee.",
+          "lit": "Ja, aber letzte Woche hat sie noch gesagt, sie will in die Antarktis. Ihre Ideen sind jeden Augenblick eine andere."
+        },
+        {
+          "id": "h6-pc24-23",
+          "who": "xinyi",
+          "zh": "说完月球，我们再说说空间站。",
+          "words": [
+            "说|shuo1",
+            "完|wan2",
+            "月球|yue4 qiu2",
+            "我们|wo3 men5",
+            "再|zai4",
+            "说说|shuo1 shuo5",
+            "空间站|kong1 jian1 zhan4"
+          ],
+          "spoken": "shuo1/wan2/yue4 qiu2 , wo3 men5/zai4/shuo1 shuo5/kong1 jian1 zhan4 .",
+          "de": "Genug vom Mond, jetzt zur Raumstation.",
+          "lit": "Nachdem wir über den Mond gesprochen haben, reden wir noch über die Raumstation."
+        },
+        {
+          "id": "h6-pc24-24",
+          "who": "erzi",
+          "zh": "中国的空间站一直绕着地球运行，上面一般住着三个人，一住就是半年。",
+          "words": [
+            "中国|zhong1 guo2",
+            "的|de5",
+            "空间站|kong1 jian1 zhan4",
+            "一直|yi4 zhi2",
+            "绕|rao4",
+            "着|zhe5",
+            "地球|di4 qiu2",
+            "运行|yun4 xing2",
+            "上面|shang4 mian4",
+            "一般|yi4 ban1",
+            "住|zhu4",
+            "着|zhe5",
+            "三|san1",
+            "个人|ge4 ren2",
+            "一|yi1",
+            "住|zhu4",
+            "就是|jiu4 shi4",
+            "半|ban4",
+            "年|nian2"
+          ],
+          "spoken": "zhong1 guo2/de5/kong1 jian1 zhan4/yi4 zhi2/rao4/zhe5/di4 qiu2/yun4 xing2 , shang4 mian5/yi4 ban1/zhu4/zhe5/san1/ge4 ren2 , yi2/zhu4/jiu4 shi4/ban4/nian2 .",
+          "de": "Chinas Raumstation umkreist ständig die Erde. Meist leben drei Leute an Bord, jedes Mal ein halbes Jahr lang.",
+          "lit": "Chinas Raumstation läuft die ganze Zeit um die Erde, darauf wohnen gewöhnlich drei Menschen, und wenn sie wohnen, dann gleich ein halbes Jahr."
+        },
+        {
+          "id": "h6-pc24-25",
+          "who": "haoran",
+          "zh": "半年？那他们在上面怎么喝水？",
+          "words": [
+            "半|ban4",
+            "年|nian2",
+            "那|na4",
+            "他们|ta1 men5",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "怎么|zen3 me5",
+            "喝|he1",
+            "水|shui3"
+          ],
+          "spoken": "ban4/nian2 ? na4/ta1 men5/zai4/shang4 mian5/zen3 me5/he1/shui3 ?",
+          "de": "Ein halbes Jahr? Und wie trinken sie da oben?",
+          "lit": "Ein halbes Jahr? Wie trinken sie dann dort oben Wasser?"
+        },
+        {
+          "id": "h6-pc24-26",
+          "who": "erzi",
+          "zh": "在空间站里，所有的物体都会浮起来。所以不能用杯子，要用一种袋子，从里面吸。",
+          "words": [
+            "在|zai4",
+            "空间站|kong1 jian1 zhan4",
+            "里|li3",
+            "所有|suo3 you3",
+            "的|de5",
+            "物体|wu4 ti3",
+            "都|dou1",
+            "会|hui4",
+            "浮|fu2",
+            "起来|qi3 lai2",
+            "所以|suo3 yi3",
+            "不|bu4",
+            "能|neng2",
+            "用|yong4",
+            "杯子|bei1 zi5",
+            "要|yao4",
+            "用|yong4",
+            "一|yi1",
+            "种|zhong3",
+            "袋子|dai4 zi5",
+            "从|cong2",
+            "里面|li3 mian4",
+            "吸|xi1"
+          ],
+          "spoken": "zai4/kong1 jian1 zhan4/li3 , suo2 you3/de5/wu4 ti3/dou1/hui4/fu2/qi3 lai5 . suo2 yi3/bu4/neng2/yong4/bei1 zi5 , yao4/yong4/yi4/zhong3/dai4 zi5 , cong2/li3 mian5/xi1 .",
+          "de": "In der Raumstation schwebt alles. Darum geht es nicht mit Bechern, man trinkt aus Beuteln.",
+          "lit": "In der Raumstation schweben alle Gegenstände. Darum kann man keine Tasse benutzen, man muss eine Art Beutel benutzen und daraus saugen."
+        },
+        {
+          "id": "h6-pc24-27",
+          "who": "xinyi",
+          "zh": "要是用杯子呢？",
+          "words": [
+            "要是|yao4 shi5",
+            "用|yong4",
+            "杯子|bei1 zi5",
+            "呢|ne5"
+          ],
+          "spoken": "yao4 shi5/yong4/bei1 zi5/ne5 ?",
+          "de": "Und wenn man einen Becher nimmt?",
+          "lit": "Und wenn man eine Tasse benutzt?"
+        },
+        {
+          "id": "h6-pc24-28",
+          "who": "erzi",
+          "zh": "水会变成一个一个的液体球，在空中飞来飞去。",
+          "words": [
+            "水|shui3",
+            "会|hui4",
+            "变成|bian4 cheng2",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "的|de5",
+            "液体|ye4 ti3",
+            "球|qiu2",
+            "在|zai4",
+            "空中|kong1 zhong1",
+            "飞|fei1",
+            "来|lai2",
+            "飞|fei1",
+            "去|qu4"
+          ],
+          "spoken": "shui3/hui4/bian4 cheng2/yi2/ge5/yi2/ge5/de5/ye4 ti3/qiu2 , zai4/kong1 zhong1/fei1/lai2/fei1/qu4 .",
+          "de": "Dann wird das Wasser zu lauter kleinen Kugeln, die durch die Luft fliegen.",
+          "lit": "Das Wasser wird zu einzelnen Flüssigkeitskugeln und fliegt in der Luft hin und her."
+        },
+        {
+          "id": "h6-pc24-29",
+          "who": "haoran",
+          "zh": "听说你们昨天晚上还看到了空间站？",
+          "words": [
+            "听说|ting1 shuo1",
+            "你们|ni3 men5",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "还|hai2",
+            "看|kan4",
+            "到|dao4",
+            "了|le5",
+            "空间站|kong1 jian1 zhan4"
+          ],
+          "spoken": "ting1 shuo1/ni3 men5/zuo2 tian1/wan3 shang5/hai2/kan4/dao4/le5/kong1 jian1 zhan4 ?",
+          "de": "Ihr habt gestern Abend die Raumstation sogar gesehen?",
+          "lit": "Ich habe gehört, ihr habt gestern Abend auch die Raumstation gesehen?"
+        },
+        {
+          "id": "h6-pc24-30",
+          "who": "erzi",
+          "zh": "对。我用手机实时查询了它飞过北京的时间，八点十分，我们就在楼下看到了。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "实时|shi2 shi2",
+            "查询|cha2 xun2",
+            "了|le5",
+            "它|ta1",
+            "飞|fei1",
+            "过|guo4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "时间|shi2 jian1",
+            "八|ba1",
+            "点|dian3",
+            "十分|shi2 fen1",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "在|zai4",
+            "楼|lou2",
+            "下|xia4",
+            "看|kan4",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "dui4 . wo3/yong4/shou3 ji1/shi2 shi2/cha2 xun2/le5/ta1/fei1/guo4/bei3 jing1/de5/shi2 jian1 , ba1/dian3/shi2 fen1 , wo3 men5/jiu4/zai4/lou2/xia4/kan4/dao4/le5 .",
+          "de": "Ja. Ich habe im Handy live nachgeschaut, wann sie über Peking fliegt. Um zehn nach acht haben wir sie vor dem Haus gesehen.",
+          "lit": "Ja. Ich habe mit dem Handy in Echtzeit die Zeit abgefragt, zu der sie über Peking fliegt, um acht Uhr zehn haben wir sie dann unten vor dem Gebäude gesehen."
+        },
+        {
+          "id": "h6-pc24-31",
+          "who": "erzi",
+          "zh": "它自己不会发光，然而太阳照在它上面，从地上看，比很多星星还亮。",
+          "words": [
+            "它|ta1",
+            "自己|zi4 ji3",
+            "不|bu4",
+            "会|hui4",
+            "发光|fa1 guang1",
+            "然而|ran2 er2",
+            "太阳|tai4 yang2",
+            "照|zhao4",
+            "在|zai4",
+            "它|ta1",
+            "上面|shang4 mian4",
+            "从|cong2",
+            "地|di4",
+            "上|shang4",
+            "看|kan4",
+            "比|bi3",
+            "很|hen3",
+            "多|duo1",
+            "星星|xing1 xing5",
+            "还|hai2",
+            "亮|liang4"
+          ],
+          "spoken": "ta1/zi4 ji3/bu2/hui4/fa1 guang1 , ran2 er2/tai4 yang2/zhao4/zai4/ta1/shang4 mian5 , cong2/di4/shang4/kan4 , bi2/hen3/duo1/xing1 xing5/hai2/liang4 .",
+          "de": "Sie leuchtet nicht selbst, aber weil die Sonne sie anstrahlt, ist sie von unten heller als viele Sterne.",
+          "lit": "Sie selbst kann nicht leuchten, doch die Sonne scheint auf sie, von der Erde aus gesehen ist sie noch heller als viele Sterne."
+        },
+        {
+          "id": "h6-pc24-32",
+          "who": "haoran",
+          "zh": "最后一个问题：你以后想做什么？",
+          "words": [
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "以后|yi3 hou4",
+            "想|xiang3",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "zui4 hou4/yi2/ge5/wen4 ti2 : ni2/yi3 hou4/xiang3/zuo4/shen2 me5 ?",
+          "de": "Letzte Frage: Was willst du später werden?",
+          "lit": "Letzte Frage: Was willst du später machen?"
+        },
+        {
+          "id": "h6-pc24-33",
+          "who": "erzi",
+          "zh": "我想研究天文。可是我爸爸说，研究天文差不多就是研究数学，所以我得先把数学学好。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "研究|yan2 jiu1",
+            "天文|tian1 wen2",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "研究|yan2 jiu1",
+            "天文|tian1 wen2",
+            "差不多|cha4 bu5 duo1",
+            "就是|jiu4 shi4",
+            "研究|yan2 jiu1",
+            "数学|shu4 xue2",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "得|dei3",
+            "先|xian1",
+            "把|ba3",
+            "数学|shu4 xue2",
+            "学|xue2",
+            "好|hao3"
+          ],
+          "spoken": "wo2/xiang3/yan2 jiu1/tian1 wen2 . ke3 shi4/wo3/ba4 ba5/shuo1 , yan2 jiu1/tian1 wen2/cha4 bu5 duo1/jiu4 shi4/yan2 jiu1/shu4 xue2 , suo2 yi2/wo2/dei3/xian1/ba3/shu4 xue2/xue2/hao3 .",
+          "de": "Ich will Astronomie studieren. Aber mein Vater sagt, Astronomie sei fast nur Mathe, also muss ich zuerst in Mathe richtig gut werden.",
+          "lit": "Ich will Astronomie erforschen. Aber mein Papa sagt, Astronomie erforschen ist fast Mathe erforschen, darum muss ich zuerst Mathe gut lernen."
+        },
+        {
+          "id": "h6-pc24-34",
+          "who": "xinyi",
+          "zh": "你爸爸说得对。你现在数学怎么样？",
+          "words": [
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "你|ni3",
+            "现在|xian4 zai4",
+            "数学|shu4 xue2",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ni3/ba4 ba5/shuo1/de5/dui4 . ni3/xian4 zai4/shu4 xue2/zen3 me5 yang4 ?",
+          "de": "Dein Vater hat recht. Wie bist du jetzt in Mathe?",
+          "lit": "Dein Papa sagt es richtig. Wie ist deine Mathe jetzt?"
+        },
+        {
+          "id": "h6-pc24-35",
+          "who": "erzi",
+          "zh": "还不错，老师常常让我给同学讲题。可是我爸爸觉得，还不够好。",
+          "words": [
+            "还|hai2",
+            "不错|bu2 cuo4",
+            "老师|lao3 shi1",
+            "常常|chang2 chang2",
+            "让|rang4",
+            "我|wo3",
+            "给|gei3",
+            "同学|tong2 xue2",
+            "讲|jiang3",
+            "题|ti2",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "觉得|jue2 de5",
+            "还|hai2",
+            "不够|bu2 gou4",
+            "好|hao3"
+          ],
+          "spoken": "hai2/bu2 cuo4 , lao3 shi1/chang2 chang2/rang4/wo2/gei3/tong2 xue2/jiang3/ti2 . ke3 shi4/wo3/ba4 ba5/jue2 de5 , hai2/bu2 gou4/hao3 .",
+          "de": "Ganz gut, die Lehrerin lässt mich oft den anderen Aufgaben erklären. Aber mein Vater findet, das reicht noch nicht.",
+          "lit": "Nicht schlecht, die Lehrerin lässt mich oft den Mitschülern Aufgaben erklären. Aber mein Papa findet, es ist noch nicht gut genug."
+        },
+        {
+          "id": "h6-pc24-36",
+          "who": "haoran",
+          "zh": "天下的爸爸都一样。好，今天的节目就到这里。",
+          "words": [
+            "天|tian1",
+            "下|xia4",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "都|dou1",
+            "一样|yi2 yang4",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "的|de5",
+            "节目|jie2 mu4",
+            "就|jiu4",
+            "到|dao4",
+            "这里|zhe4 li3"
+          ],
+          "spoken": "tian1/xia4/de5/ba4 ba5/dou1/yi2 yang4 . hao3 , jin1 tian1/de5/jie2 mu4/jiu4/dao4/zhe4 li5 .",
+          "de": "Väter sind überall gleich. Gut, das war’s für heute.",
+          "lit": "Die Väter unter dem Himmel sind alle gleich. Gut, die heutige Sendung geht bis hierher."
+        },
+        {
+          "id": "h6-pc24-37",
+          "who": "xinyi",
+          "zh": "谢谢我们的客人！大家下次再见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "我们|wo3 men5",
+            "的|de5",
+            "客人|ke4 ren2",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "xie4 xie5/wo3 men5/de5/ke4 ren2 ! da4 jia1/xia4/ci4/zai4 jian4 !",
+          "de": "Danke an unseren Gast! Bis zum nächsten Mal!",
+          "lit": "Danke unserem Gast! Alle, bis zum nächsten Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo war der Gast am Tag vor der Aufnahme?",
+          "options": [
+            "Im Planetarium.",
+            "Im Naturkundemuseum.",
+            "Beim Baseball."
+          ],
+          "answer": 0,
+          "at": "h6-pc24-04"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc24-10",
+          "q": {
+            "id": "h6-pc24-q1",
+            "zh": "嫦娥四号做了一件什么事？",
+            "words": [
+              "嫦娥|chang2 e2",
+              "四|si4",
+              "号|hao4",
+              "做|zuo4",
+              "了|le5",
+              "一|yi1",
+              "件|jian4",
+              "什么|shen2 me5",
+              "事|shi4"
+            ],
+            "spoken": "chang2 e2/si4/hao4/zuo4/le5/yi2/jian4/shen2 me5/shi4 ?",
+            "de": "Was hat Chang’e 4 geschafft?"
+          },
+          "options": [
+            {
+              "id": "h6-pc24-q1a",
+              "zh": "它落在了月球的另一面，在这以前谁也没有去过。",
+              "words": [
+                "它|ta1",
+                "落|luo4",
+                "在|zai4",
+                "了|le5",
+                "月球|yue4 qiu2",
+                "的|de5",
+                "另|ling4",
+                "一|yi1",
+                "面|mian4",
+                "在|zai4",
+                "这|zhe4",
+                "以前|yi3 qian2",
+                "谁|shei2",
+                "也|ye3",
+                "没有|mei2 you3",
+                "去|qu4",
+                "过|guo4"
+              ],
+              "spoken": "ta1/luo4/zai4/le5/yue4 qiu2/de5/ling4/yi2/mian4 , zai4/zhe4/yi3 qian2/shei2/ye3/mei2 you3/qu4/guo4 .",
+              "de": "Sie ist auf der anderen Seite des Mondes gelandet, wo vorher niemand war."
+            },
+            {
+              "id": "h6-pc24-q1b",
+              "zh": "它带回了两公斤的水。",
+              "words": [
+                "它|ta1",
+                "带|dai4",
+                "回|hui2",
+                "了|le5",
+                "两|liang3",
+                "公斤|gong1 jin1",
+                "的|de5",
+                "水|shui3"
+              ],
+              "spoken": "ta1/dai4/hui2/le5/liang3/gong1 jin1/de5/shui3 .",
+              "de": "Sie hat zwei Kilo Wasser mitgebracht."
+            },
+            {
+              "id": "h6-pc24-q1c",
+              "zh": "它把三个人送上了月球。",
+              "words": [
+                "它|ta1",
+                "把|ba3",
+                "三|san1",
+                "个人|ge4 ren2",
+                "送|song4",
+                "上|shang4",
+                "了|le5",
+                "月球|yue4 qiu2"
+              ],
+              "spoken": "ta1/ba3/san1/ge4 ren2/song4/shang4/le5/yue4 qiu2 .",
+              "de": "Sie hat drei Menschen auf den Mond gebracht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-pc24-12",
+          "gap": 1,
+          "wrong": [
+            "此外|ci3 wai4",
+            "然而|ran2 er2"
+          ]
+        },
+        {
+          "q": "Wie viel hat Chang’e 6 vom Mond mitgebracht?",
+          "options": [
+            "Etwas über 1.900 Gramm Boden und Gestein.",
+            "Neunzehn Kilo Gestein.",
+            "Eine einzige Gesteinsprobe von zehn Gramm."
+          ],
+          "answer": 0,
+          "at": "h6-pc24-14"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc24-16",
+          "q": {
+            "id": "h6-pc24-q2",
+            "zh": "为什么每一克都很宝贵？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "每|mei3",
+              "一|yi1",
+              "克|ke4",
+              "都|dou1",
+              "很|hen3",
+              "宝贵|bao3 gui4"
+            ],
+            "spoken": "wei4 shen2 me5/mei3/yi2/ke4/dou1/hen2/bao3 gui4 ?",
+            "de": "Warum ist jedes Gramm kostbar?"
+          },
+          "options": [
+            {
+              "id": "h6-pc24-q2a",
+              "zh": "因为它能告诉我们月球是怎么形成的。",
+              "words": [
+                "因为|yin1 wei4",
+                "它|ta1",
+                "能|neng2",
+                "告诉|gao4 su5",
+                "我们|wo3 men5",
+                "月球|yue4 qiu2",
+                "是|shi4",
+                "怎么|zen3 me5",
+                "形成|xing2 cheng2",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/ta1/neng2/gao4 su5/wo3 men5/yue4 qiu2/shi4/zen3 me5/xing2 cheng2/de5 .",
+              "de": "Weil es verrät, wie der Mond entstanden ist."
+            },
+            {
+              "id": "h6-pc24-q2b",
+              "zh": "因为可以卖很多钱。",
+              "words": [
+                "因为|yin1 wei4",
+                "可以|ke3 yi3",
+                "卖|mai4",
+                "很|hen3",
+                "多|duo1",
+                "钱|qian2"
+              ],
+              "spoken": "yin1 wei4/ke2 yi3/mai4/hen3/duo1/qian2 .",
+              "de": "Weil man es teuer verkaufen kann."
+            },
+            {
+              "id": "h6-pc24-q2c",
+              "zh": "因为可以用它建房子。",
+              "words": [
+                "因为|yin1 wei4",
+                "可以|ke3 yi3",
+                "用|yong4",
+                "它|ta1",
+                "建|jian4",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "yin1 wei4/ke2 yi3/yong4/ta1/jian4/fang2 zi5 .",
+              "de": "Weil man damit Häuser bauen kann."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist Chinas Ziel bis 2030?",
+          "options": [
+            "Dass Chinesen auf dem Mond landen.",
+            "Dass die Raumstation fertig wird.",
+            "Dass eine Sonde zum Mars fliegt."
+          ],
+          "answer": 0,
+          "at": "h6-pc24-18"
+        },
+        {
+          "type": "who",
+          "line": "h6-pc24-22"
+        },
+        {
+          "type": "zh",
+          "from": "h6-pc24-26",
+          "at": "h6-pc24-28",
+          "q": {
+            "id": "h6-pc24-q3",
+            "zh": "在空间站里，人为什么不能用杯子喝水？",
+            "words": [
+              "在|zai4",
+              "空间站|kong1 jian1 zhan4",
+              "里|li3",
+              "人为|ren2 wei2",
+              "什么|shen2 me5",
+              "不|bu4",
+              "能|neng2",
+              "用|yong4",
+              "杯子|bei1 zi5",
+              "喝|he1",
+              "水|shui3"
+            ],
+            "spoken": "zai4/kong1 jian1 zhan4/li3 , ren2 wei2/shen2 me5/bu4/neng2/yong4/bei1 zi5/he1/shui3 ?",
+            "de": "Warum kann man in der Raumstation nicht aus einem Becher trinken?"
+          },
+          "options": [
+            {
+              "id": "h6-pc24-q3a",
+              "zh": "因为所有的东西都会浮起来，水会变成液体球。",
+              "words": [
+                "因为|yin1 wei4",
+                "所有|suo3 you3",
+                "的|de5",
+                "东西|dong1 xi5",
+                "都|dou1",
+                "会|hui4",
+                "浮|fu2",
+                "起来|qi3 lai2",
+                "水|shui3",
+                "会|hui4",
+                "变成|bian4 cheng2",
+                "液体|ye4 ti3",
+                "球|qiu2"
+              ],
+              "spoken": "yin1 wei4/suo2 you3/de5/dong1 xi5/dou1/hui4/fu2/qi3 lai5 , shui3/hui4/bian4 cheng2/ye4 ti3/qiu2 .",
+              "de": "Weil alles schwebt und das Wasser zu Kugeln wird."
+            },
+            {
+              "id": "h6-pc24-q3b",
+              "zh": "因为空间站里没有杯子。",
+              "words": [
+                "因为|yin1 wei4",
+                "空间站|kong1 jian1 zhan4",
+                "里|li3",
+                "没有|mei2 you3",
+                "杯子|bei1 zi5"
+              ],
+              "spoken": "yin1 wei4/kong1 jian1 zhan4/li3/mei2 you3/bei1 zi5 .",
+              "de": "Weil es in der Raumstation keine Becher gibt."
+            },
+            {
+              "id": "h6-pc24-q3c",
+              "zh": "因为水太贵了。",
+              "words": [
+                "因为|yin1 wei4",
+                "水|shui3",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/shui3/tai4/gui4/le5 .",
+              "de": "Weil Wasser zu teuer ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sieht man die Raumstation am Abend so hell?",
+          "options": [
+            "Die Sonne strahlt sie an.",
+            "Sie hat starke Lampen.",
+            "Sie fliegt sehr tief über Peking."
+          ],
+          "answer": 0,
+          "at": "h6-pc24-31"
+        },
+        {
+          "type": "zh",
+          "at": "h6-pc24-33",
+          "q": {
+            "id": "h6-pc24-q4",
+            "zh": "保罗觉得儿子应该先做什么？",
+            "words": [
+              "保罗|bao3 luo2",
+              "觉得|jue2 de5",
+              "儿子|er2 zi5",
+              "应该|ying1 gai1",
+              "先|xian1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bao3 luo2/jue2 de5/er2 zi5/ying1 gai1/xian1/zuo4/shen2 me5 ?",
+            "de": "Was soll der Sohn nach Pauls Meinung zuerst tun?"
+          },
+          "options": [
+            {
+              "id": "h6-pc24-q4a",
+              "zh": "先把数学学好。",
+              "words": [
+                "先|xian1",
+                "把|ba3",
+                "数学|shu4 xue2",
+                "学|xue2",
+                "好|hao3"
+              ],
+              "spoken": "xian1/ba3/shu4 xue2/xue2/hao3 .",
+              "de": "Erst in Mathe richtig gut werden."
+            },
+            {
+              "id": "h6-pc24-q4b",
+              "zh": "先去空间站看一看。",
+              "words": [
+                "先|xian1",
+                "去|qu4",
+                "空间站|kong1 jian1 zhan4",
+                "看一看|kan4 yi5 kan4"
+              ],
+              "spoken": "xian1/qu4/kong1 jian1 zhan4/kan4 yi5 kan4 .",
+              "de": "Erst einmal die Raumstation besuchen."
+            },
+            {
+              "id": "h6-pc24-q4c",
+              "zh": "先多看星星。",
+              "words": [
+                "先|xian1",
+                "多|duo1",
+                "看|kan4",
+                "星星|xing1 xing5"
+              ],
+              "spoken": "xian1/duo1/kan4/xing1 xing5 .",
+              "de": "Erst mehr Sterne anschauen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-pc24-06",
+            "h6-pc24-20",
+            "h6-pc24-35"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "探索|tan4 suo3",
+            "元素|yuan2 su4",
+            "基地|ji1 di4",
+            "物体|wu4 ti3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

@@ -2428,6 +2428,109 @@
         "by": "Claude",
         "date": "2026-12-27"
       }
+    },
+    {
+      "id": "h6-g460",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 451",
+      "title": "Wer wen wie macht: 把妈妈气得 (bǎ māma qì de) …",
+      "summary": "In manchen 把-Sätzen steht nach 把 die Person, die danach etwas fühlt oder tut. Vorn steht, was das auslöst. 孩子把妈妈气得睡不着觉 (háizi bǎ māma qì de shuì bu zháo jiào)。 Das Kind ärgert die Mutter so, dass sie nicht schlafen kann.",
+      "explain": [
+        "Vorn steht die Ursache: eine Person, eine Sache oder ein Ereignis. 恐龙的尖牙齿把女儿吓得往后退了两步。 Die spitzen Zähne des Dinosauriers erschrecken die Tochter so, dass sie zwei Schritte zurückweicht. Die Person nach 把 erschrickt und weicht zurück: Sie tut das, was hinten steht.",
+        "Das Verb ist meist ein Gefühl oder Zustand: 气 (qì), 急, 吓 (xià), 累, 热, 感动, 高兴, auch 问 oder 说. Dahinter folgt 得 (de) mit der Folge oder ein Ergebnis wie 哭了, 笑了: 那个故事把大家感动哭了。 Die Geschichte hat alle zu Tränen gerührt.",
+        "Im Deutschen hilft „bringt jemanden so weit, dass …“ oder „macht jemanden so …, dass …“. Mit 被 dreht man den Satz um: 妈妈被孩子气得睡不着觉 (māma bèi háizi qì de shuì bu zháo jiào)."
+      ],
+      "patterns": [
+        {
+          "form": "Ursache + 把 + Person + Verb + 得 (de) + Folge",
+          "de": "bringt jemanden so weit, dass …"
+        },
+        {
+          "form": "Ursache + 把 + Person + Verb + Ergebnis",
+          "de": "macht jemanden …: 把大家感动哭了"
+        }
+      ],
+      "examples": [
+        "h6-l114-s29",
+        "h6-l114-s30",
+        "h6-l114-s31",
+        "h6-l114-s32"
+      ],
+      "pitfalls": [
+        "Hinter dem Verb muss etwas folgen: nicht 这个问题把她问了, sondern 这个问题把她问得说不出话来 (zhège wèntí bǎ tā wèn de shuō bu chū huà lái) oder 把她问住了 (wènzhù le).",
+        "Anders als im gewöhnlichen 把-Satz wird mit der Person nach 把 nichts gemacht: Sie selbst ärgert sich, erschrickt, lacht oder weint."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g461",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 452",
+      "title": "Mal so, mal so: 一时 … 一时 …",
+      "summary": "一时 (yìshí) kennst du als „vorübergehend, für einen Moment“. Doppelt heißt 一时 A，一时 B „bald A, bald B“: Etwas wechselt schnell hin und her, ohne Ordnung. 天气一时冷，一时热。 Das Wetter ist mal kalt, mal heiß.",
+      "explain": [
+        "Wie 一会儿…一会儿… (HSK 3) steht 一时 jedes Mal direkt vor dem Verb oder Adjektiv, das Subjekt nur einmal vorn: 她一时想研究蚂蚁，一时想去跳舞。 Mal will sie Ameisen erforschen, mal tanzen gehen. 一时…一时… klingt etwas schriftlicher und betont, dass sich etwas oft und unberechenbar ändert.",
+        "Die beiden Teile sind gleich gebaut und verschieden oder gegensätzlich: 一时高兴，一时难过 „mal froh, mal traurig“; 价格一时上升，一时下降 „die Preise steigen mal, mal fallen sie“.",
+        "Allein bleibt 一时 „für einen Moment, vorübergehend“: 我一时想不起来他的名字 (wǒ yìshí xiǎng bu qǐlái tā de míngzi) „sein Name fällt mir gerade nicht ein“."
+      ],
+      "patterns": [
+        {
+          "form": "一时 + A，一时 + B",
+          "de": "mal A, mal B (wechselt schnell)"
+        },
+        {
+          "form": "一时 + Verb",
+          "de": "gerade, für einen Moment"
+        }
+      ],
+      "examples": [
+        "h6-l115-s29",
+        "h6-l115-s30",
+        "h6-l115-s31",
+        "h6-l115-s32"
+      ],
+      "pitfalls": [
+        "Was regelmäßig nach Plan wechselt, sagt man nicht mit 一时…一时…, sondern nennt die Zeiten oder sagt 有时…有时… „manchmal …, manchmal …“: 星期一弹钢琴，星期三游泳.",
+        "Nicht zweimal dasselbe: 一时哭，一时笑, nicht 一时哭，一时哭."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g469",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Chinas Mondprogramm und die Mondgöttin",
+      "summary": "Eine alte Sage erzählt von 嫦娥 (Cháng’é): Sie nahm ein Mittel, das unsterblich macht, wurde ganz leicht und flog zum Mond. Dort lebt sie seither, und bei ihr ein weißer Hase. Nach ihr heißt Chinas Mondprogramm: Die Sonden heißen 嫦娥一号 (Cháng’é yī hào), 嫦娥二号 (Cháng’é èr hào) und so weiter.",
+      "explain": [
+        "Der Hase der Sage heißt 玉兔 (yùtù), „Jadehase“. So heißen auch die kleinen chinesischen Fahrzeuge, die über den Mond fahren. Am Mittherbstfest erzählt man Kindern die Sage, wenn die Familie den vollen Mond anschaut.",
+        "Am 3. Januar 2019 landete 嫦娥四号 als erste Sonde überhaupt weich auf der Rückseite des Mondes, die man von der Erde aus nie sieht. 2024 brachte 嫦娥六号 1935,3 Gramm Gestein und Boden von dort zur Erde, die ersten Proben von der Rückseite.",
+        "Das bemannte Raumfahrtprogramm hat als Ziel genannt, dass vor 2030 Chinesinnen und Chinesen auf dem Mond landen: 2030年前实现中国人登陆月球 (nián qián shíxiàn Zhōngguó rén dēnglù yuèqiú)."
+      ],
+      "patterns": [
+        {
+          "form": "嫦娥奔月 (Cháng’é bēn yuè)",
+          "de": "Chang’e fliegt zum Mond (die Sage)"
+        },
+        {
+          "form": "玉兔 (yùtù)",
+          "de": "Jadehase; Name der Mondfahrzeuge"
+        },
+        {
+          "form": "月球背面 (yuèqiú bèimiàn)",
+          "de": "Rückseite des Mondes"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

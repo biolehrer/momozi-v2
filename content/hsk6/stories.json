@@ -24168,6 +24168,999 @@
       }
     },
     {
+      "id": "h6-st24",
+      "title": "Eine Nacht ohne Licht",
+      "scene": "Spätabends bei Paul: Der Sohn sucht ein Fernrohr im Netz und denkt an eine Nacht im Sommerlager.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h6-st24-01",
+          "zh": "星期六晚上十点多，丽娜走了，保罗在厨房洗碗。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "多|duo1",
+            "丽娜|li4 na4",
+            "走|zou3",
+            "了|le5",
+            "保罗|bao3 luo2",
+            "在|zai4",
+            "厨房|chu2 fang2",
+            "洗|xi3",
+            "碗|wan3"
+          ],
+          "spoken": "xing1 qi1/liu4/wan3 shang5/shi2/dian3/duo1 , li4 na4/zou3/le5 , bao3 luo2/zai4/chu2 fang2/xi2/wan3 .",
+          "de": "Am Samstag nach zehn Uhr abends ist Lena gegangen, Paul spült in der Küche.",
+          "lit": "Samstagabend nach zehn ist Lena gegangen, Paul wäscht in der Küche Schalen."
+        },
+        {
+          "id": "h6-st24-02",
+          "zh": "儿子还坐在电脑前，看着那款国产的望远镜，一边看，一边想起了八月的夏令营。",
+          "words": [
+            "儿子|er2 zi5",
+            "还|hai2",
+            "坐|zuo4",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "前|qian2",
+            "看|kan4",
+            "着|zhe5",
+            "那|na4",
+            "款|kuan3",
+            "国产|guo2 chan3",
+            "的|de5",
+            "望远镜|wang4 yuan3 jing4",
+            "一边|yi4 bian1",
+            "看|kan4",
+            "一边|yi4 bian1",
+            "想|xiang3",
+            "起|qi3",
+            "了|le5",
+            "八|ba1",
+            "月|yue4",
+            "的|de5",
+            "夏令营|xia4 ling4 ying2"
+          ],
+          "spoken": "er2 zi5/hai2/zuo4/zai4/dian4 nao3/qian2 , kan4/zhe5/na4/kuan3/guo2 chan3/de5/wang4 yuan3 jing4 , yi4 bian1/kan4 , yi4 bian1/xiang2/qi3/le5/ba1/yue4/de5/xia4 ling4 ying2 .",
+          "de": "Der Sohn sitzt noch am Computer, schaut sich das chinesische Fernrohr an und denkt dabei an das Sommerlager im August.",
+          "lit": "Der Sohn sitzt noch vor dem Computer, schaut jenes heimische Fernrohr an, und während er schaut, erinnert er sich an das Sommerlager im August."
+        },
+        {
+          "id": "h6-st24-03",
+          "zh": "钱他已经存够了，他担心的是爸爸不同意。",
+          "words": [
+            "钱|qian2",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "存|cun2",
+            "够|gou4",
+            "了|le5",
+            "他|ta1",
+            "担心|dan1 xin1",
+            "的|de5",
+            "是|shi4",
+            "爸爸|ba4 ba5",
+            "不|bu4",
+            "同意|tong2 yi4"
+          ],
+          "spoken": "qian2/ta1/yi3 jing1/cun2/gou4/le5 , ta1/dan1 xin1/de5/shi4/ba4 ba5/bu4/tong2 yi4 .",
+          "de": "Das Geld hat er schon zusammengespart; Sorgen macht ihm nur, dass Papa nicht einverstanden sein könnte.",
+          "lit": "Das Geld hat er schon genug gespart, was ihn besorgt, ist, dass Papa nicht einverstanden ist."
+        },
+        {
+          "id": "h6-st24-04",
+          "para": true,
+          "zh": "夏令营在内蒙古的草原上，离最近的城市也有两百公里。",
+          "words": [
+            "夏令营|xia4 ling4 ying2",
+            "在|zai4",
+            "内蒙古|nei4 meng3 gu3",
+            "的|de5",
+            "草原|cao3 yuan2",
+            "上|shang4",
+            "离|li2",
+            "最近|zui4 jin4",
+            "的|de5",
+            "城市|cheng2 shi4",
+            "也|ye3",
+            "有|you3",
+            "两|liang3",
+            "百|bai3",
+            "公里|gong1 li3"
+          ],
+          "spoken": "xia4 ling4 ying2/zai4/nei4 meng2 gu3/de5/cao3 yuan2/shang4 , li2/zui4 jin4/de5/cheng2 shi4/ye2/you2/liang2/bai3/gong1 li3 .",
+          "de": "Das Lager lag im Grasland der Inneren Mongolei, zweihundert Kilometer von der nächsten Stadt entfernt.",
+          "lit": "Das Sommerlager war auf dem Grasland der Inneren Mongolei, bis zur nächsten Stadt waren es auch zweihundert Kilometer."
+        },
+        {
+          "id": "h6-st24-05",
+          "zh": "第一天和第二天晚上，他们住的地方一直开着灯，老师用电脑给大家讲星星。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "和|he2",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "他们|ta1 men5",
+            "住|zhu4",
+            "的|de5",
+            "地方|di4 fang5",
+            "一直|yi4 zhi2",
+            "开|kai1",
+            "着|zhe5",
+            "灯|deng1",
+            "老师|lao3 shi1",
+            "用|yong4",
+            "电脑|dian4 nao3",
+            "给|gei3",
+            "大家|da4 jia1",
+            "讲|jiang3",
+            "星星|xing1 xing5"
+          ],
+          "spoken": "di4/yi1/tian1/he2/di4/er4/tian1/wan3 shang5 , ta1 men5/zhu4/de5/di4 fang5/yi4 zhi2/kai1/zhe5/deng1 , lao3 shi1/yong4/dian4 nao2/gei3/da4 jia1/jiang3/xing1 xing5 .",
+          "de": "In den ersten beiden Nächten brannte dort, wo sie wohnten, die ganze Zeit Licht, und der Lehrer erklärte ihnen die Sterne am Computer.",
+          "lit": "Am ersten und zweiten Abend waren dort, wo sie wohnten, die ganze Zeit die Lampen an, der Lehrer erklärte allen mit dem Computer die Sterne."
+        },
+        {
+          "id": "h6-st24-06",
+          "zh": "他们抬头看天，也只能看到几颗最亮的星星，跟北京差不了多少。",
+          "words": [
+            "他们|ta1 men5",
+            "抬头|tai2 tou2",
+            "看|kan4",
+            "天|tian1",
+            "也|ye3",
+            "只能|zhi3 neng2",
+            "看|kan4",
+            "到|dao4",
+            "几|ji3",
+            "颗|ke1",
+            "最|zui4",
+            "亮|liang4",
+            "的|de5",
+            "星星|xing1 xing5",
+            "跟|gen1",
+            "北京|bei3 jing1",
+            "差|cha4",
+            "不|bu4",
+            "了|liao3",
+            "多少|duo1 shao5"
+          ],
+          "spoken": "ta1 men5/tai2 tou2/kan4/tian1 , ye2/zhi3 neng2/kan4/dao4/ji3/ke1/zui4/liang4/de5/xing1 xing5 , gen1/bei3 jing1/cha4/bu4/liao3/duo1 shao5 .",
+          "de": "Wenn sie zum Himmel schauten, sahen sie nur ein paar der hellsten Sterne, kaum anders als in Peking.",
+          "lit": "Sie hoben den Kopf und schauten zum Himmel, konnten auch nur ein paar der hellsten Sterne sehen, nicht viel anders als Peking."
+        },
+        {
+          "id": "h6-st24-07",
+          "para": true,
+          "zh": "第三天晚上，他们正在外面吃东西，突然停了电，四周什么也看不见了。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "他们|ta1 men5",
+            "正在|zheng4 zai4",
+            "外面|wai4 mian4",
+            "吃|chi1",
+            "东西|dong1 xi5",
+            "突然|tu1 ran2",
+            "停|ting2",
+            "了|le5",
+            "电|dian4",
+            "四周|si4 zhou1",
+            "什么|shen2 me5",
+            "也|ye3",
+            "看|kan4",
+            "不见|bu2 jian4",
+            "了|le5"
+          ],
+          "spoken": "di4/san1/tian1/wan3 shang5 , ta1 men5/zheng4 zai4/wai4 mian5/chi1/dong1 xi5 , tu1 ran2/ting2/le5/dian4 , si4 zhou1/shen2 me5/ye3/kan4/bu2 jian4/le5 .",
+          "de": "Am dritten Abend aßen sie gerade draußen, als plötzlich der Strom ausfiel und man ringsum nichts mehr sah.",
+          "lit": "Am dritten Abend aßen sie gerade draußen etwas, plötzlich fiel der Strom aus, ringsum war nichts mehr zu sehen."
+        },
+        {
+          "id": "h6-st24-08",
+          "zh": "这突然的黑暗把几个同学吓得叫了起来，有的人开始找手机。",
+          "words": [
+            "这|zhe4",
+            "突然|tu1 ran2",
+            "的|de5",
+            "黑暗|hei1 an4",
+            "把|ba3",
+            "几|ji3",
+            "个|ge4",
+            "同学|tong2 xue2",
+            "吓|xia4",
+            "得|de5",
+            "叫|jiao4",
+            "了|le5",
+            "起来|qi3 lai2",
+            "有的|you3 de5",
+            "人|ren2",
+            "开始|kai1 shi3",
+            "找|zhao3",
+            "手机|shou3 ji1"
+          ],
+          "spoken": "zhe4/tu1 ran2/de5/hei1 an4/ba2/ji3/ge5/tong2 xue2/xia4/de5/jiao4/le5/qi3 lai5 , you3 de5/ren2/kai1 shi2/zhao2/shou3 ji1 .",
+          "de": "Die plötzliche Dunkelheit erschreckte ein paar Mitschüler so, dass sie aufschrien; einige suchten nach ihren Handys.",
+          "lit": "Diese plötzliche Dunkelheit erschreckte einige Mitschüler so, dass sie losschrien, manche fingen an, ihr Handy zu suchen."
+        },
+        {
+          "id": "h6-st24-09",
+          "zh": "他却抬起头，看到天上有一条白色的、像云一样的东西，从天的这一边一直到那一边。",
+          "words": [
+            "他|ta1",
+            "却|que4",
+            "抬|tai2",
+            "起|qi3",
+            "头|tou2",
+            "看|kan4",
+            "到|dao4",
+            "天上|tian1 shang4",
+            "有|you3",
+            "一|yi1",
+            "条|tiao2",
+            "白色|bai2 se4",
+            "的|de5",
+            "像|xiang4",
+            "云|yun2",
+            "一样|yi2 yang4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "从|cong2",
+            "天|tian1",
+            "的|de5",
+            "这|zhe4",
+            "一边|yi4 bian1",
+            "一直|yi4 zhi2",
+            "到|dao4",
+            "那|na4",
+            "一边|yi4 bian1"
+          ],
+          "spoken": "ta1/que4/tai2/qi3/tou2 , kan4/dao4/tian1 shang4/you3/yi4/tiao2/bai2 se4/de5 , xiang4/yun2/yi2 yang4/de5/dong1 xi5 , cong2/tian1/de5/zhe4/yi4 bian1/yi4 zhi2/dao4/na4/yi4 bian1 .",
+          "de": "Er aber hob den Kopf und sah am Himmel ein weißes Band wie eine Wolke, das von einem Ende des Himmels bis zum anderen reichte.",
+          "lit": "Er aber hob den Kopf und sah, dass am Himmel ein weißes, wolkenähnliches Ding war, von dieser Seite des Himmels bis zu jener."
+        },
+        {
+          "id": "h6-st24-10",
+          "zh": "老师在旁边轻轻地说，那就是银河。",
+          "words": [
+            "老师|lao3 shi1",
+            "在|zai4",
+            "旁边|pang2 bian1",
+            "轻|qing1",
+            "轻|qing1",
+            "地|de5",
+            "说|shuo1",
+            "那|na4",
+            "就是|jiu4 shi4",
+            "银河|yin2 he2"
+          ],
+          "spoken": "lao3 shi1/zai4/pang2 bian1/qing1/qing1/de5/shuo1 , na4/jiu4 shi4/yin2 he2 .",
+          "de": "Der Lehrer neben ihm sagte leise, das sei die Milchstraße.",
+          "lit": "Der Lehrer sagte daneben leise, das ist eben die Milchstraße."
+        },
+        {
+          "id": "h6-st24-11",
+          "zh": "草原上没有城市的灯光，所以银河看得特别清楚。",
+          "words": [
+            "草原|cao3 yuan2",
+            "上|shang4",
+            "没有|mei2 you3",
+            "城市|cheng2 shi4",
+            "的|de5",
+            "灯光|deng1 guang1",
+            "所以|suo3 yi3",
+            "银河|yin2 he2",
+            "看|kan4",
+            "得|de5",
+            "特别|te4 bie2",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "cao3 yuan2/shang4/mei2 you3/cheng2 shi4/de5/deng1 guang1 , suo2 yi3/yin2 he2/kan4/de5/te4 bie2/qing1 chu5 .",
+          "de": "Auf dem Grasland gab es keine Lichter einer Stadt, darum sah man die Milchstraße besonders deutlich.",
+          "lit": "Auf dem Grasland gibt es nicht das Lampenlicht der Stadt, darum sah man die Milchstraße besonders klar."
+        },
+        {
+          "id": "h6-st24-12",
+          "zh": "他一时看看这里，一时又看看那里，觉得自己的眼睛根本不够用。",
+          "words": [
+            "他|ta1",
+            "一时|yi4 shi2",
+            "看看|kan4 kan5",
+            "这里|zhe4 li3",
+            "一时|yi4 shi2",
+            "又|you4",
+            "看看|kan4 kan5",
+            "那里|na4 li3",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "根本|gen1 ben3",
+            "不够|bu2 gou4",
+            "用|yong4"
+          ],
+          "spoken": "ta1/yi4 shi2/kan4 kan5/zhe4 li5 , yi4 shi2/you4/kan4 kan5/na4 li5 , jue2 de5/zi4 ji3/de5/yan3 jing5/gen1 ben3/bu2 gou4/yong4 .",
+          "de": "Mal schaute er hierhin, mal dorthin, und hatte das Gefühl, seine Augen reichten gar nicht aus.",
+          "lit": "Mal schaute er hierher, mal wieder dorthin, er fand, seine eigenen Augen reichten überhaupt nicht aus."
+        },
+        {
+          "id": "h6-st24-13",
+          "para": true,
+          "zh": "以前他在书上、在网上看过很多次银河的照片，可是自己用眼睛看，完全是另一回事。",
+          "words": [
+            "以前|yi3 qian2",
+            "他|ta1",
+            "在|zai4",
+            "书|shu1",
+            "上|shang4",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "看|kan4",
+            "过|guo4",
+            "很|hen3",
+            "多|duo1",
+            "次|ci4",
+            "银河|yin2 he2",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "可是|ke3 shi4",
+            "自己|zi4 ji3",
+            "用|yong4",
+            "眼睛|yan3 jing5",
+            "看|kan4",
+            "完全|wan2 quan2",
+            "是|shi4",
+            "另|ling4",
+            "一|yi1",
+            "回|hui2",
+            "事|shi4"
+          ],
+          "spoken": "yi3 qian2/ta1/zai4/shu1/shang5 , zai4/wang3 shang5/kan4/guo4/hen3/duo1/ci4/yin2 he2/de5/zhao4 pian4 , ke3 shi4/zi4 ji3/yong4/yan3 jing5/kan4 , wan2 quan2/shi4/ling4/yi4/hui2/shi4 .",
+          "de": "Bilder der Milchstraße hatte er schon oft in Büchern und im Netz gesehen, aber sie mit eigenen Augen zu sehen, war etwas ganz anderes.",
+          "lit": "Früher hatte er in Büchern und im Netz viele Male Fotos der Milchstraße gesehen, aber selbst mit den Augen zu sehen, war eine ganz andere Sache."
+        },
+        {
+          "id": "h6-st24-14",
+          "zh": "半个小时以后，电来了，大家都回去睡觉，他却一个人在外面坐到了很晚。",
+          "words": [
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "以后|yi3 hou4",
+            "电|dian4",
+            "来|lai2",
+            "了|le5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "回去|hui2 qu4",
+            "睡觉|shui4 jiao4",
+            "他|ta1",
+            "却|que4",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "坐|zuo4",
+            "到|dao4",
+            "了|le5",
+            "很|hen3",
+            "晚|wan3"
+          ],
+          "spoken": "ban4/ge5/xiao3 shi2/yi3 hou4 , dian4/lai2/le5 , da4 jia1/dou1/hui2 qu5/shui4 jiao4 , ta1/que4/yi2/ge4 ren2/zai4/wai4 mian5/zuo4/dao4/le5/hen2/wan3 .",
+          "de": "Nach einer halben Stunde war der Strom wieder da, alle gingen schlafen, er aber saß allein noch lange draußen.",
+          "lit": "Eine halbe Stunde später kam der Strom, alle gingen zurück schlafen, er aber saß allein draußen bis sehr spät."
+        },
+        {
+          "id": "h6-st24-15",
+          "zh": "从那天晚上起，他就想好了：以后要研究天文。",
+          "words": [
+            "从|cong2",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "起|qi3",
+            "他|ta1",
+            "就|jiu4",
+            "想|xiang3",
+            "好|hao3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "要|yao4",
+            "研究|yan2 jiu1",
+            "天文|tian1 wen2"
+          ],
+          "spoken": "cong2/na4/tian1/wan3 shang5/qi3 , ta1/jiu4/xiang2/hao3/le5 : yi3 hou4/yao4/yan2 jiu1/tian1 wen2 .",
+          "de": "Seit jener Nacht wusste er: Später will er Astronomie studieren.",
+          "lit": "Von jenem Abend an hatte er es sich überlegt: Später will er Astronomie erforschen."
+        },
+        {
+          "id": "h6-st24-16",
+          "para": true,
+          "zh": "今天在天文馆，灯一关，头上又出现了那条银河。",
+          "words": [
+            "今天|jin1 tian1",
+            "在|zai4",
+            "天文馆|tian1 wen2 guan3",
+            "灯|deng1",
+            "一|yi1",
+            "关|guan1",
+            "头|tou2",
+            "上|shang4",
+            "又|you4",
+            "出现|chu1 xian4",
+            "了|le5",
+            "那|na4",
+            "条|tiao2",
+            "银河|yin2 he2"
+          ],
+          "spoken": "jin1 tian1/zai4/tian1 wen2 guan3 , deng1/yi4/guan1 , tou2/shang4/you4/chu1 xian4/le5/na4/tiao2/yin2 he2 .",
+          "de": "Heute im Planetarium erschien, als das Licht ausging, über ihnen wieder diese Milchstraße.",
+          "lit": "Heute im Planetarium, sobald das Licht aus war, erschien über dem Kopf wieder jene Milchstraße."
+        },
+        {
+          "id": "h6-st24-17",
+          "zh": "别人只觉得星星很多，他却马上认了出来：这就是草原上的那片天。",
+          "words": [
+            "别人|bie2 ren2",
+            "只|zhi3",
+            "觉得|jue2 de5",
+            "星星|xing1 xing5",
+            "很|hen3",
+            "多|duo1",
+            "他|ta1",
+            "却|que4",
+            "马上|ma3 shang4",
+            "认|ren4",
+            "了|le5",
+            "出来|chu1 lai2",
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "草原|cao3 yuan2",
+            "上|shang4",
+            "的|de5",
+            "那|na4",
+            "片|pian4",
+            "天|tian1"
+          ],
+          "spoken": "bie2 ren2/zhi3/jue2 de5/xing1 xing5/hen3/duo1 , ta1/que4/ma3 shang4/ren4/le5/chu1 lai5 : zhe4/jiu4 shi4/cao3 yuan2/shang4/de5/na4/pian4/tian1 .",
+          "de": "Die anderen fanden nur, dass es viele Sterne waren; er aber erkannte sofort: Das war der Himmel über dem Grasland.",
+          "lit": "Die anderen fanden nur, dass die Sterne viele sind, er aber erkannte es sofort: Das ist eben jenes Stück Himmel auf dem Grasland."
+        },
+        {
+          "id": "h6-st24-18",
+          "zh": "他把这件事告诉了爸爸，爸爸只是点了点头，又提醒他先把数学学好。",
+          "words": [
+            "他|ta1",
+            "把|ba3",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "告诉|gao4 su5",
+            "了|le5",
+            "爸爸|ba4 ba5",
+            "爸爸|ba4 ba5",
+            "只是|zhi3 shi4",
+            "点|dian3",
+            "了|le5",
+            "点头|dian3 tou2",
+            "又|you4",
+            "提醒|ti2 xing3",
+            "他|ta1",
+            "先|xian1",
+            "把|ba3",
+            "数学|shu4 xue2",
+            "学|xue2",
+            "好|hao3"
+          ],
+          "spoken": "ta1/ba3/zhe4/jian4/shi4/gao4 su5/le5/ba4 ba5 , ba4 ba5/zhi3 shi4/dian3/le5/dian3 tou2 , you4/ti2 xing3/ta1/xian1/ba3/shu4 xue2/xue2/hao3 .",
+          "de": "Er erzählte es seinem Vater, doch der nickte nur und erinnerte ihn wieder daran, zuerst in Mathe gut zu werden.",
+          "lit": "Er erzählte dem Papa diese Sache, der Papa nickte nur kurz und erinnerte ihn wieder, zuerst Mathe gut zu lernen."
+        },
+        {
+          "id": "h6-st24-19",
+          "zh": "想到这里，他有点儿生气，关上了电脑。",
+          "words": [
+            "想|xiang3",
+            "到|dao4",
+            "这里|zhe4 li3",
+            "他|ta1",
+            "有点儿|you3 dian3 r5",
+            "生气|sheng1 qi4",
+            "关|guan1",
+            "上|shang4",
+            "了|le5",
+            "电脑|dian4 nao3"
+          ],
+          "spoken": "xiang3/dao4/zhe4 li5 , ta1/you2 dian3 r5/sheng1 qi4 , guan1/shang4/le5/dian4 nao3 .",
+          "de": "Als er daran denkt, ärgert er sich ein bisschen und klappt den Computer zu.",
+          "lit": "Als er bis hierher denkt, ist er ein bisschen verärgert und schaltet den Computer aus."
+        },
+        {
+          "id": "h6-st24-20",
+          "para": true,
+          "zh": "第二天早上，他一起床，就看到桌子上放着一台旧望远镜。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "他|ta1",
+            "一|yi1",
+            "起床|qi3 chuang2",
+            "就|jiu4",
+            "看|kan4",
+            "到|dao4",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "放|fang4",
+            "着|zhe5",
+            "一|yi1",
+            "台|tai2",
+            "旧|jiu4",
+            "望远镜|wang4 yuan3 jing4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , ta1/yi4/qi3 chuang2 , jiu4/kan4/dao4/zhuo1 zi5/shang5/fang4/zhe5/yi4/tai2/jiu4/wang4 yuan3 jing4 .",
+          "de": "Am nächsten Morgen sieht er gleich nach dem Aufstehen ein altes Fernrohr auf seinem Tisch stehen.",
+          "lit": "Am nächsten Morgen, sobald er aufgestanden ist, sieht er, dass auf dem Tisch ein altes Fernrohr steht."
+        },
+        {
+          "id": "h6-st24-21",
+          "zh": "他在照片上见过这台望远镜，那是爸爸在慕尼黑读大学的时候用的。",
+          "words": [
+            "他|ta1",
+            "在|zai4",
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "见|jian4",
+            "过|guo4",
+            "这|zhe4",
+            "台|tai2",
+            "望远镜|wang4 yuan3 jing4",
+            "那|na4",
+            "是|shi4",
+            "爸爸|ba4 ba5",
+            "在|zai4",
+            "慕尼黑|mu4 ni2 hei1",
+            "读|du2",
+            "大学|da4 xue2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "用|yong4",
+            "的|de5"
+          ],
+          "spoken": "ta1/zai4/zhao4 pian4/shang5/jian4/guo4/zhe4/tai2/wang4 yuan3 jing4 , na4/shi4/ba4 ba5/zai4/mu4 ni2 hei1/du2/da4 xue2/de5/shi2 hou5/yong4/de5 .",
+          "de": "Er kannte dieses Fernrohr von Fotos: Paul hatte es während seines Studiums in München benutzt.",
+          "lit": "Er hatte dieses Fernrohr auf Fotos gesehen, das ist das, was Papa benutzte, als er in München an der Universität studierte."
+        },
+        {
+          "id": "h6-st24-22",
+          "zh": "望远镜擦得很干净，看得出来，爸爸花了很长时间。",
+          "words": [
+            "望远镜|wang4 yuan3 jing4",
+            "擦|ca1",
+            "得|de5",
+            "很|hen3",
+            "干净|gan1 jing4",
+            "看|kan4",
+            "得|de5",
+            "出来|chu1 lai2",
+            "爸爸|ba4 ba5",
+            "花|hua1",
+            "了|le5",
+            "很|hen3",
+            "长|chang2",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "wang4 yuan3 jing4/ca1/de5/hen3/gan1 jing4 , kan4/de5/chu1 lai5 , ba4 ba5/hua1/le5/hen3/chang2/shi2 jian1 .",
+          "de": "Das Fernrohr ist blank geputzt, man sieht, dass Papa sich lange Zeit dafür genommen hat.",
+          "lit": "Das Fernrohr ist sehr sauber gewischt, man kann erkennen, dass Papa sehr lange Zeit gebraucht hat."
+        },
+        {
+          "id": "h6-st24-23",
+          "zh": "望远镜旁边有一张纸，上面只写了两个字：数学。",
+          "words": [
+            "望远镜|wang4 yuan3 jing4",
+            "旁边|pang2 bian1",
+            "有|you3",
+            "一|yi1",
+            "张|zhang1",
+            "纸|zhi3",
+            "上面|shang4 mian4",
+            "只|zhi3",
+            "写|xie3",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "字|zi4",
+            "数学|shu4 xue2"
+          ],
+          "spoken": "wang4 yuan3 jing4/pang2 bian1/you3/yi4/zhang1/zhi3 , shang4 mian5/zhi2/xie3/le5/liang3/ge5/zi4 : shu4 xue2 .",
+          "de": "Daneben liegt ein Zettel, auf dem nur ein Wort steht: Mathe.",
+          "lit": "Neben dem Fernrohr ist ein Blatt Papier, darauf sind nur zwei Zeichen geschrieben: Mathematik."
+        },
+        {
+          "id": "h6-st24-24",
+          "zh": "他看了很久，笑了，然后打开电脑，把网上的那款望远镜关掉，拿出了数学书。",
+          "words": [
+            "他|ta1",
+            "看|kan4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "笑|xiao4",
+            "了|le5",
+            "然后|ran2 hou4",
+            "打开|da3 kai1",
+            "电脑|dian4 nao3",
+            "把|ba3",
+            "网上|wang3 shang5",
+            "的|de5",
+            "那|na4",
+            "款|kuan3",
+            "望远镜|wang4 yuan3 jing4",
+            "关|guan1",
+            "掉|diao4",
+            "拿|na2",
+            "出|chu1",
+            "了|le5",
+            "数学|shu4 xue2",
+            "书|shu1"
+          ],
+          "spoken": "ta1/kan4/le5/hen2/jiu3 , xiao4/le5 , ran2 hou4/da3 kai1/dian4 nao3 , ba2/wang3 shang5/de5/na4/kuan3/wang4 yuan3 jing4/guan1/diao4 , na2/chu1/le5/shu4 xue2/shu1 .",
+          "de": "Er schaut lange darauf, lacht, öffnet dann den Computer, schließt die Seite mit dem Fernrohr und holt sein Mathebuch heraus.",
+          "lit": "Er schaute sehr lange, lachte, dann öffnete er den Computer, machte das Fernrohr im Netz zu und holte das Mathebuch heraus."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was macht der Sohn, nachdem Lena gegangen ist?",
+          "options": [
+            "Er schaut sich am Computer ein Fernrohr an.",
+            "Er spült mit Paul in der Küche.",
+            "Er spielt Baseball."
+          ],
+          "answer": 0,
+          "at": "h6-st24-02"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st24-04",
+          "q": {
+            "id": "h6-st24-q1",
+            "zh": "夏令营在什么地方？",
+            "words": [
+              "夏令营|xia4 ling4 ying2",
+              "在|zai4",
+              "什么|shen2 me5",
+              "地方|di4 fang5"
+            ],
+            "spoken": "xia4 ling4 ying2/zai4/shen2 me5/di4 fang5 ?",
+            "de": "Wo war das Sommerlager?"
+          },
+          "options": [
+            {
+              "id": "h6-st24-q1a",
+              "zh": "在内蒙古的草原上，离城市很远。",
+              "words": [
+                "在|zai4",
+                "内蒙古|nei4 meng3 gu3",
+                "的|de5",
+                "草原|cao3 yuan2",
+                "上|shang4",
+                "离|li2",
+                "城市|cheng2 shi4",
+                "很|hen3",
+                "远|yuan3"
+              ],
+              "spoken": "zai4/nei4 meng2 gu3/de5/cao3 yuan2/shang4 , li2/cheng2 shi4/hen2/yuan3 .",
+              "de": "Im Grasland der Inneren Mongolei, weit weg von jeder Stadt."
+            },
+            {
+              "id": "h6-st24-q1b",
+              "zh": "在北京的天文馆里。",
+              "words": [
+                "在|zai4",
+                "北京|bei3 jing1",
+                "的|de5",
+                "天文馆|tian1 wen2 guan3",
+                "里|li3"
+              ],
+              "spoken": "zai4/bei3 jing1/de5/tian1 wen2 guan2/li3 .",
+              "de": "Im Pekinger Planetarium."
+            },
+            {
+              "id": "h6-st24-q1c",
+              "zh": "在南极洲。",
+              "words": [
+                "在|zai4",
+                "南极洲|nan2 ji2 zhou1"
+              ],
+              "spoken": "zai4/nan2 ji2 zhou1 .",
+              "de": "In der Antarktis."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sahen sie in den ersten beiden Nächten nur wenige Sterne?",
+          "options": [
+            "Weil dort, wo sie wohnten, das Licht brannte.",
+            "Weil es geregnet hat.",
+            "Weil sie früh schlafen mussten."
+          ],
+          "answer": 0,
+          "at": "h6-st24-06",
+          "from": "h6-st24-05"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st24-07",
+          "at": "h6-st24-08",
+          "q": {
+            "id": "h6-st24-q2",
+            "zh": "第三天晚上发生了什么事？",
+            "words": [
+              "第|di4",
+              "三|san1",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "发生|fa1 sheng1",
+              "了|le5",
+              "什么|shen2 me5",
+              "事|shi4"
+            ],
+            "spoken": "di4/san1/tian1/wan3 shang5/fa1 sheng1/le5/shen2 me5/shi4 ?",
+            "de": "Was geschah am dritten Abend?"
+          },
+          "options": [
+            {
+              "id": "h6-st24-q2a",
+              "zh": "突然停了电，四周什么也看不见了。",
+              "words": [
+                "突然|tu1 ran2",
+                "停|ting2",
+                "了|le5",
+                "电|dian4",
+                "四周|si4 zhou1",
+                "什么|shen2 me5",
+                "也|ye3",
+                "看|kan4",
+                "不见|bu2 jian4",
+                "了|le5"
+              ],
+              "spoken": "tu1 ran2/ting2/le5/dian4 , si4 zhou1/shen2 me5/ye3/kan4/bu2 jian4/le5 .",
+              "de": "Plötzlich fiel der Strom aus, und ringsum war nichts mehr zu sehen."
+            },
+            {
+              "id": "h6-st24-q2b",
+              "zh": "老师带他们去了城市。",
+              "words": [
+                "老师|lao3 shi1",
+                "带|dai4",
+                "他们|ta1 men5",
+                "去|qu4",
+                "了|le5",
+                "城市|cheng2 shi4"
+              ],
+              "spoken": "lao3 shi1/dai4/ta1 men5/qu4/le5/cheng2 shi4 .",
+              "de": "Der Lehrer fuhr mit ihnen in die Stadt."
+            },
+            {
+              "id": "h6-st24-q2c",
+              "zh": "他们的手机都丢了。",
+              "words": [
+                "他们|ta1 men5",
+                "的|de5",
+                "手机|shou3 ji1",
+                "都|dou1",
+                "丢|diu1",
+                "了|le5"
+              ],
+              "spoken": "ta1 men5/de5/shou3 ji1/dou1/diu1/le5 .",
+              "de": "Sie hatten alle ihre Handys verloren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-st24-10",
+          "gap": 9,
+          "wrong": [
+            "月球|yue4 qiu2",
+            "空间站|kong1 jian1 zhan4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-st24-13",
+          "at": "h6-st24-15",
+          "q": {
+            "id": "h6-st24-q3",
+            "zh": "那天晚上以后，他有了什么想法？",
+            "words": [
+              "那|na4",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "以后|yi3 hou4",
+              "他|ta1",
+              "有|you3",
+              "了|le5",
+              "什么|shen2 me5",
+              "想法|xiang3 fa3"
+            ],
+            "spoken": "na4/tian1/wan3 shang5/yi3 hou4 , ta1/you3/le5/shen2 me5/xiang2 fa3 ?",
+            "de": "Was hatte er sich nach dieser Nacht vorgenommen?"
+          },
+          "options": [
+            {
+              "id": "h6-st24-q3a",
+              "zh": "以后要研究天文。",
+              "words": [
+                "以后|yi3 hou4",
+                "要|yao4",
+                "研究|yan2 jiu1",
+                "天文|tian1 wen2"
+              ],
+              "spoken": "yi3 hou4/yao4/yan2 jiu1/tian1 wen2 .",
+              "de": "Später Astronomie zu studieren."
+            },
+            {
+              "id": "h6-st24-q3b",
+              "zh": "以后再也不去夏令营。",
+              "words": [
+                "以后|yi3 hou4",
+                "再|zai4",
+                "也|ye3",
+                "不|bu4",
+                "去|qu4",
+                "夏令营|xia4 ling4 ying2"
+              ],
+              "spoken": "yi3 hou4/zai4/ye3/bu2/qu4/xia4 ling4 ying2 .",
+              "de": "Nie wieder in ein Sommerlager zu fahren."
+            },
+            {
+              "id": "h6-st24-q3c",
+              "zh": "以后每天晚上都早一点儿睡觉。",
+              "words": [
+                "以后|yi3 hou4",
+                "每|mei3",
+                "天|tian1",
+                "晚上|wan3 shang5",
+                "都|dou1",
+                "早|zao3",
+                "一点儿|yi4 dian3 r5",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "yi3 hou4/mei3/tian1/wan3 shang5/dou1/zao3/yi4 dian3 r5/shui4 jiao4 .",
+              "de": "Jeden Abend früher schlafen zu gehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was erkannte er im Planetarium?",
+          "options": [
+            "Den Himmel über dem Grasland.",
+            "Ein Fernrohr seines Vaters.",
+            "Eine Freundin aus dem Lager."
+          ],
+          "answer": 0,
+          "at": "h6-st24-17"
+        },
+        {
+          "q": "Wie reagierte Paul, als der Sohn ihm davon erzählte?",
+          "options": [
+            "Er nickte nur und erinnerte ihn an die Mathematik.",
+            "Er kaufte ihm sofort ein Fernrohr.",
+            "Er erzählte von seinem eigenen Lager."
+          ],
+          "answer": 0,
+          "at": "h6-st24-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-st24-20",
+          "at": "h6-st24-23",
+          "q": {
+            "id": "h6-st24-q4",
+            "zh": "第二天早上，桌子上有什么？",
+            "words": [
+              "第|di4",
+              "二|er4",
+              "天|tian1",
+              "早上|zao3 shang5",
+              "桌子|zhuo1 zi5",
+              "上|shang4",
+              "有|you3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "di4/er4/tian1/zao3 shang5 , zhuo1 zi5/shang5/you3/shen2 me5 ?",
+            "de": "Was stand am nächsten Morgen auf dem Tisch?"
+          },
+          "options": [
+            {
+              "id": "h6-st24-q4a",
+              "zh": "爸爸以前用的望远镜，旁边有一张纸。",
+              "words": [
+                "爸爸|ba4 ba5",
+                "以前|yi3 qian2",
+                "用|yong4",
+                "的|de5",
+                "望远镜|wang4 yuan3 jing4",
+                "旁边|pang2 bian1",
+                "有|you3",
+                "一|yi1",
+                "张|zhang1",
+                "纸|zhi3"
+              ],
+              "spoken": "ba4 ba5/yi3 qian2/yong4/de5/wang4 yuan3 jing4 , pang2 bian1/you3/yi4/zhang1/zhi3 .",
+              "de": "Papas altes Fernrohr, daneben ein Zettel."
+            },
+            {
+              "id": "h6-st24-q4b",
+              "zh": "一台新的国产望远镜。",
+              "words": [
+                "一|yi1",
+                "台|tai2",
+                "新|xin1",
+                "的|de5",
+                "国产|guo2 chan3",
+                "望远镜|wang4 yuan3 jing4"
+              ],
+              "spoken": "yi4/tai2/xin1/de5/guo2 chan3/wang4 yuan3 jing4 .",
+              "de": "Ein neues chinesisches Fernrohr."
+            },
+            {
+              "id": "h6-st24-q4c",
+              "zh": "一本科幻小说。",
+              "words": [
+                "一|yi1",
+                "本|ben3",
+                "科幻|ke1 huan4",
+                "小说|xiao3 shuo1"
+              ],
+              "spoken": "yi4/ben3/ke1 huan4/xiao3 shuo1 .",
+              "de": "Ein Science-Fiction-Roman."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tut der Sohn am Ende?",
+          "options": [
+            "Er schließt die Fernrohrseite und holt das Mathebuch.",
+            "Er kauft das Fernrohr im Netz.",
+            "Er schreibt seinem Vater einen Zettel."
+          ],
+          "answer": 0,
+          "at": "h6-st24-24"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "夏令营|xia4 ling4 ying2",
+            "银河|yin2 he2",
+            "望远镜|wang4 yuan3 jing4",
+            "国产|guo2 chan3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
       "id": "h6-st37",
       "title": "Was ist eine Jahresfeier wert?",
       "scene": "Xiao Chang schickt der Abteilung einen Artikel über Jahresfeiern, den er im Netz gefunden hat.",
@@ -43309,6 +44302,821 @@
             "日益|ri4 yi4",
             "繁忙|fan2 mang2",
             "货物|huo4 wu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-st60",
+      "title": "Führung für Kinder",
+      "scene": "Am Ausgang des Museums hängt ein Aushang. Pauls Tochter will sofort wissen, ob sie mitmachen darf.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h6-st60-01",
+          "look": "title",
+          "zh": "星期六儿童活动",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "儿童|er2 tong2",
+            "活动|huo2 dong4"
+          ],
+          "spoken": "xing1 qi1/liu4/er2 tong2/huo2 dong4",
+          "de": "Samstagsprogramm für Kinder",
+          "lit": "Kinderaktivitäten am Samstag"
+        },
+        {
+          "id": "h6-st60-02",
+          "zh": "亲爱的小朋友和家长：",
+          "words": [
+            "亲爱|qin1 ai4",
+            "的|de5",
+            "小朋友|xiao3 peng2 you3",
+            "和|he2",
+            "家长|jia1 zhang3"
+          ],
+          "spoken": "qin1 ai4/de5/xiao3 peng2 you5/he2/jia1 zhang3 :",
+          "de": "Liebe Kinder, liebe Eltern,",
+          "lit": "Liebe kleine Freunde und Eltern:"
+        },
+        {
+          "id": "h6-st60-03",
+          "zh": "从九月开始，每个星期六，博物馆都为八到十二岁的孩子准备了两个活动。",
+          "words": [
+            "从|cong2",
+            "九|jiu3",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "博物馆|bo2 wu4 guan3",
+            "都|dou1",
+            "为|wei4",
+            "八|ba1",
+            "到|dao4",
+            "十|shi2",
+            "二|er4",
+            "岁|sui4",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "准备|zhun3 bei4",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "活动|huo2 dong4"
+          ],
+          "spoken": "cong2/jiu3/yue4/kai1 shi3 , mei3/ge5/xing1 qi1/liu4 , bo2 wu4 guan3/dou1/wei4/ba1/dao4/shi2/er4/sui4/de5/hai2 zi5/zhun3 bei4/le5/liang3/ge5/huo2 dong4 .",
+          "de": "ab September bietet das Museum jeden Samstag zwei Programme für Kinder von acht bis zwölf Jahren an.",
+          "lit": "Ab September hat das Museum jeden Samstag für Kinder von acht bis zwölf Jahren zwei Aktivitäten vorbereitet."
+        },
+        {
+          "id": "h6-st60-04",
+          "para": true,
+          "zh": "上午十点是“动手看一看”课。孩子们可以自己动手，看看一片叶子、一滴水里面都有什么。",
+          "words": [
+            "上午|shang4 wu3",
+            "十|shi2",
+            "点|dian3",
+            "是|shi4",
+            "动手|dong4 shou3",
+            "看一看|kan4 yi5 kan4",
+            "课|ke4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "可以|ke3 yi3",
+            "自己|zi4 ji3",
+            "动手|dong4 shou3",
+            "看看|kan4 kan5",
+            "一|yi1",
+            "片|pian4",
+            "叶子|ye4 zi5",
+            "一|yi1",
+            "滴|di1",
+            "水|shui3",
+            "里面|li3 mian4",
+            "都|dou1",
+            "有|you3",
+            "什么|shen2 me5"
+          ],
+          "spoken": "shang4 wu3/shi2/dian3/shi4/dong4 shou3/kan4 yi5 kan4/ke4 . hai2 zi5/men5/ke2 yi3/zi4 ji3/dong4 shou3 , kan4 kan5/yi2/pian4/ye4 zi5 , yi4/di1/shui2/li3 mian5/dou1/you3/shen2 me5 .",
+          "de": "Um zehn Uhr vormittags gibt es die Werkstatt „Selbst nachsehen“. Die Kinder dürfen selbst ausprobieren und nachsehen, was in einem Blatt oder einem Wassertropfen steckt.",
+          "lit": "Um zehn Uhr vormittags ist der Kurs „Selbst Hand anlegen und schauen“. Die Kinder können selbst Hand anlegen und schauen, was in einem Blatt, einem Tropfen Wasser alles drin ist."
+        },
+        {
+          "id": "h6-st60-05",
+          "zh": "课上用的东西博物馆都会准备好。孩子们最好带一个本子，以便把看到的东西画下来。",
+          "words": [
+            "课|ke4",
+            "上|shang4",
+            "用|yong4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "博物馆|bo2 wu4 guan3",
+            "都|dou1",
+            "会|hui4",
+            "准备|zhun3 bei4",
+            "好|hao3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "最好|zui4 hao3",
+            "带|dai4",
+            "一|yi1",
+            "个|ge4",
+            "本子|ben3 zi5",
+            "以便|yi3 bian4",
+            "把|ba3",
+            "看|kan4",
+            "到|dao4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "画|hua4",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "ke4/shang4/yong4/de5/dong1 xi5/bo2 wu4 guan3/dou1/hui4/zhun3 bei4/hao3 . hai2 zi5/men5/zui4 hao3/dai4/yi2/ge5/ben3 zi5 , yi3 bian4/ba3/kan4/dao4/de5/dong1 xi5/hua4/xia4 lai5 .",
+          "de": "Alles, was man dafür braucht, stellt das Museum bereit. Am besten bringen die Kinder ein Heft mit, damit sie zeichnen können, was sie sehen.",
+          "lit": "Die Sachen, die im Kurs benutzt werden, bereitet das Museum alle vor. Die Kinder bringen am besten ein Heft mit, damit sie das Gesehene abzeichnen können."
+        },
+        {
+          "id": "h6-st60-06",
+          "zh": "每次只有十五个名额，请早一点儿报名。",
+          "words": [
+            "每|mei3",
+            "次|ci4",
+            "只有|zhi3 you3",
+            "十|shi2",
+            "五|wu3",
+            "个|ge4",
+            "名额|ming2 e2",
+            "请|qing3",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "报名|bao4 ming2"
+          ],
+          "spoken": "mei3/ci4/zhi2 you3/shi2/wu3/ge5/ming2 e2 , qing2/zao3/yi4 dian3 r5/bao4 ming2 .",
+          "de": "Jedes Mal gibt es nur fünfzehn Plätze, bitte melden Sie sich früh an.",
+          "lit": "Jedes Mal gibt es nur fünfzehn Plätze, bitte melden Sie sich etwas früher an."
+        },
+        {
+          "id": "h6-st60-07",
+          "para": true,
+          "zh": "下午两点是儿童讲解。讲解的老师会带孩子们参观恐龙大厅，告诉他们恐龙吃什么、鸟是怎么从恐龙进化来的。",
+          "words": [
+            "下午|xia4 wu3",
+            "两|liang3",
+            "点|dian3",
+            "是|shi4",
+            "儿童|er2 tong2",
+            "讲解|jiang3 jie3",
+            "讲解|jiang3 jie3",
+            "的|de5",
+            "老师|lao3 shi1",
+            "会|hui4",
+            "带|dai4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "参观|can1 guan1",
+            "恐龙|kong3 long2",
+            "大厅|da4 ting1",
+            "告诉|gao4 su5",
+            "他们|ta1 men5",
+            "恐龙|kong3 long2",
+            "吃|chi1",
+            "什么|shen2 me5",
+            "鸟|niao3",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "从|cong2",
+            "恐龙|kong3 long2",
+            "进化|jin4 hua4",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "xia4 wu2/liang2/dian3/shi4/er2 tong2/jiang2 jie3 . jiang2 jie3/de5/lao3 shi1/hui4/dai4/hai2 zi5/men5/can1 guan1/kong3 long2/da4 ting1 , gao4 su5/ta1 men5/kong3 long2/chi1/shen2 me5 , niao3/shi4/zen3 me5/cong2/kong3 long2/jin4 hua4/lai2/de5 .",
+          "de": "Um zwei Uhr nachmittags beginnt die Führung für Kinder. Eine Museumslehrerin geht mit den Kindern durch die Dinosaurierhalle und erzählt, was Dinosaurier fraßen und wie die Vögel aus den Dinosauriern hervorgingen.",
+          "lit": "Um zwei Uhr nachmittags ist die Kinderführung. Die erklärende Lehrerin führt die Kinder durch die Dinosaurierhalle und erzählt ihnen, was Dinosaurier essen und wie Vögel aus Dinosauriern entwickelt sind."
+        },
+        {
+          "id": "h6-st60-08",
+          "zh": "讲解一共一个半小时，每次最多二十个孩子。",
+          "words": [
+            "讲解|jiang3 jie3",
+            "一共|yi2 gong4",
+            "一|yi1",
+            "个|ge4",
+            "半|ban4",
+            "小时|xiao3 shi2",
+            "每|mei3",
+            "次|ci4",
+            "最|zui4",
+            "多|duo1",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "孩子|hai2 zi5"
+          ],
+          "spoken": "jiang2 jie3/yi2 gong4/yi2/ge5/ban4/xiao3 shi2 , mei3/ci4/zui4/duo1/er4/shi2/ge5/hai2 zi5 .",
+          "de": "Die Führung dauert insgesamt eineinhalb Stunden, jedes Mal sind höchstens zwanzig Kinder dabei.",
+          "lit": "Die Führung dauert insgesamt eineinhalb Stunden, jedes Mal höchstens zwanzig Kinder."
+        },
+        {
+          "id": "h6-st60-09",
+          "para": true,
+          "zh": "两个活动都不收费，但是要先在手机上报名，填写孩子的名字和年龄。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "活动|huo2 dong4",
+            "都|dou1",
+            "不|bu4",
+            "收费|shou1 fei4",
+            "但是|dan4 shi4",
+            "要|yao4",
+            "先|xian1",
+            "在|zai4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "报名|bao4 ming2",
+            "填写|tian2 xie3",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "名字|ming2 zi5",
+            "和|he2",
+            "年龄|nian2 ling2"
+          ],
+          "spoken": "liang3/ge5/huo2 dong4/dou1/bu4/shou1 fei4 , dan4 shi4/yao4/xian1/zai4/shou3 ji1/shang5/bao4 ming2 , tian2 xie3/hai2 zi5/de5/ming2 zi5/he2/nian2 ling2 .",
+          "de": "Beide Programme sind kostenlos, man muss sich aber vorher auf dem Handy anmelden und Namen und Alter des Kindes eintragen.",
+          "lit": "Beide Aktivitäten kosten keine Gebühr, aber man muss sich zuerst auf dem Handy anmelden und Namen und Alter des Kindes ausfüllen."
+        },
+        {
+          "id": "h6-st60-10",
+          "zh": "请用手机扫描下面的图，就能报名。",
+          "words": [
+            "请|qing3",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "扫描|sao3 miao2",
+            "下面|xia4 mian4",
+            "的|de5",
+            "图|tu2",
+            "就|jiu4",
+            "能|neng2",
+            "报名|bao4 ming2"
+          ],
+          "spoken": "qing3/yong4/shou3 ji1/sao3 miao2/xia4 mian5/de5/tu2 , jiu4/neng2/bao4 ming2 .",
+          "de": "Scannen Sie dazu einfach das Bild unten mit dem Handy, dann können Sie sich gleich anmelden.",
+          "lit": "Bitte scannen Sie mit dem Handy das Bild unten, dann können Sie sich anmelden."
+        },
+        {
+          "id": "h6-st60-11",
+          "zh": "家长可以陪孩子参加，也可以在一层喝着咖啡等。",
+          "words": [
+            "家长|jia1 zhang3",
+            "可以|ke3 yi3",
+            "陪|pei2",
+            "孩子|hai2 zi5",
+            "参加|can1 jia1",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "在|zai4",
+            "一|yi1",
+            "层|ceng2",
+            "喝|he1",
+            "着|zhe5",
+            "咖啡|ka1 fei1",
+            "等|deng3"
+          ],
+          "spoken": "jia1 zhang2/ke2 yi3/pei2/hai2 zi5/can1 jia1 , ye2/ke2 yi3/zai4/yi4/ceng2/he1/zhe5/ka1 fei1/deng3 .",
+          "de": "Eltern können mitmachen oder im Erdgeschoss bei einem Kaffee warten.",
+          "lit": "Eltern können das Kind begleiten und teilnehmen, sie können auch im ersten Stock Kaffee trinkend warten."
+        },
+        {
+          "id": "h6-st60-12",
+          "para": true,
+          "zh": "参观的时候，请大家注意：",
+          "words": [
+            "参观|can1 guan1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "请|qing3",
+            "大家|da4 jia1",
+            "注意|zhu4 yi4"
+          ],
+          "spoken": "can1 guan1/de5/shi2 hou5 , qing3/da4 jia1/zhu4 yi4 :",
+          "de": "Bitte beachten Sie beim Besuch:",
+          "lit": "Beim Besichtigen achten Sie alle bitte auf Folgendes:"
+        },
+        {
+          "id": "h6-st60-13",
+          "zh": "一、玻璃里面的化石和骨头都非常老了，请不要用手摸。大厅出口旁边有一块可以摸的化石，欢迎大家去摸一摸。",
+          "words": [
+            "一|yi1",
+            "玻璃|bo1 li5",
+            "里面|li3 mian4",
+            "的|de5",
+            "化石|hua4 shi2",
+            "和|he2",
+            "骨头|gu3 tou5",
+            "都|dou1",
+            "非常|fei1 chang2",
+            "老|lao3",
+            "了|le5",
+            "请|qing3",
+            "不要|bu2 yao4",
+            "用|yong4",
+            "手|shou3",
+            "摸|mo1",
+            "大厅|da4 ting1",
+            "出口|chu1 kou3",
+            "旁边|pang2 bian1",
+            "有|you3",
+            "一|yi1",
+            "块|kuai4",
+            "可以|ke3 yi3",
+            "摸|mo1",
+            "的|de5",
+            "化石|hua4 shi2",
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "去|qu4",
+            "摸|mo1",
+            "一|yi1",
+            "摸|mo1"
+          ],
+          "spoken": "yi1 , bo1 li5/li3 mian5/de5/hua4 shi2/he2/gu3 tou5/dou1/fei1 chang2/lao3/le5 , qing3/bu2 yao4/yong4/shou3/mo1 . da4 ting1/chu1 kou3/pang2 bian1/you3/yi2/kuai4/ke2 yi3/mo1/de5/hua4 shi2 , huan1 ying2/da4 jia1/qu4/mo1/yi4/mo1 .",
+          "de": "Erstens: Die Fossilien und Knochen hinter Glas sind sehr alt, bitte fassen Sie sie nicht an. Neben dem Ausgang der Halle liegt ein Fossil zum Anfassen, das alle gern berühren dürfen.",
+          "lit": "Erstens: Die Fossilien und Knochen im Glas sind alle sehr alt, bitte nicht mit der Hand berühren. Neben dem Ausgang der Halle gibt es ein Fossil, das man berühren kann, alle sind willkommen, es zu berühren."
+        },
+        {
+          "id": "h6-st60-14",
+          "zh": "二、可以拍照，可是请把手机的灯关上。出口旁边的老乌龟也怕光。",
+          "words": [
+            "二|er4",
+            "可以|ke3 yi3",
+            "拍照|pai1 zhao4",
+            "可是|ke3 shi4",
+            "请|qing3",
+            "把|ba3",
+            "手机|shou3 ji1",
+            "的|de5",
+            "灯|deng1",
+            "关|guan1",
+            "上|shang4",
+            "出口|chu1 kou3",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "老|lao3",
+            "乌龟|wu1 gui1",
+            "也|ye3",
+            "怕|pa4",
+            "光|guang1"
+          ],
+          "spoken": "er4 , ke2 yi3/pai1 zhao4 , ke3 shi4/qing2/ba2/shou3 ji1/de5/deng1/guan1/shang4 . chu1 kou3/pang2 bian1/de5/lao3/wu1 gui1/ye3/pa4/guang1 .",
+          "de": "Zweitens: Fotografieren ist erlaubt, aber bitte schalten Sie das Licht am Handy aus. Auch die alte Schildkröte am Ausgang verträgt kein grelles Licht.",
+          "lit": "Zweitens: Man darf fotografieren, aber bitte das Licht des Handys ausschalten. Die alte Schildkröte neben dem Ausgang fürchtet auch Licht."
+        },
+        {
+          "id": "h6-st60-15",
+          "zh": "三、请不要在大厅里跑，也不要给乌龟吃东西。",
+          "words": [
+            "三|san1",
+            "请|qing3",
+            "不要|bu2 yao4",
+            "在|zai4",
+            "大厅|da4 ting1",
+            "里|li3",
+            "跑|pao3",
+            "也|ye3",
+            "不要|bu2 yao4",
+            "给|gei3",
+            "乌龟|wu1 gui1",
+            "吃|chi1",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "san1 , qing3/bu2 yao4/zai4/da4 ting1/li2/pao3 , ye3/bu2 yao4/gei3/wu1 gui1/chi1/dong1 xi5 .",
+          "de": "Drittens: Bitte rennen Sie nicht in der Halle und füttern Sie die Schildkröte nicht.",
+          "lit": "Drittens: Bitte nicht in der Halle rennen und der Schildkröte auch nichts zu essen geben."
+        },
+        {
+          "id": "h6-st60-16",
+          "para": true,
+          "zh": "博物馆上午九点到下午五点开门，星期一不开门。",
+          "words": [
+            "博物馆|bo2 wu4 guan3",
+            "上午|shang4 wu3",
+            "九|jiu3",
+            "点|dian3",
+            "到|dao4",
+            "下午|xia4 wu3",
+            "五|wu3",
+            "点|dian3",
+            "开|kai1",
+            "门|men2",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "不|bu4",
+            "开|kai1",
+            "门|men2"
+          ],
+          "spoken": "bo2 wu4 guan3/shang4 wu2/jiu2/dian3/dao4/xia4 wu2/wu2/dian3/kai1/men2 , xing1 qi1/yi1/bu4/kai1/men2 .",
+          "de": "Das Museum ist von neun bis siebzehn Uhr geöffnet, montags geschlossen.",
+          "lit": "Das Museum öffnet von neun Uhr vormittags bis fünf Uhr nachmittags, am Montag öffnet es nicht."
+        },
+        {
+          "id": "h6-st60-17",
+          "zh": "欢迎小朋友们星期六来博物馆！",
+          "words": [
+            "欢迎|huan1 ying2",
+            "小朋友|xiao3 peng2 you3",
+            "们|men5",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "来|lai2",
+            "博物馆|bo2 wu4 guan3"
+          ],
+          "spoken": "huan1 ying2/xiao3 peng2 you5/men5/xing1 qi1/liu4/lai2/bo2 wu4 guan3 !",
+          "de": "Wir freuen uns auf euch am Samstag im Museum!",
+          "lit": "Willkommen, kleine Freunde, am Samstag ins Museum zu kommen!"
+        },
+        {
+          "id": "h6-st60-18",
+          "look": "sign",
+          "zh": "自然博物馆",
+          "words": [
+            "自然|zi4 ran2",
+            "博物馆|bo2 wu4 guan3"
+          ],
+          "spoken": "zi4 ran2/bo2 wu4 guan3",
+          "de": "Naturkundemuseum",
+          "lit": "Naturmuseum"
+        },
+        {
+          "id": "h6-st60-19",
+          "look": "sign",
+          "zh": "九月九日",
+          "words": [
+            "九|jiu3",
+            "月|yue4",
+            "九|jiu3",
+            "日|ri4"
+          ],
+          "spoken": "jiu3/yue4/jiu3/ri4",
+          "de": "9. September"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Für welche Kinder sind die Programme gedacht?",
+          "options": [
+            "Für Kinder von acht bis zwölf Jahren.",
+            "Für Kinder unter sechs Jahren.",
+            "Für Schüler der Oberstufe."
+          ],
+          "answer": 0,
+          "at": "h6-st60-03"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st60-04",
+          "q": {
+            "id": "h6-st60-q1",
+            "zh": "上午的课上，孩子们做什么？",
+            "words": [
+              "上午|shang4 wu3",
+              "的|de5",
+              "课|ke4",
+              "上|shang4",
+              "孩子|hai2 zi5",
+              "们|men5",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "shang4 wu3/de5/ke4/shang4 , hai2 zi5/men5/zuo4/shen2 me5 ?",
+            "de": "Was machen die Kinder in der Werkstatt am Vormittag?"
+          },
+          "options": [
+            {
+              "id": "h6-st60-q1a",
+              "zh": "自己动手，看看叶子和水里面有什么。",
+              "words": [
+                "自己|zi4 ji3",
+                "动手|dong4 shou3",
+                "看看|kan4 kan5",
+                "叶子|ye4 zi5",
+                "和|he2",
+                "水|shui3",
+                "里面|li3 mian4",
+                "有|you3",
+                "什么|shen2 me5"
+              ],
+              "spoken": "zi4 ji3/dong4 shou3 , kan4 kan5/ye4 zi5/he2/shui2/li3 mian5/you3/shen2 me5 .",
+              "de": "Sie probieren selbst aus und schauen, was in Blättern und im Wasser steckt."
+            },
+            {
+              "id": "h6-st60-q1b",
+              "zh": "跟老师一起去山上找化石。",
+              "words": [
+                "跟|gen1",
+                "老师|lao3 shi1",
+                "一起|yi4 qi3",
+                "去|qu4",
+                "山|shan1",
+                "上|shang4",
+                "找|zhao3",
+                "化石|hua4 shi2"
+              ],
+              "spoken": "gen1/lao3 shi1/yi4 qi3/qu4/shan1/shang5/zhao3/hua4 shi2 .",
+              "de": "Sie suchen mit der Lehrerin in den Bergen nach Fossilien."
+            },
+            {
+              "id": "h6-st60-q1c",
+              "zh": "给博物馆的乌龟洗澡。",
+              "words": [
+                "给|gei3",
+                "博物馆|bo2 wu4 guan3",
+                "的|de5",
+                "乌龟|wu1 gui1",
+                "洗澡|xi3 zao3"
+              ],
+              "spoken": "gei3/bo2 wu4 guan3/de5/wu1 gui1/xi2 zao3 .",
+              "de": "Sie baden die Schildkröte des Museums."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sollen die Kinder ein Heft mitbringen?",
+          "options": [
+            "Damit sie abzeichnen können, was sie sehen.",
+            "Damit sie die Anmeldung ausfüllen können.",
+            "Weil das Museum sonst Geld verlangt."
+          ],
+          "answer": 0,
+          "at": "h6-st60-05"
+        },
+        {
+          "type": "gap",
+          "line": "h6-st60-06",
+          "gap": 6,
+          "wrong": [
+            "化石|hua4 shi2",
+            "年龄|nian2 ling2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-st60-07",
+          "at": "h6-st60-08",
+          "q": {
+            "id": "h6-st60-q2",
+            "zh": "下午的讲解告诉孩子们什么？",
+            "words": [
+              "下午|xia4 wu3",
+              "的|de5",
+              "讲解|jiang3 jie3",
+              "告诉|gao4 su5",
+              "孩子|hai2 zi5",
+              "们|men5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xia4 wu3/de5/jiang2 jie3/gao4 su5/hai2 zi5/men5/shen2 me5 ?",
+            "de": "Was erfahren die Kinder bei der Führung am Nachmittag?"
+          },
+          "options": [
+            {
+              "id": "h6-st60-q2a",
+              "zh": "恐龙吃什么，鸟是怎么从恐龙进化来的。",
+              "words": [
+                "恐龙|kong3 long2",
+                "吃|chi1",
+                "什么|shen2 me5",
+                "鸟|niao3",
+                "是|shi4",
+                "怎么|zen3 me5",
+                "从|cong2",
+                "恐龙|kong3 long2",
+                "进化|jin4 hua4",
+                "来|lai2",
+                "的|de5"
+              ],
+              "spoken": "kong3 long2/chi1/shen2 me5 , niao3/shi4/zen3 me5/cong2/kong3 long2/jin4 hua4/lai2/de5 .",
+              "de": "Was Dinosaurier fraßen und wie Vögel aus Dinosauriern hervorgingen."
+            },
+            {
+              "id": "h6-st60-q2b",
+              "zh": "怎么在手机上报名。",
+              "words": [
+                "怎么|zen3 me5",
+                "在|zai4",
+                "手机|shou3 ji1",
+                "上|shang4",
+                "报名|bao4 ming2"
+              ],
+              "spoken": "zen3 me5/zai4/shou3 ji1/shang5/bao4 ming2 .",
+              "de": "Wie man sich auf dem Handy anmeldet."
+            },
+            {
+              "id": "h6-st60-q2c",
+              "zh": "乌龟为什么能活四十多年。",
+              "words": [
+                "乌龟|wu1 gui1",
+                "为什么|wei4 shen2 me5",
+                "能|neng2",
+                "活|huo2",
+                "四|si4",
+                "十|shi2",
+                "多|duo1",
+                "年|nian2"
+              ],
+              "spoken": "wu1 gui1/wei4 shen2 me5/neng2/huo2/si4/shi2/duo1/nian2 .",
+              "de": "Warum Schildkröten über vierzig Jahre alt werden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kosten die beiden Programme?",
+          "options": [
+            "Nichts, man muss sich nur vorher anmelden.",
+            "Fünfzehn Yuan pro Kind.",
+            "Nur die Führung kostet etwas."
+          ],
+          "answer": 0,
+          "at": "h6-st60-09"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st60-11",
+          "q": {
+            "id": "h6-st60-q3",
+            "zh": "孩子参加活动的时候，家长可以做什么？",
+            "words": [
+              "孩子|hai2 zi5",
+              "参加|can1 jia1",
+              "活动|huo2 dong4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "家长|jia1 zhang3",
+              "可以|ke3 yi3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hai2 zi5/can1 jia1/huo2 dong4/de5/shi2 hou5 , jia1 zhang2/ke2 yi3/zuo4/shen2 me5 ?",
+            "de": "Was können die Eltern machen, während die Kinder teilnehmen?"
+          },
+          "options": [
+            {
+              "id": "h6-st60-q3a",
+              "zh": "陪孩子参加，或者在一层喝着咖啡等。",
+              "words": [
+                "陪|pei2",
+                "孩子|hai2 zi5",
+                "参加|can1 jia1",
+                "或者|huo4 zhe3",
+                "在|zai4",
+                "一|yi1",
+                "层|ceng2",
+                "喝|he1",
+                "着|zhe5",
+                "咖啡|ka1 fei1",
+                "等|deng3"
+              ],
+              "spoken": "pei2/hai2 zi5/can1 jia1 , huo4 zhe3/zai4/yi4/ceng2/he1/zhe5/ka1 fei1/deng3 .",
+              "de": "Mitmachen oder im Erdgeschoss bei einem Kaffee warten."
+            },
+            {
+              "id": "h6-st60-q3b",
+              "zh": "去大厅里给乌龟吃东西。",
+              "words": [
+                "去|qu4",
+                "大厅|da4 ting1",
+                "里|li3",
+                "给|gei3",
+                "乌龟|wu1 gui1",
+                "吃|chi1",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "qu4/da4 ting1/li2/gei3/wu1 gui1/chi1/dong1 xi5 .",
+              "de": "In der Halle die Schildkröte füttern."
+            },
+            {
+              "id": "h6-st60-q3c",
+              "zh": "先回家，下午五点再来。",
+              "words": [
+                "先|xian1",
+                "回|hui2",
+                "家|jia1",
+                "下午|xia4 wu3",
+                "五|wu3",
+                "点|dian3",
+                "再|zai4",
+                "来|lai2"
+              ],
+              "spoken": "xian1/hui2/jia1 , xia4 wu2/wu2/dian3/zai4/lai2 .",
+              "de": "Erst nach Hause gehen und um fünf wiederkommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was darf man in der Halle anfassen?",
+          "options": [
+            "Ein bestimmtes Fossil neben dem Ausgang.",
+            "Alle Knochen hinter Glas.",
+            "Die alte Schildkröte."
+          ],
+          "answer": 0,
+          "at": "h6-st60-13"
+        },
+        {
+          "type": "zh",
+          "at": "h6-st60-14",
+          "q": {
+            "id": "h6-st60-q4",
+            "zh": "拍照的时候要注意什么？",
+            "words": [
+              "拍照|pai1 zhao4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "要|yao4",
+              "注意|zhu4 yi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "pai1 zhao4/de5/shi2 hou5/yao4/zhu4 yi4/shen2 me5 ?",
+            "de": "Worauf muss man beim Fotografieren achten?"
+          },
+          "options": [
+            {
+              "id": "h6-st60-q4a",
+              "zh": "要把手机的灯关上。",
+              "words": [
+                "要|yao4",
+                "把|ba3",
+                "手机|shou3 ji1",
+                "的|de5",
+                "灯|deng1",
+                "关|guan1",
+                "上|shang4"
+              ],
+              "spoken": "yao4/ba2/shou3 ji1/de5/deng1/guan1/shang4 .",
+              "de": "Man muss das Licht am Handy ausschalten."
+            },
+            {
+              "id": "h6-st60-q4b",
+              "zh": "只能拍恐龙，不能拍乌龟。",
+              "words": [
+                "只能|zhi3 neng2",
+                "拍|pai1",
+                "恐龙|kong3 long2",
+                "不|bu4",
+                "能|neng2",
+                "拍|pai1",
+                "乌龟|wu1 gui1"
+              ],
+              "spoken": "zhi3 neng2/pai1/kong3 long2 , bu4/neng2/pai1/wu1 gui1 .",
+              "de": "Man darf nur die Dinosaurier fotografieren, nicht die Schildkröte."
+            },
+            {
+              "id": "h6-st60-q4c",
+              "zh": "要先在手机上报名。",
+              "words": [
+                "要|yao4",
+                "先|xian1",
+                "在|zai4",
+                "手机|shou3 ji1",
+                "上|shang4",
+                "报名|bao4 ming2"
+              ],
+              "spoken": "yao4/xian1/zai4/shou3 ji1/shang5/bao4 ming2 .",
+              "de": "Man muss sich vorher auf dem Handy anmelden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann ist das Museum geschlossen?",
+          "options": [
+            "Montags.",
+            "Samstags.",
+            "Jeden Tag ab zwölf Uhr."
+          ],
+          "answer": 0,
+          "at": "h6-st60-16"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "化石|hua4 shi2",
+            "进化|jin4 hua4",
+            "名额|ming2 e2",
+            "扫描|sao3 miao2"
           ]
         }
       ],
