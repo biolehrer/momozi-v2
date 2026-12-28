@@ -8645,6 +8645,1384 @@
           "after": "h6-pc06"
         }
       ]
+    },
+    {
+      "id": "h6-u07",
+      "title": "Ein Baum für Opa",
+      "icon": "shovel",
+      "goal": "Du lernst, über Wetter, Natur und Umwelt zu sprechen, Erinnerungen zu erzählen und über Klima und Energie zu reden.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h6-l31",
+          "title": "Gelber Wind",
+          "goal": "Du kannst Wind, Staub und Trockenheit beschreiben, über das Wetter im Frühling sprechen und sagen, was du lange aufgeschoben hast.",
+          "scene": "Ein staubiger Märztag. Xinyis Opa ruft an: Am Sonntag pflanzt die Familie Bäume.",
+          "kind": "neu",
+          "words": [
+            "灰尘|hui1 chen2",
+            "卷|juan3",
+            "风力|feng1 li4",
+            "干旱|gan1 han4",
+            "来临|lai2 lin2",
+            "遍地|bian4 di4",
+            "大地|da4 di4",
+            "万物|wan4 wu4",
+            "急切|ji2 qie4",
+            "拖|tuo1"
+          ],
+          "extra": [
+            "沙尘暴|sha1 chen2 bao4",
+            "植树节|zhi2 shu4 jie2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l31-s01",
+            "h6-l31-s02",
+            "h6-l31-s03",
+            "h6-l31-s04",
+            "h6-l31-s05",
+            "h6-l31-s06",
+            "h6-l31-s11",
+            "h6-l31-s12",
+            "h6-l31-s13",
+            "h6-l31-s14",
+            "h6-l31-s15",
+            "h6-l31-s16",
+            "h6-l31-s21",
+            "h6-l31-s22",
+            "h6-l31-s23",
+            "h6-l31-s24",
+            "h6-l31-s25",
+            "h6-l31-s45",
+            "h6-l31-s46",
+            "h6-l31-s47",
+            "h6-l31-s48",
+            "h6-l31-s49",
+            "h6-l31-s50",
+            "h6-l31-s51",
+            "h6-l31-s29",
+            "h6-l31-s30",
+            "h6-l31-s31",
+            "h6-l31-s32",
+            "h6-l31-s33",
+            "h6-l31-s34",
+            "h6-l31-s35",
+            "h6-l31-s39",
+            "h6-l31-s40",
+            "h6-l31-s54",
+            "h6-l31-s55",
+            "h6-l31-s41",
+            "h6-l31-s42",
+            "h6-l31-s43",
+            "h6-l31-s44"
+          ],
+          "practice": [
+            "h6-l31-s08",
+            "h6-l31-s09",
+            "h6-l31-s10",
+            "h6-l31-s18",
+            "h6-l31-s19",
+            "h6-l31-s20",
+            "h6-l31-s26",
+            "h6-l31-s27",
+            "h6-l31-s28",
+            "h6-l31-s52",
+            "h6-l31-s53",
+            "h6-l31-s36",
+            "h6-l31-s37",
+            "h6-l31-s38"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l31-b10",
+            "h6-l31-b11",
+            "h6-l31-b12",
+            "h6-l31-b23",
+            "h6-l31-b05",
+            "h6-l31-b14",
+            "h6-l31-b16",
+            "h6-l31-b21"
+          ],
+          "write": [
+            "灰尘|hui1 chen2"
+          ],
+          "drills": [
+            {
+              "s": "h6-l31-s02",
+              "gap": 14,
+              "wrong": [
+                "摸|mo1",
+                "握|wo4"
+              ]
+            },
+            {
+              "s": "h6-l31-s44",
+              "gap": 10,
+              "wrong": [
+                "挑|tiao1",
+                "抱|bao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "灰尘|hui1 chen2",
+                "卷|juan3"
+              ],
+              "extra": [
+                "沙尘暴|sha1 chen2 bao4"
+              ],
+              "sentences": [
+                "h6-l31-s01",
+                "h6-l31-s02",
+                "h6-l31-s03",
+                "h6-l31-s04",
+                "h6-l31-s05",
+                "h6-l31-s06"
+              ],
+              "practice": [
+                "h6-l31-s08",
+                "h6-l31-s09",
+                "h6-l31-s10"
+              ]
+            },
+            {
+              "words": [
+                "风力|feng1 li4",
+                "干旱|gan1 han4",
+                "来临|lai2 lin2"
+              ],
+              "sentences": [
+                "h6-l31-s11",
+                "h6-l31-s12",
+                "h6-l31-s13",
+                "h6-l31-s14",
+                "h6-l31-s15",
+                "h6-l31-s16"
+              ],
+              "practice": [
+                "h6-l31-s18",
+                "h6-l31-s19",
+                "h6-l31-s20"
+              ]
+            },
+            {
+              "words": [
+                "遍地|bian4 di4",
+                "大地|da4 di4",
+                "万物|wan4 wu4"
+              ],
+              "sentences": [
+                "h6-l31-s21",
+                "h6-l31-s22",
+                "h6-l31-s23",
+                "h6-l31-s24",
+                "h6-l31-s25"
+              ],
+              "practice": [
+                "h6-l31-s26",
+                "h6-l31-s27",
+                "h6-l31-s28"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l31-s45",
+                "h6-l31-s46",
+                "h6-l31-s47",
+                "h6-l31-s48",
+                "h6-l31-s49",
+                "h6-l31-s50",
+                "h6-l31-s51"
+              ],
+              "practice": [
+                "h6-l31-s52",
+                "h6-l31-s53"
+              ],
+              "fresh": [
+                "h6-l31-b10",
+                "h6-l31-b11",
+                "h6-l31-b12",
+                "h6-l31-b23"
+              ]
+            },
+            {
+              "words": [
+                "急切|ji2 qie4",
+                "拖|tuo1"
+              ],
+              "extra": [
+                "植树节|zhi2 shu4 jie2"
+              ],
+              "sentences": [
+                "h6-l31-s29",
+                "h6-l31-s30",
+                "h6-l31-s31",
+                "h6-l31-s32",
+                "h6-l31-s33",
+                "h6-l31-s34"
+              ],
+              "practice": [
+                "h6-l31-s36",
+                "h6-l31-s37",
+                "h6-l31-s38"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l31-s35",
+                "h6-l31-s39",
+                "h6-l31-s40",
+                "h6-l31-s54",
+                "h6-l31-s55",
+                "h6-l31-s41",
+                "h6-l31-s42",
+                "h6-l31-s43",
+                "h6-l31-s44"
+              ],
+              "fresh": [
+                "h6-l31-b05",
+                "h6-l31-b14",
+                "h6-l31-b16",
+                "h6-l31-b21"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l32",
+          "title": "Ein Baum für Opa",
+          "goal": "Du kannst Blumen und Bäume beschreiben, auf dem Markt eine Pflanze aussuchen und vom Leben eines Menschen erzählen.",
+          "scene": "Auf dem Pflanzenmarkt erzählt Lena von ihrem Opa und sucht einen Baum aus.",
+          "kind": "neu",
+          "words": [
+            "花朵|hua1 duo3",
+            "兰花|lan2 hua1",
+            "株|zhu1",
+            "天然|tian1 ran2",
+            "生命力|sheng1 ming4 li4",
+            "缺陷|que1 xian4",
+            "后期|hou4 qi1",
+            "信念|xin4 nian4",
+            "抛|pao1",
+            "风雨|feng1 yu3"
+          ],
+          "extra": [
+            "海棠|hai3 tang2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l32-s01",
+            "h6-l32-s02",
+            "h6-l32-s03",
+            "h6-l32-s04",
+            "h6-l32-s05",
+            "h6-l32-s06",
+            "h6-l32-s11",
+            "h6-l32-s12",
+            "h6-l32-s13",
+            "h6-l32-s14",
+            "h6-l32-s15",
+            "h6-l32-s16",
+            "h6-l32-s20",
+            "h6-l32-s21",
+            "h6-l32-s22",
+            "h6-l32-s23",
+            "h6-l32-s24",
+            "h6-l32-s25",
+            "h6-l32-s29",
+            "h6-l32-s30",
+            "h6-l32-s31",
+            "h6-l32-s32",
+            "h6-l32-s33",
+            "h6-l32-s34",
+            "h6-l32-s35",
+            "h6-l32-s36",
+            "h6-l32-s37",
+            "h6-l32-s38",
+            "h6-l32-s39",
+            "h6-l32-s40",
+            "h6-l32-s41",
+            "h6-l32-s42",
+            "h6-l32-s43",
+            "h6-l32-s44",
+            "h6-l32-s45",
+            "h6-l32-s47",
+            "h6-l32-s48",
+            "h6-l32-s49",
+            "h6-l32-s50",
+            "h6-l32-s51",
+            "h6-l32-s52",
+            "h6-l32-s53",
+            "h6-l32-s54"
+          ],
+          "practice": [
+            "h6-l32-s07",
+            "h6-l32-s08",
+            "h6-l32-s09",
+            "h6-l32-s17",
+            "h6-l32-s18",
+            "h6-l32-s19",
+            "h6-l32-s26",
+            "h6-l32-s27",
+            "h6-l32-s28",
+            "h6-l32-s46",
+            "h6-l32-s55"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l31-b22",
+            "h6-l32-b05",
+            "h6-l32-b07",
+            "h6-l32-b10",
+            "h6-l32-b11",
+            "h6-l32-b21",
+            "h6-l32-b23",
+            "h6-l32-b24",
+            "h6-l32-b01",
+            "h6-l32-b12",
+            "h6-l32-b20",
+            "h6-l32-b22"
+          ],
+          "write": [
+            "兰花|lan2 hua1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l32-s04",
+              "gap": 6,
+              "wrong": [
+                "颗|ke1",
+                "根|gen1"
+              ]
+            },
+            {
+              "s": "h6-l32-s24",
+              "gap": 2,
+              "wrong": [
+                "利益|li4 yi4",
+                "心理|xin1 li3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "花朵|hua1 duo3",
+                "兰花|lan2 hua1",
+                "株|zhu1"
+              ],
+              "sentences": [
+                "h6-l32-s01",
+                "h6-l32-s02",
+                "h6-l32-s03",
+                "h6-l32-s04",
+                "h6-l32-s05",
+                "h6-l32-s06"
+              ],
+              "practice": [
+                "h6-l32-s07",
+                "h6-l32-s08",
+                "h6-l32-s09"
+              ]
+            },
+            {
+              "words": [
+                "天然|tian1 ran2",
+                "生命力|sheng1 ming4 li4",
+                "缺陷|que1 xian4"
+              ],
+              "extra": [
+                "海棠|hai3 tang2"
+              ],
+              "sentences": [
+                "h6-l32-s11",
+                "h6-l32-s12",
+                "h6-l32-s13",
+                "h6-l32-s14",
+                "h6-l32-s15",
+                "h6-l32-s16"
+              ],
+              "practice": [
+                "h6-l32-s17",
+                "h6-l32-s18",
+                "h6-l32-s19"
+              ]
+            },
+            {
+              "words": [
+                "后期|hou4 qi1",
+                "信念|xin4 nian4",
+                "抛|pao1",
+                "风雨|feng1 yu3"
+              ],
+              "sentences": [
+                "h6-l32-s20",
+                "h6-l32-s21",
+                "h6-l32-s22",
+                "h6-l32-s23",
+                "h6-l32-s24",
+                "h6-l32-s25"
+              ],
+              "practice": [
+                "h6-l32-s26",
+                "h6-l32-s27",
+                "h6-l32-s28"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l32-s29",
+                "h6-l32-s30",
+                "h6-l32-s31",
+                "h6-l32-s32",
+                "h6-l32-s33",
+                "h6-l32-s34",
+                "h6-l32-s35",
+                "h6-l32-s36",
+                "h6-l32-s37"
+              ],
+              "fresh": [
+                "h6-l31-b22",
+                "h6-l32-b05",
+                "h6-l32-b07",
+                "h6-l32-b10"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l32-s38",
+                "h6-l32-s39",
+                "h6-l32-s40",
+                "h6-l32-s41",
+                "h6-l32-s42",
+                "h6-l32-s43",
+                "h6-l32-s44",
+                "h6-l32-s45"
+              ],
+              "practice": [
+                "h6-l32-s46"
+              ],
+              "fresh": [
+                "h6-l32-b11",
+                "h6-l32-b21",
+                "h6-l32-b23",
+                "h6-l32-b24"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l32-s47",
+                "h6-l32-s48",
+                "h6-l32-s49",
+                "h6-l32-s50",
+                "h6-l32-s51",
+                "h6-l32-s52",
+                "h6-l32-s53",
+                "h6-l32-s54"
+              ],
+              "practice": [
+                "h6-l32-s55"
+              ],
+              "fresh": [
+                "h6-l32-b01",
+                "h6-l32-b12",
+                "h6-l32-b20",
+                "h6-l32-b22"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-cv07",
+          "title": "Der schiefe Baum",
+          "goal": "Du spielst Lena, suchst auf dem Markt einen Baum für deinen Opa aus und erklärst, warum es gerade dieser sein soll.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l33",
+          "title": "Platz zwei",
+          "goal": "Du kannst über Wettbewerbe und Ranglisten sprechen, sagen, was dir egal ist, und von früher auf dem Land erzählen.",
+          "scene": "Abendessen bei Xinyis Großeltern: das Umweltquiz des Bruders und Opas Dorf früher.",
+          "kind": "neu",
+          "words": [
+            "亚军|ya4 jun1",
+            "用功|yong4 gong1",
+            "超越|chao1 yue4",
+            "无所谓|wu2 suo3 wei4",
+            "公认|gong1 ren4",
+            "落后|luo4 hou4",
+            "试图|shi4 tu2",
+            "原始|yuan2 shi3",
+            "木材|mu4 cai2",
+            "截至|jie2 zhi4"
+          ],
+          "grammar": [
+            "h6-g120"
+          ],
+          "sentences": [
+            "h6-l33-s01",
+            "h6-l33-s02",
+            "h6-l33-s03",
+            "h6-l33-s04",
+            "h6-l33-s05",
+            "h6-l33-s06",
+            "h6-l33-s10",
+            "h6-l33-s11",
+            "h6-l33-s12",
+            "h6-l33-s13",
+            "h6-l33-s14",
+            "h6-l33-s15",
+            "h6-l33-s19",
+            "h6-l33-s20",
+            "h6-l33-s21",
+            "h6-l33-s22",
+            "h6-l33-s23",
+            "h6-l33-s28",
+            "h6-l33-s29",
+            "h6-l33-s30",
+            "h6-l33-s31",
+            "h6-l33-s32",
+            "h6-l33-s33",
+            "h6-l33-s41",
+            "h6-l33-s36",
+            "h6-l33-s37",
+            "h6-l33-s38",
+            "h6-l33-s39",
+            "h6-l33-s40",
+            "h6-l33-s42",
+            "h6-l33-s43",
+            "h6-l33-s44",
+            "h6-l33-s45",
+            "h6-l33-s46",
+            "h6-l33-s47",
+            "h6-l33-s48",
+            "h6-l33-s49",
+            "h6-l33-s50",
+            "h6-l33-s51",
+            "h6-l33-s52",
+            "h6-l33-s53",
+            "h6-l33-s54"
+          ],
+          "practice": [
+            "h6-l33-s07",
+            "h6-l33-s08",
+            "h6-l33-s09",
+            "h6-l33-s16",
+            "h6-l33-s17",
+            "h6-l33-s18",
+            "h6-l33-s24",
+            "h6-l33-s25",
+            "h6-l33-s26",
+            "h6-l33-s27",
+            "h6-l33-s34",
+            "h6-l33-s35"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l33-b05",
+            "h6-l33-b07",
+            "h6-l33-b09",
+            "h6-l33-b16",
+            "h6-l33-b03",
+            "h6-l33-b24",
+            "h6-l33-b25",
+            "h6-l33-b26"
+          ],
+          "write": [
+            "亚军|ya4 jun1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l33-s04",
+              "gap": 9,
+              "wrong": [
+                "干旱|gan1 han4",
+                "天然|tian1 ran2"
+              ]
+            },
+            {
+              "s": "h6-l33-s22",
+              "gap": 4,
+              "wrong": [
+                "公认|gong1 ren4",
+                "超越|chao1 yue4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "亚军|ya4 jun1",
+                "用功|yong4 gong1",
+                "超越|chao1 yue4"
+              ],
+              "grammar": [
+                "h6-g120"
+              ],
+              "sentences": [
+                "h6-l33-s01",
+                "h6-l33-s02",
+                "h6-l33-s03",
+                "h6-l33-s04",
+                "h6-l33-s05",
+                "h6-l33-s06"
+              ],
+              "practice": [
+                "h6-l33-s07",
+                "h6-l33-s08",
+                "h6-l33-s09"
+              ]
+            },
+            {
+              "words": [
+                "无所谓|wu2 suo3 wei4",
+                "公认|gong1 ren4"
+              ],
+              "sentences": [
+                "h6-l33-s10",
+                "h6-l33-s11",
+                "h6-l33-s12",
+                "h6-l33-s13",
+                "h6-l33-s14",
+                "h6-l33-s15"
+              ],
+              "practice": [
+                "h6-l33-s16",
+                "h6-l33-s17",
+                "h6-l33-s18"
+              ]
+            },
+            {
+              "words": [
+                "落后|luo4 hou4",
+                "试图|shi4 tu2",
+                "原始|yuan2 shi3",
+                "木材|mu4 cai2"
+              ],
+              "sentences": [
+                "h6-l33-s19",
+                "h6-l33-s20",
+                "h6-l33-s21",
+                "h6-l33-s22",
+                "h6-l33-s23"
+              ],
+              "practice": [
+                "h6-l33-s24",
+                "h6-l33-s25",
+                "h6-l33-s26",
+                "h6-l33-s27"
+              ]
+            },
+            {
+              "words": [
+                "截至|jie2 zhi4"
+              ],
+              "sentences": [
+                "h6-l33-s28",
+                "h6-l33-s29",
+                "h6-l33-s30",
+                "h6-l33-s31",
+                "h6-l33-s32",
+                "h6-l33-s33",
+                "h6-l33-s41"
+              ],
+              "practice": [
+                "h6-l33-s34",
+                "h6-l33-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l33-s36",
+                "h6-l33-s37",
+                "h6-l33-s38",
+                "h6-l33-s39",
+                "h6-l33-s40",
+                "h6-l33-s42",
+                "h6-l33-s43",
+                "h6-l33-s44",
+                "h6-l33-s45"
+              ],
+              "fresh": [
+                "h6-l33-b05",
+                "h6-l33-b07",
+                "h6-l33-b09",
+                "h6-l33-b16"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l33-s46",
+                "h6-l33-s47",
+                "h6-l33-s48",
+                "h6-l33-s49",
+                "h6-l33-s50",
+                "h6-l33-s51",
+                "h6-l33-s52",
+                "h6-l33-s53",
+                "h6-l33-s54"
+              ],
+              "fresh": [
+                "h6-l33-b03",
+                "h6-l33-b24",
+                "h6-l33-b25",
+                "h6-l33-b26"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-tr07",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Gelber Wind“, „Ein Baum für Opa“ und „Platz zwei“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l34",
+          "title": "Der Baum",
+          "goal": "Du kannst beschreiben, wie man einen Baum pflanzt, über Boden und Wasser sprechen und sagen, wie grün eine Stadt ist.",
+          "scene": "Am Tag des Baumpflanzens gräbt die Familie im Park am Stadtrand die Grube.",
+          "kind": "neu",
+          "words": [
+            "挖|wa1",
+            "埋|mai2",
+            "土壤|tu3 rang3",
+            "有机|you3 ji1",
+            "污水|wu1 shui3",
+            "再生|zai4 sheng1",
+            "绿化|lv4 hua4",
+            "覆盖|fu4 gai4",
+            "生态|sheng1 tai4",
+            "景观|jing3 guan1"
+          ],
+          "grammar": [
+            "h6-g129"
+          ],
+          "sentences": [
+            "h6-l34-s01",
+            "h6-l34-s02",
+            "h6-l34-s03",
+            "h6-l34-s04",
+            "h6-l34-s05",
+            "h6-l34-s06",
+            "h6-l34-s07",
+            "h6-l34-s10",
+            "h6-l34-s11",
+            "h6-l34-s12",
+            "h6-l34-s13",
+            "h6-l34-s14",
+            "h6-l34-s15",
+            "h6-l34-s19",
+            "h6-l34-s20",
+            "h6-l34-s21",
+            "h6-l34-s22",
+            "h6-l34-s23",
+            "h6-l34-s24",
+            "h6-l34-s28",
+            "h6-l34-s29",
+            "h6-l34-s30",
+            "h6-l34-s31",
+            "h6-l34-s32",
+            "h6-l34-s39",
+            "h6-l34-s40",
+            "h6-l34-s41",
+            "h6-l34-s42",
+            "h6-l34-s33",
+            "h6-l34-s34",
+            "h6-l34-s35",
+            "h6-l34-s36",
+            "h6-l34-s37",
+            "h6-l34-s38",
+            "h6-l34-s43",
+            "h6-l34-s44",
+            "h6-l34-s45",
+            "h6-l34-s46",
+            "h6-l34-s47",
+            "h6-l34-s48",
+            "h6-l34-s49",
+            "h6-l34-s50",
+            "h6-l34-s51",
+            "h6-l34-s52",
+            "h6-l34-s53",
+            "h6-l34-s54"
+          ],
+          "practice": [
+            "h6-l34-s08",
+            "h6-l34-s09",
+            "h6-l34-s16",
+            "h6-l34-s17",
+            "h6-l34-s18",
+            "h6-l34-s25",
+            "h6-l34-s26",
+            "h6-l34-s27"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l34-b01",
+            "h6-l34-b03",
+            "h6-l34-b13",
+            "h6-l34-b18",
+            "h6-l34-b19",
+            "h6-l34-b24",
+            "h6-l34-b25",
+            "h6-l34-b27",
+            "h6-l34-b29"
+          ],
+          "write": [
+            "土壤|tu3 rang3"
+          ],
+          "drills": [
+            {
+              "s": "h6-l34-s05",
+              "gap": 17,
+              "wrong": [
+                "挖|wa1",
+                "抛|pao1"
+              ]
+            },
+            {
+              "s": "h6-l34-s23",
+              "gap": 14,
+              "wrong": [
+                "后期|hou4 qi1",
+                "缺陷|que1 xian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "挖|wa1",
+                "埋|mai2"
+              ],
+              "sentences": [
+                "h6-l34-s01",
+                "h6-l34-s02",
+                "h6-l34-s03",
+                "h6-l34-s04",
+                "h6-l34-s05",
+                "h6-l34-s06",
+                "h6-l34-s07"
+              ],
+              "practice": [
+                "h6-l34-s08",
+                "h6-l34-s09"
+              ]
+            },
+            {
+              "words": [
+                "土壤|tu3 rang3",
+                "有机|you3 ji1",
+                "污水|wu1 shui3",
+                "再生|zai4 sheng1"
+              ],
+              "sentences": [
+                "h6-l34-s10",
+                "h6-l34-s11",
+                "h6-l34-s12",
+                "h6-l34-s13",
+                "h6-l34-s14",
+                "h6-l34-s15"
+              ],
+              "practice": [
+                "h6-l34-s16",
+                "h6-l34-s17",
+                "h6-l34-s18"
+              ]
+            },
+            {
+              "words": [
+                "绿化|lv4 hua4",
+                "覆盖|fu4 gai4",
+                "生态|sheng1 tai4",
+                "景观|jing3 guan1"
+              ],
+              "sentences": [
+                "h6-l34-s19",
+                "h6-l34-s20",
+                "h6-l34-s21",
+                "h6-l34-s22",
+                "h6-l34-s23",
+                "h6-l34-s24"
+              ],
+              "practice": [
+                "h6-l34-s25",
+                "h6-l34-s26",
+                "h6-l34-s27"
+              ]
+            },
+            {
+              "grammar": [
+                "h6-g129"
+              ],
+              "sentences": [
+                "h6-l34-s28",
+                "h6-l34-s29",
+                "h6-l34-s30",
+                "h6-l34-s31",
+                "h6-l34-s32",
+                "h6-l34-s39",
+                "h6-l34-s40",
+                "h6-l34-s41",
+                "h6-l34-s42"
+              ],
+              "fresh": [
+                "h6-l34-b01"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l34-s33",
+                "h6-l34-s34",
+                "h6-l34-s35",
+                "h6-l34-s36",
+                "h6-l34-s37",
+                "h6-l34-s38",
+                "h6-l34-s43",
+                "h6-l34-s44",
+                "h6-l34-s45"
+              ],
+              "fresh": [
+                "h6-l34-b03",
+                "h6-l34-b13",
+                "h6-l34-b18",
+                "h6-l34-b19"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l34-s46",
+                "h6-l34-s47",
+                "h6-l34-s48",
+                "h6-l34-s49",
+                "h6-l34-s50",
+                "h6-l34-s51",
+                "h6-l34-s52",
+                "h6-l34-s53",
+                "h6-l34-s54"
+              ],
+              "fresh": [
+                "h6-l34-b24",
+                "h6-l34-b25",
+                "h6-l34-b27",
+                "h6-l34-b29"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st07",
+          "title": "Die tiefste Grube",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-l35",
+          "title": "Saubere Energie",
+          "goal": "Du kannst über Klima und Energie sprechen, sagen, wie man Energie spart, und erklären, woraus Dinge gemacht sind.",
+          "scene": "Auf dem Heimweg sprechen alle über Klima und Energie; Lena schickt Oma ein Foto.",
+          "kind": "neu",
+          "words": [
+            "低碳|di1 tan4",
+            "二氧化碳|er4 yang3 hua4 tan4",
+            "排放|pai2 fang4",
+            "气体|qi4 ti3",
+            "能量|neng2 liang4",
+            "能源|neng2 yuan2",
+            "新能源|xin1 neng2 yuan2",
+            "石油|shi2 you2",
+            "节能|jie2 neng2",
+            "太阳能|tai4 yang2 neng2",
+            "制品|zhi4 pin3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l35-s01",
+            "h6-l35-s02",
+            "h6-l35-s03",
+            "h6-l35-s04",
+            "h6-l35-s05",
+            "h6-l35-s06",
+            "h6-l35-s10",
+            "h6-l35-s11",
+            "h6-l35-s12",
+            "h6-l35-s13",
+            "h6-l35-s14",
+            "h6-l35-s15",
+            "h6-l35-s19",
+            "h6-l35-s20",
+            "h6-l35-s21",
+            "h6-l35-s22",
+            "h6-l35-s23",
+            "h6-l35-s28",
+            "h6-l35-s29",
+            "h6-l35-s30",
+            "h6-l35-s31",
+            "h6-l35-s34",
+            "h6-l35-s35",
+            "h6-l35-s36",
+            "h6-l35-s37",
+            "h6-l35-s38",
+            "h6-l35-s39",
+            "h6-l35-s43",
+            "h6-l35-s44",
+            "h6-l35-s45",
+            "h6-l35-s46",
+            "h6-l35-s47",
+            "h6-l35-s48",
+            "h6-l35-s49",
+            "h6-l35-s50",
+            "h6-l35-s51"
+          ],
+          "practice": [
+            "h6-l35-s07",
+            "h6-l35-s08",
+            "h6-l35-s09",
+            "h6-l35-s16",
+            "h6-l35-s17",
+            "h6-l35-s18",
+            "h6-l35-s24",
+            "h6-l35-s25",
+            "h6-l35-s26",
+            "h6-l35-s27",
+            "h6-l35-s32",
+            "h6-l35-s33",
+            "h6-l35-s40",
+            "h6-l35-s41",
+            "h6-l35-s42"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l35-b01",
+            "h6-l35-b06",
+            "h6-l35-b13",
+            "h6-l35-b18",
+            "h6-l35-b03",
+            "h6-l35-b07",
+            "h6-l35-b11",
+            "h6-l35-b20"
+          ],
+          "write": [
+            "能源|neng2 yuan2"
+          ],
+          "drills": [
+            {
+              "s": "h6-l35-s03",
+              "gap": 6,
+              "wrong": [
+                "覆盖|fu4 gai4",
+                "埋|mai2"
+              ]
+            },
+            {
+              "s": "h6-l35-s21",
+              "gap": 2,
+              "wrong": [
+                "有机|you3 ji1",
+                "天然|tian1 ran2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "低碳|di1 tan4",
+                "二氧化碳|er4 yang3 hua4 tan4",
+                "排放|pai2 fang4",
+                "气体|qi4 ti3"
+              ],
+              "sentences": [
+                "h6-l35-s01",
+                "h6-l35-s02",
+                "h6-l35-s03",
+                "h6-l35-s04",
+                "h6-l35-s05",
+                "h6-l35-s06"
+              ],
+              "practice": [
+                "h6-l35-s07",
+                "h6-l35-s08",
+                "h6-l35-s09"
+              ]
+            },
+            {
+              "words": [
+                "能量|neng2 liang4",
+                "能源|neng2 yuan2",
+                "新能源|xin1 neng2 yuan2",
+                "石油|shi2 you2"
+              ],
+              "sentences": [
+                "h6-l35-s10",
+                "h6-l35-s11",
+                "h6-l35-s12",
+                "h6-l35-s13",
+                "h6-l35-s14",
+                "h6-l35-s15"
+              ],
+              "practice": [
+                "h6-l35-s16",
+                "h6-l35-s17",
+                "h6-l35-s18"
+              ]
+            },
+            {
+              "words": [
+                "节能|jie2 neng2",
+                "太阳能|tai4 yang2 neng2"
+              ],
+              "sentences": [
+                "h6-l35-s19",
+                "h6-l35-s20",
+                "h6-l35-s21",
+                "h6-l35-s22",
+                "h6-l35-s23"
+              ],
+              "practice": [
+                "h6-l35-s24",
+                "h6-l35-s25",
+                "h6-l35-s26",
+                "h6-l35-s27"
+              ]
+            },
+            {
+              "words": [
+                "制品|zhi4 pin3"
+              ],
+              "sentences": [
+                "h6-l35-s28",
+                "h6-l35-s29",
+                "h6-l35-s30",
+                "h6-l35-s31"
+              ],
+              "practice": [
+                "h6-l35-s32",
+                "h6-l35-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l35-s34",
+                "h6-l35-s35",
+                "h6-l35-s36",
+                "h6-l35-s37",
+                "h6-l35-s38",
+                "h6-l35-s39"
+              ],
+              "practice": [
+                "h6-l35-s40",
+                "h6-l35-s41",
+                "h6-l35-s42"
+              ],
+              "fresh": [
+                "h6-l35-b01",
+                "h6-l35-b06",
+                "h6-l35-b13",
+                "h6-l35-b18"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l35-s43",
+                "h6-l35-s44",
+                "h6-l35-s45",
+                "h6-l35-s46",
+                "h6-l35-s47",
+                "h6-l35-s48",
+                "h6-l35-s49",
+                "h6-l35-s50",
+                "h6-l35-s51"
+              ],
+              "fresh": [
+                "h6-l35-b03",
+                "h6-l35-b07",
+                "h6-l35-b11",
+                "h6-l35-b20"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-pc07",
+          "title": "Eine Woche 低碳",
+          "goal": "Du hörst eine Folge über Bäume, Klimaziele und eine Woche mit wenig CO2 im Laden und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-st43",
+          "title": "Fünfzig Jahre „Grüne Mauer“",
+          "goal": "Du liest einen Zeitungsartikel über fünfzig Jahre Bäumepflanzen in China und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        },
+        {
+          "id": "h6-t07",
+          "title": "Test: Ein Baum für Opa",
+          "goal": "Du zeigst, dass du über Wetter, Natur, Umwelt und Energie sprechen, von früher erzählen und Vorsilben wie 超- verstehen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l31-s02",
+            "h6-l31-s11",
+            "h6-l31-s12",
+            "h6-l31-s22",
+            "h6-l31-s25",
+            "h6-l31-s29",
+            "h6-l31-s33",
+            "h6-l32-s03",
+            "h6-l32-s04",
+            "h6-l32-s13",
+            "h6-l32-s15",
+            "h6-l32-s21",
+            "h6-l32-s22",
+            "h6-l32-s24",
+            "h6-l33-s02",
+            "h6-l33-s03",
+            "h6-l33-s05",
+            "h6-l33-s12",
+            "h6-l33-s19",
+            "h6-l33-s22",
+            "h6-l33-s28",
+            "h6-l34-s03",
+            "h6-l34-s05",
+            "h6-l34-s10",
+            "h6-l34-s14",
+            "h6-l34-s21",
+            "h6-l34-s22",
+            "h6-l34-s23",
+            "h6-l35-s03",
+            "h6-l35-s05",
+            "h6-l35-s10",
+            "h6-l35-s11",
+            "h6-l35-s12",
+            "h6-l35-s21",
+            "h6-l35-s28"
+          ],
+          "write": [
+            "灰尘|hui1 chen2",
+            "兰花|lan2 hua1",
+            "亚军|ya4 jun1",
+            "土壤|tu3 rang3",
+            "能源|neng2 yuan2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l31-s02",
+                "h6-l31-s11",
+                "h6-l31-s12",
+                "h6-l31-s22",
+                "h6-l31-s25",
+                "h6-l31-s29",
+                "h6-l31-s33"
+              ]
+            },
+            {
+              "review": [
+                "h6-l32-s03",
+                "h6-l32-s04",
+                "h6-l32-s13",
+                "h6-l32-s15",
+                "h6-l32-s21",
+                "h6-l32-s22",
+                "h6-l32-s24"
+              ]
+            },
+            {
+              "review": [
+                "h6-l33-s02",
+                "h6-l33-s03",
+                "h6-l33-s05",
+                "h6-l33-s12",
+                "h6-l33-s19",
+                "h6-l33-s22",
+                "h6-l33-s28"
+              ]
+            },
+            {
+              "review": [
+                "h6-l34-s03",
+                "h6-l34-s05",
+                "h6-l34-s10",
+                "h6-l34-s14",
+                "h6-l34-s21",
+                "h6-l34-s22",
+                "h6-l34-s23"
+              ]
+            },
+            {
+              "review": [
+                "h6-l35-s03",
+                "h6-l35-s05",
+                "h6-l35-s10",
+                "h6-l35-s11",
+                "h6-l35-s12",
+                "h6-l35-s21",
+                "h6-l35-s28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv07-zeichen",
+          "after": "h6-cv07"
+        },
+        {
+          "id": "h6-u07-zeichen",
+          "after": "h6-st43"
+        }
+      ]
     }
   ]
 }
