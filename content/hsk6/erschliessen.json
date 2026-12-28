@@ -501,6 +501,174 @@
         "头发|tou2 fa5",
         "分钟|fen1 zhong1"
       ]
+    },
+    "跳水|tiao4 shui3": {
+      "wrong": [
+        "跳舞|tiao4 wu3",
+        "水平|shui3 ping2",
+        "开水|kai1 shui3"
+      ]
+    },
+    "国歌|guo2 ge1": {
+      "wrong": [
+        "国家|guo2 jia1",
+        "歌曲|ge1 qu3",
+        "歌手|ge1 shou3"
+      ]
+    },
+    "排名|pai2 ming2": {
+      "wrong": [
+        "排队|pai2 dui4",
+        "名字|ming2 zi5",
+        "有名|you3 ming2"
+      ]
+    },
+    "起点|qi3 dian3": {
+      "wrong": [
+        "起床|qi3 chuang2",
+        "点心|dian3 xin5",
+        "重点|zhong4 dian3"
+      ]
+    },
+    "后退|hou4 tui4": {
+      "wrong": [
+        "后来|hou4 lai2",
+        "退休|tui4 xiu1",
+        "前进|qian2 jin4"
+      ]
+    },
+    "心爱|xin1 ai4": {
+      "wrong": [
+        "爱心|ai4 xin1",
+        "小心|xiao3 xin1",
+        "爱好|ai4 hao4"
+      ]
+    },
+    "热线|re4 xian4": {
+      "wrong": [
+        "热情|re4 qing2",
+        "路线|lu4 xian4",
+        "热闹|re4 nao5"
+      ]
+    },
+    "学员|xue2 yuan2": {
+      "wrong": [
+        "学生|xue2 sheng1",
+        "演员|yan3 yuan2",
+        "学习|xue2 xi2"
+      ]
+    },
+    "草原|cao3 yuan2": {
+      "wrong": [
+        "草地|cao3 di4",
+        "原因|yuan2 yin1",
+        "原来|yuan2 lai2"
+      ]
+    },
+    "定时|ding4 shi2": {
+      "wrong": [
+        "一定|yi2 ding4",
+        "决定|jue2 ding4",
+        "时间|shi2 jian1"
+      ]
+    },
+    "房价|fang2 jia4": {
+      "wrong": [
+        "房间|fang2 jian1",
+        "价格|jia4 ge2",
+        "房东|fang2 dong1"
+      ]
+    },
+    "楼道|lou2 dao4": {
+      "wrong": [
+        "楼梯|lou2 ti1",
+        "道路|dao4 lu4",
+        "电梯|dian4 ti1"
+      ]
+    },
+    "通风|tong1 feng1": {
+      "wrong": [
+        "交通|jiao1 tong1",
+        "风景|feng1 jing3",
+        "通知|tong1 zhi1"
+      ]
+    },
+    "一同|yi4 tong2": {
+      "wrong": [
+        "同意|tong2 yi4",
+        "同学|tong2 xue2",
+        "一般|yi4 ban1"
+      ]
+    },
+    "热水器|re4 shui3 qi4": {
+      "wrong": [
+        "热闹|re4 nao5",
+        "机器|ji1 qi4",
+        "水平|shui3 ping2"
+      ]
+    },
+    "电饭锅|dian4 fan4 guo1": {
+      "wrong": [
+        "电视|dian4 shi4",
+        "米饭|mi3 fan4",
+        "电脑|dian4 nao3"
+      ]
+    },
+    "无疑|wu2 yi2": {
+      "wrong": [
+        "无论|wu2 lun4",
+        "怀疑|huai2 yi2",
+        "无法|wu2 fa3"
+      ]
+    },
+    "学位|xue2 wei4": {
+      "wrong": [
+        "学校|xue2 xiao4",
+        "座位|zuo4 wei4",
+        "单位|dan1 wei4"
+      ]
+    },
+    "发光|fa1 guang1": {
+      "wrong": [
+        "发现|fa1 xian4",
+        "阳光|yang2 guang1",
+        "发明|fa1 ming2"
+      ]
+    },
+    "动力|dong4 li4": {
+      "wrong": [
+        "动物|dong4 wu4",
+        "运动|yun4 dong4",
+        "能力|neng2 li4"
+      ]
+    },
+    "出名|chu1 ming2": {
+      "wrong": [
+        "出发|chu1 fa1",
+        "出门|chu1 men2",
+        "名字|ming2 zi5"
+      ]
+    },
+    "过时|guo4 shi2": {
+      "wrong": [
+        "过去|guo4 qu4",
+        "时间|shi2 jian1",
+        "及时|ji2 shi2"
+      ]
+    },
+    "新媒体|xin1 mei2 ti3": {
+      "wrong": [
+        "新闻|xin1 wen2",
+        "新鲜|xin1 xian1",
+        "体育|ti3 yu4"
+      ]
+    },
+    "人行道|ren2 xing2 dao4": {
+      "wrong": [
+        "人民|ren2 min2",
+        "道路|dao4 lu4",
+        "知道|zhi1 dao4"
+      ]
     }
   }
 }
