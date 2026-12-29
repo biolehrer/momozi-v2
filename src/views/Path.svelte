@@ -1390,7 +1390,7 @@
                 <linearGradient id="roll-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
                 <linearGradient id="roll-mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="mid-top" /><stop offset="0.8" class="mid-bottom" /></linearGradient>
                 <linearGradient id="roll-mist" x1="0" y1="0" x2="0" y2="1"
-                  ><stop offset="0" class="mist-c" stop-opacity="0" /><stop offset="0.55" class="mist-c" stop-opacity="0.85" /><stop
+                  ><stop offset="0" class="mist-c" stop-opacity="0" /><stop offset="0.55" class="mist-c mist-peak" /><stop
                     offset="1"
                     class="mist-c"
                     stop-opacity="0"
@@ -1456,7 +1456,7 @@
                     <linearGradient id="roll-far-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
                     <linearGradient id="roll-mid-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="mid-top" /><stop offset="0.8" class="mid-bottom" /></linearGradient>
                     <linearGradient id="roll-mist-m" x1="0" y1="0" x2="0" y2="1"
-                      ><stop offset="0" class="mist-c" stop-opacity="0" /><stop offset="0.55" class="mist-c" stop-opacity="0.85" /><stop
+                      ><stop offset="0" class="mist-c" stop-opacity="0" /><stop offset="0.55" class="mist-c mist-peak" /><stop
                         offset="1"
                         class="mist-c"
                         stop-opacity="0"
@@ -1980,6 +1980,12 @@
     --ground: #ddd3c0;
     --tree: #6a6256;
     --motif: #cfc4ae;
+    /* Nebel und Wolken: im Hellen Papier, im Dunklen hell wie Mondnebel (dunkler Nebel wirkte wie ein Schleier) */
+    --mist: var(--paper);
+    --mist-a: 0.85;
+    /* Papierfaser: feines Rauschen, einmal als Kachel gerechnet; im Dunklen kürzer und kaum sichtbar, sonst Streifen */
+    --fiber: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9 0.035' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.38 0 0 0 0 0.28 0 0 0 0.1 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23p)'/%3E%3C/svg%3E");
+    --cloud-ink: var(--far-ink);
     --rod: linear-gradient(90deg, #3e2414, #8a5a35 45%, #4a2a16);
     --rod-cap: #2e1a0d;
     height: calc(100dvh - var(--safe-top) - var(--header-h));
@@ -2003,7 +2009,6 @@
       --far-ink: #3d372f;
       --roof: #5c544a;
       --blossom: #c97f8f;
-    --glow: #c99a4e;
       --glow: #c99a4e;
       --far-low: #211e1a;
       --mid: #37322b;
@@ -2011,6 +2016,12 @@
       --ground: #2c2822;
       --tree: #a39a8b;
       --motif: #48413a;
+      --mist: #cfc7b8;
+      --mist-a: 0.12;
+      /* helle Tusche auf dunklem Papier verliert beim Mischen mehr als dunkle auf hellem */
+      --ink-mix: 94%;
+      --cloud-ink: #978f81;
+      --fiber: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7 0.2' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.6 0 0 0 0 0.55 0 0 0 0 0.48 0 0 0 0.035 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23p)'/%3E%3C/svg%3E");
     }
   }
   :global(:root[data-theme='dark']) .learn {
@@ -2028,6 +2039,12 @@
     --ground: #2c2822;
     --tree: #a39a8b;
     --motif: #48413a;
+    --mist: #cfc7b8;
+    --mist-a: 0.12;
+    /* helle Tusche auf dunklem Papier verliert beim Mischen mehr als dunkle auf hellem */
+    --ink-mix: 94%;
+    --cloud-ink: #978f81;
+    --fiber: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7 0.2' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.6 0 0 0 0 0.55 0 0 0 0 0.48 0 0 0 0.035 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23p)'/%3E%3C/svg%3E");
   }
   .empty {
     margin: 24px 16px;
@@ -2245,9 +2262,7 @@
   .paper {
     position: relative;
     flex: none;
-    /* Papierfaser: feines Rauschen, einmal als Kachel gerechnet */
-    background: var(--paper)
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9 0.035' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.38 0 0 0 0 0.28 0 0 0 0.1 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23p)'/%3E%3C/svg%3E");
+    background: var(--paper) var(--fiber);
     border-block: 7px solid var(--paper-edge);
     box-shadow:
       inset 0 1px 0 var(--paper-line),
@@ -2261,7 +2276,7 @@
     display: block;
     /* Tusche heller, zum Papier hin: keine dunklen Kanten (die Tusche der Rolle kommt über --tree-ink vom .wrap,
        ein Bezug von --tree auf sich selbst wäre ungültig) */
-    --tree: color-mix(in srgb, var(--tree-ink) 78%, var(--paper));
+    --tree: color-mix(in srgb, var(--tree-ink) var(--ink-mix, 78%), var(--paper));
   }
   .wrap {
     --tree-ink: var(--tree);
@@ -2292,7 +2307,10 @@
     stop-color: var(--mid-low);
   }
   .mist-c {
-    stop-color: var(--paper);
+    stop-color: var(--mist, var(--paper));
+  }
+  .mist-peak {
+    stop-opacity: var(--mist-a, 0.85);
   }
   .dusk-c {
     stop-color: color-mix(in srgb, var(--u) 14%, var(--far));
@@ -2336,7 +2354,7 @@
     stroke-width: 1.4;
   }
   .ink-cloud {
-    stroke: color-mix(in srgb, var(--u) 16%, var(--far-ink));
+    stroke: color-mix(in srgb, var(--u) 16%, var(--cloud-ink, var(--far-ink)));
     stroke-width: 4;
   }
   .ink-bird {
