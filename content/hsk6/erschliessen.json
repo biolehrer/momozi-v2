@@ -1089,6 +1089,34 @@
         "人民|ren2 min2",
         "主意|zhu3 yi5"
       ]
+    },
+    "机动车|ji1 dong4 che1": {
+      "wrong": [
+        "机场|ji1 chang3",
+        "自行车|zi4 xing2 che1",
+        "动物|dong4 wu4"
+      ]
+    },
+    "空地|kong4 di4": {
+      "wrong": [
+        "空气|kong1 qi4",
+        "地铁|di4 tie3",
+        "空调|kong1 tiao2"
+      ]
+    },
+    "青春期|qing1 chun1 qi1": {
+      "wrong": [
+        "青年|qing1 nian2",
+        "学期|xue2 qi1",
+        "春天|chun1 tian1"
+      ]
+    },
+    "好学|hao4 xue2": {
+      "wrong": [
+        "好看|hao3 kan4",
+        "学生|xue2 sheng1",
+        "同学|tong2 xue2"
+      ]
     }
   }
 }

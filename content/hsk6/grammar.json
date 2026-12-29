@@ -3305,6 +3305,185 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g680",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 420",
+      "title": "Nicht unbedingt: 未必",
+      "summary": "未必 (wèibì) heißt „nicht unbedingt, nicht notwendigerweise“. Man widerspricht damit vorsichtig einer Annahme: Es kann so sein, muss aber nicht. 贵的东西未必好。 Teure Sachen sind nicht unbedingt gut.",
+      "explain": [
+        "未必 steht vor dem Verb oder Adjektiv: 她未必高兴 (tā wèibì gāoxìng) „sie freut sich nicht unbedingt“, 问了也未必会说 „selbst wenn man fragt, sagt sie es nicht unbedingt“. Es bedeutet dasselbe wie 不一定 (bù yídìng), klingt aber etwas gehobener; im Gespräch hört man beides.",
+        "Als kurze Antwort sagt man 那也未必 (nà yě wèibì) „Das muss nicht sein“ oder einfach 未必. Mit einer zweiten Verneinung wird es vorsichtig positiv: 未必不好 (wèibì bù hǎo) „muss nicht schlecht sein, kann sogar gut sein“."
+      ],
+      "patterns": [
+        {
+          "form": "未必 + Verb / Adjektiv",
+          "de": "nicht unbedingt …"
+        },
+        {
+          "form": "那也未必。",
+          "de": "Das muss nicht sein."
+        },
+        {
+          "form": "未必不 + Adjektiv",
+          "de": "muss nicht … sein, kann sogar … sein"
+        }
+      ],
+      "examples": [
+        "h6-l169-s11",
+        "h6-l169-s12",
+        "h6-l169-s13",
+        "h6-l169-s14"
+      ],
+      "pitfalls": [
+        "未必 ist keine Pflicht, die wegfällt. „Man muss nicht“ heißt 不用 oder 不必 (búbì): 你不必来 „du brauchst nicht zu kommen“. 你未必来 ergibt keinen Sinn; 他未必来 heißt „er kommt vielleicht nicht“.",
+        "Nicht mit 必须 (bìxū) „müssen“ verwechseln: 未必 sagt nichts darüber, was jemand tun soll, nur wie sicher etwas ist."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g681",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 458",
+      "title": "Selbst wenn: 就算 …，也 …",
+      "summary": "就算 (jiùsuàn) nimmt etwas an, das sein könnte, und sagt dann: Selbst in diesem Fall bleibt es dabei. Der zweite Teil beginnt meist mit 也 (yě) vor dem Verb. 就算你逼我，我也不走。 Selbst wenn du mich zwingst, gehe ich nicht.",
+      "explain": [
+        "就算 ist ein Wort der gesprochenen Sprache und klingt oft entschlossen oder trotzig. Die Annahme kann wirklich eintreten oder nur gedacht sein: 就算明天下雨，我们也去 (jiùsuàn míngtiān xiàyǔ, wǒmen yě qù) „selbst wenn es morgen regnet, gehen wir“, 就算他说得对 (jiùsuàn tā shuō de duì) „selbst wenn er recht hat“.",
+        "就算 steht vor oder hinter dem Subjekt: 就算我去了 oder 我就算去了. Im zweiten Teil steht 也 oder 还是 (háishi): 就算再忙，还是要吃早饭 „auch wenn man noch so viel zu tun hat, muss man frühstücken“. Dasselbe sagt 即使 (jíshǐ), das man schon kennt; es klingt gehobener."
+      ],
+      "patterns": [
+        {
+          "form": "就算 A，(Subjekt) 也 B",
+          "de": "selbst wenn A, (trotzdem) B"
+        },
+        {
+          "form": "就算 A，还是 B",
+          "de": "auch wenn A, doch B"
+        }
+      ],
+      "examples": [
+        "h6-l170-s11",
+        "h6-l170-s12",
+        "h6-l170-s13",
+        "h6-l170-s15"
+      ],
+      "pitfalls": [
+        "Ohne 也 oder 还是 im zweiten Teil wirkt der Satz unvollständig.",
+        "In 那就算了 „dann eben nicht, vergiss es“ gehört 就 nicht zu 算: Das ist kein „selbst wenn“, sondern 就 + 算了 „lassen wir es“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g689",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Für die alten Eltern sorgen",
+      "summary": "Das Zeichen 孝 (xiào) „Kindesliebe, Achtung vor den Eltern“ besteht oben aus einem Teil von 老 (lǎo) „alt“ und unten aus 子 (zǐ) „Kind“: Das Kind trägt den Alten. So erklärt es schon das alte Zeichenwörterbuch 说文解字 (Shuōwén Jiězì) aus der Zeit um 100 n. Chr.: 子承老也 (zǐ chéng lǎo yě) „das Kind stützt den Alten“. Wer gut zu seinen Eltern ist, heißt bis heute 孝顺 (xiàoshùn).",
+      "explain": [
+        "In den Gesprächen des Konfuzius, 论语 (Lúnyǔ), steht der Satz 父母在，不远游，游必有方 (fùmǔ zài bù yuǎn yóu yóu bì yǒu fāng): „Solange die Eltern leben, reist man nicht weit weg; und wenn doch, dann an einen Ort, den sie kennen.“ Viele, die heute fern von ihren Eltern arbeiten oder studieren, kennen ihn und lesen den zweiten Teil als Erlaubnis: Weggehen ja, aber die Eltern sollen wissen, wo man ist.",
+        "An anderer Stelle sagt Konfuzius, 孝 (xiào) sei mehr als Versorgen: Auch Hunde und Pferde werden gefüttert. 至于犬马，皆能有养；不敬，何以别乎 (zhìyú quǎn mǎ jiē néng yǒu yǎng bú jìng héyǐ bié hū) „Ohne Achtung, wo wäre da der Unterschied?“ Darum fragen sich Kinder, die weit weg leben, nicht nur, wer die Eltern versorgt, sondern auch, wie sie ihnen aus der Ferne Achtung und Nähe zeigen. Wie man in China den Lebensabend verbringt, steht in Lektion {lektion:h6-g189}."
+      ],
+      "patterns": [
+        {
+          "form": "孝 (xiào)",
+          "de": "Kindesliebe, Achtung vor den Eltern"
+        },
+        {
+          "form": "孝顺 (xiàoshùn)",
+          "de": "gut zu den Eltern sein"
+        },
+        {
+          "form": "父母在，不远游 (fùmǔ zài bù yuǎn yóu)",
+          "de": "solange die Eltern leben, reist man nicht weit"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g685",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 458",
+      "title": "Gegenüberstellung: 就算, 即使, 哪怕",
+      "summary": "Alle drei heißen „selbst wenn, auch wenn“, und im zweiten Teil steht 也 (oder 都, 还是). Sie unterscheiden sich im Ton: 就算 ist mündlich und klingt oft entschlossen, 即使 ist neutral und passt auch in geschriebene Texte, 哪怕 betont einen äußersten oder ganz kleinen Fall.",
+      "explain": [
+        "即使 (jíshǐ) passt fast überall, im Gespräch wie in der Zeitung. 就算 (Lektion {lektion:h6-g681}) hört man vor allem im Gespräch, beim Streiten, Versprechen oder Überreden: 就算你妈妈不让你去，你也得去 (jiùsuàn nǐ māma bú ràng nǐ qù nǐ yě děi qù)！",
+        "哪怕 (nǎpà) steht gern bei 只 (zhǐ), 再 (zài), 一点儿 oder einer kleinen Zahl: 哪怕只有一天 „und wäre es nur ein Tag“, 哪怕再累 „so müde man auch ist“. Oft zeigt es, dass man sogar das Äußerste in Kauf nimmt."
+      ],
+      "patterns": [
+        {
+          "form": "就算 A，也 B",
+          "de": "selbst wenn A, B (mündlich, entschlossen)"
+        },
+        {
+          "form": "即使 A，也 B",
+          "de": "auch wenn A, B (neutral, auch schriftlich)"
+        },
+        {
+          "form": "哪怕 A，也 B",
+          "de": "und wäre es nur / noch so A, B"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "就算",
+            "text": "Mündlich, oft entschlossen oder trotzig.",
+            "sentence": "h6-l171-s32"
+          },
+          {
+            "label": "即使",
+            "text": "Neutral, auch in geschriebenen Texten.",
+            "sentence": "h6-l171-s33"
+          },
+          {
+            "label": "哪怕",
+            "text": "Betont einen äußersten oder ganz kleinen Fall.",
+            "sentence": "h6-l171-s34"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Haoran sagt Paul mit Nachdruck, er müsse zu seiner Mutter fahren, auch wenn sie es ihm verbietet.",
+            "answer": "h6-l171-s32",
+            "wrong": [
+              "h6-l171-s34"
+            ],
+            "why": "Ein entschlossener Satz im Gespräch: Das klingt nach 就算. Der Satz mit 哪怕 betont einen ganz kleinen Fall."
+          },
+          {
+            "situation": "In einem Zeitungsartikel steht sachlich, dass man auch aus der Ferne jede Woche anrufen kann.",
+            "answer": "h6-l171-s33",
+            "wrong": [
+              "h6-l171-s32"
+            ],
+            "why": "Neutral und geschrieben: Dazu passt 即使. 就算 klingt nach Gespräch und Nachdruck."
+          },
+          {
+            "situation": "Paul meint, selbst ein einziger Tag bei der Mutter sei es wert.",
+            "answer": "h6-l171-s34",
+            "wrong": [
+              "h6-l171-s33"
+            ],
+            "why": "Der kleinste Fall, nur ein Tag: Das betont 哪怕, oft mit 只."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

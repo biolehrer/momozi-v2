@@ -49144,6 +49144,1479 @@
           "after": "h6-st34"
         }
       ]
+    },
+    {
+      "id": "h6-u35",
+      "title": "Pauls Entscheidung",
+      "icon": "archway",
+      "goal": "Du lernst, über Krankheit, schwere Entscheidungen, Gefühle in der Familie und Pflichten gegenüber den Eltern zu sprechen.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h6-l168",
+          "title": "Ein Anruf aus München",
+          "goal": "Du kannst über eine plötzliche Erkrankung, Herz und Lunge sprechen und sagen, wie dir zumute ist.",
+          "scene": "Paul erfährt, dass seine Mutter mit Lungenentzündung im Krankenhaus liegt. Ihr Herz ist schwach.",
+          "kind": "neu",
+          "words": [
+            "得知|de2 zhi1",
+            "顿时|dun4 shi2",
+            "发病|fa1 bing4",
+            "肺炎|fei4 yan2",
+            "心脏|xin1 zang4",
+            "血管|xue4 guan3",
+            "神经|shen2 jing1",
+            "沉重|chen2 zhong4",
+            "担忧|dan1 you1",
+            "清醒|qing1 xing3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l168-s01",
+            "h6-l168-s02",
+            "h6-l168-s03",
+            "h6-l168-s04",
+            "h6-l168-s05",
+            "h6-l168-s06",
+            "h6-l168-s07",
+            "h6-l168-s11",
+            "h6-l168-s12",
+            "h6-l168-s13",
+            "h6-l168-s14",
+            "h6-l168-s15",
+            "h6-l168-s16",
+            "h6-l168-s20",
+            "h6-l168-s21",
+            "h6-l168-s22",
+            "h6-l168-s23",
+            "h6-l168-s24",
+            "h6-l168-s28",
+            "h6-l168-s29",
+            "h6-l168-s30",
+            "h6-l168-s31",
+            "h6-l168-s32",
+            "h6-l168-s33",
+            "h6-l168-s37",
+            "h6-l168-s38",
+            "h6-l168-s39",
+            "h6-l168-s40",
+            "h6-l168-s41",
+            "h6-l168-s42",
+            "h6-l168-s43",
+            "h6-l168-s44"
+          ],
+          "practice": [
+            "h6-l168-s08",
+            "h6-l168-s09",
+            "h6-l168-s17",
+            "h6-l168-s18",
+            "h6-l168-s19",
+            "h6-l168-s25",
+            "h6-l168-s26",
+            "h6-l168-s27",
+            "h6-l168-s10",
+            "h6-l168-s34",
+            "h6-l168-s35",
+            "h6-l168-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l168-b01",
+            "h6-l168-b02",
+            "h6-l168-b03",
+            "h6-l168-b04",
+            "h6-l168-b05",
+            "h6-l168-b06",
+            "h6-l168-b07",
+            "h6-l168-b08",
+            "h6-l168-b09",
+            "h6-l168-b10",
+            "h6-l168-b11",
+            "h6-l168-b12",
+            "h6-l168-b13",
+            "h6-l168-b14",
+            "h6-l168-b15",
+            "h6-l168-b16",
+            "h6-l168-b17",
+            "h6-l168-b18",
+            "h6-l168-b19",
+            "h6-l168-b20",
+            "h6-l168-b21",
+            "h6-l168-b22",
+            "h6-l168-b23",
+            "h6-l168-b24",
+            "h6-l168-b25",
+            "h6-l168-b26",
+            "h6-l168-b27",
+            "h6-l168-b28"
+          ],
+          "write": [
+            "担忧|dan1 you1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l168-s13",
+              "gap": 6,
+              "wrong": [
+                "肺炎|fei4 yan2",
+                "心脏|xin1 zang4"
+              ]
+            },
+            {
+              "s": "h6-l168-s30",
+              "gap": 4,
+              "wrong": [
+                "沉重|chen2 zhong4",
+                "担忧|dan1 you1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "得知|de2 zhi1",
+                "顿时|dun4 shi2",
+                "发病|fa1 bing4"
+              ],
+              "sentences": [
+                "h6-l168-s01",
+                "h6-l168-s02",
+                "h6-l168-s03",
+                "h6-l168-s04",
+                "h6-l168-s05",
+                "h6-l168-s06",
+                "h6-l168-s07"
+              ],
+              "practice": [
+                "h6-l168-s08",
+                "h6-l168-s09"
+              ]
+            },
+            {
+              "words": [
+                "肺炎|fei4 yan2",
+                "心脏|xin1 zang4",
+                "血管|xue4 guan3"
+              ],
+              "sentences": [
+                "h6-l168-s11",
+                "h6-l168-s12",
+                "h6-l168-s13",
+                "h6-l168-s14",
+                "h6-l168-s15",
+                "h6-l168-s16"
+              ],
+              "practice": [
+                "h6-l168-s17",
+                "h6-l168-s18",
+                "h6-l168-s19"
+              ]
+            },
+            {
+              "words": [
+                "神经|shen2 jing1",
+                "沉重|chen2 zhong4"
+              ],
+              "sentences": [
+                "h6-l168-s20",
+                "h6-l168-s21",
+                "h6-l168-s22",
+                "h6-l168-s23",
+                "h6-l168-s24"
+              ],
+              "practice": [
+                "h6-l168-s25",
+                "h6-l168-s26",
+                "h6-l168-s27",
+                "h6-l168-s10"
+              ]
+            },
+            {
+              "words": [
+                "担忧|dan1 you1",
+                "清醒|qing1 xing3"
+              ],
+              "sentences": [
+                "h6-l168-s28",
+                "h6-l168-s29",
+                "h6-l168-s30",
+                "h6-l168-s31",
+                "h6-l168-s32",
+                "h6-l168-s33"
+              ],
+              "practice": [
+                "h6-l168-s34",
+                "h6-l168-s35",
+                "h6-l168-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l168-s37",
+                "h6-l168-s38",
+                "h6-l168-s39",
+                "h6-l168-s40"
+              ],
+              "fresh": [
+                "h6-l168-b01",
+                "h6-l168-b02",
+                "h6-l168-b03",
+                "h6-l168-b04",
+                "h6-l168-b05",
+                "h6-l168-b06",
+                "h6-l168-b07",
+                "h6-l168-b08",
+                "h6-l168-b09",
+                "h6-l168-b10",
+                "h6-l168-b11",
+                "h6-l168-b12",
+                "h6-l168-b13",
+                "h6-l168-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l168-s41",
+                "h6-l168-s42",
+                "h6-l168-s43",
+                "h6-l168-s44"
+              ],
+              "fresh": [
+                "h6-l168-b15",
+                "h6-l168-b16",
+                "h6-l168-b17",
+                "h6-l168-b18",
+                "h6-l168-b19",
+                "h6-l168-b20",
+                "h6-l168-b21",
+                "h6-l168-b22",
+                "h6-l168-b23",
+                "h6-l168-b24",
+                "h6-l168-b25",
+                "h6-l168-b26",
+                "h6-l168-b27",
+                "h6-l168-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-st71",
+          "title": "Eltern in der Ferne",
+          "goal": "Du liest einen Zeitungsartikel über Kinder, die fern von ihren alten Eltern leben, und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l169",
+          "title": "Zurück nach Deutschland?",
+          "goal": "Du kannst über eine dringende Entscheidung sprechen, Vermutungen äußern und mit 未必 vorsichtig widersprechen.",
+          "scene": "Paul muss schnell entscheiden. Lena fragt, ob ein Umzug wirklich das Wichtigste ist.",
+          "kind": "neu",
+          "words": [
+            "迫切|po4 qie4",
+            "决策|jue2 ce4",
+            "首要|shou3 yao4",
+            "猜测|cai1 ce4",
+            "未必|wei4 bi4",
+            "只得|zhi3 de2",
+            "为难|wei2 nan2",
+            "趁|chen4",
+            "出于|chu1 yu2",
+            "答复|da2 fu4"
+          ],
+          "extra": [
+            "圣诞节|sheng4 dan4 jie2"
+          ],
+          "grammar": [
+            "h6-g680"
+          ],
+          "sentences": [
+            "h6-l169-s01",
+            "h6-l169-s02",
+            "h6-l169-s03",
+            "h6-l169-s04",
+            "h6-l169-s05",
+            "h6-l169-s06",
+            "h6-l169-s10",
+            "h6-l169-s11",
+            "h6-l169-s12",
+            "h6-l169-s13",
+            "h6-l169-s14",
+            "h6-l169-s15",
+            "h6-l169-s19",
+            "h6-l169-s20",
+            "h6-l169-s21",
+            "h6-l169-s22",
+            "h6-l169-s23",
+            "h6-l169-s24",
+            "h6-l169-s28",
+            "h6-l169-s30",
+            "h6-l169-s31",
+            "h6-l169-s32",
+            "h6-l169-s33",
+            "h6-l169-s37",
+            "h6-l169-s38",
+            "h6-l169-s39",
+            "h6-l169-s40",
+            "h6-l169-s41",
+            "h6-l169-s42",
+            "h6-l169-s43",
+            "h6-l169-s44"
+          ],
+          "practice": [
+            "h6-l169-s07",
+            "h6-l169-s08",
+            "h6-l169-s09",
+            "h6-l169-s16",
+            "h6-l169-s17",
+            "h6-l169-s18",
+            "h6-l169-s25",
+            "h6-l169-s27",
+            "h6-l169-s48",
+            "h6-l169-s34",
+            "h6-l169-s35",
+            "h6-l169-s36",
+            "h6-l169-s49"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l169-b01",
+            "h6-l169-b02",
+            "h6-l169-b03",
+            "h6-l169-b04",
+            "h6-l169-b05",
+            "h6-l169-b06",
+            "h6-l169-b07",
+            "h6-l169-b08",
+            "h6-l169-b09",
+            "h6-l169-b10",
+            "h6-l169-b11",
+            "h6-l169-b12",
+            "h6-l169-b13",
+            "h6-l169-b14",
+            "h6-l169-b15",
+            "h6-l169-b16",
+            "h6-l169-b17",
+            "h6-l169-b18",
+            "h6-l169-b19",
+            "h6-l169-b20",
+            "h6-l169-b21",
+            "h6-l169-b22",
+            "h6-l169-b23",
+            "h6-l169-b24",
+            "h6-l169-b25",
+            "h6-l169-b26",
+            "h6-l169-b27",
+            "h6-l169-b28"
+          ],
+          "drills": [
+            {
+              "s": "h6-l169-s05",
+              "gap": 4,
+              "wrong": [
+                "迫切|po4 qie4",
+                "决策|jue2 ce4"
+              ]
+            },
+            {
+              "s": "h6-l169-s23",
+              "gap": 1,
+              "wrong": [
+                "为难|wei2 nan2",
+                "猜测|cai1 ce4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "迫切|po4 qie4",
+                "决策|jue2 ce4",
+                "首要|shou3 yao4"
+              ],
+              "sentences": [
+                "h6-l169-s01",
+                "h6-l169-s02",
+                "h6-l169-s03",
+                "h6-l169-s04",
+                "h6-l169-s05",
+                "h6-l169-s06"
+              ],
+              "practice": [
+                "h6-l169-s07",
+                "h6-l169-s08",
+                "h6-l169-s09"
+              ]
+            },
+            {
+              "words": [
+                "猜测|cai1 ce4",
+                "未必|wei4 bi4"
+              ],
+              "grammar": [
+                "h6-g680"
+              ],
+              "sentences": [
+                "h6-l169-s10",
+                "h6-l169-s11",
+                "h6-l169-s12",
+                "h6-l169-s13",
+                "h6-l169-s14",
+                "h6-l169-s15"
+              ],
+              "practice": [
+                "h6-l169-s16",
+                "h6-l169-s17",
+                "h6-l169-s18"
+              ]
+            },
+            {
+              "words": [
+                "只得|zhi3 de2",
+                "为难|wei2 nan2"
+              ],
+              "extra": [
+                "圣诞节|sheng4 dan4 jie2"
+              ],
+              "sentences": [
+                "h6-l169-s19",
+                "h6-l169-s20",
+                "h6-l169-s21",
+                "h6-l169-s22",
+                "h6-l169-s23",
+                "h6-l169-s24"
+              ],
+              "practice": [
+                "h6-l169-s25",
+                "h6-l169-s27",
+                "h6-l169-s48"
+              ]
+            },
+            {
+              "words": [
+                "趁|chen4",
+                "出于|chu1 yu2",
+                "答复|da2 fu4"
+              ],
+              "sentences": [
+                "h6-l169-s28",
+                "h6-l169-s30",
+                "h6-l169-s31",
+                "h6-l169-s32",
+                "h6-l169-s33"
+              ],
+              "practice": [
+                "h6-l169-s34",
+                "h6-l169-s35",
+                "h6-l169-s36",
+                "h6-l169-s49"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l169-s37",
+                "h6-l169-s38",
+                "h6-l169-s39",
+                "h6-l169-s40"
+              ],
+              "fresh": [
+                "h6-l169-b01",
+                "h6-l169-b02",
+                "h6-l169-b03",
+                "h6-l169-b04",
+                "h6-l169-b05",
+                "h6-l169-b06",
+                "h6-l169-b07",
+                "h6-l169-b08",
+                "h6-l169-b09",
+                "h6-l169-b10",
+                "h6-l169-b11",
+                "h6-l169-b12",
+                "h6-l169-b13",
+                "h6-l169-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l169-s41",
+                "h6-l169-s42",
+                "h6-l169-s43",
+                "h6-l169-s44"
+              ],
+              "fresh": [
+                "h6-l169-b15",
+                "h6-l169-b16",
+                "h6-l169-b17",
+                "h6-l169-b18",
+                "h6-l169-b19",
+                "h6-l169-b20",
+                "h6-l169-b21",
+                "h6-l169-b22",
+                "h6-l169-b23",
+                "h6-l169-b24",
+                "h6-l169-b25",
+                "h6-l169-b26",
+                "h6-l169-b27",
+                "h6-l169-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-cv35",
+          "title": "Nicht unbedingt",
+          "goal": "Du spielst Lena, die Paul nicht sagt, was er tun soll, sondern ihm die richtigen Fragen stellt.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l170",
+          "title": "Die Kinder",
+          "goal": "Du kannst über Gefühle von Jugendlichen sprechen, Unterschiede beschreiben und mit 就算 …，也 … etwas Entschlossenes sagen.",
+          "scene": "Der Sohn ist wütend und will nicht weg. Die Tochter nimmt Pauls Hand und fragt, ob Oma stirbt.",
+          "kind": "neu",
+          "words": [
+            "青春期|qing1 chun1 qi1",
+            "委屈|wei3 qu5",
+            "愤怒|fen4 nu4",
+            "逼|bi1",
+            "就算|jiu4 suan4",
+            "牵|qian1",
+            "同伴|tong2 ban4",
+            "好学|hao4 xue2",
+            "相差|xiang1 cha4",
+            "音节|yin1 jie2",
+            "露|lou4"
+          ],
+          "grammar": [
+            "h6-g681"
+          ],
+          "sentences": [
+            "h6-l170-s01",
+            "h6-l170-s02",
+            "h6-l170-s03",
+            "h6-l170-s04",
+            "h6-l170-s05",
+            "h6-l170-s06",
+            "h6-l170-s10",
+            "h6-l170-s11",
+            "h6-l170-s12",
+            "h6-l170-s13",
+            "h6-l170-s14",
+            "h6-l170-s15",
+            "h6-l170-s18",
+            "h6-l170-s20",
+            "h6-l170-s21",
+            "h6-l170-s22",
+            "h6-l170-s23",
+            "h6-l170-s27",
+            "h6-l170-s28",
+            "h6-l170-s29",
+            "h6-l170-s30",
+            "h6-l170-s31",
+            "h6-l170-s32",
+            "h6-l170-s36",
+            "h6-l170-s37",
+            "h6-l170-s38",
+            "h6-l170-s39",
+            "h6-l170-s40",
+            "h6-l170-s41",
+            "h6-l170-s42",
+            "h6-l170-s43"
+          ],
+          "practice": [
+            "h6-l170-s07",
+            "h6-l170-s08",
+            "h6-l170-s44",
+            "h6-l170-s16",
+            "h6-l170-s17",
+            "h6-l170-s45",
+            "h6-l170-s24",
+            "h6-l170-s25",
+            "h6-l170-s26",
+            "h6-l170-s47",
+            "h6-l170-s33",
+            "h6-l170-s34",
+            "h6-l170-s35"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l170-b01",
+            "h6-l170-b02",
+            "h6-l170-b03",
+            "h6-l170-b04",
+            "h6-l170-b05",
+            "h6-l170-b06",
+            "h6-l170-b07",
+            "h6-l170-b08",
+            "h6-l170-b09",
+            "h6-l170-b10",
+            "h6-l170-b11",
+            "h6-l170-b12",
+            "h6-l170-b13",
+            "h6-l170-b14",
+            "h6-l170-b15",
+            "h6-l170-b16",
+            "h6-l170-b17",
+            "h6-l170-b18",
+            "h6-l170-b19",
+            "h6-l170-b20",
+            "h6-l170-b21",
+            "h6-l170-b22",
+            "h6-l170-b23",
+            "h6-l170-b24",
+            "h6-l170-b25",
+            "h6-l170-b26",
+            "h6-l170-b27",
+            "h6-l170-b28"
+          ],
+          "drills": [
+            {
+              "s": "h6-l170-s05",
+              "gap": 1,
+              "wrong": [
+                "首要|shou3 yao4",
+                "迫切|po4 qie4"
+              ]
+            },
+            {
+              "s": "h6-l170-s28",
+              "gap": 3,
+              "wrong": [
+                "同伴|tong2 ban4",
+                "音节|yin1 jie2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "青春期|qing1 chun1 qi1",
+                "委屈|wei3 qu5",
+                "愤怒|fen4 nu4"
+              ],
+              "sentences": [
+                "h6-l170-s01",
+                "h6-l170-s02",
+                "h6-l170-s03",
+                "h6-l170-s04",
+                "h6-l170-s05",
+                "h6-l170-s06"
+              ],
+              "practice": [
+                "h6-l170-s07",
+                "h6-l170-s08",
+                "h6-l170-s44"
+              ]
+            },
+            {
+              "words": [
+                "逼|bi1",
+                "就算|jiu4 suan4"
+              ],
+              "grammar": [
+                "h6-g681"
+              ],
+              "sentences": [
+                "h6-l170-s10",
+                "h6-l170-s11",
+                "h6-l170-s12",
+                "h6-l170-s13",
+                "h6-l170-s14",
+                "h6-l170-s15"
+              ],
+              "practice": [
+                "h6-l170-s16",
+                "h6-l170-s17",
+                "h6-l170-s45"
+              ]
+            },
+            {
+              "words": [
+                "牵|qian1",
+                "同伴|tong2 ban4",
+                "好学|hao4 xue2"
+              ],
+              "sentences": [
+                "h6-l170-s18",
+                "h6-l170-s20",
+                "h6-l170-s21",
+                "h6-l170-s22",
+                "h6-l170-s23"
+              ],
+              "practice": [
+                "h6-l170-s24",
+                "h6-l170-s25",
+                "h6-l170-s26",
+                "h6-l170-s47"
+              ]
+            },
+            {
+              "words": [
+                "相差|xiang1 cha4",
+                "音节|yin1 jie2",
+                "露|lou4"
+              ],
+              "sentences": [
+                "h6-l170-s27",
+                "h6-l170-s28",
+                "h6-l170-s29",
+                "h6-l170-s30",
+                "h6-l170-s31",
+                "h6-l170-s32"
+              ],
+              "practice": [
+                "h6-l170-s33",
+                "h6-l170-s34",
+                "h6-l170-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l170-s36",
+                "h6-l170-s37",
+                "h6-l170-s38",
+                "h6-l170-s39"
+              ],
+              "fresh": [
+                "h6-l170-b01",
+                "h6-l170-b02",
+                "h6-l170-b03",
+                "h6-l170-b04",
+                "h6-l170-b05",
+                "h6-l170-b06",
+                "h6-l170-b07",
+                "h6-l170-b08",
+                "h6-l170-b09",
+                "h6-l170-b10",
+                "h6-l170-b11",
+                "h6-l170-b12",
+                "h6-l170-b13",
+                "h6-l170-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l170-s40",
+                "h6-l170-s41",
+                "h6-l170-s42",
+                "h6-l170-s43"
+              ],
+              "fresh": [
+                "h6-l170-b15",
+                "h6-l170-b16",
+                "h6-l170-b17",
+                "h6-l170-b18",
+                "h6-l170-b19",
+                "h6-l170-b20",
+                "h6-l170-b21",
+                "h6-l170-b22",
+                "h6-l170-b23",
+                "h6-l170-b24",
+                "h6-l170-b25",
+                "h6-l170-b26",
+                "h6-l170-b27",
+                "h6-l170-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-tr35",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ein Anruf aus München“, „Zurück nach Deutschland?“ und „Die Kinder“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l171",
+          "title": "Pflicht und Familie",
+          "goal": "Du kannst über Moral, Vorbilder, Dankbarkeit und Pflichten gegenüber den Eltern sprechen und 就算, 即使 und 哪怕 unterscheiden.",
+          "scene": "Haoran und Paul reden lange über Eltern, Pflicht und Dankbarkeit. Was ist man den Eltern schuldig?",
+          "kind": "neu",
+          "words": [
+            "道德|dao4 de2",
+            "高尚|gao1 shang4",
+            "榜样|bang3 yang4",
+            "继承|ji4 cheng2",
+            "遗产|yi2 chan3",
+            "回报|hui2 bao4",
+            "感激|gan3 ji1",
+            "平等|ping2 deng3",
+            "和谐|he2 xie2",
+            "内涵|nei4 han2"
+          ],
+          "extra": [
+            "孝顺|xiao4 shun4"
+          ],
+          "grammar": [
+            "h6-g689",
+            "h6-g685"
+          ],
+          "sentences": [
+            "h6-l171-s01",
+            "h6-l171-s04",
+            "h6-l171-s05",
+            "h6-l171-s06",
+            "h6-l171-s12",
+            "h6-l171-s13",
+            "h6-l171-s14",
+            "h6-l171-s15",
+            "h6-l171-s16",
+            "h6-l171-s20",
+            "h6-l171-s21",
+            "h6-l171-s22",
+            "h6-l171-s23",
+            "h6-l171-s24",
+            "h6-l171-s25",
+            "h6-l171-s29",
+            "h6-l171-s30",
+            "h6-l171-s31",
+            "h6-l171-s32",
+            "h6-l171-s33",
+            "h6-l171-s34",
+            "h6-l171-s38",
+            "h6-l171-s39",
+            "h6-l171-s40",
+            "h6-l171-s41",
+            "h6-l171-s42",
+            "h6-l171-s43",
+            "h6-l171-s44",
+            "h6-l171-s45"
+          ],
+          "practice": [
+            "h6-l171-s08",
+            "h6-l171-s09",
+            "h6-l171-s10",
+            "h6-l171-s48",
+            "h6-l171-s50",
+            "h6-l171-s17",
+            "h6-l171-s18",
+            "h6-l171-s19",
+            "h6-l171-s51",
+            "h6-l171-s26",
+            "h6-l171-s27",
+            "h6-l171-s54",
+            "h6-l171-s35",
+            "h6-l171-s36",
+            "h6-l171-s37"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l171-b01",
+            "h6-l171-b02",
+            "h6-l171-b03",
+            "h6-l171-b04",
+            "h6-l171-b05",
+            "h6-l171-b06",
+            "h6-l171-b07",
+            "h6-l171-b08",
+            "h6-l171-b09",
+            "h6-l171-b10",
+            "h6-l171-b11",
+            "h6-l171-b12",
+            "h6-l171-b13",
+            "h6-l171-b14",
+            "h6-l171-b15",
+            "h6-l171-b16",
+            "h6-l171-b17",
+            "h6-l171-b18",
+            "h6-l171-b19",
+            "h6-l171-b20",
+            "h6-l171-b21",
+            "h6-l171-b22",
+            "h6-l171-b23",
+            "h6-l171-b24",
+            "h6-l171-b25",
+            "h6-l171-b26",
+            "h6-l171-b27",
+            "h6-l171-b28"
+          ],
+          "write": [
+            "道德|dao4 de2",
+            "英雄|ying1 xiong2"
+          ],
+          "drills": [
+            {
+              "s": "h6-l171-s06",
+              "gap": 12,
+              "wrong": [
+                "道德|dao4 de2",
+                "音节|yin1 jie2"
+              ]
+            },
+            {
+              "s": "h6-l171-s21",
+              "gap": 4,
+              "wrong": [
+                "平等|ping2 deng3",
+                "回报|hui2 bao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "道德|dao4 de2",
+                "高尚|gao1 shang4",
+                "榜样|bang3 yang4"
+              ],
+              "sentences": [
+                "h6-l171-s01",
+                "h6-l171-s04",
+                "h6-l171-s05",
+                "h6-l171-s06"
+              ],
+              "practice": [
+                "h6-l171-s08",
+                "h6-l171-s09",
+                "h6-l171-s10",
+                "h6-l171-s48",
+                "h6-l171-s50"
+              ]
+            },
+            {
+              "words": [
+                "继承|ji4 cheng2",
+                "遗产|yi2 chan3",
+                "回报|hui2 bao4"
+              ],
+              "sentences": [
+                "h6-l171-s12",
+                "h6-l171-s13",
+                "h6-l171-s14",
+                "h6-l171-s15",
+                "h6-l171-s16"
+              ],
+              "practice": [
+                "h6-l171-s17",
+                "h6-l171-s18",
+                "h6-l171-s19",
+                "h6-l171-s51"
+              ]
+            },
+            {
+              "words": [
+                "感激|gan3 ji1",
+                "平等|ping2 deng3"
+              ],
+              "extra": [
+                "孝顺|xiao4 shun4"
+              ],
+              "grammar": [
+                "h6-g689"
+              ],
+              "sentences": [
+                "h6-l171-s20",
+                "h6-l171-s21",
+                "h6-l171-s22",
+                "h6-l171-s23",
+                "h6-l171-s24",
+                "h6-l171-s25"
+              ],
+              "practice": [
+                "h6-l171-s26",
+                "h6-l171-s27",
+                "h6-l171-s54"
+              ]
+            },
+            {
+              "words": [
+                "和谐|he2 xie2",
+                "内涵|nei4 han2"
+              ],
+              "grammar": [
+                "h6-g685"
+              ],
+              "sentences": [
+                "h6-l171-s29",
+                "h6-l171-s30",
+                "h6-l171-s31",
+                "h6-l171-s32",
+                "h6-l171-s33",
+                "h6-l171-s34"
+              ],
+              "practice": [
+                "h6-l171-s35",
+                "h6-l171-s36",
+                "h6-l171-s37"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l171-s38",
+                "h6-l171-s39",
+                "h6-l171-s40",
+                "h6-l171-s41"
+              ],
+              "fresh": [
+                "h6-l171-b01",
+                "h6-l171-b02",
+                "h6-l171-b03",
+                "h6-l171-b04",
+                "h6-l171-b05",
+                "h6-l171-b06",
+                "h6-l171-b07",
+                "h6-l171-b08",
+                "h6-l171-b09",
+                "h6-l171-b10",
+                "h6-l171-b11",
+                "h6-l171-b12",
+                "h6-l171-b13",
+                "h6-l171-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l171-s42",
+                "h6-l171-s43",
+                "h6-l171-s44",
+                "h6-l171-s45"
+              ],
+              "fresh": [
+                "h6-l171-b15",
+                "h6-l171-b16",
+                "h6-l171-b17",
+                "h6-l171-b18",
+                "h6-l171-b19",
+                "h6-l171-b20",
+                "h6-l171-b21",
+                "h6-l171-b22",
+                "h6-l171-b23",
+                "h6-l171-b24",
+                "h6-l171-b25",
+                "h6-l171-b26",
+                "h6-l171-b27",
+                "h6-l171-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-pc35",
+          "title": "Weit weg von den Eltern",
+          "goal": "Du hörst eine Folge darüber, was es heute heißt, für die Eltern da zu sein, und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l172",
+          "title": "Die Entscheidung",
+          "goal": "Du kannst über Pflege und Warnungen sprechen, eine Entscheidung begründen und das Positive an einer Lage sehen.",
+          "scene": "Paul bleibt bis zum Sommer und fliegt über Weihnachten nach München. Danach ist alles offen.",
+          "kind": "neu",
+          "words": [
+            "健全|jian4 quan2",
+            "警告|jing3 gao4",
+            "机动车|ji1 dong4 che1",
+            "空地|kong4 di4",
+            "流动|liu2 dong4",
+            "跟随|gen1 sui2",
+            "神|shen2",
+            "正面|zheng4 mian4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l172-s01",
+            "h6-l172-s02",
+            "h6-l172-s03",
+            "h6-l172-s04",
+            "h6-l172-s05",
+            "h6-l172-s06",
+            "h6-l172-s10",
+            "h6-l172-s11",
+            "h6-l172-s12",
+            "h6-l172-s13",
+            "h6-l172-s14",
+            "h6-l172-s18",
+            "h6-l172-s19",
+            "h6-l172-s20",
+            "h6-l172-s21",
+            "h6-l172-s22",
+            "h6-l172-s26",
+            "h6-l172-s28",
+            "h6-l172-s29",
+            "h6-l172-s30",
+            "h6-l172-s31",
+            "h6-l172-s36",
+            "h6-l172-s37",
+            "h6-l172-s38",
+            "h6-l172-s39",
+            "h6-l172-s40",
+            "h6-l172-s41",
+            "h6-l172-s42",
+            "h6-l172-s43"
+          ],
+          "practice": [
+            "h6-l172-s07",
+            "h6-l172-s08",
+            "h6-l172-s44",
+            "h6-l172-s15",
+            "h6-l172-s16",
+            "h6-l172-s17",
+            "h6-l172-s49",
+            "h6-l172-s23",
+            "h6-l172-s24",
+            "h6-l172-s25",
+            "h6-l172-s46",
+            "h6-l172-s33",
+            "h6-l172-s34",
+            "h6-l172-s50",
+            "h6-l172-s47"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l172-b01",
+            "h6-l172-b02",
+            "h6-l172-b03",
+            "h6-l172-b04",
+            "h6-l172-b05",
+            "h6-l172-b06",
+            "h6-l172-b07",
+            "h6-l172-b08",
+            "h6-l172-b09",
+            "h6-l172-b10",
+            "h6-l172-b11",
+            "h6-l172-b12",
+            "h6-l172-b13",
+            "h6-l172-b14",
+            "h6-l172-b15",
+            "h6-l172-b16",
+            "h6-l172-b17",
+            "h6-l172-b18",
+            "h6-l172-b19",
+            "h6-l172-b20",
+            "h6-l172-b21",
+            "h6-l172-b22",
+            "h6-l172-b23",
+            "h6-l172-b24",
+            "h6-l172-b25",
+            "h6-l172-b26",
+            "h6-l172-b27",
+            "h6-l172-b28"
+          ],
+          "drills": [
+            {
+              "s": "h6-l172-s04",
+              "gap": 1,
+              "wrong": [
+                "健全|jian4 quan2",
+                "继承|ji4 cheng2"
+              ]
+            },
+            {
+              "s": "h6-l172-s20",
+              "gap": 2,
+              "wrong": [
+                "流动|liu2 dong4",
+                "牵|qian1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "健全|jian4 quan2",
+                "警告|jing3 gao4"
+              ],
+              "sentences": [
+                "h6-l172-s01",
+                "h6-l172-s02",
+                "h6-l172-s03",
+                "h6-l172-s04",
+                "h6-l172-s05",
+                "h6-l172-s06"
+              ],
+              "practice": [
+                "h6-l172-s07",
+                "h6-l172-s08",
+                "h6-l172-s44"
+              ]
+            },
+            {
+              "words": [
+                "机动车|ji1 dong4 che1",
+                "空地|kong4 di4"
+              ],
+              "sentences": [
+                "h6-l172-s10",
+                "h6-l172-s11",
+                "h6-l172-s12",
+                "h6-l172-s13",
+                "h6-l172-s14"
+              ],
+              "practice": [
+                "h6-l172-s15",
+                "h6-l172-s16",
+                "h6-l172-s17",
+                "h6-l172-s49"
+              ]
+            },
+            {
+              "words": [
+                "流动|liu2 dong4",
+                "跟随|gen1 sui2"
+              ],
+              "sentences": [
+                "h6-l172-s18",
+                "h6-l172-s19",
+                "h6-l172-s20",
+                "h6-l172-s21",
+                "h6-l172-s22"
+              ],
+              "practice": [
+                "h6-l172-s23",
+                "h6-l172-s24",
+                "h6-l172-s25",
+                "h6-l172-s46"
+              ]
+            },
+            {
+              "words": [
+                "神|shen2",
+                "正面|zheng4 mian4"
+              ],
+              "sentences": [
+                "h6-l172-s26",
+                "h6-l172-s28",
+                "h6-l172-s29",
+                "h6-l172-s30",
+                "h6-l172-s31"
+              ],
+              "practice": [
+                "h6-l172-s33",
+                "h6-l172-s34",
+                "h6-l172-s50",
+                "h6-l172-s47"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l172-s36",
+                "h6-l172-s37",
+                "h6-l172-s38",
+                "h6-l172-s39"
+              ],
+              "fresh": [
+                "h6-l172-b01",
+                "h6-l172-b02",
+                "h6-l172-b03",
+                "h6-l172-b04",
+                "h6-l172-b05",
+                "h6-l172-b06",
+                "h6-l172-b07",
+                "h6-l172-b08",
+                "h6-l172-b09",
+                "h6-l172-b10",
+                "h6-l172-b11",
+                "h6-l172-b12",
+                "h6-l172-b13",
+                "h6-l172-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l172-s40",
+                "h6-l172-s41",
+                "h6-l172-s42",
+                "h6-l172-s43"
+              ],
+              "fresh": [
+                "h6-l172-b15",
+                "h6-l172-b16",
+                "h6-l172-b17",
+                "h6-l172-b18",
+                "h6-l172-b19",
+                "h6-l172-b20",
+                "h6-l172-b21",
+                "h6-l172-b22",
+                "h6-l172-b23",
+                "h6-l172-b24",
+                "h6-l172-b25",
+                "h6-l172-b26",
+                "h6-l172-b27",
+                "h6-l172-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-st35",
+          "title": "Ein Platz zum Üben",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-t35",
+          "title": "Test: Pauls Entscheidung",
+          "goal": "Du zeigst, dass du über Krankheit, schwere Entscheidungen und Pflichten in der Familie sprechen und 未必, 就算, 即使, 哪怕 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l168-s03",
+            "h6-l168-s05",
+            "h6-l168-s11",
+            "h6-l168-s13",
+            "h6-l168-s22",
+            "h6-l168-s24",
+            "h6-l168-s30",
+            "h6-l168-s31",
+            "h6-l169-s02",
+            "h6-l169-s04",
+            "h6-l169-s10",
+            "h6-l169-s13",
+            "h6-l169-s19",
+            "h6-l169-s23",
+            "h6-l169-s30",
+            "h6-l169-s32",
+            "h6-l170-s03",
+            "h6-l170-s04",
+            "h6-l170-s11",
+            "h6-l170-s12",
+            "h6-l170-s18",
+            "h6-l170-s22",
+            "h6-l170-s28",
+            "h6-l170-s29",
+            "h6-l171-s04",
+            "h6-l171-s06",
+            "h6-l171-s13",
+            "h6-l171-s16",
+            "h6-l171-s21",
+            "h6-l171-s24",
+            "h6-l171-s29",
+            "h6-l171-s31",
+            "h6-l172-s04",
+            "h6-l172-s05",
+            "h6-l172-s11",
+            "h6-l172-s13",
+            "h6-l172-s19",
+            "h6-l172-s20",
+            "h6-l172-s30",
+            "h6-l172-s31"
+          ],
+          "write": [
+            "担忧|dan1 you1",
+            "道德|dao4 de2",
+            "英雄|ying1 xiong2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l168-s03",
+                "h6-l168-s05",
+                "h6-l168-s11",
+                "h6-l168-s13",
+                "h6-l168-s22",
+                "h6-l168-s24",
+                "h6-l168-s30",
+                "h6-l168-s31"
+              ]
+            },
+            {
+              "review": [
+                "h6-l169-s02",
+                "h6-l169-s04",
+                "h6-l169-s10",
+                "h6-l169-s13",
+                "h6-l169-s19",
+                "h6-l169-s23",
+                "h6-l169-s30",
+                "h6-l169-s32"
+              ]
+            },
+            {
+              "review": [
+                "h6-l170-s03",
+                "h6-l170-s04",
+                "h6-l170-s11",
+                "h6-l170-s12",
+                "h6-l170-s18",
+                "h6-l170-s22",
+                "h6-l170-s28",
+                "h6-l170-s29"
+              ]
+            },
+            {
+              "review": [
+                "h6-l171-s04",
+                "h6-l171-s06",
+                "h6-l171-s13",
+                "h6-l171-s16",
+                "h6-l171-s21",
+                "h6-l171-s24",
+                "h6-l171-s29",
+                "h6-l171-s31"
+              ]
+            },
+            {
+              "review": [
+                "h6-l172-s04",
+                "h6-l172-s05",
+                "h6-l172-s11",
+                "h6-l172-s13",
+                "h6-l172-s19",
+                "h6-l172-s20",
+                "h6-l172-s30",
+                "h6-l172-s31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-cv35-zeichen",
+          "after": "h6-cv35"
+        },
+        {
+          "id": "h6-u35-zeichen",
+          "after": "h6-st35"
+        }
+      ]
     }
   ]
 }

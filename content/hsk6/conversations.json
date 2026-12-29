@@ -46474,6 +46474,1628 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv35",
+      "title": "Nicht unbedingt",
+      "scene": "Mittags im Krankenhaus-Café: Paul hat kaum geschlafen und will kündigen. Lena hat eine Stunde Zeit.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv35-01",
+          "who": "paul",
+          "zh": "你来了。对不起，让你中午跑这么远。",
+          "words": [
+            "你|ni3",
+            "来|lai2",
+            "了|le5",
+            "对不起|dui4 bu5 qi3",
+            "让|rang4",
+            "你|ni3",
+            "中午|zhong1 wu3",
+            "跑|pao3",
+            "这么|zhe4 me5",
+            "远|yuan3"
+          ],
+          "spoken": "ni3/lai2/le5 . dui4 bu5 qi3 , rang4/ni3/zhong1 wu2/pao3/zhe4 me5/yuan3 .",
+          "de": "Da bist du ja. Tut mir leid, dass du mittags so weit fahren musst.",
+          "lit": "Du bist gekommen. Entschuldige, dass ich dich mittags so weit laufen lasse."
+        },
+        {
+          "id": "h6-cv35-02",
+          "who": "lena",
+          "zh": "没关系，我跟老板说好了，可以出来一个小时。你昨天晚上睡了吗？",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "我|wo3",
+            "跟|gen1",
+            "老板|lao3 ban3",
+            "说|shuo1",
+            "好|hao3",
+            "了|le5",
+            "可以|ke3 yi3",
+            "出来|chu1 lai2",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "你|ni3",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "睡|shui4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "mei2 guan1 xi5 , wo3/gen1/lao2 ban3/shuo1/hao3/le5 , ke2 yi3/chu1 lai5/yi2/ge5/xiao3 shi2 . ni3/zuo2 tian1/wan3 shang5/shui4/le5/ma5 ?",
+          "de": "Kein Problem, ich habe mit meinem Chef abgesprochen, dass ich eine Stunde weg kann. Hast du letzte Nacht geschlafen?",
+          "lit": "Macht nichts, ich habe es mit dem Chef gut abgesprochen, ich kann eine Stunde herauskommen. Hast du gestern Nacht geschlafen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没关系，反正我今天没有事。你的病好了吗？",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "反正|fan3 zheng4",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "没有|mei2 you3",
+                  "事|shi4",
+                  "你|ni3",
+                  "的|de5",
+                  "病|bing4",
+                  "好|hao3",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "mei2 guan1 xi5 , fan3 zheng4/wo3/jin1 tian1/mei2 you3/shi4 . ni3/de5/bing4/hao3/le5/ma5 ?",
+                "de": "Kein Problem, ich habe heute sowieso nichts zu tun. Bist du wieder gesund?",
+                "why": "Nicht Paul ist krank, sondern seine Mutter."
+              },
+              {
+                "zh": "我只能待一会儿，你快说吧。",
+                "words": [
+                  "我|wo3",
+                  "只能|zhi3 neng2",
+                  "待|dai1",
+                  "一会儿|yi2 hui4 r5",
+                  "你|ni3",
+                  "快|kuai4",
+                  "说|shuo1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo2/zhi3 neng2/dai1/yi2 hui4 r5 , ni3/kuai4/shuo1/ba5 .",
+                "de": "Ich kann nur kurz bleiben, sag schnell.",
+                "why": "Lena hat sich eine Stunde genommen, um für Paul da zu sein."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-03",
+          "who": "paul",
+          "zh": "几乎没睡。三点多我还在网上查肺炎的资料。",
+          "words": [
+            "几乎|ji1 hu1",
+            "没|mei2",
+            "睡|shui4",
+            "三|san1",
+            "点|dian3",
+            "多|duo1",
+            "我|wo3",
+            "还|hai2",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "查|cha2",
+            "肺炎|fei4 yan2",
+            "的|de5",
+            "资料|zi1 liao4"
+          ],
+          "spoken": "ji1 hu1/mei2/shui4 . san1/dian3/duo1/wo3/hai2/zai4/wang3 shang5/cha2/fei4 yan2/de5/zi1 liao4 .",
+          "de": "Kaum. Um drei war ich noch im Netz und habe über Lungenentzündung gelesen.",
+          "lit": "Fast nicht geschlafen. Nach drei habe ich noch im Internet Material über Lungenentzündung gesucht."
+        },
+        {
+          "id": "h6-cv35-04",
+          "who": "lena",
+          "zh": "你是医生，看了那么多，心里一定更沉重了。阿姨今天早上怎么样？",
+          "words": [
+            "你|ni3",
+            "是|shi4",
+            "医生|yi1 sheng1",
+            "看|kan4",
+            "了|le5",
+            "那么|na4 me5",
+            "多|duo1",
+            "心里|xin1 li3",
+            "一定|yi2 ding4",
+            "更|geng4",
+            "沉重|chen2 zhong4",
+            "了|le5",
+            "阿姨|a1 yi2",
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ni3/shi4/yi1 sheng1 , kan4/le5/na4 me5/duo1 , xin1 li3/yi2 ding4/geng4/chen2 zhong4/le5 . a1 yi2/jin1 tian1/zao3 shang5/zen3 me5 yang4 ?",
+          "de": "Als Arzt liest du so etwas und es wird dir nur noch schwerer ums Herz. Wie geht es deiner Mutter heute Morgen?",
+          "lit": "Du bist Arzt, du hast so viel gelesen, im Herzen ist es bestimmt noch schwerer. Wie ist die Tante heute Morgen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你是医生，这种病你一定一个晚上就能治好。",
+                "words": [
+                  "你|ni3",
+                  "是|shi4",
+                  "医生|yi1 sheng1",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "病|bing4",
+                  "你|ni3",
+                  "一定|yi2 ding4",
+                  "一|yi1",
+                  "个|ge4",
+                  "晚上|wan3 shang5",
+                  "就|jiu4",
+                  "能|neng2",
+                  "治|zhi4",
+                  "好|hao3"
+                ],
+                "spoken": "ni3/shi4/yi1 sheng1 , zhe4/zhong3/bing4/ni3/yi2 ding4/yi2/ge5/wan3 shang5/jiu4/neng2/zhi4/hao3 .",
+                "de": "Du bist Arzt, so eine Krankheit heilst du bestimmt in einer Nacht.",
+                "why": "Paul ist in Peking, seine Mutter in München; eine Lungenentzündung heilt nicht über Nacht."
+              },
+              {
+                "zh": "你应该早一点儿睡，看资料没有用。",
+                "words": [
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "早|zao3",
+                  "一点儿|yi4 dian3 r5",
+                  "睡|shui4",
+                  "看|kan4",
+                  "资料|zi1 liao4",
+                  "没有|mei2 you3",
+                  "用|yong4"
+                ],
+                "spoken": "ni3/ying1 gai1/zao3/yi4 dian3 r5/shui4 , kan4/zi1 liao4/mei2 you3/yong4 .",
+                "de": "Du hättest früher schlafen sollen, Lesen bringt nichts.",
+                "why": "Das klingt nach Vorwurf; Lena will zuerst wissen, wie es der Mutter geht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-05",
+          "who": "paul",
+          "zh": "护士说她很清醒，烧也低了一点儿。可是她的心脏还是让我担忧。",
+          "words": [
+            "护士|hu4 shi5",
+            "说|shuo1",
+            "她|ta1",
+            "很|hen3",
+            "清醒|qing1 xing3",
+            "烧|shao1",
+            "也|ye3",
+            "低|di1",
+            "了|le5",
+            "一点儿|yi4 dian3 r5",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "的|de5",
+            "心脏|xin1 zang4",
+            "还是|hai2 shi5",
+            "让|rang4",
+            "我|wo3",
+            "担忧|dan1 you1"
+          ],
+          "spoken": "hu4 shi5/shuo1/ta1/hen3/qing1 xing3 , shao1/ye3/di1/le5/yi4 dian3 r5 . ke3 shi4/ta1/de5/xin1 zang4/hai2 shi5/rang4/wo3/dan1 you1 .",
+          "de": "Die Pflegerin sagt, sie ist ganz klar, und das Fieber ist etwas gesunken. Aber ihr Herz macht mir weiter Sorgen.",
+          "lit": "Die Pflegerin sagt, sie ist sehr klar, das Fieber ist auch etwas niedriger geworden. Aber ihr Herz lässt mich immer noch sorgen."
+        },
+        {
+          "id": "h6-cv35-06",
+          "who": "lena",
+          "zh": "能清醒地说话，就是好消息。你在电话里说，有一件事想跟我商量？",
+          "words": [
+            "能|neng2",
+            "清醒|qing1 xing3",
+            "地|de5",
+            "说话|shuo1 hua4",
+            "就是|jiu4 shi4",
+            "好|hao3",
+            "消息|xiao1 xi5",
+            "你|ni3",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "说|shuo1",
+            "有|you3",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "想|xiang3",
+            "跟|gen1",
+            "我|wo3",
+            "商量|shang1 liang5"
+          ],
+          "spoken": "neng2/qing1 xing3/de5/shuo1 hua4 , jiu4 shi4/hao3/xiao1 xi5 . ni3/zai4/dian4 hua4/li3/shuo1 , you3/yi2/jian4/shi4/xiang3/gen1/wo3/shang1 liang5 ?",
+          "de": "Dass sie klar sprechen kann, ist eine gute Nachricht. Am Telefon hast du gesagt, du willst etwas mit mir besprechen?",
+          "lit": "Klar sprechen zu können, das ist eine gute Nachricht. Du hast am Telefon gesagt, es gibt eine Sache, die du mit mir besprechen willst?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你今天下午就可以回家休息了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "下午|xia4 wu3",
+                  "就|jiu4",
+                  "可以|ke3 yi3",
+                  "回|hui2",
+                  "家|jia1",
+                  "休息|xiu1 xi5",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/jin1 tian1/xia4 wu3/jiu4/ke2 yi3/hui2/jia1/xiu1 xi5/le5 .",
+                "de": "Dann kannst du heute Nachmittag ja nach Hause gehen und dich ausruhen.",
+                "why": "Paul hat Dienst; außerdem wollte er etwas mit Lena besprechen."
+              },
+              {
+                "zh": "那就好，我们说别的吧。",
+                "words": [
+                  "那|na4",
+                  "就|jiu4",
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "说|shuo1",
+                  "别的|bie2 de5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/jiu4/hao3 , wo3 men5/shuo1/bie2 de5/ba5 .",
+                "de": "Na dann, lass uns über etwas anderes reden.",
+                "why": "Paul hat Lena wegen einer wichtigen Frage hergebeten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-07",
+          "who": "paul",
+          "zh": "我想辞职。合同到明年七月，可是我不想等了。我想带孩子们回德国，住在爸爸妈妈身边。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "辞职|ci2 zhi2",
+            "合同|he2 tong2",
+            "到|dao4",
+            "明年|ming2 nian2",
+            "七|qi1",
+            "月|yue4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "不|bu4",
+            "想|xiang3",
+            "等|deng3",
+            "了|le5",
+            "我|wo3",
+            "想|xiang3",
+            "带|dai4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "回|hui2",
+            "德国|de2 guo2",
+            "住|zhu4",
+            "在|zai4",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "身边|shen1 bian1"
+          ],
+          "spoken": "wo2/xiang3/ci2 zhi2 . he2 tong2/dao4/ming2 nian2/qi1/yue4 , ke3 shi4/wo3/bu4/xiang2/deng3/le5 . wo2/xiang3/dai4/hai2 zi5/men5/hui2/de2 guo2 , zhu4/zai4/ba4 ba5/ma1 ma5/shen1 bian1 .",
+          "de": "Ich will kündigen. Mein Vertrag läuft bis nächsten Juli, aber ich will nicht warten. Ich will mit den Kindern nach Deutschland zurück und in der Nähe meiner Eltern wohnen.",
+          "lit": "Ich will kündigen. Der Vertrag geht bis nächsten Juli, aber ich will nicht mehr warten. Ich will die Kinder nach Deutschland zurückbringen und an der Seite von Papa und Mama wohnen."
+        },
+        {
+          "id": "h6-cv35-08",
+          "who": "lena",
+          "zh": "辞职？这可是一个关系到全家的决策。你跟主任说了吗？",
+          "words": [
+            "辞职|ci2 zhi2",
+            "这|zhe4",
+            "可是|ke3 shi4",
+            "一|yi1",
+            "个|ge4",
+            "关系|guan1 xi4",
+            "到|dao4",
+            "全|quan2",
+            "家|jia1",
+            "的|de5",
+            "决策|jue2 ce4",
+            "你|ni3",
+            "跟|gen1",
+            "主任|zhu3 ren4",
+            "说|shuo1",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "ci2 zhi2 ? zhe4/ke3 shi4/yi2/ge5/guan1 xi4/dao4/quan2/jia1/de5/jue2 ce4 . ni3/gen1/zhu3 ren4/shuo1/le5/ma5 ?",
+          "de": "Kündigen? Das ist eine Entscheidung, die die ganze Familie betrifft. Hast du mit deinem Chef gesprochen?",
+          "lit": "Kündigen? Das ist doch eine Entscheidung, die die ganze Familie betrifft. Hast du es dem Abteilungsleiter gesagt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "辞职？太好了，那你以后每天都有时间了。",
+                "words": [
+                  "辞职|ci2 zhi2",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "那|na4",
+                  "你|ni3",
+                  "以后|yi3 hou4",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "有时|you3 shi2",
+                  "间|jian1",
+                  "了|le5"
+                ],
+                "spoken": "ci2 zhi2 ? tai4/hao3/le5 , na4/ni2/yi3 hou4/mei3/tian1/dou1/you3 shi2/jian1/le5 .",
+                "de": "Kündigen? Super, dann hast du ja jeden Tag Zeit.",
+                "why": "Paul will nicht aus Freude kündigen, sondern aus Sorge um seine Mutter."
+              },
+              {
+                "zh": "辞职？你又不是第一次辞职。",
+                "words": [
+                  "辞职|ci2 zhi2",
+                  "你|ni3",
+                  "又|you4",
+                  "不|bu4",
+                  "是|shi4",
+                  "第|di4",
+                  "一|yi1",
+                  "次|ci4",
+                  "辞职|ci2 zhi2"
+                ],
+                "spoken": "ci2 zhi2 ? ni3/you4/bu2/shi4/di4/yi1/ci4/ci2 zhi2 .",
+                "de": "Kündigen? Du kündigst ja nicht zum ersten Mal.",
+                "why": "Davon war nie die Rede; Paul arbeitet seit Jahren im selben Krankenhaus."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-09",
+          "who": "paul",
+          "zh": "早上说了。他很为难，科里本来就缺医生。他让我星期五以前给他答复。",
+          "words": [
+            "早上|zao3 shang5",
+            "说|shuo1",
+            "了|le5",
+            "他|ta1",
+            "很|hen3",
+            "为难|wei2 nan2",
+            "科|ke1",
+            "里|li3",
+            "本来|ben3 lai2",
+            "就|jiu4",
+            "缺|que1",
+            "医生|yi1 sheng1",
+            "他|ta1",
+            "让|rang4",
+            "我|wo3",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "以前|yi3 qian2",
+            "给|gei3",
+            "他|ta1",
+            "答复|da2 fu4"
+          ],
+          "spoken": "zao3 shang5/shuo1/le5 . ta1/hen3/wei2 nan2 , ke1/li2/ben3 lai2/jiu4/que1/yi1 sheng1 . ta1/rang4/wo3/xing1 qi1/wu2/yi3 qian2/gei3/ta1/da2 fu4 .",
+          "de": "Heute früh. Er ist in einer schwierigen Lage, die Abteilung hat ohnehin zu wenig Ärzte. Bis Freitag soll ich ihm Bescheid geben.",
+          "lit": "Am Morgen gesagt. Er ist sehr in Verlegenheit, in der Abteilung fehlen ohnehin Ärzte. Er lässt mich ihm vor Freitag eine Antwort geben."
+        },
+        {
+          "id": "h6-cv35-10",
+          "who": "lena",
+          "zh": "保罗，我先问你一个问题：你现在最迫切想做的，是辞职，还是去看她？",
+          "words": [
+            "保罗|bao3 luo2",
+            "我|wo3",
+            "先|xian1",
+            "问|wen4",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "现在|xian4 zai4",
+            "最|zui4",
+            "迫切|po4 qie4",
+            "想|xiang3",
+            "做|zuo4",
+            "的|de5",
+            "是|shi4",
+            "辞职|ci2 zhi2",
+            "还是|hai2 shi5",
+            "去|qu4",
+            "看|kan4",
+            "她|ta1"
+          ],
+          "spoken": "bao3 luo2 , wo3/xian1/wen4/ni3/yi2/ge5/wen4 ti2 : ni3/xian4 zai4/zui4/po4 qie4/xiang3/zuo4/de5 , shi4/ci2 zhi2 , hai2 shi5/qu4/kan4/ta1 ?",
+          "de": "Paul, ich frage dich erst mal etwas: Was willst du gerade am dringendsten, kündigen oder zu ihr fahren?",
+          "lit": "Paul, ich frage dich zuerst eine Frage: Das, was du jetzt am dringendsten tun willst, ist es kündigen oder sie besuchen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "保罗，你为什么不早一点儿告诉我？",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "你|ni3",
+                  "为什么|wei4 shen2 me5",
+                  "不|bu4",
+                  "早|zao3",
+                  "一点儿|yi4 dian3 r5",
+                  "告诉|gao4 su5",
+                  "我|wo3"
+                ],
+                "spoken": "bao3 luo2 , ni3/wei4 shen2 me5/bu4/zao3/yi4 dian3 r5/gao4 su5/wo3 ?",
+                "de": "Paul, warum hast du mir das nicht früher gesagt?",
+                "why": "Paul hat es Lena sofort erzählt; ein Vorwurf hilft ihm jetzt nicht."
+              },
+              {
+                "zh": "保罗，你的主任真的很不好。",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "你|ni3",
+                  "的|de5",
+                  "主任|zhu3 ren4",
+                  "真|zhen1",
+                  "的|de5",
+                  "很|hen3",
+                  "不|bu4",
+                  "好|hao3"
+                ],
+                "spoken": "bao3 luo2 , ni3/de5/zhu3 ren4/zhen1/de5/hen3/bu4/hao3 .",
+                "de": "Paul, dein Chef ist wirklich unmöglich.",
+                "why": "Der Abteilungsleiter hat Paul Zeit bis Freitag gegeben; Lena urteilt nicht über ihn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-11",
+          "who": "paul",
+          "zh": "……去看她。可是她在电话里坚决不让我去。我只得答应她，圣诞节带孩子们一起去。",
+          "words": [
+            "去|qu4",
+            "看|kan4",
+            "她|ta1",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "坚决|jian1 jue2",
+            "不|bu4",
+            "让|rang4",
+            "我|wo3",
+            "去|qu4",
+            "我|wo3",
+            "只得|zhi3 de2",
+            "答应|da1 ying5",
+            "她|ta1",
+            "圣诞节|sheng4 dan4 jie2",
+            "带|dai4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "一起|yi4 qi3",
+            "去|qu4"
+          ],
+          "spoken": "qu4/kan4/ta1 . ke3 shi4/ta1/zai4/dian4 hua4/li3/jian1 jue2/bu2/rang4/wo3/qu4 . wo2/zhi3 de2/da1 ying5/ta1 , sheng4 dan4 jie2/dai4/hai2 zi5/men5/yi4 qi3/qu4 .",
+          "de": "… Zu ihr fahren. Aber am Telefon hat sie es mir entschieden verboten. Ich musste ihr versprechen, an Weihnachten mit den Kindern zu kommen.",
+          "lit": "… Sie besuchen. Aber sie hat mich am Telefon entschieden nicht gehen lassen. Mir blieb nichts übrig, als ihr zu versprechen, an Weihnachten mit den Kindern zusammen hinzufahren."
+        },
+        {
+          "id": "h6-cv35-12",
+          "who": "lena",
+          "zh": "她说得也有道理。肺炎要好几个星期才好，你现在去，未必能帮她什么。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "得|de5",
+            "也|ye3",
+            "有|you3",
+            "道理|dao4 li3",
+            "肺炎|fei4 yan2",
+            "要|yao4",
+            "好|hao3",
+            "几|ji3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "才|cai2",
+            "好|hao3",
+            "你|ni3",
+            "现在|xian4 zai4",
+            "去|qu4",
+            "未必|wei4 bi4",
+            "能|neng2",
+            "帮|bang1",
+            "她|ta1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1/shuo1/de5/ye2/you3/dao4 li3 . fei4 yan2/yao4/hao2/ji3/ge5/xing1 qi1/cai2/hao3 , ni3/xian4 zai4/qu4 , wei4 bi4/neng2/bang1/ta1/shen2 me5 .",
+          "de": "Da hat sie auch recht. Eine Lungenentzündung braucht Wochen, bis sie ausheilt. Wenn du jetzt fährst, kannst du ihr nicht unbedingt helfen.",
+          "lit": "Was sie sagt, hat auch Grund. Eine Lungenentzündung braucht einige Wochen, bis sie gut ist; wenn du jetzt gehst, kannst du ihr nicht unbedingt mit etwas helfen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她不让你去，你就别管她了。",
+                "words": [
+                  "她|ta1",
+                  "不|bu4",
+                  "让|rang4",
+                  "你|ni3",
+                  "去|qu4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "别|bie2",
+                  "管|guan3",
+                  "她|ta1",
+                  "了|le5"
+                ],
+                "spoken": "ta1/bu2/rang4/ni3/qu4 , ni3/jiu4/bie2/guan3/ta1/le5 .",
+                "de": "Wenn sie dich nicht kommen lässt, kümmere dich eben nicht um sie.",
+                "why": "So kalt würde Lena nie reden; sie versteht Pauls Sorge."
+              },
+              {
+                "zh": "肺炎很快就好了，一两天就能出院。",
+                "words": [
+                  "肺炎|fei4 yan2",
+                  "很|hen3",
+                  "快|kuai4",
+                  "就|jiu4",
+                  "好|hao3",
+                  "了|le5",
+                  "一|yi1",
+                  "两|liang3",
+                  "天|tian1",
+                  "就|jiu4",
+                  "能|neng2",
+                  "出院|chu1 yuan4"
+                ],
+                "spoken": "fei4 yan2/hen3/kuai4/jiu4/hao3/le5 , yi4/liang3/tian1/jiu4/neng2/chu1 yuan4 .",
+                "de": "Lungenentzündung geht schnell vorbei, in ein, zwei Tagen ist sie entlassen.",
+                "why": "Paul weiß als Arzt, dass das bei ihrer Mutter mit schwachem Herzen nicht stimmt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-13",
+          "who": "paul",
+          "zh": "所以我想，不如搬回去。她出院以后，总得有人照顾她。我爸爸自己也老了。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "想|xiang3",
+            "不如|bu4 ru2",
+            "搬|ban1",
+            "回去|hui2 qu4",
+            "她|ta1",
+            "出院|chu1 yuan4",
+            "以后|yi3 hou4",
+            "总|zong3",
+            "得|dei3",
+            "有|you3",
+            "人|ren2",
+            "照顾|zhao4 gu4",
+            "她|ta1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "老|lao3",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi2/wo2/xiang3 , bu4 ru2/ban1/hui2 qu5 . ta1/chu1 yuan4/yi3 hou4 , zong2/dei2/you3/ren2/zhao4 gu4/ta1 . wo3/ba4 ba5/zi4 ji2/ye2/lao3/le5 .",
+          "de": "Darum denke ich, es ist besser, ganz zurückzugehen. Wenn sie entlassen wird, muss sich doch jemand um sie kümmern. Mein Vater ist ja selbst alt.",
+          "lit": "Darum denke ich, besser zurückziehen. Nachdem sie entlassen wird, muss immer jemand sie pflegen. Mein Papa ist selbst auch alt geworden."
+        },
+        {
+          "id": "h6-cv35-14",
+          "who": "lena",
+          "zh": "可是你搬回去，她就一定高兴吗？我猜她未必愿意让你为了她放弃一切。",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "搬|ban1",
+            "回去|hui2 qu4",
+            "她|ta1",
+            "就|jiu4",
+            "一定|yi2 ding4",
+            "高兴|gao1 xing4",
+            "吗|ma5",
+            "我|wo3",
+            "猜|cai1",
+            "她|ta1",
+            "未必|wei4 bi4",
+            "愿意|yuan4 yi4",
+            "让|rang4",
+            "你|ni3",
+            "为了|wei4 le5",
+            "她|ta1",
+            "放弃|fang4 qi4",
+            "一切|yi2 qie4"
+          ],
+          "spoken": "ke3 shi4/ni3/ban1/hui2 qu5 , ta1/jiu4/yi2 ding4/gao1 xing4/ma5 ? wo3/cai1/ta1/wei4 bi4/yuan4 yi4/rang4/ni3/wei4 le5/ta1/fang4 qi4/yi2 qie4 .",
+          "de": "Aber wäre sie denn glücklich, wenn du zurückziehst? Ich glaube, sie will nicht unbedingt, dass du ihretwegen alles aufgibst.",
+          "lit": "Aber wenn du zurückziehst, ist sie dann bestimmt froh? Ich vermute, sie will nicht unbedingt, dass du für sie alles aufgibst.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "可是德国的冬天太冷了，你一定会生病的。",
+                "words": [
+                  "可是|ke3 shi4",
+                  "德国|de2 guo2",
+                  "的|de5",
+                  "冬天|dong1 tian1",
+                  "太|tai4",
+                  "冷|leng3",
+                  "了|le5",
+                  "你|ni3",
+                  "一定|yi2 ding4",
+                  "会|hui4",
+                  "生病|sheng1 bing4",
+                  "的|de5"
+                ],
+                "spoken": "ke3 shi4/de2 guo2/de5/dong1 tian1/tai4/leng3/le5 , ni3/yi2 ding4/hui4/sheng1 bing4/de5 .",
+                "de": "Aber der deutsche Winter ist zu kalt, du wirst bestimmt krank.",
+                "why": "Paul ist in München aufgewachsen; um das Wetter geht es nicht."
+              },
+              {
+                "zh": "那你明天就走吧，这里的事我来做。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "走|zou3",
+                  "吧|ba5",
+                  "这里|zhe4 li3",
+                  "的|de5",
+                  "事|shi4",
+                  "我|wo3",
+                  "来|lai2",
+                  "做|zuo4"
+                ],
+                "spoken": "na4/ni3/ming2 tian1/jiu4/zou3/ba5 , zhe4 li5/de5/shi4/wo3/lai2/zuo4 .",
+                "de": "Dann geh morgen, ich erledige hier alles.",
+                "why": "Lena kann Pauls Arbeit nicht übernehmen und will ihn nicht zu einer schnellen Entscheidung drängen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-15",
+          "who": "paul",
+          "zh": "这不是猜测。她早上在电话里也是这么说的：别为了我放弃你的工作。",
+          "words": [
+            "这|zhe4",
+            "不|bu4",
+            "是|shi4",
+            "猜测|cai1 ce4",
+            "她|ta1",
+            "早上|zao3 shang5",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "也|ye3",
+            "是|shi4",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "的|de5",
+            "别|bie2",
+            "为了|wei4 le5",
+            "我|wo3",
+            "放弃|fang4 qi4",
+            "你|ni3",
+            "的|de5",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "zhe4/bu2/shi4/cai1 ce4 . ta1/zao3 shang5/zai4/dian4 hua4/li2/ye3/shi4/zhe4 me5/shuo1/de5 : bie2/wei4 le5/wo3/fang4 qi4/ni3/de5/gong1 zuo4 .",
+          "de": "Das ist keine Vermutung. Heute früh am Telefon hat sie genau das gesagt: Gib nicht meinetwegen deine Arbeit auf.",
+          "lit": "Das ist keine Vermutung. Sie hat am Morgen am Telefon auch so gesprochen: Gib nicht für mich deine Arbeit auf."
+        },
+        {
+          "id": "h6-cv35-16",
+          "who": "lena",
+          "zh": "那孩子们呢？你问过他们怎么想吗？",
+          "words": [
+            "那|na4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "呢|ne5",
+            "你|ni3",
+            "问|wen4",
+            "过|guo4",
+            "他们|ta1 men5",
+            "怎么|zen3 me5",
+            "想|xiang3",
+            "吗|ma5"
+          ],
+          "spoken": "na4/hai2 zi5/men5/ne5 ? ni3/wen4/guo4/ta1 men5/zen3 me5/xiang3/ma5 ?",
+          "de": "Und die Kinder? Hast du sie gefragt, was sie denken?",
+          "lit": "Und die Kinder? Hast du sie gefragt, wie sie denken?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "孩子们还小，他们不用知道这些事。",
+                "words": [
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "还|hai2",
+                  "小|xiao3",
+                  "他们|ta1 men5",
+                  "不用|bu2 yong4",
+                  "知道|zhi1 dao4",
+                  "这些|zhe4 xie1",
+                  "事|shi4"
+                ],
+                "spoken": "hai2 zi5/men5/hai2/xiao3 , ta1 men5/bu2 yong4/zhi1 dao4/zhe4 xie1/shi4 .",
+                "de": "Die Kinder sind noch klein, sie müssen davon nichts wissen.",
+                "why": "Der Sohn ist sechzehn; Lena findet gerade, dass man die Kinder fragen muss."
+              },
+              {
+                "zh": "那你的狗呢？它也去德国吗？",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "的|de5",
+                  "狗|gou3",
+                  "呢|ne5",
+                  "它|ta1",
+                  "也|ye3",
+                  "去|qu4",
+                  "德国|de2 guo2",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/ni3/de5/gou3/ne5 ? ta1/ye3/qu4/de2 guo2/ma5 ?",
+                "de": "Und dein Hund? Kommt der auch mit nach Deutschland?",
+                "why": "Bei so einer Entscheidung fragt Lena zuerst nach den Kindern, nicht nach dem Hund."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-17",
+          "who": "paul",
+          "zh": "还没有。儿子一定会不高兴。他的朋友、他的球队，都在北京。",
+          "words": [
+            "还|hai2",
+            "没有|mei2 you3",
+            "儿子|er2 zi5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "他|ta1",
+            "的|de5",
+            "朋友|peng2 you5",
+            "他|ta1",
+            "的|de5",
+            "球队|qiu2 dui4",
+            "都|dou1",
+            "在|zai4",
+            "北京|bei3 jing1"
+          ],
+          "spoken": "hai2/mei2 you3 . er2 zi5/yi2 ding4/hui4/bu4/gao1 xing4 . ta1/de5/peng2 you5 , ta1/de5/qiu2 dui4 , dou1/zai4/bei3 jing1 .",
+          "de": "Noch nicht. Mein Sohn wird bestimmt sauer sein. Seine Freunde, seine Mannschaft, alles ist in Peking.",
+          "lit": "Noch nicht. Der Sohn wird bestimmt unzufrieden sein. Seine Freunde, seine Mannschaft sind alle in Peking."
+        },
+        {
+          "id": "h6-cv35-18",
+          "who": "lena",
+          "zh": "所以我觉得，首要的不是马上做决定，而是先跟大家都谈一谈。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "首要|shou3 yao4",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "马上|ma3 shang4",
+            "做|zuo4",
+            "决定|jue2 ding4",
+            "而|er2",
+            "是|shi4",
+            "先|xian1",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "都|dou1",
+            "谈|tan2",
+            "一|yi1",
+            "谈|tan2"
+          ],
+          "spoken": "suo2 yi2/wo3/jue2 de5 , shou3 yao4/de5/bu2/shi4/ma3 shang4/zuo4/jue2 ding4 , er2/shi4/xian1/gen1/da4 jia1/dou1/tan2/yi4/tan2 .",
+          "de": "Darum glaube ich: Das Wichtigste ist nicht, sofort zu entscheiden, sondern zuerst mit allen zu reden.",
+          "lit": "Darum finde ich, das Vorrangige ist nicht, sofort eine Entscheidung zu treffen, sondern zuerst mit allen zu sprechen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "所以我觉得，你还是别告诉他们了。",
+                "words": [
+                  "所以|suo3 yi3",
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "你|ni3",
+                  "还是|hai2 shi5",
+                  "别|bie2",
+                  "告诉|gao4 su5",
+                  "他们|ta1 men5",
+                  "了|le5"
+                ],
+                "spoken": "suo2 yi2/wo3/jue2 de5 , ni3/hai2 shi5/bie2/gao4 su5/ta1 men5/le5 .",
+                "de": "Darum finde ich, du solltest es ihnen lieber nicht sagen.",
+                "why": "Lena will, dass Paul mit allen spricht, auch mit den Kindern."
+              },
+              {
+                "zh": "所以我觉得，你今天下午就应该辞职。",
+                "words": [
+                  "所以|suo3 yi3",
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "下午|xia4 wu3",
+                  "就|jiu4",
+                  "应该|ying1 gai1",
+                  "辞职|ci2 zhi2"
+                ],
+                "spoken": "suo2 yi2/wo3/jue2 de5 , ni3/jin1 tian1/xia4 wu3/jiu4/ying1 gai1/ci2 zhi2 .",
+                "de": "Darum finde ich, du solltest heute Nachmittag kündigen.",
+                "why": "Lena rät gerade davon ab, sofort zu entscheiden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-19",
+          "who": "paul",
+          "zh": "可是主任星期五就要我的答复。",
+          "words": [
+            "可是|ke3 shi4",
+            "主任|zhu3 ren4",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "就|jiu4",
+            "要|yao4",
+            "我|wo3",
+            "的|de5",
+            "答复|da2 fu4"
+          ],
+          "spoken": "ke3 shi4/zhu3 ren4/xing1 qi1/wu3/jiu4/yao4/wo3/de5/da2 fu4 .",
+          "de": "Aber der Chef will am Freitag meine Antwort.",
+          "lit": "Aber der Abteilungsleiter will am Freitag meine Antwort."
+        },
+        {
+          "id": "h6-cv35-20",
+          "who": "lena",
+          "zh": "那你就趁这几天，先把能问的都问清楚：医生、阿姨，还有两个孩子。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "就|jiu4",
+            "趁|chen4",
+            "这|zhe4",
+            "几|ji3",
+            "天|tian1",
+            "先|xian1",
+            "把|ba3",
+            "能|neng2",
+            "问|wen4",
+            "的|de5",
+            "都|dou1",
+            "问|wen4",
+            "清楚|qing1 chu5",
+            "医生|yi1 sheng1",
+            "阿姨|a1 yi2",
+            "还|hai2",
+            "有|you3",
+            "两|liang3",
+            "个|ge4",
+            "孩子|hai2 zi5"
+          ],
+          "spoken": "na4/ni3/jiu4/chen4/zhe4/ji3/tian1 , xian1/ba3/neng2/wen4/de5/dou1/wen4/qing1 chu5 : yi1 sheng1 , a1 yi2 , hai2/you2/liang3/ge5/hai2 zi5 .",
+          "de": "Dann nutz die paar Tage und kläre alles, was du fragen kannst: mit der Ärztin, mit deiner Mutter und mit beiden Kindern.",
+          "lit": "Dann nutze diese Tage und frage zuerst alles, was man fragen kann, klar: die Ärztin, die Tante und auch die zwei Kinder.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你就跟主任说，你下个月再答复他。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "跟|gen1",
+                  "主任|zhu3 ren4",
+                  "说|shuo1",
+                  "你|ni3",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "再|zai4",
+                  "答复|da2 fu4",
+                  "他|ta1"
+                ],
+                "spoken": "na4/ni3/jiu4/gen1/zhu3 ren4/shuo1 , ni3/xia4/ge5/yue4/zai4/da2 fu4/ta1 .",
+                "de": "Dann sag dem Chef, du antwortest ihm nächsten Monat.",
+                "why": "Paul hat schon gesagt, dass der Abteilungsleiter bis Freitag eine Antwort braucht."
+              },
+              {
+                "zh": "那你就别管孩子们了，先管你自己。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "别|bie2",
+                  "管|guan3",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "了|le5",
+                  "先|xian1",
+                  "管|guan3",
+                  "你|ni3",
+                  "自己|zi4 ji3"
+                ],
+                "spoken": "na4/ni3/jiu4/bie2/guan3/hai2 zi5/men5/le5 , xian1/guan2/ni3/zi4 ji3 .",
+                "de": "Dann vergiss die Kinder und denk zuerst an dich.",
+                "why": "Lena hat gerade nach den Kindern gefragt; sie gehören zur Entscheidung dazu."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-21",
+          "who": "paul",
+          "zh": "你说得对。我想辞职，是出于担忧，不是因为想清楚了。",
+          "words": [
+            "你|ni3",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "我|wo3",
+            "想|xiang3",
+            "辞职|ci2 zhi2",
+            "是|shi4",
+            "出于|chu1 yu2",
+            "担忧|dan1 you1",
+            "不|bu4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "想|xiang3",
+            "清楚|qing1 chu5",
+            "了|le5"
+          ],
+          "spoken": "ni3/shuo1/de5/dui4 . wo2/xiang3/ci2 zhi2 , shi4/chu1 yu2/dan1 you1 , bu2/shi4/yin1 wei4/xiang3/qing1 chu5/le5 .",
+          "de": "Du hast recht. Ich will kündigen, weil ich Angst habe, nicht weil ich es durchdacht habe.",
+          "lit": "Was du sagst, ist richtig. Dass ich kündigen will, kommt aus Sorge, nicht weil ich es klar durchdacht habe."
+        },
+        {
+          "id": "h6-cv35-22",
+          "who": "lena",
+          "zh": "担忧是很正常的。还有，圣诞节你们就能见到她了。",
+          "words": [
+            "担忧|dan1 you1",
+            "是|shi4",
+            "很|hen3",
+            "正常|zheng4 chang2",
+            "的|de5",
+            "还|hai2",
+            "有|you3",
+            "圣诞节|sheng4 dan4 jie2",
+            "你们|ni3 men5",
+            "就|jiu4",
+            "能|neng2",
+            "见|jian4",
+            "到|dao4",
+            "她|ta1",
+            "了|le5"
+          ],
+          "spoken": "dan1 you1/shi4/hen3/zheng4 chang2/de5 . hai2/you3 , sheng4 dan4 jie2/ni3 men5/jiu4/neng2/jian4/dao4/ta1/le5 .",
+          "de": "Sich Sorgen zu machen ist ganz normal. Und an Weihnachten seht ihr sie ja.",
+          "lit": "Sorgen sind sehr normal. Außerdem könnt ihr sie an Weihnachten sehen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "担忧没有用，你应该什么都不想。",
+                "words": [
+                  "担忧|dan1 you1",
+                  "没有|mei2 you3",
+                  "用|yong4",
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "不|bu4",
+                  "想|xiang3"
+                ],
+                "spoken": "dan1 you1/mei2 you3/yong4 , ni3/ying1 gai1/shen2 me5/dou1/bu4/xiang3 .",
+                "de": "Sorgen bringen nichts, du solltest an gar nichts denken.",
+                "why": "Lena nimmt Pauls Sorge ernst, statt sie wegzureden."
+              },
+              {
+                "zh": "圣诞节你们还是别去了，太远了。",
+                "words": [
+                  "圣诞节|sheng4 dan4 jie2",
+                  "你们|ni3 men5",
+                  "还是|hai2 shi5",
+                  "别|bie2",
+                  "去|qu4",
+                  "了|le5",
+                  "太|tai4",
+                  "远|yuan3",
+                  "了|le5"
+                ],
+                "spoken": "sheng4 dan4 jie2/ni3 men5/hai2 shi5/bie2/qu4/le5 , tai4/yuan3/le5 .",
+                "de": "Fahrt an Weihnachten lieber nicht, es ist zu weit.",
+                "why": "Paul hat seiner Mutter den Besuch an Weihnachten versprochen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-23",
+          "who": "paul",
+          "zh": "嗯，二十三号的飞机。还有十一天。我每天都在数。",
+          "words": [
+            "嗯|ng4",
+            "二|er4",
+            "十|shi2",
+            "三|san1",
+            "号|hao4",
+            "的|de5",
+            "飞机|fei1 ji1",
+            "还|hai2",
+            "有|you3",
+            "十|shi2",
+            "一|yi1",
+            "天|tian1",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "在|zai4",
+            "数|shu3"
+          ],
+          "spoken": "ng4 , er4/shi2/san1/hao4/de5/fei1 ji1 . hai2/you3/shi2/yi1/tian1 . wo2/mei3/tian1/dou1/zai4/shu3 .",
+          "de": "Hm, der Flug geht am Dreiundzwanzigsten. Noch elf Tage. Ich zähle jeden Tag.",
+          "lit": "Hm, das Flugzeug vom 23. Noch elf Tage. Ich zähle jeden Tag."
+        },
+        {
+          "id": "h6-cv35-24",
+          "who": "lena",
+          "zh": "十一天很快就过去了。你先吃一点儿东西吧，你的咖啡都凉了。",
+          "words": [
+            "十|shi2",
+            "一|yi1",
+            "天|tian1",
+            "很|hen3",
+            "快|kuai4",
+            "就|jiu4",
+            "过去|guo4 qu4",
+            "了|le5",
+            "你|ni3",
+            "先|xian1",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "东西|dong1 xi5",
+            "吧|ba5",
+            "你|ni3",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "都|dou1",
+            "凉|liang2",
+            "了|le5"
+          ],
+          "spoken": "shi2/yi1/tian1/hen3/kuai4/jiu4/guo4 qu5/le5 . ni3/xian1/chi1/yi4 dian3 r5/dong1 xi5/ba5 , ni3/de5/ka1 fei1/dou1/liang2/le5 .",
+          "de": "Elf Tage sind schnell vorbei. Jetzt iss erst mal etwas, dein Kaffee ist schon kalt.",
+          "lit": "Elf Tage gehen sehr schnell vorbei. Iss zuerst etwas, dein Kaffee ist schon ganz kalt geworden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "十一天太长了，你明天就去吧。",
+                "words": [
+                  "十|shi2",
+                  "一|yi1",
+                  "天|tian1",
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "去|qu4",
+                  "吧|ba5"
+                ],
+                "spoken": "shi2/yi1/tian1/tai4/chang2/le5 , ni3/ming2 tian1/jiu4/qu4/ba5 .",
+                "de": "Elf Tage sind zu lang, flieg morgen.",
+                "why": "Lena hat gerade zugestimmt, dass die Mutter ihn jetzt nicht da haben will."
+              },
+              {
+                "zh": "你的咖啡我帮你喝了吧。",
+                "words": [
+                  "你|ni3",
+                  "的|de5",
+                  "咖啡|ka1 fei1",
+                  "我|wo3",
+                  "帮|bang1",
+                  "你|ni3",
+                  "喝|he1",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/de5/ka1 fei1/wo3/bang1/ni3/he1/le5/ba5 .",
+                "de": "Deinen Kaffee trinke ich für dich.",
+                "why": "Lena will, dass Paul selbst etwas isst und trinkt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv35-25",
+          "who": "paul",
+          "zh": "好。谢谢你，丽娜。你每次都问我一个我自己没想到的问题。",
+          "words": [
+            "好|hao3",
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "问|wen4",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "没|mei2",
+            "想|xiang3",
+            "到|dao4",
+            "的|de5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "hao3 . xie4 xie5/ni3 , li4 na4 . ni2/mei3/ci4/dou1/wen4/wo3/yi2/ge5/wo3/zi4 ji3/mei2/xiang3/dao4/de5/wen4 ti2 .",
+          "de": "Gut. Danke, Lena. Jedes Mal stellst du mir eine Frage, an die ich selbst nicht gedacht habe.",
+          "lit": "Gut. Danke dir, Lena. Du fragst mich jedes Mal eine Frage, an die ich selbst nicht gedacht habe."
+        },
+        {
+          "id": "h6-cv35-26",
+          "who": "lena",
+          "zh": "因为我是你的朋友，不是你的主任啊。下午别太累了。",
+          "words": [
+            "因为|yin1 wei4",
+            "我|wo3",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "不|bu4",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "主任|zhu3 ren4",
+            "啊|a5",
+            "下午|xia4 wu3",
+            "别|bie2",
+            "太|tai4",
+            "累|lei4",
+            "了|le5"
+          ],
+          "spoken": "yin1 wei4/wo3/shi4/ni3/de5/peng2 you5 , bu2/shi4/ni3/de5/zhu3 ren4/a5 . xia4 wu3/bie2/tai4/lei4/le5 .",
+          "de": "Weil ich deine Freundin bin und nicht dein Chef. Überanstreng dich heute Nachmittag nicht.",
+          "lit": "Weil ich deine Freundin bin, nicht dein Abteilungsleiter. Sei am Nachmittag nicht zu müde.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为我也想辞职啊。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "也|ye3",
+                  "想|xiang3",
+                  "辞职|ci2 zhi2",
+                  "啊|a5"
+                ],
+                "spoken": "yin1 wei4/wo2/ye2/xiang3/ci2 zhi2/a5 .",
+                "de": "Weil ich auch kündigen will.",
+                "why": "Lena ist gern im Verlag; es geht hier um Paul."
+              },
+              {
+                "zh": "不客气，下次你请我吃饭。",
+                "words": [
+                  "不客气|bu2 ke4 qi5",
+                  "下|xia4",
+                  "次|ci4",
+                  "你|ni3",
+                  "请|qing3",
+                  "我|wo3",
+                  "吃|chi1",
+                  "饭|fan4"
+                ],
+                "spoken": "bu2 ke4 qi5 , xia4/ci4/ni2/qing2/wo3/chi1/fan4 .",
+                "de": "Keine Ursache, nächstes Mal lädst du mich zum Essen ein.",
+                "why": "Das passt nicht zu so einem ernsten Gespräch."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum hat Lena Zeit, mittags ins Krankenhaus zu kommen?",
+          "options": [
+            "Sie hat mit ihrem Chef abgesprochen, dass sie eine Stunde weg kann.",
+            "Sie hat heute frei.",
+            "Ihr Verlag ist gleich nebenan."
+          ],
+          "answer": 0,
+          "at": "h6-cv35-02"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv35-05",
+          "q": {
+            "id": "h6-cv35-q1",
+            "zh": "保罗的妈妈今天早上怎么样？",
+            "words": [
+              "保罗|bao3 luo2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "今天|jin1 tian1",
+              "早上|zao3 shang5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "bao3 luo2/de5/ma1 ma5/jin1 tian1/zao3 shang5/zen3 me5 yang4 ?",
+            "de": "Wie geht es Pauls Mutter heute Morgen?"
+          },
+          "options": [
+            {
+              "id": "h6-cv35-q1a",
+              "zh": "她很清醒，烧也低了一点儿，可是心脏还是让人担忧。",
+              "words": [
+                "她|ta1",
+                "很|hen3",
+                "清醒|qing1 xing3",
+                "烧|shao1",
+                "也|ye3",
+                "低|di1",
+                "了|le5",
+                "一点儿|yi4 dian3 r5",
+                "可是|ke3 shi4",
+                "心脏|xin1 zang4",
+                "还是|hai2 shi5",
+                "让|rang4",
+                "人|ren2",
+                "担忧|dan1 you1"
+              ],
+              "spoken": "ta1/hen3/qing1 xing3 , shao1/ye3/di1/le5/yi4 dian3 r5 , ke3 shi4/xin1 zang4/hai2 shi5/rang4/ren2/dan1 you1 .",
+              "de": "Sie ist klar, das Fieber ist etwas gesunken, aber ihr Herz macht Sorgen."
+            },
+            {
+              "id": "h6-cv35-q1b",
+              "zh": "她已经出院了。",
+              "words": [
+                "她|ta1",
+                "已经|yi3 jing1",
+                "出院|chu1 yuan4",
+                "了|le5"
+              ],
+              "spoken": "ta1/yi3 jing1/chu1 yuan4/le5 .",
+              "de": "Sie ist schon entlassen."
+            },
+            {
+              "id": "h6-cv35-q1c",
+              "zh": "她一直在睡觉，不能说话。",
+              "words": [
+                "她|ta1",
+                "一直|yi4 zhi2",
+                "在|zai4",
+                "睡觉|shui4 jiao4",
+                "不|bu4",
+                "能|neng2",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "ta1/yi4 zhi2/zai4/shui4 jiao4 , bu4/neng2/shuo1 hua4 .",
+              "de": "Sie schläft die ganze Zeit und kann nicht sprechen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv35-07"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv35-09",
+          "q": {
+            "id": "h6-cv35-q2",
+            "zh": "主任听了保罗的想法以后，怎么说？",
+            "words": [
+              "主任|zhu3 ren4",
+              "听|ting1",
+              "了|le5",
+              "保罗|bao3 luo2",
+              "的|de5",
+              "想法|xiang3 fa3",
+              "以后|yi3 hou4",
+              "怎么|zen3 me5",
+              "说|shuo1"
+            ],
+            "spoken": "zhu3 ren4/ting1/le5/bao3 luo2/de5/xiang2 fa2/yi3 hou4 , zen3 me5/shuo1 ?",
+            "de": "Was sagt der Abteilungsleiter zu Pauls Plan?"
+          },
+          "options": [
+            {
+              "id": "h6-cv35-q2a",
+              "zh": "他很为难，让保罗星期五以前给他答复。",
+              "words": [
+                "他|ta1",
+                "很|hen3",
+                "为难|wei2 nan2",
+                "让|rang4",
+                "保罗|bao3 luo2",
+                "星期|xing1 qi1",
+                "五|wu3",
+                "以前|yi3 qian2",
+                "给|gei3",
+                "他|ta1",
+                "答复|da2 fu4"
+              ],
+              "spoken": "ta1/hen3/wei2 nan2 , rang4/bao3 luo2/xing1 qi1/wu2/yi3 qian2/gei3/ta1/da2 fu4 .",
+              "de": "Er ist in der Klemme und will bis Freitag eine Antwort."
+            },
+            {
+              "id": "h6-cv35-q2b",
+              "zh": "他马上同意了，让保罗明天就走。",
+              "words": [
+                "他|ta1",
+                "马上|ma3 shang4",
+                "同意|tong2 yi4",
+                "了|le5",
+                "让|rang4",
+                "保罗|bao3 luo2",
+                "明天|ming2 tian1",
+                "就|jiu4",
+                "走|zou3"
+              ],
+              "spoken": "ta1/ma3 shang4/tong2 yi4/le5 , rang4/bao3 luo2/ming2 tian1/jiu4/zou3 .",
+              "de": "Er war sofort einverstanden, Paul kann morgen gehen."
+            },
+            {
+              "id": "h6-cv35-q2c",
+              "zh": "他很生气，不让保罗辞职。",
+              "words": [
+                "他|ta1",
+                "很|hen3",
+                "生气|sheng1 qi4",
+                "不|bu4",
+                "让|rang4",
+                "保罗|bao3 luo2",
+                "辞职|ci2 zhi2"
+              ],
+              "spoken": "ta1/hen3/sheng1 qi4 , bu2/rang4/bao3 luo2/ci2 zhi2 .",
+              "de": "Er ist wütend und lässt Paul nicht kündigen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv35-10",
+          "gap": 11,
+          "wrong": [
+            "为难|wei2 nan2",
+            "答复|da2 fu4"
+          ]
+        },
+        {
+          "q": "Was hat Paul seiner Mutter versprochen?",
+          "options": [
+            "An Weihnachten mit den Kindern zu kommen.",
+            "Sofort nach München zu fliegen.",
+            "Nicht mehr anzurufen."
+          ],
+          "answer": 0,
+          "at": "h6-cv35-11"
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv35-12",
+          "q": {
+            "id": "h6-cv35-q3",
+            "zh": "丽娜为什么觉得保罗现在去慕尼黑未必有用？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "保罗|bao3 luo2",
+              "现在|xian4 zai4",
+              "去|qu4",
+              "慕尼黑|mu4 ni2 hei1",
+              "未必|wei4 bi4",
+              "有用|you3 yong4"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/jue2 de5/bao3 luo2/xian4 zai4/qu4/mu4 ni2 hei1/wei4 bi4/you3 yong4 ?",
+            "de": "Warum meint Lena, dass es nicht unbedingt hilft, wenn Paul jetzt nach München fliegt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv35-q3a",
+              "zh": "因为肺炎要好几个星期才好。",
+              "words": [
+                "因为|yin1 wei4",
+                "肺炎|fei4 yan2",
+                "要|yao4",
+                "好|hao3",
+                "几|ji3",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "才|cai2",
+                "好|hao3"
+              ],
+              "spoken": "yin1 wei4/fei4 yan2/yao4/hao2/ji3/ge5/xing1 qi1/cai2/hao3 .",
+              "de": "Weil eine Lungenentzündung Wochen braucht, bis sie ausheilt."
+            },
+            {
+              "id": "h6-cv35-q3b",
+              "zh": "因为慕尼黑的医院不让人进去。",
+              "words": [
+                "因为|yin1 wei4",
+                "慕尼黑|mu4 ni2 hei1",
+                "的|de5",
+                "医院|yi1 yuan4",
+                "不|bu4",
+                "让|rang4",
+                "人|ren2",
+                "进去|jin4 qu4"
+              ],
+              "spoken": "yin1 wei4/mu4 ni2 hei1/de5/yi1 yuan4/bu2/rang4/ren2/jin4 qu5 .",
+              "de": "Weil das Krankenhaus in München niemanden hineinlässt."
+            },
+            {
+              "id": "h6-cv35-q3c",
+              "zh": "因为机票太贵了。",
+              "words": [
+                "因为|yin1 wei4",
+                "机票|ji1 piao4",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ji1 piao4/tai4/gui4/le5 .",
+              "de": "Weil die Flüge zu teuer sind."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv35-14",
+            "h6-cv35-18",
+            "h6-cv35-20"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv35-16",
+          "at": "h6-cv35-18",
+          "q": {
+            "id": "h6-cv35-q4",
+            "zh": "丽娜觉得首要的是什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "首要|shou3 yao4",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/jue2 de5/shou3 yao4/de5/shi4/shen2 me5 ?",
+            "de": "Was ist laut Lena das Wichtigste?"
+          },
+          "options": [
+            {
+              "id": "h6-cv35-q4a",
+              "zh": "不是马上做决定，而是先跟大家都谈一谈。",
+              "words": [
+                "不|bu4",
+                "是|shi4",
+                "马上|ma3 shang4",
+                "做|zuo4",
+                "决定|jue2 ding4",
+                "而|er2",
+                "是|shi4",
+                "先|xian1",
+                "跟|gen1",
+                "大家|da4 jia1",
+                "都|dou1",
+                "谈|tan2",
+                "一|yi1",
+                "谈|tan2"
+              ],
+              "spoken": "bu2/shi4/ma3 shang4/zuo4/jue2 ding4 , er2/shi4/xian1/gen1/da4 jia1/dou1/tan2/yi4/tan2 .",
+              "de": "Nicht sofort zu entscheiden, sondern zuerst mit allen zu reden."
+            },
+            {
+              "id": "h6-cv35-q4b",
+              "zh": "先辞职。",
+              "words": [
+                "先|xian1",
+                "辞职|ci2 zhi2"
+              ],
+              "spoken": "xian1/ci2 zhi2 .",
+              "de": "Zuerst zu kündigen."
+            },
+            {
+              "id": "h6-cv35-q4c",
+              "zh": "先给孩子们找德国的学校。",
+              "words": [
+                "先|xian1",
+                "给|gei3",
+                "孩子|hai2 zi5",
+                "们|men5",
+                "找|zhao3",
+                "德国|de2 guo2",
+                "的|de5",
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "xian1/gei3/hai2 zi5/men5/zhao3/de2 guo2/de5/xue2 xiao4 .",
+              "de": "Zuerst eine Schule in Deutschland für die Kinder zu suchen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum will Paul eigentlich kündigen, wie er selbst merkt?",
+          "options": [
+            "Aus Sorge, nicht weil er es durchdacht hat.",
+            "Weil er seine Arbeit nicht mehr mag.",
+            "Weil sein Vertrag nächste Woche endet."
+          ],
+          "answer": 0,
+          "at": "h6-cv35-21"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "迫切|po4 qie4",
+            "决策|jue2 ce4",
+            "猜测|cai1 ce4",
+            "出于|chu1 yu2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
