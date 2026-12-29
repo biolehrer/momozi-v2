@@ -12,13 +12,14 @@ import { type Bag, dotTree, DRAW_HSK1, emit, midHills, pavilionFine, pine, taihu
 import { crowdSpots, DRAW_HSK2, flowerTree, walker, winterTree } from './scenery-hsk2'
 import { DRAW_HSK4, miniHsk4, SCENES_HSK4, type Hsk4Scene } from './scenery-hsk4'
 import { DRAW_HSK5, isHsk5Scene, miniHsk5, SCENES_HSK5 } from './scenery-hsk5'
+import { DRAW_HSK6, HSK6_DRAWN, isHsk6Scene, miniHsk6, SCENES_HSK6 } from './scenery-hsk6'
 
 export type { InkClass, InkShape } from './ink'
 
 /**
  * Thema einer Rolle: HSK 1 erzählt Lenas erste Wochen (Frühling bis Herbst), HSK 2 ihren Winter und Frühling in Peking
  * (je acht Rollen), HSK 3 ihr zweites Jahr von Mai bis Dezember (zwölf Rollen), HSK 4 ihr drittes Jahr (zwanzig Rollen,
- * gezeichnet in scenery-hsk4.ts), HSK 5 ihr viertes Jahr (32 Rollen in zwei Teilen, scenery-hsk5.ts). Keine Stufe wiederholt ein Motiv einer früheren. Stufen ohne eigene Bilder nehmen die
+ * gezeichnet in scenery-hsk4.ts), HSK 5 ihr viertes Jahr (32 Rollen in zwei Teilen, scenery-hsk5.ts), HSK 6 ihr fünftes (36 Rollen in zwei Teilen, scenery-hsk6.ts). Keine Stufe wiederholt ein Motiv einer früheren. Stufen ohne eigene Bilder nehmen die
  * von HSK 1 mit anderem Startwert
  */
 export const SCENES_BY_LEVEL = {
@@ -40,6 +41,7 @@ export const SCENES_BY_LEVEL = {
   ],
   4: SCENES_HSK4,
   5: SCENES_HSK5,
+  6: SCENES_HSK6,
 } as const
 export type SceneKind = (typeof SCENES_BY_LEVEL)[keyof typeof SCENES_BY_LEVEL][number]
 /** die Themen von HSK 1 */
@@ -51,7 +53,7 @@ function scenesOf(level: number): readonly SceneKind[] {
 
 /** Thema der Einheit `unit` (Nummer innerhalb der Stufe) auf Stufe `level`; ab Einheit 9 wieder von vorn */
 export function sceneOf(unit: number, level = 1): SceneKind {
-  const list = scenesOf(level)
+  const list = level === 6 && unit > HSK6_DRAWN ? SCENES : scenesOf(level)
   return list[(((unit - 1) % list.length) + list.length) % list.length]
 }
 
@@ -1464,6 +1466,7 @@ const DRAW: Record<SceneKind, (c: Ctx) => void> = {
   jahresende,
   ...DRAW_HSK4,
   ...DRAW_HSK5,
+  ...DRAW_HSK6,
 }
 
 /** alle Formen der Landschaft einer Rolle, von hinten nach vorn */
@@ -1872,7 +1875,8 @@ export function miniLandscape(unit: number, W: number, H: number, level = 1): In
       break
     }
     default:
-      if (isHsk5Scene(kind)) miniHsk5(kind, { out, W, H, hills2, ground })
+      if (isHsk6Scene(kind)) miniHsk6(kind, { out, W, H, hills2, ground })
+      else if (isHsk5Scene(kind)) miniHsk5(kind, { out, W, H, hills2, ground })
       else miniHsk4(kind as Hsk4Scene, { out, W, H, hills2, ground })
   }
   return out

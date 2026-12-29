@@ -2724,7 +2724,7 @@ const MINI_CLASS: Partial<Record<InkClass, InkClass>> = {
 }
 
 /** Zeichnet mit den Helfern der großen Landschaft ins kleine Bild; `s` ist die gedachte Höhe, die die Maße setzt */
-function scaled(k: MiniKit, s: number, draw: (c: Ctx) => void) {
+export function scaled(k: MiniKit, s: number, draw: (c: Ctx) => void) {
   const tmp: InkShape[] = []
   draw({
     W: k.W,
