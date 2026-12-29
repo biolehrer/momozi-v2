@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { rollLayout } from './roll'
 import { rollLandscape } from './scenery'
 import { distantRidge, pathYRange, undulate, washLayers } from './wash'
+import type { WashShape } from './wash'
 
 describe('pathYRange', () => {
   it('liest absolute und relative Befehle', () => {
@@ -74,11 +75,29 @@ describe('undulate', () => {
   })
 
   it('lässt Himmel, Ferne und den unteren Streifen stehen', () => {
-    const S = [
+    const S: WashShape[] = [
       { c: 'sun', d: 'M500 40 L520 40' },
       { c: 'far', d: 'M500 100 L560 100' },
       { c: 'ink', d: 'M500 250 L560 250' },
     ]
     expect(undulate(S, 3000, H, 7)).toEqual(S)
+  })
+})
+
+describe('großes Licht', () => {
+  it('malt breiten Abendschein weich wie die Ferne, kleine Lichter bleiben klar', () => {
+    const L = washLayers(
+      [
+        { c: 'halo', d: 'M-20 220 H484 Q572 250 484 280 H-20 Z' },
+        { c: 'roof', d: 'M10 260 L40 260 L25 250 Z' },
+        { c: 'halo', d: 'M300 250 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 Z' },
+      ],
+      3000,
+      300,
+      1,
+    )
+    const kindOf = (d: string) => L.find((g) => g.shapes.some((s) => s.d === d))?.kind
+    expect(kindOf('M-20 220 H484 Q572 250 484 280 H-20 Z')).toBe('far')
+    expect(kindOf('M300 250 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 Z')).toBe('plain')
   })
 })

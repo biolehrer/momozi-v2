@@ -2259,8 +2259,12 @@
     left: 0;
     top: 0;
     display: block;
-    /* Tusche heller, zum Papier hin: keine dunklen Kanten */
-    --tree: color-mix(in srgb, var(--tree) 78%, var(--paper));
+    /* Tusche heller, zum Papier hin: keine dunklen Kanten (die Tusche der Rolle kommt über --tree-ink vom .wrap,
+       ein Bezug von --tree auf sich selbst wäre ungültig) */
+    --tree: color-mix(in srgb, var(--tree-ink) 78%, var(--paper));
+  }
+  .wrap {
+    --tree-ink: var(--tree);
   }
   /* lavierte Schichten (lib/path/wash.ts, Filter oben im SVG) */
   .wl-near {

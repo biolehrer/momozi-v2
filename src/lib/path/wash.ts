@@ -111,6 +111,21 @@ const STRETCH = 1.5
  * Legt die Formen einer Landschaft in Schichten zum Malen. Die Reihenfolge der Formen bleibt, nur Sonne und Mond rücken
  * hinter die fernen Schichten vor der ersten nahen; vorn kommt die blasse Bergkette dazu.
  */
+/** Großes Licht (Abendschein, Lichtfeld) verläuft weich wie die Ferne, statt mit scharfer Kante über der Rolle zu liegen */
+function broadLight(s: WashShape, H: number): boolean {
+  if (s.c !== 'halo' && s.c !== 'glow') return false
+  let x0 = Infinity
+  let x1 = -Infinity
+  for (const sub of absoluteSubpaths(s.d))
+    for (const g of sub) {
+      const x = g.cmd === 'A' ? g.a[5] : g.a[g.a.length - 2]
+      if (x === undefined) continue
+      x0 = Math.min(x0, x)
+      x1 = Math.max(x1, x)
+    }
+  return x1 - x0 > H * 0.5
+}
+
 export function washLayers(shapes: readonly InkShape[], W: number, H: number, seed = 1): WashLayer[] {
   const list: WashShape[] = undulate(shapes, W, H, seed).map((s) => {
     if (s.c !== 'far' && s.c !== 'far2') return s
@@ -130,7 +145,7 @@ export function washLayers(shapes: readonly InkShape[], W: number, H: number, se
   const ordered: WashShape[] = [{ c: 'far2', d: distantRidge(W, H, seed), o: 0.7 }, ...rest.slice(0, at), ...lights, ...rest.slice(at)]
   const out: WashLayer[] = []
   for (const s of ordered) {
-    const kind = washKind(s.c)
+    const kind = broadLight(s, H) ? 'far' : washKind(s.c)
     const last = out[out.length - 1]
     if (last && last.kind === kind) last.shapes.push(s)
     else out.push({ kind, shapes: [s] })
