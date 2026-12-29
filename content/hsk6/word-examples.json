@@ -5180,6 +5180,162 @@
     ],
     "得以|de2 yi3": [
       {"zh": "有了大家的帮助，问题得以解决。", "de": "Dank der Hilfe aller konnte das Problem gelöst werden.", "words": ["有|you3", "了|le5", "大家|da4 jia1", "的|de5", "帮助|bang1 zhu4", "问题|wen4 ti2", "得以|de2 yi3", "解决|jie3 jue2"]}
+    ],
+    "民间|min2 jian1": [
+      {"zh": "这是一个很有名的民间故事。", "de": "Das ist eine sehr bekannte Volkserzählung.", "words": ["这|zhe4", "是|shi4", "一|yi1", "个|ge4", "很|hen3", "有名|you3 ming2", "的|de5", "民间|min2 jian1", "故事|gu4 shi5"]}
+    ],
+    "英雄|ying1 xiong2": [
+      {"zh": "在我心里，他是一个英雄。", "de": "In meinen Augen ist er ein Held.", "words": ["在|zai4", "我|wo3", "心里|xin1 li3", "他|ta1", "是|shi4", "一|yi1", "个|ge4", "英雄|ying1 xiong2"]}
+    ],
+    "天下|tian1 xia4": [
+      {"zh": "这件事，天下的人都知道了。", "de": "Diese Sache weiß inzwischen die ganze Welt.", "words": ["这|zhe4", "件|jian4", "事|shi4", "天下|tian1 xia4", "的|de5", "人|ren2", "都|dou1", "知道|zhi1 dao4", "了|le5"]}
+    ],
+    "国王|guo2 wang2": [
+      {"zh": "这个国王有三个女儿。", "de": "Dieser König hat drei Töchter.", "words": ["这个|zhe4 ge5", "国王|guo2 wang2", "有|you3", "三|san1", "个|ge4", "女儿|nv3 er2"]}
+    ],
+    "王子|wang2 zi3": [
+      {"zh": "王子骑着白马来了。", "de": "Der Prinz kommt auf einem weißen Pferd.", "words": ["王子|wang2 zi3", "骑|qi2", "着|zhe5", "白|bai2", "马|ma3", "来|lai2", "了|le5"]}
+    ],
+    "大臣|da4 chen2": [
+      {"zh": "皇帝每天早上都要见大臣。", "de": "Der Kaiser empfängt jeden Morgen seine Minister.", "words": ["皇帝|huang2 di4", "每|mei3", "天|tian1", "早上|zao3 shang5", "都|dou1", "要|yao4", "见|jian4", "大臣|da4 chen2"]}
+    ],
+    "官|guan1": [
+      {"zh": "他不想当官，只想当老师。", "de": "Er will kein Beamter werden, er will nur Lehrer sein.", "words": ["他|ta1", "不|bu4", "想|xiang3", "当|dang1", "官|guan1", "只|zhi3", "想|xiang3", "当|dang1", "老师|lao3 shi1"]}
+    ],
+    "官员|guan1 yuan2": [
+      {"zh": "政府的官员明天来参观。", "de": "Morgen kommen Regierungsbeamte zu Besuch.", "words": ["政府|zheng4 fu3", "的|de5", "官员|guan1 yuan2", "明天|ming2 tian1", "来|lai2", "参观|can1 guan1"]}
+    ],
+    "权力|quan2 li4": [
+      {"zh": "古代皇帝的权力非常大。", "de": "Die Macht der Kaiser im Altertum war gewaltig.", "words": ["古代|gu3 dai4", "皇帝|huang2 di4", "的|de5", "权力|quan2 li4", "非常|fei1 chang2", "大|da4"]}
+    ],
+    "势力|shi4 li4": [
+      {"zh": "这家公司在北方的势力越来越大。", "de": "Der Einfluss dieser Firma im Norden wird immer größer.", "words": ["这|zhe4", "家|jia1", "公司|gong1 si1", "在|zai4", "北方|bei3 fang1", "的|de5", "势力|shi4 li4", "越|yue4", "来|lai2", "越|yue4", "大|da4"]}
+    ],
+    "宋朝|song4 chao2": [
+      {"zh": "宋朝的时候，中国的城市已经很大了。", "de": "Zur Zeit der Song-Dynastie waren die Städte in China schon sehr groß.", "words": ["宋朝|song4 chao2", "的|de5", "时候|shi2 hou5", "中国|zhong1 guo2", "的|de5", "城市|cheng2 shi4", "已经|yi3 jing1", "很|hen3", "大|da4", "了|le5"]}
+    ],
+    "兵|bing1": [
+      {"zh": "他十八岁就去当兵了。", "de": "Mit achtzehn ist er Soldat geworden.", "words": ["他|ta1", "十|shi2", "八|ba1", "岁|sui4", "就|jiu4", "去|qu4", "当|dang1", "兵|bing1", "了|le5"]}
+    ],
+    "士兵|shi4 bing1": [
+      {"zh": "两个士兵站在门口。", "de": "Zwei Soldaten stehen am Eingang.", "words": ["两|liang3", "个|ge4", "士兵|shi4 bing1", "站|zhan4", "在|zai4", "门口|men2 kou3"]}
+    ],
+    "军人|jun1 ren2": [
+      {"zh": "我爷爷以前是军人。", "de": "Mein Opa war früher beim Militär.", "words": ["我|wo3", "爷爷|ye2 ye5", "以前|yi3 qian2", "是|shi4", "军人|jun1 ren2"]}
+    ],
+    "军队|jun1 dui4": [
+      {"zh": "这个国家的军队很大。", "de": "Dieses Land hat eine große Armee.", "words": ["这个|zhe4 ge5", "国家|guo2 jia1", "的|de5", "军队|jun1 dui4", "很|hen3", "大|da4"]}
+    ],
+    "部队|bu4 dui4": [
+      {"zh": "他在部队里学会了开车。", "de": "Bei der Truppe hat er Autofahren gelernt.", "words": ["他|ta1", "在|zai4", "部队|bu4 dui4", "里|li3", "学会|xue2 hui4", "了|le5", "开车|kai1 che1"]}
+    ],
+    "将军|jiang1 jun1": [
+      {"zh": "他后来成了一位有名的将军。", "de": "Später wurde er ein berühmter General.", "words": ["他|ta1", "后来|hou4 lai2", "成|cheng2", "了|le5", "一|yi1", "位|wei4", "有名|you3 ming2", "的|de5", "将军|jiang1 jun1"]}
+    ],
+    "命令|ming4 ling4": [
+      {"zh": "这是命令，你必须去做。", "de": "Das ist ein Befehl, du musst es tun.", "words": ["这|zhe4", "是|shi4", "命令|ming4 ling4", "你|ni3", "必须|bi4 xu1", "去|qu4", "做|zuo4"]}
+    ],
+    "服从|fu2 cong2": [
+      {"zh": "这只狗很服从主人的命令。", "de": "Dieser Hund gehorcht den Befehlen seines Herrchens.", "words": ["这|zhe4", "只|zhi1", "狗|gou3", "很|hen3", "服从|fu2 cong2", "主人|zhu3 ren2", "的|de5", "命令|ming4 ling4"]}
+    ],
+    "纪律|ji4 lv4": [
+      {"zh": "上课的时候要遵守纪律。", "de": "Im Unterricht muss man sich an die Regeln halten.", "words": ["上课|shang4 ke4", "的|de5", "时候|shi2 hou5", "要|yao4", "遵守|zun1 shou3", "纪律|ji4 lv4"]}
+    ],
+    "正规|zheng4 gui1": [
+      {"zh": "这是一家正规的公司。", "de": "Das ist eine ordentlich angemeldete Firma.", "words": ["这|zhe4", "是|shi4", "一|yi1", "家|jia1", "正规|zheng4 gui1", "的|de5", "公司|gong1 si1"]}
+    ],
+    "战争|zhan4 zheng1": [
+      {"zh": "我们都不希望发生战争。", "de": "Keiner von uns will, dass es Krieg gibt.", "words": ["我们|wo3 men5", "都|dou1", "不|bu4", "希望|xi1 wang4", "发生|fa1 sheng1", "战争|zhan4 zheng1"]}
+    ],
+    "战斗|zhan4 dou4": [
+      {"zh": "这场战斗打了三天。", "de": "Dieser Kampf dauerte drei Tage.", "words": ["这|zhe4", "场|chang3", "战斗|zhan4 dou4", "打|da3", "了|le5", "三|san1", "天|tian1"]}
+    ],
+    "打仗|da3 zhang4": [
+      {"zh": "那时候两个国家正在打仗。", "de": "Damals führten die beiden Länder gerade Krieg.", "words": ["那|na4", "时候|shi2 hou5", "两|liang3", "个|ge4", "国家|guo2 jia1", "正在|zheng4 zai4", "打仗|da3 zhang4"]}
+    ],
+    "旗子|qi2 zi5": [
+      {"zh": "孩子们手里拿着小旗子。", "de": "Die Kinder halten kleine Fähnchen in den Händen.", "words": ["孩子|hai2 zi5", "们|men5", "手|shou3", "里|li3", "拿|na2", "着|zhe5", "小|xiao3", "旗子|qi2 zi5"]}
+    ],
+    "剑|jian4": [
+      {"zh": "他手里拿着一把剑。", "de": "Er hält ein Schwert in der Hand.", "words": ["他|ta1", "手|shou3", "里|li3", "拿|na2", "着|zhe5", "一|yi1", "把|ba3", "剑|jian4"]}
+    ],
+    "箭|jian4": [
+      {"zh": "墙上挂着一支箭。", "de": "An der Wand hängt ein Pfeil.", "words": ["墙|qiang2", "上|shang4", "挂|gua4", "着|zhe5", "一|yi1", "支|zhi1", "箭|jian4"]}
+    ],
+    "枪|qiang1": [
+      {"zh": "士兵们手里都拿着枪。", "de": "Die Soldaten halten alle ein Gewehr in der Hand.", "words": ["士兵|shi4 bing1", "们|men5", "手|shou3", "里|li3", "都|dou1", "拿|na2", "着|zhe5", "枪|qiang1"]}
+    ],
+    "射|she4": [
+      {"zh": "他一脚射门，球进了！", "de": "Er schießt aufs Tor, und der Ball ist drin!", "words": ["他|ta1", "一|yi1", "脚|jiao3", "射|she4", "门|men2", "球|qiu2", "进|jin4", "了|le5"]}
+    ],
+    "武器|wu3 qi4": [
+      {"zh": "这些古代的武器都很重。", "de": "Diese alten Waffen sind alle sehr schwer.", "words": ["这些|zhe4 xie1", "古代|gu3 dai4", "的|de5", "武器|wu3 qi4", "都|dou1", "很|hen3", "重|zhong4"]}
+    ],
+    "率领|shuai4 ling3": [
+      {"zh": "他率领队员们赢了比赛。", "de": "Er führte seine Mannschaft zum Sieg.", "words": ["他|ta1", "率领|shuai4 ling3", "队员|dui4 yuan2", "们|men5", "赢|ying2", "了|le5", "比赛|bi3 sai4"]}
+    ],
+    "抵抗|di3 kang4": [
+      {"zh": "老百姓一起抵抗敌人。", "de": "Die einfachen Leute leisten gemeinsam Widerstand gegen den Feind.", "words": ["老百姓|lao3 bai3 xing4", "一起|yi4 qi3", "抵抗|di3 kang4", "敌人|di2 ren2"]}
+    ],
+    "阻挡|zu3 dang3": [
+      {"zh": "什么也阻挡不了我。", "de": "Nichts kann mich aufhalten.", "words": ["什么|shen2 me5", "也|ye3", "阻挡|zu3 dang3", "不|bu4", "了|liao3", "我|wo3"]}
+    ],
+    "番|fan1": [
+      {"zh": "她把房间打扫了一番。", "de": "Sie hat das Zimmer einmal gründlich geputzt.", "words": ["她|ta1", "把|ba3", "房间|fang2 jian1", "打扫|da3 sao3", "了|le5", "一|yi1", "番|fan1"]}
+    ],
+    "暴力|bao4 li4": [
+      {"zh": "用暴力不能解决问题。", "de": "Gewalt löst keine Probleme.", "words": ["用|yong4", "暴力|bao4 li4", "不|bu4", "能|neng2", "解决|jie3 jue2", "问题|wen4 ti2"]}
+    ],
+    "杀|sha1": [
+      {"zh": "我不敢杀鱼。", "de": "Ich traue mich nicht, einen Fisch zu schlachten.", "words": ["我|wo3", "不|bu4", "敢|gan3", "杀|sha1", "鱼|yu2"]}
+    ],
+    "狠|hen3": [
+      {"zh": "故事里的坏人非常狠。", "de": "Der Bösewicht in der Geschichte ist sehr grausam.", "words": ["故事|gu4 shi5", "里|li3", "的|de5", "坏|huai4", "人|ren2", "非常|fei1 chang2", "狠|hen3"]}
+    ],
+    "恨|hen4": [
+      {"zh": "我恨他骗了我。", "de": "Ich hasse ihn dafür, dass er mich belogen hat.", "words": ["我|wo3", "恨|hen4", "他|ta1", "骗|pian4", "了|le5", "我|wo3"]}
+    ],
+    "攻击|gong1 ji1": [
+      {"zh": "那只狗突然攻击了一个孩子。", "de": "Der Hund hat plötzlich ein Kind angegriffen.", "words": ["那|na4", "只|zhi1", "狗|gou3", "突然|tu1 ran2", "攻击|gong1 ji1", "了|le5", "一|yi1", "个|ge4", "孩子|hai2 zi5"]}
+    ],
+    "冲突|chong1 tu1": [
+      {"zh": "他跟同事发生了冲突。", "de": "Er ist mit einem Kollegen in Konflikt geraten.", "words": ["他|ta1", "跟|gen1", "同事|tong2 shi4", "发生|fa1 sheng1", "了|le5", "冲突|chong1 tu1"]}
+    ],
+    "对抗|dui4 kang4": [
+      {"zh": "他不想跟父母对抗。", "de": "Er will sich nicht gegen seine Eltern stellen.", "words": ["他|ta1", "不|bu4", "想|xiang3", "跟|gen1", "父母|fu4 mu3", "对抗|dui4 kang4"]}
+    ],
+    "自杀|zi4 sha1": [
+      {"zh": "听说屈原是跳江自杀的。", "de": "Es heißt, Qu Yuan habe sich im Fluss das Leben genommen.", "words": ["听说|ting1 shuo1", "屈原|qu1 yuan2", "是|shi4", "跳|tiao4", "江|jiang1", "自杀|zi4 sha1", "的|de5"]}
+    ],
+    "被迫|bei4 po4": [
+      {"zh": "下大雪了，我们被迫改了计划。", "de": "Wegen des starken Schnees mussten wir unseren Plan ändern.", "words": ["下|xia4", "大|da4", "雪|xue3", "了|le5", "我们|wo3 men5", "被迫|bei4 po4", "改|gai3", "了|le5", "计划|ji4 hua4"]}
+    ],
+    "和平|he2 ping2": [
+      {"zh": "和平的生活来得不容易。", "de": "Ein Leben in Frieden ist nicht selbstverständlich.", "words": ["和平|he2 ping2", "的|de5", "生活|sheng1 huo2", "来|lai2", "得|de5", "不|bu4", "容易|rong2 yi4"]}
+    ],
+    "正义|zheng4 yi4": [
+      {"zh": "正义最后一定会赢。", "de": "Am Ende siegt bestimmt die Gerechtigkeit.", "words": ["正义|zheng4 yi4", "最后|zui4 hou4", "一定|yi2 ding4", "会|hui4", "赢|ying2"]}
+    ],
+    "闯|chuang3": [
+      {"zh": "一只猫闯进了厨房。", "de": "Eine Katze stürmte in die Küche.", "words": ["一|yi1", "只|zhi1", "猫|mao1", "闯|chuang3", "进|jin4", "了|le5", "厨房|chu2 fang2"]}
+    ],
+    "斗争|dou4 zheng1": [
+      {"zh": "他跟病斗争了很多年。", "de": "Er hat viele Jahre gegen seine Krankheit gekämpft.", "words": ["他|ta1", "跟|gen1", "病|bing4", "斗争|dou4 zheng1", "了|le5", "很|hen3", "多|duo1", "年|nian2"]}
+    ],
+    "爆发|bao4 fa1": [
+      {"zh": "两个国家之间爆发了战争。", "de": "Zwischen den beiden Ländern brach ein Krieg aus.", "words": ["两|liang3", "个|ge4", "国家|guo2 jia1", "之间|zhi1 jian1", "爆发|bao4 fa1", "了|le5", "战争|zhan4 zheng1"]}
+    ],
+    "革命|ge2 ming4": [
+      {"zh": "这是一场技术革命。", "de": "Das ist eine technische Revolution.", "words": ["这|zhe4", "是|shi4", "一|yi1", "场|chang3", "技术|ji4 shu4", "革命|ge2 ming4"]}
+    ],
+    "解放|jie3 fang4": [
+      {"zh": "一九四九年，这个城市解放了。", "de": "1949 wurde diese Stadt befreit.", "words": ["一|yi1", "九|jiu3", "四|si4", "九|jiu3", "年|nian2", "这个|zhe4 ge5", "城市|cheng2 shi4", "解放|jie3 fang4", "了|le5"]}
+    ],
+    "民众|min2 zhong4": [
+      {"zh": "这个公园免费向民众开放。", "de": "Dieser Park ist für alle kostenlos geöffnet.", "words": ["这个|zhe4 ge5", "公园|gong1 yuan2", "免费|mian3 fei4", "向|xiang4", "民众|min2 zhong4", "开放|kai1 fang4"]}
+    ],
+    "民主|min2 zhu3": [
+      {"zh": "我们举手，用民主的办法决定吧。", "de": "Lass uns per Handzeichen demokratisch entscheiden.", "words": ["我们|wo3 men5", "举|ju3", "手|shou3", "用|yong4", "民主|min2 zhu3", "的|de5", "办法|ban4 fa3", "决定|jue2 ding4", "吧|ba5"]}
     ]
   }
 }

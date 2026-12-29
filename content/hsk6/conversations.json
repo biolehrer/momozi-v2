@@ -44877,6 +44877,1603 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv34",
+      "title": "Mulan malen",
+      "scene": "Herr Bai hat Mulan zweimal gemalt, als Soldatin und vor dem Spiegel. Lena soll wählen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "bai": {
+          "name": "白老师",
+          "de": "Herr Bai",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv34-01",
+          "who": "bai",
+          "zh": "丽娜，你来得正好。我画了两张木兰，你帮我看一看，哪张好？昨天晚上我画到十二点。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "来|lai2",
+            "得|de5",
+            "正好|zheng4 hao3",
+            "我|wo3",
+            "画|hua4",
+            "了|le5",
+            "两|liang3",
+            "张|zhang1",
+            "木兰|mu4 lan2",
+            "你|ni3",
+            "帮|bang1",
+            "我|wo3",
+            "看一看|kan4 yi5 kan4",
+            "哪|na3",
+            "张|zhang1",
+            "好|hao3",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "画|hua4",
+            "到|dao4",
+            "十|shi2",
+            "二|er4",
+            "点|dian3"
+          ],
+          "spoken": "li4 na4 , ni3/lai2/de5/zheng4 hao3 . wo3/hua4/le5/liang3/zhang1/mu4 lan2 , ni3/bang1/wo3/kan4 yi5 kan4 , na3/zhang1/hao3 ? zuo2 tian1/wan3 shang5/wo3/hua4/dao4/shi2/er4/dian3 .",
+          "de": "Lena, du kommst gerade recht. Ich habe Mulan zweimal gemalt, sieh es dir an: Welches Bild ist besser? Ich habe gestern bis Mitternacht gemalt.",
+          "lit": "Lena, du kommst genau richtig. Ich habe zwei Bilder von Mulan gemalt, hilf mir, sie anzuschauen: Welches ist gut? Gestern Abend habe ich bis zwölf Uhr gemalt."
+        },
+        {
+          "id": "h6-cv34-02",
+          "who": "lena",
+          "zh": "两张？我还以为您只画一张呢。",
+          "words": [
+            "两|liang3",
+            "张|zhang1",
+            "我|wo3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "您|nin2",
+            "只|zhi3",
+            "画|hua4",
+            "一|yi1",
+            "张|zhang1",
+            "呢|ne5"
+          ],
+          "spoken": "liang3/zhang1 ? wo3/hai2/yi3 wei2/nin2/zhi3/hua4/yi4/zhang1/ne5 .",
+          "de": "Zwei? Ich dachte, Sie malen nur eins.",
+          "lit": "Zwei? Ich dachte noch, Sie malen nur eins.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "两张？太少了，我要十张。",
+                "words": [
+                  "两|liang3",
+                  "张|zhang1",
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5",
+                  "我|wo3",
+                  "要|yao4",
+                  "十|shi2",
+                  "张|zhang1"
+                ],
+                "spoken": "liang3/zhang1 ? tai4/shao3/le5 , wo3/yao4/shi2/zhang1 .",
+                "de": "Zwei? Das ist zu wenig, ich will zehn.",
+                "why": "Lena ist überrascht, dass es überhaupt zwei sind."
+              },
+              {
+                "zh": "两张？可是我今天没有时间看。",
+                "words": [
+                  "两|liang3",
+                  "张|zhang1",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "没有|mei2 you3",
+                  "时间|shi2 jian1",
+                  "看|kan4"
+                ],
+                "spoken": "liang3/zhang1 ? ke3 shi4/wo3/jin1 tian1/mei2 you3/shi2 jian1/kan4 .",
+                "de": "Zwei? Aber heute habe ich keine Zeit zum Anschauen.",
+                "why": "Lena ist extra gekommen, um die Bilder zu sehen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-03",
+          "who": "bai",
+          "zh": "一张不够。木兰这个人，前面跟后面不一样。",
+          "words": [
+            "一|yi1",
+            "张|zhang1",
+            "不够|bu2 gou4",
+            "木兰|mu4 lan2",
+            "这个|zhe4 ge5",
+            "人|ren2",
+            "前面|qian2 mian4",
+            "跟|gen1",
+            "后面|hou4 mian4",
+            "不|bu4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "yi4/zhang1/bu2 gou4 . mu4 lan2/zhe4 ge5/ren2 , qian2 mian5/gen1/hou4 mian5/bu4/yi2 yang4 .",
+          "de": "Eins reicht nicht. Mulan ist am Anfang eine andere als am Ende.",
+          "lit": "Eins reicht nicht. Diese Person Mulan ist vorne und hinten nicht gleich."
+        },
+        {
+          "id": "h6-cv34-04",
+          "who": "bai",
+          "zh": "这张是木兰在军队里，穿着军人的衣服，跟别的士兵站在一起。我画了很多天，衣服改了三次。",
+          "words": [
+            "这|zhe4",
+            "张|zhang1",
+            "是|shi4",
+            "木兰|mu4 lan2",
+            "在|zai4",
+            "军队|jun1 dui4",
+            "里|li3",
+            "穿|chuan1",
+            "着|zhe5",
+            "军人|jun1 ren2",
+            "的|de5",
+            "衣服|yi1 fu5",
+            "跟|gen1",
+            "别的|bie2 de5",
+            "士兵|shi4 bing1",
+            "站|zhan4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "我|wo3",
+            "画|hua4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "天|tian1",
+            "衣服|yi1 fu5",
+            "改|gai3",
+            "了|le5",
+            "三|san1",
+            "次|ci4"
+          ],
+          "spoken": "zhe4/zhang1/shi4/mu4 lan2/zai4/jun1 dui4/li3 , chuan1/zhe5/jun1 ren2/de5/yi1 fu5 , gen1/bie2 de5/shi4 bing1/zhan4/zai4/yi4 qi3 . wo3/hua4/le5/hen3/duo1/tian1 , yi1 fu5/gai3/le5/san1/ci4 .",
+          "de": "Hier ist Mulan in der Armee, in Soldatenkleidung, zwischen den anderen Soldaten. Ich habe viele Tage daran gemalt und die Kleidung dreimal geändert.",
+          "lit": "Dieses ist Mulan in der Armee, sie trägt die Kleidung eines Soldaten und steht mit den anderen Soldaten zusammen. Ich habe viele Tage gemalt, die Kleider habe ich dreimal geändert."
+        },
+        {
+          "id": "h6-cv34-05",
+          "who": "lena",
+          "zh": "她站得跟别的士兵一样直，一点儿也看不出来她是女的。",
+          "words": [
+            "她|ta1",
+            "站|zhan4",
+            "得|de5",
+            "跟|gen1",
+            "别的|bie2 de5",
+            "士兵|shi4 bing1",
+            "一样|yi2 yang4",
+            "直|zhi2",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "看|kan4",
+            "不|bu4",
+            "出来|chu1 lai2",
+            "她|ta1",
+            "是|shi4",
+            "女|nv3",
+            "的|de5"
+          ],
+          "spoken": "ta1/zhan4/de5/gen1/bie2 de5/shi4 bing1/yi2 yang4/zhi2 , yi4 dian2 r5/ye3/kan4/bu4/chu1 lai5/ta1/shi4/nv3/de5 .",
+          "de": "Sie steht genauso gerade wie die anderen Soldaten, man sieht ihr überhaupt nicht an, dass sie eine Frau ist.",
+          "lit": "Sie steht genauso gerade wie die anderen Soldaten, man kann überhaupt nicht erkennen, dass sie weiblich ist.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她站得太高了，一看就知道是将军。",
+                "words": [
+                  "她|ta1",
+                  "站|zhan4",
+                  "得|de5",
+                  "太|tai4",
+                  "高|gao1",
+                  "了|le5",
+                  "一|yi1",
+                  "看|kan4",
+                  "就|jiu4",
+                  "知道|zhi1 dao4",
+                  "是|shi4",
+                  "将军|jiang1 jun1"
+                ],
+                "spoken": "ta1/zhan4/de5/tai4/gao1/le5 , yi2/kan4/jiu4/zhi1 dao4/shi4/jiang1 jun1 .",
+                "de": "Sie steht ganz vorne, man sieht sofort, dass sie der General ist.",
+                "why": "Auf dem Bild steht Mulan zwischen den einfachen Soldaten."
+              },
+              {
+                "zh": "她穿的是裙子，一看就知道是女的。",
+                "words": [
+                  "她|ta1",
+                  "穿|chuan1",
+                  "的|de5",
+                  "是|shi4",
+                  "裙子|qun2 zi5",
+                  "一|yi1",
+                  "看|kan4",
+                  "就|jiu4",
+                  "知道|zhi1 dao4",
+                  "是|shi4",
+                  "女|nv3",
+                  "的|de5"
+                ],
+                "spoken": "ta1/chuan1/de5/shi4/qun2 zi5 , yi2/kan4/jiu4/zhi1 dao4/shi4/nv3/de5 .",
+                "de": "Sie trägt einen Rock, man sieht sofort, dass sie eine Frau ist.",
+                "why": "Auf diesem Bild trägt Mulan Soldatenkleidung."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-06",
+          "who": "bai",
+          "zh": "对。诗里说，她在军队里过了十二年，身边的伙伴都不知道她是女的。我觉得这一点最有意思。",
+          "words": [
+            "对|dui4",
+            "诗|shi1",
+            "里|li3",
+            "说|shuo1",
+            "她|ta1",
+            "在|zai4",
+            "军队|jun1 dui4",
+            "里|li3",
+            "过|guo4",
+            "了|le5",
+            "十|shi2",
+            "二|er4",
+            "年|nian2",
+            "身边|shen1 bian1",
+            "的|de5",
+            "伙伴|huo3 ban4",
+            "都|dou1",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "她|ta1",
+            "是|shi4",
+            "女|nv3",
+            "的|de5",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "一|yi1",
+            "点|dian3",
+            "最|zui4",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "dui4 . shi1/li3/shuo1 , ta1/zai4/jun1 dui4/li3/guo4/le5/shi2/er4/nian2 , shen1 bian1/de5/huo3 ban4/dou1/bu4/zhi1 dao4/ta1/shi4/nv3/de5 . wo3/jue2 de5/zhe4/yi1/dian3/zui4/you3 yi4 si5 .",
+          "de": "Genau. Im Gedicht heißt es, sie war zwölf Jahre in der Armee, und ihre Gefährten wussten nicht, dass sie eine Frau war. Das finde ich am spannendsten.",
+          "lit": "Richtig. Im Gedicht steht, sie hat zwölf Jahre in der Armee verbracht, die Gefährten an ihrer Seite wussten alle nicht, dass sie weiblich ist. Ich finde diesen Punkt am interessantesten."
+        },
+        {
+          "id": "h6-cv34-07",
+          "who": "lena",
+          "zh": "那这张呢？她穿着自己的裙子，坐在镜子前面。",
+          "words": [
+            "那|na4",
+            "这|zhe4",
+            "张|zhang1",
+            "呢|ne5",
+            "她|ta1",
+            "穿|chuan1",
+            "着|zhe5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "裙子|qun2 zi5",
+            "坐|zuo4",
+            "在|zai4",
+            "镜子|jing4 zi5",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "na4/zhe4/zhang1/ne5 ? ta1/chuan1/zhe5/zi4 ji3/de5/qun2 zi5 , zuo4/zai4/jing4 zi5/qian2 mian5 .",
+          "de": "Und dieses hier? Sie trägt ihr eigenes Kleid und sitzt vor dem Spiegel.",
+          "lit": "Und dieses? Sie trägt ihren eigenen Rock und sitzt vor dem Spiegel.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那这张呢？她骑着马，跟着军队出发了。",
+                "words": [
+                  "那|na4",
+                  "这|zhe4",
+                  "张|zhang1",
+                  "呢|ne5",
+                  "她|ta1",
+                  "骑|qi2",
+                  "着|zhe5",
+                  "马|ma3",
+                  "跟|gen1",
+                  "着|zhe5",
+                  "军队|jun1 dui4",
+                  "出发|chu1 fa1",
+                  "了|le5"
+                ],
+                "spoken": "na4/zhe4/zhang1/ne5 ? ta1/qi2/zhe5/ma3 , gen1/zhe5/jun1 dui4/chu1 fa1/le5 .",
+                "de": "Und dieses? Sie reitet mit der Armee los.",
+                "why": "Auf dem zweiten Bild sitzt Mulan vor dem Spiegel."
+              },
+              {
+                "zh": "那这张呢？她的爸爸在给她写信。",
+                "words": [
+                  "那|na4",
+                  "这|zhe4",
+                  "张|zhang1",
+                  "呢|ne5",
+                  "她|ta1",
+                  "的|de5",
+                  "爸爸|ba4 ba5",
+                  "在|zai4",
+                  "给|gei3",
+                  "她|ta1",
+                  "写|xie3",
+                  "信|xin4"
+                ],
+                "spoken": "na4/zhe4/zhang1/ne5 ? ta1/de5/ba4 ba5/zai4/gei3/ta1/xie3/xin4 .",
+                "de": "Und dieses? Ihr Vater schreibt ihr einen Brief.",
+                "why": "Das zweite Bild zeigt Mulan selbst zu Hause."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-08",
+          "who": "bai",
+          "zh": "这是她回家以后。诗的结尾写她对着镜子打扮，又变回了自己。我画的就是这个时候。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "她|ta1",
+            "回|hui2",
+            "家|jia1",
+            "以后|yi3 hou4",
+            "诗|shi1",
+            "的|de5",
+            "结尾|jie2 wei3",
+            "写|xie3",
+            "她|ta1",
+            "对|dui4",
+            "着|zhe5",
+            "镜子|jing4 zi5",
+            "打扮|da3 ban5",
+            "又|you4",
+            "变|bian4",
+            "回|hui2",
+            "了|le5",
+            "自己|zi4 ji3",
+            "我|wo3",
+            "画|hua4",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "这个|zhe4 ge5",
+            "时候|shi2 hou5"
+          ],
+          "spoken": "zhe4/shi4/ta1/hui2/jia1/yi3 hou4 . shi1/de5/jie2 wei2/xie3/ta1/dui4/zhe5/jing4 zi5/da3 ban5 , you4/bian4/hui2/le5/zi4 ji3 . wo3/hua4/de5/jiu4 shi4/zhe4 ge5/shi2 hou5 .",
+          "de": "Das ist nach ihrer Heimkehr. Am Ende des Gedichts macht sie sich vor dem Spiegel zurecht und wird wieder sie selbst. Genau diesen Moment habe ich gemalt.",
+          "lit": "Das ist, nachdem sie nach Hause gekommen ist. Das Ende des Gedichts schreibt, wie sie sich vor dem Spiegel zurechtmacht und wieder zu sich selbst wird. Was ich gemalt habe, ist genau dieser Moment."
+        },
+        {
+          "id": "h6-cv34-09",
+          "who": "lena",
+          "zh": "这张我很喜欢。可是画上只有她一个人，孩子们会不会觉得没意思？",
+          "words": [
+            "这|zhe4",
+            "张|zhang1",
+            "我|wo3",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "可是|ke3 shi4",
+            "画|hua4",
+            "上|shang4",
+            "只有|zhi3 you3",
+            "她|ta1",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "觉得|jue2 de5",
+            "没意思|mei2 yi4 si5"
+          ],
+          "spoken": "zhe4/zhang1/wo2/hen2/xi3 huan5 . ke3 shi4/hua4/shang4/zhi2 you3/ta1/yi2/ge5/ren2 , hai2 zi5/men5/hui4/bu5/hui4/jue2 de5/mei2 yi4 si5 ?",
+          "de": "Das mag ich sehr. Aber auf dem Bild ist nur sie allein. Ob die Kinder das langweilig finden?",
+          "lit": "Dieses mag ich sehr. Aber auf dem Bild gibt es nur sie, eine Person, werden die Kinder es langweilig finden oder nicht?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这张不好，她怎么不穿军人的衣服？",
+                "words": [
+                  "这|zhe4",
+                  "张|zhang1",
+                  "不|bu4",
+                  "好|hao3",
+                  "她|ta1",
+                  "怎么|zen3 me5",
+                  "不|bu4",
+                  "穿|chuan1",
+                  "军人|jun1 ren2",
+                  "的|de5",
+                  "衣服|yi1 fu5"
+                ],
+                "spoken": "zhe4/zhang1/bu4/hao3 , ta1/zen3 me5/bu4/chuan1/jun1 ren2/de5/yi1 fu5 ?",
+                "de": "Das ist nicht gut, warum trägt sie keine Soldatenkleidung?",
+                "why": "Lena gefällt das Bild; sie fragt nur, ob es Kindern reicht."
+              },
+              {
+                "zh": "这张很好，可是镜子画得太小了。",
+                "words": [
+                  "这|zhe4",
+                  "张|zhang1",
+                  "很|hen3",
+                  "好|hao3",
+                  "可是|ke3 shi4",
+                  "镜子|jing4 zi5",
+                  "画|hua4",
+                  "得|de5",
+                  "太|tai4",
+                  "小|xiao3",
+                  "了|le5"
+                ],
+                "spoken": "zhe4/zhang1/hen2/hao3 , ke3 shi4/jing4 zi5/hua4/de5/tai4/xiao3/le5 .",
+                "de": "Das ist gut, aber der Spiegel ist zu klein gemalt.",
+                "why": "Lena macht sich Sorgen, dass auf dem Bild zu wenig los ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-10",
+          "who": "bai",
+          "zh": "所以我才画了两张。德国的孩子想看什么，你比我清楚。我是画画的，不是写书的。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "才|cai2",
+            "画|hua4",
+            "了|le5",
+            "两|liang3",
+            "张|zhang1",
+            "德国|de2 guo2",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "想|xiang3",
+            "看|kan4",
+            "什么|shen2 me5",
+            "你|ni3",
+            "比|bi3",
+            "我|wo3",
+            "清楚|qing1 chu5",
+            "我|wo3",
+            "是|shi4",
+            "画|hua4",
+            "画|hua4",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "写|xie3",
+            "书|shu1",
+            "的|de5"
+          ],
+          "spoken": "suo2 yi2/wo3/cai2/hua4/le5/liang3/zhang1 . de2 guo2/de5/hai2 zi5/xiang3/kan4/shen2 me5 , ni2/bi2/wo3/qing1 chu5 . wo3/shi4/hua4/hua4/de5 , bu2/shi4/xie3/shu1/de5 .",
+          "de": "Darum habe ich ja zwei gemalt. Was deutsche Kinder sehen wollen, weißt du besser als ich. Ich male, ich schreibe keine Bücher.",
+          "lit": "Deshalb habe ich erst zwei gemalt. Was die deutschen Kinder sehen wollen, weißt du klarer als ich. Ich bin einer, der malt, nicht einer, der Bücher schreibt."
+        },
+        {
+          "id": "h6-cv34-11",
+          "who": "lena",
+          "zh": "江主任说过，书里要有中国的英雄，也要有普通的生活。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "说|shuo1",
+            "过|guo5",
+            "书|shu1",
+            "里|li3",
+            "要|yao4",
+            "有|you3",
+            "中国|zhong1 guo2",
+            "的|de5",
+            "英雄|ying1 xiong2",
+            "也|ye3",
+            "要|yao4",
+            "有|you3",
+            "普通|pu3 tong1",
+            "的|de5",
+            "生活|sheng1 huo2"
+          ],
+          "spoken": "jiang1/zhu3 ren4/shuo1/guo5 , shu1/li5/yao4/you3/zhong1 guo2/de5/ying1 xiong2 , ye3/yao4/you2/pu3 tong1/de5/sheng1 huo2 .",
+          "de": "Frau Jiang hat gesagt, im Buch soll es chinesische Helden geben und auch das gewöhnliche Leben.",
+          "lit": "Direktorin Jiang hat gesagt, im Buch muss es Chinas Helden geben und auch gewöhnliches Leben.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "江主任说过，书里不能有英雄。",
+                "words": [
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "说|shuo1",
+                  "过|guo5",
+                  "书|shu1",
+                  "里|li3",
+                  "不|bu4",
+                  "能|neng2",
+                  "有|you3",
+                  "英雄|ying1 xiong2"
+                ],
+                "spoken": "jiang1/zhu3 ren4/shuo1/guo5 , shu1/li5/bu4/neng2/you3/ying1 xiong2 .",
+                "de": "Frau Jiang hat gesagt, im Buch darf es keine Helden geben.",
+                "why": "Band 2 erzählt gerade Heldengeschichten."
+              },
+              {
+                "zh": "江主任说过，书里只要画就够了。",
+                "words": [
+                  "江|jiang1",
+                  "主任|zhu3 ren4",
+                  "说|shuo1",
+                  "过|guo5",
+                  "书|shu1",
+                  "里|li3",
+                  "只要|zhi3 yao4",
+                  "画|hua4",
+                  "就|jiu4",
+                  "够|gou4",
+                  "了|le5"
+                ],
+                "spoken": "jiang1/zhu3 ren4/shuo1/guo5 , shu1/li5/zhi3 yao4/hua4/jiu4/gou4/le5 .",
+                "de": "Frau Jiang hat gesagt, im Buch reichen Bilder.",
+                "why": "Im Buch stehen Texte und Bilder."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-12",
+          "who": "bai",
+          "zh": "江主任说得对。那你选哪一张？我听你的。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "那|na4",
+            "你|ni3",
+            "选|xuan3",
+            "哪|na3",
+            "一|yi1",
+            "张|zhang1",
+            "我|wo3",
+            "听|ting1",
+            "你|ni3",
+            "的|de5"
+          ],
+          "spoken": "jiang1/zhu3 ren4/shuo1/de5/dui4 . na4/ni2/xuan2/na3/yi4/zhang1 ? wo3/ting1/ni3/de5 .",
+          "de": "Frau Jiang hat recht. Also, welches nimmst du? Ich richte mich nach dir.",
+          "lit": "Direktorin Jiang sagt es richtig. Welches wählst du dann? Ich höre auf dich."
+        },
+        {
+          "id": "h6-cv34-13",
+          "who": "lena",
+          "zh": "我两张都要。",
+          "words": [
+            "我|wo3",
+            "两|liang3",
+            "张|zhang1",
+            "都|dou1",
+            "要|yao4"
+          ],
+          "spoken": "wo2/liang3/zhang1/dou1/yao4 .",
+          "de": "Ich nehme beide.",
+          "lit": "Ich will beide.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我只要穿军人衣服的那张。",
+                "words": [
+                  "我|wo3",
+                  "只要|zhi3 yao4",
+                  "穿|chuan1",
+                  "军人|jun1 ren2",
+                  "衣服|yi1 fu5",
+                  "的|de5",
+                  "那|na4",
+                  "张|zhang1"
+                ],
+                "spoken": "wo2/zhi3 yao4/chuan1/jun1 ren2/yi1 fu5/de5/na4/zhang1 .",
+                "de": "Ich nehme nur das in Soldatenkleidung.",
+                "why": "Lena will gerade beides zeigen: Heldin und gewöhnliches Leben."
+              },
+              {
+                "zh": "我两张都不要，您再画一张吧。",
+                "words": [
+                  "我|wo3",
+                  "两|liang3",
+                  "张|zhang1",
+                  "都|dou1",
+                  "不要|bu2 yao4",
+                  "您|nin2",
+                  "再|zai4",
+                  "画|hua4",
+                  "一|yi1",
+                  "张|zhang1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo2/liang3/zhang1/dou1/bu2 yao4 , nin2/zai4/hua4/yi4/zhang1/ba5 .",
+                "de": "Ich nehme keins, malen Sie bitte noch eins.",
+                "why": "Lena gefallen beide Bilder."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-14",
+          "who": "bai",
+          "zh": "两张都要？一章里放得下吗？一章一共才十几页。",
+          "words": [
+            "两|liang3",
+            "张|zhang1",
+            "都|dou1",
+            "要|yao4",
+            "一|yi1",
+            "章|zhang1",
+            "里|li3",
+            "放|fang4",
+            "得|de5",
+            "下|xia4",
+            "吗|ma5",
+            "一|yi1",
+            "章|zhang1",
+            "一共|yi2 gong4",
+            "才|cai2",
+            "十|shi2",
+            "几|ji3",
+            "页|ye4"
+          ],
+          "spoken": "liang3/zhang1/dou1/yao4 ? yi4/zhang1/li3/fang4/de5/xia4/ma5 ? yi4/zhang1/yi2 gong4/cai2/shi2/ji3/ye4 .",
+          "de": "Beide? Passen die denn in ein Kapitel? Ein Kapitel hat doch nur gut zehn Seiten.",
+          "lit": "Beide wollen? Passen sie in ein Kapitel hinein? Ein Kapitel hat insgesamt nur etwas über zehn Seiten."
+        },
+        {
+          "id": "h6-cv34-15",
+          "who": "lena",
+          "zh": "放得下。开头放她在军队里的这张，结尾放她照镜子的这张。",
+          "words": [
+            "放|fang4",
+            "得|de5",
+            "下|xia4",
+            "开头|kai1 tou2",
+            "放|fang4",
+            "她|ta1",
+            "在|zai4",
+            "军队|jun1 dui4",
+            "里|li3",
+            "的|de5",
+            "这|zhe4",
+            "张|zhang1",
+            "结尾|jie2 wei3",
+            "放|fang4",
+            "她|ta1",
+            "照|zhao4",
+            "镜子|jing4 zi5",
+            "的|de5",
+            "这|zhe4",
+            "张|zhang1"
+          ],
+          "spoken": "fang4/de5/xia4 . kai1 tou2/fang4/ta1/zai4/jun1 dui4/li3/de5/zhe4/zhang1 , jie2 wei3/fang4/ta1/zhao4/jing4 zi5/de5/zhe4/zhang1 .",
+          "de": "Ja. An den Anfang kommt das Bild aus der Armee, ans Ende das Bild vor dem Spiegel.",
+          "lit": "Sie passen hinein. Am Anfang tue ich dieses, auf dem sie in der Armee ist, am Ende dieses, auf dem sie in den Spiegel schaut.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "放得下。两张都放在第一页。",
+                "words": [
+                  "放|fang4",
+                  "得|de5",
+                  "下|xia4",
+                  "两|liang3",
+                  "张|zhang1",
+                  "都|dou1",
+                  "放|fang4",
+                  "在|zai4",
+                  "第|di4",
+                  "一|yi1",
+                  "页|ye4"
+                ],
+                "spoken": "fang4/de5/xia4 . liang3/zhang1/dou1/fang4/zai4/di4/yi1/ye4 .",
+                "de": "Ja. Beide kommen auf die erste Seite.",
+                "why": "Lena verteilt die Bilder auf Anfang und Ende des Kapitels."
+              },
+              {
+                "zh": "放不下，所以我们放到第二卷里。",
+                "words": [
+                  "放|fang4",
+                  "不|bu4",
+                  "下|xia4",
+                  "所以|suo3 yi3",
+                  "我们|wo3 men5",
+                  "放|fang4",
+                  "到|dao4",
+                  "第|di4",
+                  "二|er4",
+                  "卷|juan4",
+                  "里|li3"
+                ],
+                "spoken": "fang4/bu2/xia4 , suo2 yi2/wo3 men5/fang4/dao4/di4/er4/juan4/li3 .",
+                "de": "Nein, darum nehmen wir sie in Band 2.",
+                "why": "Das Mulan-Kapitel ist schon in Band 2; beide Bilder passen hinein."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-16",
+          "who": "bai",
+          "zh": "好主意。孩子们先看到一个士兵，最后才看到她是谁。最后一页一定会让他们很意外。",
+          "words": [
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "先|xian1",
+            "看|kan4",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "士兵|shi4 bing1",
+            "最后|zui4 hou4",
+            "才|cai2",
+            "看|kan4",
+            "到|dao4",
+            "她|ta1",
+            "是|shi4",
+            "谁|shei2",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "页|ye4",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "让|rang4",
+            "他们|ta1 men5",
+            "很|hen3",
+            "意外|yi4 wai4"
+          ],
+          "spoken": "hao2/zhu3 yi5 . hai2 zi5/men5/xian1/kan4/dao4/yi2/ge5/shi4 bing1 , zui4 hou4/cai2/kan4/dao4/ta1/shi4/shei2 . zui4 hou4/yi2/ye4/yi2 ding4/hui4/rang4/ta1 men5/hen3/yi4 wai4 .",
+          "de": "Gute Idee. Die Kinder sehen zuerst einen Soldaten und erst am Ende, wer sie ist. Die letzte Seite wird sie bestimmt überraschen.",
+          "lit": "Gute Idee. Die Kinder sehen zuerst einen Soldaten, erst am Ende sehen sie, wer sie ist. Die letzte Seite wird sie bestimmt sehr überraschen."
+        },
+        {
+          "id": "h6-cv34-17",
+          "who": "lena",
+          "zh": "对，就像诗里的那些伙伴一样，过了十二年才知道。",
+          "words": [
+            "对|dui4",
+            "就|jiu4",
+            "像|xiang4",
+            "诗|shi1",
+            "里|li3",
+            "的|de5",
+            "那些|na4 xie1",
+            "伙伴|huo3 ban4",
+            "一样|yi2 yang4",
+            "过|guo4",
+            "了|le5",
+            "十|shi2",
+            "二|er4",
+            "年|nian2",
+            "才|cai2",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "dui4 , jiu4/xiang4/shi1/li3/de5/na4 xie1/huo3 ban4/yi2 yang4 , guo4/le5/shi2/er4/nian2/cai2/zhi1 dao4 .",
+          "de": "Genau, wie die Gefährten im Gedicht, die es erst nach zwölf Jahren erfahren.",
+          "lit": "Richtig, eben wie jene Gefährten im Gedicht, die es erst nach zwölf Jahren wussten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，就像她的爸爸一样，一开门就知道了。",
+                "words": [
+                  "对|dui4",
+                  "就|jiu4",
+                  "像|xiang4",
+                  "她|ta1",
+                  "的|de5",
+                  "爸爸|ba4 ba5",
+                  "一样|yi2 yang4",
+                  "一|yi1",
+                  "开|kai1",
+                  "门|men2",
+                  "就|jiu4",
+                  "知道|zhi1 dao4",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , jiu4/xiang4/ta1/de5/ba4 ba5/yi2 yang4 , yi4/kai1/men2/jiu4/zhi1 dao4/le5 .",
+                "de": "Genau, wie ihr Vater, der es sofort weiß, als er die Tür öffnet.",
+                "why": "Im Gedicht staunen gerade die Gefährten erst am Ende."
+              },
+              {
+                "zh": "对，孩子们最好不要知道她是女的。",
+                "words": [
+                  "对|dui4",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "最好|zui4 hao3",
+                  "不要|bu2 yao4",
+                  "知道|zhi1 dao4",
+                  "她|ta1",
+                  "是|shi4",
+                  "女|nv3",
+                  "的|de5"
+                ],
+                "spoken": "dui4 , hai2 zi5/men5/zui4 hao3/bu2 yao4/zhi1 dao4/ta1/shi4/nv3/de5 .",
+                "de": "Genau, die Kinder sollten lieber nicht erfahren, dass sie eine Frau ist.",
+                "why": "Das Bild am Ende zeigt es gerade."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-18",
+          "who": "bai",
+          "zh": "不过军队这张，我还要改一改。她接到命令的时候，脸要更严肃一些。眼睛里也要有一点儿难过。",
+          "words": [
+            "不过|bu2 guo4",
+            "军队|jun1 dui4",
+            "这|zhe4",
+            "张|zhang1",
+            "我|wo3",
+            "还|hai2",
+            "要|yao4",
+            "改|gai3",
+            "一|yi1",
+            "改|gai3",
+            "她|ta1",
+            "接|jie1",
+            "到|dao4",
+            "命令|ming4 ling4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "脸|lian3",
+            "要|yao4",
+            "更|geng4",
+            "严肃|yan2 su4",
+            "一些|yi4 xie1",
+            "眼睛|yan3 jing5",
+            "里|li3",
+            "也|ye3",
+            "要|yao4",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "难过|nan2 guo4"
+          ],
+          "spoken": "bu2 guo4/jun1 dui4/zhe4/zhang1 , wo3/hai2/yao4/gai3/yi4/gai3 . ta1/jie1/dao4/ming4 ling4/de5/shi2 hou5 , lian3/yao4/geng4/yan2 su4/yi4 xie1 . yan3 jing5/li2/ye3/yao4/you3/yi4 dian3 r5/nan2 guo4 .",
+          "de": "Das Bild aus der Armee will ich aber noch ändern. Als sie den Befehl bekommt, soll ihr Gesicht ernster sein. Und in ihren Augen soll ein wenig Traurigkeit liegen.",
+          "lit": "Aber dieses aus der Armee will ich noch ein wenig ändern. Wenn sie den Befehl bekommt, muss das Gesicht etwas ernster sein. In den Augen soll auch ein bisschen Traurigkeit sein."
+        },
+        {
+          "id": "h6-cv34-19",
+          "who": "lena",
+          "zh": "为什么要改呢？我觉得现在就很好。",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "要|yao4",
+            "改|gai3",
+            "呢|ne5",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "wei4 shen2 me5/yao4/gai3/ne5 ? wo3/jue2 de5/xian4 zai4/jiu4/hen2/hao3 .",
+          "de": "Warum ändern? Ich finde es jetzt schon sehr gut.",
+          "lit": "Warum muss man es ändern? Ich finde, jetzt ist es schon sehr gut.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "为什么要改呢？您把她画得太严肃了。",
+                "words": [
+                  "为什么|wei4 shen2 me5",
+                  "要|yao4",
+                  "改|gai3",
+                  "呢|ne5",
+                  "您|nin2",
+                  "把|ba3",
+                  "她|ta1",
+                  "画|hua4",
+                  "得|de5",
+                  "太|tai4",
+                  "严肃|yan2 su4",
+                  "了|le5"
+                ],
+                "spoken": "wei4 shen2 me5/yao4/gai3/ne5 ? nin2/ba3/ta1/hua4/de5/tai4/yan2 su4/le5 .",
+                "de": "Warum ändern? Sie haben sie viel zu ernst gemalt.",
+                "why": "Herr Bai will sie gerade ernster malen."
+              },
+              {
+                "zh": "好，那您把马也画进去吧。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "您|nin2",
+                  "把|ba3",
+                  "马|ma3",
+                  "也|ye3",
+                  "画|hua4",
+                  "进去|jin4 qu4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , na4/nin2/ba2/ma2/ye3/hua4/jin4 qu5/ba5 .",
+                "de": "Gut, dann malen Sie auch noch ein Pferd dazu.",
+                "why": "Lena versteht noch nicht, warum er das Gesicht ändern will."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-20",
+          "who": "bai",
+          "zh": "她不想去军队，可是她服从了命令，替年纪大的爸爸去了。这个心情要画出来。这是最难画的。",
+          "words": [
+            "她|ta1",
+            "不|bu4",
+            "想|xiang3",
+            "去|qu4",
+            "军队|jun1 dui4",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "服从|fu2 cong2",
+            "了|le5",
+            "命令|ming4 ling4",
+            "替|ti4",
+            "年纪|nian2 ji4",
+            "大|da4",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "去|qu4",
+            "了|le5",
+            "这个|zhe4 ge5",
+            "心情|xin1 qing2",
+            "要|yao4",
+            "画|hua4",
+            "出来|chu1 lai2",
+            "这|zhe4",
+            "是|shi4",
+            "最|zui4",
+            "难|nan2",
+            "画|hua4",
+            "的|de5"
+          ],
+          "spoken": "ta1/bu4/xiang3/qu4/jun1 dui4 , ke3 shi4/ta1/fu2 cong2/le5/ming4 ling4 , ti4/nian2 ji4/da4/de5/ba4 ba5/qu4/le5 . zhe4 ge5/xin1 qing2/yao4/hua4/chu1 lai5 . zhe4/shi4/zui4/nan2/hua4/de5 .",
+          "de": "Sie will nicht in die Armee, aber sie gehorcht dem Befehl und geht für ihren alten Vater. Dieses Gefühl muss man sehen. Das ist am schwersten zu malen.",
+          "lit": "Sie will nicht in die Armee gehen, aber sie hat dem Befehl gehorcht und ist anstelle des alten Vaters gegangen. Diese Stimmung muss herausgemalt werden. Das ist das am schwierigsten zu Malende."
+        },
+        {
+          "id": "h6-cv34-21",
+          "who": "lena",
+          "zh": "我明白了。她不是喜欢军队，是为了家里的人。",
+          "words": [
+            "我|wo3",
+            "明白|ming2 bai5",
+            "了|le5",
+            "她|ta1",
+            "不|bu4",
+            "是|shi4",
+            "喜欢|xi3 huan5",
+            "军队|jun1 dui4",
+            "是|shi4",
+            "为了|wei4 le5",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "wo3/ming2 bai5/le5 . ta1/bu2/shi4/xi3 huan5/jun1 dui4 , shi4/wei4 le5/jia1/li5/de5/ren2 .",
+          "de": "Verstehe. Sie geht nicht aus Freude an der Armee, sondern für ihre Familie.",
+          "lit": "Ich habe verstanden. Es ist nicht so, dass sie die Armee mag, es ist für die Leute zu Hause.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我明白了。她从小就想当将军。",
+                "words": [
+                  "我|wo3",
+                  "明白|ming2 bai5",
+                  "了|le5",
+                  "她|ta1",
+                  "从小|cong2 xiao3",
+                  "就|jiu4",
+                  "想|xiang3",
+                  "当|dang1",
+                  "将军|jiang1 jun1"
+                ],
+                "spoken": "wo3/ming2 bai5/le5 . ta1/cong2 xiao3/jiu4/xiang3/dang1/jiang1 jun1 .",
+                "de": "Verstehe. Sie wollte schon als Kind General werden.",
+                "why": "Herr Bai sagt gerade, dass sie nicht kämpfen will."
+              },
+              {
+                "zh": "我明白了。她是被军队抓走的。",
+                "words": [
+                  "我|wo3",
+                  "明白|ming2 bai5",
+                  "了|le5",
+                  "她|ta1",
+                  "是|shi4",
+                  "被|bei4",
+                  "军队|jun1 dui4",
+                  "抓|zhua1",
+                  "走|zou3",
+                  "的|de5"
+                ],
+                "spoken": "wo3/ming2 bai5/le5 . ta1/shi4/bei4/jun1 dui4/zhua1/zou3/de5 .",
+                "de": "Verstehe. Die Armee hat sie verschleppt.",
+                "why": "Mulan geht freiwillig für ihren Vater."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-22",
+          "who": "bai",
+          "zh": "对。真正的英雄，心里想的都是别人。我爸爸以前也常常这么说。",
+          "words": [
+            "对|dui4",
+            "真正|zhen1 zheng4",
+            "的|de5",
+            "英雄|ying1 xiong2",
+            "心里|xin1 li3",
+            "想|xiang3",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "别人|bie2 ren2",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "以前|yi3 qian2",
+            "也|ye3",
+            "常常|chang2 chang2",
+            "这么|zhe4 me5",
+            "说|shuo1"
+          ],
+          "spoken": "dui4 . zhen1 zheng4/de5/ying1 xiong2 , xin1 li2/xiang3/de5/dou1/shi4/bie2 ren2 . wo3/ba4 ba5/yi3 qian2/ye3/chang2 chang2/zhe4 me5/shuo1 .",
+          "de": "Genau. Ein echter Held denkt im Herzen an die anderen. Das hat mein Vater früher auch oft gesagt.",
+          "lit": "Richtig. Was ein wirklicher Held im Herzen denkt, sind immer die anderen. Mein Papa hat das früher auch oft so gesagt."
+        },
+        {
+          "id": "h6-cv34-23",
+          "who": "lena",
+          "zh": "我能把您说的写进书里吗？",
+          "words": [
+            "我|wo3",
+            "能|neng2",
+            "把|ba3",
+            "您|nin2",
+            "说|shuo1",
+            "的|de5",
+            "写|xie3",
+            "进|jin4",
+            "书|shu1",
+            "里|li3",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/neng2/ba3/nin2/shuo1/de5/xie3/jin4/shu1/li5/ma5 ?",
+          "de": "Darf ich das, was Sie gesagt haben, ins Buch schreiben?",
+          "lit": "Kann ich das, was Sie gesagt haben, ins Buch hineinschreiben?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我能把这两张画带回家吗？",
+                "words": [
+                  "我|wo3",
+                  "能|neng2",
+                  "把|ba3",
+                  "这|zhe4",
+                  "两|liang3",
+                  "张|zhang1",
+                  "画|hua4",
+                  "带|dai4",
+                  "回|hui2",
+                  "家|jia1",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/neng2/ba3/zhe4/liang3/zhang1/hua4/dai4/hui2/jia1/ma5 ?",
+                "de": "Darf ich die beiden Bilder mit nach Hause nehmen?",
+                "why": "Lena möchte Herrn Bais Gedanken über Helden ins Buch nehmen."
+              },
+              {
+                "zh": "我能请您也画一个将军吗？",
+                "words": [
+                  "我|wo3",
+                  "能|neng2",
+                  "请|qing3",
+                  "您|nin2",
+                  "也|ye3",
+                  "画|hua4",
+                  "一|yi1",
+                  "个|ge4",
+                  "将军|jiang1 jun1",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/neng2/qing3/nin2/ye3/hua4/yi2/ge5/jiang1 jun1/ma5 ?",
+                "de": "Kann ich Sie bitten, auch einen General zu malen?",
+                "why": "Lena antwortet auf Herrn Bais Satz über Helden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-24",
+          "who": "bai",
+          "zh": "写吧。不过要写得简单一些，八岁的孩子也要看得懂。你写好了，先给我看看。",
+          "words": [
+            "写|xie3",
+            "吧|ba5",
+            "不过|bu2 guo4",
+            "要|yao4",
+            "写|xie3",
+            "得|de5",
+            "简单|jian3 dan1",
+            "一些|yi4 xie1",
+            "八|ba1",
+            "岁|sui4",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "也|ye3",
+            "要|yao4",
+            "看|kan4",
+            "得|de5",
+            "懂|dong3",
+            "你|ni3",
+            "写|xie3",
+            "好|hao3",
+            "了|le5",
+            "先|xian1",
+            "给|gei3",
+            "我|wo3",
+            "看看|kan4 kan5"
+          ],
+          "spoken": "xie3/ba5 . bu2 guo4/yao4/xie3/de5/jian3 dan1/yi4 xie1 , ba1/sui4/de5/hai2 zi5/ye3/yao4/kan4/de5/dong3 . ni2/xie2/hao3/le5 , xian1/gei2/wo3/kan4 kan5 .",
+          "de": "Schreib es. Aber einfach, auch Achtjährige sollen es verstehen. Wenn du fertig bist, zeig es mir zuerst.",
+          "lit": "Schreib. Aber man muss es etwas einfacher schreiben, auch achtjährige Kinder müssen es verstehen können. Wenn du es fertig geschrieben hast, zeig es mir zuerst."
+        },
+        {
+          "id": "h6-cv34-25",
+          "who": "lena",
+          "zh": "没问题，我回去就写。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "回去|hui2 qu4",
+            "就|jiu4",
+            "写|xie3"
+          ],
+          "spoken": "mei2/wen4 ti2 , wo3/hui2 qu5/jiu4/xie3 .",
+          "de": "Kein Problem, ich schreibe es gleich, wenn ich zurück bin.",
+          "lit": "Kein Problem, ich gehe zurück und schreibe sofort.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没问题，我明年再写。",
+                "words": [
+                  "没|mei2",
+                  "问题|wen4 ti2",
+                  "我|wo3",
+                  "明年|ming2 nian2",
+                  "再|zai4",
+                  "写|xie3"
+                ],
+                "spoken": "mei2/wen4 ti2 , wo3/ming2 nian2/zai4/xie3 .",
+                "de": "Kein Problem, ich schreibe es nächstes Jahr.",
+                "why": "Die ersten Kapitel müssen bis Ende Januar nach Hamburg."
+              },
+              {
+                "zh": "那您自己写吧，我不会。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "自己|zi4 ji3",
+                  "写|xie3",
+                  "吧|ba5",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4"
+                ],
+                "spoken": "na4/nin2/zi4 ji2/xie3/ba5 , wo3/bu2/hui4 .",
+                "de": "Dann schreiben Sie es lieber selbst, ich kann das nicht.",
+                "why": "Lena schreibt die Texte des Buchs."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv34-26",
+          "who": "bai",
+          "zh": "好。我先去洗笔，你喝杯茶再走。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "先|xian1",
+            "去|qu4",
+            "洗|xi3",
+            "笔|bi3",
+            "你|ni3",
+            "喝|he1",
+            "杯|bei1",
+            "茶|cha2",
+            "再|zai4",
+            "走|zou3"
+          ],
+          "spoken": "hao3 . wo3/xian1/qu4/xi2/bi3 , ni3/he1/bei1/cha2/zai4/zou3 .",
+          "de": "Gut. Ich wasche erst die Pinsel aus, trink du noch eine Tasse Tee, bevor du gehst.",
+          "lit": "Gut. Ich gehe zuerst die Pinsel waschen, du trinkst eine Tasse Tee und gehst dann."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h6-cv34-04",
+          "q": {
+            "id": "h6-cv34-q1",
+            "zh": "第一张画上的木兰是什么样子？",
+            "words": [
+              "第|di4",
+              "一|yi1",
+              "张|zhang1",
+              "画|hua4",
+              "上|shang4",
+              "的|de5",
+              "木兰|mu4 lan2",
+              "是|shi4",
+              "什么|shen2 me5",
+              "样子|yang4 zi5"
+            ],
+            "spoken": "di4/yi1/zhang1/hua4/shang4/de5/mu4 lan2/shi4/shen2 me5/yang4 zi5 ?",
+            "de": "Wie sieht Mulan auf dem ersten Bild aus?"
+          },
+          "options": [
+            {
+              "id": "h6-cv34-q1a",
+              "zh": "她穿着军人的衣服，跟别的士兵站在一起。",
+              "words": [
+                "她|ta1",
+                "穿|chuan1",
+                "着|zhe5",
+                "军人|jun1 ren2",
+                "的|de5",
+                "衣服|yi1 fu5",
+                "跟|gen1",
+                "别的|bie2 de5",
+                "士兵|shi4 bing1",
+                "站|zhan4",
+                "在|zai4",
+                "一起|yi4 qi3"
+              ],
+              "spoken": "ta1/chuan1/zhe5/jun1 ren2/de5/yi1 fu5 , gen1/bie2 de5/shi4 bing1/zhan4/zai4/yi4 qi3 .",
+              "de": "Sie trägt Soldatenkleidung und steht zwischen den anderen Soldaten."
+            },
+            {
+              "id": "h6-cv34-q1b",
+              "zh": "她穿着裙子，坐在镜子前面。",
+              "words": [
+                "她|ta1",
+                "穿|chuan1",
+                "着|zhe5",
+                "裙子|qun2 zi5",
+                "坐|zuo4",
+                "在|zai4",
+                "镜子|jing4 zi5",
+                "前面|qian2 mian4"
+              ],
+              "spoken": "ta1/chuan1/zhe5/qun2 zi5 , zuo4/zai4/jing4 zi5/qian2 mian5 .",
+              "de": "Sie trägt einen Rock und sitzt vor dem Spiegel."
+            },
+            {
+              "id": "h6-cv34-q1c",
+              "zh": "她骑着马走在路上。",
+              "words": [
+                "她|ta1",
+                "骑|qi2",
+                "着|zhe5",
+                "马|ma3",
+                "走|zou3",
+                "在|zai4",
+                "路上|lu4 shang5"
+              ],
+              "spoken": "ta1/qi2/zhe5/ma2/zou3/zai4/lu4 shang5 .",
+              "de": "Sie reitet auf einem Pferd die Straße entlang."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv34-06"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv34-07",
+          "at": "h6-cv34-08",
+          "q": {
+            "id": "h6-cv34-q2",
+            "zh": "第二张画画的是什么时候的木兰？",
+            "words": [
+              "第|di4",
+              "二|er4",
+              "张|zhang1",
+              "画|hua4",
+              "画|hua4",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "的|de5",
+              "木兰|mu4 lan2"
+            ],
+            "spoken": "di4/er4/zhang1/hua4/hua4/de5/shi4/shen2 me5/shi2 hou5/de5/mu4 lan2 ?",
+            "de": "Zu welcher Zeit zeigt das zweite Bild Mulan?"
+          },
+          "options": [
+            {
+              "id": "h6-cv34-q2a",
+              "zh": "她回家以后。",
+              "words": [
+                "她|ta1",
+                "回|hui2",
+                "家|jia1",
+                "以后|yi3 hou4"
+              ],
+              "spoken": "ta1/hui2/jia1/yi3 hou4 .",
+              "de": "Nach ihrer Heimkehr."
+            },
+            {
+              "id": "h6-cv34-q2b",
+              "zh": "她去军队以前。",
+              "words": [
+                "她|ta1",
+                "去|qu4",
+                "军队|jun1 dui4",
+                "以前|yi3 qian2"
+              ],
+              "spoken": "ta1/qu4/jun1 dui4/yi3 qian2 .",
+              "de": "Bevor sie zur Armee geht."
+            },
+            {
+              "id": "h6-cv34-q2c",
+              "zh": "她当了将军以后。",
+              "words": [
+                "她|ta1",
+                "当|dang1",
+                "了|le5",
+                "将军|jiang1 jun1",
+                "以后|yi3 hou4"
+              ],
+              "spoken": "ta1/dang1/le5/jiang1 jun1/yi3 hou4 .",
+              "de": "Nachdem sie General geworden ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wovor hat Lena beim zweiten Bild Sorge?",
+          "options": [
+            "Dass es Kindern zu langweilig ist, weil Mulan allein auf dem Bild ist.",
+            "Dass der Spiegel zu klein ist.",
+            "Dass das Kleid die falsche Farbe hat."
+          ],
+          "answer": 0,
+          "at": "h6-cv34-09"
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv34-20",
+          "gap": 7,
+          "wrong": [
+            "正规|zheng4 gui1",
+            "纪律|ji4 lv4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h6-cv34-13",
+          "q": {
+            "id": "h6-cv34-q3",
+            "zh": "丽娜选了哪一张？",
+            "words": [
+              "丽娜|li4 na4",
+              "选|xuan3",
+              "了|le5",
+              "哪|na3",
+              "一|yi1",
+              "张|zhang1"
+            ],
+            "spoken": "li4 na4/xuan3/le5/na3/yi4/zhang1 ?",
+            "de": "Welches Bild wählt Lena?"
+          },
+          "options": [
+            {
+              "id": "h6-cv34-q3a",
+              "zh": "两张都选了。",
+              "words": [
+                "两|liang3",
+                "张|zhang1",
+                "都|dou1",
+                "选|xuan3",
+                "了|le5"
+              ],
+              "spoken": "liang3/zhang1/dou1/xuan3/le5 .",
+              "de": "Beide."
+            },
+            {
+              "id": "h6-cv34-q3b",
+              "zh": "只选了穿军人衣服的那张。",
+              "words": [
+                "只|zhi3",
+                "选|xuan3",
+                "了|le5",
+                "穿|chuan1",
+                "军人|jun1 ren2",
+                "衣服|yi1 fu5",
+                "的|de5",
+                "那|na4",
+                "张|zhang1"
+              ],
+              "spoken": "zhi2/xuan3/le5/chuan1/jun1 ren2/yi1 fu5/de5/na4/zhang1 .",
+              "de": "Nur das in Soldatenkleidung."
+            },
+            {
+              "id": "h6-cv34-q3c",
+              "zh": "一张也没选。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "也|ye3",
+                "没|mei2",
+                "选|xuan3"
+              ],
+              "spoken": "yi4/zhang1/ye3/mei2/xuan3 .",
+              "de": "Keins."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie verteilt Lena die Bilder im Kapitel?",
+          "options": [
+            "Die Soldatin an den Anfang, Mulan vor dem Spiegel ans Ende.",
+            "Beide auf die erste Seite.",
+            "Das Spiegelbild an den Anfang, die Soldatin ans Ende."
+          ],
+          "answer": 0,
+          "at": "h6-cv34-15"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv34-10",
+            "h6-cv34-16",
+            "h6-cv34-23"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv34-18",
+          "at": "h6-cv34-20",
+          "q": {
+            "id": "h6-cv34-q4",
+            "zh": "白老师为什么还要改第一张画？",
+            "words": [
+              "白|bai2",
+              "老师|lao3 shi1",
+              "为什么|wei4 shen2 me5",
+              "还|hai2",
+              "要|yao4",
+              "改|gai3",
+              "第|di4",
+              "一|yi1",
+              "张|zhang1",
+              "画|hua4"
+            ],
+            "spoken": "bai2/lao3 shi1/wei4 shen2 me5/hai2/yao4/gai3/di4/yi1/zhang1/hua4 ?",
+            "de": "Warum will Herr Bai das erste Bild noch ändern?"
+          },
+          "options": [
+            {
+              "id": "h6-cv34-q4a",
+              "zh": "木兰不想去军队，可是为了爸爸服从了命令，这个心情要画出来。",
+              "words": [
+                "木兰|mu4 lan2",
+                "不|bu4",
+                "想|xiang3",
+                "去|qu4",
+                "军队|jun1 dui4",
+                "可是|ke3 shi4",
+                "为了|wei4 le5",
+                "爸爸|ba4 ba5",
+                "服从|fu2 cong2",
+                "了|le5",
+                "命令|ming4 ling4",
+                "这个|zhe4 ge5",
+                "心情|xin1 qing2",
+                "要|yao4",
+                "画|hua4",
+                "出来|chu1 lai2"
+              ],
+              "spoken": "mu4 lan2/bu4/xiang3/qu4/jun1 dui4 , ke3 shi4/wei4 le5/ba4 ba5/fu2 cong2/le5/ming4 ling4 , zhe4 ge5/xin1 qing2/yao4/hua4/chu1 lai5 .",
+              "de": "Mulan will nicht kämpfen, gehorcht aber für ihren Vater dem Befehl; das soll man sehen."
+            },
+            {
+              "id": "h6-cv34-q4b",
+              "zh": "画上没有马，也没有别的士兵。",
+              "words": [
+                "画|hua4",
+                "上|shang4",
+                "没有|mei2 you3",
+                "马|ma3",
+                "也|ye3",
+                "没有|mei2 you3",
+                "别的|bie2 de5",
+                "士兵|shi4 bing1"
+              ],
+              "spoken": "hua4/shang4/mei2 you2/ma3 , ye3/mei2 you3/bie2 de5/shi4 bing1 .",
+              "de": "Auf dem Bild gibt es kein Pferd und keine anderen Soldaten."
+            },
+            {
+              "id": "h6-cv34-q4c",
+              "zh": "丽娜觉得画得不好。",
+              "words": [
+                "丽娜|li4 na4",
+                "觉得|jue2 de5",
+                "画|hua4",
+                "得|de5",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "li4 na4/jue2 de5/hua4/de5/bu4/hao3 .",
+              "de": "Lena findet das Bild schlecht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist für Herrn Bai ein echter Held?",
+          "options": [
+            "Einer, der im Herzen an die anderen denkt.",
+            "Einer, der die meisten Feinde besiegt.",
+            "Einer, der General wird."
+          ],
+          "answer": 0,
+          "at": "h6-cv34-22"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "士兵|shi4 bing1",
+            "服从|fu2 cong2",
+            "命令|ming4 ling4",
+            "军队|jun1 dui4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

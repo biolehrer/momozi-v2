@@ -1061,6 +1061,34 @@
         "心情|xin1 qing2",
         "关心|guan1 xin1"
       ]
+    },
+    "天下|tian1 xia4": {
+      "wrong": [
+        "天气|tian1 qi4",
+        "下午|xia4 wu3",
+        "地下|di4 xia4"
+      ]
+    },
+    "王子|wang2 zi3": {
+      "wrong": [
+        "儿子|er2 zi5",
+        "孩子|hai2 zi5",
+        "客人|ke4 ren2"
+      ]
+    },
+    "军人|jun1 ren2": {
+      "wrong": [
+        "工人|gong1 ren2",
+        "客人|ke4 ren2",
+        "冠军|guan4 jun1"
+      ]
+    },
+    "民主|min2 zhu3": {
+      "wrong": [
+        "主人|zhu3 ren2",
+        "人民|ren2 min2",
+        "主意|zhu3 yi5"
+      ]
     }
   }
 }

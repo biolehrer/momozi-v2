@@ -47660,6 +47660,1490 @@
           "after": "h6-st33"
         }
       ]
+    },
+    {
+      "id": "h6-u34",
+      "title": "Helden und Legenden",
+      "icon": "banner",
+      "goal": "Du lernst, über alte Legenden, Kaiser, Krieg und Frieden zu sprechen, Streit sachlich zu lösen und mit 一番 gründliches Tun zu beschreiben.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h6-l163",
+          "title": "Band 2",
+          "goal": "Du kannst über Volkserzählungen, Helden, Könige, Minister und Beamte sprechen und Macht beschreiben.",
+          "scene": "Band 2 soll alte Legenden erzählen. Lena liest über Könige, Minister und Helden aus dem Volk.",
+          "kind": "neu",
+          "words": [
+            "民间|min2 jian1",
+            "英雄|ying1 xiong2",
+            "天下|tian1 xia4",
+            "国王|guo2 wang2",
+            "王子|wang2 zi3",
+            "大臣|da4 chen2",
+            "官|guan1",
+            "官员|guan1 yuan2",
+            "权力|quan2 li4",
+            "势力|shi4 li4"
+          ],
+          "extra": [
+            "屈原|qu1 yuan2",
+            "岳飞|yue4 fei1",
+            "宋朝|song4 chao2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l163-s01",
+            "h6-l163-s02",
+            "h6-l163-s03",
+            "h6-l163-s04",
+            "h6-l163-s05",
+            "h6-l163-s06",
+            "h6-l163-s11",
+            "h6-l163-s12",
+            "h6-l163-s13",
+            "h6-l163-s14",
+            "h6-l163-s15",
+            "h6-l163-s16",
+            "h6-l163-s21",
+            "h6-l163-s22",
+            "h6-l163-s23",
+            "h6-l163-s24",
+            "h6-l163-s25",
+            "h6-l163-s26",
+            "h6-l163-s31",
+            "h6-l163-s32",
+            "h6-l163-s33",
+            "h6-l163-s34",
+            "h6-l163-s35",
+            "h6-l163-s36",
+            "h6-l163-s41",
+            "h6-l163-s42",
+            "h6-l163-s43",
+            "h6-l163-s44",
+            "h6-l163-s45",
+            "h6-l163-s46",
+            "h6-l163-s47",
+            "h6-l163-s48"
+          ],
+          "practice": [
+            "h6-l163-s07",
+            "h6-l163-s08",
+            "h6-l163-s09",
+            "h6-l163-s17",
+            "h6-l163-s18",
+            "h6-l163-s19",
+            "h6-l163-s27",
+            "h6-l163-s28",
+            "h6-l163-s37",
+            "h6-l163-s38"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l163-b01",
+            "h6-l163-b02",
+            "h6-l163-b03",
+            "h6-l163-b04",
+            "h6-l163-b05",
+            "h6-l163-b06",
+            "h6-l163-b07",
+            "h6-l163-b08",
+            "h6-l163-b09",
+            "h6-l163-b10",
+            "h6-l163-b11",
+            "h6-l163-b12",
+            "h6-l163-b13",
+            "h6-l163-b14",
+            "h6-l163-b15",
+            "h6-l163-b16",
+            "h6-l163-b17",
+            "h6-l163-b18",
+            "h6-l163-b19",
+            "h6-l163-b20",
+            "h6-l163-b21",
+            "h6-l163-b22",
+            "h6-l163-b23",
+            "h6-l163-b24",
+            "h6-l163-b25",
+            "h6-l163-b26",
+            "h6-l163-b27",
+            "h6-l163-b28"
+          ],
+          "write": [
+            "大臣|da4 chen2"
+          ],
+          "drills": [
+            {
+              "s": "h6-l163-s13",
+              "gap": 2,
+              "wrong": [
+                "国王|guo2 wang2",
+                "王子|wang2 zi3"
+              ]
+            },
+            {
+              "s": "h6-l163-s35",
+              "gap": 10,
+              "wrong": [
+                "权力|quan2 li4",
+                "官员|guan1 yuan2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "民间|min2 jian1",
+                "英雄|ying1 xiong2",
+                "天下|tian1 xia4"
+              ],
+              "sentences": [
+                "h6-l163-s01",
+                "h6-l163-s02",
+                "h6-l163-s03",
+                "h6-l163-s04",
+                "h6-l163-s05",
+                "h6-l163-s06"
+              ],
+              "practice": [
+                "h6-l163-s07",
+                "h6-l163-s08",
+                "h6-l163-s09"
+              ]
+            },
+            {
+              "words": [
+                "国王|guo2 wang2",
+                "王子|wang2 zi3",
+                "大臣|da4 chen2"
+              ],
+              "sentences": [
+                "h6-l163-s11",
+                "h6-l163-s12",
+                "h6-l163-s13",
+                "h6-l163-s14",
+                "h6-l163-s15",
+                "h6-l163-s16"
+              ],
+              "practice": [
+                "h6-l163-s17",
+                "h6-l163-s18",
+                "h6-l163-s19"
+              ]
+            },
+            {
+              "words": [
+                "官|guan1",
+                "官员|guan1 yuan2"
+              ],
+              "extra": [
+                "屈原|qu1 yuan2"
+              ],
+              "sentences": [
+                "h6-l163-s21",
+                "h6-l163-s22",
+                "h6-l163-s23",
+                "h6-l163-s24",
+                "h6-l163-s25",
+                "h6-l163-s26"
+              ],
+              "practice": [
+                "h6-l163-s27",
+                "h6-l163-s28"
+              ]
+            },
+            {
+              "words": [
+                "权力|quan2 li4",
+                "势力|shi4 li4"
+              ],
+              "extra": [
+                "岳飞|yue4 fei1",
+                "宋朝|song4 chao2"
+              ],
+              "sentences": [
+                "h6-l163-s31",
+                "h6-l163-s32",
+                "h6-l163-s33",
+                "h6-l163-s34",
+                "h6-l163-s35",
+                "h6-l163-s36"
+              ],
+              "practice": [
+                "h6-l163-s37",
+                "h6-l163-s38"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l163-s41",
+                "h6-l163-s42",
+                "h6-l163-s43",
+                "h6-l163-s44"
+              ],
+              "fresh": [
+                "h6-l163-b01",
+                "h6-l163-b02",
+                "h6-l163-b03",
+                "h6-l163-b04",
+                "h6-l163-b05",
+                "h6-l163-b06",
+                "h6-l163-b07",
+                "h6-l163-b08",
+                "h6-l163-b09",
+                "h6-l163-b10",
+                "h6-l163-b11",
+                "h6-l163-b12",
+                "h6-l163-b13",
+                "h6-l163-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l163-s45",
+                "h6-l163-s46",
+                "h6-l163-s47",
+                "h6-l163-s48"
+              ],
+              "fresh": [
+                "h6-l163-b15",
+                "h6-l163-b16",
+                "h6-l163-b17",
+                "h6-l163-b18",
+                "h6-l163-b19",
+                "h6-l163-b20",
+                "h6-l163-b21",
+                "h6-l163-b22",
+                "h6-l163-b23",
+                "h6-l163-b24",
+                "h6-l163-b25",
+                "h6-l163-b26",
+                "h6-l163-b27",
+                "h6-l163-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l164",
+          "title": "Mulan",
+          "goal": "Du kannst über Soldaten, Armeen, Befehle und Disziplin sprechen und kennst die Geschichte von Mulan.",
+          "scene": "Mulan zieht für ihren alten Vater in den Krieg. Herr Bai malt sie zwischen den Soldaten.",
+          "kind": "neu",
+          "words": [
+            "兵|bing1",
+            "士兵|shi4 bing1",
+            "军人|jun1 ren2",
+            "军队|jun1 dui4",
+            "部队|bu4 dui4",
+            "将军|jiang1 jun1",
+            "命令|ming4 ling4",
+            "服从|fu2 cong2",
+            "纪律|ji4 lv4",
+            "正规|zheng4 gui1"
+          ],
+          "extra": [
+            "木兰|mu4 lan2"
+          ],
+          "grammar": [
+            "h6-g669"
+          ],
+          "sentences": [
+            "h6-l164-s01",
+            "h6-l164-s02",
+            "h6-l164-s03",
+            "h6-l164-s04",
+            "h6-l164-s05",
+            "h6-l164-s07",
+            "h6-l164-s08",
+            "h6-l164-s12",
+            "h6-l164-s13",
+            "h6-l164-s14",
+            "h6-l164-s15",
+            "h6-l164-s16",
+            "h6-l164-s17",
+            "h6-l164-s21",
+            "h6-l164-s22",
+            "h6-l164-s23",
+            "h6-l164-s24",
+            "h6-l164-s25",
+            "h6-l164-s28",
+            "h6-l164-s29",
+            "h6-l164-s30",
+            "h6-l164-s31",
+            "h6-l164-s32",
+            "h6-l164-s35",
+            "h6-l164-s36",
+            "h6-l164-s37",
+            "h6-l164-s38",
+            "h6-l164-s39",
+            "h6-l164-s40",
+            "h6-l164-s41",
+            "h6-l164-s42"
+          ],
+          "practice": [
+            "h6-l164-s09",
+            "h6-l164-s11",
+            "h6-l164-s18",
+            "h6-l164-s19",
+            "h6-l164-s20",
+            "h6-l164-s26",
+            "h6-l164-s27",
+            "h6-l164-s33",
+            "h6-l164-s34",
+            "h6-l164-s43"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l164-b01",
+            "h6-l164-b02",
+            "h6-l164-b03",
+            "h6-l164-b04",
+            "h6-l164-b05",
+            "h6-l164-b06",
+            "h6-l164-b07",
+            "h6-l164-b08",
+            "h6-l164-b09",
+            "h6-l164-b10",
+            "h6-l164-b11",
+            "h6-l164-b12",
+            "h6-l164-b13",
+            "h6-l164-b14",
+            "h6-l164-b15",
+            "h6-l164-b16",
+            "h6-l164-b17",
+            "h6-l164-b18",
+            "h6-l164-b19",
+            "h6-l164-b20",
+            "h6-l164-b21",
+            "h6-l164-b22",
+            "h6-l164-b23",
+            "h6-l164-b24",
+            "h6-l164-b25",
+            "h6-l164-b26",
+            "h6-l164-b27",
+            "h6-l164-b28"
+          ],
+          "write": [
+            "士兵|shi4 bing1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l164-s22",
+              "gap": 2,
+              "wrong": [
+                "命令|ming4 ling4",
+                "将军|jiang1 jun1"
+              ]
+            },
+            {
+              "s": "h6-l164-s30",
+              "gap": 3,
+              "wrong": [
+                "严格|yan2 ge2",
+                "简单|jian3 dan1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "兵|bing1",
+                "士兵|shi4 bing1",
+                "军人|jun1 ren2"
+              ],
+              "extra": [
+                "木兰|mu4 lan2"
+              ],
+              "grammar": [
+                "h6-g669"
+              ],
+              "sentences": [
+                "h6-l164-s01",
+                "h6-l164-s02",
+                "h6-l164-s03",
+                "h6-l164-s04",
+                "h6-l164-s05",
+                "h6-l164-s07",
+                "h6-l164-s08"
+              ],
+              "practice": [
+                "h6-l164-s09",
+                "h6-l164-s11"
+              ]
+            },
+            {
+              "words": [
+                "军队|jun1 dui4",
+                "部队|bu4 dui4",
+                "将军|jiang1 jun1"
+              ],
+              "sentences": [
+                "h6-l164-s12",
+                "h6-l164-s13",
+                "h6-l164-s14",
+                "h6-l164-s15",
+                "h6-l164-s16",
+                "h6-l164-s17"
+              ],
+              "practice": [
+                "h6-l164-s18",
+                "h6-l164-s19",
+                "h6-l164-s20"
+              ]
+            },
+            {
+              "words": [
+                "命令|ming4 ling4",
+                "服从|fu2 cong2"
+              ],
+              "sentences": [
+                "h6-l164-s21",
+                "h6-l164-s22",
+                "h6-l164-s23",
+                "h6-l164-s24",
+                "h6-l164-s25"
+              ],
+              "practice": [
+                "h6-l164-s26",
+                "h6-l164-s27"
+              ]
+            },
+            {
+              "words": [
+                "纪律|ji4 lv4",
+                "正规|zheng4 gui1"
+              ],
+              "sentences": [
+                "h6-l164-s28",
+                "h6-l164-s29",
+                "h6-l164-s30",
+                "h6-l164-s31",
+                "h6-l164-s32"
+              ],
+              "practice": [
+                "h6-l164-s33",
+                "h6-l164-s34",
+                "h6-l164-s43"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l164-s35",
+                "h6-l164-s36",
+                "h6-l164-s37",
+                "h6-l164-s38"
+              ],
+              "fresh": [
+                "h6-l164-b01",
+                "h6-l164-b02",
+                "h6-l164-b03",
+                "h6-l164-b04",
+                "h6-l164-b05",
+                "h6-l164-b06",
+                "h6-l164-b07",
+                "h6-l164-b08",
+                "h6-l164-b09",
+                "h6-l164-b10",
+                "h6-l164-b11",
+                "h6-l164-b12",
+                "h6-l164-b13",
+                "h6-l164-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l164-s39",
+                "h6-l164-s40",
+                "h6-l164-s41",
+                "h6-l164-s42"
+              ],
+              "fresh": [
+                "h6-l164-b15",
+                "h6-l164-b16",
+                "h6-l164-b17",
+                "h6-l164-b18",
+                "h6-l164-b19",
+                "h6-l164-b20",
+                "h6-l164-b21",
+                "h6-l164-b22",
+                "h6-l164-b23",
+                "h6-l164-b24",
+                "h6-l164-b25",
+                "h6-l164-b26",
+                "h6-l164-b27",
+                "h6-l164-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-cv34",
+          "title": "Mulan malen",
+          "goal": "Du spielst Lena und entscheidest mit Herrn Bai, welche Bilder von Mulan ins Kapitel kommen.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l165",
+          "title": "Yue Fei",
+          "goal": "Du kannst über Krieg, Kampf und alte Waffen sprechen, von einer Armee erzählen und mit 一番 gründliches Tun ausdrücken.",
+          "scene": "Yue Fei führt sein Heer gegen die Feinde. Lena muss für das Buch viele Waffen nachschlagen.",
+          "kind": "neu",
+          "words": [
+            "战争|zhan4 zheng1",
+            "战斗|zhan4 dou4",
+            "打仗|da3 zhang4",
+            "剑|jian4",
+            "箭|jian4",
+            "枪|qiang1",
+            "射|she4",
+            "武器|wu3 qi4",
+            "率领|shuai4 ling3",
+            "抵抗|di3 kang4",
+            "阻挡|zu3 dang3",
+            "番|fan1"
+          ],
+          "extra": [
+            "旗子|qi2 zi5"
+          ],
+          "grammar": [
+            "h6-g660"
+          ],
+          "sentences": [
+            "h6-l165-s01",
+            "h6-l165-s02",
+            "h6-l165-s03",
+            "h6-l165-s04",
+            "h6-l165-s05",
+            "h6-l165-s06",
+            "h6-l165-s07",
+            "h6-l165-s11",
+            "h6-l165-s12",
+            "h6-l165-s13",
+            "h6-l165-s14",
+            "h6-l165-s15",
+            "h6-l165-s16",
+            "h6-l165-s21",
+            "h6-l165-s22",
+            "h6-l165-s23",
+            "h6-l165-s24",
+            "h6-l165-s25",
+            "h6-l165-s26",
+            "h6-l165-s29",
+            "h6-l165-s30",
+            "h6-l165-s31",
+            "h6-l165-s32",
+            "h6-l165-s33",
+            "h6-l165-s34",
+            "h6-l165-s42",
+            "h6-l165-s43",
+            "h6-l165-s44",
+            "h6-l165-s45",
+            "h6-l165-s46",
+            "h6-l165-s38",
+            "h6-l165-s39",
+            "h6-l165-s40",
+            "h6-l165-s41",
+            "h6-l165-s47"
+          ],
+          "practice": [
+            "h6-l165-s08",
+            "h6-l165-s09",
+            "h6-l165-s17",
+            "h6-l165-s18",
+            "h6-l165-s19",
+            "h6-l165-s27",
+            "h6-l165-s28",
+            "h6-l165-s35",
+            "h6-l165-s36",
+            "h6-l165-s37",
+            "h6-l165-s48",
+            "h6-l165-s49"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l165-b01",
+            "h6-l165-b02",
+            "h6-l165-b03",
+            "h6-l165-b04",
+            "h6-l165-b05",
+            "h6-l165-b06",
+            "h6-l165-b07",
+            "h6-l165-b08",
+            "h6-l165-b09",
+            "h6-l165-b10",
+            "h6-l165-b11",
+            "h6-l165-b12",
+            "h6-l165-b13"
+          ],
+          "write": [
+            "枪|qiang1",
+            "抵抗|di3 kang4"
+          ],
+          "drills": [
+            {
+              "s": "h6-l165-s29",
+              "gap": 1,
+              "wrong": [
+                "抵抗|di3 kang4",
+                "阻挡|zu3 dang3"
+              ]
+            },
+            {
+              "s": "h6-l165-s21",
+              "gap": 10,
+              "wrong": [
+                "剑|jian4",
+                "枪|qiang1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "战争|zhan4 zheng1",
+                "战斗|zhan4 dou4",
+                "打仗|da3 zhang4"
+              ],
+              "extra": [
+                "旗子|qi2 zi5"
+              ],
+              "sentences": [
+                "h6-l165-s01",
+                "h6-l165-s02",
+                "h6-l165-s03",
+                "h6-l165-s04",
+                "h6-l165-s05",
+                "h6-l165-s06",
+                "h6-l165-s07"
+              ],
+              "practice": [
+                "h6-l165-s08",
+                "h6-l165-s09"
+              ]
+            },
+            {
+              "words": [
+                "剑|jian4",
+                "箭|jian4",
+                "枪|qiang1"
+              ],
+              "sentences": [
+                "h6-l165-s11",
+                "h6-l165-s12",
+                "h6-l165-s13",
+                "h6-l165-s14",
+                "h6-l165-s15",
+                "h6-l165-s16"
+              ],
+              "practice": [
+                "h6-l165-s17",
+                "h6-l165-s18",
+                "h6-l165-s19"
+              ]
+            },
+            {
+              "words": [
+                "射|she4",
+                "武器|wu3 qi4"
+              ],
+              "sentences": [
+                "h6-l165-s21",
+                "h6-l165-s22",
+                "h6-l165-s23",
+                "h6-l165-s24",
+                "h6-l165-s25",
+                "h6-l165-s26"
+              ],
+              "practice": [
+                "h6-l165-s27",
+                "h6-l165-s28"
+              ]
+            },
+            {
+              "words": [
+                "率领|shuai4 ling3",
+                "抵抗|di3 kang4",
+                "阻挡|zu3 dang3"
+              ],
+              "sentences": [
+                "h6-l165-s29",
+                "h6-l165-s30",
+                "h6-l165-s31",
+                "h6-l165-s32",
+                "h6-l165-s33",
+                "h6-l165-s34"
+              ],
+              "practice": [
+                "h6-l165-s35",
+                "h6-l165-s36",
+                "h6-l165-s37"
+              ]
+            },
+            {
+              "words": [
+                "番|fan1"
+              ],
+              "grammar": [
+                "h6-g660"
+              ],
+              "sentences": [
+                "h6-l165-s42",
+                "h6-l165-s43",
+                "h6-l165-s44",
+                "h6-l165-s45",
+                "h6-l165-s46"
+              ],
+              "practice": [
+                "h6-l165-s48",
+                "h6-l165-s49"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l165-s38",
+                "h6-l165-s39",
+                "h6-l165-s40",
+                "h6-l165-s41",
+                "h6-l165-s47"
+              ],
+              "fresh": [
+                "h6-l165-b01",
+                "h6-l165-b02",
+                "h6-l165-b03",
+                "h6-l165-b04",
+                "h6-l165-b05",
+                "h6-l165-b06",
+                "h6-l165-b07",
+                "h6-l165-b08",
+                "h6-l165-b09",
+                "h6-l165-b10",
+                "h6-l165-b11",
+                "h6-l165-b12",
+                "h6-l165-b13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-pc34",
+          "title": "Helden unserer Kindheit",
+          "goal": "Du hörst eine Folge über die Helden aus Haorans und Xinyis Kindheit und löst zwölf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-tr34",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Band 2“, „Mulan“ und „Yue Fei“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l166",
+          "title": "Zu viel Gewalt?",
+          "goal": "Du kannst über Gewalt, Hass und Konflikte sprechen und erzählen, wie ein Streit beigelegt wird.",
+          "scene": "Hamburg findet die Geschichten zu brutal für Kinder. Nach langem Streit gibt es eine Lösung.",
+          "kind": "neu",
+          "words": [
+            "暴力|bao4 li4",
+            "杀|sha1",
+            "狠|hen3",
+            "恨|hen4",
+            "攻击|gong1 ji1",
+            "冲突|chong1 tu1",
+            "对抗|dui4 kang4",
+            "自杀|zi4 sha1",
+            "被迫|bei4 po4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l166-s01",
+            "h6-l166-s02",
+            "h6-l166-s03",
+            "h6-l166-s04",
+            "h6-l166-s05",
+            "h6-l166-s06",
+            "h6-l166-s12",
+            "h6-l166-s13",
+            "h6-l166-s14",
+            "h6-l166-s15",
+            "h6-l166-s16",
+            "h6-l166-s17",
+            "h6-l166-s21",
+            "h6-l166-s22",
+            "h6-l166-s23",
+            "h6-l166-s24",
+            "h6-l166-s25",
+            "h6-l166-s26",
+            "h6-l166-s30",
+            "h6-l166-s31",
+            "h6-l166-s32",
+            "h6-l166-s33",
+            "h6-l166-s34",
+            "h6-l166-s35",
+            "h6-l166-s39",
+            "h6-l166-s40",
+            "h6-l166-s41",
+            "h6-l166-s42",
+            "h6-l166-s43",
+            "h6-l166-s44",
+            "h6-l166-s45",
+            "h6-l166-s46"
+          ],
+          "practice": [
+            "h6-l166-s08",
+            "h6-l166-s09",
+            "h6-l166-s10",
+            "h6-l166-s18",
+            "h6-l166-s19",
+            "h6-l166-s20",
+            "h6-l166-s27",
+            "h6-l166-s28",
+            "h6-l166-s29"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l166-b29",
+            "h6-l166-b30",
+            "h6-l166-b31",
+            "h6-l166-b32",
+            "h6-l166-b33",
+            "h6-l166-b34",
+            "h6-l166-b35",
+            "h6-l166-b36",
+            "h6-l166-b01",
+            "h6-l166-b02",
+            "h6-l166-b03",
+            "h6-l166-b04",
+            "h6-l166-b05",
+            "h6-l166-b06",
+            "h6-l166-b07",
+            "h6-l166-b08",
+            "h6-l166-b09",
+            "h6-l166-b10",
+            "h6-l166-b11",
+            "h6-l166-b12",
+            "h6-l166-b13",
+            "h6-l166-b14",
+            "h6-l166-b15",
+            "h6-l166-b16",
+            "h6-l166-b17",
+            "h6-l166-b18",
+            "h6-l166-b19",
+            "h6-l166-b20",
+            "h6-l166-b21",
+            "h6-l166-b22",
+            "h6-l166-b23",
+            "h6-l166-b24",
+            "h6-l166-b25",
+            "h6-l166-b26",
+            "h6-l166-b27",
+            "h6-l166-b28"
+          ],
+          "write": [
+            "杀|sha1",
+            "恨|hen4",
+            "攻击|gong1 ji1"
+          ],
+          "drills": [
+            {
+              "s": "h6-l166-s14",
+              "gap": 6,
+              "wrong": [
+                "杀|sha1",
+                "狠|hen3"
+              ]
+            },
+            {
+              "s": "h6-l166-s25",
+              "gap": 2,
+              "wrong": [
+                "自杀|zi4 sha1",
+                "对抗|dui4 kang4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "暴力|bao4 li4",
+                "杀|sha1",
+                "狠|hen3"
+              ],
+              "sentences": [
+                "h6-l166-s01",
+                "h6-l166-s02",
+                "h6-l166-s03",
+                "h6-l166-s04",
+                "h6-l166-s05",
+                "h6-l166-s06"
+              ],
+              "practice": [
+                "h6-l166-s08",
+                "h6-l166-s09",
+                "h6-l166-s10"
+              ]
+            },
+            {
+              "words": [
+                "恨|hen4",
+                "攻击|gong1 ji1",
+                "冲突|chong1 tu1"
+              ],
+              "sentences": [
+                "h6-l166-s12",
+                "h6-l166-s13",
+                "h6-l166-s14",
+                "h6-l166-s15",
+                "h6-l166-s16",
+                "h6-l166-s17"
+              ],
+              "practice": [
+                "h6-l166-s18",
+                "h6-l166-s19",
+                "h6-l166-s20"
+              ]
+            },
+            {
+              "words": [
+                "对抗|dui4 kang4",
+                "自杀|zi4 sha1",
+                "被迫|bei4 po4"
+              ],
+              "sentences": [
+                "h6-l166-s21",
+                "h6-l166-s22",
+                "h6-l166-s23",
+                "h6-l166-s24",
+                "h6-l166-s25",
+                "h6-l166-s26"
+              ],
+              "practice": [
+                "h6-l166-s27",
+                "h6-l166-s28",
+                "h6-l166-s29"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l166-s30",
+                "h6-l166-s31",
+                "h6-l166-s32",
+                "h6-l166-s33",
+                "h6-l166-s34",
+                "h6-l166-s35"
+              ],
+              "fresh": [
+                "h6-l166-b29",
+                "h6-l166-b30",
+                "h6-l166-b31",
+                "h6-l166-b32",
+                "h6-l166-b33",
+                "h6-l166-b34",
+                "h6-l166-b35",
+                "h6-l166-b36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l166-s39",
+                "h6-l166-s40",
+                "h6-l166-s41",
+                "h6-l166-s42"
+              ],
+              "fresh": [
+                "h6-l166-b01",
+                "h6-l166-b02",
+                "h6-l166-b03",
+                "h6-l166-b04",
+                "h6-l166-b05",
+                "h6-l166-b06",
+                "h6-l166-b07",
+                "h6-l166-b08",
+                "h6-l166-b09",
+                "h6-l166-b10",
+                "h6-l166-b11",
+                "h6-l166-b12",
+                "h6-l166-b13",
+                "h6-l166-b14"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l166-s43",
+                "h6-l166-s44",
+                "h6-l166-s45",
+                "h6-l166-s46"
+              ],
+              "fresh": [
+                "h6-l166-b15",
+                "h6-l166-b16",
+                "h6-l166-b17",
+                "h6-l166-b18",
+                "h6-l166-b19",
+                "h6-l166-b20",
+                "h6-l166-b21",
+                "h6-l166-b22",
+                "h6-l166-b23",
+                "h6-l166-b24",
+                "h6-l166-b25",
+                "h6-l166-b26",
+                "h6-l166-b27",
+                "h6-l166-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-st70",
+          "title": "Eine Bitte aus Hamburg",
+          "goal": "Du liest Lenas Antwort an die Redakteurin in Hamburg und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-l167",
+          "title": "Frieden",
+          "goal": "Du kannst über Frieden, Gerechtigkeit und Geschichte sprechen und von einem Helden des Alltags erzählen.",
+          "scene": "Herr Bai erzählt von seiner Kindheit im Hutong, vom Holzschwert seines Vaters und vom Jahr 1949.",
+          "kind": "neu",
+          "words": [
+            "和平|he2 ping2",
+            "正义|zheng4 yi4",
+            "闯|chuang3",
+            "斗争|dou4 zheng1",
+            "爆发|bao4 fa1",
+            "革命|ge2 ming4",
+            "解放|jie3 fang4",
+            "民众|min2 zhong4",
+            "民主|min2 zhu3"
+          ],
+          "extra": [
+            "北平|bei3 ping2",
+            "德先生|de2 xian1 sheng5",
+            "赛先生|sai4 xian1 sheng5"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h6-l167-s01",
+            "h6-l167-s02",
+            "h6-l167-s03",
+            "h6-l167-s04",
+            "h6-l167-s05",
+            "h6-l167-s06",
+            "h6-l167-s10",
+            "h6-l167-s11",
+            "h6-l167-s12",
+            "h6-l167-s13",
+            "h6-l167-s14",
+            "h6-l167-s15",
+            "h6-l167-s19",
+            "h6-l167-s20",
+            "h6-l167-s21",
+            "h6-l167-s22",
+            "h6-l167-s23",
+            "h6-l167-s24",
+            "h6-l167-s25",
+            "h6-l167-s28",
+            "h6-l167-s29",
+            "h6-l167-s30",
+            "h6-l167-s31",
+            "h6-l167-s32",
+            "h6-l167-s33",
+            "h6-l167-s37",
+            "h6-l167-s38",
+            "h6-l167-s39",
+            "h6-l167-s40",
+            "h6-l167-s41",
+            "h6-l167-s42",
+            "h6-l167-s43",
+            "h6-l167-s44",
+            "h6-l167-s45"
+          ],
+          "practice": [
+            "h6-l167-s07",
+            "h6-l167-s08",
+            "h6-l167-s09",
+            "h6-l167-s16",
+            "h6-l167-s17",
+            "h6-l167-s18",
+            "h6-l167-s26",
+            "h6-l167-s27",
+            "h6-l167-s34",
+            "h6-l167-s35",
+            "h6-l167-s36"
+          ],
+          "review": [],
+          "fresh": [
+            "h6-l167-b01",
+            "h6-l167-b02",
+            "h6-l167-b03",
+            "h6-l167-b04",
+            "h6-l167-b05",
+            "h6-l167-b06",
+            "h6-l167-b07",
+            "h6-l167-b08",
+            "h6-l167-b09",
+            "h6-l167-b10",
+            "h6-l167-b11",
+            "h6-l167-b12",
+            "h6-l167-b13",
+            "h6-l167-b15",
+            "h6-l167-b16",
+            "h6-l167-b17",
+            "h6-l167-b18",
+            "h6-l167-b19",
+            "h6-l167-b20",
+            "h6-l167-b21",
+            "h6-l167-b22",
+            "h6-l167-b23",
+            "h6-l167-b24",
+            "h6-l167-b25",
+            "h6-l167-b26",
+            "h6-l167-b27",
+            "h6-l167-b29",
+            "h6-l167-b28"
+          ],
+          "write": [
+            "闯|chuang3"
+          ],
+          "drills": [
+            {
+              "s": "h6-l167-s13",
+              "gap": 3,
+              "wrong": [
+                "斗争|dou4 zheng1",
+                "和平|he2 ping2"
+              ]
+            },
+            {
+              "s": "h6-l167-s22",
+              "gap": 8,
+              "wrong": [
+                "革命|ge2 ming4",
+                "爆发|bao4 fa1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "和平|he2 ping2",
+                "正义|zheng4 yi4"
+              ],
+              "sentences": [
+                "h6-l167-s01",
+                "h6-l167-s02",
+                "h6-l167-s03",
+                "h6-l167-s04",
+                "h6-l167-s05",
+                "h6-l167-s06"
+              ],
+              "practice": [
+                "h6-l167-s07",
+                "h6-l167-s08",
+                "h6-l167-s09"
+              ]
+            },
+            {
+              "words": [
+                "闯|chuang3",
+                "斗争|dou4 zheng1"
+              ],
+              "sentences": [
+                "h6-l167-s10",
+                "h6-l167-s11",
+                "h6-l167-s12",
+                "h6-l167-s13",
+                "h6-l167-s14",
+                "h6-l167-s15"
+              ],
+              "practice": [
+                "h6-l167-s16",
+                "h6-l167-s17",
+                "h6-l167-s18"
+              ]
+            },
+            {
+              "words": [
+                "爆发|bao4 fa1",
+                "革命|ge2 ming4",
+                "解放|jie3 fang4"
+              ],
+              "extra": [
+                "北平|bei3 ping2"
+              ],
+              "sentences": [
+                "h6-l167-s19",
+                "h6-l167-s20",
+                "h6-l167-s21",
+                "h6-l167-s22",
+                "h6-l167-s23",
+                "h6-l167-s24",
+                "h6-l167-s25"
+              ],
+              "practice": [
+                "h6-l167-s26",
+                "h6-l167-s27"
+              ]
+            },
+            {
+              "words": [
+                "民众|min2 zhong4",
+                "民主|min2 zhu3"
+              ],
+              "extra": [
+                "德先生|de2 xian1 sheng5",
+                "赛先生|sai4 xian1 sheng5"
+              ],
+              "sentences": [
+                "h6-l167-s28",
+                "h6-l167-s29",
+                "h6-l167-s30",
+                "h6-l167-s31",
+                "h6-l167-s32",
+                "h6-l167-s33"
+              ],
+              "practice": [
+                "h6-l167-s34",
+                "h6-l167-s35",
+                "h6-l167-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l167-s37",
+                "h6-l167-s38",
+                "h6-l167-s39",
+                "h6-l167-s40",
+                "h6-l167-s41"
+              ],
+              "fresh": [
+                "h6-l167-b01",
+                "h6-l167-b02",
+                "h6-l167-b03",
+                "h6-l167-b04",
+                "h6-l167-b05",
+                "h6-l167-b06",
+                "h6-l167-b07",
+                "h6-l167-b08",
+                "h6-l167-b09",
+                "h6-l167-b10",
+                "h6-l167-b11",
+                "h6-l167-b12",
+                "h6-l167-b13"
+              ]
+            },
+            {
+              "sentences": [
+                "h6-l167-s42",
+                "h6-l167-s43",
+                "h6-l167-s44",
+                "h6-l167-s45"
+              ],
+              "fresh": [
+                "h6-l167-b15",
+                "h6-l167-b16",
+                "h6-l167-b17",
+                "h6-l167-b18",
+                "h6-l167-b19",
+                "h6-l167-b20",
+                "h6-l167-b21",
+                "h6-l167-b22",
+                "h6-l167-b23",
+                "h6-l167-b24",
+                "h6-l167-b25",
+                "h6-l167-b26",
+                "h6-l167-b27",
+                "h6-l167-b29",
+                "h6-l167-b28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-st34",
+          "title": "Der Pfeil",
+          "goal": "Du liest eine Geschichte und löst elf Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "h6-t34",
+          "title": "Test: Helden und Legenden",
+          "goal": "Du zeigst, dass du über Legenden, Krieg und Frieden sprechen, einen Streit beschreiben und 一番 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h6-l163-s01",
+            "h6-l163-s05",
+            "h6-l163-s13",
+            "h6-l163-s14",
+            "h6-l163-s21",
+            "h6-l163-s25",
+            "h6-l163-s33",
+            "h6-l163-s35",
+            "h6-l164-s01",
+            "h6-l164-s02",
+            "h6-l164-s05",
+            "h6-l164-s12",
+            "h6-l164-s16",
+            "h6-l164-s24",
+            "h6-l164-s28",
+            "h6-l164-s32",
+            "h6-l165-s03",
+            "h6-l165-s06",
+            "h6-l165-s13",
+            "h6-l165-s22",
+            "h6-l165-s29",
+            "h6-l165-s31",
+            "h6-l165-s42",
+            "h6-l165-s45",
+            "h6-l166-s02",
+            "h6-l166-s05",
+            "h6-l166-s12",
+            "h6-l166-s16",
+            "h6-l166-s22",
+            "h6-l166-s25",
+            "h6-l166-s31",
+            "h6-l166-s34",
+            "h6-l167-s04",
+            "h6-l167-s06",
+            "h6-l167-s10",
+            "h6-l167-s14",
+            "h6-l167-s21",
+            "h6-l167-s24",
+            "h6-l167-s28",
+            "h6-l167-s31"
+          ],
+          "write": [
+            "士兵|shi4 bing1",
+            "大臣|da4 chen2",
+            "闯|chuang3",
+            "攻击|gong1 ji1",
+            "恨|hen4",
+            "抵抗|di3 kang4",
+            "枪|qiang1",
+            "杀|sha1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h6-l163-s01",
+                "h6-l163-s05",
+                "h6-l163-s13",
+                "h6-l163-s14",
+                "h6-l163-s21",
+                "h6-l163-s25",
+                "h6-l163-s33",
+                "h6-l163-s35"
+              ]
+            },
+            {
+              "review": [
+                "h6-l164-s01",
+                "h6-l164-s02",
+                "h6-l164-s05",
+                "h6-l164-s12",
+                "h6-l164-s16",
+                "h6-l164-s24",
+                "h6-l164-s28",
+                "h6-l164-s32"
+              ]
+            },
+            {
+              "review": [
+                "h6-l165-s03",
+                "h6-l165-s06",
+                "h6-l165-s13",
+                "h6-l165-s22",
+                "h6-l165-s29",
+                "h6-l165-s31",
+                "h6-l165-s42",
+                "h6-l165-s45"
+              ]
+            },
+            {
+              "review": [
+                "h6-l166-s02",
+                "h6-l166-s05",
+                "h6-l166-s12",
+                "h6-l166-s16",
+                "h6-l166-s22",
+                "h6-l166-s25",
+                "h6-l166-s31",
+                "h6-l166-s34"
+              ]
+            },
+            {
+              "review": [
+                "h6-l167-s04",
+                "h6-l167-s06",
+                "h6-l167-s10",
+                "h6-l167-s14",
+                "h6-l167-s21",
+                "h6-l167-s24",
+                "h6-l167-s28",
+                "h6-l167-s31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h6-pc34-zeichen",
+          "after": "h6-pc34"
+        },
+        {
+          "id": "h6-u34-zeichen",
+          "after": "h6-st34"
+        }
+      ]
     }
   ]
 }
