@@ -112,7 +112,7 @@ const STRETCH = 1.5
  * hinter die fernen Schichten vor der ersten nahen; vorn kommt die blasse Bergkette dazu.
  */
 export function washLayers(shapes: readonly InkShape[], W: number, H: number, seed = 1): WashLayer[] {
-  const list: WashShape[] = shapes.map((s) => {
+  const list: WashShape[] = undulate(shapes, W, H, seed).map((s) => {
     if (s.c !== 'far' && s.c !== 'far2') return s
     const yr = pathYRange(s.d)
     if (!yr) return s
@@ -136,4 +136,120 @@ export function washLayers(shapes: readonly InkShape[], W: number, H: number, se
     else out.push({ kind, shapes: [s] })
   }
   return out
+}
+
+type Seg = { cmd: string; a: number[] }
+
+/** Zerlegt einen Pfad in Teilpfade mit absoluten Befehlen (M L C Q T S H V A Z) */
+export function absoluteSubpaths(d: string): Seg[][] {
+  const tokens = d.match(/[A-Za-z]|-?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?/g) ?? []
+  const ARGS: Record<string, number> = { M: 2, L: 2, T: 2, H: 1, V: 1, C: 6, S: 4, Q: 4, A: 7, Z: 0 }
+  const subs: Seg[][] = []
+  let cur: Seg[] = []
+  let x = 0
+  let y = 0
+  let sx = 0
+  let sy = 0
+  let cmd = ''
+  let i = 0
+  while (i < tokens.length) {
+    const tk = tokens[i]
+    if (/[A-Za-z]/.test(tk)) {
+      cmd = tk
+      i++
+      if (cmd === 'Z' || cmd === 'z') {
+        cur.push({ cmd: 'Z', a: [] })
+        x = sx
+        y = sy
+      }
+      continue
+    }
+    const up = cmd.toUpperCase()
+    const n = ARGS[up]
+    if (!n) {
+      i++
+      continue
+    }
+    const a = tokens.slice(i, i + n).map(Number)
+    if (a.length < n || a.some((v) => Number.isNaN(v))) break
+    i += n
+    const rel = cmd !== up
+    if (up === 'H') {
+      x = (rel ? x : 0) + a[0]
+      cur.push({ cmd: 'L', a: [x, y] })
+    } else if (up === 'V') {
+      y = (rel ? y : 0) + a[0]
+      cur.push({ cmd: 'L', a: [x, y] })
+    } else if (up === 'A') {
+      const ex = (rel ? x : 0) + a[5]
+      const ey = (rel ? y : 0) + a[6]
+      cur.push({ cmd: 'A', a: [a[0], a[1], a[2], a[3], a[4], ex, ey] })
+      x = ex
+      y = ey
+    } else {
+      const b = a.map((v, k) => v + (rel ? (k % 2 ? y : x) : 0))
+      if (up === 'M') {
+        if (cur.length) subs.push(cur)
+        cur = []
+        sx = b[0]
+        sy = b[1]
+        cmd = rel ? 'l' : 'L'
+      }
+      cur.push({ cmd: up, a: b })
+      x = b[n - 2]
+      y = b[n - 1]
+    }
+  }
+  if (cur.length) subs.push(cur)
+  return subs
+}
+
+/** Was die Welle nicht biegt: Sonne, Mond und Sterne bleiben am Himmel stehen */
+const STILL = new Set(['sun', 'moon', 'star'])
+
+/**
+ * Bricht gerade Reihen: Der obere Teil der nahen Schicht wird mit einer sanften, langen Welle verbogen, so wie Häuser
+ * am Hang stehen. Jeder Punkt rückt nach seiner Stelle auf der Rolle hoch oder tief, darum bleibt, was zusammengehört
+ * (Dach und Wand, Fenster und Haus, Baum und Boden), beieinander. Nach unten zu den Stationen und zum Streifen hin
+ * läuft die Welle aus.
+ */
+export function undulate(shapes: readonly WashShape[], W: number, H: number, seed: number, amp = 0.045): WashShape[] {
+  const r = rollRng(seed * 7 + 3)
+  const waves = [0, 1, 2].map((k) => ({ len: H * (3.2 + k * 2 + r()), ph: r() * Math.PI * 2, a: [0.55, 0.3, 0.15][k] }))
+  const dyAt = (x: number) => H * amp * waves.reduce((s, w) => s + w.a * Math.sin((x / w.len) * Math.PI * 2 + w.ph), 0)
+  const fade = (y: number) => {
+    const t = Math.min(1, Math.max(0, (y - H * 0.5) / (H * 0.2)))
+    return 1 - t * t * (3 - 2 * t)
+  }
+  const warp = (x: number, y: number) => f(y + dyAt(x) * fade(y))
+  return shapes.map((s) => {
+    // Ferne und Himmel bleiben; 'arch-far' (Wände hinterer Häuser) und 'glow' (Fenster) gehören zu nahen Dächern
+    if (washKind(s.c) === 'far' ? s.c !== 'arch-far' : STILL.has(s.c)) return s
+    const subs = absoluteSubpaths(s.d)
+    let moved = false
+    const d = subs
+      .map((sub) =>
+        sub
+          .map((g) => {
+            if (g.cmd === 'Z') return 'Z'
+            if (g.cmd === 'A') {
+              if (g.a[6] < H * 0.7) moved = true
+              return `A${g.a.slice(0, 5).join(' ')} ${f(g.a[5])} ${warp(g.a[5], g.a[6])}`
+            }
+            return (
+              g.cmd +
+              g.a
+                .map((v, k) => {
+                  if (k % 2 === 0) return f(v)
+                  if (v < H * 0.7) moved = true
+                  return warp(g.a[k - 1], v)
+                })
+                .join(' ')
+            )
+          })
+          .join(''),
+      )
+      .join('')
+    return moved ? { ...s, d } : s
+  })
 }

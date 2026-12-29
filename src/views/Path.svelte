@@ -2361,7 +2361,8 @@
     opacity: 0.58;
   }
   .ink-wall {
-    fill: var(--paper);
+    /* getönt statt Papierweiß: weiße Wände standen wie ausgeschnitten im lavierten Bild */
+    fill: color-mix(in srgb, var(--roof) 14%, var(--paper));
     stroke: color-mix(in srgb, var(--u) 25%, var(--motif));
     stroke-width: 1.2;
   }

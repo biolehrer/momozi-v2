@@ -6,7 +6,7 @@
 // jede Rolle immer gleich aussieht und sich testen lässt.
 
 import { rollRng, type RollLayout } from './roll'
-import { add, archBridge, foreBank, free, auditorium, badmintonNet, bankHall, banquetHall, barePoplar, bareTree, bareWillow, beachUmbrella, bench, between, bigDrum, birdcage, busStop, chessGroup, circle, cityGate, cloudStroke, coastRock, coatPerson, columnCypress, commuter, cornerTower, couple, crescent, crestAt, type Ctx, cumulus, cyclist, donkeyCart, dryingRack, estateGate, f, fan, farmyard, firework, flagpole, floodlight, fountainJets, fruitStand, type ForeKind, fullMoon, gableHouse, gardenPavilion, ginkgo, glassTower, gourd, grandstand, greatWall, gull, hangLantern, hiker, hills, hospital, iceCart, lanternString, type InkShape, inscriptionStone, jianbingCart, junk, kite, longPier, loopTower, lowOrder, lowSpots, magpie, mainBuilding, mandarinDuck, marketHall, massifs, melonCart, mist, moonTable, mountains, movingTruck, multiArchBridge, nest, paifang, parasolTree, pavilion, peachTree, type Peak, type PeakStyle, pennants, persimmonTree, person, plane, planeTree, planter, podium, pomegranate, poplar, potatoStove, rect, redArch, roof, roseFence, scholarTree, shoreTemple, shoulderPole, signGantry, skater, sky, skyline, slabBlock, slabBridge, smooth, snowCaps, sofaCarry, sportsHall, steam, streetBuilding, summerWillow, swallow, taihuRock, tanghulu, tileHouse, tourBoat, tower, towerCrane, trafficLight, train, viaduct, weddingCar, welcomeTent, wheelchair, youngTree, zebra } from './ink'
+import { add, archBridge, clusterSpots, foreBank, free, auditorium, badmintonNet, bankHall, banquetHall, barePoplar, bareTree, bareWillow, beachUmbrella, bench, between, bigDrum, birdcage, busStop, chessGroup, circle, cityGate, cloudStroke, coastRock, coatPerson, columnCypress, commuter, cornerTower, couple, crescent, crestAt, type Ctx, cumulus, cyclist, donkeyCart, dryingRack, estateGate, f, fan, farmyard, firework, flagpole, floodlight, fountainJets, fruitStand, type ForeKind, fullMoon, gableHouse, gardenPavilion, ginkgo, glassTower, gourd, grandstand, greatWall, gull, hangLantern, hiker, hills, hospital, iceCart, lanternString, type InkShape, inscriptionStone, jianbingCart, junk, kite, longPier, loopTower, lowOrder, lowSpots, magpie, mainBuilding, mandarinDuck, marketHall, massifs, melonCart, mist, moonTable, mountains, movingTruck, multiArchBridge, nest, paifang, parasolTree, pavilion, peachTree, type Peak, type PeakStyle, pennants, persimmonTree, person, plane, planeTree, planter, podium, pomegranate, poplar, potatoStove, rect, redArch, roof, roseFence, scholarTree, shoreTemple, shoulderPole, signGantry, skater, sky, skyline, slabBlock, slabBridge, smooth, snowCaps, sofaCarry, sportsHall, steam, streetBuilding, summerWillow, swallow, taihuRock, tanghulu, tileHouse, tourBoat, tower, towerCrane, trafficLight, train, viaduct, weddingCar, welcomeTent, wheelchair, youngTree, zebra } from './ink'
 
 import { type Bag, dotTree, DRAW_HSK1, emit, midHills, pavilionFine, pine, taihu, willowTree } from './scenery-hsk1'
 import { crowdSpots, DRAW_HSK2, flowerTree, walker, winterTree } from './scenery-hsk2'
@@ -548,10 +548,10 @@ function hochzeit(c: Ctx) {
   add(out, 'wall', mp1.belly + mp2.belly)
   // Garten um den Saal: Kreppmyrten in Gruppen, ein Teich mit Zickzackbrücke und Pavillon, Laternenschnüre
   const gb: Bag = {}
-  for (let x = 40 + r() * 60; x < W - 20; x += H * (0.3 + r() * 0.35)) {
-    if (x > bx - H * 0.12 && x < bx + bw + H * 0.12) continue
-    const n = 1 + Math.floor(r() * 2)
-    for (let k = 0; k < n; k++) flowerTree(gb, x + k * H * 0.12, y0 + H * 0.01, H * (0.16 + r() * 0.1), r, 'blossom')
+  // Haine statt Bäume im Takt: dicht beieinander, dann eine Lücke, die Bäume verschieden groß und tief
+  for (const p of clusterSpots(r, 30 + r() * 60, W - 20, [H * 0.08, H * 0.16], [2, 4], [H * 0.35, H * 0.8])) {
+    if (p.x > bx - H * 0.12 && p.x < bx + bw + H * 0.12) continue
+    flowerTree(gb, p.x, y0 + H * (0.01 + p.dy * 0.02), H * (0.13 + r() * 0.13), r, 'blossom')
   }
   emit(c, gb)
   let cords = ''

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { rollLayout } from './roll'
 import { rollLandscape } from './scenery'
-import { distantRidge, pathYRange, washLayers } from './wash'
+import { distantRidge, pathYRange, undulate, washLayers } from './wash'
 
 describe('pathYRange', () => {
   it('liest absolute und relative Befehle', () => {
@@ -52,5 +52,33 @@ describe('washLayers', () => {
     const d = distantRidge(W, H, 3)
     expect(d).toMatch(/^M-4 /)
     expect(d.endsWith('Z')).toBe(true)
+  })
+})
+
+describe('undulate', () => {
+  const H = 300
+  const ys = (d: string) => [...d.matchAll(/[ML]([-\d.]+) ([-\d.]+)/g)].map((m) => Number(m[2]))
+
+  it('biegt Wand und Dach an derselben Stelle gleich weit', () => {
+    const out = undulate(
+      [
+        { c: 'roof', d: 'M500 100 L560 100' },
+        { c: 'arch-far', d: 'M500 100 h60' },
+      ],
+      3000,
+      H,
+      7,
+    )
+    expect(out[0].d).not.toBe('M500 100 L560 100')
+    expect(ys(out[1].d)).toEqual(ys(out[0].d))
+  })
+
+  it('lässt Himmel, Ferne und den unteren Streifen stehen', () => {
+    const S = [
+      { c: 'sun', d: 'M500 40 L520 40' },
+      { c: 'far', d: 'M500 100 L560 100' },
+      { c: 'ink', d: 'M500 250 L560 250' },
+    ]
+    expect(undulate(S, 3000, H, 7)).toEqual(S)
   })
 })
