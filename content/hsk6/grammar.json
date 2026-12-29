@@ -2942,6 +2942,583 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g581",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 427",
+      "title": "Was man …: 所 + Verb",
+      "summary": "所 (suǒ) vor einem Verb macht daraus „das, was man …“. Meist folgt 的 und oft ein Nomen: 我所知道的 (wǒ suǒ zhīdào de) „das, was ich weiß“, 他所说的情况 „die Lage, die er beschreibt“. Es klingt schriftlich und genau. 这就是我们所需要的人。 Das sind genau die Leute, die wir brauchen.",
+      "explain": [
+        "Das Verb hat dann kein eigenes Objekt mehr: Das Nomen am Ende ist das, was gewusst, gesagt oder gebraucht wird. 你所选的学员 heißt „die Teilnehmenden, die du ausgewählt hast“. Wer handelt, steht vor 所: 王教授所提的问题 „die Fragen, die Professor Wang stellt“.",
+        "Im Gespräch lässt man 所 meist weg: 我知道的, 你选的学员. Mit 所 wird der Satz förmlicher, wie in Berichten, Aufsätzen und Reden. Bekannte Wörter mit diesem 所: 所有 „alles, was es gibt“, 无所谓 „egal“."
+      ],
+      "patterns": [
+        {
+          "form": "(Wer) + 所 + Verb + 的 (+ Nomen)",
+          "de": "das, was (jemand) …; der/die …, den (jemand) …"
+        },
+        {
+          "form": "所 + Verb + 的 + 是 …",
+          "de": "was man …, ist …"
+        }
+      ],
+      "examples": [
+        "h6-l145-s19",
+        "h6-l145-s20",
+        "h6-l145-s23"
+      ],
+      "pitfalls": [
+        "Hinter das Verb kommt kein Objekt: 我所认识的人 „die Leute, die ich kenne“, nicht 我所认识他们的人.",
+        "所 + Verb ist nicht 所以 „deshalb“: In 我所想的 steht ein Verb hinter 所, in 所以我想 beginnt ein neuer Satzteil."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g580",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 454",
+      "title": "Zwar (schriftlich): 虽 …，但 …",
+      "summary": "虽 (suī) ist die kurze, schriftliche Form von 虽然 „obwohl, zwar“. Es steht im ersten Satzteil direkt hinter dem Subjekt, der zweite beginnt mit 但 (dàn), 但是 oder 却 (què): 她虽精通五种语言，但说中文还是会紧张 (tā suī jīngtōng wǔ zhǒng yǔyán dàn shuō Zhōngwén háishi huì jǐnzhāng)。 Sie beherrscht zwar fünf Sprachen, wird beim Chinesischsprechen aber trotzdem nervös.",
+      "explain": [
+        "虽 klingt knapp und gehoben, wie in Zeitungen, Berichten und Reden. Oft folgt ein kurzes Adjektiv oder ein Verb: 实验虽小，但很重要 „das Experiment ist zwar klein, aber wichtig“. Im Gespräch sagt man meist 虽然 … 但是 ….",
+        "Ein Subjekt, das beide Satzteile teilen, steht vor 虽: 他虽年轻，却很有经验。 Hat der zweite Teil ein eigenes Subjekt, steht es hinter 但: 房间虽小，但我们住得很舒服 (fángjiān suī xiǎo dàn wǒmen zhù de hěn shūfu)。"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 虽 + …，但/却 + …",
+          "de": "zwar …, aber …"
+        },
+        {
+          "form": "虽 + Adjektiv，但 + …",
+          "de": "zwar …, aber … (knapp, schriftlich)"
+        }
+      ],
+      "examples": [
+        "h6-l146-s19",
+        "h6-l146-s20",
+        "h6-l146-s21"
+      ],
+      "pitfalls": [
+        "虽 steht nicht vor dem Subjekt: 她虽很累, nicht 虽她很累. Vor dem Subjekt steht 虽然: 虽然她很累，但是….",
+        "Beide Hälften gehören zusammen: Nach 虽 erwartet man ein 但, 但是 oder 却; ohne zweiten Teil bleibt der Satz in der Luft."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g589",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die kaiserlichen Beamtenprüfungen",
+      "summary": "Über viele Jahrhunderte wählte der chinesische Staat seine Beamten durch schriftliche Prüfungen aus, die 科举 (kējǔ) hießen. Sie begannen in der Sui-Zeit um 600 und wurden 1905 abgeschafft, nach rund 1300 Jahren.",
+      "explain": [
+        "In der Ming- und Qing-Zeit gab es drei Stufen, alle drei Jahre: die Prüfung in der Provinz, 乡试 (xiāngshì), die Prüfung in der Hauptstadt, 会试 (huìshì), und zuletzt die Palastprüfung vor dem Kaiser, 殿试 (diànshì). Wer dort Erster wurde, hieß 状元 (zhuàngyuán); im ersten Rang standen nur drei Namen.",
+        "Geprüft wurde vor allem, wie gut man die alten konfuzianischen Schriften kannte und wie man darüber schrieb. Viele lernten von Kind an jahrelang dafür, die meisten bestanden nie. Am 2. September 1905 bestimmte ein kaiserlicher Erlass, dass ab dem folgenden Jahr keine Prüfungen mehr stattfinden. Bis heute nennt man den Besten eines Jahrgangs, etwa bei der Hochschulaufnahmeprüfung, gern 状元 (zhuàngyuán)."
+      ],
+      "patterns": [
+        {
+          "form": "科举 (kējǔ)",
+          "de": "kaiserliche Beamtenprüfungen"
+        },
+        {
+          "form": "殿试 (diànshì)",
+          "de": "Palastprüfung vor dem Kaiser"
+        },
+        {
+          "form": "状元 (zhuàngyuán)",
+          "de": "Bester der Palastprüfung; Jahrgangsbester"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g609",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Xiangsheng (相声)",
+      "summary": "Xiangsheng, 相声 (xiàngsheng), ist eine Bühnenkunst zum Lachen. Meist stehen zwei Leute in langen Gewändern nebeneinander und reden: Der eine erzählt und macht die Witze, 逗哏 (dòugén), der andere fragt nach, staunt, widerspricht und gibt so die Stichworte, 捧哏 (pěnggén). Entstanden ist Xiangsheng um die Mitte des 19. Jahrhunderts in Peking, unter den Kaisern Xianfeng und Tongzhi der Qing-Zeit; heute ist es vor allem in Peking und Tianjin zu Hause.",
+      "explain": [
+        "Es gibt Xiangsheng allein, 单口 (dānkǒu), zu zweit, 对口 (duìkǒu), und zu dritt oder mehr, 群口 (qúnkǒu). Am häufigsten ist das Stück zu zweit. Man sagt, ein Xiangsheng-Spieler brauche vier Fertigkeiten: 说学逗唱 (shuō xué dòu chàng), also erzählen, Leute und Geräusche nachahmen, Witze machen und singen.",
+        "Die Pointe heißt 包袱 (bāofu), eigentlich „Bündel“: Man schnürt es langsam zu und öffnet es im richtigen Augenblick, dann lacht der Saal. Darum kommt es beim Xiangsheng sehr auf das Tempo an. 2008 kam Xiangsheng auf die zweite Liste des nationalen immateriellen Kulturerbes Chinas."
+      ],
+      "patterns": [
+        {
+          "form": "相声 (xiàngsheng)",
+          "de": "Xiangsheng, komischer Dialog"
+        },
+        {
+          "form": "逗哏 (dòugén) / 捧哏 (pěnggén)",
+          "de": "der Witzemacher / sein Partner, der die Stichworte gibt"
+        },
+        {
+          "form": "说学逗唱 (shuō xué dòu chàng)",
+          "de": "erzählen, nachahmen, Witze machen, singen"
+        },
+        {
+          "form": "包袱 (bāofu)",
+          "de": "die Pointe"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g600",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 440",
+      "title": "Erst wenn man es tut: 不尝不知道，一尝 …",
+      "summary": "Mit 不 + Verb + 不知道，一 + Verb + 才 … sagt man, dass man etwas erst merkt, wenn man es selbst tut, oft mit einer Überraschung: „Solange man es nicht (tut), weiß man es nicht; sobald man es (tut), …“. Dasselbe Verb steht zweimal. 这茶不尝不知道，一尝就喜欢上了。 Diesen Tee muss man probieren, dann mag man ihn sofort.",
+      "explain": [
+        "Im zweiten Teil steht oft 才知道 (cái zhīdào) „erst dann weiß man“ und danach, was man erfahren hat: 不看不知道，一看才知道他这一年画了这么多 (bù kàn bù zhīdào yí kàn cái zhīdào tā zhè yì nián huà le zhème duō)。 Erst beim Hinsehen merkt man, wie viel er in diesem Jahr gemalt hat. Mit 就 (jiù) folgt eher, was sofort geschieht: 一尝就喜欢上了 „probiert und sofort ins Herz geschlossen“.",
+        "Die Wendung ist fest und klingt mündlich und ein wenig werbend. Häufig ist 不比不知道，一比吓一跳 (bù bǐ bù zhīdào, yì bǐ xià yí tiào) „erst im Vergleich merkt man, wie groß der Unterschied ist“, eigentlich „vergleicht man, erschrickt man“."
+      ],
+      "patterns": [
+        {
+          "form": "不 + Verb + 不知道，一 + Verb + 才 / 就 …",
+          "de": "erst wenn man es tut, merkt man …"
+        }
+      ],
+      "examples": [
+        "h6-l149-s30",
+        "h6-l149-s35"
+      ],
+      "pitfalls": [
+        "Im ersten Teil steht 不 (bù), nicht 没 (méi): 不看不知道 (bù kàn bù zhīdào), nicht 没看不知道 (méi kàn bù zhīdào). Gemeint ist keine bestimmte Vergangenheit, sondern was allgemein gilt."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g629",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Heizen ohne Kohle (煤改电)",
+      "summary": "Früher heizten die ebenerdigen Häuser in Pekings Hutongs im Winter mit kleinen Kohleöfen, 小煤炉 (xiǎo méilú). Man verbrannte runde Briketts mit vielen Löchern, „Bienenwaben-Kohle“, 蜂窝煤 (fēngwōméi). Das machte die Winterluft schmutzig, und wer nachts nicht lüftete, konnte sich am Gas des Ofens vergiften (煤气中毒, méiqì zhòngdú). Seit 2001 stellt Peking die Altstadt darum auf Strom um: 煤改电 (méi gǎi diàn), „Kohle wird zu Strom“.",
+      "explain": [
+        "Angefangen hat es in Teilen der Bezirke Dongcheng und Xicheng mitten in der Altstadt; 2009 waren in der Innenstadt schon über 160.000 Haushalte in ebenerdigen Häusern umgestellt (Volkszeitung, 2014). Statt des Ofens stehen nun Speicherheizungen in den Zimmern, 蓄能电暖气 (xùnéng diànnuǎnqì): Sie laden sich nachts mit billigem Strom auf und geben die Wärme am Tag ab. Einen großen Teil der Geräte bezahlt die Stadt.",
+        "Danach ging es in die Dörfer und Vororte am Stadtrand, dort oft mit Wärmepumpen, 空气源热泵 (kōngqìyuán rèbèng), oder mit Erdgas, 天然气. Ganz verschwunden ist die Kohle noch nicht: 2026 berichtet die Pekinger Tageszeitung von einzelnen Siedlungen am Stadtrand, in denen man noch Kohle verbrennt. Für viele Ältere gehört der Ofen zur Erinnerung: Auf ihm stand der Wasserkessel, und im Winter röstete man darauf Süßkartoffeln."
+      ],
+      "patterns": [
+        {
+          "form": "煤改电 (méi gǎi diàn)",
+          "de": "Kohle wird zu Strom: die Heizung umstellen"
+        },
+        {
+          "form": "蜂窝煤 (fēngwōméi)",
+          "de": "Bienenwaben-Kohle, runde Briketts mit Löchern"
+        },
+        {
+          "form": "煤气中毒 (méiqì zhòngdú)",
+          "de": "Vergiftung am Gas des Kohleofens"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g620",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 426",
+      "title": "Unerwartet: 不料",
+      "summary": "不料 (búliào) leitet den zweiten Satzteil ein und sagt: Was jetzt kommt, hat niemand erwartet, oft etwas Unangenehmes. Davor steht, was man vorhatte oder dachte. 他本来想早一点儿回家，不料路上堵车了。 Eigentlich wollte er früher nach Hause, doch unerwartet kam er in einen Stau.",
+      "explain": [
+        "Im ersten Satzteil steht oft 本来, 以为 oder 正 …: Man hat etwas geplant oder erwartet. 不料 steht am Anfang des zweiten Teils, vor dem Subjekt: 我们正吃饭，不料停电了 (wǒmen zhèng chī fàn búliào tíng diàn le) „wir aßen gerade, da fiel unerwartet der Strom aus“. Oft folgen 突然, 却 oder 竟然 und verstärken die Überraschung.",
+        "不料 klingt schriftlich und erzählend; im Gespräch sagt man meist 没想到 (méi xiǎngdào). Die Überraschung kann auch gut sein: 我以为考不上，不料考了全班第一 „ich dachte, ich schaffe es nicht, und wurde unerwartet Klassenbester“. Eigentlich ist 不料 einfach 不 + 料 „vermuten“: „was man nicht vermutet hatte“."
+      ],
+      "patterns": [
+        {
+          "form": "A (本来 / 以为 …)，不料 B",
+          "de": "A, doch unerwartet B"
+        },
+        {
+          "form": "正 …，不料 …",
+          "de": "gerade als …, da …"
+        },
+        {
+          "form": "不料 + 突然 / 却 / 竟然 …",
+          "de": "doch plötzlich / ausgerechnet …"
+        }
+      ],
+      "examples": [
+        "h6-l155-s11",
+        "h6-l155-s12",
+        "h6-l155-s13"
+      ],
+      "pitfalls": [
+        "不料 beginnt keinen Satz aus dem Nichts: Davor muss stehen, was man erwartet oder vorhatte.",
+        "Nicht mit 意外 verwechseln: 意外 ist Adjektiv oder Nomen („unerwartet; Unfall“: 出了意外), 不料 verbindet zwei Satzteile."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g640",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 450",
+      "title": "Wenn Dinge etwas bewirken: 阳光把 …",
+      "summary": "In diesen 把-Sätzen handelt kein Mensch. Vorn steht eine Sache oder eine Kraft der Natur wie Sonne, Wind, Regen oder Licht, nach 把 das Ding, das sich verändert, und am Ende, was daraus wird. 大风把窗户吹开了 (dà fēng bǎ chuānghu chuī kāi le)。 Der starke Wind hat das Fenster aufgedrückt.",
+      "explain": [
+        "Vorn steht die Ursache: 阳光 (yángguāng), 月光, 大风, 大雨, 雪, 灯光, 暖气. Das Verb sagt, wie sie wirkt: 照 (zhào) „scheinen“, 吹 (chuī) „wehen“, 淋 (lín) „nass regnen“, 晒 (shài) „in der Sonne brennen“. 下午的大雨把他的衣服淋湿了 (xiàwǔ de dàyǔ bǎ tā de yīfu lín shī le)。 Der Regen am Nachmittag hat seine Kleidung durchnässt.",
+        "Wie in jedem 把-Satz steht hinter dem Verb ein Ergebnis: 开, 湿, 亮, eine Richtung wie 下来 (xiàlái) oder 得 (de) mit einer Beschreibung. 阳光把房间照亮了 (yángguāng bǎ fángjiān zhào liàng le) „die Sonne hat das Zimmer hell gemacht“, 月光把地上照得像霜一样 (yuèguāng bǎ dìshang zhào de xiàng shuāng yíyàng) „das Mondlicht lässt den Boden wie Reif aussehen“.",
+        "Im Deutschen wird die Sache einfach zum Subjekt: „Der Wind hat das Fenster aufgedrückt.“ Steht nach 把 eine Person, die danach etwas fühlt oder tut, ist es die Form aus Lektion {lektion:h6-g460}: 那个消息把她高兴得跳了起来 (nàge xiāoxi bǎ tā gāoxìng de tiào le qǐlái)."
+      ],
+      "patterns": [
+        {
+          "form": "Sache + 把 + Ding + Verb + Ergebnis",
+          "de": "die Sache verändert das Ding: 风把门吹开了"
+        },
+        {
+          "form": "Sache + 把 + Ding + Verb + 得 (de) + Beschreibung",
+          "de": "macht das Ding so, dass …: 照得很亮 (zhào de hěn liàng)"
+        }
+      ],
+      "examples": [
+        "h6-l159-s20",
+        "h6-l159-s21",
+        "h6-l159-s23"
+      ],
+      "pitfalls": [
+        "Ohne Ergebnis geht es nicht: 风把窗户吹 ist falsch, richtig ist 风把窗户吹开了.",
+        "Nach 把 steht ein bestimmtes Ding, das man kennt: 风把我的帽子吹走了 „mein Hut“, nicht irgendein Hut."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g649",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Der Mond der Heimat",
+      "summary": "In China steht der Mond für die Heimat und für Menschen, die weit weg sind: Alle sehen denselben Mond. Wer in der Fremde zum Mond schaut, denkt an zu Hause. Dieses Heimweh heißt 思乡 (sīxiāng), und viele alte Gedichte erzählen davon.",
+      "explain": [
+        "李白 schrieb „Gedanken in einer stillen Nacht“, 静夜思 (Jìng yè sī): 床前明月光，疑是地上霜。举头望明月，低头思故乡 (chuáng qián míng yuèguāng yí shì dì shàng shuāng jǔ tóu wàng míng yuè dītóu sī gùxiāng)。 „Vor dem Bett das helle Mondlicht, ist es Reif auf dem Boden? Ich hebe den Kopf und sehe den hellen Mond, ich senke den Kopf und denke an die Heimat.“ Fast jedes Kind in China kann es auswendig. Die bekannte Fassung steht in späteren Sammlungen; ältere Drucke haben an zwei Stellen andere Wörter.",
+        "杜甫 (Dù Fǔ) schrieb in einer Herbstnacht im Krieg, weit weg von seinen jüngeren Brüdern: 露从今夜白，月是故乡明 (lù cóng jīn yè bái yuè shì gùxiāng míng) „Der Tau ist von heute Nacht an weiß, der Mond ist in der Heimat am hellsten.“ 月是故乡明 (yuè shì gùxiāng míng) sagt man bis heute, wenn einem in der Fremde nichts so gut vorkommt wie zu Hause.",
+        "王维 (Wáng Wéi) schrieb als junger Mann fern von der Familie: 独在异乡为异客，每逢佳节倍思亲 (dú zài yìxiāng wéi yìkè měi féng jiājié bèi sī qīn) „Allein in der Fremde, ein Fremder unter Fremden: An jedem Festtag vermisse ich die Meinen doppelt.“ Den zweiten Teil sagt man an Festen, wenn jemand nicht nach Hause kann."
+      ],
+      "patterns": [
+        {
+          "form": "举头望明月，低头思故乡 (jǔ tóu wàng míng yuè dītóu sī gùxiāng)",
+          "de": "Kopf hoch zum Mond, Gedanken an die Heimat (Li Bai)"
+        },
+        {
+          "form": "月是故乡明 (yuè shì gùxiāng míng)",
+          "de": "der Mond ist in der Heimat am hellsten (Du Fu)"
+        },
+        {
+          "form": "每逢佳节倍思亲 (měi féng jiājié bèi sī qīn)",
+          "de": "an Festtagen vermisst man die Familie doppelt (Wang Wei)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g669",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Mulan (花木兰)",
+      "summary": "Die Geschichte von Mulan (木兰, Mùlán; heute oft 花木兰, Huā Mùlán) steht in einem alten Volkslied, dem „Gedicht von Mulan“ (木兰诗, Mùlán shī), wohl aus der Zeit der Nördlichen Dynastien. Überliefert ist es in der Sammlung 乐府诗集 (Yuèfǔ shījí) aus der Song-Zeit. Mulans alter Vater soll in den Krieg, einen älteren Bruder gibt es nicht; also kauft sie Pferd und Sattel und zieht an seiner Stelle los. Kinder in China lernen das Gedicht in der Mittelschule.",
+      "explain": [
+        "Am Anfang sitzt Mulan am Webstuhl: 唧唧复唧唧，木兰当户织 (jījī fù jījī Mùlán dāng hù zhī) „Klick-klack und klick-klack, Mulan webt an der Tür“. Der Befehl des Herrschers kommt in zwölf Rollen, und in jeder steht der Name des Vaters: 军书十二卷，卷卷有爷名 (jūn shū shí’èr juàn juàn juàn yǒu yé míng). 爷 (yé) heißt hier „Vater“, 卷 (juàn) ist die Rolle, auf der man früher schrieb. Daher sagt man 替父从军 (tì fù cóng jūn) „für den Vater in den Krieg ziehen“.",
+        "Nach vielen Jahren lehnt Mulan ein hohes Amt ab und will nur nach Hause. Dort zieht sie ihr altes Kleid an, und die Kameraden staunen: 同行十二年，不知木兰是女郎 (tóngxíng shí’èr nián bù zhī Mùlán shì nǚláng) „Zwölf Jahre zogen sie zusammen und wussten nicht, dass Mulan eine Frau war.“ Das Gedicht endet mit zwei Hasen, die nebeneinander laufen: Wer sieht da, welcher Männchen und welcher Weibchen ist? Daraus kommt das Chengyu 扑朔迷离 (pūshuò mílí) „verworren, schwer zu durchschauen“."
+      ],
+      "patterns": [
+        {
+          "form": "唧唧复唧唧，木兰当户织 (jījī fù jījī Mùlán dāng hù zhī)",
+          "de": "Anfang: Mulan am Webstuhl"
+        },
+        {
+          "form": "军书十二卷，卷卷有爷名 (jūn shū shí’èr juàn juàn juàn yǒu yé míng)",
+          "de": "zwölf Rollen, in jeder der Name des Vaters"
+        },
+        {
+          "form": "替父从军 (tì fù cóng jūn)",
+          "de": "für den Vater in den Krieg ziehen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g660",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 414",
+      "title": "Einmal gründlich: 一番",
+      "summary": "番 (fān) zählt Handlungen, fast immer als 一番 (yì fān) „einmal gründlich, mit einiger Mühe“. Es steht hinter einem zweisilbigen Verb oder vor einem Nomen wie 讨论: 经过一番讨论，我们终于达成了一致。 Nach längerer Diskussion haben wir uns endlich geeinigt.",
+      "explain": [
+        "Hinter dem Verb: 研究一番 (yánjiū yì fān) „sich das gründlich ansehen“, 打扮了一番 (dǎban le yì fān) „hat sich sorgfältig zurechtgemacht“, 商量了一番 (shāngliang le yì fān) „hat sich eingehend beraten“. Anders als 一下 klingt 一番 nach Zeit und Mühe und eher schriftlich.",
+        "Vor dem Nomen, meist nach 经过 oder als Objekt: 经过一番争论 (jīngguò yì fān zhēnglùn) „nach heftigem Streit“, 一番心意 (yì fān xīnyì) „eine gut gemeinte Geste“. Feste Wendungen: 三番五次 (sān fān wǔ cì) „immer wieder“ und 翻了一番 (fān le yì fān) „hat sich verdoppelt“."
+      ],
+      "patterns": [
+        {
+          "form": "V（了）一番",
+          "de": "etwas gründlich, mit Mühe tun"
+        },
+        {
+          "form": "经过一番 + 讨论 / 争论 / 努力",
+          "de": "nach längerer Diskussion / heftigem Streit / großer Mühe"
+        },
+        {
+          "form": "翻了一番",
+          "de": "hat sich verdoppelt"
+        }
+      ],
+      "examples": [
+        "h6-l165-s42",
+        "h6-l165-s43",
+        "h6-l165-s45",
+        "h6-l165-s46"
+      ],
+      "pitfalls": [
+        "Meist steht nur 一 davor; 两番 oder 五番 sagt man im Alltag nicht (dafür 两次, 五次). 一 wird vor 番 im vierten Ton gelesen: yì fān.",
+        "Nicht mit 翻 (fān) „umdrehen, übersetzen“ verwechseln: gleich gelesen, anderes Zeichen. In 翻了一番 stehen beide nebeneinander."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g680",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 420",
+      "title": "Nicht unbedingt: 未必",
+      "summary": "未必 (wèibì) heißt „nicht unbedingt, nicht notwendigerweise“. Man widerspricht damit vorsichtig einer Annahme: Es kann so sein, muss aber nicht. 贵的东西未必好。 Teure Sachen sind nicht unbedingt gut.",
+      "explain": [
+        "未必 steht vor dem Verb oder Adjektiv: 她未必高兴 (tā wèibì gāoxìng) „sie freut sich nicht unbedingt“, 问了也未必会说 „selbst wenn man fragt, sagt sie es nicht unbedingt“. Es bedeutet dasselbe wie 不一定 (bù yídìng), klingt aber etwas gehobener; im Gespräch hört man beides.",
+        "Als kurze Antwort sagt man 那也未必 (nà yě wèibì) „Das muss nicht sein“ oder einfach 未必. Mit einer zweiten Verneinung wird es vorsichtig positiv: 未必不好 (wèibì bù hǎo) „muss nicht schlecht sein, kann sogar gut sein“."
+      ],
+      "patterns": [
+        {
+          "form": "未必 + Verb / Adjektiv",
+          "de": "nicht unbedingt …"
+        },
+        {
+          "form": "那也未必。",
+          "de": "Das muss nicht sein."
+        },
+        {
+          "form": "未必不 + Adjektiv",
+          "de": "muss nicht … sein, kann sogar … sein"
+        }
+      ],
+      "examples": [
+        "h6-l169-s11",
+        "h6-l169-s12",
+        "h6-l169-s13",
+        "h6-l169-s14"
+      ],
+      "pitfalls": [
+        "未必 ist keine Pflicht, die wegfällt. „Man muss nicht“ heißt 不用 oder 不必 (búbì): 你不必来 „du brauchst nicht zu kommen“. 你未必来 ergibt keinen Sinn; 他未必来 heißt „er kommt vielleicht nicht“.",
+        "Nicht mit 必须 (bìxū) „müssen“ verwechseln: 未必 sagt nichts darüber, was jemand tun soll, nur wie sicher etwas ist."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g681",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 458",
+      "title": "Selbst wenn: 就算 …，也 …",
+      "summary": "就算 (jiùsuàn) nimmt etwas an, das sein könnte, und sagt dann: Selbst in diesem Fall bleibt es dabei. Der zweite Teil beginnt meist mit 也 (yě) vor dem Verb. 就算你逼我，我也不走。 Selbst wenn du mich zwingst, gehe ich nicht.",
+      "explain": [
+        "就算 ist ein Wort der gesprochenen Sprache und klingt oft entschlossen oder trotzig. Die Annahme kann wirklich eintreten oder nur gedacht sein: 就算明天下雨，我们也去 (jiùsuàn míngtiān xiàyǔ, wǒmen yě qù) „selbst wenn es morgen regnet, gehen wir“, 就算他说得对 (jiùsuàn tā shuō de duì) „selbst wenn er recht hat“.",
+        "就算 steht vor oder hinter dem Subjekt: 就算我去了 oder 我就算去了. Im zweiten Teil steht 也 oder 还是 (háishi): 就算再忙，还是要吃早饭 „auch wenn man noch so viel zu tun hat, muss man frühstücken“. Dasselbe sagt 即使 (jíshǐ), das man schon kennt; es klingt gehobener."
+      ],
+      "patterns": [
+        {
+          "form": "就算 A，(Subjekt) 也 B",
+          "de": "selbst wenn A, (trotzdem) B"
+        },
+        {
+          "form": "就算 A，还是 B",
+          "de": "auch wenn A, doch B"
+        }
+      ],
+      "examples": [
+        "h6-l170-s11",
+        "h6-l170-s12",
+        "h6-l170-s13",
+        "h6-l170-s15"
+      ],
+      "pitfalls": [
+        "Ohne 也 oder 还是 im zweiten Teil wirkt der Satz unvollständig.",
+        "In 那就算了 „dann eben nicht, vergiss es“ gehört 就 nicht zu 算: Das ist kein „selbst wenn“, sondern 就 + 算了 „lassen wir es“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g689",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Für die alten Eltern sorgen",
+      "summary": "Das Zeichen 孝 (xiào) „Kindesliebe, Achtung vor den Eltern“ besteht oben aus einem Teil von 老 (lǎo) „alt“ und unten aus 子 (zǐ) „Kind“: Das Kind trägt den Alten. So erklärt es schon das alte Zeichenwörterbuch 说文解字 (Shuōwén Jiězì) aus der Zeit um 100 n. Chr.: 子承老也 (zǐ chéng lǎo yě) „das Kind stützt den Alten“. Wer gut zu seinen Eltern ist, heißt bis heute 孝顺 (xiàoshùn).",
+      "explain": [
+        "In den Gesprächen des Konfuzius, 论语 (Lúnyǔ), steht der Satz 父母在，不远游，游必有方 (fùmǔ zài bù yuǎn yóu yóu bì yǒu fāng): „Solange die Eltern leben, reist man nicht weit weg; und wenn doch, dann an einen Ort, den sie kennen.“ Viele, die heute fern von ihren Eltern arbeiten oder studieren, kennen ihn und lesen den zweiten Teil als Erlaubnis: Weggehen ja, aber die Eltern sollen wissen, wo man ist.",
+        "An anderer Stelle sagt Konfuzius, 孝 (xiào) sei mehr als Versorgen: Auch Hunde und Pferde werden gefüttert. 至于犬马，皆能有养；不敬，何以别乎 (zhìyú quǎn mǎ jiē néng yǒu yǎng bú jìng héyǐ bié hū) „Ohne Achtung, wo wäre da der Unterschied?“ Darum fragen sich Kinder, die weit weg leben, nicht nur, wer die Eltern versorgt, sondern auch, wie sie ihnen aus der Ferne Achtung und Nähe zeigen. Wie man in China den Lebensabend verbringt, steht in Lektion {lektion:h6-g189}."
+      ],
+      "patterns": [
+        {
+          "form": "孝 (xiào)",
+          "de": "Kindesliebe, Achtung vor den Eltern"
+        },
+        {
+          "form": "孝顺 (xiàoshùn)",
+          "de": "gut zu den Eltern sein"
+        },
+        {
+          "form": "父母在，不远游 (fùmǔ zài bù yuǎn yóu)",
+          "de": "solange die Eltern leben, reist man nicht weit"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g685",
+      "level": 6,
+      "ref": "HSK-Lehrplan 2025, Stufe 6: Nr. 458",
+      "title": "Gegenüberstellung: 就算, 即使, 哪怕",
+      "summary": "Alle drei heißen „selbst wenn, auch wenn“, und im zweiten Teil steht 也 (oder 都, 还是). Sie unterscheiden sich im Ton: 就算 ist mündlich und klingt oft entschlossen, 即使 ist neutral und passt auch in geschriebene Texte, 哪怕 betont einen äußersten oder ganz kleinen Fall.",
+      "explain": [
+        "即使 (jíshǐ) passt fast überall, im Gespräch wie in der Zeitung. 就算 (Lektion {lektion:h6-g681}) hört man vor allem im Gespräch, beim Streiten, Versprechen oder Überreden: 就算你妈妈不让你去，你也得去 (jiùsuàn nǐ māma bú ràng nǐ qù nǐ yě děi qù)！",
+        "哪怕 (nǎpà) steht gern bei 只 (zhǐ), 再 (zài), 一点儿 oder einer kleinen Zahl: 哪怕只有一天 „und wäre es nur ein Tag“, 哪怕再累 „so müde man auch ist“. Oft zeigt es, dass man sogar das Äußerste in Kauf nimmt."
+      ],
+      "patterns": [
+        {
+          "form": "就算 A，也 B",
+          "de": "selbst wenn A, B (mündlich, entschlossen)"
+        },
+        {
+          "form": "即使 A，也 B",
+          "de": "auch wenn A, B (neutral, auch schriftlich)"
+        },
+        {
+          "form": "哪怕 A，也 B",
+          "de": "und wäre es nur / noch so A, B"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "就算",
+            "text": "Mündlich, oft entschlossen oder trotzig.",
+            "sentence": "h6-l171-s32"
+          },
+          {
+            "label": "即使",
+            "text": "Neutral, auch in geschriebenen Texten.",
+            "sentence": "h6-l171-s33"
+          },
+          {
+            "label": "哪怕",
+            "text": "Betont einen äußersten oder ganz kleinen Fall.",
+            "sentence": "h6-l171-s34"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Haoran sagt Paul mit Nachdruck, er müsse zu seiner Mutter fahren, auch wenn sie es ihm verbietet.",
+            "answer": "h6-l171-s32",
+            "wrong": [
+              "h6-l171-s34"
+            ],
+            "why": "Ein entschlossener Satz im Gespräch: Das klingt nach 就算. Der Satz mit 哪怕 betont einen ganz kleinen Fall."
+          },
+          {
+            "situation": "In einem Zeitungsartikel steht sachlich, dass man auch aus der Ferne jede Woche anrufen kann.",
+            "answer": "h6-l171-s33",
+            "wrong": [
+              "h6-l171-s32"
+            ],
+            "why": "Neutral und geschrieben: Dazu passt 即使. 就算 klingt nach Gespräch und Nachdruck."
+          },
+          {
+            "situation": "Paul meint, selbst ein einziger Tag bei der Mutter sei es wert.",
+            "answer": "h6-l171-s34",
+            "wrong": [
+              "h6-l171-s33"
+            ],
+            "why": "Der kleinste Fall, nur ein Tag: Das betont 哪怕, oft mit 只."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "h6-g709",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Neun mal neun Wintertage",
+      "summary": "Mit der Wintersonnenwende, 冬至 (dōngzhì), beginnt in Nordchina das „Zählen der Neunen“, 数九 (shǔ jiǔ): Man teilt die kälteste Zeit des Jahres in neun Abschnitte zu je neun Tagen, zusammen 81 Tage. Am 冬至 ist der Tag am kürzesten; danach werden die Tage wieder länger.",
+      "explain": [
+        "Schon das 荆楚岁时记 (Jīng Chǔ suìshí jì), eine Festbeschreibung aus dem 6. Jahrhundert, nennt die 81 Tage ab dem 冬至, nach denen „die Kälte zu Ende“ ist. Bis heute kennen viele Kinder ein Lied dazu, das 九九歌 (jiǔjiǔ gē): im dritten und vierten Abschnitt gehe man auf dem Eis, im siebten tauen die Flüsse auf.",
+        "In Peking malte man zur Ming-Zeit am 冬至 einen Pflaumenzweig mit 81 Blütenblättern und färbte jeden Tag eines davon. So beschreiben es 刘侗 (Liú Tóng) und 于奕正 (Yú Yìzhèng) in ihrem Buch über die Hauptstadt aus der Ming-Zeit: Sind alle Blätter gefärbt, ist der Frühling da. Diese Tafel heißt 九九消寒图 (jiǔjiǔ xiāo hán tú), „Bild zum Vertreiben der Kälte“. Es gibt sie auch als neun Zeichen mit je neun Strichen, von denen man jeden Tag einen Strich schreibt.",
+        "Zum 冬至 isst man im Norden Jiaozi; im Süden essen viele Familien stattdessen 汤圆 (tāngyuán), süße Klöße aus Klebreis. Im Winter 2028/29 dauern die 81 Tage vom 21. Dezember bis zum 11. März."
+      ],
+      "patterns": [
+        {
+          "form": "冬至 (dōngzhì)",
+          "de": "Wintersonnenwende"
+        },
+        {
+          "form": "数九 (shǔ jiǔ)",
+          "de": "die Neunen zählen"
+        },
+        {
+          "form": "九九消寒图 (jiǔjiǔ xiāo hán tú)",
+          "de": "Tafel gegen die Kälte (81 Blütenblätter oder Striche)"
+        },
+        {
+          "form": "冬至吃饺子 (dōngzhì chī jiǎozi)",
+          "de": "zur Wintersonnenwende Jiaozi essen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

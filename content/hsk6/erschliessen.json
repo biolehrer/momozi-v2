@@ -956,6 +956,195 @@
         "发现|fa1 xian4",
         "现代|xian4 dai4"
       ]
+    },
+    "视力|shi4 li4": {
+      "wrong": [
+        "电视|dian4 shi4",
+        "力气|li4 qi5",
+        "能力|neng2 li4"
+      ]
+    },
+    "听觉|ting1 jue2": {
+      "wrong": [
+        "感觉|gan3 jue2",
+        "听说|ting1 shuo1",
+        "睡觉|shui4 jiao4"
+      ]
+    },
+    "减压|jian3 ya1": {
+      "wrong": [
+        "减少|jian3 shao3",
+        "压力|ya1 li4",
+        "减肥|jian3 fei2"
+      ]
+    },
+    "自言自语|zi4 yan2 zi4 yu3": {
+      "wrong": [
+        "自己|zi4 ji3",
+        "语言|yu3 yan2",
+        "自由|zi4 you2"
+      ]
+    },
+    "乐器|yue4 qi4": {
+      "wrong": [
+        "音乐|yin1 yue4",
+        "机器|ji1 qi4",
+        "电器|dian4 qi4"
+      ]
+    },
+    "民歌|min2 ge1": {
+      "wrong": [
+        "人民|ren2 min2",
+        "歌手|ge1 shou3",
+        "农民|nong2 min2"
+      ]
+    },
+    "艺人|yi4 ren2": {
+      "wrong": [
+        "艺术|yi4 shu4",
+        "工人|gong1 ren2",
+        "名人|ming2 ren2"
+      ]
+    },
+    "自来水|zi4 lai2 shui3": {
+      "wrong": [
+        "自然|zi4 ran2",
+        "后来|hou4 lai2",
+        "水果|shui3 guo3"
+      ]
+    },
+    "工地|gong1 di4": {
+      "wrong": [
+        "工厂|gong1 chang3",
+        "地铁|di4 tie3",
+        "工具|gong1 ju4"
+      ]
+    },
+    "天然气|tian1 ran2 qi4": {
+      "wrong": [
+        "天气|tian1 qi4",
+        "自然|zi4 ran2",
+        "空气|kong1 qi4"
+      ]
+    },
+    "可行|ke3 xing2": {
+      "wrong": [
+        "可怕|ke3 pa4",
+        "不行|bu4 xing2",
+        "可爱|ke3 ai4"
+      ]
+    },
+    "月光|yue4 guang1": {
+      "wrong": [
+        "月亮|yue4 liang5",
+        "阳光|yang2 guang1",
+        "光明|guang1 ming2"
+      ]
+    },
+    "通话|tong1 hua4": {
+      "wrong": [
+        "通知|tong1 zhi1",
+        "电话|dian4 hua4",
+        "通过|tong1 guo4"
+      ]
+    },
+    "母语|mu3 yu3": {
+      "wrong": [
+        "母亲|mu3 qin1",
+        "外语|wai4 yu3",
+        "汉语|han4 yu3"
+      ]
+    },
+    "身心|shen1 xin1": {
+      "wrong": [
+        "身体|shen1 ti3",
+        "心情|xin1 qing2",
+        "关心|guan1 xin1"
+      ]
+    },
+    "天下|tian1 xia4": {
+      "wrong": [
+        "天气|tian1 qi4",
+        "下午|xia4 wu3",
+        "地下|di4 xia4"
+      ]
+    },
+    "王子|wang2 zi3": {
+      "wrong": [
+        "儿子|er2 zi5",
+        "孩子|hai2 zi5",
+        "客人|ke4 ren2"
+      ]
+    },
+    "军人|jun1 ren2": {
+      "wrong": [
+        "工人|gong1 ren2",
+        "客人|ke4 ren2",
+        "冠军|guan4 jun1"
+      ]
+    },
+    "民主|min2 zhu3": {
+      "wrong": [
+        "主人|zhu3 ren2",
+        "人民|ren2 min2",
+        "主意|zhu3 yi5"
+      ]
+    },
+    "机动车|ji1 dong4 che1": {
+      "wrong": [
+        "机场|ji1 chang3",
+        "自行车|zi4 xing2 che1",
+        "动物|dong4 wu4"
+      ]
+    },
+    "空地|kong4 di4": {
+      "wrong": [
+        "空气|kong1 qi4",
+        "地铁|di4 tie3",
+        "空调|kong1 tiao2"
+      ]
+    },
+    "青春期|qing1 chun1 qi1": {
+      "wrong": [
+        "青年|qing1 nian2",
+        "学期|xue2 qi1",
+        "春天|chun1 tian1"
+      ]
+    },
+    "好学|hao4 xue2": {
+      "wrong": [
+        "好看|hao3 kan4",
+        "学生|xue2 sheng1",
+        "同学|tong2 xue2"
+      ]
+    },
+    "同类|tong2 lei4": {
+      "wrong": [
+        "同事|tong2 shi4",
+        "人类|ren2 lei4",
+        "分类|fen1 lei4"
+      ]
+    },
+    "奶粉|nai3 fen3": {
+      "wrong": [
+        "牛奶|niu2 nai3",
+        "奶奶|nai3 nai5",
+        "面粉|mian4 fen3"
+      ]
+    },
+    "血型|xue4 xing2": {
+      "wrong": [
+        "类型|lei4 xing2",
+        "新型|xin1 xing2",
+        "血液|xue4 ye4"
+      ]
+    },
+    "流入|liu2 ru4": {
+      "wrong": [
+        "流行|liu2 xing2",
+        "收入|shou1 ru4",
+        "进入|jin4 ru4"
+      ]
     }
   }
 }

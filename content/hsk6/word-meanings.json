@@ -1392,6 +1392,470 @@
     "原材料|yuan2 cai2 liao4": {
       "m": "Rohstoff (und Material); Rohstoffe",
       "was": "Rohstoffe"
+    },
+    "焦虑|jiao1 lv4": {
+      "m": "voller Sorge (innerlich unruhig); besorgt",
+      "was": "ängstlich; besorgt"
+    },
+    "脆弱|cui4 ruo4": {
+      "m": "verletzlich (empfindlich, seelisch); zerbrechlich",
+      "was": "zerbrechlich; schwach"
+    },
+    "自我|zi4 wo3": {
+      "m": "das eigene Ich; Selbst-",
+      "was": "selbst; Selbst-"
+    },
+    "认知|ren4 zhi1": {
+      "m": "Kognition (Wahrnehmen und Denken); Wahrnehmung",
+      "was": "Wahrnehmung; Erkenntnis"
+    },
+    "脑子|nao3 zi5": {
+      "m": "Hirn (im Alltag); Verstand",
+      "was": "Gehirn; Verstand"
+    },
+    "头脑|tou2 nao3": {
+      "m": "klarer Kopf (Denkvermögen); Verstand",
+      "was": "Kopf; Verstand"
+    },
+    "视觉|shi4 jue2": {
+      "m": "Sehsinn; visuell",
+      "was": "Sehen; visuell"
+    },
+    "听觉|ting1 jue2": {
+      "m": "Hörsinn; auditiv",
+      "was": "Gehör; Hörsinn"
+    },
+    "声调|sheng1 diao4": {
+      "m": "Silbenton (erster bis vierter Ton); Ton",
+      "was": "Ton (Silbenton)"
+    },
+    "采集|cai3 ji2": {
+      "m": "erfassen (Daten, Proben); erheben (Daten)",
+      "was": "sammeln; erheben (Daten)"
+    },
+    "筛选|shai1 xuan3": {
+      "m": "aussieben (streng auswählen); filtern",
+      "was": "auswählen; filtern"
+    },
+    "个体|ge4 ti3": {
+      "m": "Individuum (der Einzelne); selbstständig",
+      "was": "Individuum; einzeln; selbstständig"
+    },
+    "理性|li3 xing4": {
+      "m": "rationales Denken; rational",
+      "was": "Vernunft; rational"
+    },
+    "虽|sui1": {
+      "m": "zwar (schriftlich); obwohl",
+      "was": "obwohl"
+    },
+    "精通|jing1 tong1": {
+      "m": "fließend beherrschen (Sprache, Fach); sich gut auskennen",
+      "was": "beherrschen; sich gut auskennen"
+    },
+    "传授|chuan2 shou4": {
+      "m": "Wissen vermitteln; vermitteln",
+      "was": "lehren; vermitteln"
+    },
+    "给予|ji3 yu3": {
+      "m": "gewähren (Hilfe, Lob, Chancen); zukommen lassen",
+      "was": "geben; gewähren"
+    },
+    "巧妙|qiao3 miao4": {
+      "m": "raffiniert (klug ausgedacht); einfallsreich",
+      "was": "geschickt; raffiniert"
+    },
+    "活力|huo2 li4": {
+      "m": "Schwung (frische Kraft); Vitalität",
+      "was": "Vitalität; Energie"
+    },
+    "剧本|ju4 ben3": {
+      "m": "Textbuch (eines Stücks); Drehbuch",
+      "was": "Drehbuch; Theaterstück"
+    },
+    "手法|shou3 fa3": {
+      "m": "Machart (in Kunst und Literatur); Technik",
+      "was": "Technik; Methode"
+    },
+    "鲜明|xian1 ming2": {
+      "m": "leuchtend (Farben); klar erkennbar",
+      "was": "deutlich; klar; leuchtend"
+    },
+    "大师|da4 shi1": {
+      "m": "großer Meister (in Kunst oder Fach); Meister(in)",
+      "was": "Meister(in)"
+    },
+    "才华|cai2 hua2": {
+      "m": "Talent (glänzende Begabung); Begabung",
+      "was": "Talent; Begabung"
+    },
+    "演奏|yan3 zou4": {
+      "m": "auf einem Instrument spielen; musizieren; aufführen",
+      "was": "spielen (Instrument); aufführen"
+    },
+    "歌唱|ge1 chang4": {
+      "m": "singen (gehoben); Gesang",
+      "was": "singen; Gesang"
+    },
+    "曲|qu3": {
+      "m": "Musikstück (Lied, Melodie)",
+      "was": "Lied; Melodie; Musikstück"
+    },
+    "动听|dong4 ting1": {
+      "m": "wohlklingend; angenehm zu hören",
+      "was": "angenehm zu hören; bewegend"
+    },
+    "古典|gu3 dian3": {
+      "m": "klassisch (aus alter Zeit); Klassik",
+      "was": "klassisch"
+    },
+    "高超|gao1 chao1": {
+      "m": "meisterhaft (Können, Technik)",
+      "was": "hervorragend; meisterhaft"
+    },
+    "场次|chang3 ci4": {
+      "m": "Spieltermin (Vorstellung im Kino, Theater)",
+      "was": "Vorstellung (Kino, Theater); Spieltermin"
+    },
+    "争吵|zheng1 chao3": {
+      "m": "sich laut streiten (Wortwechsel); Streit",
+      "was": "streiten; Streit"
+    },
+    "听话|ting1 hua4": {
+      "m": "folgsam (hört aufs Wort); gehorsam",
+      "was": "gehorsam; folgen"
+    },
+    "母|mu3": {
+      "m": "Weibchen (bei Tieren); Mutter",
+      "was": "Mutter; weiblich (Tier)"
+    },
+    "足|zu2": {
+      "m": "reichlich (volle Menge); Fuß",
+      "was": "Fuß; genug"
+    },
+    "限度|xian4 du4": {
+      "m": "Grenze des Möglichen; Limit",
+      "was": "Grenze; Limit"
+    },
+    "设想|she4 xiang3": {
+      "m": "sich ausmalen (Plan, Zukunft); sich vorstellen; Vorstellung",
+      "was": "sich vorstellen; Vorstellung"
+    },
+    "争论|zheng1 lun4": {
+      "m": "debattieren (über Meinungen); streiten",
+      "was": "streiten; debattieren"
+    },
+    "拆除|chai1 chu2": {
+      "m": "abreißen (Bauten, Anlagen); entfernen",
+      "was": "abreißen; entfernen"
+    },
+    "坚固|jian1 gu4": {
+      "m": "fest (gebaut); stabil",
+      "was": "fest; stabil"
+    },
+    "精心|jing1 xin1": {
+      "m": "mit großer Sorgfalt; sorgfältig",
+      "was": "sorgfältig"
+    },
+    "料|liao4": {
+      "m": "Material (Stoff, Zutaten); vermuten",
+      "was": "Material; vermuten"
+    },
+    "爆|bao4": {
+      "m": "platzen; explodieren",
+      "was": "explodieren; platzen"
+    },
+    "爆炸|bao4 zha4": {
+      "m": "explodieren (mit Wucht); Explosion",
+      "was": "explodieren; Explosion"
+    },
+    "干燥|gan1 zao4": {
+      "m": "trocken (Luft, Klima)",
+      "was": "trocken"
+    },
+    "角落|jiao3 luo4": {
+      "m": "Ecke (eines Raums); Winkel",
+      "was": "Ecke; Winkel"
+    },
+    "灭|mie4": {
+      "m": "ausgehen (Feuer, Licht); löschen; vernichten",
+      "was": "löschen; ausgehen; vernichten"
+    },
+    "走廊|zou3 lang2": {
+      "m": "Korridor; Flur",
+      "was": "Flur; Korridor"
+    },
+    "损伤|sun3 shang1": {
+      "m": "Schaden (Verletzung); verletzen",
+      "was": "verletzen; Schaden"
+    },
+    "清|qing1": {
+      "m": "klar (deutlich); rein; begleichen",
+      "was": "klar; rein; begleichen"
+    },
+    "社|she4": {
+      "m": "Verein; Gesellschaft",
+      "was": "Gesellschaft; Verein"
+    },
+    "活跃|huo2 yue4": {
+      "m": "lebhaft (rege dabei); aktiv",
+      "was": "aktiv; lebhaft"
+    },
+    "远程|yuan3 cheng2": {
+      "m": "aus der Ferne (online); Fern-",
+      "was": "Fern-; Online- (Unterricht)"
+    },
+    "脑袋|nao3 dai5": {
+      "m": "Kopf (umgangssprachlich)",
+      "was": "Kopf"
+    },
+    "清晰|qing1 xi1": {
+      "m": "klar (scharf, gut zu erkennen); deutlich",
+      "was": "klar; deutlich"
+    },
+    "通信|tong1 xin4": {
+      "m": "sich schreiben (Briefe wechseln); kommunizieren",
+      "was": "kommunizieren; Kommunikation"
+    },
+    "往来|wang3 lai2": {
+      "m": "Umgang (miteinander); Kontakt; hin und her",
+      "was": "Kontakt; hin und her"
+    },
+    "孤独|gu1 du2": {
+      "m": "einsam (allein auf sich gestellt); Einsamkeit",
+      "was": "einsam"
+    },
+    "寂寞|ji4 mo4": {
+      "m": "einsam (ohne Gesellschaft, still); öde",
+      "was": "einsam"
+    },
+    "思念|si1 nian4": {
+      "m": "sehnsüchtig vermissen; sich sehnen nach",
+      "was": "sich sehnen nach; vermissen"
+    },
+    "渴望|ke3 wang4": {
+      "m": "dringend wünschen; sich sehnen nach",
+      "was": "sich sehnen nach"
+    },
+    "向往|xiang4 wang3": {
+      "m": "sich hingezogen fühlen (zu einem Ort, einem Leben); sich sehnen nach",
+      "was": "sich sehnen nach"
+    },
+    "跟前|gen1 qian2": {
+      "m": "direkt vor (jemandem); in der Nähe",
+      "was": "vor; in der Nähe"
+    },
+    "差异|cha1 yi4": {
+      "m": "Unterschied (gehoben); Differenz",
+      "was": "Unterschied"
+    },
+    "多元|duo1 yuan2": {
+      "m": "pluralistisch; vielfältig; multi-",
+      "was": "vielfältig; multi-"
+    },
+    "阻碍|zu3 ai4": {
+      "m": "behindern (eine Entwicklung); Hindernis",
+      "was": "behindern; Hindernis"
+    },
+    "待|dai4": {
+      "m": "behandeln (Menschen); warten (auf) (等待)",
+      "was": "behandeln; warten (auf) (等待)"
+    },
+    "肯|ken3": {
+      "m": "bereit sein (sich auf etwas einlassen); gewillt sein",
+      "was": "bereit sein; gewillt sein"
+    },
+    "益处|yi4 chu4": {
+      "m": "Nutzen (gehoben); Vorteil",
+      "was": "Nutzen; Vorteil"
+    },
+    "检验|jian3 yan4": {
+      "m": "prüfen (auf die Probe stellen); Kontrolle",
+      "was": "prüfen; Kontrolle"
+    },
+    "分散|fen1 san4": {
+      "m": "zerstreuen; verteilen",
+      "was": "verteilen; zerstreuen"
+    },
+    "官|guan1": {
+      "m": "Amtsträger; Beamte(r)",
+      "was": "Beamte(r); Amtsträger"
+    },
+    "权力|quan2 li4": {
+      "m": "Macht (Befugnis zu bestimmen)",
+      "was": "Macht"
+    },
+    "势力|shi4 li4": {
+      "m": "Macht (einer Gruppe); Einfluss",
+      "was": "Macht; Einfluss"
+    },
+    "兵|bing1": {
+      "m": "Soldat(in) (kurz)",
+      "was": "Soldat(in)"
+    },
+    "士兵|shi4 bing1": {
+      "m": "Soldat(in) (einfacher Dienstgrad)",
+      "was": "Soldat(in)"
+    },
+    "军人|jun1 ren2": {
+      "m": "Militärangehörige(r); Soldat(in)",
+      "was": "Soldat(in)"
+    },
+    "命令|ming4 ling4": {
+      "m": "Befehl (eines Vorgesetzten); befehlen",
+      "was": "Befehl; befehlen"
+    },
+    "战斗|zhan4 dou4": {
+      "m": "Kampf (mit Waffen); kämpfen",
+      "was": "kämpfen; Kampf"
+    },
+    "射|she4": {
+      "m": "schießen (mit Pfeil oder Ball)",
+      "was": "schießen"
+    },
+    "阻挡|zu3 dang3": {
+      "m": "aufhalten (den Weg versperren); abhalten",
+      "was": "aufhalten; abhalten"
+    },
+    "闯|chuang3": {
+      "m": "hineinstürmen; stürmen; sich durchschlagen",
+      "was": "stürmen; sich durchschlagen"
+    },
+    "民众|min2 zhong4": {
+      "m": "breite Bevölkerung; Volk",
+      "was": "Bevölkerung; Volk"
+    },
+    "得知|de2 zhi1": {
+      "m": "erfahren (eine Nachricht); Kenntnis erhalten",
+      "was": "erfahren"
+    },
+    "顿时|dun4 shi2": {
+      "m": "auf einen Schlag (im selben Moment); plötzlich",
+      "was": "sofort; plötzlich"
+    },
+    "发病|fa1 bing4": {
+      "m": "erkranken (Krankheit bricht aus)",
+      "was": "erkranken"
+    },
+    "心脏|xin1 zang4": {
+      "m": "Herz (Organ)",
+      "was": "Herz"
+    },
+    "沉重|chen2 zhong4": {
+      "m": "schwer (lastend, bedrückend); schwerwiegend",
+      "was": "schwer; schwerwiegend"
+    },
+    "迫切|po4 qie4": {
+      "m": "dringend (sehnlich); drängend",
+      "was": "dringend"
+    },
+    "猜测|cai1 ce4": {
+      "m": "mutmaßen; Vermutung",
+      "was": "vermuten; Vermutung"
+    },
+    "答复|da2 fu4": {
+      "m": "Antwort (auf eine Anfrage); beantworten",
+      "was": "antworten; Antwort"
+    },
+    "逼|bi1": {
+      "m": "unter Druck setzen; zwingen",
+      "was": "zwingen; drängen"
+    },
+    "牵|qian1": {
+      "m": "an der Hand führen",
+      "was": "ziehen; an der Hand führen"
+    },
+    "就算|jiu4 suan4": {
+      "m": "selbst wenn (mündlich)",
+      "was": "selbst wenn"
+    },
+    "内涵|nei4 han2": {
+      "m": "tieferer Sinn; innere Werte; Bedeutung",
+      "was": "Gehalt; Bedeutung; innere Werte"
+    },
+    "健全|jian4 quan2": {
+      "m": "intakt (gut ausgebaut); gesund; vervollständigen",
+      "was": "gesund; intakt; vervollständigen"
+    },
+    "流动|liu2 dong4": {
+      "m": "strömen (in Bewegung sein); fließen; mobil",
+      "was": "fließen; mobil"
+    },
+    "跟随|gen1 sui2": {
+      "m": "folgen (hinterhergehen); nachfolgen",
+      "was": "folgen; begleiten"
+    },
+    "趁|chen4": {
+      "m": "die Gelegenheit nutzen; solange",
+      "was": "nutzen (Gelegenheit); solange"
+    },
+    "出于|chu1 yu2": {
+      "m": "aus Gründen (der/des …); herrühren von",
+      "was": "aus (Grund); herrühren von"
+    },
+    "工夫|gong1 fu5": {
+      "m": "Zeit und Mühe (die etwas kostet); Mühe; Kniff",
+      "was": "Zeit; Mühe; Können"
+    },
+    "清扫|qing1 sao3": {
+      "m": "gründlich sauber machen; sauber machen",
+      "was": "sauber machen; fegen"
+    },
+    "欢乐|huan1 le4": {
+      "m": "fröhliche Stimmung; Freude",
+      "was": "Freude; fröhlich"
+    },
+    "相等|xiang1 deng3": {
+      "m": "gleich groß, gleich viel (Menge, Zahl); gleich",
+      "was": "gleich"
+    },
+    "食欲|shi2 yu4": {
+      "m": "Lust aufs Essen; Appetit",
+      "was": "Appetit"
+    },
+    "胃口|wei4 kou3": {
+      "m": "Esslust; Appetit",
+      "was": "Appetit"
+    },
+    "酒精|jiu3 jing1": {
+      "m": "Alkohol (als Stoff)",
+      "was": "Alkohol"
+    },
+    "情形|qing2 xing5": {
+      "m": "Umstände; Lage",
+      "was": "Lage; Umstände"
+    },
+    "婴儿|ying1 er2": {
+      "m": "Säugling; Baby",
+      "was": "Baby; Säugling"
+    },
+    "娃娃|wa2 wa5": {
+      "m": "Puppe; Baby; Kleinkind",
+      "was": "Baby; Puppe"
+    },
+    "柔软|rou2 ruan3": {
+      "m": "weich und zart; weich",
+      "was": "weich"
+    },
+    "淘气|tao2 qi4": {
+      "m": "unartig; frech; ungezogen",
+      "was": "frech; ungezogen"
+    },
+    "诞生|dan4 sheng1": {
+      "m": "zur Welt kommen; geboren werden; gegründet werden",
+      "was": "geboren werden; gegründet werden"
+    },
+    "机遇|ji1 yu4": {
+      "m": "günstige Gelegenheit; Chance",
+      "was": "Chance; Gelegenheit"
+    },
+    "等级|deng3 ji2": {
+      "m": "Rangstufe; Stufe; Rang",
+      "was": "Stufe; Rang; Klasse"
+    },
+    "发育|fa1 yu4": {
+      "m": "körperlich heranwachsen; sich entwickeln",
+      "was": "sich entwickeln; Wachstum"
     }
   }
 }
