@@ -3484,6 +3484,41 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-g709",
+      "level": 6,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Neun mal neun Wintertage",
+      "summary": "Mit der Wintersonnenwende, 冬至 (dōngzhì), beginnt in Nordchina das „Zählen der Neunen“, 数九 (shǔ jiǔ): Man teilt die kälteste Zeit des Jahres in neun Abschnitte zu je neun Tagen, zusammen 81 Tage. Am 冬至 ist der Tag am kürzesten; danach werden die Tage wieder länger.",
+      "explain": [
+        "Schon das 荆楚岁时记 (Jīng Chǔ suìshí jì), eine Festbeschreibung aus dem 6. Jahrhundert, nennt die 81 Tage ab dem 冬至, nach denen „die Kälte zu Ende“ ist. Bis heute kennen viele Kinder ein Lied dazu, das 九九歌 (jiǔjiǔ gē): im dritten und vierten Abschnitt gehe man auf dem Eis, im siebten tauen die Flüsse auf.",
+        "In Peking malte man zur Ming-Zeit am 冬至 einen Pflaumenzweig mit 81 Blütenblättern und färbte jeden Tag eines davon. So beschreiben es 刘侗 (Liú Tóng) und 于奕正 (Yú Yìzhèng) in ihrem Buch über die Hauptstadt aus der Ming-Zeit: Sind alle Blätter gefärbt, ist der Frühling da. Diese Tafel heißt 九九消寒图 (jiǔjiǔ xiāo hán tú), „Bild zum Vertreiben der Kälte“. Es gibt sie auch als neun Zeichen mit je neun Strichen, von denen man jeden Tag einen Strich schreibt.",
+        "Zum 冬至 isst man im Norden Jiaozi; im Süden essen viele Familien stattdessen 汤圆 (tāngyuán), süße Klöße aus Klebreis. Im Winter 2028/29 dauern die 81 Tage vom 21. Dezember bis zum 11. März."
+      ],
+      "patterns": [
+        {
+          "form": "冬至 (dōngzhì)",
+          "de": "Wintersonnenwende"
+        },
+        {
+          "form": "数九 (shǔ jiǔ)",
+          "de": "die Neunen zählen"
+        },
+        {
+          "form": "九九消寒图 (jiǔjiǔ xiāo hán tú)",
+          "de": "Tafel gegen die Kälte (81 Blütenblätter oder Striche)"
+        },
+        {
+          "form": "冬至吃饺子 (dōngzhì chī jiǎozi)",
+          "de": "zur Wintersonnenwende Jiaozi essen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

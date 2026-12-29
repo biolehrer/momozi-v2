@@ -1117,6 +1117,34 @@
         "学生|xue2 sheng1",
         "同学|tong2 xue2"
       ]
+    },
+    "同类|tong2 lei4": {
+      "wrong": [
+        "同事|tong2 shi4",
+        "人类|ren2 lei4",
+        "分类|fen1 lei4"
+      ]
+    },
+    "奶粉|nai3 fen3": {
+      "wrong": [
+        "牛奶|niu2 nai3",
+        "奶奶|nai3 nai5",
+        "面粉|mian4 fen3"
+      ]
+    },
+    "血型|xue4 xing2": {
+      "wrong": [
+        "类型|lei4 xing2",
+        "新型|xin1 xing2",
+        "血液|xue4 ye4"
+      ]
+    },
+    "流入|liu2 ru4": {
+      "wrong": [
+        "流行|liu2 xing2",
+        "收入|shou1 ru4",
+        "进入|jin4 ru4"
+      ]
     }
   }
 }

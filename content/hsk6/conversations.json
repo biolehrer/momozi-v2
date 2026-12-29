@@ -48096,6 +48096,1407 @@
         "by": "Claude",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "h6-cv36",
+      "title": "Kein Schnaps heute",
+      "scene": "Nach dem Essen spülen Lena, Haorans Mutter und Tante Wang ab. Xiaoyu ist wieder hinausgegangen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "ayi": {
+          "name": "阿姨",
+          "de": "Haorans Mutter",
+          "voice": "f"
+        },
+        "wang": {
+          "name": "王大妈",
+          "de": "Tante Wang",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h6-cv36-01",
+          "who": "ayi",
+          "zh": "丽娜，帮我把碗拿过来。晓雨又去厕所了？今天的碗真多，快把厨房放满了。",
+          "words": [
+            "丽娜|li4 na4",
+            "帮|bang1",
+            "我|wo3",
+            "把|ba3",
+            "碗|wan3",
+            "拿|na2",
+            "过来|guo4 lai2",
+            "晓雨|xiao3 yu3",
+            "又|you4",
+            "去|qu4",
+            "厕所|ce4 suo3",
+            "了|le5",
+            "今天|jin1 tian1",
+            "的|de5",
+            "碗|wan3",
+            "真|zhen1",
+            "多|duo1",
+            "快|kuai4",
+            "把|ba3",
+            "厨房|chu2 fang2",
+            "放|fang4",
+            "满|man3",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , bang1/wo2/ba2/wan3/na2/guo4 lai5 . xiao2 yu3/you4/qu4/ce4 suo3/le5 ? jin1 tian1/de5/wan3/zhen1/duo1 , kuai4/ba3/chu2 fang2/fang4/man3/le5 .",
+          "de": "Lena, gib mir bitte die Schalen. Ist Xiaoyu schon wieder auf der Toilette? Heute gibt es so viel Geschirr, die Küche ist fast voll.",
+          "lit": "Lena, hilf mir, die Schalen herzubringen. Ist Xiaoyu wieder zur Toilette gegangen? Heute sind es wirklich viele Schüsseln, sie füllen fast die Küche."
+        },
+        {
+          "id": "h6-cv36-02",
+          "who": "lena",
+          "zh": "是的，阿姨。她说有点儿恶心，一会儿就回来。",
+          "words": [
+            "是|shi4",
+            "的|de5",
+            "阿姨|a1 yi2",
+            "她|ta1",
+            "说|shuo1",
+            "有点儿|you3 dian3 r5",
+            "恶心|e3 xin5",
+            "一会儿|yi2 hui4 r5",
+            "就|jiu4",
+            "回来|hui2 lai2"
+          ],
+          "spoken": "shi4/de5 , a1 yi2 . ta1/shuo1/you2 dian2 r5/e3 xin5 , yi2 hui4 r5/jiu4/hui2 lai5 .",
+          "de": "Ja. Sie sagt, ihr sei ein bisschen übel, sie komme gleich wieder.",
+          "lit": "Ja, Tante. Sie sagt, ihr ist ein bisschen übel, in einem Moment kommt sie zurück.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没有，她在院子里跟孩子玩呢。",
+                "words": [
+                  "没有|mei2 you3",
+                  "她|ta1",
+                  "在|zai4",
+                  "院子|yuan4 zi5",
+                  "里|li3",
+                  "跟|gen1",
+                  "孩子|hai2 zi5",
+                  "玩|wan2",
+                  "呢|ne5"
+                ],
+                "spoken": "mei2 you3 , ta1/zai4/yuan4 zi5/li5/gen1/hai2 zi5/wan2/ne5 .",
+                "de": "Nein, sie spielt im Hof mit den Kindern.",
+                "why": "Xiaoyu ist gerade wieder hinausgegangen, weil ihr übel ist."
+              },
+              {
+                "zh": "是的，她说想再喝一杯白酒。",
+                "words": [
+                  "是|shi4",
+                  "的|de5",
+                  "她|ta1",
+                  "说|shuo1",
+                  "想|xiang3",
+                  "再|zai4",
+                  "喝|he1",
+                  "一|yi1",
+                  "杯|bei1",
+                  "白酒|bai2 jiu3"
+                ],
+                "spoken": "shi4/de5 , ta1/shuo1/xiang3/zai4/he1/yi4/bei1/bai2 jiu3 .",
+                "de": "Ja, sie sagt, sie möchte noch ein Glas Schnaps.",
+                "why": "Xiaoyu trinkt heute gar keinen Alkohol."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv36-03",
+          "who": "ayi",
+          "zh": "这孩子今天就吃了两个饺子，是不是胃不舒服？平时她一个人能吃二十个。",
+          "words": [
+            "这|zhe4",
+            "孩子|hai2 zi5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "吃|chi1",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "饺子|jiao3 zi5",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "胃|wei4",
+            "不|bu4",
+            "舒服|shu1 fu5",
+            "平时|ping2 shi2",
+            "她|ta1",
+            "一|yi1",
+            "个人|ge4 ren2",
+            "能|neng2",
+            "吃|chi1",
+            "二|er4",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "zhe4/hai2 zi5/jin1 tian1/jiu4/chi1/le5/liang3/ge5/jiao3 zi5 , shi4/bu5/shi4/wei4/bu4/shu1 fu5 ? ping2 shi2/ta1/yi2/ge4 ren2/neng2/chi1/er4/shi2/ge5 .",
+          "de": "Das Mädchen hat heute nur zwei Jiaozi gegessen. Ob sie Magenprobleme hat? Sonst schafft sie allein zwanzig.",
+          "lit": "Dieses Kind hat heute nur zwei Jiaozi gegessen, ist ihr Magen nicht wohl? Gewöhnlich kann sie allein zwanzig essen."
+        },
+        {
+          "id": "h6-cv36-04",
+          "who": "lena",
+          "zh": "我觉得是感冒了。她说她在吃药，所以连酒都不喝。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "是|shi4",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "她|ta1",
+            "在|zai4",
+            "吃|chi1",
+            "药|yao4",
+            "所以|suo3 yi3",
+            "连|lian2",
+            "酒|jiu3",
+            "都|dou1",
+            "不|bu4",
+            "喝|he1"
+          ],
+          "spoken": "wo3/jue2 de5/shi4/gan3 mao4/le5 . ta1/shuo1/ta1/zai4/chi1/yao4 , suo2 yi3/lian2/jiu3/dou1/bu4/he1 .",
+          "de": "Ich glaube, sie ist erkältet. Sie sagt, sie nimmt Tabletten, darum trinkt sie nicht einmal Alkohol.",
+          "lit": "Ich finde, sie hat sich erkältet. Sie sagt, sie nimmt Medizin, darum trinkt sie sogar keinen Alkohol.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我觉得她不喜欢您包的饺子。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "她|ta1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "您|nin2",
+                  "包|bao1",
+                  "的|de5",
+                  "饺子|jiao3 zi5"
+                ],
+                "spoken": "wo3/jue2 de5/ta1/bu4/xi3 huan5/nin2/bao1/de5/jiao3 zi5 .",
+                "de": "Ich glaube, sie mag Ihre Jiaozi nicht.",
+                "why": "Xiaoyu isst die Jiaozi sonst sehr gern; heute hat sie einfach keinen Appetit."
+              },
+              {
+                "zh": "我觉得她昨天晚上喝了太多酒。",
+                "words": [
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "她|ta1",
+                  "昨天|zuo2 tian1",
+                  "晚上|wan3 shang5",
+                  "喝|he1",
+                  "了|le5",
+                  "太|tai4",
+                  "多|duo1",
+                  "酒|jiu3"
+                ],
+                "spoken": "wo3/jue2 de5/ta1/zuo2 tian1/wan3 shang5/he1/le5/tai4/duo1/jiu3 .",
+                "de": "Ich glaube, sie hat gestern Abend zu viel getrunken.",
+                "why": "Xiaoyu sagt, sie trinkt wegen der Tabletten keinen Alkohol."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv36-05",
+          "who": "wang",
+          "zh": "感冒？我看不像。她不咳嗽，也不发烧，就是没有食欲。我看了她一个晚上了。",
+          "words": [
+            "感冒|gan3 mao4",
+            "我|wo3",
+            "看|kan4",
+            "不|bu4",
+            "像|xiang4",
+            "她|ta1",
+            "不|bu4",
+            "咳嗽|ke2 sou5",
+            "也|ye3",
+            "不|bu4",
+            "发烧|fa1 shao1",
+            "就是|jiu4 shi4",
+            "没有|mei2 you3",
+            "食欲|shi2 yu4",
+            "我|wo3",
+            "看|kan4",
+            "了|le5",
+            "她|ta1",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "了|le5"
+          ],
+          "spoken": "gan3 mao4 ? wo3/kan4/bu2/xiang4 . ta1/bu4/ke2 sou5 , ye3/bu4/fa1 shao1 , jiu4 shi4/mei2 you3/shi2 yu4 . wo3/kan4/le5/ta1/yi2/ge5/wan3 shang5/le5 .",
+          "de": "Erkältet? Sieht mir nicht so aus. Sie hustet nicht und hat kein Fieber, sie hat nur keinen Appetit. Ich habe sie den ganzen Abend beobachtet.",
+          "lit": "Erkältet? Ich sehe, es ist nicht ähnlich. Sie hustet nicht, hat auch kein Fieber, sie hat einfach keinen Appetit. Ich habe sie einen ganzen Abend lang angeschaut."
+        },
+        {
+          "id": "h6-cv36-06",
+          "who": "wang",
+          "zh": "还有，她一闻到醋就恶心。感冒的人哪儿会这样？我活了这么多年，什么没见过？",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "她|ta1",
+            "一|yi1",
+            "闻|wen2",
+            "到|dao4",
+            "醋|cu4",
+            "就|jiu4",
+            "恶心|e3 xin5",
+            "感冒|gan3 mao4",
+            "的|de5",
+            "人|ren2",
+            "哪儿|na3 r5",
+            "会|hui4",
+            "这样|zhe4 yang4",
+            "我|wo3",
+            "活|huo2",
+            "了|le5",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "年|nian2",
+            "什么|shen2 me5",
+            "没|mei2",
+            "见|jian4",
+            "过|guo5"
+          ],
+          "spoken": "hai2/you3 , ta1/yi4/wen2/dao4/cu4/jiu4/e3 xin5 . gan3 mao4/de5/ren2/na3 r5/hui4/zhe4 yang4 ? wo3/huo2/le5/zhe4 me5/duo1/nian2 , shen2 me5/mei2/jian4/guo5 ?",
+          "de": "Und außerdem wird ihr übel, sobald sie Essig riecht. Wo gibt es denn so etwas bei einer Erkältung? So lange, wie ich lebe – was hätte ich nicht schon gesehen?",
+          "lit": "Außerdem, sobald sie Essig riecht, ist ihr übel. Wie könnte ein erkälteter Mensch so sein? Ich habe so viele Jahre gelebt, was habe ich nicht gesehen?"
+        },
+        {
+          "id": "h6-cv36-07",
+          "who": "wang",
+          "zh": "刚才她拿手机的时候，我看见她包里有一瓶维生素。很大的一瓶。",
+          "words": [
+            "刚才|gang1 cai2",
+            "她|ta1",
+            "拿|na2",
+            "手机|shou3 ji1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "看见|kan4 jian4",
+            "她|ta1",
+            "包|bao1",
+            "里|li3",
+            "有|you3",
+            "一|yi1",
+            "瓶|ping2",
+            "维生素|wei2 sheng1 su4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "一|yi1",
+            "瓶|ping2"
+          ],
+          "spoken": "gang1 cai2/ta1/na2/shou3 ji1/de5/shi2 hou5 , wo3/kan4 jian4/ta1/bao1/li5/you3/yi4/ping2/wei2 sheng1 su4 . hen3/da4/de5/yi4/ping2 .",
+          "de": "Vorhin, als sie ihr Handy herausgeholt hat, habe ich in ihrer Tasche ein Fläschchen Vitamine gesehen. Eine große Flasche.",
+          "lit": "Eben, als sie das Handy genommen hat, habe ich gesehen, dass in ihrer Tasche eine Flasche Vitamine ist. Eine sehr große Flasche."
+        },
+        {
+          "id": "h6-cv36-08",
+          "who": "lena",
+          "zh": "冬天水果吃得少，吃一点儿维生素也很正常吧？",
+          "words": [
+            "冬天|dong1 tian1",
+            "水果|shui3 guo3",
+            "吃|chi1",
+            "得|de5",
+            "少|shao3",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "维生素|wei2 sheng1 su4",
+            "也|ye3",
+            "很|hen3",
+            "正常|zheng4 chang2",
+            "吧|ba5"
+          ],
+          "spoken": "dong1 tian1/shui2 guo3/chi1/de5/shao3 , chi1/yi4 dian3 r5/wei2 sheng1 su4/ye2/hen3/zheng4 chang2/ba5 ?",
+          "de": "Im Winter isst man wenig Obst; da ist es doch ganz normal, ein paar Vitamine zu nehmen, oder?",
+          "lit": "Im Winter isst man wenig Obst, ein bisschen Vitamine essen ist doch auch sehr normal?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "维生素？那一定是保罗的。",
+                "words": [
+                  "维生素|wei2 sheng1 su4",
+                  "那|na4",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "保罗|bao3 luo2",
+                  "的|de5"
+                ],
+                "spoken": "wei2 sheng1 su4 ? na4/yi2 ding4/shi4/bao3 luo2/de5 .",
+                "de": "Vitamine? Die gehören bestimmt Paul.",
+                "why": "Tante Wang hat die Flasche in Xiaoyus Tasche gesehen."
+              },
+              {
+                "zh": "维生素会让人恶心，她不应该吃。",
+                "words": [
+                  "维生素|wei2 sheng1 su4",
+                  "会|hui4",
+                  "让|rang4",
+                  "人|ren2",
+                  "恶心|e3 xin5",
+                  "她|ta1",
+                  "不|bu4",
+                  "应该|ying1 gai1",
+                  "吃|chi1"
+                ],
+                "spoken": "wei2 sheng1 su4/hui4/rang4/ren2/e3 xin5 , ta1/bu4/ying1 gai1/chi1 .",
+                "de": "Von Vitaminen wird einem übel, sie sollte sie nicht nehmen.",
+                "why": "Lena findet die Vitamine ganz normal und sucht keinen Schuldigen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv36-09",
+          "who": "wang",
+          "zh": "正常是正常。不过我年轻的时候，也有过一段时间跟她一模一样，一闻到醋就想吐。后来……算了，不说了。",
+          "words": [
+            "正常|zheng4 chang2",
+            "是|shi4",
+            "正常|zheng4 chang2",
+            "不过|bu2 guo4",
+            "我|wo3",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "有|you3",
+            "过|guo5",
+            "一|yi1",
+            "段|duan4",
+            "时间|shi2 jian1",
+            "跟|gen1",
+            "她|ta1",
+            "一模一样|yi4 mu2 yi2 yang4",
+            "一|yi1",
+            "闻|wen2",
+            "到|dao4",
+            "醋|cu4",
+            "就|jiu4",
+            "想|xiang3",
+            "吐|tu4",
+            "后来|hou4 lai2",
+            "算了|suan4 le5",
+            "不|bu4",
+            "说|shuo1",
+            "了|le5"
+          ],
+          "spoken": "zheng4 chang2/shi4/zheng4 chang2 . bu2 guo4/wo3/nian2 qing1/de5/shi2 hou5 , ye2/you3/guo5/yi2/duan4/shi2 jian1/gen1/ta1/yi4 mu2 yi2 yang4 , yi4/wen2/dao4/cu4/jiu4/xiang3/tu4 . hou4 lai2/suan4 le5 , bu4/shuo1/le5 .",
+          "de": "Normal ist es schon. Aber als ich jung war, ging es mir auch einmal eine Zeit lang genauso wie ihr: Sobald ich Essig roch, musste ich mich fast übergeben. Später … ach, lassen wir das.",
+          "lit": "Normal ist normal. Aber als ich jung war, hatte ich auch eine Zeit, genau gleich wie sie, sobald ich Essig roch, wollte ich mich übergeben. Später … lassen wir es, ich sage nichts mehr."
+        },
+        {
+          "id": "h6-cv36-10",
+          "who": "lena",
+          "zh": "王大妈，那时候是什么情形？",
+          "words": [
+            "王|wang2",
+            "大妈|da4 ma1",
+            "那|na4",
+            "时候|shi2 hou5",
+            "是|shi4",
+            "什么|shen2 me5",
+            "情形|qing2 xing5"
+          ],
+          "spoken": "wang2/da4 ma1 , na4/shi2 hou5/shi4/shen2 me5/qing2 xing5 ?",
+          "de": "Tante Wang, wie war das damals?",
+          "lit": "Tante Wang, was für eine Lage war das damals?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "王大妈，那您年轻的时候一定很爱喝酒。",
+                "words": [
+                  "王|wang2",
+                  "大妈|da4 ma1",
+                  "那|na4",
+                  "您|nin2",
+                  "年轻|nian2 qing1",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "一定|yi2 ding4",
+                  "很|hen3",
+                  "爱|ai4",
+                  "喝|he1",
+                  "酒|jiu3"
+                ],
+                "spoken": "wang2/da4 ma1 , na4/nin2/nian2 qing1/de5/shi2 hou5/yi2 ding4/hen3/ai4/he1/jiu3 .",
+                "de": "Tante Wang, dann haben Sie als junge Frau bestimmt gern getrunken.",
+                "why": "Tante Wang erzählt gerade, dass ihr damals übel war; Lena fragt nach."
+              },
+              {
+                "zh": "王大妈，我也是，我最喜欢醋了。",
+                "words": [
+                  "王|wang2",
+                  "大妈|da4 ma1",
+                  "我|wo3",
+                  "也|ye3",
+                  "是|shi4",
+                  "我|wo3",
+                  "最|zui4",
+                  "喜欢|xi3 huan5",
+                  "醋|cu4",
+                  "了|le5"
+                ],
+                "spoken": "wang2/da4 ma1 , wo2/ye3/shi4 , wo3/zui4/xi3 huan5/cu4/le5 .",
+                "de": "Tante Wang, ich auch, ich liebe Essig.",
+                "why": "Tante Wang erzählt von einer Zeit, in der sie Essig nicht riechen konnte."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv36-11",
+          "who": "haoran",
+          "zh": "妈妈，王大妈，茶好了没有？姥爷要喝茶。",
+          "words": [
+            "妈妈|ma1 ma5",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "茶|cha2",
+            "好|hao3",
+            "了|le5",
+            "没有|mei2 you3",
+            "姥爷|lao3 ye5",
+            "要|yao4",
+            "喝|he1",
+            "茶|cha2"
+          ],
+          "spoken": "ma1 ma5 , wang2/da4 ma1 , cha2/hao3/le5/mei2 you3 ? lao3 ye5/yao4/he1/cha2 .",
+          "de": "Mama, Tante Wang, ist der Tee fertig? Laoye möchte Tee.",
+          "lit": "Mama, Tante Wang, ist der Tee fertig oder nicht? Laoye will Tee trinken."
+        },
+        {
+          "id": "h6-cv36-12",
+          "who": "ayi",
+          "zh": "你来得正好。你说，晓雨到底怎么了？她今天晚上一直不太说话。",
+          "words": [
+            "你|ni3",
+            "来|lai2",
+            "得|de5",
+            "正好|zheng4 hao3",
+            "你|ni3",
+            "说|shuo1",
+            "晓雨|xiao3 yu3",
+            "到底|dao4 di3",
+            "怎么|zen3 me5",
+            "了|le5",
+            "她|ta1",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "一直|yi4 zhi2",
+            "不|bu4",
+            "太|tai4",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "ni3/lai2/de5/zheng4 hao3 . ni3/shuo1 , xiao2 yu3/dao4 di2/zen3 me5/le5 ? ta1/jin1 tian1/wan3 shang5/yi4 zhi2/bu2/tai4/shuo1 hua4 .",
+          "de": "Du kommst gerade recht. Sag mal, was ist eigentlich mit Xiaoyu los? Sie sagt heute Abend kaum etwas.",
+          "lit": "Du kommst genau richtig. Sag, was ist mit Xiaoyu eigentlich los? Sie spricht heute Abend die ganze Zeit nicht viel."
+        },
+        {
+          "id": "h6-cv36-13",
+          "who": "haoran",
+          "zh": "她感冒了。还有，银行年底特别忙，她太累了。对了，她的胃也不太好。",
+          "words": [
+            "她|ta1",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "还|hai2",
+            "有|you3",
+            "银行|yin2 hang2",
+            "年底|nian2 di3",
+            "特别|te4 bie2",
+            "忙|mang2",
+            "她|ta1",
+            "太|tai4",
+            "累|lei4",
+            "了|le5",
+            "对|dui4",
+            "了|le5",
+            "她|ta1",
+            "的|de5",
+            "胃|wei4",
+            "也|ye3",
+            "不|bu4",
+            "太|tai4",
+            "好|hao3"
+          ],
+          "spoken": "ta1/gan3 mao4/le5 . hai2/you3 , yin2 hang2/nian2 di3/te4 bie2/mang2 , ta1/tai4/lei4/le5 . dui4/le5 , ta1/de5/wei4/ye3/bu2/tai4/hao3 .",
+          "de": "Sie ist erkältet. Außerdem ist in der Bank zum Jahresende viel los, sie ist zu müde. Ach ja, und ihr Magen ist auch nicht so gut.",
+          "lit": "Sie hat sich erkältet. Außerdem ist die Bank zum Jahresende besonders beschäftigt, sie ist zu müde. Richtig, ihr Magen ist auch nicht so gut."
+        },
+        {
+          "id": "h6-cv36-14",
+          "who": "wang",
+          "zh": "感冒，太累，胃不好。浩然，你一口气说了三个原因。一个原因就够了。",
+          "words": [
+            "感冒|gan3 mao4",
+            "太|tai4",
+            "累|lei4",
+            "胃|wei4",
+            "不|bu4",
+            "好|hao3",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "一口气|yi4 kou3 qi4",
+            "说|shuo1",
+            "了|le5",
+            "三|san1",
+            "个|ge4",
+            "原因|yuan2 yin1",
+            "一|yi1",
+            "个|ge4",
+            "原因|yuan2 yin1",
+            "就|jiu4",
+            "够|gou4",
+            "了|le5"
+          ],
+          "spoken": "gan3 mao4 , tai4/lei4 , wei4/bu4/hao3 . hao4 ran2 , ni3/yi4 kou3 qi4/shuo1/le5/san1/ge5/yuan2 yin1 . yi2/ge5/yuan2 yin1/jiu4/gou4/le5 .",
+          "de": "Erkältet, zu müde, schlechter Magen. Haoran, du hast in einem Atemzug drei Gründe genannt. Ein Grund hätte gereicht.",
+          "lit": "Erkältung, zu müde, Magen nicht gut. Haoran, du hast in einem Atemzug drei Gründe gesagt. Ein Grund reicht schon."
+        },
+        {
+          "id": "h6-cv36-15",
+          "who": "lena",
+          "zh": "浩然，你说慢一点儿，到底是哪一个？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "说|shuo1",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "到底|dao4 di3",
+            "是|shi4",
+            "哪|na3",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "hao4 ran2 , ni3/shuo1/man4/yi4 dian3 r5 , dao4 di3/shi4/na3/yi2/ge5 ?",
+          "de": "Haoran, sag es langsamer: Welcher ist es denn nun?",
+          "lit": "Haoran, sprich ein bisschen langsamer, welcher ist es eigentlich?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然说得对，晓雨一定是太累了。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "晓雨|xiao3 yu3",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "太|tai4",
+                  "累|lei4",
+                  "了|le5"
+                ],
+                "spoken": "hao4 ran2/shuo1/de5/dui4 , xiao2 yu3/yi2 ding4/shi4/tai4/lei4/le5 .",
+                "de": "Haoran hat recht, Xiaoyu ist bestimmt zu müde.",
+                "why": "Lena merkt, dass Haoran zu viele Gründe auf einmal nennt."
+              },
+              {
+                "zh": "浩然，你也感冒了吗？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "也|ye3",
+                  "感冒|gan3 mao4",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "hao4 ran2 , ni2/ye2/gan3 mao4/le5/ma5 ?",
+                "de": "Haoran, bist du auch erkältet?",
+                "why": "Es geht um Xiaoyu, nicht um Haoran."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv36-16",
+          "who": "haoran",
+          "zh": "都是！三个都是！我先给姥爷送茶去了。姥爷等着呢！",
+          "words": [
+            "都|dou1",
+            "是|shi4",
+            "三|san1",
+            "个|ge4",
+            "都|dou1",
+            "是|shi4",
+            "我|wo3",
+            "先|xian1",
+            "给|gei3",
+            "姥爷|lao3 ye5",
+            "送|song4",
+            "茶|cha2",
+            "去|qu4",
+            "了|le5",
+            "姥爷|lao3 ye5",
+            "等|deng3",
+            "着|zhe5",
+            "呢|ne5"
+          ],
+          "spoken": "dou1/shi4 ! san1/ge5/dou1/shi4 ! wo3/xian1/gei2/lao3 ye5/song4/cha2/qu4/le5 . lao3 ye5/deng3/zhe5/ne5 !",
+          "de": "Alle! Alle drei! Ich bringe jetzt erst mal Laoye seinen Tee. Opa wartet!",
+          "lit": "Alle sind es! Alle drei sind es! Ich bringe zuerst Laoye den Tee. Opa wartet gerade!"
+        },
+        {
+          "id": "h6-cv36-17",
+          "who": "ayi",
+          "zh": "这孩子，跑得比兔子还快。",
+          "words": [
+            "这|zhe4",
+            "孩子|hai2 zi5",
+            "跑|pao3",
+            "得|de5",
+            "比|bi3",
+            "兔子|tu4 zi5",
+            "还|hai2",
+            "快|kuai4"
+          ],
+          "spoken": "zhe4/hai2 zi5 , pao3/de5/bi3/tu4 zi5/hai2/kuai4 .",
+          "de": "Dieser Junge – rennt schneller als ein Hase.",
+          "lit": "Dieses Kind, rennt schneller als ein Hase."
+        },
+        {
+          "id": "h6-cv36-18",
+          "who": "paul",
+          "zh": "阿姨，别担心。吐了以后，最好先喝一点儿热水，别马上吃东西。我去给她倒一杯。",
+          "words": [
+            "阿姨|a1 yi2",
+            "别|bie2",
+            "担心|dan1 xin1",
+            "吐|tu4",
+            "了|le5",
+            "以后|yi3 hou4",
+            "最好|zui4 hao3",
+            "先|xian1",
+            "喝|he1",
+            "一点儿|yi4 dian3 r5",
+            "热|re4",
+            "水|shui3",
+            "别|bie2",
+            "马上|ma3 shang4",
+            "吃|chi1",
+            "东西|dong1 xi5",
+            "我|wo3",
+            "去|qu4",
+            "给|gei3",
+            "她|ta1",
+            "倒|dao4",
+            "一|yi1",
+            "杯|bei1"
+          ],
+          "spoken": "a1 yi2 , bie2/dan1 xin1 . tu4/le5/yi3 hou4 , zui4 hao3/xian1/he1/yi4 dian3 r5/re4/shui3 , bie2/ma3 shang4/chi1/dong1 xi5 . wo3/qu4/gei3/ta1/dao4/yi4/bei1 .",
+          "de": "Machen Sie sich keine Sorgen. Nach dem Erbrechen trinkt man am besten erst etwas warmes Wasser und isst nicht gleich wieder. Ich bringe ihr ein Glas.",
+          "lit": "Tante, sorgen Sie sich nicht. Nach dem Übergeben trinkt man am besten zuerst ein bisschen heißes Wasser, nicht sofort etwas essen. Ich gehe und schenke ihr ein Glas ein."
+        },
+        {
+          "id": "h6-cv36-19",
+          "who": "ayi",
+          "zh": "还是保罗想得周到。丽娜，你说，晓雨是不是有什么事不想告诉我们？她从来不跟我客气的。",
+          "words": [
+            "还是|hai2 shi5",
+            "保罗|bao3 luo2",
+            "想|xiang3",
+            "得|de5",
+            "周到|zhou1 dao4",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "说|shuo1",
+            "晓雨|xiao3 yu3",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "有|you3",
+            "什么|shen2 me5",
+            "事|shi4",
+            "不|bu4",
+            "想|xiang3",
+            "告诉|gao4 su5",
+            "我们|wo3 men5",
+            "她|ta1",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "跟|gen1",
+            "我|wo3",
+            "客气|ke4 qi5",
+            "的|de5"
+          ],
+          "spoken": "hai2 shi5/bao3 luo2/xiang3/de5/zhou1 dao4 . li4 na4 , ni3/shuo1 , xiao2 yu3/shi4/bu5/shi4/you3/shen2 me5/shi4/bu4/xiang3/gao4 su5/wo3 men5 ? ta1/cong2 lai2/bu4/gen1/wo3/ke4 qi5/de5 .",
+          "de": "Paul denkt eben an alles. Lena, sag mal, gibt es etwas, das Xiaoyu uns nicht erzählen will? Sonst ist sie mir gegenüber nie so zurückhaltend.",
+          "lit": "Paul denkt doch umsichtig. Lena, sag, gibt es bei Xiaoyu eine Sache, die sie uns nicht sagen will? Sie ist mir gegenüber sonst nie förmlich."
+        },
+        {
+          "id": "h6-cv36-20",
+          "who": "lena",
+          "zh": "阿姨，我也不知道。不过她要是想说，一定会先告诉您的。",
+          "words": [
+            "阿姨|a1 yi2",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "不过|bu2 guo4",
+            "她|ta1",
+            "要是|yao4 shi5",
+            "想|xiang3",
+            "说|shuo1",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "先|xian1",
+            "告诉|gao4 su5",
+            "您|nin2",
+            "的|de5"
+          ],
+          "spoken": "a1 yi2 , wo2/ye3/bu4/zhi1 dao4 . bu2 guo4/ta1/yao4 shi5/xiang3/shuo1 , yi2 ding4/hui4/xian1/gao4 su5/nin2/de5 .",
+          "de": "Ich weiß es auch nicht. Aber wenn sie es erzählen will, erfahren Sie es bestimmt als Erste.",
+          "lit": "Tante, ich weiß es auch nicht. Aber wenn sie es sagen will, wird sie es bestimmt zuerst Ihnen sagen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "阿姨，我知道，可是我答应了她，不能说。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "答应|da1 ying5",
+                  "了|le5",
+                  "她|ta1",
+                  "不|bu4",
+                  "能|neng2",
+                  "说|shuo1"
+                ],
+                "spoken": "a1 yi2 , wo3/zhi1 dao4 , ke3 shi4/wo3/da1 ying5/le5/ta1 , bu4/neng2/shuo1 .",
+                "de": "Ich weiß es, aber ich habe ihr versprochen, nichts zu sagen.",
+                "why": "Lena weiß selbst nicht, was mit Xiaoyu los ist."
+              },
+              {
+                "zh": "阿姨，她就是不想跟您说话。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "她|ta1",
+                  "就是|jiu4 shi4",
+                  "不|bu4",
+                  "想|xiang3",
+                  "跟|gen1",
+                  "您|nin2",
+                  "说话|shuo1 hua4"
+                ],
+                "spoken": "a1 yi2 , ta1/jiu4 shi4/bu4/xiang3/gen1/nin2/shuo1 hua4 .",
+                "de": "Sie will einfach nicht mit Ihnen reden.",
+                "why": "Xiaoyu versteht sich gut mit Haorans Mutter; so etwas sagt Lena nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv36-21",
+          "who": "wang",
+          "zh": "丽娜说得对。我呀，什么都不问，就等着。等她自己来告诉我。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "我|wo3",
+            "呀|ya1",
+            "什么|shen2 me5",
+            "都|dou1",
+            "不|bu4",
+            "问|wen4",
+            "就|jiu4",
+            "等|deng3",
+            "着|zhe5",
+            "等|deng3",
+            "她|ta1",
+            "自己|zi4 ji3",
+            "来|lai2",
+            "告诉|gao4 su5",
+            "我|wo3"
+          ],
+          "spoken": "li4 na4/shuo1/de5/dui4 . wo3/ya1 , shen2 me5/dou1/bu2/wen4 , jiu4/deng3/zhe5 . deng3/ta1/zi4 ji3/lai2/gao4 su5/wo3 .",
+          "de": "Lena hat recht. Ich frage gar nichts, ich warte einfach ab. Bis sie es mir selbst sagt.",
+          "lit": "Lena spricht richtig. Ich, ich frage nichts, ich warte einfach. Warten, bis sie selbst kommt und es mir sagt."
+        },
+        {
+          "id": "h6-cv36-22",
+          "who": "ayi",
+          "zh": "你什么都不问？今天晚上你已经问了十几个问题了！连她吃了几个饺子都问了。",
+          "words": [
+            "你|ni3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "不|bu4",
+            "问|wen4",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "你|ni3",
+            "已经|yi3 jing1",
+            "问|wen4",
+            "了|le5",
+            "十|shi2",
+            "几|ji3",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "了|le5",
+            "连|lian2",
+            "她|ta1",
+            "吃|chi1",
+            "了|le5",
+            "几|ji3",
+            "个|ge4",
+            "饺子|jiao3 zi5",
+            "都|dou1",
+            "问|wen4",
+            "了|le5"
+          ],
+          "spoken": "ni3/shen2 me5/dou1/bu2/wen4 ? jin1 tian1/wan3 shang5/ni2/yi3 jing1/wen4/le5/shi2/ji3/ge5/wen4 ti2/le5 ! lian2/ta1/chi1/le5/ji3/ge5/jiao3 zi5/dou1/wen4/le5 .",
+          "de": "Du fragst gar nichts? Du hast heute Abend schon über zehn Fragen gestellt! Sogar, wie viele Jiaozi sie gegessen hat!",
+          "lit": "Du fragst nichts? Heute Abend hast du schon über zehn Fragen gestellt! Sogar wie viele Jiaozi sie gegessen hat, hast du gefragt."
+        },
+        {
+          "id": "h6-cv36-23",
+          "who": "wang",
+          "zh": "那是关心！我问的都是小问题，大问题我一个也没问。丽娜，你还不快去看看晓雨？",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "关心|guan1 xin1",
+            "我|wo3",
+            "问|wen4",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "小|xiao3",
+            "问题|wen4 ti2",
+            "大|da4",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "没|mei2",
+            "问|wen4",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "还|hai2",
+            "不|bu4",
+            "快|kuai4",
+            "去|qu4",
+            "看看|kan4 kan5",
+            "晓雨|xiao3 yu3"
+          ],
+          "spoken": "na4/shi4/guan1 xin1 ! wo3/wen4/de5/dou1/shi4/xiao3/wen4 ti2 , da4/wen4 ti2/wo3/yi2/ge5/ye3/mei2/wen4 . li4 na4 , ni3/hai2/bu2/kuai4/qu4/kan4 kan5/xiao2 yu3 ?",
+          "de": "Das ist Anteilnahme! Ich habe nur kleine Fragen gestellt, keine einzige große. Lena, willst du nicht schnell nach Xiaoyu sehen?",
+          "lit": "Das ist Sich-Kümmern! Was ich gefragt habe, waren alles kleine Fragen, große Fragen habe ich keine einzige gestellt. Lena, gehst du nicht noch schnell und schaust nach Xiaoyu?"
+        },
+        {
+          "id": "h6-cv36-24",
+          "who": "lena",
+          "zh": "好，我给她拿一碗粥过去。姥姥说，没有食欲的时候，喝粥最好。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "给|gei3",
+            "她|ta1",
+            "拿|na2",
+            "一|yi1",
+            "碗|wan3",
+            "粥|zhou1",
+            "过去|guo4 qu4",
+            "姥姥|lao3 lao5",
+            "说|shuo1",
+            "没有|mei2 you3",
+            "食欲|shi2 yu4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "喝|he1",
+            "粥|zhou1",
+            "最好|zui4 hao3"
+          ],
+          "spoken": "hao3 , wo2/gei3/ta1/na2/yi4/wan3/zhou1/guo4 qu5 . lao3 lao5/shuo1 , mei2 you3/shi2 yu4/de5/shi2 hou5 , he1/zhou1/zui4 hao3 .",
+          "de": "Gut, ich bringe ihr eine Schale Reisbrei. Laolao sagt, wenn man keinen Appetit hat, ist Brei das Beste.",
+          "lit": "Gut, ich bringe ihr eine Schale Reisbrei hinüber. Laolao sagt, wenn man keinen Appetit hat, ist Reisbrei trinken am besten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我给她拿一杯白酒过去。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "给|gei3",
+                  "她|ta1",
+                  "拿|na2",
+                  "一|yi1",
+                  "杯|bei1",
+                  "白酒|bai2 jiu3",
+                  "过去|guo4 qu4"
+                ],
+                "spoken": "hao3 , wo2/gei3/ta1/na2/yi4/bei1/bai2 jiu3/guo4 qu5 .",
+                "de": "Gut, ich bringe ihr ein Glas Schnaps.",
+                "why": "Xiaoyu trinkt heute keinen Alkohol."
+              },
+              {
+                "zh": "好，我给她拿一碗醋过去。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "给|gei3",
+                  "她|ta1",
+                  "拿|na2",
+                  "一|yi1",
+                  "碗|wan3",
+                  "醋|cu4",
+                  "过去|guo4 qu4"
+                ],
+                "spoken": "hao3 , wo2/gei3/ta1/na2/yi4/wan3/cu4/guo4 qu5 .",
+                "de": "Gut, ich bringe ihr eine Schale Essig.",
+                "why": "Beim Essiggeruch wird Xiaoyu übel."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h6-cv36-25",
+          "who": "wang",
+          "zh": "去吧。告诉她，王大妈不着急，王大妈等得起。我已经等了一个晚上了，再等几天也没关系。",
+          "words": [
+            "去|qu4",
+            "吧|ba5",
+            "告诉|gao4 su5",
+            "她|ta1",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "不|bu4",
+            "着急|zhao2 ji2",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "等|deng3",
+            "得|de5",
+            "起|qi3",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "等|deng3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "了|le5",
+            "再|zai4",
+            "等|deng3",
+            "几|ji3",
+            "天|tian1",
+            "也|ye3",
+            "没关系|mei2 guan1 xi5"
+          ],
+          "spoken": "qu4/ba5 . gao4 su5/ta1 , wang2/da4 ma1/bu4/zhao2 ji2 , wang2/da4 ma1/deng3/de5/qi3 . wo2/yi3 jing1/deng3/le5/yi2/ge5/wan3 shang5/le5 , zai4/deng2/ji3/tian1/ye3/mei2 guan1 xi5 .",
+          "de": "Geh nur. Sag ihr, Tante Wang hat keine Eile, Tante Wang kann warten. Ich habe schon einen ganzen Abend gewartet, da kommt es auf ein paar Tage auch nicht an.",
+          "lit": "Geh. Sag ihr, Tante Wang ist nicht in Eile, Tante Wang kann es sich leisten zu warten. Ich habe schon einen Abend lang gewartet, noch ein paar Tage warten macht auch nichts."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo ist Xiaoyu, als das Gespräch beginnt?",
+          "options": [
+            "Auf der Toilette, weil ihr übel ist.",
+            "Im Hof bei den Kindern.",
+            "Schon auf dem Heimweg."
+          ],
+          "answer": 0,
+          "at": "h6-cv36-02"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv36-05",
+          "at": "h6-cv36-06",
+          "q": {
+            "id": "h6-cv36-q1",
+            "zh": "王大妈为什么觉得晓雨不是感冒？",
+            "words": [
+              "王|wang2",
+              "大妈|da4 ma1",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "晓雨|xiao3 yu3",
+              "不|bu4",
+              "是|shi4",
+              "感冒|gan3 mao4"
+            ],
+            "spoken": "wang2/da4 ma1/wei4 shen2 me5/jue2 de5/xiao2 yu3/bu2/shi4/gan3 mao4 ?",
+            "de": "Warum glaubt Tante Wang nicht an eine Erkältung?"
+          },
+          "options": [
+            {
+              "id": "h6-cv36-q1a",
+              "zh": "她不咳嗽，不发烧，一闻到醋就恶心。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "咳嗽|ke2 sou5",
+                "不|bu4",
+                "发烧|fa1 shao1",
+                "一|yi1",
+                "闻|wen2",
+                "到|dao4",
+                "醋|cu4",
+                "就|jiu4",
+                "恶心|e3 xin5"
+              ],
+              "spoken": "ta1/bu4/ke2 sou5 , bu4/fa1 shao1 , yi4/wen2/dao4/cu4/jiu4/e3 xin5 .",
+              "de": "Sie hustet nicht, hat kein Fieber und ihr wird beim Essiggeruch übel."
+            },
+            {
+              "id": "h6-cv36-q1b",
+              "zh": "她今天喝了很多酒。",
+              "words": [
+                "她|ta1",
+                "今天|jin1 tian1",
+                "喝|he1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "酒|jiu3"
+              ],
+              "spoken": "ta1/jin1 tian1/he1/le5/hen3/duo1/jiu3 .",
+              "de": "Sie hat heute viel getrunken."
+            },
+            {
+              "id": "h6-cv36-q1c",
+              "zh": "她吃了二十个饺子。",
+              "words": [
+                "她|ta1",
+                "吃|chi1",
+                "了|le5",
+                "二|er4",
+                "十|shi2",
+                "个|ge4",
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "ta1/chi1/le5/er4/shi2/ge5/jiao3 zi5 .",
+              "de": "Sie hat zwanzig Jiaozi gegessen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h6-cv36-07"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv36-07",
+          "at": "h6-cv36-09",
+          "q": {
+            "id": "h6-cv36-q2",
+            "zh": "王大妈年轻的时候，有过什么样的情形？",
+            "words": [
+              "王|wang2",
+              "大妈|da4 ma1",
+              "年轻|nian2 qing1",
+              "的|de5",
+              "时候|shi2 hou5",
+              "有|you3",
+              "过|guo5",
+              "什么|shen2 me5",
+              "样|yang4",
+              "的|de5",
+              "情形|qing2 xing5"
+            ],
+            "spoken": "wang2/da4 ma1/nian2 qing1/de5/shi2 hou5 , you3/guo5/shen2 me5/yang4/de5/qing2 xing5 ?",
+            "de": "Was hat Tante Wang als junge Frau erlebt?"
+          },
+          "options": [
+            {
+              "id": "h6-cv36-q2a",
+              "zh": "有一段时间，一闻到醋就想吐。",
+              "words": [
+                "有|you3",
+                "一|yi1",
+                "段|duan4",
+                "时间|shi2 jian1",
+                "一|yi1",
+                "闻|wen2",
+                "到|dao4",
+                "醋|cu4",
+                "就|jiu4",
+                "想|xiang3",
+                "吐|tu4"
+              ],
+              "spoken": "you3/yi2/duan4/shi2 jian1 , yi4/wen2/dao4/cu4/jiu4/xiang3/tu4 .",
+              "de": "Eine Zeit lang musste sie sich fast übergeben, sobald sie Essig roch."
+            },
+            {
+              "id": "h6-cv36-q2b",
+              "zh": "她天天喝白酒。",
+              "words": [
+                "她|ta1",
+                "天|tian1",
+                "天|tian1",
+                "喝|he1",
+                "白酒|bai2 jiu3"
+              ],
+              "spoken": "ta1/tian1/tian1/he1/bai2 jiu3 .",
+              "de": "Sie trank jeden Tag Schnaps."
+            },
+            {
+              "id": "h6-cv36-q2c",
+              "zh": "她常常感冒，吃很多药。",
+              "words": [
+                "她|ta1",
+                "常常|chang2 chang2",
+                "感冒|gan3 mao4",
+                "吃|chi1",
+                "很|hen3",
+                "多|duo1",
+                "药|yao4"
+              ],
+              "spoken": "ta1/chang2 chang2/gan3 mao4 , chi1/hen3/duo1/yao4 .",
+              "de": "Sie war oft erkältet und nahm viele Medikamente."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h6-cv36-05",
+          "gap": 13,
+          "wrong": [
+            "内外|nei4 wai4",
+            "同类|tong2 lei4"
+          ]
+        },
+        {
+          "q": "Wie erklärt Haoran, was mit Xiaoyu los ist?",
+          "options": [
+            "Mit drei Gründen auf einmal: Erkältung, Müdigkeit, Magen.",
+            "Er sagt, sie habe zu viel getrunken.",
+            "Er sagt gar nichts und lacht nur."
+          ],
+          "answer": 0,
+          "at": "h6-cv36-13"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv36-13",
+          "at": "h6-cv36-16",
+          "q": {
+            "id": "h6-cv36-q3",
+            "zh": "浩然说完三个原因以后，做了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "说|shuo1",
+              "完|wan2",
+              "三|san1",
+              "个|ge4",
+              "原因|yuan2 yin1",
+              "以后|yi3 hou4",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/shuo1/wan2/san1/ge5/yuan2 yin1/yi3 hou4 , zuo4/le5/shen2 me5 ?",
+            "de": "Was tut Haoran, nachdem er die drei Gründe genannt hat?"
+          },
+          "options": [
+            {
+              "id": "h6-cv36-q3a",
+              "zh": "他说三个都是，然后给姥爷送茶去了。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "三|san1",
+                "个|ge4",
+                "都|dou1",
+                "是|shi4",
+                "然后|ran2 hou4",
+                "给|gei3",
+                "姥爷|lao3 ye5",
+                "送|song4",
+                "茶|cha2",
+                "去|qu4",
+                "了|le5"
+              ],
+              "spoken": "ta1/shuo1/san1/ge5/dou1/shi4 , ran2 hou4/gei2/lao3 ye5/song4/cha2/qu4/le5 .",
+              "de": "Er sagt, alle drei stimmen, und bringt Laoye den Tee."
+            },
+            {
+              "id": "h6-cv36-q3b",
+              "zh": "他坐下来跟大家一起洗碗。",
+              "words": [
+                "他|ta1",
+                "坐|zuo4",
+                "下来|xia4 lai2",
+                "跟|gen1",
+                "大家|da4 jia1",
+                "一起|yi4 qi3",
+                "洗|xi3",
+                "碗|wan3"
+              ],
+              "spoken": "ta1/zuo4/xia4 lai5/gen1/da4 jia1/yi4 qi2/xi2/wan3 .",
+              "de": "Er setzt sich und spült mit allen ab."
+            },
+            {
+              "id": "h6-cv36-q3c",
+              "zh": "他给晓雨倒了一杯白酒。",
+              "words": [
+                "他|ta1",
+                "给|gei3",
+                "晓雨|xiao3 yu3",
+                "倒|dao4",
+                "了|le5",
+                "一|yi1",
+                "杯|bei1",
+                "白酒|bai2 jiu3"
+              ],
+              "spoken": "ta1/gei2/xiao2 yu3/dao4/le5/yi4/bei1/bai2 jiu3 .",
+              "de": "Er schenkt Xiaoyu ein Glas Schnaps ein."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h6-cv36-18",
+            "h6-cv36-21",
+            "h6-cv36-23"
+          ]
+        },
+        {
+          "q": "Was rät Paul nach dem Erbrechen?",
+          "options": [
+            "Erst etwas warmes Wasser trinken und nicht gleich essen.",
+            "Sofort ins Krankenhaus fahren.",
+            "Ein Glas Schnaps gegen den Magen."
+          ],
+          "answer": 0,
+          "at": "h6-cv36-18"
+        },
+        {
+          "type": "zh",
+          "from": "h6-cv36-20",
+          "at": "h6-cv36-22",
+          "q": {
+            "id": "h6-cv36-q4",
+            "zh": "浩然的妈妈为什么笑王大妈？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "为什么|wei4 shen2 me5",
+              "笑|xiao4",
+              "王|wang2",
+              "大妈|da4 ma1"
+            ],
+            "spoken": "hao4 ran2/de5/ma1 ma5/wei4 shen2 me5/xiao4/wang2/da4 ma1 ?",
+            "de": "Warum lacht Haorans Mutter über Tante Wang?"
+          },
+          "options": [
+            {
+              "id": "h6-cv36-q4a",
+              "zh": "王大妈说什么都不问，可是今天晚上已经问了十几个问题。",
+              "words": [
+                "王|wang2",
+                "大妈|da4 ma1",
+                "说|shuo1",
+                "什么|shen2 me5",
+                "都|dou1",
+                "不|bu4",
+                "问|wen4",
+                "可是|ke3 shi4",
+                "今天|jin1 tian1",
+                "晚上|wan3 shang5",
+                "已经|yi3 jing1",
+                "问|wen4",
+                "了|le5",
+                "十|shi2",
+                "几|ji3",
+                "个|ge4",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "wang2/da4 ma1/shuo1/shen2 me5/dou1/bu2/wen4 , ke3 shi4/jin1 tian1/wan3 shang5/yi3 jing1/wen4/le5/shi2/ji3/ge5/wen4 ti2 .",
+              "de": "Tante Wang sagt, sie frage gar nichts, hat aber heute Abend schon über zehn Fragen gestellt."
+            },
+            {
+              "id": "h6-cv36-q4b",
+              "zh": "王大妈把醋放到了茶里。",
+              "words": [
+                "王|wang2",
+                "大妈|da4 ma1",
+                "把|ba3",
+                "醋|cu4",
+                "放|fang4",
+                "到|dao4",
+                "了|le5",
+                "茶|cha2",
+                "里|li3"
+              ],
+              "spoken": "wang2/da4 ma1/ba3/cu4/fang4/dao4/le5/cha2/li3 .",
+              "de": "Tante Wang hat Essig in den Tee getan."
+            },
+            {
+              "id": "h6-cv36-q4c",
+              "zh": "王大妈说她也感冒了。",
+              "words": [
+                "王|wang2",
+                "大妈|da4 ma1",
+                "说|shuo1",
+                "她|ta1",
+                "也|ye3",
+                "感冒|gan3 mao4",
+                "了|le5"
+              ],
+              "spoken": "wang2/da4 ma1/shuo1/ta1/ye2/gan3 mao4/le5 .",
+              "de": "Tante Wang sagt, sie sei auch erkältet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "恶心|e3 xin5",
+            "食欲|shi2 yu4",
+            "维生素|wei2 sheng1 su4",
+            "情形|qing2 xing5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
     }
   ]
 }
