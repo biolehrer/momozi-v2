@@ -1,0 +1,787 @@
+{
+  "level": 6,
+  "practice": [
+    {
+      "grammar": "h6-g000",
+      "sentences": [
+        "h6-l04-s28",
+        "h6-l04-s30",
+        "h6-l04-s33",
+        "h6-l04-s42",
+        "h6-l04-s51",
+        "h6-l05-s45",
+        "h6-l05-s46",
+        "h6-l05-s52"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g001",
+      "sentences": [
+        "h6-l02-s38",
+        "h6-l02-s39",
+        "h6-l02-s55",
+        "h6-l04-s30",
+        "h6-l05-s47"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g020",
+      "sentences": [
+        "h6-l07-s31",
+        "h6-l07-s32",
+        "h6-l07-s33",
+        "h6-l07-s34",
+        "h6-l07-s35",
+        "h6-l08-s42",
+        "h6-l10-s10",
+        "h6-l10-s14"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g040",
+      "sentences": [
+        "h6-l13-s18",
+        "h6-l14-s36",
+        "h6-l14-s37",
+        "h6-l15-s01",
+        "h6-l15-s05",
+        "h6-l15-s38",
+        "h6-l15-s42",
+        "h6-l15-s43"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g041",
+      "sentences": [
+        "h6-l12-s30",
+        "h6-l12-s42",
+        "h6-l12-s43",
+        "h6-l12-s45",
+        "h6-l13-s43",
+        "h6-l14-s12",
+        "h6-l14-s38",
+        "h6-l15-s40"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g060",
+      "sentences": [
+        "h6-l16-s35",
+        "h6-l18-s38",
+        "h6-l20-s24"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g061",
+      "sentences": [
+        "h6-l17-s33",
+        "h6-l18-s39",
+        "h6-l19-s39"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g080",
+      "sentences": [
+        "h6-l22-s20",
+        "h6-l24-s54",
+        "h6-l25-s55"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g081",
+      "sentences": [
+        "h6-l21-s08",
+        "h6-l21-s09",
+        "h6-l25-s43",
+        "h6-l25-s52"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g100",
+      "sentences": [
+        "h6-l27-s34",
+        "h6-l27-s36",
+        "h6-l27-s41",
+        "h6-l30-s01",
+        "h6-l30-s24",
+        "h6-l30-s28",
+        "h6-l30-s31"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g120",
+      "sentences": [
+        "h6-l33-s10",
+        "h6-l33-s11",
+        "h6-l33-s14",
+        "h6-l33-s51",
+        "h6-l34-s47",
+        "h6-l35-s49",
+        "h6-l35-s50",
+        "h6-l35-s51"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g140",
+      "sentences": [
+        "h6-l37-s22",
+        "h6-l37-s23",
+        "h6-l37-s24",
+        "h6-l37-s25",
+        "h6-l39-s40",
+        "h6-l40-s27",
+        "h6-l40-s34"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g141",
+      "sentences": [
+        "h6-l36-s20",
+        "h6-l36-s21",
+        "h6-l36-s22",
+        "h6-l39-s39",
+        "h6-l40-s39"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g160",
+      "sentences": [
+        "h6-l41-s36",
+        "h6-l41-s37",
+        "h6-l41-s38",
+        "h6-l41-s39",
+        "h6-l41-s40",
+        "h6-l41-s41",
+        "h6-l42-s21",
+        "h6-l42-s29",
+        "h6-l42-s39",
+        "h6-l43-s48",
+        "h6-l43-s49",
+        "h6-l43-s50",
+        "h6-l44a-s06",
+        "h6-l44a-s20",
+        "h6-l44a-s47",
+        "h6-l44a-s48"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g170",
+      "sentences": [
+        "h6-l44a-s44"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g180",
+      "sentences": [
+        "h6-l47-s28",
+        "h6-l47-s36",
+        "h6-l48-s04",
+        "h6-l48-s05",
+        "h6-l48-s10",
+        "h6-l48-s36",
+        "h6-l49-s24",
+        "h6-l49-s37",
+        "h6-l49-s38",
+        "h6-l49-s40"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g200",
+      "sentences": [
+        "h6-l52-s15",
+        "h6-l53-s36",
+        "h6-l54-s11"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g201",
+      "sentences": [
+        "h6-l52-s42",
+        "h6-l53-s36",
+        "h6-l54-s04"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g220",
+      "sentences": [
+        "h6-l56-s26",
+        "h6-l56-s27",
+        "h6-l57-s28",
+        "h6-l59-s03"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g230",
+      "sentences": [
+        "h6-l58-s20",
+        "h6-l58-s23",
+        "h6-l58-s24",
+        "h6-l58-s25"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g240",
+      "sentences": [
+        "h6-l62-s01",
+        "h6-l62-s05",
+        "h6-l62-s07",
+        "h6-l62-s08",
+        "h6-l62-s09",
+        "h6-l63-s45",
+        "h6-l64-s05"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g260",
+      "sentences": [
+        "h6-l67-s31",
+        "h6-l67-s36",
+        "h6-l67-s37",
+        "h6-l68-s41",
+        "h6-l68-s42",
+        "h6-l69-s16"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g280",
+      "sentences": [
+        "h6-l72-s36",
+        "h6-l72-s40",
+        "h6-l72-s42",
+        "h6-l72-s43",
+        "h6-l72-s44",
+        "h6-l73-s40",
+        "h6-l74-s04",
+        "h6-l74-s22"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g281",
+      "sentences": [
+        "h6-l71-s40",
+        "h6-l71-s42",
+        "h6-l71-s43",
+        "h6-l71-s44",
+        "h6-l73-s42",
+        "h6-l74-s35"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g300",
+      "sentences": [
+        "h6-l77-s13",
+        "h6-l77-s15",
+        "h6-l77-s16",
+        "h6-l79-s41"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g301",
+      "sentences": [
+        "h6-l76-s09",
+        "h6-l77-s39",
+        "h6-l78-s37",
+        "h6-l79-s38"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g310",
+      "sentences": [
+        "h6-l78-s36",
+        "h6-l79-s36"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g311",
+      "sentences": [
+        "h6-l76-s26",
+        "h6-l76-s27",
+        "h6-l77-s42",
+        "h6-l79-s22"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g320",
+      "sentences": [
+        "h6-l83-s46",
+        "h6-l84-s48"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g321",
+      "sentences": [
+        "h6-l82-s38"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g340",
+      "sentences": [
+        "h6-l85-s15",
+        "h6-l85-s16",
+        "h6-l85-s17",
+        "h6-l85-s19",
+        "h6-l85-s45",
+        "h6-l86-s36",
+        "h6-l87-s07",
+        "h6-l87-s43",
+        "h6-l88-s11",
+        "h6-l88a-s37",
+        "h6-l88a-s50"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g360",
+      "sentences": [
+        "h6-l90-s34",
+        "h6-l90-s39",
+        "h6-l91-s24",
+        "h6-l92-s32",
+        "h6-l93-s38"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g361",
+      "sentences": [
+        "h6-l91-s34",
+        "h6-l92-s22",
+        "h6-l92-s41",
+        "h6-l93-s42"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g380",
+      "sentences": [
+        "h6-l96-s35",
+        "h6-l96-s37",
+        "h6-l97-s21",
+        "h6-l97-s22",
+        "h6-l98-s44"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g381",
+      "sentences": [
+        "h6-l95-s27",
+        "h6-l96-s24",
+        "h6-l97-s05",
+        "h6-l97-s23",
+        "h6-l98-s50"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "grammar": "h6-g400",
+      "sentences": [
+        "h6-l100-s09",
+        "h6-l100-s40",
+        "h6-l102-s41",
+        "h6-l103-s40"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g401",
+      "sentences": [
+        "h6-l101-s40",
+        "h6-l102-s40",
+        "h6-l103-s51"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g420",
+      "sentences": [
+        "h6-l106-s38",
+        "h6-l107-s06"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g421",
+      "sentences": [
+        "h6-l104-s10",
+        "h6-l106-s39",
+        "h6-l107-s20"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g440",
+      "sentences": [
+        "h6-l113-s22"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g441",
+      "sentences": [
+        "h6-l110-s27",
+        "h6-l112-s37",
+        "h6-l113-s19"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g460",
+      "sentences": [
+        "h6-l115-s08",
+        "h6-l116-s32",
+        "h6-l117-s35",
+        "h6-l118-s42"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g461",
+      "sentences": [
+        "h6-l116-s32",
+        "h6-l117-s26",
+        "h6-l118-s36"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g480",
+      "sentences": [
+        "h6-l120-s31",
+        "h6-l120-s32",
+        "h6-l120-s33",
+        "h6-l120-s34",
+        "h6-l120-s42",
+        "h6-l121-s28",
+        "h6-l122-s36"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g520",
+      "sentences": [
+        "h6-l131-s34",
+        "h6-l132-s29"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g521",
+      "sentences": [
+        "h6-l130-s39",
+        "h6-l131-s33",
+        "h6-l132-s30"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g540",
+      "sentences": [
+        "h6-l135-s34",
+        "h6-l135-s41",
+        "h6-l136-s29",
+        "h6-l137-s43"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g560",
+      "sentences": [
+        "h6-l139-s29",
+        "h6-l139-s33",
+        "h6-l139-s35",
+        "h6-l140-s37",
+        "h6-l141-s43"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g580",
+      "sentences": [
+        "h6-l146-s22",
+        "h6-l146-s23",
+        "h6-l146-s24",
+        "h6-l146-s45",
+        "h6-l146-s46",
+        "h6-l146-s47",
+        "h6-l147-s39"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g581",
+      "sentences": [
+        "h6-l145-s24",
+        "h6-l145-s26",
+        "h6-l146-s41",
+        "h6-l147-s38"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g600",
+      "sentences": [
+        "h6-l149-s38",
+        "h6-l151-s38",
+        "h6-l152-s33"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g620",
+      "sentences": [
+        "h6-l155-s17",
+        "h6-l155-s19",
+        "h6-l155-s48",
+        "h6-l156-s42",
+        "h6-l157-s33"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g640",
+      "sentences": [
+        "h6-l159-s25",
+        "h6-l159-s38",
+        "h6-l160-s38",
+        "h6-l161-s28",
+        "h6-l161-s37",
+        "h6-l162-s30",
+        "h6-l162-s37"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g660",
+      "sentences": [
+        "h6-l165-s48",
+        "h6-l165-s49",
+        "h6-l166-s30",
+        "h6-l166-s31",
+        "h6-l166-s32",
+        "h6-l166-s33",
+        "h6-l166-s41",
+        "h6-l166-s45"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g680",
+      "sentences": [
+        "h6-l169-s16",
+        "h6-l169-s18",
+        "h6-l171-s40",
+        "h6-l172-s39"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "grammar": "h6-g681",
+      "sentences": [
+        "h6-l170-s17",
+        "h6-l170-s43",
+        "h6-l171-s32",
+        "h6-l172-s36"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-28"
+      }
+    }
+  ]
+}

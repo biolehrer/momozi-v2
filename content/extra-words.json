@@ -1,7 +1,7 @@
 {
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-26"
+    "date": "2026-12-29"
   },
   "words": [
     {
@@ -425,6 +425,529 @@
       "s": "太极拳",
       "n": "tai4 ji2 quan2",
       "m": "Taiji, Taijiquan (Schattenboxen)",
+      "k": "wort"
+    },
+    {
+      "s": "腊八",
+      "n": "la4 ba1",
+      "m": "Laba (Fest am 8. Tag des 12. Mondmonats)",
+      "k": "wort"
+    },
+    {
+      "s": "腊八粥",
+      "n": "la4 ba1 zhou1",
+      "m": "Laba-Brei (süßer Brei aus Reis, Bohnen, Nüssen und Trockenfrüchten)",
+      "k": "wort"
+    },
+    {
+      "s": "年会",
+      "n": "nian2 hui4",
+      "m": "Jahresfeier (einer Firma)",
+      "k": "wort"
+    },
+    {
+      "s": "本命年",
+      "n": "ben3 ming4 nian2",
+      "m": "eigenes Tierkreisjahr (kehrt alle zwölf Jahre wieder)",
+      "k": "wort"
+    },
+    {
+      "s": "哈尔滨",
+      "n": "Ha1 er3 bin1",
+      "m": "Harbin (Stadt im Nordosten Chinas)",
+      "k": "ort"
+    },
+    {
+      "s": "松花江",
+      "n": "Song1 hua1 jiang1",
+      "m": "Songhua (Fluss durch Harbin)",
+      "k": "ort"
+    },
+    {
+      "s": "守株待兔",
+      "n": "shou3 zhu1 dai4 tu4",
+      "m": "am Baumstumpf auf Hasen warten (auf Glück warten, statt etwas zu tun; Chengyu)",
+      "k": "wort"
+    },
+    {
+      "s": "画蛇添足",
+      "n": "hua4 she2 tian1 zu2",
+      "m": "der Schlange Füße malen (durch Zutun etwas verderben; Chengyu)",
+      "k": "wort"
+    },
+    {
+      "s": "连环画",
+      "n": "lian2 huan2 hua4",
+      "m": "Bildbändchen (kleine Bildergeschichte mit einem Bild je Seite)",
+      "k": "wort"
+    },
+    {
+      "s": "沙尘暴",
+      "n": "sha1 chen2 bao4",
+      "m": "Sandsturm",
+      "k": "wort"
+    },
+    {
+      "s": "植树节",
+      "n": "zhi2 shu4 jie2",
+      "m": "Tag des Baumpflanzens (12. März)",
+      "k": "wort"
+    },
+    {
+      "s": "海棠",
+      "n": "hai3 tang2",
+      "m": "Haitang, Zierapfel (Baum, blüht im Frühling rosa)",
+      "x": "ein naher Verwandter des Apfelbaums, in Peking in vielen Parks und Höfen",
+      "k": "wort"
+    },
+    {
+      "s": "老字号",
+      "n": "lao3 zi4 hao4",
+      "m": "alte, bekannte Marke; alteingesessenes Geschäft",
+      "k": "wort"
+    },
+    {
+      "s": "清明节",
+      "n": "qing1 ming2 jie2",
+      "m": "Qingming (Fest der Toten im Frühling)",
+      "k": "wort"
+    },
+    {
+      "s": "扫墓",
+      "n": "sao3 mu4",
+      "m": "die Gräber fegen (pflegen)",
+      "k": "wort"
+    },
+    {
+      "s": "家谱",
+      "n": "jia1 pu3",
+      "m": "Familienbuch, Stammbuch einer Familie",
+      "k": "wort"
+    },
+    {
+      "s": "饮水思源",
+      "n": "yin3 shui3 si1 yuan2",
+      "m": "beim Wassertrinken an die Quelle denken (nicht vergessen, wem man etwas verdankt)",
+      "k": "wort"
+    },
+    {
+      "s": "坟",
+      "n": "fen2",
+      "m": "Grab (Grabhügel)",
+      "k": "wort"
+    },
+    {
+      "s": "赵",
+      "n": "Zhao4",
+      "m": "Zhao (Familienname)",
+      "k": "name"
+    },
+    {
+      "s": "跳板",
+      "n": "tiao4 ban3",
+      "m": "Sprungbrett",
+      "k": "wort"
+    },
+    {
+      "s": "体校",
+      "n": "ti3 xiao4",
+      "m": "Sportschule (für junge Leistungssportler)",
+      "k": "wort"
+    },
+    {
+      "s": "奥运会",
+      "n": "ao4 yun4 hui4",
+      "m": "Olympische Spiele",
+      "k": "wort"
+    },
+    {
+      "s": "姐夫",
+      "n": "jie3 fu5",
+      "m": "Schwager (Mann der älteren Schwester)",
+      "k": "wort"
+    },
+    {
+      "s": "首付",
+      "n": "shou3 fu4",
+      "m": "Anzahlung (beim Wohnungskauf)",
+      "k": "wort"
+    },
+    {
+      "s": "公积金",
+      "n": "gong1 ji1 jin1",
+      "m": "Wohnungsbaufonds (monatliche Pflichtrücklage von Arbeitnehmer und Firma)",
+      "k": "wort"
+    },
+    {
+      "s": "端午节",
+      "n": "Duan1 wu3 jie2",
+      "m": "Drachenbootfest (5. Tag des 5. Mondmonats)",
+      "k": "wort"
+    },
+    {
+      "s": "红枣",
+      "n": "hong2 zao3",
+      "m": "rote Dattel, Jujube",
+      "k": "wort"
+    },
+    {
+      "s": "答辩",
+      "n": "da2 bian4",
+      "m": "Verteidigung (einer Abschlussarbeit); verteidigen",
+      "k": "wort"
+    },
+    {
+      "s": "学位服",
+      "n": "xue2 wei4 fu2",
+      "m": "Talar (zur Verleihung eines akademischen Grades)",
+      "k": "wort"
+    },
+    {
+      "s": "林",
+      "n": "Lin2",
+      "m": "Lin (Familienname)",
+      "k": "name"
+    },
+    {
+      "s": "故宫",
+      "n": "Gu4 gong1",
+      "m": "Kaiserpalast (in Peking, heute Palastmuseum)",
+      "k": "ort"
+    },
+    {
+      "s": "颐和园",
+      "n": "Yi2 he2 yuan2",
+      "m": "Sommerpalast (in Peking)",
+      "k": "ort"
+    },
+    {
+      "s": "姐",
+      "n": "jie3",
+      "m": "ältere Schwester; (nach dem Vornamen) Anrede für eine etwas ältere Frau",
+      "k": "wort"
+    },
+    {
+      "s": "三伏天",
+      "n": "san1 fu2 tian1",
+      "m": "die Hundstage (die heißesten Wochen des Sommers)",
+      "k": "wort"
+    },
+    {
+      "s": "屋顶",
+      "n": "wu1 ding3",
+      "m": "Dach",
+      "k": "wort"
+    },
+    {
+      "s": "物资",
+      "n": "wu4 zi1",
+      "m": "Güter; Hilfsgüter",
+      "k": "wort"
+    },
+    {
+      "s": "铁锹",
+      "n": "tie3 qiao1",
+      "m": "Schaufel; Spaten",
+      "k": "wort"
+    },
+    {
+      "s": "登机口",
+      "n": "deng1 ji1 kou3",
+      "m": "Flugsteig; Gate",
+      "k": "wort"
+    },
+    {
+      "s": "汉堡包",
+      "n": "han4 bao3 bao1",
+      "m": "Hamburger (Brötchen mit Hackfleisch)",
+      "k": "wort"
+    },
+    {
+      "s": "易北河",
+      "n": "Yi4 bei3 he2",
+      "m": "Elbe (Fluss durch Hamburg)",
+      "k": "ort"
+    },
+    {
+      "s": "集装箱",
+      "n": "ji2 zhuang1 xiang1",
+      "m": "Container",
+      "k": "wort"
+    },
+    {
+      "s": "郑和",
+      "n": "Zheng4 He2",
+      "m": "Zheng He (Seefahrer der Ming-Zeit)",
+      "k": "name"
+    },
+    {
+      "s": "鱼竿",
+      "n": "yu2 gan1",
+      "m": "Angelrute",
+      "k": "wort"
+    },
+    {
+      "s": "左思右想",
+      "n": "zuo3 si1 you4 xiang3",
+      "m": "hin und her überlegen",
+      "k": "wort"
+    },
+    {
+      "s": "恐龙",
+      "n": "kong3 long2",
+      "m": "Dinosaurier",
+      "k": "wort"
+    },
+    {
+      "s": "显微镜",
+      "n": "xian3 wei1 jing4",
+      "m": "Mikroskop",
+      "k": "wort"
+    },
+    {
+      "s": "天文馆",
+      "n": "tian1 wen2 guan3",
+      "m": "Planetarium; Sternwarte",
+      "k": "wort"
+    },
+    {
+      "s": "嫦娥",
+      "n": "Chang2 e2",
+      "m": "Chang’e (Mondgöttin der Sage; Name der chinesischen Mondsonden)",
+      "k": "name"
+    },
+    {
+      "s": "空间站",
+      "n": "kong1 jian1 zhan4",
+      "m": "Raumstation",
+      "k": "wort"
+    },
+    {
+      "s": "望远镜",
+      "n": "wang4 yuan3 jing4",
+      "m": "Fernrohr; Teleskop",
+      "k": "wort"
+    },
+    {
+      "s": "银河",
+      "n": "yin2 he2",
+      "m": "Milchstraße",
+      "k": "wort"
+    },
+    {
+      "s": "珠穆朗玛峰",
+      "n": "Zhu1 mu4 lang3 ma3 feng1",
+      "m": "Qomolangma (Mount Everest, höchster Berg der Erde)",
+      "k": "ort"
+    },
+    {
+      "s": "尼泊尔",
+      "n": "Ni2 bo2 er3",
+      "m": "Nepal",
+      "k": "ort"
+    },
+    {
+      "s": "内蒙古",
+      "n": "Nei4 meng3 gu3",
+      "m": "Innere Mongolei (Region im Norden Chinas)",
+      "k": "ort"
+    },
+    {
+      "s": "双喜",
+      "n": "shuang1 xi3",
+      "m": "doppeltes Glückszeichen 囍 (zur Hochzeit)",
+      "k": "wort"
+    },
+    {
+      "s": "伴娘",
+      "n": "ban4 niang2",
+      "m": "Brautjungfer",
+      "k": "wort"
+    },
+    {
+      "s": "改口",
+      "n": "gai3 kou3",
+      "m": "die Anrede ändern (nach der Hochzeit „Mama“ und „Papa“ sagen)",
+      "k": "wort"
+    },
+    {
+      "s": "地书",
+      "n": "di4 shu1",
+      "m": "Wasserschrift (mit Wasser auf den Boden geschriebene Zeichen)",
+      "k": "wort"
+    },
+    {
+      "s": "展台",
+      "n": "zhan3 tai2",
+      "m": "Messestand",
+      "k": "wort"
+    },
+    {
+      "s": "欧元",
+      "n": "ou1 yuan2",
+      "m": "Euro",
+      "k": "wort"
+    },
+    {
+      "s": "版权",
+      "n": "ban3 quan2",
+      "m": "Urheberrecht; Rechte (an einem Buch)",
+      "k": "wort"
+    },
+    {
+      "s": "分店",
+      "n": "fen1 dian4",
+      "m": "Filiale, Zweigladen",
+      "k": "wort"
+    },
+    {
+      "s": "石",
+      "n": "Shi2",
+      "m": "Shi (Familienname)",
+      "k": "name"
+    },
+    {
+      "s": "老面",
+      "n": "lao3 mian4",
+      "m": "Sauerteig (ein Stück Teig vom Vortag, damit der neue aufgeht)",
+      "k": "wort"
+    },
+    {
+      "s": "豆腐脑",
+      "n": "dou4 fu5 nao3",
+      "m": "Tofupudding (weicher Tofu, zum Frühstück)",
+      "k": "wort"
+    },
+    {
+      "s": "扣子",
+      "n": "kou4 zi5",
+      "m": "Knopf (an der Kleidung)",
+      "k": "wort"
+    },
+    {
+      "s": "缝",
+      "n": "feng2",
+      "m": "nähen; annähen",
+      "k": "wort"
+    },
+    {
+      "s": "科举",
+      "n": "ke1 ju3",
+      "m": "kaiserliche Beamtenprüfungen",
+      "k": "wort"
+    },
+    {
+      "s": "炉子",
+      "n": "lu2 zi5",
+      "m": "Ofen (zum Heizen oder Kochen)",
+      "k": "wort"
+    },
+    {
+      "s": "电线",
+      "n": "dian4 xian4",
+      "m": "Stromkabel; elektrische Leitung",
+      "k": "wort"
+    },
+    {
+      "s": "消防员",
+      "n": "xiao1 fang2 yuan2",
+      "m": "Feuerwehrmann; Feuerwehrfrau",
+      "k": "wort"
+    },
+    {
+      "s": "灭火器",
+      "n": "mie4 huo3 qi4",
+      "m": "Feuerlöscher",
+      "k": "wort"
+    },
+    {
+      "s": "消防车",
+      "n": "xiao1 fang2 che1",
+      "m": "Feuerwehrauto",
+      "k": "wort"
+    },
+    {
+      "s": "地下室",
+      "n": "di4 xia4 shi4",
+      "m": "Keller",
+      "k": "wort"
+    },
+    {
+      "s": "木兰",
+      "n": "Mu4 lan2",
+      "m": "Mulan (Heldin der Sage, auch 花木兰)",
+      "k": "name"
+    },
+    {
+      "s": "岳飞",
+      "n": "Yue4 Fei1",
+      "m": "Yue Fei (General der Song-Zeit, 1103–1142)",
+      "k": "name"
+    },
+    {
+      "s": "屈原",
+      "n": "Qu1 Yuan2",
+      "m": "Qu Yuan (Dichter und Minister im alten Reich Chu)",
+      "k": "name"
+    },
+    {
+      "s": "宋朝",
+      "n": "Song4 chao2",
+      "m": "Song-Dynastie (960–1279)",
+      "k": "wort"
+    },
+    {
+      "s": "旗子",
+      "n": "qi2 zi5",
+      "m": "Fahne; Flagge",
+      "k": "wort"
+    },
+    {
+      "s": "北平",
+      "n": "Bei3 ping2",
+      "m": "Beiping (Name Pekings 1928–1949)",
+      "k": "name"
+    },
+    {
+      "s": "德先生",
+      "n": "De2 xian1 sheng5",
+      "m": "„Herr De“ (Name für die Demokratie um 1919)",
+      "k": "name"
+    },
+    {
+      "s": "赛先生",
+      "n": "Sai4 xian1 sheng5",
+      "m": "„Herr Sai“ (Name für die Wissenschaft um 1919)",
+      "k": "name"
+    },
+    {
+      "s": "圣诞节",
+      "n": "sheng4 dan4 jie2",
+      "m": "Weihnachten",
+      "k": "wort"
+    },
+    {
+      "s": "孝顺",
+      "n": "xiao4 shun4",
+      "m": "gut zu den Eltern sein (Kindesliebe)",
+      "k": "wort"
+    },
+    {
+      "s": "冬至",
+      "n": "dong1 zhi4",
+      "m": "Wintersonnenwende (Fest)",
+      "k": "wort"
+    },
+    {
+      "s": "银币",
+      "n": "yin2 bi4",
+      "m": "Silbermünze",
+      "k": "wort"
+    },
+    {
+      "s": "花瓣",
+      "n": "hua1 ban4",
+      "m": "Blütenblatt",
       "k": "wort"
     }
   ]

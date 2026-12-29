@@ -32,6 +32,7 @@ import {
   sky,
   smooth,
   swallow,
+  clusterSpots,
 } from './ink'
 import { tube } from './scenery-hsk5-1'
 
@@ -735,11 +736,13 @@ function peking(c: Ctx) {
   mist(c, 0.44, 0.16)
   // Hofhäuser: graue Dächer mit Firsten, dazwischen Schnurbäume
   const hu: Bag = {}
-  for (let x = -10 + r() * 20; x < W; x += H * 0.2 + r() * H * 0.1) {
-    const y = H * 0.7 + r() * 3
-    put(hu, 'mid', roof(x, y, H * 0.17, H * 0.045))
-    put(hu, 'farline', `M${f(x - H * 0.06)} ${f(y - H * 0.045)} H${f(x + H * 0.06)}`)
-    if (r() < 0.35) dotTree(hu, x + H * 0.1, y + 2, H * 0.14, r, true)
+  // in Gruppen wie Höfe um eine Gasse, mal näher, mal ferner, dazwischen Schnurbäume statt Dächer im Takt
+  for (const p of clusterSpots(r, -10 + r() * 20, W, [H * 0.13, H * 0.2], [2, 5], [H * 0.25, H * 0.6])) {
+    const y = H * (0.7 + p.dy * 0.025)
+    const s = 0.8 + r() * 0.35
+    put(hu, 'mid', roof(p.x, y, H * 0.17 * s, H * 0.045 * s))
+    put(hu, 'farline', `M${f(p.x - H * 0.06 * s)} ${f(y - H * 0.045 * s)} H${f(p.x + H * 0.06 * s)}`)
+    if (p.first || r() < 0.3) dotTree(hu, p.x - H * 0.09, y + 2, H * (0.12 + r() * 0.06), r, true)
   }
   emit(c, hu, ['arch', 'farline', 'mid'])
   add(out, 'mid', `M-20 ${f(H * 0.7)} H${f(W + 20)} V${f(H)} H-20 Z`)
@@ -907,14 +910,18 @@ function tageslauf(c: Ctx) {
   mountains(c, 'far', 'sanft', { base: 0.5, top: 0.25, vary: 0.1, wide: [0.7, 1.1], gap: [0.2, 1.0], shoulders: 2 })
   // Altstadt um die beiden Türme: Dächer, Bäume, abends erleuchtete Fenster
   const town: Bag = {}
-  for (let x = -20 + r() * 40; x < W; x += H * (0.14 + r() * 0.1)) {
+  // Häuser in Gruppen um die Türme, gestaffelt in der Tiefe, Bäume zwischen den Gruppen
+  for (const p of clusterSpots(r, -20 + r() * 40, W, [H * 0.1, H * 0.15], [3, 6], [H * 0.2, H * 0.55])) {
+    const x = p.x
+    const by = H * (0.47 + p.dy * 0.02)
     const lit = x > W * 0.62 && r() < 0.7
-    const w = H * (0.1 + r() * 0.06)
-    const h = H * (0.04 + r() * 0.02)
-    put(town, 'arch-far', rect(x, H * 0.47 - h, w, h))
-    put(town, 'roof', roof(x + w / 2, H * 0.47 - h + 1, w * 1.2, h * 0.7))
-    if (lit) put(town, 'glow', rect(x + w * 0.3, H * 0.47 - h * 0.7, w * 0.15, h * 0.35))
-    if (r() < 0.3) dotTree(town, x + w * 1.1, H * 0.475, H * 0.1, r, true)
+    const w = H * (0.08 + r() * 0.06)
+    const h = H * (0.035 + r() * 0.025)
+    put(town, 'arch-far', rect(x, by - h, w, h))
+    put(town, 'roof', roof(x + w / 2, by - h + 1, w * 1.2, h * 0.7))
+    if (lit) put(town, 'glow', rect(x + w * 0.3, by - h * 0.7, w * 0.15, h * 0.35))
+    if (p.first) dotTree(town, x - H * 0.05, by + 2, H * (0.09 + r() * 0.05), r, true)
+    else if (r() < 0.2) dotTree(town, x + w * 1.1, by + 2, H * 0.08, r, true)
   }
   emit(c, town, ['arch', 'farline', 'arch-far', 'roof', 'glow'])
   const tw: Bag = {}

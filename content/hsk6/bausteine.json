@@ -1,0 +1,404 @@
+{
+  "level": 6,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-28"
+  },
+  "bausteine": [
+    {
+      "part": "扌",
+      "de": "Hand",
+      "unit": "h6-u02",
+      "chars": [
+        "抄"
+      ],
+      "known": [
+        "打",
+        "找",
+        "把"
+      ]
+    },
+    {
+      "part": "土",
+      "de": "Erde",
+      "unit": "h6-u02",
+      "chars": [
+        "坛"
+      ],
+      "known": [
+        "地",
+        "场",
+        "城"
+      ]
+    },
+    {
+      "part": "车",
+      "de": "Wagen",
+      "unit": "h6-u02",
+      "chars": [
+        "辅"
+      ],
+      "known": [
+        "转",
+        "轻",
+        "军"
+      ]
+    },
+    {
+      "part": "⺼",
+      "de": "Fleisch, Körper",
+      "unit": "h6-u03",
+      "chars": [
+        "肠"
+      ],
+      "known": [
+        "胖",
+        "胜",
+        "背"
+      ]
+    },
+    {
+      "part": "页",
+      "de": "Kopf",
+      "unit": "h6-u04",
+      "chars": [
+        "顶"
+      ],
+      "known": [
+        "顺",
+        "领",
+        "须"
+      ]
+    },
+    {
+      "part": "礻",
+      "de": "Ritual",
+      "unit": "h6-u04",
+      "chars": [
+        "祥"
+      ],
+      "known": [
+        "礼",
+        "社",
+        "神"
+      ]
+    },
+    {
+      "part": "心",
+      "de": "Herz",
+      "unit": "h6-u04",
+      "chars": [
+        "愁"
+      ],
+      "known": [
+        "意",
+        "念",
+        "忘"
+      ]
+    },
+    {
+      "part": "⺮",
+      "de": "Bambus",
+      "unit": "h6-u05",
+      "chars": [
+        "笼"
+      ],
+      "known": [
+        "笑",
+        "箱",
+        "管"
+      ]
+    },
+    {
+      "part": "木",
+      "de": "Baum, Holz",
+      "unit": "h6-u05",
+      "chars": [
+        "椒"
+      ],
+      "known": [
+        "树",
+        "机",
+        "村"
+      ]
+    },
+    {
+      "part": "宀",
+      "de": "Dach",
+      "unit": "h6-u05",
+      "chars": [
+        "宵"
+      ],
+      "known": [
+        "家",
+        "字",
+        "室"
+      ]
+    },
+    {
+      "part": "纟",
+      "de": "Seide",
+      "unit": "h6-u06",
+      "chars": [
+        "编"
+      ],
+      "known": [
+        "红",
+        "给",
+        "经"
+      ]
+    },
+    {
+      "part": "女",
+      "de": "Frau",
+      "unit": "h6-u06",
+      "chars": [
+        "妙"
+      ],
+      "known": [
+        "好",
+        "妈",
+        "她"
+      ]
+    },
+    {
+      "part": "刂",
+      "de": "Messer",
+      "unit": "h6-u06",
+      "chars": [
+        "刊"
+      ],
+      "known": [
+        "到",
+        "别",
+        "刚"
+      ]
+    },
+    {
+      "part": "氵",
+      "de": "Wasser",
+      "unit": "h6-u07",
+      "chars": [
+        "源"
+      ],
+      "known": [
+        "汉",
+        "没",
+        "游"
+      ]
+    },
+    {
+      "part": "禾",
+      "de": "Getreide",
+      "unit": "h6-u09",
+      "chars": [
+        "稼"
+      ],
+      "known": [
+        "种",
+        "秋",
+        "科"
+      ]
+    },
+    {
+      "part": "火",
+      "de": "Feuer",
+      "unit": "h6-u15",
+      "chars": [
+        "灭"
+      ],
+      "known": [
+        "灯",
+        "烦",
+        "伙"
+      ]
+    },
+    {
+      "part": "亻",
+      "de": "Mensch",
+      "unit": "h6-u16",
+      "chars": [
+        "侧"
+      ],
+      "known": [
+        "你",
+        "他",
+        "作"
+      ]
+    },
+    {
+      "part": "目",
+      "de": "Auge",
+      "unit": "h6-u17",
+      "chars": [
+        "瞧"
+      ],
+      "known": [
+        "看",
+        "眼",
+        "睛"
+      ]
+    },
+    {
+      "part": "日",
+      "de": "Sonne",
+      "unit": "h6-u17",
+      "chars": [
+        "晕"
+      ],
+      "known": [
+        "时",
+        "晚"
+      ]
+    },
+    {
+      "part": "囗",
+      "de": "Umrandung",
+      "unit": "h6-u18",
+      "chars": [
+        "圈"
+      ],
+      "known": [
+        "国",
+        "回",
+        "图"
+      ]
+    },
+    {
+      "part": "雨",
+      "de": "Regen",
+      "unit": "h6-u20",
+      "chars": [
+        "雷"
+      ]
+    },
+    {
+      "part": "力",
+      "de": "Kraft",
+      "unit": "h6-u21",
+      "chars": [
+        "劣"
+      ],
+      "known": [
+        "男",
+        "努",
+        "办"
+      ]
+    },
+    {
+      "part": "巾",
+      "de": "Tuch",
+      "unit": "h6-u22",
+      "chars": [
+        "帆"
+      ],
+      "known": [
+        "帮",
+        "带",
+        "市"
+      ]
+    },
+    {
+      "part": "口",
+      "de": "Mund",
+      "unit": "h6-u22",
+      "chars": [
+        "呆"
+      ],
+      "known": [
+        "叫",
+        "吗",
+        "告"
+      ]
+    },
+    {
+      "part": "讠",
+      "de": "Sprache, Wort",
+      "unit": "h6-u23",
+      "chars": [
+        "谓"
+      ],
+      "known": [
+        "说",
+        "请",
+        "语"
+      ]
+    },
+    {
+      "part": "辶",
+      "de": "Bewegung",
+      "unit": "h6-u26",
+      "chars": [
+        "迈"
+      ],
+      "known": [
+        "进",
+        "远",
+        "近"
+      ]
+    },
+    {
+      "part": "门",
+      "de": "Tür",
+      "unit": "h6-u31",
+      "chars": [
+        "闪"
+      ],
+      "known": [
+        "间",
+        "闭",
+        "闲"
+      ]
+    },
+    {
+      "part": "饣",
+      "de": "Essen",
+      "unit": "h6-u33",
+      "chars": [
+        "饥"
+      ],
+      "known": [
+        "饭",
+        "馆"
+      ]
+    },
+    {
+      "part": "忄",
+      "de": "Herz",
+      "unit": "h6-u34",
+      "chars": [
+        "恨"
+      ],
+      "known": [
+        "怕",
+        "忙",
+        "情"
+      ]
+    },
+    {
+      "part": "攵",
+      "de": "Hand mit Stock",
+      "unit": "h6-u34",
+      "chars": [
+        "攻"
+      ],
+      "known": [
+        "收",
+        "放",
+        "教"
+      ]
+    },
+    {
+      "part": "彳",
+      "de": "Schritt",
+      "unit": "h6-u35",
+      "chars": [
+        "德"
+      ],
+      "known": [
+        "很",
+        "得"
+      ]
+    }
+  ]
+}

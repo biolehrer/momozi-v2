@@ -37,6 +37,12 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
         pose: 'erklaert',
         pages: [page('Kurz bevor du startest'), { text: 'HSK {stufe}, ab {bestehen} Prozent.', pose: 'freut' }],
       },
+      {
+        id: 'zwischentest',
+        where: 'Zwischentest.',
+        pose: 'erklaert',
+        pages: [page('Kurz bevor du startest'), { text: 'Band 1 von HSK {stufe}, ab {bestehen} Prozent.', pose: 'freut' }],
+      },
       { id: 'pinyin', where: 'Pinyin fehlt.', pose: 'erklaert', pages: [page('Wo ist das Pinyin?')] },
       { id: 'pinyinstreng', where: 'Pinyin fehlt ab HSK 3.', pose: 'erklaert', pages: [page('Ab HSK 3 weniger Pinyin')] },
       { id: 'tonaenderung', where: 'Erster geänderter Ton.', pose: 'erklaert', pages: [page('Ein Ton ändert sich')] },
@@ -76,7 +82,14 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('30 Hinweise, 34 Seiten')
+    expect(r.summary).toBe('31 Hinweise, 36 Seiten')
+  })
+
+  it('lässt im Zwischentest das Wort „Abschlusstest“ nicht zu', () => {
+    const d = valid()
+    const hint = (d.hints as { id: string; pages: { text: string }[] }[]).find((h) => h.id === 'zwischentest')!
+    hint.pages[1].text = 'Dieser Abschlusstest prüft HSK {stufe}.'
+    expect(checkMomo('momo.json', d, ctx).problems.join(' ')).toContain('kein Abschlusstest')
   })
 
   it('verlangt einen Prüfvermerk', () => {
@@ -130,7 +143,7 @@ describe('checkPlaceholders', () => {
     expect(checkPlaceholders('t', 'Lektion {lektion}', 'lena', lessonGrammar)[0]).toContain('keinen Grammatikpunkt')
     expect(checkPlaceholders('t', '{morgen}', 'lena', lessonGrammar)[0]).toContain('unbekannter Platzhalter')
     expect(checkPlaceholders('t', '{bestehen:80}', 'pruefung', lessonGrammar)[0]).toContain('braucht keine Angabe')
-    expect(checkPlaceholders('t', 'HSK {stufe}', 'lesen', lessonGrammar)[0]).toContain('nur im Hinweis „pruefung“')
+    expect(checkPlaceholders('t', 'HSK {stufe}', 'lesen', lessonGrammar)[0]).toContain('nur in den Hinweisen „pruefung“ und „zwischentest“')
     expect(checkPlaceholders('t', 'offen { geblieben', 'lesen', lessonGrammar)[0]).toContain('geschweifte Klammer')
   })
 })

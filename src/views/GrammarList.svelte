@@ -9,7 +9,7 @@
   // Ein Tipp auf eine Regel öffnet die ganze Karte im Fenster (components/GrammarPopup.svelte); von dort geht es zum
   // gezielten Üben mit Sätzen aus Bausteinen (#/grammatik/ueben?id=…). Regeln, die noch nicht dran waren, stehen hier
   // nicht (nachlesen lassen sie sich im Lehrplan); im Testmodus „Alle Lektionen freischalten“ stehen alle da.
-  // Oben ein Suchfeld für Zeichen und deutsche Stichwörter (searchRules), darunter die Stufen, die aktuelle zuerst.
+  // Oben ein Suchfeld für Zeichen, Pinyin und deutsche Stichwörter (searchRules), darunter die Stufen, die aktuelle zuerst.
   // Gegenüberstellungen (二 oder 两? 把 oder 被? …) stehen darunter in einer eigenen, eingeklappten Gruppe
   // (splitContrasts); geübt werden sie mit „Welcher Satz passt?“ und „Umformen“ (lib/lesson/contrast.ts).
   import { disclose } from '../lib/disclose'
@@ -21,12 +21,13 @@
   import SearchField from '../components/SearchField.svelte'
   import { unitHue } from '../lib/colors'
   import { insertKind } from '../lib/content'
-  import { course } from '../lib/course.svelte'
-  import { initiallyOpen, ruleHad, rulesByLevel, rulesByUnit, searchRules, splitContrasts, unitKey, type RuleEntry, type RuleUnit } from '../lib/grammar'
+  import { course, zhReaderFor } from '../lib/course.svelte'
+  import { initiallyOpen, pinyinKeyOf, ruleHad, rulesByLevel, rulesByUnit, searchRules, splitContrasts, unitKey, type RuleEntry, type RuleUnit } from '../lib/grammar'
   import { isIconName } from '../lib/icons'
   import { partsDoneOf } from '../lib/progress.svelte'
   import { app } from '../lib/state.svelte'
   import { count } from '../lib/syllabus'
+  import { zhTextParts } from '../lib/zh-text'
 
   const data = course.data!
   /** alle Regeln des Pfads (nur geprüfte) und die, die man schon hatte */
@@ -74,9 +75,20 @@
   const found = $derived(
     searchRules([...units.flatMap((u) => u.rules), ...contrasts].sort(newest), query, (id) => {
       const g = data.grammar.get(id)
-      return { title: g?.title ?? '', summary: g?.summary ?? '' }
+      return { title: g?.title ?? '', summary: g?.summary ?? '', pinyin: titlePinyin(id) }
     }),
   )
+  /** Pinyin der chinesischen Wörter im Titel (Suche mit „ba“ oder „bǐ“), einmal je Regel berechnet */
+  const pinyinOf = new Map<string, string>()
+  function titlePinyin(id: string): string {
+    let key = pinyinOf.get(id)
+    if (key === undefined) {
+      const g = data.grammar.get(id)
+      key = g ? pinyinKeyOf(zhTextParts(g.title, zhReaderFor(g.level))) : ''
+      pinyinOf.set(id, key)
+    }
+    return key
+  }
   /** aktuelle Stufe zuerst */
   const newestFirst = $derived([...levels].reverse())
 </script>

@@ -1,10 +1,11 @@
 <script lang="ts">
   // Zahl, die einmal weiterrollt: erst „from“, nach „delay“ ms schiebt sich „to“ von unten herein und „from“ nach oben
   // hinaus (Tagesserie am Ende der ersten Übung des Tages und oben im Lernpfad). Ohne „from“ oder bei „Bewegung
-  // reduzieren“ steht gleich „to“ da. Vorleseprogramme lesen nur „to“.
+  // reduzieren“ steht gleich „to“ da. Vorleseprogramme lesen nur „to“. „shown“ gibt die Zahl heraus, die gerade zu sehen ist,
+  // damit ein Wort dahinter passt („0 Tage“, dann „1 Tag“).
   import { onMount } from 'svelte'
 
-  let { from, to, delay = 0 }: { from?: number; to: number; delay?: number } = $props()
+  let { from, to, delay = 0, shown = $bindable() }: { from?: number; to: number; delay?: number; shown?: number } = $props()
 
   /** Dauer des Rollens (Herausschieben plus Hereinschieben, siehe CSS) */
   const ROLL_MS = 600
@@ -16,6 +17,10 @@
   function startPhase(): 'from' | 'to' {
     return from === undefined || from === to || still() ? 'to' : 'from'
   }
+
+  $effect.pre(() => {
+    shown = phase === 'from' && from !== undefined ? from : to
+  })
 
   onMount(() => {
     if (phase === 'to') return

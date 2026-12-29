@@ -1,0 +1,909 @@
+{
+  "level": 6,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-28"
+  },
+  "units": [
+    {
+      "unit": "h6-u01",
+      "hanzi": "荣",
+      "pinyin": "rong2",
+      "meaning": "Ehre",
+      "from": "荣誉|rong2 yu4",
+      "can": [
+        {
+          "text": "eine Stelle annehmen und über das Gehalt sprechen",
+          "sentence": "h6-l01-s22"
+        },
+        {
+          "text": "über andere sprechen und sie als Vorbild nennen",
+          "sentence": "h6-l02-s38"
+        },
+        {
+          "text": "erzählen, wer gewählt und geehrt wird",
+          "sentence": "h6-l03-s11"
+        },
+        {
+          "text": "lebhaft und froh von einer Verlosung erzählen",
+          "sentence": "h6-l04-s31"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u02",
+      "hanzi": "题",
+      "pinyin": "ti2",
+      "meaning": "Thema",
+      "from": "课题|ke4 ti2",
+      "can": [
+        {
+          "text": "über das Thema und die Voraussetzungen einer Arbeit sprechen",
+          "sentence": "h6-l06-s14"
+        },
+        {
+          "text": "schriftlich sagen, wann und wo etwas geschah",
+          "sentence": "h6-l07-s31"
+        },
+        {
+          "text": "mit Eltern über Nachhilfe und Schulfächer sprechen",
+          "sentence": "h6-l09-s41"
+        },
+        {
+          "text": "Daten mit Diagrammen und Quoten beschreiben",
+          "sentence": "h6-l10-s03"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u03",
+      "hanzi": "冰",
+      "pinyin": "bing1",
+      "meaning": "Eis",
+      "from": "滑冰|hua2 bing1",
+      "can": [
+        {
+          "text": "über eine lange Zugfahrt sprechen: Strecke, Tempo, Umsteigen",
+          "sentence": "h6-l11-s03"
+        },
+        {
+          "text": "Kälte beschreiben und sagen, wie man sich warm anzieht",
+          "sentence": "h6-l12-s13"
+        },
+        {
+          "text": "Trauben, Tropfen und Blütenzweige richtig zählen",
+          "sentence": "h6-l13-s19"
+        },
+        {
+          "text": "erzählen, was eine kleine Geste bei anderen auslöst",
+          "sentence": "h6-l14-s44"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u04",
+      "hanzi": "拜",
+      "pinyin": "bai4",
+      "meaning": "Neujahrsbesuch",
+      "from": "拜年|bai4 nian2",
+      "can": [
+        {
+          "text": "Verwandte von Vater- und Mutterseite richtig benennen",
+          "sentence": "h6-l16-s10"
+        },
+        {
+          "text": "zum neuen Jahr Glück und Gesundheit wünschen",
+          "sentence": "h6-l18-s29"
+        },
+        {
+          "text": "über Neujahrsbesuche und rote Umschläge sprechen",
+          "sentence": "h6-l19-s01"
+        },
+        {
+          "text": "sagen, wer wen heiratet",
+          "sentence": "h6-l20-s08"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u05",
+      "hanzi": "味",
+      "pinyin": "wei4",
+      "meaning": "Geschmack",
+      "from": "味觉|wei4 jue2",
+      "can": [
+        {
+          "text": "über Preise und Angebote eines Geschäfts sprechen",
+          "sentence": "h6-l23-s02"
+        },
+        {
+          "text": "einen Raum einrichten und seine Stimmung beschreiben",
+          "sentence": "h6-l22-s24"
+        },
+        {
+          "text": "beschreiben, wie etwas schmeckt und riecht",
+          "sentence": "h6-l24-s12"
+        },
+        {
+          "text": "erzählen, wie man das Laternenfest feiert",
+          "sentence": "h6-l25-s02"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u06",
+      "hanzi": "编",
+      "pinyin": "bian1",
+      "meaning": "verfassen",
+      "from": "编写|bian1 xie3",
+      "can": [
+        {
+          "text": "über Bücher, Reihen, Bände und Ausgaben sprechen",
+          "sentence": "h6-l26-s17"
+        },
+        {
+          "text": "fragen und erklären, was ein Chengyu bedeutet",
+          "sentence": "h6-l28-s08"
+        },
+        {
+          "text": "beschreiben, was ein Bild zeigt",
+          "sentence": "h6-l29-s08"
+        },
+        {
+          "text": "sagen, wie oft ein Buch überarbeitet wurde",
+          "sentence": "h6-l30-s09"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u07",
+      "hanzi": "绿",
+      "pinyin": "lv4",
+      "meaning": "grün",
+      "from": "绿化|lv4 hua4",
+      "can": [
+        {
+          "text": "über Sandsturm, Wind und Trockenheit sprechen",
+          "sentence": "h6-l31-s11"
+        },
+        {
+          "text": "beim Pflanzenkauf über Mängel und Eigenschaften reden",
+          "sentence": "h6-l32-s15"
+        },
+        {
+          "text": "erklären, wie man einen Baum pflanzt und gießt",
+          "sentence": "h6-l34-s03"
+        },
+        {
+          "text": "über Energie, Erdöl und CO2 sprechen",
+          "sentence": "h6-l35-s11"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u08",
+      "hanzi": "标",
+      "pinyin": "biao1",
+      "meaning": "Marke",
+      "from": "商标|shang1 biao1",
+      "can": [
+        {
+          "text": "über Konzerne, Übernahmen und Marken sprechen",
+          "sentence": "h6-l36-s16"
+        },
+        {
+          "text": "Anteile, Prozente und Prozentpunkte nennen",
+          "sentence": "h6-l37-s18"
+        },
+        {
+          "text": "über Aktien, Börse und Geldanlage sprechen",
+          "sentence": "h6-l38-s08"
+        },
+        {
+          "text": "in einer Verhandlung ein Angebot ablehnen",
+          "sentence": "h6-l40-s33"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u09",
+      "hanzi": "祖",
+      "pinyin": "zu3",
+      "meaning": "Vorfahren",
+      "from": "祖先|zu3 xian1",
+      "can": [
+        {
+          "text": "über eine Reise aufs Land und ein Bergdorf sprechen",
+          "sentence": "h6-l41-s03"
+        },
+        {
+          "text": "über Vorfahren, Nachkommen und ein Familienbuch sprechen",
+          "sentence": "h6-l42-s04"
+        },
+        {
+          "text": "über Felder, Getreide und Aussaat sprechen",
+          "sentence": "h6-l43-s19"
+        },
+        {
+          "text": "erzählen, wie man an Qingming die Gräber pflegt",
+          "sentence": "h6-l44-s18"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u10",
+      "hanzi": "康",
+      "pinyin": "kang1",
+      "meaning": "genesen",
+      "from": "康复|kang1 fu4",
+      "can": [
+        {
+          "text": "einen Unfall beschreiben und Hilfe holen",
+          "sentence": "h6-l45-s17"
+        },
+        {
+          "text": "beim Arzt Beschwerden und Untersuchungen beschreiben",
+          "sentence": "h6-l46-s19"
+        },
+        {
+          "text": "erklären, wie man sich vor Infektionen schützt",
+          "sentence": "h6-l47-s05"
+        },
+        {
+          "text": "über das Altwerden und Gesundheitsvorsorge sprechen",
+          "sentence": "h6-l49-s20"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u11",
+      "hanzi": "诚",
+      "pinyin": "cheng2",
+      "meaning": "ehrlich",
+      "from": "诚信|cheng2 xin4",
+      "can": [
+        {
+          "text": "sagen, dass etwas gestohlen wurde, und nach Spuren suchen",
+          "sentence": "h6-l50-s13"
+        },
+        {
+          "text": "sich gegen einen falschen Verdacht wehren",
+          "sentence": "h6-l51-s13"
+        },
+        {
+          "text": "erzählen, wie ein Dieb verfolgt und gefasst wird",
+          "sentence": "h6-l52-s33"
+        },
+        {
+          "text": "einen Streit unter Nachbarn fair schlichten",
+          "sentence": "h6-l54-s20"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u12",
+      "hanzi": "网",
+      "pinyin": "wang3",
+      "meaning": "Netz",
+      "from": "网|wang3",
+      "can": [
+        {
+          "text": "Handys vergleichen und ein neues aussuchen",
+          "sentence": "h6-l55-s15"
+        },
+        {
+          "text": "Fotos scannen, verkleinern und verschicken",
+          "sentence": "h6-l57-s11"
+        },
+        {
+          "text": "sagen, was künstliche Intelligenz kann und was nicht",
+          "sentence": "h6-l58-s03"
+        },
+        {
+          "text": "vor Betrug im Netz warnen",
+          "sentence": "h6-l59-s23"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u13",
+      "hanzi": "跳",
+      "pinyin": "tiao4",
+      "meaning": "springen",
+      "from": "跳水|tiao4 shui3",
+      "can": [
+        {
+          "text": "über Sportvereine, Sportarten und Training sprechen",
+          "sentence": "h6-l60-s03"
+        },
+        {
+          "text": "sagen, wie man vor einem Auftritt ruhig wird",
+          "sentence": "h6-l62-s20"
+        },
+        {
+          "text": "einen Wettkampf verfolgen und den Stand beschreiben",
+          "sentence": "h6-l63-s18"
+        },
+        {
+          "text": "über Medaillen und Siegerehrungen sprechen",
+          "sentence": "h6-l64-s03"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u14",
+      "hanzi": "婚",
+      "pinyin": "hun1",
+      "meaning": "heiraten",
+      "from": "婚姻|hun1 yin1",
+      "can": [
+        {
+          "text": "Zeichen und Zahlen deuten und Vermutungen äußern",
+          "sentence": "h6-l65-s31"
+        },
+        {
+          "text": "über Ehe, Versprechen und Vertrauen sprechen",
+          "sentence": "h6-l66-s22"
+        },
+        {
+          "text": "Fotos und die Ausstrahlung von Menschen beschreiben",
+          "sentence": "h6-l67-s05"
+        },
+        {
+          "text": "einen kleinen Streit beilegen und Regeln vereinbaren",
+          "sentence": "h6-l68-s40"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u15",
+      "hanzi": "宅",
+      "pinyin": "zhai2",
+      "meaning": "Wohnung",
+      "from": "住宅|zhu4 zhai2",
+      "can": [
+        {
+          "text": "eine Wohnung mit Licht, Luft und Maßen beschreiben",
+          "sentence": "h6-l70-s12"
+        },
+        {
+          "text": "über Wohnungspreise, Kredit, Zinsen und Ersparnisse reden",
+          "sentence": "h6-l71-s04"
+        },
+        {
+          "text": "über Geräte, Steckdosen und Garantie sprechen",
+          "sentence": "h6-l73-s11"
+        },
+        {
+          "text": "vom Drachenbootfest und vom Zongzi-Wickeln erzählen",
+          "sentence": "h6-l74-s20"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u16",
+      "hanzi": "优",
+      "pinyin": "you1",
+      "meaning": "hervorragend",
+      "from": "优异|you1 yi4",
+      "can": [
+        {
+          "text": "über eine Abschlussarbeit und ihren Kern sprechen",
+          "sentence": "h6-l75-s30"
+        },
+        {
+          "text": "Fragen und Zweifel einer Prüfungskommission beantworten",
+          "sentence": "h6-l76-s13"
+        },
+        {
+          "text": "auf Lob und eine gute Note bescheiden antworten",
+          "sentence": "h6-l78-s13"
+        },
+        {
+          "text": "ein Angebot abwägen und über Pläne sprechen",
+          "sentence": "h6-l79-s28"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u17",
+      "hanzi": "评",
+      "pinyin": "ping2",
+      "meaning": "kommentieren",
+      "from": "评论|ping2 lun4",
+      "can": [
+        {
+          "text": "eine Sendung mit Kamera und Mikrofon vorbereiten",
+          "sentence": "h6-l80-s04"
+        },
+        {
+          "text": "über Vorbilder, Mode und Trends sprechen",
+          "sentence": "h6-l81-s20"
+        },
+        {
+          "text": "erzählen, wie ein Video im Netz bekannt wird",
+          "sentence": "h6-l82-s03"
+        },
+        {
+          "text": "über Kritik und Privatsphäre im Netz sprechen",
+          "sentence": "h6-l83-s13"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u18",
+      "hanzi": "宫",
+      "pinyin": "gong1",
+      "meaning": "Palast",
+      "from": "宫|gong1",
+      "can": [
+        {
+          "text": "eine Abschlussfeier beschreiben und gratulieren",
+          "sentence": "h6-l85-s45"
+        },
+        {
+          "text": "durch einen Palast führen und seine Ordnung erklären",
+          "sentence": "h6-l86-s21"
+        },
+        {
+          "text": "über Porzellan, Kulturgüter und ihre Herkunft sprechen",
+          "sentence": "h6-l87-s30"
+        },
+        {
+          "text": "einen Garten und seine alten Geschichten erklären",
+          "sentence": "h6-l88-s14"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u19",
+      "hanzi": "职",
+      "pinyin": "zhi2",
+      "meaning": "Amt, Posten",
+      "from": "职员|zhi2 yuan2",
+      "can": [
+        {
+          "text": "Kolleginnen und Vorgesetzte passend anreden",
+          "sentence": "h6-l89-s29"
+        },
+        {
+          "text": "Fristen für Anfang, Mitte und Ende des Monats planen",
+          "sentence": "h6-l91-s12"
+        },
+        {
+          "text": "Meinungen einholen und einen Vorschlag annehmen",
+          "sentence": "h6-l92-s20"
+        },
+        {
+          "text": "von Nachtdienst, Versetzung und Nackenschmerzen erzählen",
+          "sentence": "h6-l93-s12"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u20",
+      "hanzi": "暑",
+      "pinyin": "shu3",
+      "meaning": "Sommerhitze",
+      "from": "中暑|zhong4 shu3",
+      "can": [
+        {
+          "text": "über Hitze, Luftfeuchtigkeit und seltenes Wetter sprechen",
+          "sentence": "h6-l94-s11"
+        },
+        {
+          "text": "erklären, warum abends der Strom knapp wird",
+          "sentence": "h6-l95-s05"
+        },
+        {
+          "text": "einen Hitzschlag erkennen und Hilfe holen",
+          "sentence": "h6-l96-s22"
+        },
+        {
+          "text": "Gewitter, Schauer und Regenbogen beschreiben",
+          "sentence": "h6-l97-s13"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u21",
+      "hanzi": "援",
+      "pinyin": "yuan2",
+      "meaning": "helfen; Hilfe",
+      "from": "救援|jiu4 yuan2",
+      "can": [
+        {
+          "text": "über Unwetter, Hochwasser und Naturkatastrophen sprechen",
+          "sentence": "h6-l99-s33"
+        },
+        {
+          "text": "erzählen, wie Menschen aus dem Wasser gerettet werden",
+          "sentence": "h6-l100-s20"
+        },
+        {
+          "text": "sagen, was nur unter einer Bedingung geschieht",
+          "sentence": "h6-l101-s19"
+        },
+        {
+          "text": "über Spenden, Hilfe und den Wiederaufbau sprechen",
+          "sentence": "h6-l103-s26"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u22",
+      "hanzi": "途",
+      "pinyin": "tu2",
+      "meaning": "Weg; unterwegs",
+      "from": "旅途|lv3 tu2",
+      "can": [
+        {
+          "text": "über Gepäck und die Regeln beim Fliegen sprechen",
+          "sentence": "h6-l104-s21"
+        },
+        {
+          "text": "von Abflug, Umsteigen und Ankunft erzählen",
+          "sentence": "h6-l105-s34"
+        },
+        {
+          "text": "im Kaufhaus einkaufen und nach der Steuer fragen",
+          "sentence": "h6-l107-s10"
+        },
+        {
+          "text": "sagen, welche Bedeutung jemand einer Sache gibt",
+          "sentence": "h6-l108-s11"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u23",
+      "hanzi": "港",
+      "pinyin": "gang3",
+      "meaning": "Hafen",
+      "from": "港口|gang3 kou3",
+      "can": [
+        {
+          "text": "über Häfen, Schiffe und Container sprechen",
+          "sentence": "h6-l109-s11"
+        },
+        {
+          "text": "eine Fahrt übers Wasser und Richtungen beschreiben",
+          "sentence": "h6-l110-s45"
+        },
+        {
+          "text": "über alte Maschinen und den Preis langer Reisen sprechen",
+          "sentence": "h6-l111-s19"
+        },
+        {
+          "text": "Kritik höflich und passend vorbringen",
+          "sentence": "h6-l112-s21"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u24",
+      "hanzi": "探",
+      "pinyin": "tan4",
+      "meaning": "erkunden; erforschen",
+      "from": "探索|tan4 suo3",
+      "can": [
+        {
+          "text": "über Fossilien, Knochen und Dinosaurier sprechen",
+          "sentence": "h6-l114-s05"
+        },
+        {
+          "text": "sagen, was man unter dem Mikroskop sieht",
+          "sentence": "h6-l115-s03"
+        },
+        {
+          "text": "erklären, wie man die Höhe eines Berges misst",
+          "sentence": "h6-l116-s23"
+        },
+        {
+          "text": "über den Mond und die Raumstation sprechen",
+          "sentence": "h6-l117-s22"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u25",
+      "hanzi": "宴",
+      "pinyin": "yan4",
+      "meaning": "Festmahl; Bankett",
+      "from": "宴会|yan4 hui4",
+      "can": [
+        {
+          "text": "über die Vorbereitung einer Hochzeit sprechen",
+          "sentence": "h6-l119-s02"
+        },
+        {
+          "text": "Kleidung, Schnitt und Stil beschreiben",
+          "sentence": "h6-l120-s04"
+        },
+        {
+          "text": "über Schminke und Schmuck sprechen",
+          "sentence": "h6-l121-s04"
+        },
+        {
+          "text": "den Tee für die Eltern und das Festessen beschreiben",
+          "sentence": "h6-l123-s05"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u26",
+      "hanzi": "寿",
+      "pinyin": "shou4",
+      "meaning": "langes Leben",
+      "from": "长寿|chang2 shou4",
+      "can": [
+        {
+          "text": "über das Alter sprechen und ein langes Leben wünschen",
+          "sentence": "h6-l124-s34"
+        },
+        {
+          "text": "ein Familienfest und alte Erinnerungen beschreiben",
+          "sentence": "h6-l125-s13"
+        },
+        {
+          "text": "die Wasserschrift im Park beschreiben",
+          "sentence": "h6-l126-s02"
+        },
+        {
+          "text": "mit alten Menschen auf ihr Leben zurückblicken",
+          "sentence": "h6-l127-s03"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u27",
+      "hanzi": "诗",
+      "pinyin": "shi1",
+      "meaning": "Gedicht",
+      "from": "诗词|shi1 ci2",
+      "can": [
+        {
+          "text": "beim Packen Dinge nach Arten ordnen",
+          "sentence": "h6-l128-s14"
+        },
+        {
+          "text": "Gefühle beim Abschied ausdrücken",
+          "sentence": "h6-l130-s19"
+        },
+        {
+          "text": "über alte Abschiedsgedichte sprechen",
+          "sentence": "h6-l131-s03"
+        },
+        {
+          "text": "erzählen, wie sich jemand umdreht und winkt",
+          "sentence": "h6-l132-s19"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u28",
+      "hanzi": "展",
+      "pinyin": "zhan3",
+      "meaning": "ausstellen",
+      "from": "参展|can1 zhan3",
+      "can": [
+        {
+          "text": "eine große Messe und ihre Aussteller beschreiben",
+          "sentence": "h6-l133-s05"
+        },
+        {
+          "text": "einen Stand aufbauen und Fehlendes suchen",
+          "sentence": "h6-l134-s03"
+        },
+        {
+          "text": "sagen, wer oder was ausgenommen ist",
+          "sentence": "h6-l135-s29"
+        },
+        {
+          "text": "von einem vollen Messetag mit Schreck erzählen",
+          "sentence": "h6-l137-s31"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u29",
+      "hanzi": "店",
+      "pinyin": "dian4",
+      "meaning": "Laden",
+      "from": "店铺|dian4 pu4",
+      "can": [
+        {
+          "text": "sagen, wie ein Geschäft wachsen soll",
+          "sentence": "h6-l138-s39"
+        },
+        {
+          "text": "Kosten bis zu einem Zeitpunkt zusammenrechnen",
+          "sentence": "h6-l139-s28"
+        },
+        {
+          "text": "erzählen, wie jemand eingestellt wurde",
+          "sentence": "h6-l140-s44"
+        },
+        {
+          "text": "auf eine Beschwerde antworten",
+          "sentence": "h6-l142-s25"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u30",
+      "hanzi": "思",
+      "pinyin": "si1",
+      "meaning": "nachdenken",
+      "from": "反思|fan3 si1",
+      "can": [
+        {
+          "text": "über Angst und Hemmungen beim Sprechen reden",
+          "sentence": "h6-l143-s04"
+        },
+        {
+          "text": "erklären, wie Wahrnehmen und Erinnern zusammenhängen",
+          "sentence": "h6-l144-s03"
+        },
+        {
+          "text": "einen kleinen Versuch planen und begründen",
+          "sentence": "h6-l145-s02"
+        },
+        {
+          "text": "erste Ergebnisse vorsichtig deuten",
+          "sentence": "h6-l147-s03"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u31",
+      "hanzi": "艺",
+      "pinyin": "yi4",
+      "meaning": "Kunst; Können",
+      "from": "技艺|ji4 yi4",
+      "can": [
+        {
+          "text": "über Proben, Komödien und Auftritte auf der Bühne sprechen",
+          "sentence": "h6-l148-s27"
+        },
+        {
+          "text": "Bilder beschreiben und sagen, woran sie dich erinnern",
+          "sentence": "h6-l149-s16"
+        },
+        {
+          "text": "über Musik, Instrumente und Volkslieder sprechen",
+          "sentence": "h6-l150-s08"
+        },
+        {
+          "text": "über Oper, Rollen und das Können von Künstlern sprechen",
+          "sentence": "h6-l151-s26"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u32",
+      "hanzi": "煤",
+      "pinyin": "mei2",
+      "meaning": "Kohle",
+      "from": "煤|mei2",
+      "can": [
+        {
+          "text": "über Heizen mit Kohle oder Strom streiten",
+          "sentence": "h6-l153-s24"
+        },
+        {
+          "text": "Schäden bei Bauarbeiten beschreiben",
+          "sentence": "h6-l154-s22"
+        },
+        {
+          "text": "sagen, was man bei einem Brand zuerst tut",
+          "sentence": "h6-l156-s02"
+        },
+        {
+          "text": "raten, wie man ein Unglück vermeidet",
+          "sentence": "h6-l157-s15"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u33",
+      "hanzi": "念",
+      "pinyin": "nian4",
+      "meaning": "vermissen",
+      "from": "思念|si1 nian4",
+      "can": [
+        {
+          "text": "über Zeitverschiebung und späte Anrufe sprechen",
+          "sentence": "h6-l158-s40"
+        },
+        {
+          "text": "Einsamkeit und Heimweh beschreiben",
+          "sentence": "h6-l159-s22"
+        },
+        {
+          "text": "kulturelle Missverständnisse erklären",
+          "sentence": "h6-l160-s13"
+        },
+        {
+          "text": "erzählen, wie man sich in einem fremden Land einlebt",
+          "sentence": "h6-l161-s10"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u34",
+      "hanzi": "英",
+      "pinyin": "ying1",
+      "meaning": "Held; hervorragend",
+      "from": "英雄|ying1 xiong2",
+      "can": [
+        {
+          "text": "über Helden aus alten Volkserzählungen sprechen",
+          "sentence": "h6-l163-s03"
+        },
+        {
+          "text": "von Soldaten und Befehlen in einer Armee erzählen",
+          "sentence": "h6-l164-s22"
+        },
+        {
+          "text": "beschreiben, wie ein Streit beigelegt wird",
+          "sentence": "h6-l166-s33"
+        },
+        {
+          "text": "über Krieg, Frieden und Revolution sprechen",
+          "sentence": "h6-l167-s21"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u35",
+      "hanzi": "德",
+      "pinyin": "de2",
+      "meaning": "Tugend",
+      "from": "道德|dao4 de2",
+      "can": [
+        {
+          "text": "über eine Lungenentzündung und ein schwaches Herz sprechen",
+          "sentence": "h6-l168-s14"
+        },
+        {
+          "text": "eine schwierige Entscheidung abwägen",
+          "sentence": "h6-l169-s04"
+        },
+        {
+          "text": "erzählen, wie ein Jugendlicher in der Pubertät reagiert",
+          "sentence": "h6-l170-s03"
+        },
+        {
+          "text": "über Pflichten gegenüber den Eltern sprechen",
+          "sentence": "h6-l171-s16"
+        }
+      ]
+    },
+    {
+      "unit": "h6-u36",
+      "hanzi": "圆",
+      "pinyin": "yuan2",
+      "meaning": "rund, vollständig",
+      "from": "圆满|yuan2 man3",
+      "can": [
+        {
+          "text": "ein Fest im Winter mit der Familie beschreiben",
+          "sentence": "h6-l173-s11"
+        },
+        {
+          "text": "über Appetit und Unwohlsein sprechen",
+          "sentence": "h6-l174-s12"
+        },
+        {
+          "text": "von einem Baby in der Familie erzählen",
+          "sentence": "h6-l175-s04"
+        },
+        {
+          "text": "auf fünf Jahre zurückblicken",
+          "sentence": "h6-l176-s03"
+        }
+      ]
+    }
+  ]
+}

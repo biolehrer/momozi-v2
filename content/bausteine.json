@@ -8,7 +8,7 @@
     ["木", "艹", "⺮", "禾"],
     ["亻", "女"],
     ["口", "讠"],
-    ["冫", "氵"],
+    ["冫", "氵", "雨"],
     ["扌", "攵", "殳"],
     ["衤", "巾"],
     ["心", "忄"]
@@ -41,7 +41,7 @@
     },
     {
       "part": "土",
-      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺", "教"],
+      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺", "教", "胜", "社", "到", "雷", "谓"],
       "noMeaning": ["走", "去"]
     },
     {
@@ -99,7 +99,8 @@
     {
       "part": "宀",
       "place": "oben",
-      "note": "Ein Dach über dem Zeichen: 家 „Zuhause“, 室 „Raum“."
+      "note": "Ein Dach über dem Zeichen: 家 „Zuhause“, 室 „Raum“.",
+      "alsoIn": ["管", "稼"]
     },
     {
       "part": "女",
@@ -108,30 +109,31 @@
     {
       "part": "田",
       "note": "In 男 „Mann“ steht 田 „Feld“ über 力 (lì) „Kraft“: wer auf dem Feld arbeitet. In 鱼 „Fisch“ ist es nur die Form.",
-      "noMeaning": ["鱼"]
+      "noMeaning": ["鱼"],
+      "alsoIn": ["雷", "谓"]
     },
     {
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的"],
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神", "别", "源", "种", "瞧", "晕", "晚", "雷", "呆", "告", "谓", "德"],
       "noMeaning": ["四"]
     },
     {
       "part": "夕",
       "note": "Alte Erklärung zu 名 „Name“: Am Abend sieht man sich nicht und nennt deshalb mit dem Mund seinen Namen.",
-      "alsoIn": ["然", "路", "疼", "药", "胖", "勺", "的"],
+      "alsoIn": ["然", "路", "疼", "药", "胖", "勺", "的", "肠", "胜", "背", "宵", "图", "谓"],
       "noMeaning": ["岁", "舞"]
     },
     {
       "part": "木",
-      "alsoIn": ["箱", "和", "香"],
+      "alsoIn": ["箱", "和", "香", "愁", "稼", "种", "秋", "科", "呆", "闲"],
       "noMeaning": ["来"]
     },
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的"],
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的", "肠", "意", "神", "管", "源", "瞧", "雷", "谓"],
       "noMeaning": ["得", "踢", "错"]
     },
     {
@@ -140,12 +142,13 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快", "除", "灯", "则"],
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快", "除", "灯", "则", "愁", "念", "顶", "顺", "领", "秋", "灭", "烦", "伙", "瞧", "闪", "德"],
       "noMeaning": ["花"]
     },
     {
       "part": "巾",
-      "note": "In 帮 „helfen“ steht 巾 (jīn) „Tuch“ unten, 邦 (bāng) oben gibt den Klang an."
+      "note": "In 帮 „helfen“ steht 巾 (jīn) „Tuch“ unten, 邦 (bāng) oben gibt den Klang an.",
+      "alsoIn": ["雷"]
     },
     {
       "part": "走",
@@ -158,13 +161,13 @@
       "fullPinyin": "huo3",
       "place": "unten",
       "note": "Vier Punkte unten: eine Form von 火 „Feuer“. 然 (rán) bedeutete zuerst „brennen“.",
-      "alsoIn": ["灯"]
+      "alsoIn": ["灯", "愁", "秋", "灭", "烦", "伙", "瞧"]
     },
     {
       "part": "口",
       "place": "links",
       "note": "Als Baustein meist klein und links. Zeichen damit haben oft mit Mund und Sprechen zu tun: 叫 „rufen“, 吗 am Ende einer Frage, 咱们 „wir“.",
-      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香", "的"]
+      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香", "的", "肠", "意", "神", "别", "源", "种", "瞧", "晕", "晚", "德"]
     },
     {
       "part": "扌",
@@ -172,7 +175,7 @@
       "fullPinyin": "shou3",
       "place": "links",
       "note": "So steht 手 „Hand“ links im Zeichen. Zeichen damit haben oft mit der Hand zu tun: 打 „schlagen“ und 把, das zuerst „fassen, halten“ hieß.",
-      "alsoIn": ["在", "看"]
+      "alsoIn": ["在", "看", "闭"]
     },
     {
       "part": "冫",
@@ -184,7 +187,8 @@
     {
       "part": "心",
       "place": "unten",
-      "note": "Unten im Zeichen steht 心 „Herz“. Zeichen damit haben oft mit Gefühlen und Denken zu tun: 急 „eilig, nervös“, 忘 „vergessen“."
+      "note": "Unten im Zeichen steht 心 „Herz“. Zeichen damit haben oft mit Gefühlen und Denken zu tun: 急 „eilig, nervös“, 忘 „vergessen“.",
+      "alsoIn": ["德"]
     },
     {
       "part": "彳",
@@ -213,13 +217,15 @@
       "fullPinyin": "dao1",
       "place": "rechts",
       "note": "So sieht 刀 (dāo) „Messer“ rechts im Zeichen aus. 刻 hieß zuerst „schnitzen, einritzen“; in 刚 trägt das Messer nichts zur Bedeutung bei.",
-      "noMeaning": ["刚"]
+      "noMeaning": ["刚"],
+      "alsoIn": ["侧"]
     },
     {
       "part": "页",
       "place": "rechts",
       "note": "Als Wort heißt 页 „Seite“, gezeichnet war ein Kopf. 须 (xū) zeigte ein Gesicht mit Bart; „müssen“ hat sich nur den Klang geliehen.",
-      "noMeaning": ["须"]
+      "noMeaning": ["须"],
+      "alsoIn": ["烦"]
     },
     {
       "part": "忄",
@@ -227,7 +233,7 @@
       "fullPinyin": "xin1",
       "place": "links",
       "note": "So sieht 心 (xīn) „Herz“ links im Zeichen aus, oft bei Gefühlen: 怕 (pà) „sich fürchten“. In 快 „schnell“ trägt es nichts zur Bedeutung bei.",
-      "alsoIn": ["忘", "急"],
+      "alsoIn": ["忘", "急", "愁", "意", "念", "德"],
       "noMeaning": ["快"]
     },
     {
@@ -241,13 +247,14 @@
       "part": "禾",
       "place": "oben",
       "note": "Als Zeichen heißt 禾 (hé) „Getreidehalm“. 香 (xiāng) „duftend“ meint den süßen Duft von frischem Getreide; in 和 (hé) „und“ gibt der Baustein nur den Klang.",
-      "noMeaning": ["和"]
+      "noMeaning": ["和"],
+      "alsoIn": ["愁"]
     },
     {
       "part": "力",
       "place": "unten",
       "note": "Als Zeichen heißt 力 (lì) „Kraft“. 男 „Mann“ ist, wer auf dem Feld (田) Kraft einsetzt; in 努 (nǔ) aus 努力 „sich anstrengen“ steht 力 für die Mühe.",
-      "alsoIn": ["边"]
+      "alsoIn": ["边", "别"]
     },
     {
       "part": "阝",
@@ -259,7 +266,7 @@
       "part": "车",
       "place": "links",
       "note": "Als Zeichen heißt 车 (chē) „Wagen“, links im Zeichen wird es schmaler. 轻 (qīng) „leicht“ meinte zuerst einen leichten Wagen.",
-      "alsoIn": ["挥"]
+      "alsoIn": ["挥", "晕"]
     },
     {
       "part": "攵",
@@ -272,7 +279,7 @@
       "fullPinyin": "rou4",
       "place": "links",
       "note": "So sieht 肉 (ròu) „Fleisch“ links im Zeichen aus, oft bei Körperteilen: 胖 (pàng) „dick“, 脸 „Gesicht“. Es sieht aus wie 月 „Mond“.",
-      "alsoIn": ["然"]
+      "alsoIn": ["然", "宵", "谓"]
     },
     {
       "part": "殳",
@@ -297,7 +304,8 @@
     {
       "part": "火",
       "place": "links",
-      "note": "Als Zeichen heißt 火 (huǒ) „Feuer“, wie in 火车. Links im Zeichen wird es schmaler: 灯 (dēng) „Lampe“ war früher ein Licht mit offener Flamme."
+      "note": "Als Zeichen heißt 火 (huǒ) „Feuer“, wie in 火车. Links im Zeichen wird es schmaler: 灯 (dēng) „Lampe“ war früher ein Licht mit offener Flamme.",
+      "alsoIn": ["愁", "秋"]
     },
     {
       "part": "耳",
@@ -308,6 +316,11 @@
       "place": "rechts",
       "note": "Als Zeichen heißt 马 (mǎ) „Pferd“; gezeichnet war ein Pferd mit Mähne und Beinen. In 妈 (mā) und 吗 (ma) gibt 马 nur den Klang.",
       "noMeaning": ["吗", "妈"]
+    },
+    {
+      "part": "雨",
+      "place": "oben",
+      "note": "Als Zeichen heißt 雨 (yǔ) „Regen“. Oben im Zeichen wird es flach, oft bei Wetter: 雷 (léi) „Donner“, 雪 (xuě) „Schnee“."
     }
   ]
 }

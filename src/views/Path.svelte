@@ -112,6 +112,8 @@
   import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
+  import { washLayers } from '../lib/path/wash'
+  import { bakeLayers } from '../lib/path/bake'
   import { BOUNCY, CALM, SNAPPY, cssEase, enter, leave, spring } from '../lib/motion'
   import {
     ROD_R,
@@ -350,12 +352,33 @@
   const OFF = 18
   let strip = $state<HTMLElement>()
   let paper = $state<HTMLElement>()
+  // Landschaft als Bild (lib/path/bake.ts): neu gemalt, wenn sich Rolle, Farbe (gemeistert) oder Thema ändern
+  let sceneDefs = $state<SVGDefsElement>()
+  let washG = $state<SVGGElement>()
+  let baked = $state<string | null>(null)
+  let themeTick = $state(0)
+  onMount(() => {
+    const mq = matchMedia('(prefers-color-scheme: dark)')
+    const on = () => themeTick++
+    mq.addEventListener('change', on)
+    const mo = new MutationObserver(on)
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] })
+    return () => {
+      mq.removeEventListener('change', on)
+      mo.disconnect()
+    }
+  })
+  onDestroy(() => {
+    if (baked) URL.revokeObjectURL(baked)
+  })
   let card = $state<HTMLElement>()
   let paperH = $state(0)
   /** sichtbare Breite für das Papier: kurze Rollen reichen auf breiten Bildschirmen bis an den Rand (lib/path/roll.ts) */
   let paperFill = $state(0)
   const layout = $derived(view && paperH > 40 ? rollLayout(view.steps.length, paperH, view.number, paperFill) : null)
-  const scenery = $derived(view && layout ? rollLandscape(view.number, layout, view.level) : null)
+  const scenery = $derived(
+    view && layout ? washLayers(rollLandscape(view.number, layout, view.level), layout.width, layout.height, view.number * 31 + view.level) : null,
+  )
   const way = $derived(layout ? wayPoints(layout) : [])
   const isSealed = $derived(!!view && sealed.has(view.id))
   const headSealed = $derived(!!head && sealed.has(head.id))
@@ -366,6 +389,29 @@
    */
   const paintUnit = untrack(() => (viewId && fresh.mastered.has(viewId) ? viewId : null))
   let painting = $state(!!paintUnit)
+  $effect(() => {
+    const S0 = scenery
+    const L0 = layout
+    const defs = sceneDefs
+    const g = washG
+    void themeTick
+    void (isMastered && !(painting && view?.id === paintUnit))
+    if (!S0 || !L0 || !defs || !g) return
+    let gone = false
+    const old = untrack(() => baked)
+    baked = null
+    if (old) URL.revokeObjectURL(old)
+    tick()
+      .then(() => bakeLayers(defs, g, L0.width, L0.height))
+      .then((url) => {
+        if (gone) {
+          if (url) URL.revokeObjectURL(url)
+        } else baked = url
+      })
+    return () => {
+      gone = true
+    }
+  })
   let paintGo = $state(false)
   let paintFrom = $state(0)
   let paintMid = $state(0)
@@ -524,6 +570,10 @@
    * Rolle in einem Zwischenstand zeichnen: Kante des Papiers bei `edge` (px vom Anfang), dort der Stab mit dem noch
    * eingerollten Papier als Bündel darum. `spin`: gerollter Weg, dreht die Fasern auf dem Bündel mit.
    */
+  // Die Werte des Bündels stehen direkt am Stab und am Bündel, nicht am Papier: CSS-Variablen erben, und am Papier
+  // berechnete der Browser in jedem Bild den Stil aller Knoten der Landschaft neu (in HSK 5 gut 240, Rollenwechsel ruckelte)
+  const ROLL_VARS = ['--rod-dx', '--bundle-r', '--bundle-o', '--bundle-spin'] as const
+  const rollParts = (p: HTMLElement) => [...p.querySelectorAll<HTMLElement>(':scope > .rod.end, :scope > .bundle')]
   function drawRoll(edge: number, spin: number) {
     const p = paper
     if (!p || !layout) return
@@ -531,17 +581,19 @@
     const r = bundleRadius(edge, w)
     p.classList.add('rolling')
     p.style.clipPath = rollClip(edge, r)
-    p.style.setProperty('--rod-dx', `${edge - w}px`)
-    p.style.setProperty('--bundle-r', `${r}px`)
-    p.style.setProperty('--bundle-o', String(bundleOpacity(edge, w)))
-    p.style.setProperty('--bundle-spin', `${spin}px`)
+    for (const el of rollParts(p)) {
+      el.style.setProperty('--rod-dx', `${edge - w}px`)
+      el.style.setProperty('--bundle-r', `${r}px`)
+      el.style.setProperty('--bundle-o', String(bundleOpacity(edge, w)))
+      el.style.setProperty('--bundle-spin', `${spin}px`)
+    }
   }
   function clearRoll() {
     const p = paper
     if (!p) return
     p.classList.remove('rolling')
     p.style.clipPath = ''
-    for (const k of ['--rod-dx', '--bundle-r', '--bundle-o', '--bundle-spin']) p.style.removeProperty(k)
+    for (const el of rollParts(p)) for (const k of ROLL_VARS) el.style.removeProperty(k)
   }
 
   /** eine Rollbewegung nach `plan` abspielen; `slow` streckt sie (Abschluss einer Einheit) */
@@ -1333,7 +1385,7 @@
           {@const recap = data.recaps.get(view.id)}
           <div class="paper" class:held bind:this={paper} style:width="{L.width}px" style:height="{L.height + 2 * EDGE}px">
             <svg class="scene" width={L.width} height={L.height} viewBox="0 0 {L.width} {L.height}" aria-hidden="true">
-              <defs>
+              <defs bind:this={sceneDefs}>
                 <linearGradient id="roll-far2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far2-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
                 <linearGradient id="roll-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
                 <linearGradient id="roll-mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="mid-top" /><stop offset="0.8" class="mid-bottom" /></linearGradient>
@@ -1345,10 +1397,36 @@
                   /></linearGradient
                 >
                 <linearGradient id="roll-dusk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dusk-c" stop-opacity="0" /><stop offset="1" class="dusk-c" /></linearGradient>
+                <!-- Lavierung (lib/path/wash.ts): Ränder leicht verschoben und weich, ein Wasserrand, fleckige Deckkraft; die
+                     Ferne verschwimmt stärker -->
+                <filter id="wash-near" x="-1%" y="-4%" width="102%" height="108%" color-interpolation-filters="sRGB">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="4" result="n" />
+                  <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d" />
+                  <feGaussianBlur in="d" stdDeviation="0.5" result="b" />
+                  <feMorphology in="b" operator="erode" radius="1" result="er" />
+                  <feComposite in="b" in2="er" operator="out" result="edge" />
+                  <feColorMatrix in="edge" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.3 0" result="rim" />
+                  <feTurbulence type="fractalNoise" baseFrequency="0.03 0.06" numOctaves="2" seed="9" result="g" />
+                  <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.7 1.2" result="ga" />
+                  <feComposite in="b" in2="ga" operator="in" result="blot" />
+                  <feMerge><feMergeNode in="blot" /><feMergeNode in="rim" /></feMerge>
+                </filter>
+                <filter id="wash-far" x="-1%" y="-6%" width="102%" height="112%" color-interpolation-filters="sRGB">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="2" result="n" />
+                  <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="d" />
+                  <feGaussianBlur in="d" stdDeviation="1.4" result="b" />
+                  <feTurbulence type="fractalNoise" baseFrequency="0.012 0.04" numOctaves="2" seed="5" result="g" />
+                  <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga" />
+                  <feComposite in="b" in2="ga" operator="in" />
+                </filter>
               </defs>
               <!-- je Landschaft neue Pfade statt weiterverwendeter mit neuer Klasse und Form: Safari am iPad zeichnete nach dem
                    Rollenwechsel die Hügel mit Verlauf nicht, bis die Seite aus anderem Grund neu gezeichnet wurde -->
-              {#key S}{#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}{/key}
+              <!-- die lavierte Landschaft als einmal gemaltes Bild (lib/path/bake.ts); bis es fertig ist, die Formen selbst -->
+              {#if baked}<image href={baked} x="0" y="0" width={L.width} height={L.height} />{/if}
+              <g bind:this={washG} style:display={baked ? 'none' : null}
+                >{#key S}{#each S as g, gi (gi)}<g class="wl-{g.kind}">{#each g.shapes as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} transform={sh.t} opacity={sh.o} />{/each}</g>{/each}{/key}</g
+              >
               {#if painting && view.id === paintUnit}
                 <!-- gerade gemeistert: dieselbe Landschaft in Farbe, eine Maske gibt sie von links nach rechts frei -->
                 {@const RW = L.width + 2 * PAINT_EDGE}
@@ -1387,7 +1465,7 @@
                     <linearGradient id="roll-dusk-m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dusk-c" stop-opacity="0" /><stop offset="1" class="dusk-c" /></linearGradient>
                   </defs>
                   <rect class="paint-paper" x="0" y="0" width={L.width} height={L.height} />
-                  {#key S}{#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}{/key}
+                  {#key S}{#each S as g, gi (gi)}<g class="wl-{g.kind}">{#each g.shapes as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} transform={sh.t} opacity={sh.o} />{/each}</g>{/each}{/key}
                 </g>
               {/if}
               {#if pathDone}<path class="way done" d={pathDone} />{/if}
@@ -2167,7 +2245,9 @@
   .paper {
     position: relative;
     flex: none;
-    background: var(--paper);
+    /* Papierfaser: feines Rauschen, einmal als Kachel gerechnet */
+    background: var(--paper)
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9 0.035' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.38 0 0 0 0 0.28 0 0 0 0.1 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23p)'/%3E%3C/svg%3E");
     border-block: 7px solid var(--paper-edge);
     box-shadow:
       inset 0 1px 0 var(--paper-line),
@@ -2179,21 +2259,34 @@
     left: 0;
     top: 0;
     display: block;
+    /* Tusche heller, zum Papier hin: keine dunklen Kanten (die Tusche der Rolle kommt über --tree-ink vom .wrap,
+       ein Bezug von --tree auf sich selbst wäre ungültig) */
+    --tree: color-mix(in srgb, var(--tree-ink) 78%, var(--paper));
+  }
+  .wrap {
+    --tree-ink: var(--tree);
+  }
+  /* lavierte Schichten (lib/path/wash.ts, Filter oben im SVG) */
+  .wl-near {
+    filter: url(#wash-near);
+  }
+  .wl-far {
+    filter: url(#wash-far);
   }
   .far-top {
     stop-color: var(--far-ink);
-    stop-color: color-mix(in srgb, var(--u) 18%, var(--far-ink));
+    stop-color: color-mix(in srgb, var(--u) 34%, var(--far-ink));
   }
   .far2-top {
     stop-color: var(--far);
-    stop-color: color-mix(in srgb, var(--u) 12%, var(--far));
+    stop-color: color-mix(in srgb, var(--u) 24%, var(--far));
   }
   .far-bottom {
     stop-color: var(--far-low);
   }
   .mid-top {
     stop-color: var(--mid);
-    stop-color: color-mix(in srgb, var(--u) 10%, var(--mid));
+    stop-color: color-mix(in srgb, var(--u) 22%, var(--mid));
   }
   .mid-bottom {
     stop-color: var(--mid-low);
@@ -2257,9 +2350,9 @@
     opacity: 0.3;
   }
   .ink-ink {
-    stroke: var(--tree);
+    stroke: color-mix(in srgb, var(--u) 25%, var(--tree));
     stroke-width: 1.6;
-    opacity: 0.55;
+    opacity: 0.45;
   }
   .ink-arch-far {
     fill: color-mix(in srgb, var(--u) 7%, var(--motif));
@@ -2268,28 +2361,29 @@
     fill: color-mix(in srgb, var(--u) 6%, var(--mid-low));
   }
   .ink-arch {
-    fill: color-mix(in srgb, var(--u) 14%, var(--roof));
-    opacity: 0.75;
+    fill: color-mix(in srgb, var(--u) 24%, var(--roof));
+    opacity: 0.58;
   }
   .ink-wall {
-    fill: var(--paper);
-    stroke: var(--motif);
+    /* getönt statt Papierweiß: weiße Wände standen wie ausgeschnitten im lavierten Bild */
+    fill: color-mix(in srgb, var(--roof) 14%, var(--paper));
+    stroke: color-mix(in srgb, var(--u) 25%, var(--motif));
     stroke-width: 1.2;
   }
   .ink-roof {
-    fill: color-mix(in srgb, var(--u) 10%, var(--roof));
-    opacity: 0.8;
+    fill: color-mix(in srgb, var(--u) 20%, var(--roof));
+    opacity: 0.68;
   }
   .ink-ground {
     fill: var(--ground);
   }
   .ink-inkfill {
-    fill: var(--tree);
-    opacity: 0.4;
+    fill: color-mix(in srgb, var(--u) 20%, var(--tree));
+    opacity: 0.34;
   }
   .ink-leaf {
-    fill: color-mix(in srgb, var(--u) 30%, var(--tree));
-    opacity: 0.45;
+    fill: color-mix(in srgb, var(--u) 40%, var(--tree));
+    opacity: 0.38;
   }
   .ink-sun {
     fill: var(--seal);
@@ -2307,11 +2401,11 @@
   }
   .ink-accent {
     fill: var(--seal);
-    opacity: 0.7;
+    opacity: 0.6;
   }
   .ink-blossom {
     fill: var(--blossom);
-    opacity: 0.85;
+    opacity: 0.75;
   }
   .ink-snow {
     fill: var(--paper);
@@ -2323,7 +2417,7 @@
   }
   .ink-glow {
     fill: var(--glow);
-    opacity: 0.75;
+    opacity: 0.55;
   }
   .ink-halo {
     fill: var(--glow);

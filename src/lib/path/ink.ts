@@ -3255,3 +3255,30 @@ export function foreBank(c: Ctx, kind: ForeKind) {
   add(out, 'arch', stones)
   add(out, 'twig', grass)
 }
+
+/**
+ * Stellen für eine Reihe kleiner Dinge (Dächer, Häuser) in Gruppen statt im gleichen Takt: je Gruppe `n` Stück mit
+ * Abstand `step`, zwischen den Gruppen eine Lücke `gap`; dazu je Stelle eine kleine Höhenstufe `dy` (Anteil von 1), damit
+ * die Reihe nicht auf einer Linie steht. Wie ein Maler Dörfer setzt: verdichtet, dann Leere
+ */
+export function clusterSpots(
+  r: () => number,
+  from: number,
+  to: number,
+  step: [number, number],
+  n: [number, number],
+  gap: [number, number],
+): { x: number; dy: number; first: boolean }[] {
+  const out: { x: number; dy: number; first: boolean }[] = []
+  let x = from
+  while (x < to) {
+    const k = Math.round(n[0] + r() * (n[1] - n[0]))
+    const lift = r() * 2 - 1
+    for (let i = 0; i < k && x < to; i++) {
+      out.push({ x, dy: lift * 0.6 + (r() * 2 - 1) * 0.4, first: i === 0 })
+      x += step[0] + r() * (step[1] - step[0])
+    }
+    x += gap[0] + r() * (gap[1] - gap[0])
+  }
+  return out
+}
