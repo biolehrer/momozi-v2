@@ -57,6 +57,7 @@ import {
   train,
   viaduct,
   waterBand,
+  clusterSpots,
 } from './ink'
 import type { Pt } from './roll'
 import {
@@ -276,16 +277,19 @@ function yamStove(b: Bag, c: Ctx, x: number, y: number, s: number) {
 function roofRow(c: Ctx, y: number, snow: boolean) {
   const { W, H, r } = c
   const b: Bag = {}
-  for (let x = -10 + r() * 20; x < W; x += H * 0.17 + r() * H * 0.1) {
-    const yy = y + (r() - 0.5) * H * 0.02
-    const w = H * (0.13 + r() * 0.06)
+  // Höfe in Gruppen, gestaffelt in der Tiefe, mit Bäumen dazwischen statt Dächern im gleichen Takt
+  for (const p of clusterSpots(r, -10 + r() * 20, W, [H * 0.14, H * 0.2], [2, 5], [H * 0.25, H * 0.6])) {
+    const x = p.x
+    const yy = y + p.dy * H * 0.025
+    if (p.first) winterTree(b, x - H * 0.12, yy + H * 0.03, H * (0.13 + r() * 0.05), r, 1, snow, true)
+    const w = H * (0.1 + r() * 0.08)
     const h = H * (0.04 + r() * 0.012)
     // Giebelwand, Dach mit dunkler Traufe; im Winter liegt der Schnee auf der ganzen Dachfläche, nur Traufe und First bleiben grau
     put(b, 'arch-far', rect(x - w * 0.42, yy - 1, w * 0.84, H * 0.04))
     put(b, 'roof', roof(x, yy, w, h))
     if (snow) put(b, 'snow', `M${f(x - w * 0.44)} ${f(yy - h * 0.5)} Q${f(x - w * 0.32)} ${f(yy - h * 0.62)} ${f(x - w * 0.25)} ${f(yy - h + 1)} H${f(x + w * 0.25)} Q${f(x + w * 0.32)} ${f(yy - h * 0.62)} ${f(x + w * 0.44)} ${f(yy - h * 0.5)} Q${f(x)} ${f(yy - h * 0.32)} ${f(x - w * 0.44)} ${f(yy - h * 0.5)} Z`)
     put(b, 'farline', `M${f(x - w * 0.26)} ${f(yy - h)} H${f(x + w * 0.26)} M${f(x - w * 0.45)} ${f(yy - h * 0.42)} Q${f(x)} ${f(yy - h * 0.26)} ${f(x + w * 0.45)} ${f(yy - h * 0.42)}`)
-    if (r() < 0.3) winterTree(b, x + w * 0.62, yy + H * 0.03, H * 0.15, r, 1, snow, true)
+    if (r() < 0.15) winterTree(b, x + w * 0.62, yy + H * 0.03, H * 0.15, r, 1, snow, true)
   }
   emit(c, b, ['arch', 'arch-far', 'roof', 'snow', 'farline', 'twig'])
 }
