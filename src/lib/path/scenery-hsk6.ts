@@ -16,6 +16,9 @@ export type Hsk6Scene = (typeof SCENES_HSK6)[number]
 
 export const DRAW_HSK6 = { ...DRAW_HSK6_1, ...DRAW_HSK6_2, ...DRAW_HSK6_3, ...DRAW_HSK6_4 }
 
+/** Rollen, die schon gezeichnet sind; die übrigen zeigen bis dahin wie bisher Bilder aus HSK 1 */
+export const HSK6_DRAWN = SCENES_HSK6_1.length
+
 const SET = new Set<string>(SCENES_HSK6)
 export const isHsk6Scene = (kind: string): kind is Hsk6Scene => SET.has(kind)
 

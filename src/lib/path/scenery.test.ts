@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { rollLayout } from './roll'
 import { miniLandscape, rollLandscape, SCENES, sceneOf } from './scenery'
+import { HSK6_DRAWN, SCENES_HSK6 } from './scenery-hsk6'
 
 /** alle Zahlen eines Pfads (Koordinaten und Maße) */
 const numbers = (d: string) => (d.match(/-?\d+(\.\d+)?/g) ?? []).map(Number)
@@ -229,13 +230,21 @@ describe('HSK 6', () => {
   const units = Array.from({ length: 36 }, (_, i) => i + 1)
 
   it('hat 36 eigene Themen, keins aus HSK 1 bis 5', () => {
-    const six = units.map((u) => sceneOf(u, 6))
+    const six = [...SCENES_HSK6]
     expect(new Set(six).size).toBe(36)
     const earlier = Array.from({ length: 32 }, (_, i) => i + 1).flatMap((u) => [1, 2, 3, 4, 5].map((l) => sceneOf(u, l)))
     for (const s of six) expect(earlier).not.toContain(s)
+    expect(six[0]).toBe('laba')
+    expect(six[17]).toBe('foxiangge')
+    expect(six[35]).toBe('mittelachse')
+  })
+
+  it('zeigt nur gezeichnete Rollen, die übrigen bis dahin wie bisher mit Bildern aus HSK 1', () => {
     expect(sceneOf(1, 6)).toBe('laba')
-    expect(sceneOf(18, 6)).toBe('foxiangge')
-    expect(sceneOf(36, 6)).toBe('mittelachse')
+    for (const u of units) {
+      if (u <= HSK6_DRAWN) expect(sceneOf(u, 6)).toBe(SCENES_HSK6[u - 1])
+      else expect(SCENES).toContain(sceneOf(u, 6))
+    }
   })
 
   for (const unit of units) {

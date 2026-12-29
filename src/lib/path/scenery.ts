@@ -12,7 +12,7 @@ import { type Bag, dotTree, DRAW_HSK1, emit, midHills, pavilionFine, pine, taihu
 import { crowdSpots, DRAW_HSK2, flowerTree, walker, winterTree } from './scenery-hsk2'
 import { DRAW_HSK4, miniHsk4, SCENES_HSK4, type Hsk4Scene } from './scenery-hsk4'
 import { DRAW_HSK5, isHsk5Scene, miniHsk5, SCENES_HSK5 } from './scenery-hsk5'
-import { DRAW_HSK6, isHsk6Scene, miniHsk6, SCENES_HSK6 } from './scenery-hsk6'
+import { DRAW_HSK6, HSK6_DRAWN, isHsk6Scene, miniHsk6, SCENES_HSK6 } from './scenery-hsk6'
 
 export type { InkClass, InkShape } from './ink'
 
@@ -53,7 +53,7 @@ function scenesOf(level: number): readonly SceneKind[] {
 
 /** Thema der Einheit `unit` (Nummer innerhalb der Stufe) auf Stufe `level`; ab Einheit 9 wieder von vorn */
 export function sceneOf(unit: number, level = 1): SceneKind {
-  const list = scenesOf(level)
+  const list = level === 6 && unit > HSK6_DRAWN ? SCENES : scenesOf(level)
   return list[(((unit - 1) % list.length) + list.length) % list.length]
 }
 
