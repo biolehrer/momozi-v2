@@ -1397,12 +1397,11 @@
                   /></linearGradient
                 >
                 <linearGradient id="roll-dusk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dusk-c" stop-opacity="0" /><stop offset="1" class="dusk-c" /></linearGradient>
-                <!-- Lavierung (lib/path/wash.ts): Ränder leicht verschoben und weich, ein Wasserrand, fleckige Deckkraft; die
-                     Ferne verschwimmt stärker -->
+                <!-- Lavierung (lib/path/wash.ts): Ränder leicht verschoben wie vom Pinsel, ein Wasserrand, fleckige Deckkraft;
+                     die Ferne wackelt stärker. Ohne Unschärfe: weich gezeichnet wirkte die Rolle wie gesperrt -->
                 <filter id="wash-near" x="-1%" y="-4%" width="102%" height="108%" color-interpolation-filters="sRGB">
                   <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="4" result="n" />
-                  <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d" />
-                  <feGaussianBlur in="d" stdDeviation="0.5" result="b" />
+                  <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="b" />
                   <feMorphology in="b" operator="erode" radius="1" result="er" />
                   <feComposite in="b" in2="er" operator="out" result="edge" />
                   <feColorMatrix in="edge" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.3 0" result="rim" />
@@ -1413,8 +1412,7 @@
                 </filter>
                 <filter id="wash-far" x="-1%" y="-6%" width="102%" height="112%" color-interpolation-filters="sRGB">
                   <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="2" result="n" />
-                  <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="d" />
-                  <feGaussianBlur in="d" stdDeviation="1.4" result="b" />
+                  <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="b" />
                   <feTurbulence type="fractalNoise" baseFrequency="0.012 0.04" numOctaves="2" seed="5" result="g" />
                   <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga" />
                   <feComposite in="b" in2="ga" operator="in" />
